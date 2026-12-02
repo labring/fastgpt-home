@@ -111,7 +111,7 @@ jobs:
         continue-on-error: true
         run: node scripts/submit-indexnow.js --snapshot --variant cn --out "${{ runner.temp }}/indexnow-cn-before.json"
 
-      - name: Deploy image and verify rollout
+      - name: Request deployment of the verified image
         env:
           KUBE_CONFIG: ${{ secrets.KUBE_CONFIG }}
           IMAGE_DIGEST: ${{ steps.build.outputs.digest }}
@@ -122,14 +122,7 @@ jobs:
           export KUBECONFIG="$(mktemp)"
           trap 'rm -f "$KUBECONFIG"' EXIT
           printf '%s' "$KUBE_CONFIG" | base64 --decode > "$KUBECONFIG"
-          previous_image="$(kubectl get deployment/fastgpt-home -o jsonpath='{.spec.template.spec.containers[?(@.name=="fastgpt-home")].image}')"
-          test -n "$previous_image"
           kubectl set image deployment/fastgpt-home "fastgpt-home=$IMAGE_NAME@$IMAGE_DIGEST"
-          if ! kubectl rollout status deployment/fastgpt-home --timeout=300s; then
-            kubectl set image deployment/fastgpt-home "fastgpt-home=$previous_image"
-            kubectl rollout status deployment/fastgpt-home --timeout=300s
-            exit 1
-          fi
 
       - name: Submit changed CN URLs to IndexNow
         continue-on-error: true

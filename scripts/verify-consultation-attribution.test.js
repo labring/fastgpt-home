@@ -148,7 +148,7 @@ function openDialog(env, props) {
   return click;
 }
 
-function renderForm(env, props = {}) {
+function renderForm(env, props = {}, initialValues = {}) {
   const state = [];
   let cursor = 0;
   const formRef = { current: { reportValidity: () => true } };
@@ -178,7 +178,14 @@ function renderForm(env, props = {}) {
   for (const { type, props: field } of fields(render())) {
     if (type === 'input' && field.type === 'text') {
       field.onChange({
-        target: { value: field.name === 'phone' ? 'test@example.test' : 'Example' }
+        target: {
+          value:
+            field.name in initialValues
+              ? initialValues[field.name]
+              : field.name === 'phone'
+              ? 'test@example.test'
+              : 'Example'
+        }
       });
     } else if (type === 'input' && field.type === 'radio') field.onChange();
     else if (field?.options) field.onChange(field.name, field.options[0]);
@@ -785,4 +792,147 @@ test('consultation dialog intercepts normal clicks and preserves native link ges
   ]) {
     assert.deepEqual(click(modifier), { prevented: false, updates: [] });
   }
+});
+
+function collectNodes(node) {
+  if (!node || typeof node !== 'object') return [];
+  return [node, ...[node.props?.children].flat(Infinity).flatMap(collectNodes)];
+}
+
+test('isValidContact matches CRM validation for domestic, international, landline, fullwidth, and email values', () => {
+  const env = browser();
+  const { isValidContact } = env.load('src/lib/contactSubmission.ts');
+  for (const valid of [
+    '13800138000',
+    '+86 138-0013-8000',
+    '＋86 138－0013－8000',
+    '0086 138 0013 8000',
+    '+852 9123 4567',
+    '+1 (415) 555-0199',
+    '021-88881234',
+    '0755-88881234',
+    '（010）66668888',
+    '400-800-1234',
+    'sales@example.com'
+  ]) {
+    assert.equal(isValidContact(valid), true, `expected valid: ${valid}`);
+  }
+  for (const invalid of [
+    '',
+    '   ',
+    'bad',
+    '123456',
+    '0000000000',
+    '010-12345',
+    'sales@example',
+    '@example.com'
+  ]) {
+    assert.equal(isValidContact(invalid), false, `expected invalid: ${invalid}`);
+  }
+});
+
+test('ContactForm accepts landlines and fullwidth international phone numbers on submit', async () => {
+  for (const phone of ['021-88881234', '＋86 138－0013－8000']) {
+    const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+    const requests = [];
+    env.mocks['@/lib/fetchWithTimeout'] = {
+      fetchWithTimeout: async (url, options) => {
+        if (url.endsWith('/contacts/submit')) requests.push(JSON.parse(options.body));
+        return { ok: true, status: 201, json: async () => ({ submission_id: 'sub-1' }) };
+      }
+    };
+    const form = renderForm(env, {}, { phone });
+    await form.submit();
+    assert.equal(requests.length, 1, phone);
+    assert.equal(requests[0].phone, phone);
+    assert.equal(form.render().props.role, 'status', phone);
+  }
+});
+
+test('ContactForm surfaces zh CRM 429 and 422 details and highlights phone errors', async () => {
+  {
+    const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+    env.mocks['@/lib/fetchWithTimeout'] = {
+      fetchWithTimeout: async () => ({
+        ok: false,
+        status: 429,
+        json: async () => ({ detail: '24 小时内最多提交 5 次咨询，请稍后再试' })
+      })
+    };
+    const form = renderForm(env);
+    await form.submit();
+    const nodes = collectNodes(form.render());
+    const alert = nodes.find((node) => node.type === 'div' && node.props?.role === 'alert');
+    assert.match(JSON.stringify(alert), /24 小时内最多提交 5 次咨询，请稍后再试/);
+    const phoneInput = nodes.find((node) => node.type === 'input' && node.props?.name === 'phone');
+    assert.equal(phoneInput.props['aria-invalid'], false);
+  }
+
+  for (const detail of [
+    '请输入有效的手机号或邮箱',
+    [{ loc: ['body', 'phone'], msg: 'invalid phone' }]
+  ]) {
+    const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+    env.mocks['@/lib/fetchWithTimeout'] = {
+      fetchWithTimeout: async () => ({
+        ok: false,
+        status: 422,
+        json: async () => ({ detail })
+      })
+    };
+    const form = renderForm(env);
+    await form.submit();
+    const nodes = collectNodes(form.render());
+    const alert = nodes.find((node) => node.type === 'div' && node.props?.role === 'alert');
+    assert.match(JSON.stringify(alert), /请输入有效的手机号或邮箱/);
+    const phoneInput = nodes.find((node) => node.type === 'input' && node.props?.name === 'phone');
+    assert.equal(phoneInput.props['aria-invalid'], true);
+  }
+});
+
+test('ContactForm localizes CRM 422 and 429 errors for non-zh locales without leaking Chinese detail', async () => {
+  for (const [status, detail, expectedPattern, expectPhoneInvalid] of [
+    [429, '24 小时内最多提交 5 次咨询，请稍后再试', /Too many submissions/i, false],
+    [422, '请输入有效的手机号或邮箱', /valid phone number or email/i, true]
+  ]) {
+    const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+    env.mocks['@/lib/fetchWithTimeout'] = {
+      fetchWithTimeout: async () => ({
+        ok: false,
+        status,
+        json: async () => ({ detail })
+      })
+    };
+    const form = renderForm(env, { locale: 'en' });
+    await form.submit();
+    const nodes = collectNodes(form.render());
+    const alertText = JSON.stringify(
+      nodes.find((node) => node.type === 'div' && node.props?.role === 'alert')
+    );
+    assert.match(alertText, expectedPattern);
+    assert.doesNotMatch(alertText, /[\u4e00-\u9fff]/);
+    const phoneInput = nodes.find((node) => node.type === 'input' && node.props?.name === 'phone');
+    assert.equal(phoneInput.props['aria-invalid'], expectPhoneInvalid);
+  }
+});
+
+test('resolveCrmSubmitError bounds hanging 422 and 429 error body reads', async () => {
+  const env = browser();
+  const { resolveCrmSubmitError } = env.load('src/lib/contactSubmission.ts');
+  const outcome = await Promise.race([
+    resolveCrmSubmitError(
+      { status: 429, json: () => new Promise(() => {}) },
+      {
+        locale: 'zh',
+        genericError: 'generic',
+        rateLimitError: 'rate-limit',
+        phoneError: 'phone',
+        bodyTimeoutMs: 20
+      }
+    ),
+    new Promise((resolve) => setTimeout(() => resolve('timed-out'), 100))
+  ]);
+  assert.notEqual(outcome, 'timed-out');
+  assert.equal(outcome.message, 'rate-limit');
+  assert.equal(outcome.invalidPhone, false);
 });

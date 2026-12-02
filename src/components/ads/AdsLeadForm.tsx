@@ -4,6 +4,7 @@ import { FormEvent, useState } from 'react';
 import type { AdsLeadFormCopy } from '@/content/ads/pages';
 import { ADS_SUBMISSION_SOURCE, buildAdsAttributionFields } from '@/lib/adsAttribution';
 import { CONTACT_OPTIONS } from '@/components/contact/contactCopy';
+import { CrmSubmitError, isValidContact, resolveCrmSubmitError } from '@/lib/contactSubmission';
 import { fetchWithTimeout } from '@/lib/fetchWithTimeout';
 import {
   getLastTouchUtmSnapshot,
@@ -19,8 +20,6 @@ import { fireUetConversion } from '@/lib/uet';
 import styles from '@/components/ads/ads.module.css';
 
 const CRM_API_URL = process.env.NEXT_PUBLIC_CRM_API_URL?.trim().replace(/\/$/, '') || '';
-const PHONE_PATTERN = /^\+?[1-9]\d{6,14}$/;
-const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const FIELD_LABELS = {
   name: '姓名',
@@ -41,15 +40,11 @@ const CONSENT_ERROR = '请先勾选同意隐私政策，再提交咨询。';
 const VISITOR_ERROR = '无法获取访客标识，请允许浏览器使用本地存储后重试。';
 const SUBMITTING_TEXT = '正在提交…';
 const CONFIG_ERROR = '提交通道尚未配置，请联系网站管理员。';
+const RATE_LIMIT_ERROR = '提交过于频繁，请稍后再试。';
 const GENERIC_ERROR = '提交失败，请稍后重试。';
 const SUCCESS_TITLE = '咨询已提交';
 const SUCCESS_BODY = '解决方案顾问会尽快与你联系，资料将按你留的联系方式发送。';
 const SUCCESS_RESET = '再次填写';
-
-function isValidPhoneOrEmail(value: string) {
-  const normalizedPhone = value.replace(/[\s\-().]/g, '');
-  return PHONE_PATTERN.test(normalizedPhone) || EMAIL_PATTERN.test(value);
-}
 
 export default function AdsLeadForm({ copy }: { copy: AdsLeadFormCopy }) {
   const [values, setValues] = useState({ name: '', phone: '', company: '', consultationTopic: '' });
@@ -72,7 +67,7 @@ export default function AdsLeadForm({ copy }: { copy: AdsLeadFormCopy }) {
     event.preventDefault();
     setError('');
 
-    if (!values.phone.trim() || !isValidPhoneOrEmail(values.phone.trim())) {
+    if (!isValidContact(values.phone)) {
       setError(PHONE_ERROR);
       return;
     }
@@ -138,7 +133,13 @@ export default function AdsLeadForm({ copy }: { copy: AdsLeadFormCopy }) {
       });
 
       if (!response.ok) {
-        throw new Error(GENERIC_ERROR);
+        const resolvedError = await resolveCrmSubmitError(response, {
+          locale: 'zh',
+          genericError: GENERIC_ERROR,
+          rateLimitError: RATE_LIMIT_ERROR,
+          phoneError: PHONE_ERROR
+        });
+        throw new CrmSubmitError(resolvedError.message);
       }
 
       setStatus('success');
@@ -161,8 +162,8 @@ export default function AdsLeadForm({ copy }: { copy: AdsLeadFormCopy }) {
           // Analytics failures must not turn a saved CRM lead into an error.
         });
       fireUetConversion();
-    } catch {
-      setError(GENERIC_ERROR);
+    } catch (submitError) {
+      setError(submitError instanceof CrmSubmitError ? submitError.message : GENERIC_ERROR);
       setStatus('idle');
     }
   };

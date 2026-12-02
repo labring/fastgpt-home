@@ -29,6 +29,8 @@ function load(file, mocks = {}, globals = {}) {
     {
       URL,
       URLSearchParams,
+      setTimeout,
+      clearTimeout,
       ...globals
     },
     { filename: file }
@@ -117,14 +119,17 @@ function form(options = {}) {
     },
     '@/lib/adsAttribution': load('src/lib/adsAttribution.ts'),
     '@/components/contact/contactCopy': { CONTACT_OPTIONS: { consultationTopic: ['SaaS'] } },
+    '@/lib/contactSubmission': load('src/lib/contactSubmission.ts'),
     '@/lib/fetchWithTimeout': {
       async fetchWithTimeout(url, init) {
         requests.push({ url, ...init, payload: JSON.parse(init.body) });
         if (options.networkError) throw new Error('Offline');
         return {
           ok: options.ok !== false,
+          status: options.status ?? (options.ok === false ? 500 : 200),
           json: async () => {
             if (options.badJson) throw new Error('Invalid JSON');
+            if (options.ok === false && options.errorBody !== undefined) return options.errorBody;
             return { submission_id: 'submission-1' };
           }
         };
@@ -294,6 +299,44 @@ test('HTTP and network failures allow retry and emit no conversions', async () =
       elements(env.render()).find((node) => node.type === 'button').props.disabled,
       false
     );
+  }
+});
+
+test('ads form accepts landlines and fullwidth international phone inputs', async () => {
+  for (const phone of ['021-88881234', '＋86 138－0013－8000']) {
+    const env = form({ phone });
+    await env.submit();
+    assert.equal(env.requests.length, 1, phone);
+    assert.equal(env.requests[0].payload.phone, phone);
+    assert.equal(env.render().props.role, 'status', phone);
+  }
+});
+
+test('ads form surfaces CRM 422 and 429 error details and falls back cleanly on unreadable 429', async () => {
+  for (const [options, expectedMessage] of [
+    [
+      {
+        ok: false,
+        status: 429,
+        errorBody: { detail: '24 小时内最多提交 5 次咨询，请稍后再试' }
+      },
+      '24 小时内最多提交 5 次咨询，请稍后再试'
+    ],
+    [{ ok: false, status: 429, badJson: true }, '提交过于频繁，请稍后再试。'],
+    [
+      {
+        ok: false,
+        status: 422,
+        errorBody: { detail: '请输入有效的手机号或邮箱' }
+      },
+      '请输入有效的手机号或邮箱'
+    ]
+  ]) {
+    const env = form(options);
+    await env.submit();
+    const alert = elements(env.render()).find((node) => node.props?.role === 'alert');
+    assert.equal(alert?.props?.children, expectedMessage);
+    assert.equal(env.window.uetq, undefined);
   }
 });
 

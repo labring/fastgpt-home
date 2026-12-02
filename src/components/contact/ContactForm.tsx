@@ -9,6 +9,7 @@ import {
   trackVisit
 } from '@/lib/leadAttribution';
 import { fetchWithTimeout } from '@/lib/fetchWithTimeout';
+import { CrmSubmitError, isValidContact, resolveCrmSubmitError } from '@/lib/contactSubmission';
 import {
   clearContactFormDraft,
   readContactFormDraft,
@@ -36,8 +37,6 @@ type ContactFormProps = {
 };
 
 const CRM_API_URL = process.env.NEXT_PUBLIC_CRM_API_URL?.trim().replace(/\/$/, '') || '';
-const INTERNATIONAL_PHONE_PATTERN = /^\+?[1-9]\d{6,14}$/;
-const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 function FieldLabel({
   children,
@@ -361,12 +360,8 @@ export default function ContactForm({
       name === 'usedOpenSource' || name === 'consultationTopic' || name === 'projectStage';
     if (!value.trim()) return getRequiredFieldError(copy, name, isSelect);
 
-    if (name === 'phone') {
-      const normalizedValue = value.trim();
-      const normalizedPhone = normalizedValue.replace(/[\s\-().]/g, '');
-      const isPhone = INTERNATIONAL_PHONE_PATTERN.test(normalizedPhone);
-      const isEmail = EMAIL_PATTERN.test(normalizedValue);
-      if (!isPhone && !isEmail) return copy.phoneError;
+    if (name === 'phone' && !isValidContact(value)) {
+      return copy.phoneError;
     }
 
     return '';
@@ -472,9 +467,17 @@ export default function ContactForm({
       });
 
       if (!response.ok) {
-        // fetchWithTimeout ends when response headers arrive. Do not wait for an
-        // error body that might never finish streaming before restoring retry.
-        throw new Error(response.status === 429 ? copy.rateLimitError : copy.genericError);
+        const resolvedError = await resolveCrmSubmitError(response, {
+          locale,
+          genericError: copy.genericError,
+          rateLimitError: copy.rateLimitError,
+          phoneError: copy.phoneError
+        });
+        if (resolvedError.invalidPhone) {
+          setTouchedFields((current) => ({ ...current, phone: true }));
+          setFieldError('phone', copy.phoneError);
+        }
+        throw new CrmSubmitError(resolvedError.message);
       }
 
       const pageUrl = getCurrentCanonicalPageUrl();
@@ -506,12 +509,7 @@ export default function ContactForm({
           // Analytics failures must not turn a saved CRM lead into an error.
         });
     } catch (submitError) {
-      const isNetworkError =
-        submitError instanceof TypeError ||
-        (submitError instanceof Error && submitError.name === 'AbortError');
-      setError(
-        !isNetworkError && submitError instanceof Error ? submitError.message : copy.genericError
-      );
+      setError(submitError instanceof CrmSubmitError ? submitError.message : copy.genericError);
       setStatus('idle');
     }
   };

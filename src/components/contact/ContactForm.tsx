@@ -127,16 +127,56 @@ function SelectField({
   const containerRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const optionRefs = useRef<Array<HTMLButtonElement | null>>([]);
+  const pointerInsideRef = useRef(false);
+  const pointerResetTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const onBlurRef = useRef(onBlur);
   const menuOptions = options.map((option) => ({
     value: option,
     label: getContactOptionLabel(copy, option)
   }));
 
   useEffect(() => {
+    onBlurRef.current = onBlur;
+  }, [onBlur]);
+
+  useEffect(() => {
+    const clearResetTimer = () => {
+      if (pointerResetTimerRef.current !== null) {
+        clearTimeout(pointerResetTimerRef.current);
+        pointerResetTimerRef.current = null;
+      }
+    };
+    const schedulePointerReset = () => {
+      if (!pointerInsideRef.current) return;
+      clearResetTimer();
+      pointerResetTimerRef.current = setTimeout(() => {
+        pointerInsideRef.current = false;
+        pointerResetTimerRef.current = null;
+      }, 0);
+    };
+
+    window.addEventListener('pointerup', schedulePointerReset, true);
+    window.addEventListener('pointercancel', schedulePointerReset, true);
+    window.addEventListener('mouseup', schedulePointerReset, true);
+    window.addEventListener('blur', schedulePointerReset);
+    return () => {
+      clearResetTimer();
+      window.removeEventListener('pointerup', schedulePointerReset, true);
+      window.removeEventListener('pointercancel', schedulePointerReset, true);
+      window.removeEventListener('mouseup', schedulePointerReset, true);
+      window.removeEventListener('blur', schedulePointerReset);
+    };
+  }, []);
+
+  useEffect(() => {
     if (!open) return;
 
     const handlePointerDown = (event: PointerEvent) => {
-      if (!containerRef.current?.contains(event.target as Node)) setOpen(false);
+      if (!containerRef.current?.contains(event.target as Node)) {
+        pointerInsideRef.current = false;
+        setOpen(false);
+        onBlurRef.current?.();
+      }
     };
     const handleEscape = (event: KeyboardEvent) => {
       if (event.key === 'Escape') {
@@ -157,6 +197,14 @@ function SelectField({
     if (open) optionRefs.current[activeIndex]?.focus();
   }, [activeIndex, open]);
 
+  const markPointerInside = () => {
+    if (pointerResetTimerRef.current !== null) {
+      clearTimeout(pointerResetTimerRef.current);
+      pointerResetTimerRef.current = null;
+    }
+    pointerInsideRef.current = true;
+  };
+
   const closeMenu = (restoreFocus = false) => {
     setOpen(false);
     if (restoreFocus) requestAnimationFrame(() => buttonRef.current?.focus());
@@ -175,10 +223,13 @@ function SelectField({
     <div
       className={'block min-w-0 ' + (fullWidth ? 'sm:col-span-2' : '')}
       ref={containerRef}
+      onPointerDownCapture={markPointerInside}
+      onMouseDownCapture={markPointerInside}
       onBlur={(event) => {
+        if (pointerInsideRef.current) return;
         if (!event.currentTarget.contains(event.relatedTarget as Node | null)) {
           setOpen(false);
-          onBlur?.();
+          onBlurRef.current?.();
         }
       }}
     >
@@ -213,9 +264,17 @@ function SelectField({
           aria-expanded={open}
           aria-controls={name + '-options'}
           aria-describedby={error ? name + '-error' : undefined}
+          onMouseDown={(event) => {
+            // Keep focus inside the open listbox on Safari so clicking the trigger toggles cleanly.
+            if (open) event.preventDefault();
+          }}
           onClick={() => {
+            if (open) {
+              closeMenu(true);
+              return;
+            }
             setActiveIndex(selectedIndex);
-            setOpen((current) => !current);
+            setOpen(true);
           }}
           onKeyDown={(event) => {
             if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
@@ -268,6 +327,11 @@ function SelectField({
                   type="button"
                   role="option"
                   aria-selected={selected}
+                  onMouseDown={(event) => {
+                    // macOS Safari does not focus <button> on mouse press and blurs the
+                    // active option before click fires; keep focus inside the listbox.
+                    event.preventDefault();
+                  }}
                   onClick={() => selectOption(option.value)}
                   onKeyDown={(event) => {
                     if (event.key === 'ArrowDown') {

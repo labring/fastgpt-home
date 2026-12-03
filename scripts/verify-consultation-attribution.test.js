@@ -936,3 +936,271 @@ test('resolveCrmSubmitError bounds hanging 422 and 429 error body reads', async 
   assert.equal(outcome.message, 'rate-limit');
   assert.equal(outcome.invalidPhone, false);
 });
+
+test('SelectField preserves Safari option clicks, dialog blur targets, trigger toggle, and outside validation', async () => {
+  const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+  const docListeners = new Map();
+  const winListeners = new Map();
+  const addListener = (store) => (type, listener) => {
+    if (!store.has(type)) store.set(type, new Set());
+    store.get(type).add(listener);
+  };
+  const removeListener = (store) => (type, listener) => {
+    store.get(type)?.delete(listener);
+  };
+  const dispatch = (store, type, event = {}) => {
+    for (const listener of [...(store.get(type) ?? [])]) listener(event);
+  };
+
+  env.document.addEventListener = addListener(docListeners);
+  env.document.removeEventListener = removeListener(docListeners);
+  env.window.addEventListener = addListener(winListeners);
+  env.window.removeEventListener = removeListener(winListeners);
+  env.context.requestAnimationFrame = (callback) => callback();
+
+  // Extract SelectField component from ContactForm's rendered tree.
+  const extractState = [];
+  let extractCursor = 0;
+  env.mocks.react = {
+    useEffect: () => {},
+    useRef: (initial) => ({ current: initial }),
+    useState: (initial) => {
+      const index = extractCursor++;
+      if (!(index in extractState)) extractState[index] = initial;
+      return [extractState[index], () => {}];
+    }
+  };
+  const ContactForm = env.load('src/components/contact/ContactForm.tsx').default;
+  const formTree = ContactForm({ locale: 'zh' });
+  const selectElement = collectNodes(formTree).find(
+    (node) => typeof node.type === 'function' && node.props?.name === 'consultationTopic'
+  );
+  assert(selectElement, 'Expected SelectField element for consultationTopic');
+  const SelectField = selectElement.type;
+  const copy = env.load('src/components/contact/contactCopy.ts').getContactCopy('zh');
+
+  function mountSelectField() {
+    const states = [];
+    const refs = [];
+    const effects = [];
+    let stateCursor = 0;
+    let refCursor = 0;
+    let effectCursor = 0;
+    const changes = [];
+    let blurCount = 0;
+    let value = '';
+    const insideNodes = new Set();
+    const triggerNode = { id: 'trigger', focused: 0, focus() { this.focused++; } };
+    const optionNodes = [];
+    const containerNode = {
+      contains(node) {
+        return node === containerNode || insideNodes.has(node);
+      }
+    };
+    insideNodes.add(triggerNode);
+    const dialogAncestorNode = { role: 'dialog' };
+    const outsideNode = { id: 'outside' };
+
+    env.mocks.react.useState = (initial) => {
+      const index = stateCursor++;
+      if (!(index in states)) states[index] = initial;
+      return [
+        states[index],
+        (next) => {
+          states[index] = typeof next === 'function' ? next(states[index]) : next;
+        }
+      ];
+    };
+    env.mocks.react.useRef = (initial) => {
+      const index = refCursor++;
+      if (!(index in refs)) refs[index] = { current: initial };
+      return refs[index];
+    };
+    env.mocks.react.useEffect = (callback, deps) => {
+      const index = effectCursor++;
+      const prev = effects[index];
+      const changed =
+        !prev ||
+        !deps ||
+        !prev.deps ||
+        deps.length !== prev.deps.length ||
+        deps.some((dep, i) => !Object.is(dep, prev.deps[i]));
+      if (changed) {
+        effects[index] = { deps, cleanup: prev?.cleanup, pending: callback };
+      }
+    };
+
+    function render() {
+      stateCursor = 0;
+      refCursor = 0;
+      effectCursor = 0;
+      const tree = SelectField({
+        label: copy.fields.consultationTopic,
+        name: 'consultationTopic',
+        value,
+        options: ['私有化部署', 'SaaS 版', '渠道合作', '其他'],
+        placeholder: copy.selectPlaceholder,
+        copy,
+        required: true,
+        onChange: (field, nextValue) => {
+          value = nextValue;
+          changes.push([field, nextValue]);
+        },
+        onBlur: () => {
+          blurCount++;
+        }
+      });
+      // Wire refs for container, trigger button, and rendered option buttons.
+      if (tree.props?.ref && typeof tree.props.ref === 'object') {
+        tree.props.ref.current = containerNode;
+      }
+      const nodes = collectNodes(tree);
+      const trigger = nodes.find((node) => node.type === 'button' && node.props?.id === 'consultationTopic-button');
+      if (trigger?.props?.ref && typeof trigger.props.ref === 'object') {
+        trigger.props.ref.current = triggerNode;
+      }
+      const options = nodes.filter((node) => node.type === 'button' && node.props?.role === 'option');
+      options.forEach((option, index) => {
+        if (!optionNodes[index]) {
+          optionNodes[index] = { index, focused: 0, focus() { this.focused++; } };
+          insideNodes.add(optionNodes[index]);
+        }
+        if (typeof option.props?.ref === 'function') option.props.ref(optionNodes[index]);
+      });
+      for (const effect of effects) {
+        if (effect?.pending) {
+          effect.cleanup?.();
+          const run = effect.pending;
+          effect.pending = null;
+          effect.cleanup = run() || undefined;
+        }
+      }
+      return { tree, trigger, options };
+    }
+
+    function unmount() {
+      for (const effect of effects) effect?.cleanup?.();
+    }
+
+    return {
+      render,
+      unmount,
+      containerNode,
+      dialogAncestorNode,
+      outsideNode,
+      get changes() { return changes; },
+      get blurCount() { return blurCount; },
+      get value() { return value; }
+    };
+  }
+
+  // 1 & 2. Safari mouse click on an option must succeed even when Safari fires
+  // focusout with relatedTarget=null (standalone page) or relatedTarget=dialog (Radix Dialog).
+  for (const [label, relatedTargetKey] of [
+    ['standalone page (relatedTarget=null)', null],
+    ['ConsultationDialog (relatedTarget=dialog ancestor)', 'dialog']
+  ]) {
+    const field = mountSelectField();
+    try {
+      let view = field.render();
+      view.trigger.props.onClick();
+      view = field.render();
+      assert.equal(view.trigger.props['aria-expanded'], true, label);
+      assert.equal(view.options.length, 4, label);
+
+      // Safari sequence: pointerdown -> mousedown -> focusout -> pointerup -> click
+      view.tree.props.onPointerDownCapture?.();
+      view.tree.props.onMouseDownCapture?.();
+      let mouseDownPrevented = false;
+      view.options[1].props.onMouseDown?.({
+        preventDefault() {
+          mouseDownPrevented = true;
+        }
+      });
+      assert.equal(mouseDownPrevented, true, `${label}: option mousedown should preventDefault`);
+
+      const relatedTarget = relatedTargetKey === 'dialog' ? field.dialogAncestorNode : null;
+      view.tree.props.onBlur({ currentTarget: field.containerNode, relatedTarget });
+      view = field.render();
+      assert.equal(
+        view.trigger.props['aria-expanded'],
+        true,
+        `${label}: listbox must stay mounted until click completes`
+      );
+      assert.equal(field.blurCount, 0, `${label}: premature onBlur should not fire during option click`);
+
+      dispatch(winListeners, 'pointerup', {});
+      dispatch(winListeners, 'mouseup', {});
+      view.options[1].props.onClick();
+      view = field.render();
+      assert.equal(field.value, 'SaaS 版', `${label}: option click should update selected value`);
+      assert.equal(view.trigger.props['aria-expanded'], false, `${label}: menu should close after select`);
+      await new Promise((resolve) => setTimeout(resolve, 10));
+    } finally {
+      field.unmount();
+    }
+  }
+
+  // 3. Re-clicking the trigger button in Safari closes the menu without bouncing back open.
+  {
+    const field = mountSelectField();
+    try {
+      let view = field.render();
+      view.trigger.props.onClick();
+      view = field.render();
+      assert.equal(view.trigger.props['aria-expanded'], true);
+
+      view.tree.props.onPointerDownCapture?.();
+      view.tree.props.onMouseDownCapture?.();
+      let mouseDownPrevented = false;
+      view.trigger.props.onMouseDown?.({
+        preventDefault() {
+          mouseDownPrevented = true;
+        }
+      });
+      assert.equal(mouseDownPrevented, true, 'open trigger mousedown should preventDefault');
+      view.tree.props.onBlur({ currentTarget: field.containerNode, relatedTarget: null });
+      view = field.render();
+      assert.equal(view.trigger.props['aria-expanded'], true);
+
+      dispatch(winListeners, 'pointerup', {});
+      dispatch(winListeners, 'mouseup', {});
+      view.trigger.props.onClick();
+      view = field.render();
+      assert.equal(view.trigger.props['aria-expanded'], false);
+      await new Promise((resolve) => setTimeout(resolve, 10));
+    } finally {
+      field.unmount();
+    }
+  }
+
+  // 4. Outside pointerdown and keyboard Tab blur both close the menu and trigger validation.
+  {
+    const field = mountSelectField();
+    try {
+      let view = field.render();
+      view.trigger.props.onClick();
+      view = field.render();
+      assert.equal(view.trigger.props['aria-expanded'], true);
+
+      dispatch(docListeners, 'pointerdown', { target: field.outsideNode });
+      view = field.render();
+      assert.equal(view.trigger.props['aria-expanded'], false);
+      assert.equal(field.blurCount, 1, 'outside pointerdown should trigger onBlur validation');
+
+      view.trigger.props.onClick();
+      view = field.render();
+      assert.equal(view.trigger.props['aria-expanded'], true);
+
+      view.tree.props.onBlur({
+        currentTarget: field.containerNode,
+        relatedTarget: field.outsideNode
+      });
+      view = field.render();
+      assert.equal(view.trigger.props['aria-expanded'], false);
+      assert.equal(field.blurCount, 2, 'keyboard focus leaving container should trigger onBlur');
+    } finally {
+      field.unmount();
+    }
+  }
+});

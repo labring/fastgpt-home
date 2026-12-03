@@ -29,7 +29,20 @@ function getRybbitConsultSourceLabel(source: string): string {
 export type RybbitConsultCapture = {
   source: string;
   entryPageUrl: string;
+  sourceId?: string;
 };
+
+export function resolveDefaultConsultationTopic(sourceId?: string): string {
+  const normalized = sourceId?.trim();
+  if (!normalized) return '';
+  if (normalized === 'footer_private_deploy' || normalized.startsWith('price_self_')) {
+    return '私有化部署';
+  }
+  if (normalized.startsWith('price_cloud_')) {
+    return 'SaaS 版';
+  }
+  return '';
+}
 
 export function getCurrentCanonicalPageUrl(): string {
   if (typeof window === 'undefined') return '';
@@ -45,6 +58,7 @@ export function createRybbitConsultCapture(sourceId: string): RybbitConsultCaptu
   const source = getRybbitConsultSourceLabel(sourceId);
   return {
     source,
-    entryPageUrl: `${source}｜${getCurrentCanonicalPageUrl()}`
+    entryPageUrl: `${source}｜${getCurrentCanonicalPageUrl()}`,
+    sourceId
   };
 }

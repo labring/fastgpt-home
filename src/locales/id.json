@@ -428,8 +428,8 @@
     },
     "consultationDialog": {
       "badge": "Layanan Enterprise FastGPT",
-      "title": "Hubungi Sales FastGPT",
-      "description": "Ceritakan proses bisnis, kondisi data, dan tujuan Anda. Tim kami akan menghubungi dalam 1 hari dan memadukan knowledge base, workflow, serta kemampuan agent menjadi rencana yang siap diterapkan.",
+      "title": "Hubungi Kami",
+      "description": "Ada pertanyaan? Hubungi 4006992336. Setelah formulir dikirim, kami akan segera membalas Anda dan memadukan knowledge base, workflow, serta kemampuan agent menjadi rencana khusus yang siap diterapkan.",
       "benefits": [
         {
           "title": "Dari knowledge base ke aplikasi AI",

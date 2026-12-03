@@ -12,9 +12,9 @@ const root = path.resolve(__dirname, '..');
 const output = path.join(root, 'out');
 
 const titles = {
-  en: 'Contact FastGPT Sales',
-  zh: 'FastGPT 商务咨询',
-  'zh-hant': 'FastGPT 商務諮詢'
+  en: 'Contact Us',
+  zh: '联系我们',
+  'zh-hant': '聯絡我們'
 };
 const variant = resolveSiteVariant();
 const defaultLocale = getDefaultLocale(variant);

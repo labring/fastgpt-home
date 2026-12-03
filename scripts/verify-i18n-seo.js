@@ -357,16 +357,16 @@ function verifyContactExperience() {
   const traditionalContactHtml = resolveHtml('/zh-hant/contact');
   const japaneseContactHtml = resolveHtml('/ja/contact');
   assert(
-    japaneseContactHtml.includes('Contact FastGPT Sales'),
+    japaneseContactHtml.includes('Contact Us'),
     'Japanese Contact must fall back to the English Contact copy'
   );
   if (process.env.NEXT_PUBLIC_CRM_API_URL) {
     for (const expectedCopy of [
       'placeholder="請輸入姓名"',
       'placeholder="請輸入手機號碼或電子郵件"',
-      '>通路合作</option>',
-      '>調研階段／競品比較</option>',
-      '>人民幣 100 萬元以上</option>'
+      'placeholder="請輸入公司名稱"',
+      '>通路合作</span>',
+      '留言內容'
     ]) {
       assert(
         traditionalContactHtml.includes(expectedCopy),

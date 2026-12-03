@@ -4,11 +4,7 @@ export type ContactFormValues = {
   name: string;
   phone: string;
   company: string;
-  position: string;
-  usedOpenSource: string;
   consultationTopic: string;
-  projectStage: string;
-  budget: string;
   notes: string;
 };
 
@@ -16,19 +12,12 @@ export const INITIAL_CONTACT_FORM: ContactFormValues = {
   name: '',
   phone: '',
   company: '',
-  position: '',
-  usedOpenSource: '',
   consultationTopic: '',
-  projectStage: '',
-  budget: '',
   notes: ''
 };
 
 export const CONTACT_OPTIONS = {
-  usedOpenSource: ['是', '否'],
-  consultationTopic: ['私有化部署', 'SaaS 版', '渠道合作', '其他'],
-  projectStage: ['调研阶段/竞品对比', '立项阶段/测试使用', '采购阶段/最终决策'],
-  budget: ['0-3 万元', '3-10 万元', '10-30 万元', '30-100 万元', '100 万元以上']
+  consultationTopic: ['私有化部署', 'SaaS 版', '渠道合作', '其他']
 } as const;
 
 type ContactCopy = {
@@ -41,10 +30,17 @@ type ContactCopy = {
   optional: string;
   fields: Record<keyof ContactFormValues, string>;
   placeholders: Partial<Record<keyof ContactFormValues, string>>;
-  selectPlaceholder: string;
   options: Record<string, string>;
   submit: string;
   submitting: string;
+  privacyPrefix: string;
+  privacyLinkText: string;
+  privacySuffix: string;
+  openSourcePrefix: string;
+  openSourceDocsLinkText: string;
+  openSourceConnector: string;
+  openSourceCommunityLinkText: string;
+  openSourceSuffix: string;
   successTitle: string;
   successBody: string;
   returnHome: string;
@@ -64,8 +60,9 @@ type ContactCopy = {
 };
 
 const zh: ContactCopy = {
-  title: 'FastGPT 商务咨询',
-  subtitle: '请留下项目情况和联系方式，FastGPT 商务团队会尽快与您联系。',
+  title: '联系我们',
+  subtitle:
+    '有任何问题，可拨打 4006992336。表单提交后，我们会尽快给您答复，结合知识库、工作流与智能体能力，为你提供一份可落地的专属方案。',
   eyebrow: '企业服务',
   close: '关闭',
   back: '返回',
@@ -75,24 +72,26 @@ const zh: ContactCopy = {
     name: '姓名',
     phone: '联系方式',
     company: '公司名称',
-    position: '职位',
-    usedOpenSource: '是否使用过开源版',
     consultationTopic: '想咨询的内容',
-    projectStage: '项目进度',
-    budget: '项目预算',
-    notes: '补充说明'
+    notes: '留言内容'
   },
   placeholders: {
     name: '请输入姓名',
     phone: '请输入手机号或邮箱',
     company: '请输入公司名称',
-    position: '请输入职位',
-    notes: '可补充使用场景、部署规模或其他需求'
+    notes: '可补充业务场景或方便联系的时间，不填也可直接提交'
   },
-  selectPlaceholder: '请选择',
   options: {},
   submit: '提交咨询',
   submitting: '正在提交',
+  privacyPrefix: '提交即表示您同意 FastGPT',
+  privacyLinkText: '《隐私政策》',
+  privacySuffix: '',
+  openSourcePrefix: '开源版部署或个人使用问题？请前往',
+  openSourceDocsLinkText: '文档中心',
+  openSourceConnector: '或 ',
+  openSourceCommunityLinkText: 'GitHub 开源社群',
+  openSourceSuffix: '获取支持',
   successTitle: '咨询已提交',
   successBody: '我们已收到您的信息，商务团队会尽快与您联系。',
   returnHome: '返回首页',
@@ -112,8 +111,9 @@ const zh: ContactCopy = {
 };
 
 const en: ContactCopy = {
-  title: 'Contact FastGPT Sales',
-  subtitle: 'Tell us about your project and our sales team will get back to you shortly.',
+  title: 'Contact Us',
+  subtitle:
+    'Have questions? Call 4006992336. Once you submit the form, we will get back to you promptly and combine knowledge base, workflow, and agent capabilities into an actionable, tailored plan.',
   eyebrow: 'Enterprise services',
   close: 'Close',
   back: 'Back',
@@ -123,39 +123,31 @@ const en: ContactCopy = {
     name: 'Name',
     phone: 'Contact information',
     company: 'Company',
-    position: 'Job title',
-    usedOpenSource: 'Have you used the open-source edition?',
     consultationTopic: 'What would you like to discuss?',
-    projectStage: 'Project stage',
-    budget: 'Project budget',
-    notes: 'Additional details'
+    notes: 'Message'
   },
   placeholders: {
     name: 'Your name',
     phone: 'Your phone number or email',
     company: 'Company name',
-    position: 'Your role',
-    notes: 'Use case, deployment scale, or other requirements'
+    notes: 'Share your use case or preferred time to connect, or submit directly'
   },
-  selectPlaceholder: 'Select an option',
   options: {
-    是: 'Yes',
-    否: 'No',
     私有化部署: 'Private deployment',
     'SaaS 版': 'SaaS edition',
     渠道合作: 'Channel partnership',
-    其他: 'Other',
-    '调研阶段/竞品对比': 'Researching / comparing products',
-    '立项阶段/测试使用': 'Planning / testing',
-    '采购阶段/最终决策': 'Procurement / final decision',
-    '0-3 万元': 'CNY 0-30,000',
-    '3-10 万元': 'CNY 30,000-100,000',
-    '10-30 万元': 'CNY 100,000-300,000',
-    '30-100 万元': 'CNY 300,000-1,000,000',
-    '100 万元以上': 'Above CNY 1,000,000'
+    其他: 'Other'
   },
   submit: 'Send inquiry',
   submitting: 'Sending',
+  privacyPrefix: "By submitting, you agree to FastGPT's ",
+  privacyLinkText: 'Privacy Policy',
+  privacySuffix: '.',
+  openSourcePrefix: 'Open-source setup or personal support? Visit our ',
+  openSourceDocsLinkText: 'Documentation',
+  openSourceConnector: ' or ',
+  openSourceCommunityLinkText: 'GitHub Community',
+  openSourceSuffix: '.',
   successTitle: 'Inquiry sent',
   successBody: 'We have received your information. Our sales team will contact you shortly.',
   returnHome: 'Back home',
@@ -178,8 +170,9 @@ const en: ContactCopy = {
 
 const zhHant: ContactCopy = {
   ...zh,
-  title: 'FastGPT 商務諮詢',
-  subtitle: '請留下專案情況和聯絡方式，FastGPT 商務團隊會盡快與您聯絡。',
+  title: '聯絡我們',
+  subtitle:
+    '有任何問題，可撥打 4006992336。表單提交後，我們會盡快給您答覆，結合知識庫、工作流與智能體能力，為你提供一份可落地的專屬方案。',
   eyebrow: '企業服務',
   close: '關閉',
   back: '返回',
@@ -189,39 +182,31 @@ const zhHant: ContactCopy = {
     name: '姓名',
     phone: '聯絡方式',
     company: '公司名稱',
-    position: '職位',
-    usedOpenSource: '是否使用過開源版',
     consultationTopic: '想諮詢的內容',
-    projectStage: '專案進度',
-    budget: '專案預算',
-    notes: '補充說明'
+    notes: '留言內容'
   },
   placeholders: {
     name: '請輸入姓名',
     phone: '請輸入手機號碼或電子郵件',
     company: '請輸入公司名稱',
-    position: '請輸入職位',
-    notes: '可補充使用情境、部署規模或其他需求'
+    notes: '可補充業務情境或方便聯絡的時間，不填也可直接提交'
   },
-  selectPlaceholder: '請選擇',
   options: {
-    是: '是',
-    否: '否',
     私有化部署: '私有化部署',
     'SaaS 版': 'SaaS 版',
     渠道合作: '通路合作',
-    其他: '其他',
-    '调研阶段/竞品对比': '調研階段／競品比較',
-    '立项阶段/测试使用': '立項階段／測試使用',
-    '采购阶段/最终决策': '採購階段／最終決策',
-    '0-3 万元': '人民幣 0–3 萬元',
-    '3-10 万元': '人民幣 3–10 萬元',
-    '10-30 万元': '人民幣 10–30 萬元',
-    '30-100 万元': '人民幣 30–100 萬元',
-    '100 万元以上': '人民幣 100 萬元以上'
+    其他: '其他'
   },
   submit: '提交諮詢',
   submitting: '正在提交',
+  privacyPrefix: '提交即表示您同意 FastGPT',
+  privacyLinkText: '《隱私政策》',
+  privacySuffix: '',
+  openSourcePrefix: '開源版部署或個人使用問題？請前往',
+  openSourceDocsLinkText: '文檔中心',
+  openSourceConnector: '或 ',
+  openSourceCommunityLinkText: 'GitHub 開源社群',
+  openSourceSuffix: '取得支援',
   successTitle: '諮詢已提交',
   successBody: '我們已收到您的資訊，商務團隊會盡快與您聯絡。',
   returnHome: '返回首頁',
@@ -241,8 +226,9 @@ const zhHant: ContactCopy = {
 };
 
 const ja: ContactCopy = {
-  title: 'FastGPT ビジネス相談',
-  subtitle: 'プロジェクトの概要とご連絡先をご記入ください。FastGPT ビジネスチームが速やかにご連絡いたします。',
+  title: 'お問い合わせ',
+  subtitle:
+    'ご不明な点がございましたら、4006992336 までお電話ください。フォーム送信後、速やかにご返信し、ナレッジベース、ワークフロー、エージェント機能を組み合わせた実現可能な専用プランをご提案します。',
   eyebrow: 'エンタープライズサービス',
   close: '閉じる',
   back: '戻る',
@@ -252,39 +238,31 @@ const ja: ContactCopy = {
     name: 'お名前',
     phone: 'ご連絡先',
     company: '会社名',
-    position: '役職',
-    usedOpenSource: 'オープンソース版の利用経験の有無',
     consultationTopic: 'お問い合わせ内容',
-    projectStage: 'プロジェクトの進行状況',
-    budget: 'プロジェクト予算',
-    notes: '補足事項'
+    notes: 'メッセージ'
   },
   placeholders: {
     name: 'お名前を入力してください',
     phone: '電話番号またはメールアドレスを入力してください',
     company: '会社名を入力してください',
-    position: '役職を入力してください',
-    notes: '利用シーン、導入規模、その他のご要望をご記入いただけます'
+    notes: '利用シーンやご連絡しやすい時間帯をご記入いただけます（未入力でも送信可能）'
   },
-  selectPlaceholder: '選択してください',
   options: {
-    是: 'はい',
-    否: 'いいえ',
     私有化部署: 'オンプレミス導入',
     'SaaS 版': 'SaaS版',
     渠道合作: 'チャネル提携',
-    其他: 'その他',
-    '调研阶段/竞品对比': '調査段階／競合比較',
-    '立项阶段/测试使用': '企画段階／テスト利用',
-    '采购阶段/最终决策': '調達段階／最終決定',
-    '0-3 万元': 'CNY 0-30,000',
-    '3-10 万元': 'CNY 30,000-100,000',
-    '10-30 万元': 'CNY 100,000-300,000',
-    '30-100 万元': 'CNY 300,000-1,000,000',
-    '100 万元以上': 'CNY 1,000,000 以上'
+    其他: 'その他'
   },
   submit: '相談を送信',
   submitting: '送信中',
+  privacyPrefix: '送信することで、FastGPT の',
+  privacyLinkText: 'プライバシーポリシー',
+  privacySuffix: 'に同意したものとみなされます。',
+  openSourcePrefix: 'オープンソース版の導入や個人利用のご質問は',
+  openSourceDocsLinkText: 'ドキュメント',
+  openSourceConnector: 'または',
+  openSourceCommunityLinkText: 'GitHub コミュニティ',
+  openSourceSuffix: 'をご利用ください。',
   successTitle: '相談を送信しました',
   successBody: 'お問い合わせを受け付けました。ビジネスチームが速やかにご連絡いたします。',
   returnHome: 'ホームに戻る',
@@ -304,8 +282,9 @@ const ja: ContactCopy = {
 };
 
 const ar: ContactCopy = {
-  title: 'استشارات أعمال FastGPT',
-  subtitle: 'يرجى ترك تفاصيل مشروعك ووسيلة الاتصال، وسيتواصل معك فريق FastGPT التجاري في أقرب وقت ممكن.',
+  title: 'تواصل معنا',
+  subtitle:
+    'هل لديك أي أسئلة؟ يمكنك الاتصال على 4006992336. بعد إرسال النموذج، سنرد عليك في أقرب وقت ونجمع بين قاعدة المعرفة وسير العمل وقدرات الوكيل في خطة مخصصة وقابلة للتنفيذ.',
   eyebrow: 'خدمات المؤسسات',
   close: 'إغلاق',
   back: 'رجوع',
@@ -315,39 +294,31 @@ const ar: ContactCopy = {
     name: 'الاسم',
     phone: 'وسيلة الاتصال',
     company: 'اسم الشركة',
-    position: 'المسمى الوظيفي',
-    usedOpenSource: 'هل استخدمت الإصدار مفتوح المصدر؟',
     consultationTopic: 'موضوع الاستشارة',
-    projectStage: 'مرحلة المشروع',
-    budget: 'ميزانية المشروع',
-    notes: 'ملاحظات إضافية'
+    notes: 'رسالتك'
   },
   placeholders: {
     name: 'أدخل اسمك',
     phone: 'أدخل رقم الهاتف أو البريد الإلكتروني',
     company: 'أدخل اسم الشركة',
-    position: 'أدخل المسمى الوظيفي',
-    notes: 'يمكنك إضافة سيناريو الاستخدام أو حجم النشر أو أي متطلبات أخرى'
+    notes: 'يمكنك مشاركة سيناريو الاستخدام أو الوقت المناسب للتواصل، أو الإرسال مباشرة'
   },
-  selectPlaceholder: 'يرجى الاختيار',
   options: {
-    是: 'نعم',
-    否: 'لا',
     私有化部署: 'نشر خاص',
     'SaaS 版': 'إصدار SaaS',
     渠道合作: 'شراكة قنوات',
-    其他: 'أخرى',
-    '调研阶段/竞品对比': 'مرحلة البحث / مقارنة المنتجات',
-    '立项阶段/测试使用': 'مرحلة التخطيط / الاختبار',
-    '采购阶段/最终决策': 'مرحلة الشراء / القرار النهائي',
-    '0-3 万元': 'CNY 0-30,000',
-    '3-10 万元': 'CNY 30,000-100,000',
-    '10-30 万元': 'CNY 100,000-300,000',
-    '30-100 万元': 'CNY 300,000-1,000,000',
-    '100 万元以上': 'أكثر من CNY 1,000,000'
+    其他: 'أخرى'
   },
   submit: 'إرسال الاستشارة',
   submitting: 'جارٍ الإرسال',
+  privacyPrefix: 'بإرسال النموذج، فإنك توافق على ',
+  privacyLinkText: 'سياسة الخصوصية',
+  privacySuffix: ' لـ FastGPT.',
+  openSourcePrefix: 'هل لديك سؤال حول النشر مفتوح المصدر أو الاستخدام الشخصي؟ تفضل بزيارة ',
+  openSourceDocsLinkText: 'مركز التوثيق',
+  openSourceConnector: ' أو ',
+  openSourceCommunityLinkText: 'مجتمع GitHub',
+  openSourceSuffix: '.',
   successTitle: 'تم إرسال الاستشارة',
   successBody: 'لقد استلمنا معلوماتك، وسيتواصل معك فريق الأعمال في أقرب وقت.',
   returnHome: 'العودة إلى الصفحة الرئيسية',
@@ -367,8 +338,9 @@ const ar: ContactCopy = {
 };
 
 const vi: ContactCopy = {
-  title: 'Tư vấn doanh nghiệp FastGPT',
-  subtitle: 'Vui lòng để lại thông tin dự án và thông tin liên hệ, đội ngũ kinh doanh FastGPT sẽ liên hệ với bạn trong thời gian sớm nhất.',
+  title: 'Liên hệ chúng tôi',
+  subtitle:
+    'Nếu có bất kỳ câu hỏi nào, vui lòng gọi 4006992336. Sau khi gửi biểu mẫu, chúng tôi sẽ phản hồi bạn sớm nhất, kết hợp knowledge base, workflow và agent để đưa ra phương án khả thi dành riêng cho bạn.',
   eyebrow: 'Dịch vụ doanh nghiệp',
   close: 'Đóng',
   back: 'Quay lại',
@@ -378,39 +350,31 @@ const vi: ContactCopy = {
     name: 'Họ và tên',
     phone: 'Thông tin liên hệ',
     company: 'Tên công ty',
-    position: 'Chức vụ',
-    usedOpenSource: 'Đã sử dụng bản mã nguồn mở chưa',
     consultationTopic: 'Nội dung cần tư vấn',
-    projectStage: 'Giai đoạn dự án',
-    budget: 'Ngân sách dự án',
-    notes: 'Ghi chú bổ sung'
+    notes: 'Nội dung lời nhắn'
   },
   placeholders: {
     name: 'Vui lòng nhập họ và tên',
     phone: 'Vui lòng nhập số điện thoại hoặc email',
     company: 'Vui lòng nhập tên công ty',
-    position: 'Vui lòng nhập chức vụ',
-    notes: 'Có thể bổ sung bối cảnh sử dụng, quy mô triển khai hoặc các nhu cầu khác'
+    notes: 'Chia sẻ bối cảnh sử dụng hoặc thời gian thuận tiện liên hệ, có thể gửi ngay mà không cần điền'
   },
-  selectPlaceholder: 'Vui lòng chọn',
   options: {
-    是: 'Có',
-    否: 'Không',
     私有化部署: 'Triển khai riêng',
     'SaaS 版': 'Bản SaaS',
     渠道合作: 'Hợp tác kênh phân phối',
-    其他: 'Khác',
-    '调研阶段/竞品对比': 'Giai đoạn khảo sát / so sánh đối thủ',
-    '立项阶段/测试使用': 'Giai đoạn lập dự án / dùng thử',
-    '采购阶段/最终决策': 'Giai đoạn mua sắm / quyết định cuối cùng',
-    '0-3 万元': 'CNY 0-30,000',
-    '3-10 万元': 'CNY 30,000-100,000',
-    '10-30 万元': 'CNY 100,000-300,000',
-    '30-100 万元': 'CNY 300,000-1,000,000',
-    '100 万元以上': 'Trên CNY 1,000,000'
+    其他: 'Khác'
   },
   submit: 'Gửi yêu cầu tư vấn',
   submitting: 'Đang gửi',
+  privacyPrefix: 'Bằng việc gửi biểu mẫu, bạn đồng ý với ',
+  privacyLinkText: 'Chính sách quyền riêng tư',
+  privacySuffix: ' của FastGPT.',
+  openSourcePrefix: 'Cần hỗ trợ triển khai bản mã nguồn mở hoặc dùng cá nhân? Xem ',
+  openSourceDocsLinkText: 'Tài liệu',
+  openSourceConnector: ' hoặc ',
+  openSourceCommunityLinkText: 'Cộng đồng GitHub',
+  openSourceSuffix: '.',
   successTitle: 'Đã gửi yêu cầu tư vấn',
   successBody: 'Chúng tôi đã nhận được thông tin của bạn, đội ngũ kinh doanh sẽ sớm liên hệ với bạn.',
   returnHome: 'Về trang chủ',
@@ -430,8 +394,9 @@ const vi: ContactCopy = {
 };
 
 const th: ContactCopy = {
-  title: 'FastGPT การปรึกษาธุรกิจ',
-  subtitle: 'กรุณากรอกข้อมูลโครงการและช่องทางการติดต่อ ทีมธุรกิจของ FastGPT จะติดต่อคุณโดยเร็วที่สุด',
+  title: 'ติดต่อเรา',
+  subtitle:
+    'หากมีคำถามใดๆ สามารถโทรติดต่อ 4006992336 หลังจากส่งแบบฟอร์มแล้ว เราจะตอบกลับคุณโดยเร็วที่สุด พร้อมผสานฐานความรู้ เวิร์กโฟลว์ และความสามารถของเอเจนต์เป็นแผนเฉพาะที่นำไปใช้งานได้จริง',
   eyebrow: 'บริการสำหรับองค์กร',
   close: 'ปิด',
   back: 'ย้อนกลับ',
@@ -441,39 +406,31 @@ const th: ContactCopy = {
     name: 'ชื่อ',
     phone: 'ช่องทางการติดต่อ',
     company: 'ชื่อบริษัท',
-    position: 'ตำแหน่งงาน',
-    usedOpenSource: 'เคยใช้เวอร์ชันโอเพนซอร์สหรือไม่',
     consultationTopic: 'หัวข้อที่ต้องการปรึกษา',
-    projectStage: 'ความคืบหน้าของโครงการ',
-    budget: 'งบประมาณโครงการ',
-    notes: 'หมายเหตุเพิ่มเติม'
+    notes: 'ข้อความเพิ่มเติม'
   },
   placeholders: {
     name: 'กรุณากรอกชื่อ',
     phone: 'กรุณากรอกเบอร์โทรศัพท์หรืออีเมล',
     company: 'กรุณากรอกชื่อบริษัท',
-    position: 'กรุณากรอกตำแหน่งงาน',
-    notes: 'สามารถเพิ่มเติมกรณีการใช้งาน ขนาดการติดตั้ง หรือความต้องการอื่นๆ'
+    notes: 'ระบุกรณีการใช้งานหรือเวลาที่สะดวกให้ติดต่อ หรือส่งได้ทันทีโดยไม่ต้องกรอก'
   },
-  selectPlaceholder: 'กรุณาเลือก',
   options: {
-    是: 'ใช่',
-    否: 'ไม่ใช่',
     私有化部署: 'การติดตั้งแบบส่วนตัว',
     'SaaS 版': 'รุ่น SaaS',
     渠道合作: 'ความร่วมมือผ่านช่องทาง',
-    其他: 'อื่นๆ',
-    '调研阶段/竞品对比': 'ขั้นตอนการวิจัย / เปรียบเทียบคู่แข่ง',
-    '立项阶段/测试使用': 'ขั้นตอนการวางแผน / ทดลองใช้งาน',
-    '采购阶段/最终决策': 'ขั้นตอนการจัดซื้อ / ตัดสินใจขั้นสุดท้าย',
-    '0-3 万元': 'CNY 0-30,000',
-    '3-10 万元': 'CNY 30,000-100,000',
-    '10-30 万元': 'CNY 100,000-300,000',
-    '30-100 万元': 'CNY 300,000-1,000,000',
-    '100 万元以上': 'มากกว่า CNY 1,000,000'
+    其他: 'อื่นๆ'
   },
   submit: 'ส่งคำปรึกษา',
   submitting: 'กำลังส่ง',
+  privacyPrefix: 'การส่งแบบฟอร์มถือว่าคุณยอมรับ',
+  privacyLinkText: 'นโยบายความเป็นส่วนตัว',
+  privacySuffix: 'ของ FastGPT',
+  openSourcePrefix: 'มีคำถามเกี่ยวกับการติดตั้งเวอร์ชันโอเพนซอร์สหรือการใช้งานส่วนตัว? ดูที่',
+  openSourceDocsLinkText: 'ศูนย์เอกสาร',
+  openSourceConnector: ' หรือ ',
+  openSourceCommunityLinkText: 'ชุมชน GitHub',
+  openSourceSuffix: '',
   successTitle: 'ส่งคำปรึกษาแล้ว',
   successBody: 'เราได้รับข้อมูลของคุณแล้ว ทีมธุรกิจจะติดต่อคุณโดยเร็วที่สุด',
   returnHome: 'กลับหน้าหลัก',
@@ -493,8 +450,9 @@ const th: ContactCopy = {
 };
 
 const id: ContactCopy = {
-  title: 'Konsultasi Bisnis FastGPT',
-  subtitle: 'Silakan tinggalkan detail proyek dan informasi kontak Anda, tim bisnis FastGPT akan segera menghubungi Anda.',
+  title: 'Hubungi Kami',
+  subtitle:
+    'Ada pertanyaan? Hubungi 4006992336. Setelah formulir dikirim, kami akan segera membalas Anda dan memadukan knowledge base, workflow, serta kemampuan agent menjadi rencana khusus yang siap diterapkan.',
   eyebrow: 'Layanan Perusahaan',
   close: 'Tutup',
   back: 'Kembali',
@@ -504,39 +462,31 @@ const id: ContactCopy = {
     name: 'Nama',
     phone: 'Kontak',
     company: 'Nama Perusahaan',
-    position: 'Jabatan',
-    usedOpenSource: 'Pernah menggunakan versi open source?',
     consultationTopic: 'Topik yang ingin dikonsultasikan',
-    projectStage: 'Tahap Proyek',
-    budget: 'Anggaran Proyek',
-    notes: 'Catatan Tambahan'
+    notes: 'Pesan'
   },
   placeholders: {
     name: 'Masukkan nama',
     phone: 'Masukkan nomor ponsel atau email',
     company: 'Masukkan nama perusahaan',
-    position: 'Masukkan jabatan',
-    notes: 'Tambahkan skenario penggunaan, skala deployment, atau kebutuhan lainnya'
+    notes: 'Bagikan skenario penggunaan atau waktu yang nyaman dihubungi, atau kirim langsung'
   },
-  selectPlaceholder: 'Pilih',
   options: {
-    是: 'Ya',
-    否: 'Tidak',
     私有化部署: 'Deployment privat',
     'SaaS 版': 'Edisi SaaS',
     渠道合作: 'Kemitraan channel',
-    其他: 'Lainnya',
-    '调研阶段/竞品对比': 'Tahap riset / perbandingan kompetitor',
-    '立项阶段/测试使用': 'Tahap perencanaan / pengujian',
-    '采购阶段/最终决策': 'Tahap pengadaan / keputusan akhir',
-    '0-3 万元': 'CNY 0-30,000',
-    '3-10 万元': 'CNY 30,000-100,000',
-    '10-30 万元': 'CNY 100,000-300,000',
-    '30-100 万元': 'CNY 300,000-1,000,000',
-    '100 万元以上': 'Di atas CNY 1,000,000'
+    其他: 'Lainnya'
   },
   submit: 'Kirim Konsultasi',
   submitting: 'Sedang mengirim',
+  privacyPrefix: 'Dengan mengirim, Anda menyetujui ',
+  privacyLinkText: 'Kebijakan Privasi',
+  privacySuffix: ' FastGPT.',
+  openSourcePrefix: 'Pertanyaan deployment open source atau penggunaan pribadi? Kunjungi ',
+  openSourceDocsLinkText: 'Dokumentasi',
+  openSourceConnector: ' atau ',
+  openSourceCommunityLinkText: 'Komunitas GitHub',
+  openSourceSuffix: '.',
   successTitle: 'Konsultasi Terkirim',
   successBody: 'Kami telah menerima informasi Anda, tim bisnis akan segera menghubungi Anda.',
   returnHome: 'Kembali ke Beranda',
@@ -556,50 +506,43 @@ const id: ContactCopy = {
 };
 
 const ms: ContactCopy = {
-  title: 'Perundingan Perniagaan FastGPT',
-  subtitle: 'Sila berikan butiran projek dan maklumat hubungan anda, pasukan perniagaan FastGPT akan menghubungi anda secepat mungkin.',
+  title: 'Hubungi Kami',
+  subtitle:
+    'Ada sebarang soalan? Hubungi 4006992336. Selepas borang dihantar, kami akan membalas anda secepat mungkin dan menggabungkan pangkalan pengetahuan, aliran kerja serta keupayaan ejen menjadi pelan khusus yang boleh dilaksanakan.',
   eyebrow: 'Perkhidmatan Perusahaan',
   close: 'Tutup',
   back: 'Kembali',
   required: 'Wajib diisi',
-  optional: 'Opsional',
+  optional: 'Pilihan',
   fields: {
     name: 'Nama',
     phone: 'Maklumat Hubungan',
     company: 'Nama Syarikat',
-    position: 'Jawatan',
-    usedOpenSource: 'Pernah menggunakan versi sumber terbuka?',
     consultationTopic: 'Topik Perundingan',
-    projectStage: 'Peringkat Projek',
-    budget: 'Belanjawan Projek',
-    notes: 'Nota Tambahan'
+    notes: 'Mesej'
   },
   placeholders: {
     name: 'Sila masukkan nama',
     phone: 'Sila masukkan nombor telefon atau e-mel',
     company: 'Sila masukkan nama syarikat',
-    position: 'Sila masukkan jawatan',
-    notes: 'Boleh tambah senario penggunaan, skala penggunaan atau keperluan lain'
+    notes: 'Kongsi senario penggunaan atau masa sesuai untuk dihubungi, atau hantar terus'
   },
-  selectPlaceholder: 'Sila pilih',
   options: {
-    是: 'Ya',
-    否: 'Tidak',
     私有化部署: 'Penerapan Persendirian',
     'SaaS 版': 'Edisi SaaS',
     渠道合作: 'Perkongsian Saluran',
-    其他: 'Lain-lain',
-    '调研阶段/竞品对比': 'Penyelidikan / perbandingan produk',
-    '立项阶段/测试使用': 'Perancangan / ujian',
-    '采购阶段/最终决策': 'Perolehan / keputusan akhir',
-    '0-3 万元': 'CNY 0-30,000',
-    '3-10 万元': 'CNY 30,000-100,000',
-    '10-30 万元': 'CNY 100,000-300,000',
-    '30-100 万元': 'CNY 300,000-1,000,000',
-    '100 万元以上': 'Melebihi CNY 1,000,000'
+    其他: 'Lain-lain'
   },
   submit: 'Hantar Pertanyaan',
   submitting: 'Sedang Menghantar',
+  privacyPrefix: 'Dengan menghantar, anda bersetuju dengan ',
+  privacyLinkText: 'Dasar Privasi',
+  privacySuffix: ' FastGPT.',
+  openSourcePrefix: 'Soalan pemasangan sumber terbuka atau kegunaan peribadi? Layari ',
+  openSourceDocsLinkText: 'Dokumentasi',
+  openSourceConnector: ' atau ',
+  openSourceCommunityLinkText: 'Komuniti GitHub',
+  openSourceSuffix: '.',
   successTitle: 'Pertanyaan Telah Dihantar',
   successBody: 'Kami telah menerima maklumat anda, pasukan perniagaan akan menghubungi anda secepat mungkin.',
   returnHome: 'Kembali ke Laman Utama',

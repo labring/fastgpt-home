@@ -1,4 +1,8 @@
-import type { ContactFormValues } from '@/components/contact/contactCopy';
+import {
+  CONTACT_OPTIONS,
+  INITIAL_CONTACT_FORM,
+  type ContactFormValues
+} from '@/components/contact/contactCopy';
 
 export const CONTACT_FORM_STORAGE_KEY = 'fastgpt_contact_form_draft';
 
@@ -6,13 +10,11 @@ const CONTACT_FORM_FIELDS: readonly (keyof ContactFormValues)[] = [
   'name',
   'phone',
   'company',
-  'position',
-  'usedOpenSource',
   'consultationTopic',
-  'projectStage',
-  'budget',
   'notes'
 ];
+
+const VALID_CONSULTATION_TOPICS: ReadonlySet<string> = new Set(CONTACT_OPTIONS.consultationTopic);
 
 function getStorage(): Storage | null {
   if (typeof window === 'undefined') return null;
@@ -28,10 +30,26 @@ function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value);
 }
 
-function isContactFormValues(value: unknown): value is ContactFormValues {
-  if (!isRecord(value)) return false;
+function normalizeContactFormDraft(value: unknown): ContactFormValues | null {
+  if (!isRecord(value)) return null;
 
-  return CONTACT_FORM_FIELDS.every((field) => typeof value[field] === 'string');
+  let hasRecognizedField = false;
+  const draft: ContactFormValues = { ...INITIAL_CONTACT_FORM };
+
+  for (const field of CONTACT_FORM_FIELDS) {
+    if (!(field in value)) continue;
+    if (typeof value[field] !== 'string') return null;
+    hasRecognizedField = true;
+    draft[field] = value[field];
+  }
+
+  if (!hasRecognizedField) return null;
+
+  if (draft.consultationTopic && !VALID_CONSULTATION_TOPICS.has(draft.consultationTopic)) {
+    draft.consultationTopic = '';
+  }
+
+  return draft;
 }
 
 export function readContactFormDraft(): ContactFormValues | null {
@@ -43,7 +61,7 @@ export function readContactFormDraft(): ContactFormValues | null {
     if (!raw) return null;
 
     const parsed: unknown = JSON.parse(raw);
-    return isContactFormValues(parsed) ? parsed : null;
+    return normalizeContactFormDraft(parsed);
   } catch {
     return null;
   }

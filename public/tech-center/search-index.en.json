@@ -8338,5 +8338,255 @@
     "publicPath": "/reference/fastgpt-review-log-03",
     "sourceType": "深度场景内容",
     "minutes": 6
+  },
+  {
+    "identity": "en|/compare/cloned-apps-vs-workflow-branching",
+    "title": "Cloned Apps vs. Workflow Branching for Multi-Department Reuse",
+    "description": "Cloned Apps vs. Workflow Branching for Multi-Department Reuse When multiple departments share enterprise materials to build employee question-answering as…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/cloned-apps-vs-workflow-branching",
+    "sourceType": "深度场景内容",
+    "minutes": 14
+  },
+  {
+    "identity": "en|/compare/deterministic-rules-vs-model-document-review",
+    "title": "Deterministic Rules vs. Model Comparison in Document Review Workflows",
+    "description": "Deterministic Rules vs. Model Comparison in Document Review Workflows Enterprise document automation should separate three outputs: evidence, rule executi…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/deterministic-rules-vs-model-document-review",
+    "sourceType": "深度场景内容",
+    "minutes": 17
+  },
+  {
+    "identity": "en|/compare/fastgpt-community-vs-commercial-governance",
+    "title": "FastGPT Community vs. Commercial Capabilities: Governance Boundary Matrix",
+    "description": "FastGPT Community vs. Commercial Capabilities: Governance Boundary Matrix Conclusion first: within the official documentation boundary of FastGPT v4.17.6,…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/fastgpt-community-vs-commercial-governance",
+    "sourceType": "深度场景内容",
+    "minutes": 19
+  },
+  {
+    "identity": "en|/compare/knowledge-qa-assistant-vs-multistep-workflow-agent",
+    "title": "Knowledge Q&A Assistant vs. Multi-Step Workflow Agent: Selection Criteria",
+    "description": "Knowledge Q&A Assistant vs. Multi-Step Workflow Agent: Selection Criteria The selection decision should begin with the intended task endpoint. If the goal…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/knowledge-qa-assistant-vs-multistep-workflow-agent",
+    "sourceType": "深度场景内容",
+    "minutes": 15
+  },
+  {
+    "identity": "en|/compare/knowledge-retrieval-vs-live-business-api",
+    "title": "Knowledge Base Retrieval vs. Live Business API Queries: Division of Work",
+    "description": "Knowledge Base Retrieval vs. Live Business API Queries: Division of Work In FastGPT v4.17.6 workflows, historical facts belong in knowledge base search, w…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/knowledge-retrieval-vs-live-business-api",
+    "sourceType": "深度场景内容",
+    "minutes": 17
+  },
+  {
+    "identity": "en|/compare/private-cloud-vs-on-premises-ai-deployment",
+    "title": "Private Cloud vs. On-Premises Deployment: Components and Ops Matrix",
+    "description": "Private Cloud vs. On-Premises Deployment: Components and Ops Matrix FastGPT private cloud and on-premises deployments both run around MongoDB, a vector da…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/private-cloud-vs-on-premises-ai-deployment",
+    "sourceType": "深度场景内容",
+    "minutes": 23
+  },
+  {
+    "identity": "en|/compare/product-support-vs-internal-policy-qa",
+    "title": "External Product Support vs. Internal Policy Q&A: Access Boundary Matrix",
+    "description": "External Product Support vs. Internal Policy Q&A: Access Boundary Matrix The primary differences between external customer product support and internal em…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/product-support-vs-internal-policy-qa",
+    "sourceType": "深度场景内容",
+    "minutes": 18
+  },
+  {
+    "identity": "en|/compare/raw-documents-vs-curated-qa-pairs",
+    "title": "Raw Enterprise Documents vs. Curated Q&A Pairs in Knowledge Bases",
+    "description": "Raw Enterprise Documents vs. Curated Q&A Pairs in Knowledge Bases When building a traceable question-answering knowledge base, an enterprise should first…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/raw-documents-vs-curated-qa-pairs",
+    "sourceType": "深度场景内容",
+    "minutes": 17
+  },
+  {
+    "identity": "en|/compare/report-section-drafts-vs-final-deliverables",
+    "title": "Drafting Report Sections vs. Producing Final Business Deliverables",
+    "description": "Drafting Report Sections vs. Producing Final Business Deliverables Conclusion first: section drafting is suitable for sending raw business materials, retr…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/report-section-drafts-vs-final-deliverables",
+    "sourceType": "深度场景内容",
+    "minutes": 16
+  },
+  {
+    "identity": "en|/compare/visual-workflow-vs-custom-api-development",
+    "title": "Visual Workflow Orchestration vs. Custom API Development: Scope Matrix",
+    "description": "Visual Workflow Orchestration vs. Custom API Development: Scope Matrix In FastGPT v4.17.6, visual workflow orchestration connects existing nodes through i…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/visual-workflow-vs-custom-api-development",
+    "sourceType": "深度场景内容",
+    "minutes": 18
+  },
+  {
+    "identity": "en|/guide/connect-llms-crm-approval-to-fastgpt-workflows",
+    "title": "Connecting Existing LLMs and CRM Approval Systems to FastGPT Workflows",
+    "description": "Connecting Existing LLMs and CRM Approval Systems to FastGPT Workflows Conclusion first: in FastGPT v4.17.6, the existing large language model handles sem…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/connect-llms-crm-approval-to-fastgpt-workflows",
+    "sourceType": "深度场景内容",
+    "minutes": 21
+  },
+  {
+    "identity": "en|/guide/crm-forms-approval-integration",
+    "title": "CRM Queries, Form Intake, and Approval System Integration Hub",
+    "description": "CRM Queries, Form Intake, and Approval System Integration Hub This page provides task-based validation entry points for teams that need product informatio…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/crm-forms-approval-integration",
+    "sourceType": "深度场景内容",
+    "minutes": 13
+  },
+  {
+    "identity": "en|/guide/cross-department-agent-version-evidence-review",
+    "title": "Cross-Department AI Agent Reuse: Verifying Source Versions and Answer Evidence",
+    "description": "Cross-Department AI Agent Reuse: Verifying Source Versions and Answer Evidence Conclusion first: when an enterprise AI agent is reused across departments,…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/cross-department-agent-version-evidence-review",
+    "sourceType": "深度场景内容",
+    "minutes": 24
+  },
+  {
+    "identity": "en|/guide/cross-department-ai-agent-scope-access",
+    "title": "Scaling One AI Agent Across Departments: Scope and Access Hub",
+    "description": "Scaling One AI Agent Across Departments: Scope and Access Hub When a single-scenario AI agent expands from pilot Q&A into HR, sales, legal, operations, an…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/cross-department-ai-agent-scope-access",
+    "sourceType": "深度场景内容",
+    "minutes": 14
+  },
+  {
+    "identity": "en|/guide/daily-reports-document-review-template-verification",
+    "title": "Daily Reports, Document Review, and Template Drafting Verification Hub",
+    "description": "Daily Reports, Document Review, and Template Drafting Verification Hub Since V4.0, FastGPT has used Flow-based node orchestration to build AI applications…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/daily-reports-document-review-template-verification",
+    "sourceType": "深度场景内容",
+    "minutes": 15
+  },
+  {
+    "identity": "en|/guide/document-parsing-retrieval-citation-verification",
+    "title": "Document Parsing, Knowledge Retrieval, and Citation Verification Hub",
+    "description": "Document Parsing, Knowledge Retrieval, and Citation Verification Hub When enterprise materials such as PDF and Word files are connected to a question-answ…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/document-parsing-retrieval-citation-verification",
+    "sourceType": "深度场景内容",
+    "minutes": 13
+  },
+  {
+    "identity": "en|/guide/enterprise-ai-agent-material-prep-verification",
+    "title": "Starting an Enterprise AI Agent: Material Prep and Verification Hub",
+    "description": "Starting an Enterprise AI Agent: Material Prep and Verification Hub When enterprises evaluate open-source AI knowledge base tools, popular RAG platforms,…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/enterprise-ai-agent-material-prep-verification",
+    "sourceType": "深度场景内容",
+    "minutes": 12
+  },
+  {
+    "identity": "en|/guide/enterprise-ai-app-versioning-operating-costs",
+    "title": "Self-Maintaining Enterprise AI Apps: Versioning and Cost Hub",
+    "description": "Self-Maintaining Enterprise AI Apps: Versioning and Cost Hub For technical teams planning privately deployed AI content assistants or AI knowledge-base to…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/enterprise-ai-app-versioning-operating-costs",
+    "sourceType": "深度场景内容",
+    "minutes": 16
+  },
+  {
+    "identity": "en|/guide/private-ai-app-operations-data-flow-cost",
+    "title": "Operating Privately Deployed AI Apps: Data Flows, Maintenance, and Cost Structure",
+    "description": "Operating Privately Deployed AI Apps: Data Flows, Maintenance, and Cost Structure The conclusion comes first: FastGPT private deployment is suitable for t…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/private-ai-app-operations-data-flow-cost",
+    "sourceType": "深度场景内容",
+    "minutes": 26
+  },
+  {
+    "identity": "en|/guide/private-deployment-components-models-data-flow",
+    "title": "Private Deployment Components, Model Providers, and Data Flow Hub",
+    "description": "Private Deployment Components, Model Providers, and Data Flow Hub For technical teams evaluating private deployment, data control, and open-source custome…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/private-deployment-components-models-data-flow",
+    "sourceType": "深度场景内容",
+    "minutes": 16
+  },
+  {
+    "identity": "en|/guide/product-support-policy-qa-material-boundaries",
+    "title": "Product Support and Internal Policy Q&A: Material Boundaries Hub",
+    "description": "Product Support and Internal Policy Q&A: Material Boundaries Hub FastGPT v4.17.6 is suitable for organizing product manuals, company policies, training ma…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/product-support-policy-qa-material-boundaries",
+    "sourceType": "深度场景内容",
+    "minutes": 16
+  },
+  {
+    "identity": "en|/guide/verifiable-enterprise-qa-from-pdf-and-word",
+    "title": "Building a Verifiable Enterprise Q&A Assistant from PDF and Word Documents",
+    "description": "Building a Verifiable Enterprise Q&A Assistant from PDF and Word Documents After an enterprise connects PDF and Word policies, contracts, and product manu…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/verifiable-enterprise-qa-from-pdf-and-word",
+    "sourceType": "深度场景内容",
+    "minutes": 29
+  },
+  {
+    "identity": "en|/reference/business-api-workflow-identity-receipt-record",
+    "title": "Business API Workflow Input, Auth Identity, and Receipt Record",
+    "description": "Business API Workflow Input, Auth Identity, and Receipt Record This page checks baseline information for business-API workflows across data intake, person…",
+    "category": "reference",
+    "locale": "en",
+    "publicPath": "/reference/business-api-workflow-identity-receipt-record",
+    "sourceType": "深度场景内容",
+    "minutes": 14
+  },
+  {
+    "identity": "en|/reference/knowledge-qa-source-citation-review-record",
+    "title": "Enterprise Knowledge Q&A Source Version and Citation Review Record",
+    "description": "Enterprise Knowledge Q&A Source Version and Citation Review Record Page Purpose and Applicable Tasks This page supports document verification and baseline…",
+    "category": "reference",
+    "locale": "en",
+    "publicPath": "/reference/knowledge-qa-source-citation-review-record",
+    "sourceType": "深度场景内容",
+    "minutes": 10
+  },
+  {
+    "identity": "en|/reference/private-ai-deployment-inventory-data-flow-record",
+    "title": "Private AI Deployment Component Inventory and Data Flow Record",
+    "description": "Private AI Deployment Component Inventory and Data Flow Record Page Purpose and Intended Readers This page supports verification of a privately deployed A…",
+    "category": "reference",
+    "locale": "en",
+    "publicPath": "/reference/private-ai-deployment-inventory-data-flow-record",
+    "sourceType": "深度场景内容",
+    "minutes": 14
   }
 ]

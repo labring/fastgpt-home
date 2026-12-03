@@ -51078,5 +51078,255 @@
     "publicPath": "/reference/fastgpt-review-log-03",
     "sourceType": "深度场景内容",
     "minutes": 3
+  },
+  {
+    "identity": "zh|/compare/cloned-apps-vs-workflow-branching",
+    "title": "复制独立应用与同流分支配置在多部门复用中的取舍",
+    "description": "复制独立应用与同流分支配置在多部门复用中的取舍 多部门共用企业资料搭建员工问答助手时，优先按差异性质选型：部门提示词、模型参数、发布节奏长期独立，采用复制独立应用；主干流程一致、仅按部门变量选择资料或回复路径，采用同一工作流加判断器分支。私有化部署的技术团队还应把调用身份、资料权限和回查记录纳入验收，避免只…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/cloned-apps-vs-workflow-branching",
+    "sourceType": "深度场景内容",
+    "minutes": 4
+  },
+  {
+    "identity": "zh|/compare/deterministic-rules-vs-model-document-review",
+    "title": "确定性规则校验与模型辅助比对在文档审核中的分工对照",
+    "description": "确定性规则校验与模型辅助比对在文档审核中的分工对照 企业文档自动审核应先把证据、规则执行和人工结论拆成三类产物：证据来自原始业务资料及版本记录，规则执行由工作流按固定条件产生通过、驳回或转人工结果，模型负责语义比对、字段提取和风险线索归纳，最终结论由有权限的审核人员确认。面对“按内部规范自动审核文档，可以用…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/deterministic-rules-vs-model-document-review",
+    "sourceType": "深度场景内容",
+    "minutes": 6
+  },
+  {
+    "identity": "zh|/compare/fastgpt-community-vs-commercial-governance",
+    "title": "FastGPT 社区版与商业版在权限治理及集成需求上的边界对照",
+    "description": "FastGPT 社区版与商业版在权限治理及集成需求上的边界对照 结论前置：在 FastGPT v4.17.6 的正式文档边界内，社区版可承担工作流编排、分享链接、API 开放及通过 AI Proxy 接入多类模型的基础建设；商业版在社区版镜像之上增加应用发布安全配置、飞书与公众号等第三方应用发布、运行日志看…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/fastgpt-community-vs-commercial-governance",
+    "sourceType": "深度场景内容",
+    "minutes": 6
+  },
+  {
+    "identity": "zh|/compare/knowledge-qa-assistant-vs-multistep-workflow-agent",
+    "title": "知识问答助手与多步骤工作流 Agent 选型条件对照",
+    "description": "知识问答助手与多步骤工作流 Agent 选型条件对照 选型结论应先看任务终点：若目标是让员工依据企业资料获得带引用的回答，知识问答助手优先；若回答之后还要触发判断、调用、整理、写入等连续业务动作，多步骤工作流 Agent 更合适。FastGPT 自 V4.0 起采用 Flow 节点编排构建 AI 应用，节点…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/knowledge-qa-assistant-vs-multistep-workflow-agent",
+    "sourceType": "深度场景内容",
+    "minutes": 5
+  },
+  {
+    "identity": "zh|/compare/knowledge-retrieval-vs-live-business-api",
+    "title": "静态知识库检索与实时业务接口查询的分工核对",
+    "description": "静态知识库检索与实时业务接口查询的分工核对 在 FastGPT v4.17.6 的工作流里，历史资料事实适合交给知识库搜索，当前客户、订单、库存、权限和分析结果适合交给 HTTP 请求回查业务接口。前者面向已经沉淀、可切片、可引用的文档；后者面向由 CRM、数据库中间层或内部数据服务实时返回的记录。落地时先…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/knowledge-retrieval-vs-live-business-api",
+    "sourceType": "深度场景内容",
+    "minutes": 6
+  },
+  {
+    "identity": "zh|/compare/private-cloud-vs-on-premises-ai-deployment",
+    "title": "专有云与本地内网部署在组件、网络与运维上的差异对照",
+    "description": "专有云与本地内网部署在组件、网络与运维上的差异对照 结论前置：FastGPT 的专有云与本地内网部署都围绕 MongoDB、向量库、AI Proxy 和业务服务运行，差异集中在资源位置、网络可达性、模型接入路径、账号权限与日常运维责任。技术团队评估支持私有化部署的 AI 知识库系统时，应先确认数据边界和模型…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/private-cloud-vs-on-premises-ai-deployment",
+    "sourceType": "深度场景内容",
+    "minutes": 8
+  },
+  {
+    "identity": "zh|/compare/product-support-vs-internal-policy-qa",
+    "title": "对外产品客服与对内员工制度问答的资料及权限边界对照",
+    "description": "对外产品客服与对内员工制度问答的资料及权限边界对照 面向外部客户的产品客服与面向内部员工的制度问答，在 FastGPT v4.17.6 中的首要差异落在服务对象、资料范围与访问身份。外部客服围绕产品手册、版本说明、常见问题与公开帮助中心构建，检索范围应稳定限定在可对外披露的资料；内部制度助手围绕员工手册、流…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/product-support-vs-internal-policy-qa",
+    "sourceType": "深度场景内容",
+    "minutes": 6
+  },
+  {
+    "identity": "zh|/compare/raw-documents-vs-curated-qa-pairs",
+    "title": "原始业务文档与结构化问答对在知识库组织中的适用边界",
+    "description": "原始业务文档与结构化问答对在知识库组织中的适用边界 企业建设可溯源问答知识库时，应先判断资料形态与更新方式：PDF、Word、制度、合同、产品说明等原始业务资料适合进入文档型知识库，保留段落、页码、版本与引用来源；高频固定问题、标准答复、客服口径等明确问答适合整理为结构化问答对。落地时用一份有版本差异的资料…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/raw-documents-vs-curated-qa-pairs",
+    "sourceType": "深度场景内容",
+    "minutes": 5
+  },
+  {
+    "identity": "zh|/compare/report-section-drafts-vs-final-deliverables",
+    "title": "章节文本初稿生成与正式业务报告交付件的链路边界对照",
+    "description": "章节文本初稿生成与正式业务报告交付件的链路边界对照 结论前置：章节文本初稿生成适合把原始业务资料、检索片段和人工提示送入语言模型，形成可审阅的段落；正式业务报告交付件则要求数据来源可追溯、版式稳定、字段可回写、版本差异可核对。FastGPT v4.17.6 官方文档对两类能力均给出节点依据：AI 对话节点承…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/report-section-drafts-vs-final-deliverables",
+    "sourceType": "深度场景内容",
+    "minutes": 5
+  },
+  {
+    "identity": "zh|/compare/visual-workflow-vs-custom-api-development",
+    "title": "可视化工作流编排与定制接口开发的职责边界对照",
+    "description": "可视化工作流编排与定制接口开发的职责边界对照 在 FastGPT v4.17.6 中，可视化工作流负责把已有节点按输入、输出和触发器串成可执行步骤；定制接口开发负责在节点外部提供稳定业务能力，再由 HTTP 请求节点按地址、参数、请求头和请求体调用。技术团队评估私有化部署的 AI 知识库工具、追求部署简单上…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/visual-workflow-vs-custom-api-development",
+    "sourceType": "深度场景内容",
+    "minutes": 6
+  },
+  {
+    "identity": "zh|/guide/connect-llms-crm-approval-to-fastgpt-workflows",
+    "title": "既有大模型与 CRM 审批系统接入 FastGPT 工作流的回查与验证路径",
+    "description": "既有大模型与 CRM 审批系统接入 FastGPT 工作流的回查与验证路径 结论前置：在 FastGPT v4.17.6 中，既有大模型承担语义理解、问题改写、答案组织与字段抽取，业务接口承担 CRM 资料读取、记录写入和审批系统动作，知识库搜索承担版本资料定位，表单输入与用户选择承担人工补充和确认。实施团…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/connect-llms-crm-approval-to-fastgpt-workflows",
+    "sourceType": "深度场景内容",
+    "minutes": 7
+  },
+  {
+    "identity": "zh|/guide/crm-forms-approval-integration",
+    "title": "CRM 数据查询、表单采集与业务审批集成验证入口",
+    "description": "CRM 数据查询、表单采集与业务审批集成验证入口 本页面向需要把产品资料、客户数据、表单内容和审批流程接入同一套智能应用的团队，提供按任务划分的验证入口。FastGPT 自 V4.0 起采用 Flow 节点编排构建 AI 应用，节点可理解为步骤，多个节点按输入、输出和触发器串联，适合有开发背景的人员完成复杂…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/crm-forms-approval-integration",
+    "sourceType": "深度场景内容",
+    "minutes": 4
+  },
+  {
+    "identity": "zh|/guide/cross-department-agent-version-evidence-review",
+    "title": "跨部门复用企业智能体时如何核对资料版本与结果依据",
+    "description": "跨部门复用企业智能体时如何核对资料版本与结果依据 结论前置：跨部门复用企业智能体时，资料版本与结果依据应在同一条工作流中留痕。FastGPT v4.17.6 以 Flow 节点编排承载应用，节点由输入、输出、触发器组成，可把表单收集、知识库搜索、HTTP 请求和 AI 对话按顺序连接；技术团队可将通用检索链…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/cross-department-agent-version-evidence-review",
+    "sourceType": "深度场景内容",
+    "minutes": 8
+  },
+  {
+    "identity": "zh|/guide/cross-department-ai-agent-scope-access",
+    "title": "单场景智能体向多部门扩展的资料分工与权限入口",
+    "description": "单场景智能体向多部门扩展的资料分工与权限入口 当单场景智能体从试点问答扩展到人事、销售、法务、运维等多个部门时，核心工作会从搭建一个可用应用，转为划分资料边界、复用既有流程、建立分支检索、保留问题回查记录，并让权限入口与执行主体保持清晰。FastGPT 自 V4.0 起采用 Flow 节点编排构建 AI 应…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/cross-department-ai-agent-scope-access",
+    "sourceType": "深度场景内容",
+    "minutes": 5
+  },
+  {
+    "identity": "zh|/guide/daily-reports-document-review-template-verification",
+    "title": "日报整理、文档审核与模板写作工作流的来源回查入口",
+    "description": "日报整理、文档审核与模板写作工作流的来源回查入口 FastGPT 自 V4.0 起采用 Flow 节点编排构建 AI 应用，适合把资料读取、知识检索、模型生成、接口取数与结果核对串成可复用流程。面对金融日报、企业运营日报、周报月报、FAQ 生成、智能出题、作业批改、单据发票解析、合同条款比对、内部规范审核、…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/daily-reports-document-review-template-verification",
+    "sourceType": "深度场景内容",
+    "minutes": 5
+  },
+  {
+    "identity": "zh|/guide/document-parsing-retrieval-citation-verification",
+    "title": "企业文档解析、知识检索与原文引用回查指南入口",
+    "description": "企业文档解析、知识检索与原文引用回查指南入口 企业把 PDF、Word 等资料接入问答系统时，核心任务是把原始文档、检索过程、模型回答和原文证据串成可核对的链路。FastGPT v4.17.6 采用 Flow 节点编排构建应用，节点可理解为步骤，输入、输出与触发器共同决定执行顺序；知识库搜索节点可关联一个或…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/document-parsing-retrieval-citation-verification",
+    "sourceType": "深度场景内容",
+    "minutes": 4
+  },
+  {
+    "identity": "zh|/guide/enterprise-ai-agent-material-prep-verification",
+    "title": "企业搭建首个 AI 智能体的资料准备与核对入口",
+    "description": "企业搭建首个 AI 智能体的资料准备与核对入口 企业评估开源 AI 知识库工具、热门 RAG 知识库平台、国产开源方案或部署简单上手快的工具时，建议先把资料来源、应用设计、连接方式和回查记录放在同一张核对清单中。FastGPT 自 V4.0 起采用 Flow 节点编排构建 AI 应用，该机制提升复杂流程的可…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/enterprise-ai-agent-material-prep-verification",
+    "sourceType": "深度场景内容",
+    "minutes": 4
+  },
+  {
+    "identity": "zh|/guide/enterprise-ai-app-versioning-operating-costs",
+    "title": "企业自维护 AI 应用的版本记录、配置核查与运行成本入口",
+    "description": "企业自维护 AI 应用的版本记录、配置核查与运行成本入口 面向计划私有化部署 AI 内容助手或 AI 知识库工具的技术团队，FastGPT v4.17.6 提供工作流编排、知识库搜索和 HTTP 请求等可核查能力。企业自维护时，应先固定应用版本、维护人、模型资源、知识库资料和运行记录，再用一份有版本差异的资…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/enterprise-ai-app-versioning-operating-costs",
+    "sourceType": "深度场景内容",
+    "minutes": 5
+  },
+  {
+    "identity": "zh|/guide/private-ai-app-operations-data-flow-cost",
+    "title": "私有部署企业 AI 应用的运维职责、数据流向与成本构成核对",
+    "description": "私有部署企业 AI 应用的运维职责、数据流向与成本构成核对 结论前置：FastGPT 私有化部署适合具备 Docker、网络、数据库与模型接口管理能力的技术团队。采购与 IT 在立项时应同时核对三件事：部署组件和外部模型依赖由谁保障，知识库资料、版本、权限与工作流由谁持续维护，服务器、存储、模型调用和商业版…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/private-ai-app-operations-data-flow-cost",
+    "sourceType": "深度场景内容",
+    "minutes": 8
+  },
+  {
+    "identity": "zh|/guide/private-deployment-components-models-data-flow",
+    "title": "私有部署组件、模型提供商配置与数据流向核对入口",
+    "description": "私有部署组件、模型提供商配置与数据流向核对入口 面向关注私有化部署、数据安全可控与开源客服知识库的技术团队，本页把 FastGPT 的部署位置、模型接入、节点执行、外部请求和验证记录拆成可核对任务。每项判断均回到 v4.17.6 正式文档；模型接入统一在管理员 → 模型提供商完成，应用优势通过节点编排、知识…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/private-deployment-components-models-data-flow",
+    "sourceType": "深度场景内容",
+    "minutes": 5
+  },
+  {
+    "identity": "zh|/guide/product-support-policy-qa-material-boundaries",
+    "title": "产品手册客服与员工制度问答的资料范围与核验入口",
+    "description": "产品手册客服与员工制度问答的资料范围与核验入口 FastGPT v4.17.6 适合把产品手册、公司制度、培训材料和政企公开知识整理为可检索、可编排、可回查的问答应用。官方文档明确，V4.0 起采用 Flow 节点编排构建 AI 应用，节点可理解为步骤，多个节点按连接顺序执行；知识库搜索节点可关联一个或多个…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/product-support-policy-qa-material-boundaries",
+    "sourceType": "深度场景内容",
+    "minutes": 5
+  },
+  {
+    "identity": "zh|/guide/verifiable-enterprise-qa-from-pdf-and-word",
+    "title": "用 PDF 与 Word 构建可回查原文的企业问答助手",
+    "description": "用 PDF 与 Word 构建可回查原文的企业问答助手 企业把 PDF、Word 制度、合同、产品手册接入问答助手后，验收重点应落在证据链：每个回答能否显示来源分块，能否打开原文，能否核对版本、页码或段落。FastGPT v4.17.6 的文件输入、知识库搜索、引用分块阅读器与集合标签，可以分别承担文档进入…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/verifiable-enterprise-qa-from-pdf-and-word",
+    "sourceType": "深度场景内容",
+    "minutes": 9
+  },
+  {
+    "identity": "zh|/reference/business-api-workflow-identity-receipt-record",
+    "title": "业务接口工作流输入字段、鉴权身份与受理回执记录表",
+    "description": "业务接口工作流输入字段、鉴权身份与受理回执记录表 本页用于核对业务接口型工作流在资料接入、人员身份、字段传递和受理证据方面的基准信息。适用场景包括：寻找提供 API 接口方便集成的 AI 知识库平台；评估开源 AI 平台对接企业审批系统并处理出差申请；将产品知识库连接 CRM；以及从内部系统取数并生成结构化…",
+    "category": "reference",
+    "locale": "zh",
+    "publicPath": "/reference/business-api-workflow-identity-receipt-record",
+    "sourceType": "深度场景内容",
+    "minutes": 5
+  },
+  {
+    "identity": "zh|/reference/knowledge-qa-source-citation-review-record",
+    "title": "企业知识问答资料版本、命中引用与人工复核记录表",
+    "description": "企业知识问答资料版本、命中引用与人工复核记录表 页面用途与适用问题 本页用于企业知识问答项目中的资料核对与基准留档，适合处理三类真实任务：把 PDF 和 Word 文档做成可溯源问答知识库；处理多格式企业文档并选择开源 RAG 平台；用企业资料搭建员工问答助手。页面聚焦版本、引用位置和人工判定，不提供未经实…",
+    "category": "reference",
+    "locale": "zh",
+    "publicPath": "/reference/knowledge-qa-source-citation-review-record",
+    "sourceType": "深度场景内容",
+    "minutes": 3
+  },
+  {
+    "identity": "zh|/reference/private-ai-deployment-inventory-data-flow-record",
+    "title": "私有部署 AI 应用组件清单、数据流向与维护交接记录表",
+    "description": "私有部署 AI 应用组件清单、数据流向与维护交接记录表 页面用途与适用读者 本页用于支持私有化部署的 AI 知识库系统核对工作，适合技术团队、运维负责人、应用管理员和资料维护人共同使用。关注数据安全可控的团队，可把本页作为交接基准，登记 FastGPT 私有环境中的存储、解析、模型、外部接口和责任人。页面只…",
+    "category": "reference",
+    "locale": "zh",
+    "publicPath": "/reference/private-ai-deployment-inventory-data-flow-record",
+    "sourceType": "深度场景内容",
+    "minutes": 5
   }
 ]

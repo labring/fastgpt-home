@@ -48,6 +48,23 @@ const SERVICE_ICONS = {
   custom: Network
 };
 
+const HOTLINE_PHONE = '4006992336';
+
+function renderDescriptionWithBoldPhone(text: string) {
+  const parts = text.split(HOTLINE_PHONE);
+  if (parts.length === 1) return text;
+  return parts.flatMap((part, index) =>
+    index < parts.length - 1
+      ? [
+          part,
+          <strong key={index} className="font-bold text-ink">
+            {HOTLINE_PHONE}
+          </strong>
+        ]
+      : [part]
+  );
+}
+
 export default function ContactPage({ locale, dict }: { locale: string; dict: Dictionary }) {
   const contactLocale = getContactLocale(locale);
   const formCopy = getContactCopy(contactLocale);
@@ -240,7 +257,7 @@ export default function ContactPage({ locale, dict }: { locale: string; dict: Di
                   {formCopy.title}
                 </h2>
                 <p className="mt-2 max-w-2xl text-[14px] leading-6 text-ink-sub sm:text-[15px]">
-                  {formCopy.subtitle}
+                  {renderDescriptionWithBoldPhone(formCopy.subtitle)}
                 </p>
               </div>
               <ContactForm locale={contactLocale} variant="page" />

@@ -15,6 +15,22 @@ import {
 } from '@/components/ui/dialog';
 
 const BENEFIT_ICONS = [Sparkles, Clock3, ShieldCheck, Network] as const;
+const HOTLINE_PHONE = '4006992336';
+
+function renderDescriptionWithBoldPhone(text: string) {
+  const parts = text.split(HOTLINE_PHONE);
+  if (parts.length === 1) return text;
+  return parts.flatMap((part, index) =>
+    index < parts.length - 1
+      ? [
+          part,
+          <strong key={index} className="font-bold text-[#101828]">
+            {HOTLINE_PHONE}
+          </strong>
+        ]
+      : [part]
+  );
+}
 
 export type ConsultationDialogCopy = {
   badge: string;
@@ -104,7 +120,7 @@ export default function ConsultationDialogContent({
                   {copy.title}
                 </DialogTitle>
                 <DialogDescription className="mt-2.5 max-w-[400px] text-[14px] leading-6 text-[#667085]">
-                  {copy.description}
+                  {renderDescriptionWithBoldPhone(copy.description)}
                 </DialogDescription>
               </DialogHeader>
 

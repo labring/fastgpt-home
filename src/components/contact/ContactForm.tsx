@@ -1,7 +1,7 @@
 'use client';
 
 import { FormEvent, useEffect, useRef, useState } from 'react';
-import { AlertTriangle, Check, CheckCircle2, ChevronDown, LoaderCircle } from 'lucide-react';
+import { AlertTriangle, CheckCircle2, LoaderCircle } from 'lucide-react';
 import {
   getSubmissionSource,
   getVisitorId,
@@ -22,9 +22,13 @@ import {
   getContactCopy,
   getContactOptionLabel
 } from '@/components/contact/contactCopy';
-import { isPreviewSite } from '@/lib/siteRouting';
+import { getPublicationUrls, isPreviewSite } from '@/lib/siteRouting';
 import { trackRybbitEvent } from '@/lib/rybbit';
-import { getCurrentCanonicalPageUrl, type RybbitConsultCapture } from '@/lib/rybbitConversion';
+import {
+  getCurrentCanonicalPageUrl,
+  resolveDefaultConsultationTopic,
+  type RybbitConsultCapture
+} from '@/lib/rybbitConversion';
 import { RYBBIT_EVENTS } from '@/lib/rybbitEvents';
 
 type ContactFormProps = {
@@ -37,15 +41,20 @@ type ContactFormProps = {
 };
 
 const CRM_API_URL = process.env.NEXT_PUBLIC_CRM_API_URL?.trim().replace(/\/$/, '') || '';
+const PRIVACY_POLICY_URL = getPublicationUrls('https://doc.fastgpt.io/guide/version/cloud/privacy');
+const OPEN_SOURCE_DOCS_URL = getPublicationUrls('https://doc.fastgpt.io/guide/getting-started');
+const OPEN_SOURCE_COMMUNITY_URL = 'https://github.com/labring/FastGPT';
 
 function FieldLabel({
   children,
   required,
-  requiredText
+  requiredText,
+  optionalText
 }: {
   children: string;
   required?: boolean;
   requiredText: string;
+  optionalText?: string;
 }) {
   return (
     <span className="mb-2 flex items-center gap-1 text-[13px] font-medium leading-5 text-[#1d2939]">
@@ -56,6 +65,9 @@ function FieldLabel({
       )}
       {children}
       {required && <span className="sr-only">{requiredText}</span>}
+      {!required && optionalText && (
+        <span className="text-[12px] font-normal text-[#98a2b3]">({optionalText})</span>
+      )}
     </span>
   );
 }
@@ -83,295 +95,8 @@ function getRequiredFieldError(
   return template.replace('{field}', label);
 }
 
-const REQUIRED_CONTACT_FIELDS = [
-  'name',
-  'phone',
-  'company',
-  'position',
-  'usedOpenSource',
-  'consultationTopic',
-  'projectStage'
-] as const;
-
-function SelectField({
-  label,
-  name,
-  value,
-  options,
-  placeholder,
-  copy,
-  required,
-  fullWidth,
-  onChange,
-  error,
-  onBlur
-}: {
-  label: string;
-  name: keyof ContactFormValues;
-  value: string;
-  options: readonly string[];
-  placeholder: string;
-  copy: ReturnType<typeof getContactCopy>;
-  required?: boolean;
-  fullWidth?: boolean;
-  onChange: (name: keyof ContactFormValues, value: string) => void;
-  error?: string;
-  onBlur?: () => void;
-}) {
-  const [open, setOpen] = useState(false);
-  const selectedIndex = Math.max(
-    options.findIndex((option) => option === value),
-    0
-  );
-  const [activeIndex, setActiveIndex] = useState(selectedIndex);
-  const containerRef = useRef<HTMLDivElement>(null);
-  const buttonRef = useRef<HTMLButtonElement>(null);
-  const optionRefs = useRef<Array<HTMLButtonElement | null>>([]);
-  const pointerInsideRef = useRef(false);
-  const pointerResetTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const onBlurRef = useRef(onBlur);
-  const menuOptions = options.map((option) => ({
-    value: option,
-    label: getContactOptionLabel(copy, option)
-  }));
-
-  useEffect(() => {
-    onBlurRef.current = onBlur;
-  }, [onBlur]);
-
-  useEffect(() => {
-    const clearResetTimer = () => {
-      if (pointerResetTimerRef.current !== null) {
-        clearTimeout(pointerResetTimerRef.current);
-        pointerResetTimerRef.current = null;
-      }
-    };
-    const schedulePointerReset = () => {
-      if (!pointerInsideRef.current) return;
-      clearResetTimer();
-      pointerResetTimerRef.current = setTimeout(() => {
-        pointerInsideRef.current = false;
-        pointerResetTimerRef.current = null;
-      }, 0);
-    };
-
-    window.addEventListener('pointerup', schedulePointerReset, true);
-    window.addEventListener('pointercancel', schedulePointerReset, true);
-    window.addEventListener('mouseup', schedulePointerReset, true);
-    window.addEventListener('blur', schedulePointerReset);
-    return () => {
-      clearResetTimer();
-      window.removeEventListener('pointerup', schedulePointerReset, true);
-      window.removeEventListener('pointercancel', schedulePointerReset, true);
-      window.removeEventListener('mouseup', schedulePointerReset, true);
-      window.removeEventListener('blur', schedulePointerReset);
-    };
-  }, []);
-
-  useEffect(() => {
-    if (!open) return;
-
-    const handlePointerDown = (event: PointerEvent) => {
-      if (!containerRef.current?.contains(event.target as Node)) {
-        pointerInsideRef.current = false;
-        setOpen(false);
-        onBlurRef.current?.();
-      }
-    };
-    const handleEscape = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') {
-        setOpen(false);
-        buttonRef.current?.focus();
-      }
-    };
-
-    document.addEventListener('pointerdown', handlePointerDown);
-    document.addEventListener('keydown', handleEscape);
-    return () => {
-      document.removeEventListener('pointerdown', handlePointerDown);
-      document.removeEventListener('keydown', handleEscape);
-    };
-  }, [open]);
-
-  useEffect(() => {
-    if (open) optionRefs.current[activeIndex]?.focus();
-  }, [activeIndex, open]);
-
-  const markPointerInside = () => {
-    if (pointerResetTimerRef.current !== null) {
-      clearTimeout(pointerResetTimerRef.current);
-      pointerResetTimerRef.current = null;
-    }
-    pointerInsideRef.current = true;
-  };
-
-  const closeMenu = (restoreFocus = false) => {
-    setOpen(false);
-    if (restoreFocus) requestAnimationFrame(() => buttonRef.current?.focus());
-  };
-
-  const selectOption = (nextValue: string) => {
-    onChange(name, nextValue);
-    closeMenu(true);
-  };
-
-  const moveActiveOption = (direction: 1 | -1) => {
-    setActiveIndex((current) => (current + direction + menuOptions.length) % menuOptions.length);
-  };
-
-  return (
-    <div
-      className={'block min-w-0 ' + (fullWidth ? 'sm:col-span-2' : '')}
-      ref={containerRef}
-      onPointerDownCapture={markPointerInside}
-      onMouseDownCapture={markPointerInside}
-      onBlur={(event) => {
-        if (pointerInsideRef.current) return;
-        if (!event.currentTarget.contains(event.relatedTarget as Node | null)) {
-          setOpen(false);
-          onBlurRef.current?.();
-        }
-      }}
-    >
-      <label htmlFor={name + '-button'} className="block">
-        <FieldLabel required={required} requiredText={copy.required}>
-          {label}
-        </FieldLabel>
-      </label>
-      <div className="relative">
-        <select
-          name={name}
-          value={value}
-          required={required}
-          onChange={(event) => onChange(name, event.target.value)}
-          tabIndex={-1}
-          aria-hidden="true"
-          className="sr-only"
-        >
-          <option value="">{placeholder}</option>
-          {options.map((option) => (
-            <option key={option} value={option}>
-              {getContactOptionLabel(copy, option)}
-            </option>
-          ))}
-        </select>
-        <button
-          ref={buttonRef}
-          id={name + '-button'}
-          type="button"
-          aria-label={label}
-          aria-haspopup="listbox"
-          aria-expanded={open}
-          aria-controls={name + '-options'}
-          aria-describedby={error ? name + '-error' : undefined}
-          onMouseDown={(event) => {
-            // Keep focus inside the open listbox on Safari so clicking the trigger toggles cleanly.
-            if (open) event.preventDefault();
-          }}
-          onClick={() => {
-            if (open) {
-              closeMenu(true);
-              return;
-            }
-            setActiveIndex(selectedIndex);
-            setOpen(true);
-          }}
-          onKeyDown={(event) => {
-            if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
-              event.preventDefault();
-              setActiveIndex(selectedIndex);
-              setOpen(true);
-            }
-            if (event.key === 'Escape' && open) closeMenu(true);
-          }}
-          className={
-            'flex h-11 w-full items-center justify-between gap-3 rounded-md border bg-white px-3 text-left text-[14px] outline-none transition-[border-color,box-shadow] focus-visible:ring-2 focus-visible:ring-[#155eef]/15 ' +
-            (open
-              ? error
-                ? 'border-[#d92d20] ring-2 ring-[#f04438]/15'
-                : 'border-[#155eef] ring-2 ring-[#155eef]/15'
-              : error
-              ? 'border-[#d92d20] hover:border-[#b42318]'
-              : 'border-[#d0d5dd] hover:border-[#98a2b3]')
-          }
-        >
-          <span className={'truncate ' + (value ? 'text-[#101828]' : 'text-[#98a2b3]')}>
-            {value ? getContactOptionLabel(copy, value) : placeholder}
-          </span>
-          <ChevronDown
-            aria-hidden
-            size={16}
-            strokeWidth={1.8}
-            className={
-              'shrink-0 text-[#667085] transition-transform duration-200 ' +
-              (open ? 'rotate-180' : '')
-            }
-          />
-        </button>
-
-        {open && (
-          <div
-            id={name + '-options'}
-            role="listbox"
-            aria-label={label}
-            className="absolute left-0 right-0 top-full z-30 mt-2 max-h-60 overflow-y-auto rounded-lg border border-[#e4e7ec] bg-white p-1 shadow-[0_12px_28px_rgba(16,24,40,0.12)] ring-1 ring-black/[0.03]"
-          >
-            {menuOptions.map((option, index) => {
-              const selected = value === option.value;
-              return (
-                <button
-                  key={option.value}
-                  ref={(element) => {
-                    optionRefs.current[index] = element;
-                  }}
-                  type="button"
-                  role="option"
-                  aria-selected={selected}
-                  onMouseDown={(event) => {
-                    // macOS Safari does not focus <button> on mouse press and blurs the
-                    // active option before click fires; keep focus inside the listbox.
-                    event.preventDefault();
-                  }}
-                  onClick={() => selectOption(option.value)}
-                  onKeyDown={(event) => {
-                    if (event.key === 'ArrowDown') {
-                      event.preventDefault();
-                      moveActiveOption(1);
-                    } else if (event.key === 'ArrowUp') {
-                      event.preventDefault();
-                      moveActiveOption(-1);
-                    } else if (event.key === 'Home') {
-                      event.preventDefault();
-                      setActiveIndex(0);
-                    } else if (event.key === 'End') {
-                      event.preventDefault();
-                      setActiveIndex(menuOptions.length - 1);
-                    } else if (event.key === 'Escape') {
-                      event.preventDefault();
-                      closeMenu(true);
-                    }
-                  }}
-                  className={
-                    'flex min-h-10 w-full items-center gap-2 rounded-md px-2.5 py-2 text-left text-[14px] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#155eef]/25 ' +
-                    (selected
-                      ? 'bg-[#eef4ff] text-[#155eef] hover:bg-[#dbe8ff]'
-                      : 'text-[#344054] hover:bg-[#eaecf0] hover:text-[#101828]')
-                  }
-                >
-                  <span className="flex size-4 shrink-0 items-center justify-center">
-                    {selected && <Check size={15} strokeWidth={2.2} aria-hidden />}
-                  </span>
-                  <span>{option.label}</span>
-                </button>
-              );
-            })}
-          </div>
-        )}
-      </div>
-      <FieldError id={name + '-error'} message={error} />
-    </div>
-  );
-}
+const REQUIRED_CONTACT_FIELDS = ['name', 'phone', 'company', 'consultationTopic'] as const;
+const TEXT_CONTACT_FIELDS = ['name', 'phone', 'company'] as const;
 
 export default function ContactForm({
   locale,
@@ -383,7 +108,11 @@ export default function ContactForm({
 }: ContactFormProps) {
   const copy = getContactCopy(locale);
   const formRef = useRef<HTMLFormElement>(null);
-  const [values, setValues] = useState<ContactFormValues>(INITIAL_CONTACT_FORM);
+  const defaultConsultationTopic = resolveDefaultConsultationTopic(rybbitConsultCapture?.sourceId);
+  const [values, setValues] = useState<ContactFormValues>({
+    ...INITIAL_CONTACT_FORM,
+    consultationTopic: defaultConsultationTopic
+  });
   const [visitorId, setVisitorId] = useState('');
   const [status, setStatus] = useState<'idle' | 'submitting' | 'success'>('idle');
   const [error, setError] = useState('');
@@ -394,21 +123,34 @@ export default function ContactForm({
     Partial<Record<keyof ContactFormValues, boolean>>
   >({});
   const [hasLoadedDraft, setHasLoadedDraft] = useState(false);
+  const [hasUserEdited, setHasUserEdited] = useState(false);
 
   useEffect(() => {
     const draft = readContactFormDraft();
-    if (draft) setValues(draft);
+    if (draft) {
+      setHasUserEdited(true);
+      setValues({
+        ...draft,
+        consultationTopic: draft.consultationTopic || defaultConsultationTopic
+      });
+    } else if (defaultConsultationTopic) {
+      setValues((current) =>
+        current.consultationTopic
+          ? current
+          : { ...current, consultationTopic: defaultConsultationTopic }
+      );
+    }
     setHasLoadedDraft(true);
-  }, []);
+  }, [defaultConsultationTopic]);
 
   useEffect(() => {
-    if (!hasLoadedDraft) return;
+    if (!hasLoadedDraft || !hasUserEdited) return;
     if (Object.values(values).some((value) => value.length > 0)) {
       writeContactFormDraft(values);
     } else {
       clearContactFormDraft();
     }
-  }, [hasLoadedDraft, values]);
+  }, [hasLoadedDraft, hasUserEdited, values]);
 
   useEffect(() => {
     queueMicrotask(() => {
@@ -420,8 +162,7 @@ export default function ContactForm({
     const isRequired = (REQUIRED_CONTACT_FIELDS as readonly string[]).includes(name);
     if (!isRequired) return '';
 
-    const isSelect =
-      name === 'usedOpenSource' || name === 'consultationTopic' || name === 'projectStage';
+    const isSelect = name === 'consultationTopic';
     if (!value.trim()) return getRequiredFieldError(copy, name, isSelect);
 
     if (name === 'phone' && !isValidContact(value)) {
@@ -441,13 +182,14 @@ export default function ContactForm({
   };
 
   const updateValue = (name: keyof ContactFormValues, value: string) => {
+    setHasUserEdited(true);
     setValues((current) => ({ ...current, [name]: value }));
     if (error) setError('');
 
-    if (name === 'phone' || touchedFields[name]) {
+    if (name === 'phone' || name === 'consultationTopic' || touchedFields[name]) {
       setFieldError(name, validateField(name, value));
-      if (name === 'phone') {
-        setTouchedFields((current) => ({ ...current, phone: true }));
+      if (name === 'phone' || name === 'consultationTopic') {
+        setTouchedFields((current) => ({ ...current, [name]: true }));
       }
     }
   };
@@ -469,10 +211,7 @@ export default function ContactForm({
       name: true,
       phone: true,
       company: true,
-      position: true,
-      usedOpenSource: true,
-      consultationTopic: true,
-      projectStage: true
+      consultationTopic: true
     }));
     setFieldErrors(nextErrors);
     return Object.keys(nextErrors).length === 0;
@@ -480,7 +219,11 @@ export default function ContactForm({
 
   const reset = () => {
     clearContactFormDraft();
-    setValues(INITIAL_CONTACT_FORM);
+    setHasUserEdited(false);
+    setValues({
+      ...INITIAL_CONTACT_FORM,
+      consultationTopic: defaultConsultationTopic
+    });
     setError('');
     setFieldErrors({});
     setTouchedFields({});
@@ -519,11 +262,11 @@ export default function ContactForm({
           name: values.name.trim(),
           phone: values.phone.trim(),
           company: values.company.trim(),
-          position: values.position.trim(),
-          used_open_source: values.usedOpenSource,
+          position: null,
+          used_open_source: null,
           consultation_topic: values.consultationTopic,
-          project_stage: values.projectStage,
-          budget: values.budget || null,
+          project_stage: null,
+          budget: null,
           notes: values.notes.trim() || null,
           visitor_id: currentVisitorId,
           source: resolvedSubmissionSource
@@ -553,6 +296,7 @@ export default function ContactForm({
       };
 
       clearContactFormDraft();
+      setHasUserEdited(false);
       setStatus('success');
       onSuccess?.();
 
@@ -643,20 +387,23 @@ export default function ContactForm({
       ref={formRef}
       onSubmit={handleSubmit}
       noValidate
-      className={variant === 'modal' ? 'px-5 py-8 sm:px-8' : 'px-5 pb-6 pt-5 sm:px-8 sm:pb-8'}
+      className={variant === 'modal' ? 'px-5 py-7 sm:px-8 sm:py-8' : 'px-5 pb-6 pt-5 sm:px-8 sm:pb-8'}
     >
       <input type="hidden" name="visitor_id" value={visitorId} />
       <div
         className={
           variant === 'modal'
-            ? 'grid grid-cols-1 gap-x-5 gap-y-2 sm:grid-cols-2 sm:gap-y-3'
-            : 'grid grid-cols-1 gap-x-5 gap-y-5 sm:grid-cols-2'
+            ? 'grid grid-cols-1 gap-x-5 gap-y-2.5 sm:grid-cols-2 sm:gap-y-3'
+            : 'grid grid-cols-1 gap-x-5 gap-y-4 sm:grid-cols-2'
         }
       >
-        {(['name', 'phone', 'company', 'position'] as const).map((name) => {
+        {TEXT_CONTACT_FIELDS.map((name) => {
           const fieldError = fieldErrors[name];
           return (
-            <label key={name} className="block min-w-0">
+            <label
+              key={name}
+              className={'block min-w-0 ' + (name === 'company' ? 'sm:col-span-2' : '')}
+            >
               <FieldLabel required requiredText={copy.required}>
                 {copy.fields[name]}
               </FieldLabel>
@@ -665,25 +412,11 @@ export default function ContactForm({
                 type="text"
                 inputMode={name === 'phone' ? 'text' : undefined}
                 autoComplete={
-                  name === 'name'
-                    ? 'name'
-                    : name === 'phone'
-                    ? 'tel'
-                    : name === 'company'
-                    ? 'organization'
-                    : 'organization-title'
+                  name === 'name' ? 'name' : name === 'phone' ? 'tel' : 'organization'
                 }
                 value={values[name]}
                 required
-                maxLength={
-                  name === 'phone'
-                    ? 254
-                    : name === 'company'
-                    ? 200
-                    : name === 'position'
-                    ? 100
-                    : 120
-                }
+                maxLength={name === 'phone' ? 254 : name === 'company' ? 200 : 120}
                 onChange={(event) => updateValue(name, event.target.value)}
                 onBlur={() => handleFieldBlur(name)}
                 placeholder={copy.placeholders[name]}
@@ -701,47 +434,41 @@ export default function ContactForm({
           );
         })}
 
-        <SelectField
-          label={copy.fields.consultationTopic}
-          name="consultationTopic"
-          value={values.consultationTopic}
-          options={CONTACT_OPTIONS.consultationTopic}
-          placeholder={copy.selectPlaceholder}
-          copy={copy}
-          required
-          onChange={updateValue}
-          error={fieldErrors.consultationTopic}
-          onBlur={() => handleFieldBlur('consultationTopic')}
-        />
-        <fieldset className="min-w-0">
+        <fieldset className="min-w-0 sm:col-span-2">
           <legend>
             <FieldLabel required requiredText={copy.required}>
-              {copy.fields.usedOpenSource}
+              {copy.fields.consultationTopic}
             </FieldLabel>
           </legend>
-          <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-            {CONTACT_OPTIONS.usedOpenSource.map((option) => {
-              const selected = values.usedOpenSource === option;
+          <div
+            className={
+              variant === 'page'
+                ? 'grid grid-cols-2 gap-2.5 sm:grid-cols-4'
+                : 'grid grid-cols-2 gap-2.5'
+            }
+          >
+            {CONTACT_OPTIONS.consultationTopic.map((option) => {
+              const selected = values.consultationTopic === option;
               return (
                 <label
                   key={option}
-                  className={`flex h-11 cursor-pointer items-center justify-start gap-2 rounded-md border px-3 text-[14px] font-medium transition-colors focus-within:ring-2 focus-within:ring-[#155eef]/20 focus-within:ring-offset-1 ${
+                  className={`flex min-h-11 cursor-pointer items-center justify-start gap-2 rounded-md border px-3 py-2 text-[14px] font-medium transition-colors focus-within:ring-2 focus-within:ring-[#155eef]/20 focus-within:ring-offset-1 ${
                     selected
                       ? 'border-[#155eef] bg-[#eef4ff] text-[#155eef]'
-                      : fieldErrors.usedOpenSource
+                      : fieldErrors.consultationTopic
                       ? 'border-[#d92d20] bg-[#fffafa] text-[#344054] hover:border-[#b42318]'
                       : 'border-[#d0d5dd] bg-white text-[#344054] hover:border-[#98a2b3] hover:bg-[#f9fafb]'
                   }`}
                 >
                   <input
                     type="radio"
-                    name="used_open_source"
+                    name="consultation_topic"
                     value={option}
                     checked={selected}
                     required
-                    onChange={() => updateValue('usedOpenSource', option)}
+                    onChange={() => updateValue('consultationTopic', option)}
                     aria-describedby={
-                      fieldErrors.usedOpenSource ? 'usedOpenSource-error' : undefined
+                      fieldErrors.consultationTopic ? 'consultationTopic-error' : undefined
                     }
                     className="sr-only"
                   />
@@ -753,36 +480,18 @@ export default function ContactForm({
                   >
                     {selected && <span className="size-2 rounded-full bg-[#155eef]" />}
                   </span>
-                  {getContactOptionLabel(copy, option)}
+                  <span className="leading-5">{getContactOptionLabel(copy, option)}</span>
                 </label>
               );
             })}
           </div>
-          <FieldError id="usedOpenSource-error" message={fieldErrors.usedOpenSource} />
+          <FieldError id="consultationTopic-error" message={fieldErrors.consultationTopic} />
         </fieldset>
-        <SelectField
-          label={copy.fields.projectStage}
-          name="projectStage"
-          value={values.projectStage}
-          options={CONTACT_OPTIONS.projectStage}
-          placeholder={copy.selectPlaceholder}
-          copy={copy}
-          required
-          onChange={updateValue}
-          error={fieldErrors.projectStage}
-          onBlur={() => handleFieldBlur('projectStage')}
-        />
-        <SelectField
-          label={copy.fields.budget}
-          name="budget"
-          value={values.budget}
-          options={CONTACT_OPTIONS.budget}
-          placeholder={copy.selectPlaceholder}
-          copy={copy}
-          onChange={updateValue}
-        />
+
         <label className="block min-w-0 sm:col-span-2">
-          <FieldLabel requiredText={copy.required}>{copy.fields.notes}</FieldLabel>
+          <FieldLabel requiredText={copy.required} optionalText={copy.optional}>
+            {copy.fields.notes}
+          </FieldLabel>
           <textarea
             name="notes"
             value={values.notes}
@@ -801,7 +510,7 @@ export default function ContactForm({
         <p
           role="status"
           data-crm-preview="true"
-          className="mt-6 rounded-md border border-[#dbe7ff] bg-[#f5f8ff] px-3 py-2.5 text-[13px] leading-5 text-[#475467]"
+          className="mt-5 rounded-md border border-[#dbe7ff] bg-[#f5f8ff] px-3 py-2.5 text-[13px] leading-5 text-[#475467]"
         >
           {copy.previewNotice}
         </p>
@@ -811,7 +520,7 @@ export default function ContactForm({
         type="submit"
         disabled={status === 'submitting' || !CRM_API_URL}
         className={`${
-          variant === 'modal' ? 'mt-4' : 'mt-6'
+          variant === 'modal' ? 'mt-5' : 'mt-6'
         } inline-flex h-11 w-full items-center justify-center gap-2 rounded-md bg-[#155eef] px-5 text-[14px] font-medium text-white transition-colors hover:bg-[#004eeb] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#155eef] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:bg-[#84adff]`}
       >
         {status === 'submitting' && <LoaderCircle className="animate-spin" size={17} aria-hidden />}
@@ -827,6 +536,42 @@ export default function ContactForm({
           <span>{error}</span>
         </div>
       )}
+
+      <div className="mt-4 space-y-1.5 text-center text-[12px] leading-5 text-[#667085]">
+        <p className="m-0">
+          {copy.privacyPrefix}
+          <a
+            href={PRIVACY_POLICY_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#475467] underline underline-offset-2 transition-colors hover:text-[#155eef]"
+          >
+            {copy.privacyLinkText}
+          </a>
+          {copy.privacySuffix}
+        </p>
+        <p className="m-0 text-[#98a2b3]">
+          {copy.openSourcePrefix}
+          <a
+            href={OPEN_SOURCE_DOCS_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#667085] underline underline-offset-2 transition-colors hover:text-[#155eef]"
+          >
+            {copy.openSourceDocsLinkText}
+          </a>
+          {copy.openSourceConnector}
+          <a
+            href={OPEN_SOURCE_COMMUNITY_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#667085] underline underline-offset-2 transition-colors hover:text-[#155eef]"
+          >
+            {copy.openSourceCommunityLinkText}
+          </a>
+          {copy.openSourceSuffix}
+        </p>
+      </div>
     </form>
   );
 }

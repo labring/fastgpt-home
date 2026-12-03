@@ -428,8 +428,8 @@
     },
     "consultationDialog": {
       "badge": "Dịch vụ doanh nghiệp FastGPT",
-      "title": "Liên hệ FastGPT Sales",
-      "description": "Hãy cho chúng tôi biết quy trình nghiệp vụ, hiện trạng dữ liệu và mục tiêu của bạn. Đội ngũ sẽ liên hệ trong 1 ngày, kết hợp knowledge base, workflow và agent để đưa ra phương án khả thi.",
+      "title": "Liên hệ chúng tôi",
+      "description": "Nếu có bất kỳ câu hỏi nào, vui lòng gọi 4006992336. Sau khi gửi biểu mẫu, chúng tôi sẽ phản hồi bạn sớm nhất, kết hợp knowledge base, workflow và agent để đưa ra phương án khả thi dành riêng cho bạn.",
       "benefits": [
         {
           "title": "Từ knowledge base đến ứng dụng AI",

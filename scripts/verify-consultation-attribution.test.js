@@ -70,6 +70,7 @@ function browser(cookieEnabled = false, env = {}) {
     console,
     setTimeout,
     clearTimeout,
+    queueMicrotask,
     btoa,
     atob,
     structuredClone
@@ -187,8 +188,17 @@ function renderForm(env, props = {}, initialValues = {}) {
               : 'Example'
         }
       });
-    } else if (type === 'input' && field.type === 'radio') field.onChange();
-    else if (field?.options) field.onChange(field.name, field.options[0]);
+    } else if (type === 'input' && field.type === 'radio') {
+      if ('consultationTopic' in initialValues) {
+        if (field.value === initialValues.consultationTopic) field.onChange();
+      } else if (field.value === '私有化部署') {
+        field.onChange();
+      }
+    } else if (type === 'textarea' && field.name in initialValues) {
+      field.onChange({ target: { value: initialValues[field.name] } });
+    } else if (field?.options) {
+      field.onChange(field.name, field.options[0]);
+    }
   }
   return { render, submit: () => render().props.onSubmit({ preventDefault() {} }) };
 }
@@ -937,270 +947,215 @@ test('resolveCrmSubmitError bounds hanging 422 and 429 error body reads', async 
   assert.equal(outcome.invalidPhone, false);
 });
 
-test('SelectField preserves Safari option clicks, dialog blur targets, trigger toggle, and outside validation', async () => {
+test('ContactForm renders 5 streamlined fields and submits nulls for removed CRM fields', async () => {
   const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
-  const docListeners = new Map();
-  const winListeners = new Map();
-  const addListener = (store) => (type, listener) => {
-    if (!store.has(type)) store.set(type, new Set());
-    store.get(type).add(listener);
-  };
-  const removeListener = (store) => (type, listener) => {
-    store.get(type)?.delete(listener);
-  };
-  const dispatch = (store, type, event = {}) => {
-    for (const listener of [...(store.get(type) ?? [])]) listener(event);
-  };
-
-  env.document.addEventListener = addListener(docListeners);
-  env.document.removeEventListener = removeListener(docListeners);
-  env.window.addEventListener = addListener(winListeners);
-  env.window.removeEventListener = removeListener(winListeners);
-  env.context.requestAnimationFrame = (callback) => callback();
-
-  // Extract SelectField component from ContactForm's rendered tree.
-  const extractState = [];
-  let extractCursor = 0;
-  env.mocks.react = {
-    useEffect: () => {},
-    useRef: (initial) => ({ current: initial }),
-    useState: (initial) => {
-      const index = extractCursor++;
-      if (!(index in extractState)) extractState[index] = initial;
-      return [extractState[index], () => {}];
+  const requests = [];
+  env.mocks['@/lib/fetchWithTimeout'] = {
+    fetchWithTimeout: async (url, options) => {
+      if (url.endsWith('/contacts/submit')) requests.push(JSON.parse(options.body));
+      return { ok: true, status: 201, json: async () => ({ submission_id: 'streamlined-1' }) };
     }
   };
-  const ContactForm = env.load('src/components/contact/ContactForm.tsx').default;
-  const formTree = ContactForm({ locale: 'zh' });
-  const selectElement = collectNodes(formTree).find(
-    (node) => typeof node.type === 'function' && node.props?.name === 'consultationTopic'
-  );
-  assert(selectElement, 'Expected SelectField element for consultationTopic');
-  const SelectField = selectElement.type;
-  const copy = env.load('src/components/contact/contactCopy.ts').getContactCopy('zh');
 
-  function mountSelectField() {
-    const states = [];
-    const refs = [];
+  const form = renderForm(env, {}, { consultationTopic: 'SaaS 版', notes: '' });
+  const nodes = collectNodes(form.render());
+
+  assert.equal(
+    nodes.some((node) => node.type === 'select'),
+    false,
+    'ContactForm should no longer render custom or native select dropdowns'
+  );
+  const textNames = nodes
+    .filter((node) => node.type === 'input' && node.props?.type === 'text')
+    .map((node) => node.props.name);
+  assert.deepEqual(textNames, ['name', 'phone', 'company']);
+
+  const topicRadios = nodes.filter(
+    (node) => node.type === 'input' && node.props?.type === 'radio' && node.props?.name === 'consultation_topic'
+  );
+  assert.deepEqual(
+    topicRadios.map((node) => node.props.value),
+    ['私有化部署', 'SaaS 版', '渠道合作', '其他']
+  );
+
+  const textarea = nodes.find((node) => node.type === 'textarea' && node.props?.name === 'notes');
+  assert(textarea, 'Expected optional notes textarea');
+  assert.equal(Boolean(textarea.props.required), false);
+
+  await form.submit();
+  assert.equal(requests.length, 1);
+  assert.equal(requests[0].name, 'Example');
+  assert.equal(requests[0].phone, 'test@example.test');
+  assert.equal(requests[0].company, 'Example');
+  assert.equal(requests[0].consultation_topic, 'SaaS 版');
+  assert.equal(requests[0].position, null);
+  assert.equal(requests[0].used_open_source, null);
+  assert.equal(requests[0].project_stage, null);
+  assert.equal(requests[0].budget, null);
+  assert.equal(requests[0].notes, null);
+});
+
+test('ContactForm prefills consultation topic only for explicit-intent entries without polluting drafts', () => {
+  for (const [sourceId, expectedTopic] of [
+    ['price_self_commercial', '私有化部署'],
+    ['price_self_enterprise', '私有化部署'],
+    ['footer_private_deploy', '私有化部署'],
+    ['price_cloud_custom', 'SaaS 版'],
+    ['home_hero_consult', ''],
+    ['customers_hero', ''],
+    [undefined, '']
+  ]) {
+    const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+    const { createRybbitConsultCapture, resolveDefaultConsultationTopic } = env.load(
+      'src/lib/rybbitConversion.ts'
+    );
+    assert.equal(resolveDefaultConsultationTopic(sourceId), expectedTopic, String(sourceId));
+
+    const state = [];
     const effects = [];
     let stateCursor = 0;
     let refCursor = 0;
-    let effectCursor = 0;
-    const changes = [];
-    let blurCount = 0;
-    let value = '';
-    const insideNodes = new Set();
-    const triggerNode = { id: 'trigger', focused: 0, focus() { this.focused++; } };
-    const optionNodes = [];
-    const containerNode = {
-      contains(node) {
-        return node === containerNode || insideNodes.has(node);
+    const refs = [];
+    env.mocks.react = {
+      useEffect: (callback) => effects.push(callback),
+      useRef: (initial) => {
+        const index = refCursor++;
+        if (!(index in refs)) refs[index] = { current: initial };
+        return refs[index];
+      },
+      useState: (initial) => {
+        const index = stateCursor++;
+        if (!(index in state)) state[index] = initial;
+        return [
+          state[index],
+          (next) => {
+            state[index] = typeof next === 'function' ? next(state[index]) : next;
+          }
+        ];
       }
     };
-    insideNodes.add(triggerNode);
-    const dialogAncestorNode = { role: 'dialog' };
-    const outsideNode = { id: 'outside' };
-
-    env.mocks.react.useState = (initial) => {
-      const index = stateCursor++;
-      if (!(index in states)) states[index] = initial;
-      return [
-        states[index],
-        (next) => {
-          states[index] = typeof next === 'function' ? next(states[index]) : next;
-        }
-      ];
-    };
-    env.mocks.react.useRef = (initial) => {
-      const index = refCursor++;
-      if (!(index in refs)) refs[index] = { current: initial };
-      return refs[index];
-    };
-    env.mocks.react.useEffect = (callback, deps) => {
-      const index = effectCursor++;
-      const prev = effects[index];
-      const changed =
-        !prev ||
-        !deps ||
-        !prev.deps ||
-        deps.length !== prev.deps.length ||
-        deps.some((dep, i) => !Object.is(dep, prev.deps[i]));
-      if (changed) {
-        effects[index] = { deps, cleanup: prev?.cleanup, pending: callback };
-      }
-    };
-
-    function render() {
+    const ContactForm = env.load('src/components/contact/ContactForm.tsx').default;
+    const capture = sourceId ? createRybbitConsultCapture(sourceId) : undefined;
+    const render = () => {
       stateCursor = 0;
       refCursor = 0;
-      effectCursor = 0;
-      const tree = SelectField({
-        label: copy.fields.consultationTopic,
-        name: 'consultationTopic',
-        value,
-        options: ['私有化部署', 'SaaS 版', '渠道合作', '其他'],
-        placeholder: copy.selectPlaceholder,
-        copy,
-        required: true,
-        onChange: (field, nextValue) => {
-          value = nextValue;
-          changes.push([field, nextValue]);
-        },
-        onBlur: () => {
-          blurCount++;
-        }
-      });
-      // Wire refs for container, trigger button, and rendered option buttons.
-      if (tree.props?.ref && typeof tree.props.ref === 'object') {
-        tree.props.ref.current = containerNode;
-      }
-      const nodes = collectNodes(tree);
-      const trigger = nodes.find((node) => node.type === 'button' && node.props?.id === 'consultationTopic-button');
-      if (trigger?.props?.ref && typeof trigger.props.ref === 'object') {
-        trigger.props.ref.current = triggerNode;
-      }
-      const options = nodes.filter((node) => node.type === 'button' && node.props?.role === 'option');
-      options.forEach((option, index) => {
-        if (!optionNodes[index]) {
-          optionNodes[index] = { index, focused: 0, focus() { this.focused++; } };
-          insideNodes.add(optionNodes[index]);
-        }
-        if (typeof option.props?.ref === 'function') option.props.ref(optionNodes[index]);
-      });
-      for (const effect of effects) {
-        if (effect?.pending) {
-          effect.cleanup?.();
-          const run = effect.pending;
-          effect.pending = null;
-          effect.cleanup = run() || undefined;
-        }
-      }
-      return { tree, trigger, options };
-    }
-
-    function unmount() {
-      for (const effect of effects) effect?.cleanup?.();
-    }
-
-    return {
-      render,
-      unmount,
-      containerNode,
-      dialogAncestorNode,
-      outsideNode,
-      get changes() { return changes; },
-      get blurCount() { return blurCount; },
-      get value() { return value; }
+      effects.length = 0;
+      return ContactForm({ locale: 'zh', variant: 'modal', rybbitConsultCapture: capture });
     };
-  }
 
-  // 1 & 2. Safari mouse click on an option must succeed even when Safari fires
-  // focusout with relatedTarget=null (standalone page) or relatedTarget=dialog (Radix Dialog).
-  for (const [label, relatedTargetKey] of [
-    ['standalone page (relatedTarget=null)', null],
-    ['ConsultationDialog (relatedTarget=dialog ancestor)', 'dialog']
+    let tree = render();
+    for (const run of [...effects]) run();
+    tree = render();
+    for (const run of [...effects]) run();
+
+    const selectedRadio = collectNodes(tree).find(
+      (node) =>
+        node.type === 'input' &&
+        node.props?.type === 'radio' &&
+        node.props?.name === 'consultation_topic' &&
+        node.props?.checked === true
+    );
+    assert.equal(selectedRadio?.props.value || '', expectedTopic, `prefill for ${sourceId}`);
+    assert.equal(
+      env.window.localStorage.getItem('fastgpt_contact_form_draft'),
+      null,
+      `untouched prefill for ${sourceId} must not write a draft to localStorage`
+    );
+  }
+});
+
+test('readContactFormDraft preserves surviving fields from legacy 9-field drafts', () => {
+  const env = browser();
+  const { readContactFormDraft, CONTACT_FORM_STORAGE_KEY } = env.load(
+    'src/lib/contactFormStorage.ts'
+  );
+  env.window.localStorage.setItem(
+    CONTACT_FORM_STORAGE_KEY,
+    JSON.stringify({
+      name: '张工',
+      phone: '13800138000',
+      company: '环际科技',
+      position: 'CTO',
+      usedOpenSource: '是',
+      consultationTopic: '私有化部署',
+      projectStage: '立项阶段/测试使用',
+      budget: '10-30 万元',
+      notes: '需要私有化部署'
+    })
+  );
+
+  assert.deepEqual(
+    { ...readContactFormDraft() },
+    {
+      name: '张工',
+      phone: '13800138000',
+      company: '环际科技',
+      consultationTopic: '私有化部署',
+      notes: '需要私有化部署'
+    }
+  );
+
+  env.window.localStorage.setItem(
+    CONTACT_FORM_STORAGE_KEY,
+    JSON.stringify({
+      name: 'Alice',
+      phone: 'alice@example.com',
+      company: 'Acme',
+      consultationTopic: '已废弃选项',
+      notes: ''
+    })
+  );
+  assert.deepEqual(
+    { ...readContactFormDraft() },
+    {
+      name: 'Alice',
+      phone: 'alice@example.com',
+      company: 'Acme',
+      consultationTopic: '',
+      notes: ''
+    }
+  );
+});
+
+test('ContactForm renders passive privacy notice, open-source links, and localized 9-locale copy', () => {
+  for (const [variant, expectedDocsOrigin] of [
+    ['cn', 'https://doc.fastgpt.cn'],
+    ['io', 'https://doc.fastgpt.io']
   ]) {
-    const field = mountSelectField();
-    try {
-      let view = field.render();
-      view.trigger.props.onClick();
-      view = field.render();
-      assert.equal(view.trigger.props['aria-expanded'], true, label);
-      assert.equal(view.options.length, 4, label);
-
-      // Safari sequence: pointerdown -> mousedown -> focusout -> pointerup -> click
-      view.tree.props.onPointerDownCapture?.();
-      view.tree.props.onMouseDownCapture?.();
-      let mouseDownPrevented = false;
-      view.options[1].props.onMouseDown?.({
-        preventDefault() {
-          mouseDownPrevented = true;
-        }
-      });
-      assert.equal(mouseDownPrevented, true, `${label}: option mousedown should preventDefault`);
-
-      const relatedTarget = relatedTargetKey === 'dialog' ? field.dialogAncestorNode : null;
-      view.tree.props.onBlur({ currentTarget: field.containerNode, relatedTarget });
-      view = field.render();
-      assert.equal(
-        view.trigger.props['aria-expanded'],
-        true,
-        `${label}: listbox must stay mounted until click completes`
-      );
-      assert.equal(field.blurCount, 0, `${label}: premature onBlur should not fire during option click`);
-
-      dispatch(winListeners, 'pointerup', {});
-      dispatch(winListeners, 'mouseup', {});
-      view.options[1].props.onClick();
-      view = field.render();
-      assert.equal(field.value, 'SaaS 版', `${label}: option click should update selected value`);
-      assert.equal(view.trigger.props['aria-expanded'], false, `${label}: menu should close after select`);
-      await new Promise((resolve) => setTimeout(resolve, 10));
-    } finally {
-      field.unmount();
-    }
+    const env = browser(false, {
+      NEXT_PUBLIC_SITE_VARIANT: variant,
+      NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test'
+    });
+    const rendered = renderForm(env, { locale: variant === 'cn' ? 'zh' : 'en' }).render();
+    const nodes = collectNodes(rendered);
+    assert.equal(
+      nodes.some((node) => node.type === 'input' && node.props?.type === 'checkbox'),
+      false,
+      `${variant}: ContactForm should not add a blocking privacy checkbox`
+    );
+    const hrefs = nodes.filter((node) => node.type === 'a').map((node) => node.props.href);
+    assert(
+      hrefs.includes(`${expectedDocsOrigin}/guide/version/cloud/privacy`),
+      `${variant}: missing localized privacy policy link`
+    );
+    assert(
+      hrefs.includes(`${expectedDocsOrigin}/guide/getting-started`),
+      `${variant}: missing localized docs link`
+    );
+    assert(
+      hrefs.includes('https://github.com/labring/FastGPT'),
+      `${variant}: missing GitHub community link`
+    );
   }
 
-  // 3. Re-clicking the trigger button in Safari closes the menu without bouncing back open.
-  {
-    const field = mountSelectField();
-    try {
-      let view = field.render();
-      view.trigger.props.onClick();
-      view = field.render();
-      assert.equal(view.trigger.props['aria-expanded'], true);
-
-      view.tree.props.onPointerDownCapture?.();
-      view.tree.props.onMouseDownCapture?.();
-      let mouseDownPrevented = false;
-      view.trigger.props.onMouseDown?.({
-        preventDefault() {
-          mouseDownPrevented = true;
-        }
-      });
-      assert.equal(mouseDownPrevented, true, 'open trigger mousedown should preventDefault');
-      view.tree.props.onBlur({ currentTarget: field.containerNode, relatedTarget: null });
-      view = field.render();
-      assert.equal(view.trigger.props['aria-expanded'], true);
-
-      dispatch(winListeners, 'pointerup', {});
-      dispatch(winListeners, 'mouseup', {});
-      view.trigger.props.onClick();
-      view = field.render();
-      assert.equal(view.trigger.props['aria-expanded'], false);
-      await new Promise((resolve) => setTimeout(resolve, 10));
-    } finally {
-      field.unmount();
-    }
-  }
-
-  // 4. Outside pointerdown and keyboard Tab blur both close the menu and trigger validation.
-  {
-    const field = mountSelectField();
-    try {
-      let view = field.render();
-      view.trigger.props.onClick();
-      view = field.render();
-      assert.equal(view.trigger.props['aria-expanded'], true);
-
-      dispatch(docListeners, 'pointerdown', { target: field.outsideNode });
-      view = field.render();
-      assert.equal(view.trigger.props['aria-expanded'], false);
-      assert.equal(field.blurCount, 1, 'outside pointerdown should trigger onBlur validation');
-
-      view.trigger.props.onClick();
-      view = field.render();
-      assert.equal(view.trigger.props['aria-expanded'], true);
-
-      view.tree.props.onBlur({
-        currentTarget: field.containerNode,
-        relatedTarget: field.outsideNode
-      });
-      view = field.render();
-      assert.equal(view.trigger.props['aria-expanded'], false);
-      assert.equal(field.blurCount, 2, 'keyboard focus leaving container should trigger onBlur');
-    } finally {
-      field.unmount();
-    }
+  const copyEnv = browser();
+  const { getContactCopy } = copyEnv.load('src/components/contact/contactCopy.ts');
+  assert.equal(getContactCopy('zh').fields.notes, '留言内容');
+  for (const locale of ['zh', 'zh-hant', 'en', 'ja', 'ar', 'vi', 'th', 'id', 'ms']) {
+    const copy = getContactCopy(locale);
+    assert(copy.fields.notes, `${locale}: missing notes label`);
+    assert(copy.privacyLinkText, `${locale}: missing privacyLinkText`);
+    assert(copy.openSourceDocsLinkText, `${locale}: missing openSourceDocsLinkText`);
+    assert(copy.openSourceCommunityLinkText, `${locale}: missing openSourceCommunityLinkText`);
   }
 });

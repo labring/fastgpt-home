@@ -198,7 +198,7 @@ function verifyNginxHeaders() {
   );
   assert(
     nginxConfig.includes(
-      'try_files $uri $uri.html $locale_fallback_path $locale_fallback_path.html $locale_fallback_path/index.html $uri/index.html =404;'
+      'try_files $uri $uri.html $uri/index.html $locale_fallback_path $locale_fallback_path.html $locale_fallback_path/index.html =404;'
     ),
     'Nginx try_files must check explicit index.html rather than bare directories to avoid redirect loops'
   );

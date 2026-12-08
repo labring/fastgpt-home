@@ -149,12 +149,15 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
     const nextDir = path.join(tempDir, '.next');
     fs.mkdirSync(path.join(outDir, 'troubleshoot'), { recursive: true });
     fs.mkdirSync(path.join(outDir, 'deploy'), { recursive: true });
+    fs.mkdirSync(path.join(outDir, 'ads'), { recursive: true });
     fs.mkdirSync(path.join(outDir, 'faq'), { recursive: true });
     fs.writeFileSync(path.join(outDir, 'index.html'), '<h1>Home</h1>');
     fs.writeFileSync(path.join(outDir, '404.html'), '<h1>404</h1>');
+    fs.writeFileSync(path.join(outDir, 'tech-center.html'), '<h1>Tech Center</h1>');
     fs.writeFileSync(path.join(outDir, 'troubleshoot.html'), '<h1>Troubleshoot Hub</h1>');
     fs.writeFileSync(path.join(outDir, 'troubleshoot', 'sample.html'), '<h1>Article</h1>');
     fs.writeFileSync(path.join(outDir, 'deploy', 'sample.html'), '<h1>Deploy</h1>');
+    fs.writeFileSync(path.join(outDir, 'ads', 'sample.html'), '<h1>Ad</h1>');
     fs.writeFileSync(
       path.join(outDir, 'faq', 'what-does-ai-inference-speed.html'),
       '<h1>Canonical FAQ</h1>'
@@ -229,9 +232,19 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
     assert.equal(tsSlash.status, 301);
     assert.equal(tsSlash.location, '/troubleshoot?utm=1');
 
-    // 3. Bare content directory without index (/deploy) returns clean 404, NOT 301 loop.
+    // 3. Remaining technical section roots redirect to filtered Tech Center, while leaf pages stay 200.
     const deployRes = await httpGet(port, '/deploy');
-    assert.equal(deployRes.status, 404);
+    assert.equal(deployRes.status, 301);
+    assert.equal(deployRes.location, '/tech-center?category=deploy');
+    const deploySlash = await httpGet(port, '/deploy/?utm=1');
+    assert.equal(deploySlash.status, 301);
+    assert.equal(deploySlash.location, '/tech-center?category=deploy&utm=1');
+    const deployLeaf = await httpGet(port, '/deploy/sample');
+    assert.equal(deployLeaf.status, 200);
+
+    // 3b. Bare content directory without index or hub (/ads) returns clean 404, NOT 301 loop.
+    const adsRes = await httpGet(port, '/ads');
+    assert.equal(adsRes.status, 404);
 
     // 4. Legacy uppercase & locale-prefixed FAQ URLs return exact 301s.
     const nginxRedirectCases = [

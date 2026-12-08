@@ -277,6 +277,26 @@ async function verifyContainerPublication(surface, outDir) {
       `Runtime bytes differ: ${route}`
     );
   }
+  const sections = 'tutorial troubleshoot deploy glossary reference node model integration dataset api';
+  for (const section of sections.split(' ')) {
+    for (const suffix of ['', '/?utm_source=qa']) {
+      const route = `/${section}${suffix}`;
+      const response = await requestLocal(surface.port, route);
+      assert.equal(response.status, 301, route);
+      assert.equal(
+        response.location,
+        `/tech-center?category=${section}${suffix ? '&utm_source=qa' : ''}`,
+        route
+      );
+      const landing = await requestLocal(surface.port, response.location);
+      assert.equal(landing.status, 200, response.location);
+      assert.deepEqual(landing.body, fs.readFileSync(path.join(outDir, 'tech-center.html')));
+    }
+  }
+  assert.equal((await requestLocal(surface.port, '/ads')).status, 404);
+  const slashContact = await requestLocal(surface.port, '/contact/?utm_source=qa');
+  assert.equal(slashContact.status, 301);
+  assert.equal(slashContact.location, '/contact?utm_source=qa');
   console.log('[verify-url-alias-blackbox] container publication, 404 and security headers passed');
 }
 

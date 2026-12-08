@@ -4,6 +4,13 @@ const os = require('node:os');
 const path = require('node:path');
 const test = require('node:test');
 const { load } = require('js-yaml');
+const {
+  buildLegacyFaqMaps,
+  buildRedirects,
+  parseWorkerRedirectMap,
+  writeCloudflareWorker
+} = require('./lib/redirects');
+const { retainFailureArtifacts } = require('./lib/release-artifacts');
 const { inspectWorkerAssets, verifyWorkerArtifact } = require('./lib/worker-publication');
 const {
   getAvailablePort,
@@ -349,5 +356,97 @@ test('Wrangler serves HTML and TXT as Static Assets without attaching them as Wo
   } finally {
     if (child) await stopWrangler(child);
     fs.rmSync(fixture.root, { recursive: true, force: true });
+  }
+});
+
+test('Generated IO Worker redirects /zh/* to fastgpt.cn and falls back unsupported locales on Wrangler', async () => {
+  const fixture = createWorkerArtifact();
+  let child;
+  try {
+    const projectRoot = path.join(__dirname, '..');
+    fs.writeFileSync(path.join(fixture.outDir, 'price.html'), '<h1>Pricing</h1>');
+    const { ioRedirects } = buildRedirects(projectRoot);
+    const legacyFaqMaps = buildLegacyFaqMaps(projectRoot);
+    writeCloudflareWorker(fixture.outDir, ioRedirects, false, { source: 'test' }, legacyFaqMaps);
+
+    const parsedRedirects = parseWorkerRedirectMap(
+      fs.readFileSync(path.join(fixture.outDir, '_worker.js'), 'utf8')
+    );
+    assert.equal(parsedRedirects.size, ioRedirects.size);
+    assert.equal(
+      parseWorkerRedirectMap(
+        'const redirects = new Map([]);\nconst legacyCnFaqTargets = new Map([["a","b"]]);\n'
+      ).size,
+      0
+    );
+    assert.throws(() => parseWorkerRedirectMap('export default {};'), /no redirect map/i);
+
+    fs.copyFileSync(
+      path.join(projectRoot, 'wrangler.production.json'),
+      path.join(fixture.root, 'wrangler.json')
+    );
+    const port = await getAvailablePort();
+    const runtime = startWrangler(port, path.join(fixture.root, 'state'), fixture.root);
+    child = runtime.child;
+    await waitForWrangler(port, child, runtime.getOutput);
+
+    const zhRedirect = await fetch(`http://127.0.0.1:${port}/zh/price?source=worker-release`, {
+      redirect: 'manual',
+      signal: AbortSignal.timeout(5_000)
+    });
+    assert.equal(zhRedirect.status, 301);
+    assert.equal(
+      zhRedirect.headers.get('location'),
+      'https://fastgpt.cn/price?source=worker-release'
+    );
+
+    const fallback = await fetch(`http://127.0.0.1:${port}/fr/price?source=worker-release`, {
+      redirect: 'manual',
+      signal: AbortSignal.timeout(5_000)
+    });
+    const defaultPrice = await fetch(`http://127.0.0.1:${port}/price`, {
+      redirect: 'manual',
+      signal: AbortSignal.timeout(5_000)
+    });
+    assert.equal(fallback.status, 200);
+    assert.equal(await fallback.text(), await defaultPrice.text());
+  } finally {
+    if (child) await stopWrangler(child);
+    fs.rmSync(fixture.root, { recursive: true, force: true });
+  }
+});
+
+test('retainFailureArtifacts preserves export and Next diagnostics while skipping bulky .next trees', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'fastgpt-failure-artifacts-'));
+  try {
+    const nextDir = path.join(root, '.next');
+    const outDir = path.join(root, 'out');
+    const retainDir = path.join(root, '.release-artifacts');
+    const write = (file, contents) => {
+      fs.mkdirSync(path.dirname(file), { recursive: true });
+      fs.writeFileSync(file, contents);
+    };
+
+    write(path.join(nextDir, 'nginx-redirects.conf'), 'map $uri $locale_redirect_target {}');
+    write(path.join(nextDir, 'routes-manifest.json'), '{}');
+    write(path.join(nextDir, 'cache', 'site-identity.json'), '{"siteVariant":"io"}');
+    write(path.join(nextDir, 'cache', 'webpack', 'client-production', '0.pack'), 'bulky-cache');
+    write(path.join(nextDir, 'server', 'app', 'faq', 'item.html'), 'bulky-server-tree');
+    write(path.join(nextDir, 'static', 'chunks', 'main.js'), 'duplicate-static');
+    write(path.join(outDir, 'index.html'), '<h1>Export</h1>');
+    write(path.join(outDir, '_worker.js'), 'export default {};');
+
+    const retainedPath = retainFailureArtifacts('io', { nextDir, outDir, retainDir });
+    assert.equal(retainedPath, path.join(retainDir, 'io'));
+    assert(fs.existsSync(path.join(retainedPath, '.next', 'nginx-redirects.conf')));
+    assert(fs.existsSync(path.join(retainedPath, '.next', 'routes-manifest.json')));
+    assert(fs.existsSync(path.join(retainedPath, '.next', 'cache', 'site-identity.json')));
+    assert(fs.existsSync(path.join(retainedPath, 'out', 'index.html')));
+    assert(fs.existsSync(path.join(retainedPath, 'out', '_worker.js')));
+    assert(!fs.existsSync(path.join(retainedPath, '.next', 'cache', 'webpack')));
+    assert(!fs.existsSync(path.join(retainedPath, '.next', 'server')));
+    assert(!fs.existsSync(path.join(retainedPath, '.next', 'static')));
+  } finally {
+    fs.rmSync(root, { recursive: true, force: true });
   }
 });

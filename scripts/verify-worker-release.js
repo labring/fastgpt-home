@@ -263,7 +263,15 @@ async function verifyHttpSurface(port, worker, env) {
     );
   }
 
-  const localizedFallback = await request('/zh/price?source=worker-release');
+  const zhRedirect = await request('/zh/price?source=worker-release');
+  assert.equal(zhRedirect.status, 301, 'CN-owned /zh/* redirect status');
+  assert.equal(
+    zhRedirect.headers.get('location'),
+    `${env.cn}/price?source=worker-release`,
+    'CN-owned /zh/* redirect target'
+  );
+
+  const localizedFallback = await request('/fr/price?source=worker-release');
   const defaultPrice = await request('/price');
   assert.equal(localizedFallback.status, 200, 'Locale fallback status');
   assert.equal(

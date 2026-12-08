@@ -1,0 +1,289 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const http = require('node:http');
+const os = require('node:os');
+const path = require('node:path');
+const test = require('node:test');
+const vm = require('node:vm');
+const { spawn, spawnSync } = require('node:child_process');
+const {
+  buildLegacyFaqMaps,
+  buildRedirects,
+  parseNginxRedirectMap,
+  writeCloudflareWorker,
+  writeNginxRedirectMap
+} = require('./lib/redirects');
+
+const ROOT = path.resolve(__dirname, '..');
+
+function getFreePort() {
+  return new Promise((resolve, reject) => {
+    const server = http.createServer();
+    server.once('error', reject);
+    server.listen(0, '127.0.0.1', () => {
+      const { port } = server.address();
+      server.close((err) => (err ? reject(err) : resolve(port)));
+    });
+  });
+}
+
+function httpGet(port, reqPath) {
+  return new Promise((resolve, reject) => {
+    const req = http.request({ hostname: '127.0.0.1', port, path: reqPath, method: 'GET' }, (res) => {
+      const chunks = [];
+      res.on('data', (chunk) => chunks.push(chunk));
+      res.on('end', () =>
+        resolve({
+          status: res.statusCode,
+          location: res.headers.location,
+          body: Buffer.concat(chunks).toString('utf8')
+        })
+      );
+    });
+    req.once('error', reject);
+    req.end();
+  });
+}
+
+test('Cloudflare Worker enforces .io/zh* 301s, /wiki 301, and legacy uppercase/prefixed FAQ 301s', async () => {
+  const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'fastgpt-p0-worker-'));
+  try {
+    const { ioRedirects } = buildRedirects(ROOT);
+    const legacyFaqMaps = buildLegacyFaqMaps(ROOT);
+    writeCloudflareWorker(tempDir, ioRedirects, false, {}, legacyFaqMaps);
+    const workerSource = fs.readFileSync(path.join(tempDir, '_worker.js'), 'utf8');
+    const context = { Headers, Map, Request, Response, URL };
+    vm.runInNewContext(workerSource.replace('export default', 'globalThis.worker ='), context);
+
+    const mockEnv = {
+      ASSETS: {
+        async fetch(request) {
+          const url = new URL(request.url);
+          if (
+            url.pathname === '/faq/how-to-check-the-number' ||
+            url.pathname === '/zh-hant/contact' ||
+            url.pathname === '/price'
+          ) {
+            return new Response(`OK:${url.pathname}`, { status: 200 });
+          }
+          return new Response('Not Found', { status: 404 });
+        }
+      }
+    };
+
+    const redirectCases = [
+      ['/zh', 'https://fastgpt.cn/'],
+      ['/zh/', 'https://fastgpt.cn/'],
+      ['/zh-CN', 'https://fastgpt.cn/'],
+      ['/zh-CN/?utm_source=test', 'https://fastgpt.cn/?utm_source=test'],
+      ['/zh/price?utm_source=test', 'https://fastgpt.cn/price?utm_source=test'],
+      ['/zh//evil.com/path', 'https://fastgpt.cn/evil.com/path'],
+      ['/wiki', 'https://fastgpt.cn/wiki'],
+      ['/wiki/', 'https://fastgpt.cn/wiki'],
+      ['/en', 'https://fastgpt.io/'],
+      [
+        '/en/faq/How-can-AI-Agents-ensure',
+        'https://fastgpt.io/faq/how-can-ai-agents-ensure-the-immutability-of-log-audits'
+      ],
+      [
+        '/en/faq/How-to-make-AI-write',
+        'https://fastgpt.io/faq/how-to-make-ai-write-attractive-titles'
+      ],
+      [
+        '/en/faq/How-AI-Helps-Reduce-Transportation',
+        'https://fastgpt.io/faq/how-ai-helps-reduce-transportation'
+      ],
+      [
+        '/ja/faq/What-does-AI-inference-speed',
+        'https://fastgpt.io/faq/what-does-ai-inference-speed'
+      ],
+      [
+        '/zh/faq/How-to-quickly-create-a?from=legacy',
+        'https://fastgpt.cn/faq/how-to-quickly-create-a-demo-prototype-using-ai?from=legacy'
+      ],
+      ['/en/faq/Non-Existent-Legacy-Slug', 'https://fastgpt.io/faq'],
+      ['/zh/faq/Non-Existent-Legacy-Slug', 'https://fastgpt.cn/faq']
+    ];
+
+    for (const [reqPath, expectedLocation] of redirectCases) {
+      const res = await context.worker.fetch(new Request(`https://fastgpt.io${reqPath}`), mockEnv);
+      assert.equal(res.status, 301, `Expected 301 for ${reqPath}`);
+      assert.equal(res.headers.get('location'), expectedLocation, `Location mismatch for ${reqPath}`);
+    }
+
+    // Traditional Chinese on fastgpt.io must NOT be caught by /zh redirect rules.
+    const zhHantRes = await context.worker.fetch(
+      new Request('https://fastgpt.io/zh-hant/contact'),
+      mockEnv
+    );
+    assert.equal(zhHantRes.status, 200);
+
+    // Canonical lowercase FAQ must remain HTTP 200.
+    const canonicalFaqRes = await context.worker.fetch(
+      new Request('https://fastgpt.io/faq/how-to-check-the-number'),
+      mockEnv
+    );
+    assert.equal(canonicalFaqRes.status, 200);
+
+    // Lowercase non-existent FAQ must remain real 404.
+    const missingLowerRes = await context.worker.fetch(
+      new Request('https://fastgpt.io/faq/definitely-missing-lower-slug'),
+      mockEnv
+    );
+    assert.equal(missingLowerRes.status, 404);
+  } finally {
+    fs.rmSync(tempDir, { recursive: true, force: true });
+  }
+});
+
+test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves legacy FAQ 301s', async () => {
+  const probe = spawnSync('nginx', ['-v'], { encoding: 'utf8' });
+  if (probe.error || probe.status !== 0) {
+    assert.fail('nginx binary is required to verify production CN routing');
+  }
+
+  const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'fastgpt-p0-nginx-'));
+  let child;
+  try {
+    const outDir = path.join(tempDir, 'out');
+    const nextDir = path.join(tempDir, '.next');
+    fs.mkdirSync(path.join(outDir, 'troubleshoot'), { recursive: true });
+    fs.mkdirSync(path.join(outDir, 'deploy'), { recursive: true });
+    fs.mkdirSync(path.join(outDir, 'ads'), { recursive: true });
+    fs.mkdirSync(path.join(outDir, 'faq'), { recursive: true });
+    fs.writeFileSync(path.join(outDir, 'index.html'), '<h1>Home</h1>');
+    fs.writeFileSync(path.join(outDir, '404.html'), '<h1>404</h1>');
+    fs.writeFileSync(path.join(outDir, 'tech-center.html'), '<h1>Tech Center</h1>');
+    fs.writeFileSync(path.join(outDir, 'troubleshoot.html'), '<h1>Troubleshoot Hub</h1>');
+    fs.writeFileSync(path.join(outDir, 'troubleshoot', 'sample.html'), '<h1>Article</h1>');
+    fs.writeFileSync(path.join(outDir, 'deploy', 'sample.html'), '<h1>Deploy</h1>');
+    fs.writeFileSync(path.join(outDir, 'ads', 'sample.html'), '<h1>Ad</h1>');
+    fs.writeFileSync(
+      path.join(outDir, 'faq', 'what-does-ai-inference-speed.html'),
+      '<h1>Canonical FAQ</h1>'
+    );
+
+    const { cnRedirects } = buildRedirects(ROOT);
+    const legacyFaqMaps = buildLegacyFaqMaps(ROOT);
+    writeNginxRedirectMap(nextDir, cnRedirects, {}, legacyFaqMaps);
+
+    // Verify parseNginxRedirectMap stays strictly scoped to $locale_redirect_target.
+    const parsedMap = parseNginxRedirectMap(
+      fs.readFileSync(path.join(nextDir, 'nginx-redirects.conf'), 'utf8')
+    );
+    assert.equal(parsedMap.size, cnRedirects.size);
+
+    const port = await getFreePort();
+    const nginxSite = fs
+      .readFileSync(path.join(ROOT, 'nginx.conf'), 'utf8')
+      .replace('listen 80;', `listen 127.0.0.1:${port};`)
+      .replace('root /usr/share/nginx/html;', `root ${JSON.stringify(outDir)};`)
+      .replace(
+        'include /etc/nginx/generated-redirects.conf;',
+        `include ${JSON.stringify(path.join(nextDir, 'nginx-redirects.conf'))};`
+      )
+      .replaceAll(
+        'include /etc/nginx/security-headers.conf;',
+        `include ${JSON.stringify(path.join(ROOT, 'nginx-security-headers.conf'))};`
+      )
+      .replaceAll(
+        'include /etc/nginx/embeddable-security-headers.conf;',
+        `include ${JSON.stringify(path.join(ROOT, 'nginx-embeddable-security-headers.conf'))};`
+      );
+
+    const confPath = path.join(tempDir, 'main.conf');
+    fs.writeFileSync(
+      confPath,
+      [
+        `error_log ${JSON.stringify(path.join(tempDir, 'error.log'))};`,
+        `pid ${JSON.stringify(path.join(tempDir, 'nginx.pid'))};`,
+        'events {}',
+        'http {',
+        `  access_log ${JSON.stringify(path.join(tempDir, 'access.log'))};`,
+        nginxSite,
+        '}'
+      ].join('\n')
+    );
+
+    const check = spawnSync('nginx', ['-p', tempDir, '-c', confPath, '-t'], { encoding: 'utf8' });
+    assert.equal(check.status, 0, `nginx -t failed:\n${check.stderr}`);
+
+    child = spawn('nginx', ['-p', tempDir, '-c', confPath, '-g', 'daemon off;'], {
+      stdio: 'ignore'
+    });
+    for (let i = 0; i < 40; i += 1) {
+      try {
+        await httpGet(port, '/');
+        break;
+      } catch {
+        await new Promise((r) => setTimeout(r, 50));
+      }
+    }
+
+    // 1. Root & /troubleshoot hub return 200 with 0 redirects.
+    const homeRes = await httpGet(port, '/');
+    assert.equal(homeRes.status, 200);
+    const tsRes = await httpGet(port, '/troubleshoot');
+    assert.equal(tsRes.status, 200);
+    assert(tsRes.body.includes('Troubleshoot Hub'));
+
+    // 2. Trailing slash strips via relative Location (never downgrading to http://) and keeps query.
+    const tsSlash = await httpGet(port, '/troubleshoot/?utm=1');
+    assert.equal(tsSlash.status, 301);
+    assert.equal(tsSlash.location, '/troubleshoot?utm=1');
+
+    // 3. Remaining technical section roots redirect to filtered Tech Center, while leaf pages stay 200.
+    const deployRes = await httpGet(port, '/deploy');
+    assert.equal(deployRes.status, 301);
+    assert.equal(deployRes.location, '/tech-center?category=deploy');
+    const deploySlash = await httpGet(port, '/deploy/?utm=1');
+    assert.equal(deploySlash.status, 301);
+    assert.equal(deploySlash.location, '/tech-center?category=deploy&utm=1');
+    const deployLeaf = await httpGet(port, '/deploy/sample');
+    assert.equal(deployLeaf.status, 200);
+
+    // 3b. Bare content directory without index or hub (/ads) returns clean 404, NOT 301 loop.
+    const adsRes = await httpGet(port, '/ads');
+    assert.equal(adsRes.status, 404);
+
+    // 4. Legacy uppercase & locale-prefixed FAQ URLs return exact 301s.
+    const nginxRedirectCases = [
+      ['/en', 'https://fastgpt.io/'],
+      ['/zh', 'https://fastgpt.cn/'],
+      ['/zh-CN', 'https://fastgpt.cn/'],
+      [
+        '/ja/faq/What-does-AI-inference-speed',
+        'https://fastgpt.cn/faq/what-does-ai-inference-speed'
+      ],
+      [
+        '/zh/faq/How-to-quickly-create-a?k=1',
+        'https://fastgpt.cn/faq/how-to-quickly-create-a-demo-prototype-using-ai?k=1'
+      ],
+      [
+        '/en/faq/How-Enterprises-Can-Plan-the',
+        'https://fastgpt.io/faq/how-enterprises-can-plan-the-security-architecture-of-ai-agents'
+      ],
+      [
+        '/faq/What-does-AI-inference-speed',
+        'https://fastgpt.cn/faq/what-does-ai-inference-speed'
+      ],
+      ['/zh/faq/Deleted-Historical-Slug', 'https://fastgpt.cn/faq'],
+      ['/en/faq/Deleted-Historical-Slug', 'https://fastgpt.io/faq']
+    ];
+    for (const [reqPath, expectedLocation] of nginxRedirectCases) {
+      const res = await httpGet(port, reqPath);
+      assert.equal(res.status, 301, `Expected 301 for ${reqPath}`);
+      assert.equal(res.location, expectedLocation, `Location mismatch for ${reqPath}`);
+    }
+
+    // 5. Canonical lowercase FAQ stays HTTP 200.
+    const canonicalRes = await httpGet(port, '/faq/what-does-ai-inference-speed');
+    assert.equal(canonicalRes.status, 200);
+  } finally {
+    if (child && child.exitCode === null) {
+      child.kill('SIGTERM');
+      await new Promise((resolve) => child.once('exit', resolve));
+    }
+    fs.rmSync(tempDir, { recursive: true, force: true });
+  }
+});

@@ -3,6 +3,7 @@ import 'server-only';
 import type { Metadata } from 'next';
 import { faqContentLocaleCodes, getFaqRouteKey, resolveFaqLocale } from '@/faq';
 import { getLocaleHreflang, getOwnedFaqUrl, isPreviewSite } from '@/lib/siteRouting';
+import { expandChineseHreflangAliases } from '@/lib/seo';
 import { getDefaultLocalePath } from '@/lib/clientNavigation';
 import type { LanguageSwitchPaths } from '@/lib/languageNavigation';
 
@@ -67,6 +68,6 @@ export function getFaqAlternates(
 
   return {
     canonical,
-    languages
+    languages: expandChineseHreflangAliases(languages)
   };
 }

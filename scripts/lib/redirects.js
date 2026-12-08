@@ -258,6 +258,50 @@ function compareRedirectEntries([left], [right]) {
   return left < right ? -1 : left > right ? 1 : 0;
 }
 
+function buildLegacyFaqMaps(rootDir, env = process.env) {
+  const { readUrlAliasAuthority } = require('./url-alias-authority');
+  const { cn: cnUrl, io: ioUrl } = getProductionBaseUrls(env);
+  const { chinese, english } = getPublishedFaqIds(rootDir);
+  const authority = readUrlAliasAuthority(rootDir);
+  const cnPublished = new Set(chinese);
+  const enPublished = new Set(english);
+  const cnFaqMap = new Map();
+  const enFaqMap = new Map();
+
+  for (const slug of chinese) {
+    cnFaqMap.set(slug.toLowerCase(), `${cnUrl}/faq/${encodeURIComponent(slug)}`);
+  }
+  for (const slug of english) {
+    enFaqMap.set(slug.toLowerCase(), `${ioUrl}/faq/${encodeURIComponent(slug)}`);
+  }
+
+  for (const record of authority.records) {
+    const sourceMatch = record.sourcePath.match(/^\/(?:(?:en|zh|zh-cn|ja)\/)?faq\/([^/]+)$/i);
+    const targetMatch = record.targetPath.match(/^\/faq\/([^/]+)$/);
+    if (!sourceMatch || !targetMatch) continue;
+    const sourceKey = sourceMatch[1].toLowerCase();
+    const targetSlug = targetMatch[1];
+
+    if (record.targetHost === 'fastgpt.cn') {
+      if (!cnFaqMap.has(sourceKey)) {
+        cnFaqMap.set(sourceKey, `${cnUrl}${record.targetPath}`);
+      }
+      if (enPublished.has(targetSlug) && !enFaqMap.has(sourceKey)) {
+        enFaqMap.set(sourceKey, `${ioUrl}/faq/${encodeURIComponent(targetSlug)}`);
+      }
+    } else if (record.targetHost === 'fastgpt.io') {
+      if (!enFaqMap.has(sourceKey)) {
+        enFaqMap.set(sourceKey, `${ioUrl}${record.targetPath}`);
+      }
+      if (cnPublished.has(targetSlug) && !cnFaqMap.has(sourceKey)) {
+        cnFaqMap.set(sourceKey, `${cnUrl}/faq/${encodeURIComponent(targetSlug)}`);
+      }
+    }
+  }
+
+  return { cnUrl, ioUrl, cnFaqMap, enFaqMap };
+}
+
 function buildRedirects(rootDir, env = process.env) {
   const { buildUrlAliasProjection, readUrlAliasAuthority } = require('./url-alias-authority');
   const { cn: cnUrl, io: ioUrl } = getProductionBaseUrls(env);
@@ -271,6 +315,26 @@ function buildRedirects(rootDir, env = process.env) {
   addRedirect(ioRedirects, '/docs', 'https://doc.fastgpt.io/docs/introduction');
   addRedirect(cnRedirects, '/docs/:path*', 'https://doc.fastgpt.cn/docs/:path*');
   addRedirect(ioRedirects, '/docs/:path*', 'https://doc.fastgpt.io/docs/:path*');
+
+  // Enforce production locale ownership on legacy prefixed roots and CN-only /wiki (ADR 0002).
+  addRedirect(ioRedirects, '/zh', `${cnUrl}/`);
+  addRedirect(ioRedirects, '/zh-CN', `${cnUrl}/`);
+  addRedirect(ioRedirects, '/zh-cn', `${cnUrl}/`);
+  addRedirect(ioRedirects, '/wiki', `${cnUrl}/wiki`);
+  addRedirect(ioRedirects, '/en', `${ioUrl}/`);
+  addRedirect(ioRedirects, '/en/faq', `${ioUrl}/faq`);
+  addRedirect(ioRedirects, '/zh/faq', `${cnUrl}/faq`);
+  addRedirect(ioRedirects, '/zh-CN/faq', `${cnUrl}/faq`);
+  addRedirect(ioRedirects, '/zh-cn/faq', `${cnUrl}/faq`);
+
+  addRedirect(cnRedirects, '/en', `${ioUrl}/`);
+  addRedirect(cnRedirects, '/en/faq', `${ioUrl}/faq`);
+  addRedirect(cnRedirects, '/zh', `${cnUrl}/`);
+  addRedirect(cnRedirects, '/zh-CN', `${cnUrl}/`);
+  addRedirect(cnRedirects, '/zh-cn', `${cnUrl}/`);
+  addRedirect(cnRedirects, '/zh/faq', `${cnUrl}/faq`);
+  addRedirect(cnRedirects, '/zh-CN/faq', `${cnUrl}/faq`);
+  addRedirect(cnRedirects, '/zh-cn/faq', `${cnUrl}/faq`);
 
   for (const [source, targetPath] of getRetiredDeepContentRedirects()) {
     addRedirect(cnRedirects, source, `${cnUrl}${targetPath}`);
@@ -290,10 +354,58 @@ function buildRedirects(rootDir, env = process.env) {
   return { cnRedirects, ioRedirects };
 }
 
-function writeCloudflareWorker(outDir, redirects, noindex, metadata = {}) {
+function writeCloudflareWorker(outDir, redirects, noindex, metadata = {}, legacyFaqMaps = null) {
   const redirectEntries = JSON.stringify([...redirects].sort(compareRedirectEntries));
+  const cnOrigin = legacyFaqMaps?.cnUrl || 'https://fastgpt.cn';
+  const ioOrigin = legacyFaqMaps?.ioUrl || 'https://fastgpt.io';
+  const cnFaqEntries = JSON.stringify(
+    legacyFaqMaps?.cnFaqMap ? [...legacyFaqMaps.cnFaqMap].sort(compareRedirectEntries) : []
+  );
+  const enFaqEntries = JSON.stringify(
+    legacyFaqMaps?.enFaqMap ? [...legacyFaqMaps.enFaqMap].sort(compareRedirectEntries) : []
+  );
+  const legacyRuntimeLogic = noindex
+    ? ''
+    : `
+    const zhRootMatch = url.pathname.match(/^\\/zh(?:-cn)?\\/?$/i);
+    if (zhRootMatch) {
+      const redirectUrl = new URL('/', cnOrigin);
+      redirectUrl.search = url.search;
+      return Response.redirect(redirectUrl, 301);
+    }
+
+    const zhSubMatch = url.pathname.match(/^\\/zh(?:-cn)?\\/(.+?)\\/?$/i);
+    if (zhSubMatch) {
+      const normalizedRest = zhSubMatch[1].replace(/^\\/+/, '');
+      const subPath = normalizedRest ? '/' + normalizedRest : '/';
+      const zhFaqMatch = subPath.match(/^\\/faq\\/([^/]+)$/i);
+      const targetUrl = zhFaqMatch
+        ? legacyCnFaqTargets.get(zhFaqMatch[1].toLowerCase()) || \`\${cnOrigin}/faq\`
+        : new URL(subPath, cnOrigin).toString();
+      const redirectUrl = new URL(targetUrl);
+      redirectUrl.search = url.search;
+      return Response.redirect(redirectUrl, 301);
+    }
+
+    const legacyFaqMatch = url.pathname.match(/^\\/(?:(en|ja)\\/)?faq\\/([^/]+?)\\/?$/i);
+    if (legacyFaqMatch) {
+      const prefixLocale = legacyFaqMatch[1];
+      const rawSlug = legacyFaqMatch[2];
+      const slugLower = rawSlug.toLowerCase();
+      if (prefixLocale || rawSlug !== slugLower) {
+        const targetUrl = legacyEnFaqTargets.get(slugLower) || \`\${ioOrigin}/faq\`;
+        const redirectUrl = new URL(targetUrl);
+        redirectUrl.search = url.search;
+        return Response.redirect(redirectUrl, 301);
+      }
+    }
+`;
   const worker = `const redirectAuthority = ${JSON.stringify(metadata)};
 const redirects = new Map(${redirectEntries});
+const cnOrigin = ${JSON.stringify(cnOrigin)};
+const ioOrigin = ${JSON.stringify(ioOrigin)};
+const legacyCnFaqTargets = new Map(${cnFaqEntries});
+const legacyEnFaqTargets = new Map(${enFaqEntries});
 
 export default {
   async fetch(request, env) {
@@ -310,7 +422,7 @@ export default {
       redirectUrl.search = url.search;
       return Response.redirect(redirectUrl, 301);
     }
-
+${legacyRuntimeLogic}
     let response = await env.ASSETS.fetch(request);
     if (response.status === 404) {
       const match = url.pathname.match(/^\\/[a-z]{2}(?:-[a-z]{2,8})?(?=\\/|$)(.*)$/i);
@@ -340,7 +452,11 @@ export default {
   fs.writeFileSync(path.join(outDir, '_worker.js'), worker);
 }
 
-function writeNginxRedirectMap(nextDir, redirects, metadata = {}) {
+function escapeNginxQuoted(value) {
+  return String(value).replace(/\\/g, '\\\\').replace(/"/g, '\\"');
+}
+
+function writeNginxRedirectMap(nextDir, redirects, metadata = {}, legacyFaqMaps = null) {
   const lines = [
     `# URL Alias Authority: ${metadata.authorityDigest || 'untracked'}; sources=${
       metadata.authoritySourceCount || 0
@@ -389,15 +505,58 @@ function writeNginxRedirectMap(nextDir, redirects, metadata = {}) {
     lines.push(`  ${key} "${target}";`);
   }
   lines.push('}', '');
+
+  const cnOrigin = legacyFaqMaps?.cnUrl || 'https://fastgpt.cn';
+  const ioOrigin = legacyFaqMaps?.ioUrl || 'https://fastgpt.io';
+  lines.push(
+    'map $uri $legacy_faq_slug {',
+    '  default "";',
+    '  ~*^/(?:zh|zh-cn|en|ja)/faq/([^/]+)/?$ $1;',
+    '  ~^/faq/([^/]*[A-Z][^/]*)/?$ $1;',
+    '}',
+    '',
+    'map $legacy_faq_slug $legacy_cn_faq_target {',
+    `  default "${escapeNginxQuoted(`${cnOrigin}/faq`)}";`
+  );
+  if (legacyFaqMaps?.cnFaqMap) {
+    for (const [slugLower, target] of [...legacyFaqMaps.cnFaqMap].sort(compareRedirectEntries)) {
+      lines.push(`  "${escapeNginxQuoted(slugLower)}" "${escapeNginxQuoted(target)}";`);
+    }
+  }
+  lines.push(
+    '}',
+    '',
+    'map $legacy_faq_slug $legacy_en_faq_target {',
+    `  default "${escapeNginxQuoted(`${ioOrigin}/faq`)}";`
+  );
+  if (legacyFaqMaps?.enFaqMap) {
+    for (const [slugLower, target] of [...legacyFaqMaps.enFaqMap].sort(compareRedirectEntries)) {
+      lines.push(`  "${escapeNginxQuoted(slugLower)}" "${escapeNginxQuoted(target)}";`);
+    }
+  }
+  lines.push(
+    '}',
+    '',
+    'map $uri $legacy_faq_redirect_target {',
+    '  default "";',
+    '  ~*^/en/faq/[^/]+/?$ $legacy_en_faq_target;',
+    '  ~*^/(?:zh|zh-cn|ja)/faq/[^/]+/?$ $legacy_cn_faq_target;',
+    '  ~^/faq/[^/]*[A-Z][^/]*/?$ $legacy_cn_faq_target;',
+    '}',
+    ''
+  );
+
   fs.mkdirSync(nextDir, { recursive: true });
   fs.writeFileSync(path.join(nextDir, 'nginx-redirects.conf'), lines.join('\n'));
 }
 
 function parseNginxRedirectMap(content) {
+  const primaryBlock =
+    content.match(/map \$uri \$locale_redirect_target \{([\s\S]*?)^\}/m)?.[1] ?? content;
   const literal = new Map(
-    [...content.matchAll(/^  "([^"]+)" "([^"]+)";$/gm)].map((match) => [match[1], match[2]]),
+    [...primaryBlock.matchAll(/^  "([^"]+)" "([^"]+)";$/gm)].map((match) => [match[1], match[2]]),
   );
-  const patterns = [...content.matchAll(/^  ~\^(.*)\$ "([^"]+)";$/gm)].map((match) => ({
+  const patterns = [...primaryBlock.matchAll(/^  ~\^(.*)\$ "([^"]+)";$/gm)].map((match) => ({
     pattern: new RegExp(`^${match[1]}$`),
     target: match[2],
   }));
@@ -421,6 +580,7 @@ function parseNginxRedirectMap(content) {
 }
 
 module.exports = {
+  buildLegacyFaqMaps,
   buildRedirects,
   getFaqRedirectProjection,
   getPublishedFaqIds,

@@ -177,8 +177,20 @@ function verifyNginxHeaders() {
     'Nginx is missing the generated redirect map'
   );
   assert(
+    nginxConfig.includes('absolute_redirect off;'),
+    'Nginx must keep relative redirects scheme-safe behind TLS termination'
+  );
+  assert(
+    nginxConfig.includes('return 301 $1$is_args$args;'),
+    'Nginx trailing-slash redirect must preserve query parameters'
+  );
+  assert(
     nginxConfig.includes('return 301 $locale_redirect_target$is_args$args;'),
     'Nginx must preserve query parameters on canonical redirects'
+  );
+  assert(
+    nginxConfig.includes('return 301 $legacy_faq_redirect_target$is_args$args;'),
+    'Nginx must redirect legacy uppercase and locale-prefixed FAQ paths'
   );
   assert(
     nginxConfig.includes('$locale_fallback_path'),
@@ -186,9 +198,9 @@ function verifyNginxHeaders() {
   );
   assert(
     nginxConfig.includes(
-      'try_files $uri $uri.html $locale_fallback_path $locale_fallback_path.html $locale_fallback_path/ $uri/ =404;'
+      'try_files $uri $uri.html $uri/index.html $locale_fallback_path $locale_fallback_path.html $locale_fallback_path/index.html =404;'
     ),
-    'Nginx locale fallback must run before a locale asset directory can redirect'
+    'Nginx try_files must check explicit index.html rather than bare directories to avoid redirect loops'
   );
   assert(nginxConfig.includes('map_hash_bucket_size 256;'), 'Nginx map hash bucket is too small');
   assert(nginxConfig.includes('map_hash_max_size 16384;'), 'Nginx map hash table is too small');
@@ -217,16 +229,19 @@ async function verifyCloudflareRedirects() {
   if (variant === 'preview') {
     assert(worker.includes("X-Robots-Tag', 'noindex, nofollow"));
   } else {
-    assert(!redirects.has('/zh'), 'Worker redirects /zh to another domain');
-    assert(!redirects.has('/en'), 'Worker redirects /en to another domain');
+    assert.equal(redirects.get('/zh'), 'https://fastgpt.cn/', 'Worker must 301 /zh to fastgpt.cn');
+    assert.equal(redirects.get('/zh-CN'), 'https://fastgpt.cn/', 'Worker must 301 /zh-CN to fastgpt.cn');
+    assert.equal(redirects.get('/wiki'), 'https://fastgpt.cn/wiki', 'Worker must 301 /wiki to fastgpt.cn');
+    assert.equal(redirects.get('/en'), 'https://fastgpt.io/', 'Worker must 301 /en to fastgpt.io');
     assert(worker.includes("fallbackUrl.pathname = match[1] || '/';"));
   }
 
   const context = { Headers, Map, Request, Response, URL };
   vm.runInNewContext(worker.replace('export default', 'globalThis.worker ='), context);
   const requests = [];
+  const fallbackProbePath = variant === 'preview' ? '/zh/price?source=locale-fallback-test' : '/fr/price?source=locale-fallback-test';
   const response = await context.worker.fetch(
-    new Request(`${baseUrl}/zh/price?source=locale-fallback-test`),
+    new Request(`${baseUrl}${fallbackProbePath}`),
     {
       ASSETS: {
         async fetch(request) {
@@ -242,9 +257,29 @@ async function verifyCloudflareRedirects() {
   assert.equal(response.status, 200, 'Worker did not serve the default-language route');
   assert.equal(await response.text(), 'default language');
   assert.deepEqual(requests, [
-    '/zh/price?source=locale-fallback-test',
+    fallbackProbePath,
     '/price?source=locale-fallback-test'
   ]);
+  if (variant === 'io') {
+    const zhSubResponse = await context.worker.fetch(
+      new Request(`${baseUrl}/zh/price?source=locale-redirect-test`),
+      { ASSETS: { async fetch() { return new Response('unexpected', { status: 500 }); } } }
+    );
+    assert.equal(zhSubResponse.status, 301);
+    assert.equal(
+      zhSubResponse.headers.get('location'),
+      'https://fastgpt.cn/price?source=locale-redirect-test'
+    );
+    const legacyFaqResponse = await context.worker.fetch(
+      new Request(`${baseUrl}/en/faq/How-to-Check-the-Number?utm_source=test`),
+      { ASSETS: { async fetch() { return new Response('unexpected', { status: 500 }); } } }
+    );
+    assert.equal(legacyFaqResponse.status, 301);
+    assert.equal(
+      legacyFaqResponse.headers.get('location'),
+      'https://fastgpt.io/faq/how-to-check-the-number?utm_source=test'
+    );
+  }
   if (variant === 'preview') {
     const previewHtml = await context.worker.fetch(new Request(`${baseUrl}/en/contact`), {
       ASSETS: {

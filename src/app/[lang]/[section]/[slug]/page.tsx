@@ -11,6 +11,7 @@ import {
 import { normalizeLocale } from '@/lib/locales';
 import { techPublishedLocaleCodes, type TechPublishedLocale } from '@/lib/publishedLocales';
 import { currentSiteVariant, getLocaleHreflang, getOwnedLocaleUrl } from '@/lib/siteRouting';
+import { expandChineseHreflangAliases } from '@/lib/seo';
 import { getTechnicalCanonicalUrl } from '@/lib/technicalRouting';
 
 type TechArticleRouteParams = {
@@ -92,15 +93,17 @@ export async function generateMetadata({
         : { index: true, follow: true },
     alternates: {
       canonical,
-      languages: Object.fromEntries([
-        ...article.publishedLocales.map((publishedLocale) => [
-          getLocaleHreflang(publishedLocale),
-          getOwnedLocaleUrl(publishedLocale, `/${section}/${slug}`)
-        ]),
-        ...(article.publishedLocales.includes('en')
-          ? [['x-default', getOwnedLocaleUrl('en', `/${section}/${slug}`)]]
-          : [])
-      ])
+      languages: expandChineseHreflangAliases(
+        Object.fromEntries([
+          ...article.publishedLocales.map((publishedLocale) => [
+            getLocaleHreflang(publishedLocale),
+            getOwnedLocaleUrl(publishedLocale, `/${section}/${slug}`)
+          ]),
+          ...(article.publishedLocales.includes('en')
+            ? [['x-default', getOwnedLocaleUrl('en', `/${section}/${slug}`)]]
+            : [])
+        ])
+      )
     },
     openGraph: {
       title,

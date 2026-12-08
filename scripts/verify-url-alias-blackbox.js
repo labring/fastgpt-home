@@ -277,7 +277,7 @@ async function verifyContainerPublication(surface, outDir) {
       `Runtime bytes differ: ${route}`
     );
   }
-  const sections = 'tutorial troubleshoot deploy glossary reference node model integration dataset api';
+  const sections = 'tutorial deploy glossary reference node model integration dataset api';
   for (const section of sections.split(' ')) {
     for (const suffix of ['', '/?utm_source=qa']) {
       const route = `/${section}${suffix}`;
@@ -293,6 +293,16 @@ async function verifyContainerPublication(surface, outDir) {
       assert.deepEqual(landing.body, fs.readFileSync(path.join(outDir, 'tech-center.html')));
     }
   }
+  const troubleshootResponse = await requestLocal(surface.port, '/troubleshoot');
+  assert.equal(troubleshootResponse.status, 200, '/troubleshoot');
+  assert.deepEqual(
+    troubleshootResponse.body,
+    fs.readFileSync(path.join(outDir, 'troubleshoot.html')),
+    'Runtime bytes differ: /troubleshoot'
+  );
+  const slashTroubleshoot = await requestLocal(surface.port, '/troubleshoot/?utm_source=qa');
+  assert.equal(slashTroubleshoot.status, 301, '/troubleshoot/?utm_source=qa');
+  assert.equal(slashTroubleshoot.location, '/troubleshoot?utm_source=qa');
   assert.equal((await requestLocal(surface.port, '/ads')).status, 404);
   const slashContact = await requestLocal(surface.port, '/contact/?utm_source=qa');
   assert.equal(slashContact.status, 301);

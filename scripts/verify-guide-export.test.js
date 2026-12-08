@@ -53,6 +53,8 @@ function alternates(slug) {
   const route = slug ? `/guide/${slug}` : '/guide';
   return [
     ['zh-CN', `https://fastgpt.cn${route}`],
+    ['zh', `https://fastgpt.cn${route}`],
+    ['zh-Hans', `https://fastgpt.cn${route}`],
     ['en', `https://fastgpt.io${route}`],
     ['x-default', `https://fastgpt.io${route}`]
   ]

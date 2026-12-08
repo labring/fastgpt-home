@@ -218,6 +218,10 @@ function expectedAlternateMap(locale, contentId, byContentId, chinese) {
     else map['zh-CN'] = routeUrl('zh', contentId);
     map['x-default'] = routeUrl('en', byContentId.get(contentId).canonicalSlug);
   }
+  if (map['zh-CN']) {
+    map.zh = map['zh-CN'];
+    map['zh-Hans'] = map['zh-CN'];
+  }
   return map;
 }
 

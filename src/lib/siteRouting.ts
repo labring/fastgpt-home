@@ -101,6 +101,18 @@ export function getOwnedFaqUrl(locale: string, faqId?: string) {
   )}`;
 }
 
+export function getOwnedFaqCategoryPath(locale: string, slug: string) {
+  return getOwnedLocalePath(locale, `/faq/category/${encodeURIComponent(slug)}`);
+}
+
+export function getOwnedFaqCategoryUrl(locale: string, slug: string) {
+  const normalizedLocale = normalizeLocale(locale);
+  return `${getSiteBaseUrl(getLocaleOwner(normalizedLocale))}${getOwnedFaqCategoryPath(
+    normalizedLocale,
+    slug
+  )}`;
+}
+
 function parseSiteVariant(value: string | undefined, homeUrl: string | undefined): SiteVariant {
   const configured = value?.trim();
   if (configured) {

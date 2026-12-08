@@ -3,6 +3,7 @@ import 'server-only';
 import fs from 'node:fs';
 import { cache } from 'react';
 import stageReturns from '@/content/tech-center/stage-returns.json';
+import generatedLastmod from '@/content/tech-center/generated-lastmod.json';
 import path from 'node:path';
 import {
   TECH_ENTRIES,
@@ -244,12 +245,30 @@ export function getTechArticle(section: string, slug: string, locale: TechPublis
   return entry ? readTechArticle(entry) : null;
 }
 
-export function getTechArticleLastModified(article: TechEntry): Date | undefined {
-  if (article.dateModified) return new Date(`${article.dateModified}T00:00:00Z`);
-  if (article.sourceType !== '深度场景内容') return undefined;
+const generatedLastmodBySlug: Record<string, string> =
+  generatedLastmod && typeof generatedLastmod === 'object'
+    ? (generatedLastmod as Record<string, string>)
+    : {};
 
-  const dateModified = readTechArticle(article).dateModified;
-  return dateModified ? new Date(`${dateModified}T00:00:00Z`) : undefined;
+function parseLastModified(value: string | undefined): Date | undefined {
+  if (typeof value !== 'string') return undefined;
+  const trimmed = value.trim();
+  if (!trimmed) return undefined;
+  const candidate = /^\d{4}-\d{2}-\d{2}$/.test(trimmed) ? `${trimmed}T00:00:00Z` : trimmed;
+  const parsed = new Date(candidate);
+  return Number.isFinite(parsed.getTime()) ? parsed : undefined;
+}
+
+export function getTechArticleLastModified(article: TechEntry): Date | undefined {
+  const fromEntry = parseLastModified(article.dateModified);
+  if (fromEntry) return fromEntry;
+
+  if (article.sourceType === '深度场景内容') {
+    const fromMarkdown = parseLastModified(readTechArticle(article).dateModified);
+    if (fromMarkdown) return fromMarkdown;
+  }
+
+  return parseLastModified(generatedLastmodBySlug[article.slug]);
 }
 
 export function getTechCenterLastModified(locale?: TechPublishedLocale): Date | undefined {

@@ -2,7 +2,12 @@ import 'server-only';
 
 import type { Metadata } from 'next';
 import { faqContentLocaleCodes, getFaqRouteKey, resolveFaqLocale } from '@/faq';
-import { getLocaleHreflang, getOwnedFaqUrl, isPreviewSite } from '@/lib/siteRouting';
+import {
+  getLocaleHreflang,
+  getOwnedFaqCategoryUrl,
+  getOwnedFaqUrl,
+  isPreviewSite
+} from '@/lib/siteRouting';
 import { expandChineseHreflangAliases } from '@/lib/seo';
 import { getDefaultLocalePath } from '@/lib/clientNavigation';
 import type { LanguageSwitchPaths } from '@/lib/languageNavigation';
@@ -64,6 +69,53 @@ export function getFaqAlternates(
     : null;
   if (contentId ? englishRouteKey : publishedLocales.includes('en')) {
     languages['x-default'] = getOwnedFaqUrl('en', englishRouteKey || undefined);
+  }
+
+  return {
+    canonical,
+    languages: expandChineseHreflangAliases(languages)
+  };
+}
+
+/** Project FAQ category hub identity into interactive language-switcher URLs. */
+export function getFaqCategoryLanguageSwitchPaths(
+  slug: string,
+  availableLocales: readonly string[]
+): LanguageSwitchPaths {
+  return Object.fromEntries(
+    availableLocales.map((locale) => [
+      locale,
+      isPreviewSite
+        ? getDefaultLocalePath(locale, `/faq/category/${encodeURIComponent(slug)}`)
+        : getOwnedFaqCategoryUrl(locale, slug)
+    ])
+  );
+}
+
+/** Generate canonical and symmetric hreflang metadata for an FAQ category hub page. */
+export function getFaqCategoryAlternates(
+  lang: string,
+  slug: string,
+  availableLocales: readonly string[]
+): Metadata['alternates'] {
+  const currentLocale = resolveFaqLocale(lang);
+  const publishedLocales = Array.from(
+    new Set(
+      availableLocales
+        .map((locale) => resolveFaqLocale(locale))
+        .filter((locale) => faqContentLocaleCodes.includes(locale))
+    )
+  );
+  if (!publishedLocales.includes(currentLocale)) publishedLocales.push(currentLocale);
+
+  const canonical = getOwnedFaqCategoryUrl(currentLocale, slug);
+  const languages = publishedLocales.reduce((acc, locale) => {
+    acc[getLocaleHreflang(locale)] = getOwnedFaqCategoryUrl(locale, slug);
+    return acc;
+  }, {} as Record<string, string>);
+
+  if (publishedLocales.includes('en')) {
+    languages['x-default'] = getOwnedFaqCategoryUrl('en', slug);
   }
 
   return {

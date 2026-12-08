@@ -144,9 +144,15 @@ writeNginxRedirectMap(
   nextDir,
   variant === 'cn' ? cnRedirects : new Map(),
   aliasAuthorityMetadata,
-  variant === 'cn' ? legacyFaqMaps : null
+  variant === 'cn' ? legacyFaqMaps : null,
+  variant === 'io' ? 'io' : 'cn'
 );
 removePath(path.join(outDir, '_redirects'));
+if (variant === 'cn') {
+  removed += removePath(path.join(outDir, 'faq-index.en.json'));
+} else if (variant === 'io') {
+  removed += removePath(path.join(outDir, 'faq-index.zh.json'));
+}
 normalizeNotFoundRobots();
 
 let previewHtmlPatched = 0;
@@ -155,7 +161,7 @@ if (variant === 'preview') {
   writeCloudflareWorker(outDir, new Map(), true, aliasAuthorityMetadata);
   fs.writeFileSync(path.join(outDir, '.assetsignore'), '_worker.js\n');
 } else if (variant === 'io') {
-  writeCloudflareWorker(outDir, ioRedirects, false, aliasAuthorityMetadata, legacyFaqMaps);
+  writeCloudflareWorker(outDir, ioRedirects, false, aliasAuthorityMetadata, legacyFaqMaps, 'io');
   fs.writeFileSync(path.join(outDir, '.assetsignore'), '_worker.js\n');
 }
 

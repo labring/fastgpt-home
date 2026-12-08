@@ -1,6 +1,8 @@
 import { faqContentLocaleCodes, getFaqData, resolveFaqLocale } from '@/faq';
+import { getFaqCategories } from '@/faq/categories';
 import { defaultLocale, getDictionary } from '@/lib/i18n';
 import { getFaqAlternates } from '@/lib/faqSeo';
+import { getFaqCategoryPath } from '@/lib/localizedRoutes';
 import { getRobotsPolicy, localeMap } from '@/lib/seo';
 import {
   currentSiteBaseUrl,
@@ -22,20 +24,23 @@ export default async function FAQPage({ params }: { params: Promise<{ lang?: str
   const dict = await getDictionary(faqLangName);
 
   const faq = getFaqData(faqLangName);
-  const trimmedFaq: Record<string, { Category: string; Question: string; Answers: string }> = {};
-  for (const [id, item] of Object.entries(faq)) {
-    trimmedFaq[id] = {
-      Category: item.Category,
-      Question: item.Question,
-      Answers: item.Answers.substring(0, 100)
-    };
-  }
-  const faqSchemaItems = Object.values(faq)
-    .slice(0, 30)
-    .map((item) => ({
-      question: item.Question,
-      answer: item.Answers
-    }));
+  const faqEntries = Object.entries(faq);
+  const initialFaqs = faqEntries.slice(0, 30).map(([id, item]) => ({
+    id,
+    category: item.Category,
+    question: item.Question,
+    answer: item.Answers.substring(0, 120)
+  }));
+  const categoryDirectory = getFaqCategories(faqLangName).map((category) => ({
+    slug: category.slug,
+    label: category.label,
+    count: category.count,
+    href: getFaqCategoryPath(langName, category.slug)
+  }));
+  const faqSchemaItems = faqEntries.slice(0, 10).map(([, item]) => ({
+    question: item.Question,
+    answer: item.Answers
+  }));
 
   return (
     <div className="home overflow-x-hidden">
@@ -108,7 +113,14 @@ export default async function FAQPage({ params }: { params: Promise<{ lang?: str
             </FadeIn>
           </div>
 
-          <FAQList faqData={trimmedFaq} locale={dict.FAQ} langName={langName} />
+          <FAQList
+            initialFaqs={initialFaqs}
+            categories={categoryDirectory}
+            totalCount={faqEntries.length}
+            indexUrl={`/faq-index.${faqLangName}.json`}
+            locale={dict.FAQ}
+            langName={langName}
+          />
         </div>
       </main>
     </div>

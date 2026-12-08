@@ -111,6 +111,28 @@ function verifyNginxHeaderCoverage(config) {
   }
 }
 
+/** Check the file-only lookup order in the HTML locations that share locale fallback. */
+function verifyNginxHtmlFallback(config) {
+  const locations = [...config.matchAll(/^[ \t]*location[ \t]+([^\n]+?)[ \t]*\{\n([\s\S]*?)^[ \t]*\}/gm)];
+  const htmlLocations = locations.filter(([, selector]) =>
+    selector === '/' || selector.startsWith('~ ^/(?:contact')
+  );
+  assert.equal(htmlLocations.length, 3, 'Expected default, contact and contact embed HTML locations');
+  for (const [, selector, body] of htmlLocations) {
+    const directive = body.match(/^[ \t]*try_files[ \t]+([^;]+);/m);
+    assert.ok(directive, `Missing HTML lookup in Nginx location ${selector}`);
+    assert.deepEqual(
+      directive[1].trim().split(/\s+/),
+      [
+        '$uri', '$uri.html', '$uri/index.html',
+        '$locale_fallback_path', '$locale_fallback_path.html', '$locale_fallback_path/index.html',
+        '=404'
+      ],
+      `Nginx location ${selector} must resolve actual files before the 404 fallback`
+    );
+  }
+}
+
 function verifyNginxHeaders() {
   const headerConfig = fs.readFileSync(path.join(rootDir, 'nginx-security-headers.conf'), 'utf8');
   const embeddableHeaderConfig = fs.readFileSync(
@@ -180,16 +202,7 @@ function verifyNginxHeaders() {
     nginxConfig.includes('return 301 $locale_redirect_target$is_args$args;'),
     'Nginx must preserve query parameters on canonical redirects'
   );
-  assert(
-    nginxConfig.includes('$locale_fallback_path'),
-    'Nginx must internally fall back locale-prefixed routes'
-  );
-  assert(
-    nginxConfig.includes(
-      'try_files $uri $uri.html $locale_fallback_path $locale_fallback_path.html $locale_fallback_path/ $uri/ =404;'
-    ),
-    'Nginx locale fallback must run before a locale asset directory can redirect'
-  );
+  verifyNginxHtmlFallback(nginxConfig);
   assert(nginxConfig.includes('map_hash_bucket_size 256;'), 'Nginx map hash bucket is too small');
   assert(nginxConfig.includes('map_hash_max_size 16384;'), 'Nginx map hash table is too small');
   assert(
@@ -278,4 +291,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { verifyNginxHeaderCoverage };
+module.exports = { verifyNginxHeaderCoverage, verifyNginxHtmlFallback };

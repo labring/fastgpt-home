@@ -21,7 +21,7 @@ const { recordStep, recordVariantOutcome } = require('./lib/release-record');
 const { variantEnvironment } = require('./lib/release-artifacts');
 const { buildOwnerExpectationSet, parseArgs } = require('./verify-faq-metadata');
 const { normalizeFaqMetadataPolicy } = require('./generate-faq-metadata');
-const { verifyNginxHeaderCoverage } = require('./verify-p0');
+const { verifyNginxHeaderCoverage, verifyNginxHtmlFallback } = require('./verify-p0');
 
 const ROOT = path.resolve(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'out');
@@ -125,6 +125,24 @@ test('Nginx security headers follow the active server and cache locations', () =
   assert.throws(
     () => verifyNginxHeaderCoverage(config + '\nlocation /new/ {\nadd_header Cache-Control "public";\n}\n'),
     /Security headers missing from location \/new\//
+  );
+});
+
+test('Nginx HTML fallback checks explicit index files and rejects bare directories', () => {
+  const config = fs.readFileSync(path.join(ROOT, 'nginx.conf'), 'utf8');
+  verifyNginxHtmlFallback(config);
+  verifyNginxHtmlFallback(config.replaceAll('try_files $uri', 'try_files    $uri'));
+  assert.throws(
+    () => verifyNginxHtmlFallback(config.replace('$locale_fallback_path/index.html', '$locale_fallback_path/')),
+    /must resolve actual files/
+  );
+  assert.throws(
+    () => verifyNginxHtmlFallback(config.replace('$uri/index.html ', '')),
+    /must resolve actual files/
+  );
+  assert.throws(
+    () => verifyNginxHtmlFallback(config.replace('$uri $uri.html', '$uri.html $uri')),
+    /must resolve actual files/
   );
 });
 

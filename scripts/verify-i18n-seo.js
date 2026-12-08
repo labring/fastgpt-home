@@ -117,7 +117,9 @@ function getAlternates(html) {
 }
 
 function expectedLocaleUrl(language, pathSuffix = '') {
-  if (language === 'zh-CN') return `${baseUrls.cn}${pathSuffix || '/'}`;
+  if (language === 'zh-CN' || language === 'zh' || language === 'zh-Hans') {
+    return `${baseUrls.cn}${pathSuffix || '/'}`;
+  }
   if (language === 'en') return `${baseUrls.io}${pathSuffix || '/'}`;
   return `${baseUrls.io}${localePaths[language]}${pathSuffix}`;
 }
@@ -142,6 +144,7 @@ function verifyPage(route, locale, pathSuffix, languages) {
   const alternates = getAlternates(html);
   const expectedAlternateLanguages = [
     ...languages,
+    ...(languages.includes('zh-CN') ? ['zh', 'zh-Hans'] : []),
     ...(languages.includes('en') ? ['x-default'] : [])
   ].sort();
   assert.deepEqual(
@@ -149,7 +152,10 @@ function verifyPage(route, locale, pathSuffix, languages) {
     expectedAlternateLanguages,
     `${route} has an unexpected alternate set`
   );
-  for (const language of languages) {
+  for (const language of [
+    ...languages,
+    ...(languages.includes('zh-CN') ? ['zh', 'zh-Hans'] : [])
+  ]) {
     assert.equal(
       normalizeUrl(alternates[language]),
       normalizeUrl(expectedLocaleUrl(language, pathSuffix)),
@@ -187,6 +193,8 @@ function verifyLanguageLinks() {
     const html = resolveHtml(route);
     const alternates = getAlternates(html);
     delete alternates['x-default'];
+    delete alternates.zh;
+    delete alternates['zh-Hans'];
     const anchors = getTags(html, 'a').filter((tag) => getAttribute(tag, 'data-language-switch'));
     const actual = {};
     for (const anchor of anchors) {
@@ -283,12 +291,10 @@ function verifyRedirects() {
     return;
   }
 
-  assert(!redirects.has('/zh'), 'Worker redirects /zh to another domain');
-  assert(!redirects.has('/en'), 'Worker redirects /en to another domain');
-  assert(!redirects.has(`/zh/faq/${faqId}`), 'Worker redirects a locale-prefixed FAQ');
-  assert(!redirects.has('/zh/tech-center'), 'Worker redirects a locale-prefixed tech center');
-  assert(!redirects.has(`/zh${techPath}`), 'Worker redirects a locale-prefixed article');
-  assert(!redirects.has('/zh/faq/not-published'), 'Worker redirects an unpublished FAQ');
+  assert.equal(redirects.get('/zh'), `${baseUrls.cn}/`, 'Worker must redirect /zh to CN');
+  assert.equal(redirects.get('/zh-CN'), `${baseUrls.cn}/`, 'Worker must redirect /zh-CN to CN');
+  assert.equal(redirects.get('/wiki'), `${baseUrls.cn}/wiki`, 'Worker must redirect /wiki to CN');
+  assert.equal(redirects.get('/en'), `${baseUrls.io}/`, 'Worker must redirect /en to IO');
   assert(!redirects.has('/ja/faq'), 'Worker redirects an unpublished Japanese FAQ');
   assert(!redirects.has('/ja/contact'), 'Worker redirects an unpublished Japanese Contact');
   assert(worker.includes('fallbackUrl.pathname = match[1] || \'/\''));

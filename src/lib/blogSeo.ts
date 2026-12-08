@@ -3,6 +3,7 @@ import { BLOG_OG_THUMBNAIL_SEGMENT, getBlogThumbnailUrl } from '@/components/blo
 import { getBlog, resolveBlogLocale } from '@/content/blog';
 import { supportedLocaleCodes } from '@/lib/locales';
 import { getLocaleHreflang, getOwnedLocaleUrl } from '@/lib/siteRouting';
+import { expandChineseHreflangAliases } from '@/lib/seo';
 
 export function getBlogCanonicalUrl(locale: string, slug: string) {
   return getOwnedLocaleUrl(locale, `/blog/${slug}`);
@@ -23,10 +24,10 @@ export function getBlogAlternates(locale: string, slug: string): Metadata['alter
 
   return {
     canonical: getBlogCanonicalUrl(locale, slug),
-    languages: {
+    languages: expandChineseHreflangAliases({
       ...languages,
       'x-default': getBlogCanonicalUrl(contentLocale, slug)
-    }
+    })
   };
 }
 

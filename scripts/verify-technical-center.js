@@ -208,20 +208,32 @@ function verifyTechnicalCenterPagination({
         `${route} robots mismatch`
       );
       const alternateLocales = page === 1 ? ['zh', 'en'] : [locale];
-      assert.equal(
-        (html.match(/<link\b[^>]*\shreflang="/gi) || []).length,
-        alternateLocales.length,
-        `${route} hreflang count mismatch`
-      );
+      const expectedHreflangs = [];
       for (const alternateLocale of alternateLocales) {
         const alternateUrl =
           page === 1
             ? `${baseUrls[alternateLocale === 'zh' ? 'cn' : 'io']}/tech-center`
             : canonical;
-        assert.equal(
-          getHreflang(html, route, alternateLocale === 'zh' ? 'zh-CN' : 'en'),
-          alternateUrl
-        );
+        if (alternateLocale === 'zh') {
+          expectedHreflangs.push(
+            ['zh-CN', alternateUrl],
+            ['zh', alternateUrl],
+            ['zh-Hans', alternateUrl]
+          );
+        } else {
+          expectedHreflangs.push(['en', alternateUrl]);
+        }
+      }
+      if (page === 1) {
+        expectedHreflangs.push(['x-default', `${baseUrls.io}/tech-center`]);
+      }
+      assert.equal(
+        (html.match(/<link\b[^>]*\shreflang="/gi) || []).length,
+        expectedHreflangs.length,
+        `${route} hreflang count mismatch`
+      );
+      for (const [hreflang, alternateUrl] of expectedHreflangs) {
+        assert.equal(getHreflang(html, route, hreflang), alternateUrl);
       }
       if (page > 1) {
         assert(

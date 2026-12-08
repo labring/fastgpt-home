@@ -266,6 +266,9 @@ export default function TechCenterPage({
   footer,
   initialEntries,
   initialPage = 1,
+  initialCategory = 'all',
+  sectionBasePath,
+  sectionHeading,
   featuredEntry,
   categoryMeta,
   totalEntries,
@@ -278,6 +281,16 @@ export default function TechCenterPage({
   footer: HomeFooter;
   initialEntries: TechSearchEntry[];
   initialPage?: number;
+  initialCategory?: TechCategoryKey;
+  sectionBasePath?: string;
+  sectionHeading?: {
+    eyebrow: string;
+    heroLineOne: string;
+    heroLineTwo: string;
+    intro: string;
+    breadcrumbLabel: string;
+    count: number;
+  };
   featuredEntry?: TechEntry;
   categoryMeta: CategoryMeta[];
   totalEntries: number;
@@ -296,7 +309,7 @@ export default function TechCenterPage({
   const resultsTitleRef = useRef<HTMLHeadingElement>(null);
   const searchInputRef = useRef<HTMLInputElement>(null);
   const [query, setQuery] = useState('');
-  const [category, setCategory] = useState<TechCategoryKey>('all');
+  const [category, setCategory] = useState<TechCategoryKey>(initialCategory);
   const [source, setSource] = useState<SourceFilter>('all');
   const [sort, setSort] = useState<SortMode>('default');
   const [page, setPage] = useState(initialPage);
@@ -366,8 +379,19 @@ export default function TechCenterPage({
   const hasFilters = Boolean(
     query.trim() || category !== 'all' || source !== 'all' || sort !== 'default'
   );
+  const isDefaultSectionView = Boolean(
+    sectionBasePath &&
+      !query.trim() &&
+      category === initialCategory &&
+      source === 'all' &&
+      sort === 'default'
+  );
   const clientPagination = hasFilters && entries !== null;
-  const resultCount = clientPagination ? filteredEntries.length : totalEntries;
+  const resultCount = clientPagination
+    ? filteredEntries.length
+    : sectionHeading && category === initialCategory
+    ? sectionHeading.count
+    : totalEntries;
   const totalPages = Math.max(1, Math.ceil(resultCount / PAGE_SIZE));
   const currentPage = entries ? Math.min(page, totalPages) : initialPage;
   const pageEntries = entries
@@ -441,12 +465,24 @@ export default function TechCenterPage({
     if (!urlStateReady) return;
 
     const url = new URL(window.location.href);
+    const currentPageNumber = hasFilters ? (entries ? currentPage : page) : 1;
+    if (isDefaultSectionView && currentPageNumber === 1) {
+      url.search = '';
+      url.pathname = sectionBasePath!;
+      if (url.pathname !== window.location.pathname) {
+        router.replace(`${url.pathname}${url.hash}`, { scroll: false });
+      } else {
+        window.history.replaceState(null, '', url);
+      }
+      return;
+    }
+
     const values: Record<string, string> = {
       category,
       q: query.trim(),
       sourceType: source,
       sort,
-      page: hasFilters ? String(entries ? currentPage : page) : '1'
+      page: String(currentPageNumber)
     };
 
     Object.entries(values).forEach(([key, value]) => {
@@ -470,10 +506,12 @@ export default function TechCenterPage({
     entries,
     hasFilters,
     hubHref,
+    isDefaultSectionView,
     locale,
     page,
     query,
     router,
+    sectionBasePath,
     sort,
     source,
     urlStateReady
@@ -537,10 +575,19 @@ export default function TechCenterPage({
         <nav className={`${styles.container} ${styles.breadcrumbs}`} aria-label={copy.breadcrumbs}>
           <a href={homeHref}>FastGPT</a>
           <span aria-hidden="true">/</span>
-          <a href={hubHref} aria-current={initialPage === 1 ? 'page' : undefined}>
+          <a
+            href={hubHref}
+            aria-current={!sectionHeading && initialPage === 1 ? 'page' : undefined}
+          >
             {copy.hubName}
           </a>
-          {initialPage > 1 && (
+          {sectionHeading && (
+            <>
+              <span aria-hidden="true">/</span>
+              <span aria-current="page">{sectionHeading.breadcrumbLabel}</span>
+            </>
+          )}
+          {!sectionHeading && initialPage > 1 && (
             <>
               <span aria-hidden="true">/</span>
               <span aria-current="page">
@@ -550,13 +597,13 @@ export default function TechCenterPage({
           )}
         </nav>
         <section className={`${styles.container} ${styles.intro}`} aria-labelledby="page-title">
-          <div className={styles.eyebrow}>{copy.eyebrow}</div>
+          <div className={styles.eyebrow}>{sectionHeading?.eyebrow || copy.eyebrow}</div>
           <h1 id="page-title">
-            {copy.heroLineOne}
+            {sectionHeading?.heroLineOne || copy.heroLineOne}
             <br />
-            {copy.heroLineTwo}
+            {sectionHeading?.heroLineTwo || copy.heroLineTwo}
           </h1>
-          <p className={styles.introCopy}>{copy.intro(totalEntries)}</p>
+          <p className={styles.introCopy}>{sectionHeading?.intro || copy.intro(totalEntries)}</p>
           <form
             className={styles.searchPanel}
             role="search"

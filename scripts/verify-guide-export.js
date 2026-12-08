@@ -352,6 +352,10 @@ function expectedAlternates(route, locales = ['zh', 'en'], hosts = VARIANTS) {
       `${hosts[locale === 'zh' ? 'cn' : 'io'].host}${route}`
     ])
   );
+  if (locales.includes('zh')) {
+    alternates.zh = `${hosts.cn.host}${route}`;
+    alternates['zh-Hans'] = `${hosts.cn.host}${route}`;
+  }
   if (locales.includes('en')) alternates['x-default'] = `${hosts.io.host}${route}`;
   return alternates;
 }

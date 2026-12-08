@@ -46,6 +46,8 @@ function writeArticle(outDir, route, canonical, language, robots) {
   fs.writeFileSync(path.join(outDir, 'src/content/tech-center/stage-returns.json'), '{}');
   const alternates = [
     ['zh-CN', baseUrls.cn],
+    ['zh', baseUrls.cn],
+    ['zh-Hans', baseUrls.cn],
     ['en', baseUrls.io],
     ['x-default', baseUrls.io]
   ]
@@ -277,6 +279,8 @@ test('isolated current metadata and language fixtures govern technical HTML in e
   };
   const render = (modified, bilingual) => `<link rel="canonical" href="${canonical}">
     <link rel="alternate" hrefLang="zh-CN" href="${canonical}">
+    <link rel="alternate" hrefLang="zh" href="${canonical}">
+    <link rel="alternate" hrefLang="zh-Hans" href="${canonical}">
     ${
       bilingual
         ? `<link rel="alternate" hrefLang="en" href="${baseUrls.io}/guide/example">

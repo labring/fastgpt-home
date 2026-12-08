@@ -202,12 +202,17 @@ test('pagination export covers each locale and rejects missing pages, repeated e
           const canonical = `${baseUrl(locale)}/tech-center${suffix}`;
           const file = path.join(outDir, `${hub}${suffix}.html`);
           fs.mkdirSync(path.dirname(file), { recursive: true });
-          const alternates = (page === 1 ? ['zh', 'en'] : [locale])
+          const alternates = [
+            ...(page === 1 ? ['zh', 'en'] : [locale]).flatMap((lang) =>
+              lang === 'zh'
+                ? ['zh-CN', 'zh', 'zh-Hans'].map((code) => [code, `${baseUrl('zh')}/tech-center${suffix}`])
+                : [['en', `${baseUrl('en')}/tech-center${suffix}`]]
+            ),
+            ...(page === 1 ? [['x-default', `${baseUrl('en')}/tech-center${suffix}`]] : [])
+          ]
             .map(
-              (lang) =>
-                `<link rel="alternate" ${page === 1 ? 'hreflang' : 'hrefLang'}="${lang === 'zh' ? 'zh-CN' : 'en'}" href="${baseUrl(
-                  lang
-                )}/tech-center${suffix}"/>`
+              ([code, href]) =>
+                `<link rel="alternate" ${page === 1 ? 'hreflang' : 'hrefLang'}="${code}" href="${href}"/>`
             )
             .join('');
           const cards = entries

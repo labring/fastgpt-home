@@ -96,6 +96,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     if (!localeEntries.length) continue;
     const lastModified = getTechCenterLastModified(locale);
     addEntry(getOwnedLocaleUrl(locale, '/tech-center'), lastModified);
+    const troubleshootEntries = localeEntries.filter((entry) => entry.category === 'troubleshoot');
+    if (troubleshootEntries.length) {
+      const troubleshootLastModified = getLatestDate(
+        troubleshootEntries
+          .map((article) => getTechArticleLastModified(article))
+          .filter((date): date is Date => Boolean(date))
+      );
+      addEntry(
+        getOwnedLocaleUrl(locale, '/troubleshoot'),
+        troubleshootLastModified || lastModified
+      );
+    }
     for (const { page } of getTechCenterPaginationParams(locale)) {
       addEntry(getOwnedLocaleUrl(locale, getTechCenterPagePath(Number(page))), lastModified);
     }

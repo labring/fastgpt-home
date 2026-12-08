@@ -186,6 +186,8 @@ function verifyStaticHtml(variant, context) {
       {
         en: `${IO_BASE_URL}${route}`,
         'zh-CN': `${CN_BASE_URL}${route}`,
+        zh: `${CN_BASE_URL}${route}`,
+        'zh-Hans': `${CN_BASE_URL}${route}`,
         'x-default': `${IO_BASE_URL}${route}`
       },
       `Addition alternate identity mismatch: ${addition.contentId}`

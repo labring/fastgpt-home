@@ -7,7 +7,7 @@ import {
 } from '@/components/tech-center/data';
 import { PAGE_SIZE } from '@/components/tech-center/constants';
 import { defaultLocale, getDictionary } from '@/lib/i18n';
-import { localeMap } from '@/lib/seo';
+import { expandChineseHreflangAliases, localeMap } from '@/lib/seo';
 import {
   currentSiteVariant,
   getDefaultLocaleForSiteVariant,
@@ -152,10 +152,15 @@ export async function generateMetadata({ params }: { params: RouteParams }): Pro
         : { index: indexable, follow: true },
     alternates: {
       canonical,
-      languages: Object.fromEntries(
-        (page === 1 ? techPublishedLocaleCodes : [locale]).map((publishedLocale) => [
-          getLocaleHreflang(publishedLocale),
-          getOwnedLocaleUrl(publishedLocale, getTechCenterPagePath(page))
+      languages: expandChineseHreflangAliases(
+        Object.fromEntries([
+          ...(page === 1 ? techPublishedLocaleCodes : [locale]).map((publishedLocale) => [
+            getLocaleHreflang(publishedLocale),
+            getOwnedLocaleUrl(publishedLocale, getTechCenterPagePath(page))
+          ]),
+          ...(page === 1
+            ? [['x-default', getOwnedLocaleUrl('en', getTechCenterPagePath(page))]]
+            : [])
         ])
       )
     },

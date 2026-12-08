@@ -3,6 +3,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const {
+  buildLegacyFaqMaps,
   buildRedirects,
   getTechIdentities,
   getTechRoutesToRemove,
@@ -129,15 +130,22 @@ if (variant === 'preview') {
   removed += removeRoute(`/${ownerLocale}/industry`);
 }
 
-// The Bing Ads landings belong to the China production site only. Every variant
-// renders them (static export forbids empty static params), the io artifact
-// must ship none.
+// CN-only pages (ads, /troubleshoot hub, /wiki) are exported by Next static export;
+// the international io artifact must ship none of them.
 if (variant === 'io') {
   removed += removeRoute('/ads');
+  removed += removeRouteDocuments('/troubleshoot');
+  removed += removeRoute('/wiki');
 }
 
 const { cnRedirects, ioRedirects } = buildRedirects(rootDir);
-writeNginxRedirectMap(nextDir, variant === 'cn' ? cnRedirects : new Map(), aliasAuthorityMetadata);
+const legacyFaqMaps = buildLegacyFaqMaps(rootDir);
+writeNginxRedirectMap(
+  nextDir,
+  variant === 'cn' ? cnRedirects : new Map(),
+  aliasAuthorityMetadata,
+  variant === 'cn' ? legacyFaqMaps : null
+);
 removePath(path.join(outDir, '_redirects'));
 normalizeNotFoundRobots();
 
@@ -147,7 +155,7 @@ if (variant === 'preview') {
   writeCloudflareWorker(outDir, new Map(), true, aliasAuthorityMetadata);
   fs.writeFileSync(path.join(outDir, '.assetsignore'), '_worker.js\n');
 } else if (variant === 'io') {
-  writeCloudflareWorker(outDir, ioRedirects, false, aliasAuthorityMetadata);
+  writeCloudflareWorker(outDir, ioRedirects, false, aliasAuthorityMetadata, legacyFaqMaps);
   fs.writeFileSync(path.join(outDir, '.assetsignore'), '_worker.js\n');
 }
 

@@ -19,16 +19,20 @@ export function TechCenterHubJsonLd({
   title,
   description,
   locale = 'zh',
-  page = 1
+  page = 1,
+  section
 }: {
   schema: JsonLdCopy;
   title: string;
   description: string;
   locale?: string;
   page?: number;
+  section?: { path: string; name: string };
 }) {
   const hubUrl = getOwnedLocaleUrl(locale, '/tech-center');
-  const pageUrl = getOwnedLocaleUrl(locale, getTechCenterPagePath(page));
+  const pageUrl = section
+    ? getOwnedLocaleUrl(locale, section.path)
+    : getOwnedLocaleUrl(locale, getTechCenterPagePath(page));
   const siteUrl = new URL(hubUrl).origin;
   const homeUrl = getOwnedLocaleUrl(locale);
 
@@ -56,7 +60,9 @@ export function TechCenterHubJsonLd({
             itemListElement: breadcrumbItems([
               { name: schema.breadcrumbHome, url: homeUrl },
               { name: locale === 'zh' ? '技术中心' : 'Technical Center', url: hubUrl },
-              ...(page > 1
+              ...(section
+                ? [{ name: section.name, url: pageUrl }]
+                : page > 1
                 ? [{ name: locale === 'zh' ? `第 ${page} 页` : `Page ${page}`, url: pageUrl }]
                 : [])
             ])

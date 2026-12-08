@@ -37,11 +37,10 @@ const content = isCn
 # - LLM Context:   ${llmsUrl}
 # - LLM Index:     ${baseUrl}/llms.txt
 
-# Block Google to avoid duplicate content issues with fastgpt.io
-User-agent: Googlebot
-Disallow: /
-
-# Allow all other crawlers (search engines, AI platforms, etc.)
+# Robots policy: the Chinese site targets Simplified-Chinese users on Baidu,
+# Bing AND Google (many mainland developers search via Google). Never block
+# Googlebot here — doing so previously cost the .cn domain almost all of its
+# Google organic traffic.
 User-agent: *
 Allow: /
 

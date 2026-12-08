@@ -29,8 +29,22 @@ export function getAlternates(
     {} as Record<string, string>
   );
 
-  // x-default tells search engines which URL to use for unmatched languages
-  languages['x-default'] = `${baseUrl}/en${path}`;
+  // Simplified Chinese pages ship as `lang="zh-CN"` at /zh. Search engines
+  // match the more specific `zh-CN` / `zh-Hans` tags first, so advertise all
+  // three; without them the .cn site loses zh-Hans queries to the .io domain.
+  if (languages.zh) {
+    languages['zh-CN'] = languages.zh;
+    languages['zh-Hans'] = languages.zh;
+  }
+
+  // x-default is the fallback for unmatched languages. The .io build defaults
+  // to English; the .cn build is Simplified-Chinese-only, so it points at its
+  // own /zh page instead of forwarding unmatched visitors to fastgpt.io.
+  // NEXT_PUBLIC_XDEFAULT_URL overrides both.
+  const isCnSite = baseUrl.includes('.cn');
+  languages['x-default'] =
+    process.env.NEXT_PUBLIC_XDEFAULT_URL ||
+    (isCnSite ? `${baseUrl}/zh${path}` : `${baseUrl}/en${path}`);
 
   return {
     canonical: canonicalUrl,

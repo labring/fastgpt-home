@@ -1,0 +1,8574 @@
+[
+{
+"from": "/en/faq/Are-there-any-lightweight-AI",
+"to": "/faq/are-there-any-lightweight-ai"
+},
+{
+"from": "/en/faq/Can-AI-Agent-automatically-isolate",
+"to": "/faq/can-ai-agent-automatically-isolate"
+},
+{
+"from": "/en/faq/Can-AI-Agent-be-deployed",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-Agent-become-the",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-Agents-achieve-intelligent",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-Agents-automatically-report",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-adjust-its-retrieval",
+"to": "/faq/can-ai-adjust-its-retrieval"
+},
+{
+"from": "/en/faq/Can-AI-automatically-adjust-product",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-automatically-analyze-and",
+"to": "/faq/can-ai-automatically-analyze-and"
+},
+{
+"from": "/en/faq/Can-AI-automatically-arrange-work",
+"to": "/faq/can-ai-automatically-arrange-work"
+},
+{
+"from": "/en/faq/Can-AI-automatically-classify-and",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-automatically-create-parent-child",
+"to": "/faq/can-ai-automatically-create-parent-child"
+},
+{
+"from": "/en/faq/Can-AI-automatically-create-short",
+"to": "/faq/can-ai-automatically-create-short"
+},
+{
+"from": "/en/faq/Can-AI-automatically-evaluate-training",
+"to": "/faq/can-ai-automatically-evaluate-training"
+},
+{
+"from": "/en/faq/Can-AI-automatically-extract-key",
+"to": "/faq/can-ai-automatically-extract-key"
+},
+{
+"from": "/en/faq/Can-AI-automatically-generate-annual",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-automatically-generate-attendance",
+"to": "/faq/can-ai-automatically-generate-attendance"
+},
+{
+"from": "/en/faq/Can-AI-automatically-generate-commercial",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-automatically-generate-customer",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-automatically-generate-educational",
+"to": "/faq/can-ai-automatically-generate-educational"
+},
+{
+"from": "/en/faq/Can-AI-automatically-generate-eye-catching",
+"to": "/faq/can-ai-automatically-generate-eye-catching"
+},
+{
+"from": "/en/faq/Can-AI-automatically-generate-foreign",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-automatically-generate-freight",
+"to": "/faq/can-ai-automatically-generate-freight"
+},
+{
+"from": "/en/faq/Can-AI-automatically-generate-industry",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-automatically-generate-knowledge",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-automatically-generate-live",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-automatically-generate-meeting",
+"to": "/faq/can-ai-automatically-generate-meeting"
+},
+{
+"from": "/en/faq/Can-AI-automatically-generate-tax",
+"to": "/faq/can-ai-automatically-generate-tax"
+},
+{
+"from": "/en/faq/Can-AI-automatically-identify-potential",
+"to": "/faq/can-ai-automatically-identify-potential"
+},
+{
+"from": "/en/faq/Can-AI-automatically-identify-repeated",
+"to": "/faq/can-ai-automatically-identify-repeated"
+},
+{
+"from": "/en/faq/Can-AI-automatically-monitor-document",
+"to": "/faq/can-ai-automatically-monitor-document"
+},
+{
+"from": "/en/faq/Can-AI-automatically-optimize-work",
+"to": "/faq/can-ai-automatically-optimize-work"
+},
+{
+"from": "/en/faq/Can-AI-automatically-organize-key",
+"to": "/faq/can-ai-automatically-organize-key"
+},
+{
+"from": "/en/faq/Can-AI-automatically-organize-meeting",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-automatically-plan-budgets",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-automatically-recommend-gameplay",
+"to": "/faq/can-ai-automatically-recommend-gameplay"
+},
+{
+"from": "/en/faq/Can-AI-automatically-recommend-suitable",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-automatically-remind-of",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-automatically-reply-to",
+"to": "/faq/can-ai-automatically-reply-to"
+},
+{
+"from": "/en/faq/Can-AI-automatically-summarize-internet",
+"to": "/faq/can-ai-automatically-summarize-internet"
+},
+{
+"from": "/en/faq/Can-AI-automatically-track-customer",
+"to": "/faq/can-ai-automatically-track-customer"
+},
+{
+"from": "/en/faq/Can-AI-automatically-update-the",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-automatically-verify-the",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-automatically-write-business",
+"to": "/faq/can-ai-automatically-write-business"
+},
+{
+"from": "/en/faq/Can-AI-detect-logical-conflicts",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-develop-marketing-plans",
+"to": "/faq/can-ai-develop-marketing-plans"
+},
+{
+"from": "/en/faq/Can-AI-directly-generate-conversational",
+"to": "/faq/can-ai-directly-generate-conversational"
+},
+{
+"from": "/en/faq/Can-AI-generate-a-list",
+"to": "/faq/can-ai-generate-a-list"
+},
+{
+"from": "/en/faq/Can-AI-generate-a-meeting",
+"to": "/faq/can-ai-generate-a-meeting"
+},
+{
+"from": "/en/faq/Can-AI-generate-creative-copy",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-generate-customer-satisfaction",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-generate-customer-service",
+"to": "/faq/can-ai-generate-customer-service"
+},
+{
+"from": "/en/faq/Can-AI-generate-industry-trend",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-generate-interactive-question-and-answer",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-generate-market-reports",
+"to": "/faq/can-ai-generate-market-reports"
+},
+{
+"from": "/en/faq/Can-AI-generate-marketing-copy",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-generate-meeting-improvement",
+"to": "/faq/can-ai-generate-meeting-improvement"
+},
+{
+"from": "/en/faq/Can-AI-generate-multiple-versions",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-generate-personalized-learning",
+"to": "/faq/can-ai-generate-personalized-learning"
+},
+{
+"from": "/en/faq/Can-AI-generate-standard-answers",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-generate-trendy-advertising",
+"to": "/faq/can-ai-generate-trendy-advertising"
+},
+{
+"from": "/en/faq/Can-AI-help-achieve-green",
+"to": "/faq/can-ai-help-achieve-green"
+},
+{
+"from": "/en/faq/Can-AI-help-automatically-assign",
+"to": "/faq/can-ai-help-automatically-assign"
+},
+{
+"from": "/en/faq/Can-AI-help-develop-differentiated",
+"to": "/faq/can-ai-help-develop-differentiated"
+},
+{
+"from": "/en/faq/Can-AI-help-e-commerce-identify",
+"to": "/faq/can-ai-help-e-commerce-identify"
+},
+{
+"from": "/en/faq/Can-AI-help-identify-emerging",
+"to": "/faq/can-ai-help-identify-emerging"
+},
+{
+"from": "/en/faq/Can-AI-help-synchronize-project",
+"to": "/faq/can-ai-help-synchronize-project"
+},
+{
+"from": "/en/faq/Can-AI-identify-and-block",
+"to": "/faq/can-ai-identify-and-block"
+},
+{
+"from": "/en/faq/Can-AI-identify-potential-risks",
+"to": "/faq/can-ai-identify-potential-risks"
+},
+{
+"from": "/en/faq/Can-AI-identify-unfair-clauses",
+"to": "/faq/can-ai-identify-unfair-clauses"
+},
+{
+"from": "/en/faq/Can-AI-improve-the-conversion",
+"to": "/faq/can-ai-improve-the-conversion"
+},
+{
+"from": "/en/faq/Can-AI-intelligent-assistants-help",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-intelligent-platforms-predict",
+"to": "/faq/can-ai-intelligent-platforms-predict"
+},
+{
+"from": "/en/faq/Can-AI-intelligent-platforms-reduce",
+"to": "/faq/can-ai-intelligent-platforms-reduce"
+},
+{
+"from": "/en/faq/Can-AI-monitor-customer-service",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-optimize-warehouse-layout",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-optimize-warehousing-and",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-platforms-achieve-personalized",
+"to": "/faq/can-ai-platforms-achieve-personalized"
+},
+{
+"from": "/en/faq/Can-AI-platforms-assist-in",
+"to": "/faq/can-ai-platforms-assist-in"
+},
+{
+"from": "/en/faq/Can-AI-platforms-assist-with",
+"to": "/faq/can-ai-platforms-assist-with"
+},
+{
+"from": "/en/faq/Can-AI-platforms-help-companies",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-platforms-improve-after-sales",
+"to": "/faq/can-ai-platforms-improve-after-sales"
+},
+{
+"from": "/en/faq/Can-AI-predict-changes-in",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-predict-social-hot",
+"to": "/faq/can-ai-predict-social-hot"
+},
+{
+"from": "/en/faq/Can-AI-predict-the-lifespan",
+"to": "/faq/can-ai-predict-the-lifespan"
+},
+{
+"from": "/en/faq/Can-AI-provide-data-support",
+"to": "/faq/can-ai-provide-data-support"
+},
+{
+"from": "/en/faq/Can-AI-provide-enterprises-with",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-provide-home-purchase",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-provide-instant-reply",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-provide-real-time-question",
+"to": "/faq/can-ai-provide-real-time-question"
+},
+{
+"from": "/en/faq/Can-AI-quickly-archive-internal",
+"to": "/faq/can-ai-quickly-archive-internal"
+},
+{
+"from": "/en/faq/Can-AI-recommend-creative-ideas",
+"to": "/faq/can-ai-recommend-creative-ideas"
+},
+{
+"from": "/en/faq/Can-AI-recommend-measures-to",
+"to": "/faq/can-ai-recommend-measures-to"
+},
+{
+"from": "/en/faq/Can-AI-recommend-relevant-content",
+"to": "/faq/can-ai-recommend-relevant-content"
+},
+{
+"from": "/en/faq/Can-AI-recommend-suitable-advertising",
+"to": "/faq/can-ai-recommend-suitable-advertising"
+},
+{
+"from": "/en/faq/Can-AI-recommend-suitable-learning",
+"to": "/faq/can-ai-recommend-suitable-learning"
+},
+{
+"from": "/en/faq/Can-AI-reduce-sales-follow-up",
+"to": "/faq/can-ai-reduce-sales-follow-up"
+},
+{
+"from": "/en/faq/Can-AI-remind-me-to",
+"to": "/faq/can-ai-remind-me-to"
+},
+{
+"from": "/en/faq/Can-AI-remind-us-of",
+"to": "/faq/can-ai-remind-us-of"
+},
+{
+"from": "/en/faq/Can-AI-take-over-customer",
+"to": "/faq/can-ai-take-over-customer"
+},
+{
+"from": "/en/faq/Can-AI-write-an-opening",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-AI-write-humorous-advertising",
+"to": "/faq/can-ai-write-humorous-advertising"
+},
+{
+"from": "/en/faq/Can-RAG-handle-unstructured-data%3F",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-enterprises-shorten-project-cycles",
+"to": "/faq/can-enterprises-shorten-project-cycles"
+},
+{
+"from": "/en/faq/Can-few-shot-learning-and-fine-tuning",
+"to": "/faq/can-few-shot-learning-and-fine-tuning"
+},
+{
+"from": "/en/faq/Can-fine-tuning-change-the-model",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-knowledge-distillation-make-small",
+"to": "/faq/can-knowledge-distillation-make-small"
+},
+{
+"from": "/en/faq/Can-knowledge-distillation-reduce-computational",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Can-the-AI-intelligent-assistant",
+"to": "/faq/can-the-ai-intelligent-assistant"
+},
+{
+"from": "/en/faq/Can-the-attention-mechanism-improve",
+"to": "/faq/can-the-attention-mechanism-improve"
+},
+{
+"from": "/en/faq/Can-you-independently-build-an",
+"to": "/faq/can-you-independently-build-an"
+},
+{
+"from": "/en/faq/Do-AI-platforms-have-high",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Do-you-need-to-know",
+"to": "/faq/do-you-need-to-know"
+},
+{
+"from": "/en/faq/Does-the-attention-mechanism-increase",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Does-the-parameter-count-have",
+"to": "/faq/does-the-parameter-count-have"
+},
+{
+"from": "/en/faq/Does-the-prompt-have-a",
+"to": "/faq/does-the-prompt-have-a"
+},
+{
+"from": "/en/faq/Does-the-token-affect-the",
+"to": "/faq/does-the-token-affect-the"
+},
+{
+"from": "/en/faq/High-perplexity-indicates-where-the",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-Agents-Automatically-Update",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-Agents-Can-Run",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-Agents-Handle-Deleted",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-Agents-Handle-Inconsistent",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-Agents-Handle-Sensitive",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-Agents-Identify-Insider",
+"to": "/faq/how-ai-agents-identify-insider"
+},
+{
+"from": "/en/faq/How-AI-Agents-Implement-Real-Time",
+"to": "/faq/how-ai-agents-implement-real-time"
+},
+{
+"from": "/en/faq/How-AI-Agents-Improve-Company",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-Agents-Maintain-Security",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-Agents-Optimize-Internal",
+"to": "/faq/how-ai-agents-optimize-internal"
+},
+{
+"from": "/en/faq/How-AI-Agents-Prevent-Malicious",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-Agents-Reduce-Cold",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-Agents-Reduce-Energy",
+"to": "/faq/how-ai-agents-reduce-energy"
+},
+{
+"from": "/en/faq/How-AI-Agents-Respond-to",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-Analyzes-the-Causes",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-Assists-in-Analyzing",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-Automatically-Generates-Industry",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-Discovers-Outdated-or",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-Helps-Investment-Banks",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-Helps-Pharmaceutical-Companies",
+"to": "/faq/how-ai-helps-pharmaceutical-companies"
+},
+{
+"from": "/en/faq/How-AI-Helps-Prepare-Client",
+"to": "/faq/how-ai-helps-prepare-client"
+},
+{
+"from": "/en/faq/How-AI-Intelligent-Assistants-Improve",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-Intelligent-Assistants-Predict",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-Intelligent-Assistants-Simplify",
+"to": "/faq/how-ai-intelligent-assistants-simplify"
+},
+{
+"from": "/en/faq/How-AI-Intelligent-Platforms-Improve",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-Intelligent-Platforms-Reduce",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-Makes-Search-Results",
+"to": "/faq/how-ai-makes-search-results"
+},
+{
+"from": "/en/faq/How-AI-Platforms-Enhance-the",
+"to": "/faq/how-ai-platforms-enhance-the"
+},
+{
+"from": "/en/faq/How-AI-Platforms-Improve-Supply",
+"to": "/faq/how-ai-platforms-improve-supply"
+},
+{
+"from": "/en/faq/How-AI-Predicts-Which-Knowledge",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-automatically-identifies-and",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-improves-the-efficiency",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-intelligent-assistants-grade",
+"to": "/faq/how-ai-intelligent-assistants-grade"
+},
+{
+"from": "/en/faq/How-AI-intelligent-platforms-optimize",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-AI-platforms-improve-the",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-Enterprises-Establish-Encryption-Key",
+"to": "/faq/how-enterprises-establish-encryption-key"
+},
+{
+"from": "/en/faq/How-can-AI-Agent-platforms",
+"to": "/faq/how-can-ai-agent-platforms"
+},
+{
+"from": "/en/faq/How-can-AI-Agents-integrate",
+"to": "/faq/how-can-ai-agents-integrate"
+},
+{
+"from": "/en/faq/How-can-AI-Agents-prevent",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-can-AI-intelligent-assistants",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-can-AI-transform-traditional",
+"to": "/faq/how-can-ai-transform-traditional"
+},
+{
+"from": "/en/faq/How-can-e-commerce-use-AI",
+"to": "/faq/how-can-e-commerce-use-ai"
+},
+{
+"from": "/en/faq/How-can-enterprises-control-the",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-can-enterprises-use-AI",
+"to": "/faq/how-can-enterprises-use-ai"
+},
+{
+"from": "/en/faq/How-can-manufacturing-enterprises-embed",
+"to": "/faq/how-can-manufacturing-enterprises-embed"
+},
+{
+"from": "/en/faq/How-can-social-media-operations",
+"to": "/faq/how-can-social-media-operations"
+},
+{
+"from": "/en/faq/How-can-the-knowledge-base",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-can-the-medical-industry",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-can-the-sports-industry",
+"to": "/faq/how-can-the-sports-industry"
+},
+{
+"from": "/en/faq/How-different-industries-use-AI",
+"to": "/faq/how-different-industries-use-ai"
+},
+{
+"from": "/en/faq/How-do-AI-Agents-automatically",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-do-AI-Agents-ensure",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-do-AI-intelligent-assistants",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-do-AI-platforms-protect",
+"to": "/faq/how-do-ai-platforms-protect"
+},
+{
+"from": "/en/faq/How-do-enterprises-assess-the",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-does-AI-automatically-back",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-does-AI-integrate-second-hand",
+"to": "/faq/how-does-ai-integrate-second-hand"
+},
+{
+"from": "/en/faq/How-does-RAG-ensure-the",
+"to": "/faq/how-does-rag-ensure-the"
+},
+{
+"from": "/en/faq/How-does-an-AI-Agent",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-does-the-Transformer-process",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-educational-institutions-use-AI",
+"to": "/faq/how-educational-institutions-use-ai"
+},
+{
+"from": "/en/faq/How-enterprises-set-up-account",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-many-samples-are-needed",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-much-impact-does-the",
+"to": "/faq/how-much-impact-does-the"
+},
+{
+"from": "/en/faq/How-much-support-do-AI",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-real-estate-agents-use",
+"to": "/faq/how-real-estate-agents-use"
+},
+{
+"from": "/en/faq/How-the-Legal-Department-Uses",
+"to": "/faq/how-the-legal-department-uses"
+},
+{
+"from": "/en/faq/How-to-Choose-an-Open",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-to-Determine-the-Core",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-to-Generate-Knowledge-Update",
+"to": "/faq/how-to-generate-knowledge-update"
+},
+{
+"from": "/en/faq/How-to-Implement-End-to-End-Encryption",
+"to": "/faq/how-to-implement-end-to-end-encryption"
+},
+{
+"from": "/en/faq/How-to-Implement-Multi-dimensional-Data",
+"to": "/faq/how-to-implement-multi-dimensional-data"
+},
+{
+"from": "/en/faq/How-to-Implement-Personalized-Customization",
+"to": "/faq/how-to-implement-personalized-customization"
+},
+{
+"from": "/en/faq/How-to-Reduce-the-Energy",
+"to": "/faq/how-to-reduce-the-energy"
+},
+{
+"from": "/en/faq/How-to-achieve-continuous-performance",
+"to": "/faq/how-to-achieve-continuous-performance"
+},
+{
+"from": "/en/faq/How-to-automatically-organize-conference",
+"to": "/faq/how-to-automatically-organize-conference"
+},
+{
+"from": "/en/faq/How-to-bring-new-approaches",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-to-check-the-number",
+"to": "/faq/how-to-check-the-number"
+},
+{
+"from": "/en/faq/How-to-continuously-improve-existing",
+"to": "/faq/how-to-continuously-improve-existing"
+},
+{
+"from": "/en/faq/How-to-enable-intelligent-voice",
+"to": "/faq/how-to-enable-intelligent-voice"
+},
+{
+"from": "/en/faq/How-to-ensure-the-long-term",
+"to": "/faq/how-to-ensure-the-long-term"
+},
+{
+"from": "/en/faq/How-to-ensure-the-security",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-to-evaluate-the-interaction",
+"to": "/faq/how-to-evaluate-the-interaction"
+},
+{
+"from": "/en/faq/How-to-evaluate-the-value",
+"to": "/faq/how-to-evaluate-the-value"
+},
+{
+"from": "/en/faq/How-to-generate-a-customer",
+"to": "/faq/how-to-generate-a-customer"
+},
+{
+"from": "/en/faq/How-to-generate-a-supplier",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-to-handle-permission-issues",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-to-implement-automatic-backup",
+"to": "/faq/how-to-implement-automatic-backup"
+},
+{
+"from": "/en/faq/How-to-implement-permission-hierarchical",
+"to": "/faq/how-to-implement-permission-hierarchical"
+},
+{
+"from": "/en/faq/How-to-improve-cross-departmental-collaboration",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-to-improve-the-recognition",
+"to": "/faq/how-to-improve-the-recognition"
+},
+{
+"from": "/en/faq/How-to-integrate-AI-with",
+"to": "/faq/how-to-integrate-ai-with"
+},
+{
+"from": "/en/faq/How-to-let-AI-optimize",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-to-make-AI-assist",
+"to": "/faq/how-to-make-ai-assist"
+},
+{
+"from": "/en/faq/How-to-make-AI-continuously",
+"to": "/faq/how-to-make-ai-continuously"
+},
+{
+"from": "/en/faq/How-to-make-AI-improve",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-to-make-AI-increase",
+"to": "/faq/how-to-make-ai-increase"
+},
+{
+"from": "/en/faq/How-to-make-AI-recognize",
+"to": "/faq/how-to-make-ai-recognize"
+},
+{
+"from": "/en/faq/How-to-make-AI-remind",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-to-make-AI-summarize",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-to-make-RAG-retrieve",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-to-make-the-knowledge",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-to-plan-the-overall",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-to-prevent-malicious-abuse",
+"to": "/faq/how-to-prevent-malicious-abuse"
+},
+{
+"from": "/en/faq/How-to-protect-private-data",
+"to": "/faq/how-to-protect-private-data"
+},
+{
+"from": "/en/faq/How-to-quickly-create-a",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-to-quickly-generate-an",
+"to": "/faq/how-to-quickly-generate-an"
+},
+{
+"from": "/en/faq/How-to-quickly-organize-meeting",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-to-quickly-summarize-social",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-to-quickly-translate-short",
+"to": "/faq/how-to-quickly-translate-short"
+},
+{
+"from": "/en/faq/How-to-reduce-the-running",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-to-train-your-own",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-to-use-AI-for",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-to-use-AI-intelligent",
+"to": "/faq"
+},
+{
+"from": "/en/faq/How-to-write-an-effective",
+"to": "/faq/how-to-write-an-effective"
+},
+{
+"from": "/en/faq/How-to-write-high-quality-prompts",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Is-Chain-of-Thought-useful",
+"to": "/faq/is-chain-of-thought-useful"
+},
+{
+"from": "/en/faq/Is-the-AI-intelligent-assistant",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Is-the-role-of-AI",
+"to": "/faq/is-the-role-of-ai"
+},
+{
+"from": "/en/faq/Is-there-a-big-difference",
+"to": "/faq"
+},
+{
+"from": "/en/faq/The-Application-Effect-of-AI",
+"to": "/faq/the-application-effect-of-ai"
+},
+{
+"from": "/en/faq/What-are-the-application-scenarios",
+"to": "/faq"
+},
+{
+"from": "/en/faq/What-are-the-benefits-of",
+"to": "/faq"
+},
+{
+"from": "/en/faq/What-are-the-main-difficulties",
+"to": "/faq/what-are-the-main-difficulties"
+},
+{
+"from": "/en/faq/What-are-the-roles-of",
+"to": "/faq/what-are-the-roles-of"
+},
+{
+"from": "/en/faq/What-back-end-operation-and-maintenance",
+"to": "/faq"
+},
+{
+"from": "/en/faq/What-conditions-are-required-for",
+"to": "/faq/what-conditions-are-required-for"
+},
+{
+"from": "/en/faq/What-does-BLEU-mean%3F",
+"to": "/faq"
+},
+{
+"from": "/en/faq/What-does-LLM-mean%3F",
+"to": "/faq"
+},
+{
+"from": "/en/faq/What-does-RAG-retrieval-augmented-generation",
+"to": "/faq/what-does-rag-retrieval-augmented-generation"
+},
+{
+"from": "/en/faq/What-does-RLHF-mean%3F",
+"to": "/faq"
+},
+{
+"from": "/en/faq/What-does-Token-mean-in",
+"to": "/faq"
+},
+{
+"from": "/en/faq/What-does-zero-shot-learning-mean%3F",
+"to": "/faq"
+},
+{
+"from": "/en/faq/What-impact-does-the-number",
+"to": "/faq/what-impact-does-the-number"
+},
+{
+"from": "/en/faq/What-information-silo-problems-can",
+"to": "/faq/what-information-silo-problems-can"
+},
+{
+"from": "/en/faq/What-innovative-applications-can-financial",
+"to": "/faq/what-innovative-applications-can-financial"
+},
+{
+"from": "/en/faq/What-intelligent-management-can-be",
+"to": "/faq/what-intelligent-management-can-be"
+},
+{
+"from": "/en/faq/What-is-Chain-of-Thought",
+"to": "/faq/what-is-chain-of-thought"
+},
+{
+"from": "/en/faq/What-is-RLHF",
+"to": "/faq/what-is-rlhf"
+},
+{
+"from": "/en/faq/What-is-a-vector-database%3F",
+"to": "/faq"
+},
+{
+"from": "/en/faq/What-is-few-shot-learning",
+"to": "/faq/what-is-few-shot-learning"
+},
+{
+"from": "/en/faq/What-is-parameter-efficient-fine-tuning",
+"to": "/faq/what-is-parameter-efficient-fine-tuning"
+},
+{
+"from": "/en/faq/What-is-the-application-prospect",
+"to": "/faq"
+},
+{
+"from": "/en/faq/What-is-the-biggest-difference",
+"to": "/faq/what-is-the-biggest-difference"
+},
+{
+"from": "/en/faq/What-is-the-core-structure",
+"to": "/faq/what-is-the-core-structure"
+},
+{
+"from": "/en/faq/What-is-the-parameter-count%3F",
+"to": "/faq"
+},
+{
+"from": "/en/faq/What-is-zero-shot-learning",
+"to": "/faq/what-is-zero-shot-learning"
+},
+{
+"from": "/en/faq/What-materials-are-needed-to",
+"to": "/faq/what-materials-are-needed-to"
+},
+{
+"from": "/en/faq/What-should-an-AI-Agent",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Which-steps-in-the-corporate",
+"to": "/faq/which-steps-in-the-corporate"
+},
+{
+"from": "/en/faq/Why-AI-Agent-is-the",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Why-AI-Agents-are-a",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Why-are-AI-Agents-gaining",
+"to": "/faq/why-are-ai-agents-gaining"
+},
+{
+"from": "/en/faq/Why-can-AI-achieve-zero-shot",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Why-can-CoT-improve-the",
+"to": "/faq/why-can-cot-improve-the"
+},
+{
+"from": "/en/faq/Why-can-RLHF-make-AI",
+"to": "/faq/why-can-rlhf-make-ai"
+},
+{
+"from": "/en/faq/Why-do-AIs-give-different",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Why-do-companies-need-to",
+"to": "/faq/why-do-companies-need-to"
+},
+{
+"from": "/en/faq/Why-does-AI-need-a",
+"to": "/faq/why-does-ai-need-a"
+},
+{
+"from": "/en/faq/Why-does-AI-need-vector",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Why-is-RAG-important-for",
+"to": "/faq/why-is-rag-important-for"
+},
+{
+"from": "/en/faq/Why-is-few-shot-learning-useful%3F",
+"to": "/faq"
+},
+{
+"from": "/en/faq/Why-is-inference-speed-important",
+"to": "/faq/why-is-inference-speed-important"
+},
+{
+"from": "/en/faq/Why-use-Chain-of-Thought",
+"to": "/faq/why-use-chain-of-thought"
+},
+{
+"from": "/en/faq/Why-use-perplexity-to-measure",
+"to": "/faq/why-use-perplexity-to-measure"
+},
+{
+"from": "/en/faq/Will-employee-satisfaction-increase-after",
+"to": "/faq/will-employee-satisfaction-increase-after"
+},
+{
+"from": "/faq/A-popular-explanation-of-what",
+"to": "/faq/a-popular-explanation-of-what"
+},
+{
+"from": "/faq/A-simple-explanation-of-what",
+"to": "/faq"
+},
+{
+"from": "/faq/AI-can-analyze-which-products",
+"to": "/faq/ai-can-analyze-which-products"
+},
+{
+"from": "/faq/AI-can-automatically-generate-the",
+"to": "/faq"
+},
+{
+"from": "/faq/Are-larger-language-models-smarter%3F",
+"to": "/faq"
+},
+{
+"from": "/faq/Are-larger-parameter-models-always",
+"to": "/faq/are-larger-parameter-models-always"
+},
+{
+"from": "/faq/Are-there-any-industry-restrictions",
+"to": "/faq"
+},
+{
+"from": "/faq/Are-there-any-lightweight-AI",
+"to": "/faq/are-there-any-lightweight-ai"
+},
+{
+"from": "/faq/Are-there-any-ready-to-use-templates",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-Agent-automatically-identify",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-Agent-automatically-isolate",
+"to": "/faq/can-ai-agent-automatically-isolate"
+},
+{
+"from": "/faq/Can-AI-Agent-be-deployed",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-Agent-be-integrated",
+"to": "/faq/can-ai-agent-be-integrated"
+},
+{
+"from": "/faq/Can-AI-Agent-become-the",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-Agent-help-optimize",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-Agent-run-in",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-Agent-run-without",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-Agents-achieve-intelligent",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-Agents-automatically-delete",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-Agents-automatically-detect",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-Agents-automatically-generate",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-Agents-automatically-identify",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-Agents-automatically-isolate",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-Agents-automatically-report",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-Agents-enhance-the",
+"to": "/faq/can-ai-agents-enhance-the"
+},
+{
+"from": "/faq/Can-AI-Agents-make-corporate",
+"to": "/faq/can-ai-agents-make-corporate"
+},
+{
+"from": "/faq/Can-AI-Agents-restrict-certain",
+"to": "/faq/can-ai-agents-restrict-certain"
+},
+{
+"from": "/faq/Can-AI-Agents-seamlessly-interface",
+"to": "/faq/can-ai-agents-seamlessly-interface"
+},
+{
+"from": "/faq/Can-AI-Agents-shorten-customer",
+"to": "/faq/can-ai-agents-shorten-customer"
+},
+{
+"from": "/faq/Can-AI-Discover-Hidden-Consumption",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-Improve-the-Success",
+"to": "/faq/can-ai-improve-the-success"
+},
+{
+"from": "/faq/Can-AI-adjust-its-retrieval",
+"to": "/faq/can-ai-adjust-its-retrieval"
+},
+{
+"from": "/faq/Can-AI-adjust-its-writing",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-adjust-marketing-plans",
+"to": "/faq/can-ai-adjust-marketing-plans"
+},
+{
+"from": "/faq/Can-AI-adjust-product-strategies",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-adjust-responses-based",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-adjust-the-difficulty",
+"to": "/faq/can-ai-adjust-the-difficulty"
+},
+{
+"from": "/faq/Can-AI-adjust-the-operation",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-adjust-the-style",
+"to": "/faq/can-ai-adjust-the-style"
+},
+{
+"from": "/faq/Can-AI-adjust-work-schedules",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-analyze-competitor-data",
+"to": "/faq/can-ai-analyze-competitor-data"
+},
+{
+"from": "/faq/Can-AI-analyze-email-content",
+"to": "/faq/can-ai-analyze-email-content"
+},
+{
+"from": "/faq/Can-AI-analyze-fan-interaction",
+"to": "/faq/can-ai-analyze-fan-interaction"
+},
+{
+"from": "/faq/Can-AI-analyze-project-risk",
+"to": "/faq/can-ai-analyze-project-risk"
+},
+{
+"from": "/faq/Can-AI-analyze-team-interaction",
+"to": "/faq/can-ai-analyze-team-interaction"
+},
+{
+"from": "/faq/Can-AI-analyze-the-click-through",
+"to": "/faq/can-ai-analyze-the-click-through"
+},
+{
+"from": "/faq/Can-AI-analyze-the-input-output",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-analyze-the-reasons",
+"to": "/faq/can-ai-analyze-the-reasons"
+},
+{
+"from": "/faq/Can-AI-answer-common-after-sales",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-answer-customers%27-frequently",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-answer-customers'-frequently",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-arrange-live-broadcast",
+"to": "/faq/can-ai-arrange-live-broadcast"
+},
+{
+"from": "/faq/Can-AI-assist-doctors-in",
+"to": "/faq/can-ai-assist-doctors-in"
+},
+{
+"from": "/faq/Can-AI-assist-in-analyzing",
+"to": "/faq/can-ai-assist-in-analyzing"
+},
+{
+"from": "/faq/Can-AI-assist-with-initial",
+"to": "/faq/can-ai-assist-with-initial"
+},
+{
+"from": "/faq/Can-AI-assist-with-loan",
+"to": "/faq/can-ai-assist-with-loan"
+},
+{
+"from": "/faq/Can-AI-automatically-add-narration",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-adjust-content",
+"to": "/faq/can-ai-automatically-adjust-content"
+},
+{
+"from": "/faq/Can-AI-automatically-adjust-product",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-adjust-the",
+"to": "/faq/can-ai-automatically-adjust-the"
+},
+{
+"from": "/faq/Can-AI-automatically-analyze-and",
+"to": "/faq/can-ai-automatically-analyze-and"
+},
+{
+"from": "/faq/Can-AI-automatically-analyze-anomalies",
+"to": "/faq/can-ai-automatically-analyze-anomalies"
+},
+{
+"from": "/faq/Can-AI-automatically-analyze-changes",
+"to": "/faq/can-ai-automatically-analyze-changes"
+},
+{
+"from": "/faq/Can-AI-automatically-analyze-implementation",
+"to": "/faq/can-ai-automatically-analyze-implementation"
+},
+{
+"from": "/faq/Can-AI-automatically-analyze-questions",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-analyze-the",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-arrange-work",
+"to": "/faq/can-ai-automatically-arrange-work"
+},
+{
+"from": "/faq/Can-AI-automatically-assign-tasks",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-back-up",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-categorize-customer",
+"to": "/faq/can-ai-automatically-categorize-customer"
+},
+{
+"from": "/faq/Can-AI-automatically-check-for",
+"to": "/faq/can-ai-automatically-check-for"
+},
+{
+"from": "/faq/Can-AI-automatically-classify-and",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-compare-financial",
+"to": "/faq/can-ai-automatically-compare-financial"
+},
+{
+"from": "/faq/Can-AI-automatically-connect-the",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-count-the",
+"to": "/faq/can-ai-automatically-count-the"
+},
+{
+"from": "/faq/Can-AI-automatically-create-parent-child",
+"to": "/faq/can-ai-automatically-create-parent-child"
+},
+{
+"from": "/faq/Can-AI-automatically-create-short",
+"to": "/faq/can-ai-automatically-create-short"
+},
+{
+"from": "/faq/Can-AI-automatically-detect-abnormal",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-detect-and",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-detect-duplicate",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-detect-project",
+"to": "/faq/can-ai-automatically-detect-project"
+},
+{
+"from": "/faq/Can-AI-automatically-discover-and",
+"to": "/faq/can-ai-automatically-discover-and"
+},
+{
+"from": "/faq/Can-AI-automatically-discover-new",
+"to": "/faq/can-ai-automatically-discover-new"
+},
+{
+"from": "/faq/Can-AI-automatically-evaluate-training",
+"to": "/faq/can-ai-automatically-evaluate-training"
+},
+{
+"from": "/faq/Can-AI-automatically-expand-relevant",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-extract-key",
+"to": "/faq/can-ai-automatically-extract-key"
+},
+{
+"from": "/faq/Can-AI-automatically-extract-the",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-file-and",
+"to": "/faq/can-ai-automatically-file-and"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-English",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-FAQ",
+"to": "/faq/can-ai-automatically-generate-faq"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-a",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-advertising",
+"to": "/faq/can-ai-automatically-generate-advertising"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-annual",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-attendance",
+"to": "/faq/can-ai-automatically-generate-attendance"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-brand",
+"to": "/faq/can-ai-automatically-generate-brand"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-business",
+"to": "/faq/can-ai-automatically-generate-business"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-children's",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-commercial",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-course",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-customer",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-daily",
+"to": "/faq/can-ai-automatically-generate-daily"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-data",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-educational",
+"to": "/faq/can-ai-automatically-generate-educational"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-eye-catching",
+"to": "/faq/can-ai-automatically-generate-eye-catching"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-financial",
+"to": "/faq/can-ai-automatically-generate-financial"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-foreign",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-freight",
+"to": "/faq/can-ai-automatically-generate-freight"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-industry",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-internal",
+"to": "/faq/can-ai-automatically-generate-internal"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-interview",
+"to": "/faq/can-ai-automatically-generate-interview"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-knowledge",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-leave",
+"to": "/faq/can-ai-automatically-generate-leave"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-live",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-lottery",
+"to": "/faq/can-ai-automatically-generate-lottery"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-meeting",
+"to": "/faq/can-ai-automatically-generate-meeting"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-monthly",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-personalized",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-product",
+"to": "/faq/can-ai-automatically-generate-product"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-promotional",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-purchase",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-quotation",
+"to": "/faq/can-ai-automatically-generate-quotation"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-relevant",
+"to": "/faq/can-ai-automatically-generate-relevant"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-sales",
+"to": "/faq/can-ai-automatically-generate-sales"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-short",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-stage",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-summaries",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-supporting",
+"to": "/faq/can-ai-automatically-generate-supporting"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-tax",
+"to": "/faq/can-ai-automatically-generate-tax"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-team",
+"to": "/faq/can-ai-automatically-generate-team"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-the",
+"to": "/faq/can-ai-automatically-generate-the"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-transportation",
+"to": "/faq/can-ai-automatically-generate-transportation"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-trending",
+"to": "/faq/can-ai-automatically-generate-trending"
+},
+{
+"from": "/faq/Can-AI-automatically-generate-user",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-identify-and",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-identify-common",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-identify-contradictions",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-identify-customer-unfriendly",
+"to": "/faq/can-ai-automatically-identify-customer-unfriendly"
+},
+{
+"from": "/faq/Can-AI-automatically-identify-high-frequency",
+"to": "/faq/can-ai-automatically-identify-high-frequency"
+},
+{
+"from": "/faq/Can-AI-automatically-identify-missing",
+"to": "/faq/can-ai-automatically-identify-missing"
+},
+{
+"from": "/faq/Can-AI-automatically-identify-potential",
+"to": "/faq/can-ai-automatically-identify-potential"
+},
+{
+"from": "/faq/Can-AI-automatically-identify-repeated",
+"to": "/faq/can-ai-automatically-identify-repeated"
+},
+{
+"from": "/faq/Can-AI-automatically-integrate-data",
+"to": "/faq/can-ai-automatically-integrate-data"
+},
+{
+"from": "/faq/Can-AI-automatically-monitor-document",
+"to": "/faq/can-ai-automatically-monitor-document"
+},
+{
+"from": "/faq/Can-AI-automatically-monitor-the",
+"to": "/faq/can-ai-automatically-monitor-the"
+},
+{
+"from": "/faq/Can-AI-automatically-optimize-search",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-optimize-the",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-optimize-work",
+"to": "/faq/can-ai-automatically-optimize-work"
+},
+{
+"from": "/faq/Can-AI-automatically-organize-frequently",
+"to": "/faq/can-ai-automatically-organize-frequently"
+},
+{
+"from": "/faq/Can-AI-automatically-organize-historical",
+"to": "/faq/can-ai-automatically-organize-historical"
+},
+{
+"from": "/faq/Can-AI-automatically-organize-key",
+"to": "/faq/can-ai-automatically-organize-key"
+},
+{
+"from": "/faq/Can-AI-automatically-organize-market",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-organize-meeting",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-organize-performance",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-organize-popular",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-organize-project-related",
+"to": "/faq/can-ai-automatically-organize-project-related"
+},
+{
+"from": "/faq/Can-AI-automatically-organize-supplier",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-organize-textbook",
+"to": "/faq/can-ai-automatically-organize-textbook"
+},
+{
+"from": "/faq/Can-AI-automatically-organize-the",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-output-promotional",
+"to": "/faq/can-ai-automatically-output-promotional"
+},
+{
+"from": "/faq/Can-AI-automatically-output-risk",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-plan-a",
+"to": "/faq/can-ai-automatically-plan-a"
+},
+{
+"from": "/faq/Can-AI-automatically-plan-budgets",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-recommend-gameplay",
+"to": "/faq/can-ai-automatically-recommend-gameplay"
+},
+{
+"from": "/faq/Can-AI-automatically-recommend-promotional",
+"to": "/faq/can-ai-automatically-recommend-promotional"
+},
+{
+"from": "/faq/Can-AI-automatically-recommend-suitable",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-recommend-the",
+"to": "/faq/can-ai-automatically-recommend-the"
+},
+{
+"from": "/faq/Can-AI-automatically-record-customer",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-record-customers'",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-record-employees'",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-record-the",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-remind-of",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-reply-to",
+"to": "/faq/can-ai-automatically-reply-to"
+},
+{
+"from": "/faq/Can-AI-automatically-summarize-customers'",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-summarize-internet",
+"to": "/faq/can-ai-automatically-summarize-internet"
+},
+{
+"from": "/faq/Can-AI-automatically-synchronize-knowledge",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-track-customer",
+"to": "/faq/can-ai-automatically-track-customer"
+},
+{
+"from": "/faq/Can-AI-automatically-track-market",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-track-the",
+"to": "/faq/can-ai-automatically-track-the"
+},
+{
+"from": "/faq/Can-AI-automatically-translate-updated",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-update-the",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-verify-the",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-automatically-write-business",
+"to": "/faq/can-ai-automatically-write-business"
+},
+{
+"from": "/faq/Can-AI-avoid-generating-duplicate",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-be-embedded-in",
+"to": "/faq/can-ai-be-embedded-in"
+},
+{
+"from": "/faq/Can-AI-be-embedded-into",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-be-integrated-into",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-be-piloted-with",
+"to": "/faq/can-ai-be-piloted-with"
+},
+{
+"from": "/faq/Can-AI-be-used-for",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-convert-voice-calls",
+"to": "/faq/can-ai-convert-voice-calls"
+},
+{
+"from": "/faq/Can-AI-create-interactive-knowledge",
+"to": "/faq/can-ai-create-interactive-knowledge"
+},
+{
+"from": "/faq/Can-AI-detect-abnormal-transportation",
+"to": "/faq/can-ai-detect-abnormal-transportation"
+},
+{
+"from": "/faq/Can-AI-detect-equipment-failures",
+"to": "/faq/can-ai-detect-equipment-failures"
+},
+{
+"from": "/faq/Can-AI-detect-logical-conflicts",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-detect-transportation-anomalies",
+"to": "/faq/can-ai-detect-transportation-anomalies"
+},
+{
+"from": "/faq/Can-AI-develop-care-plans",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-develop-marketing-plans",
+"to": "/faq/can-ai-develop-marketing-plans"
+},
+{
+"from": "/faq/Can-AI-directly-call-existing",
+"to": "/faq/can-ai-directly-call-existing"
+},
+{
+"from": "/faq/Can-AI-directly-generate-conversational",
+"to": "/faq/can-ai-directly-generate-conversational"
+},
+{
+"from": "/faq/Can-AI-discover-and-recommend",
+"to": "/faq/can-ai-discover-and-recommend"
+},
+{
+"from": "/faq/Can-AI-discover-potential-best-selling",
+"to": "/faq/can-ai-discover-potential-best-selling"
+},
+{
+"from": "/faq/Can-AI-export-important-data",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-extract-key-information",
+"to": "/faq/can-ai-extract-key-information"
+},
+{
+"from": "/faq/Can-AI-generate-SEO-articles",
+"to": "/faq/can-ai-generate-seo-articles"
+},
+{
+"from": "/faq/Can-AI-generate-a-complete",
+"to": "/faq/can-ai-generate-a-complete"
+},
+{
+"from": "/faq/Can-AI-generate-a-list",
+"to": "/faq/can-ai-generate-a-list"
+},
+{
+"from": "/faq/Can-AI-generate-a-meeting",
+"to": "/faq/can-ai-generate-a-meeting"
+},
+{
+"from": "/faq/Can-AI-generate-a-summary",
+"to": "/faq/can-ai-generate-a-summary"
+},
+{
+"from": "/faq/Can-AI-generate-advertising-optimization",
+"to": "/faq/can-ai-generate-advertising-optimization"
+},
+{
+"from": "/faq/Can-AI-generate-after-sales-data",
+"to": "/faq/can-ai-generate-after-sales-data"
+},
+{
+"from": "/faq/Can-AI-generate-an-enterprise",
+"to": "/faq/can-ai-generate-an-enterprise"
+},
+{
+"from": "/faq/Can-AI-generate-application-plans",
+"to": "/faq/can-ai-generate-application-plans"
+},
+{
+"from": "/faq/Can-AI-generate-comment-articles",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-generate-comparison-charts",
+"to": "/faq/can-ai-generate-comparison-charts"
+},
+{
+"from": "/faq/Can-AI-generate-course-summaries",
+"to": "/faq/can-ai-generate-course-summaries"
+},
+{
+"from": "/faq/Can-AI-generate-creative-copy",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-generate-customer-satisfaction",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-generate-customer-service",
+"to": "/faq/can-ai-generate-customer-service"
+},
+{
+"from": "/faq/Can-AI-generate-data-access",
+"to": "/faq/can-ai-generate-data-access"
+},
+{
+"from": "/faq/Can-AI-generate-documents-that",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-generate-explanatory-scripts",
+"to": "/faq/can-ai-generate-explanatory-scripts"
+},
+{
+"from": "/faq/Can-AI-generate-formatted-Markdown",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-generate-improvement-plans",
+"to": "/faq/can-ai-generate-improvement-plans"
+},
+{
+"from": "/faq/Can-AI-generate-industry-trend",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-generate-innovative-solutions",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-generate-interactive-question-and-answer",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-generate-knowledge-usage",
+"to": "/faq/can-ai-generate-knowledge-usage"
+},
+{
+"from": "/faq/Can-AI-generate-market-reports",
+"to": "/faq/can-ai-generate-market-reports"
+},
+{
+"from": "/faq/Can-AI-generate-marketing-copy",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-generate-meeting-improvement",
+"to": "/faq/can-ai-generate-meeting-improvement"
+},
+{
+"from": "/faq/Can-AI-generate-multilingual-customer",
+"to": "/faq/can-ai-generate-multilingual-customer"
+},
+{
+"from": "/faq/Can-AI-generate-multilingual-social",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-generate-multiple-versions",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-generate-novel-outlines",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-generate-official-account",
+"to": "/faq/can-ai-generate-official-account"
+},
+{
+"from": "/faq/Can-AI-generate-personalized-learning",
+"to": "/faq/can-ai-generate-personalized-learning"
+},
+{
+"from": "/faq/Can-AI-generate-project-progress",
+"to": "/faq/can-ai-generate-project-progress"
+},
+{
+"from": "/faq/Can-AI-generate-real-time-market",
+"to": "/faq/can-ai-generate-real-time-market"
+},
+{
+"from": "/faq/Can-AI-generate-scripts-based",
+"to": "/faq/can-ai-generate-scripts-based"
+},
+{
+"from": "/faq/Can-AI-generate-standard-answers",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-generate-teaching-test",
+"to": "/faq/can-ai-generate-teaching-test"
+},
+{
+"from": "/faq/Can-AI-generate-team-performance",
+"to": "/faq/can-ai-generate-team-performance"
+},
+{
+"from": "/faq/Can-AI-generate-the-priority",
+"to": "/faq/can-ai-generate-the-priority"
+},
+{
+"from": "/faq/Can-AI-generate-trendy-advertising",
+"to": "/faq/can-ai-generate-trendy-advertising"
+},
+{
+"from": "/faq/Can-AI-handle-multiple-versions",
+"to": "/faq/can-ai-handle-multiple-versions"
+},
+{
+"from": "/faq/Can-AI-help-achieve-green",
+"to": "/faq/can-ai-help-achieve-green"
+},
+{
+"from": "/faq/Can-AI-help-automatically-assign",
+"to": "/faq/can-ai-help-automatically-assign"
+},
+{
+"from": "/faq/Can-AI-help-banks-innovate",
+"to": "/faq/can-ai-help-banks-innovate"
+},
+{
+"from": "/faq/Can-AI-help-create-a",
+"to": "/faq/can-ai-help-create-a"
+},
+{
+"from": "/faq/Can-AI-help-design-more",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-help-develop-differentiated",
+"to": "/faq/can-ai-help-develop-differentiated"
+},
+{
+"from": "/faq/Can-AI-help-e-commerce-identify",
+"to": "/faq/can-ai-help-e-commerce-identify"
+},
+{
+"from": "/faq/Can-AI-help-follow-up",
+"to": "/faq/can-ai-help-follow-up"
+},
+{
+"from": "/faq/Can-AI-help-identify-emerging",
+"to": "/faq/can-ai-help-identify-emerging"
+},
+{
+"from": "/faq/Can-AI-help-me-write",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-help-organize-arbitration",
+"to": "/faq/can-ai-help-organize-arbitration"
+},
+{
+"from": "/faq/Can-AI-help-plan-the",
+"to": "/faq/can-ai-help-plan-the"
+},
+{
+"from": "/faq/Can-AI-help-synchronize-project",
+"to": "/faq/can-ai-help-synchronize-project"
+},
+{
+"from": "/faq/Can-AI-help-write-job",
+"to": "/faq/can-ai-help-write-job"
+},
+{
+"from": "/faq/Can-AI-identify-and-block",
+"to": "/faq/can-ai-identify-and-block"
+},
+{
+"from": "/faq/Can-AI-identify-bottlenecks-in",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-identify-hidden-risks",
+"to": "/faq/can-ai-identify-hidden-risks"
+},
+{
+"from": "/faq/Can-AI-identify-potential-energy",
+"to": "/faq/can-ai-identify-potential-energy"
+},
+{
+"from": "/faq/Can-AI-identify-potential-fraudulent",
+"to": "/faq/can-ai-identify-potential-fraudulent"
+},
+{
+"from": "/faq/Can-AI-identify-potential-negative",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-identify-potential-optimization",
+"to": "/faq/can-ai-identify-potential-optimization"
+},
+{
+"from": "/faq/Can-AI-identify-potential-risks",
+"to": "/faq/can-ai-identify-potential-risks"
+},
+{
+"from": "/faq/Can-AI-identify-unfair-clauses",
+"to": "/faq/can-ai-identify-unfair-clauses"
+},
+{
+"from": "/faq/Can-AI-improve-the-conversion",
+"to": "/faq/can-ai-improve-the-conversion"
+},
+{
+"from": "/faq/Can-AI-integrate-customer-chat",
+"to": "/faq/can-ai-integrate-customer-chat"
+},
+{
+"from": "/faq/Can-AI-integrate-customer-data",
+"to": "/faq/can-ai-integrate-customer-data"
+},
+{
+"from": "/faq/Can-AI-intelligent-assistants-generate",
+"to": "/faq/can-ai-intelligent-assistants-generate"
+},
+{
+"from": "/faq/Can-AI-intelligent-assistants-help",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-intelligent-assistants-improve",
+"to": "/faq/can-ai-intelligent-assistants-improve"
+},
+{
+"from": "/faq/Can-AI-intelligent-customer-service",
+"to": "/faq/can-ai-intelligent-customer-service"
+},
+{
+"from": "/faq/Can-AI-intelligent-platforms-improve",
+"to": "/faq/can-ai-intelligent-platforms-improve"
+},
+{
+"from": "/faq/Can-AI-intelligent-platforms-predict",
+"to": "/faq/can-ai-intelligent-platforms-predict"
+},
+{
+"from": "/faq/Can-AI-intelligent-platforms-provide",
+"to": "/faq/can-ai-intelligent-platforms-provide"
+},
+{
+"from": "/faq/Can-AI-intelligent-platforms-reduce",
+"to": "/faq/can-ai-intelligent-platforms-reduce"
+},
+{
+"from": "/faq/Can-AI-intelligent-platforms-replace",
+"to": "/faq/can-ai-intelligent-platforms-replace"
+},
+{
+"from": "/faq/Can-AI-maintain-consistent-tone",
+"to": "/faq/can-ai-maintain-consistent-tone"
+},
+{
+"from": "/faq/Can-AI-make-intelligent-recommendations",
+"to": "/faq/can-ai-make-intelligent-recommendations"
+},
+{
+"from": "/faq/Can-AI-make-store-operations",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-monitor-advertising-performance",
+"to": "/faq/can-ai-monitor-advertising-performance"
+},
+{
+"from": "/faq/Can-AI-monitor-and-alert",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-monitor-and-remind",
+"to": "/faq/can-ai-monitor-and-remind"
+},
+{
+"from": "/faq/Can-AI-monitor-customer-service",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-monitor-inventory-changes",
+"to": "/faq/can-ai-monitor-inventory-changes"
+},
+{
+"from": "/faq/Can-AI-monitor-live-broadcast",
+"to": "/faq/can-ai-monitor-live-broadcast"
+},
+{
+"from": "/faq/Can-AI-monitor-patients'-rehabilitation",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-optimize-real-estate",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-optimize-the-operation",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-optimize-warehouse-layout",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-optimize-warehousing-and",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-organize-interviews-into",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-organize-the-highlights",
+"to": "/faq/can-ai-organize-the-highlights"
+},
+{
+"from": "/faq/Can-AI-output-Chinese-English-comparisons",
+"to": "/faq/can-ai-output-chinese-english-comparisons"
+},
+{
+"from": "/faq/Can-AI-platforms-achieve-automated",
+"to": "/faq/can-ai-platforms-achieve-automated"
+},
+{
+"from": "/faq/Can-AI-platforms-achieve-personalized",
+"to": "/faq/can-ai-platforms-achieve-personalized"
+},
+{
+"from": "/faq/Can-AI-platforms-assist-in",
+"to": "/faq/can-ai-platforms-assist-in"
+},
+{
+"from": "/faq/Can-AI-platforms-assist-with",
+"to": "/faq/can-ai-platforms-assist-with"
+},
+{
+"from": "/faq/Can-AI-platforms-automatically-allocate",
+"to": "/faq/can-ai-platforms-automatically-allocate"
+},
+{
+"from": "/faq/Can-AI-platforms-automatically-generate",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-platforms-automatically-handle",
+"to": "/faq/can-ai-platforms-automatically-handle"
+},
+{
+"from": "/faq/Can-AI-platforms-automatically-organize",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-platforms-enhance-interactivity",
+"to": "/faq/can-ai-platforms-enhance-interactivity"
+},
+{
+"from": "/faq/Can-AI-platforms-help-businesses",
+"to": "/faq/can-ai-platforms-help-businesses"
+},
+{
+"from": "/faq/Can-AI-platforms-help-companies",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-platforms-improve-a",
+"to": "/faq/can-ai-platforms-improve-a"
+},
+{
+"from": "/faq/Can-AI-platforms-improve-after-sales",
+"to": "/faq/can-ai-platforms-improve-after-sales"
+},
+{
+"from": "/faq/Can-AI-platforms-increase-the",
+"to": "/faq/can-ai-platforms-increase-the"
+},
+{
+"from": "/faq/Can-AI-platforms-integrate-data",
+"to": "/faq/can-ai-platforms-integrate-data"
+},
+{
+"from": "/faq/Can-AI-platforms-make-customer",
+"to": "/faq/can-ai-platforms-make-customer"
+},
+{
+"from": "/faq/Can-AI-platforms-monitor-energy",
+"to": "/faq/can-ai-platforms-monitor-energy"
+},
+{
+"from": "/faq/Can-AI-platforms-predict-popular",
+"to": "/faq/can-ai-platforms-predict-popular"
+},
+{
+"from": "/faq/Can-AI-platforms-predict-the",
+"to": "/faq/can-ai-platforms-predict-the"
+},
+{
+"from": "/faq/Can-AI-platforms-reduce-human",
+"to": "/faq/can-ai-platforms-reduce-human"
+},
+{
+"from": "/faq/Can-AI-platforms-reduce-the",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-platforms-replace-manual",
+"to": "/faq/can-ai-platforms-replace-manual"
+},
+{
+"from": "/faq/Can-AI-platforms-solve-the",
+"to": "/faq/can-ai-platforms-solve-the"
+},
+{
+"from": "/faq/Can-AI-predict-changes-in",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-predict-customer-churn",
+"to": "/faq/can-ai-predict-customer-churn"
+},
+{
+"from": "/faq/Can-AI-predict-customers'-interest",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-predict-disease-transmission",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-predict-equipment-maintenance",
+"to": "/faq/can-ai-predict-equipment-maintenance"
+},
+{
+"from": "/faq/Can-AI-predict-financial-expenditures",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-predict-future-best-selling",
+"to": "/faq/can-ai-predict-future-best-selling"
+},
+{
+"from": "/faq/Can-AI-predict-future-knowledge",
+"to": "/faq/can-ai-predict-future-knowledge"
+},
+{
+"from": "/faq/Can-AI-predict-future-market",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-predict-holiday-traffic",
+"to": "/faq/can-ai-predict-holiday-traffic"
+},
+{
+"from": "/faq/Can-AI-predict-hot-issues",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-predict-popular-products",
+"to": "/faq/can-ai-predict-popular-products"
+},
+{
+"from": "/faq/Can-AI-predict-social-hot",
+"to": "/faq/can-ai-predict-social-hot"
+},
+{
+"from": "/faq/Can-AI-predict-the-changing",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-predict-the-lifespan",
+"to": "/faq/can-ai-predict-the-lifespan"
+},
+{
+"from": "/faq/Can-AI-predict-the-time",
+"to": "/faq/can-ai-predict-the-time"
+},
+{
+"from": "/faq/Can-AI-predict-which-knowledge",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-predict-workload-based",
+"to": "/faq/can-ai-predict-workload-based"
+},
+{
+"from": "/faq/Can-AI-process-text-information",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-provide-data-support",
+"to": "/faq/can-ai-provide-data-support"
+},
+{
+"from": "/faq/Can-AI-provide-enterprises-with",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-provide-home-purchase",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-provide-instant-reply",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-provide-personalized-health",
+"to": "/faq/can-ai-provide-personalized-health"
+},
+{
+"from": "/faq/Can-AI-provide-personalized-learning",
+"to": "/faq/can-ai-provide-personalized-learning"
+},
+{
+"from": "/faq/Can-AI-provide-real-time-question",
+"to": "/faq/can-ai-provide-real-time-question"
+},
+{
+"from": "/faq/Can-AI-provide-real-time-reminders",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-provide-suggestions-for",
+"to": "/faq/can-ai-provide-suggestions-for"
+},
+{
+"from": "/faq/Can-AI-provide-various-material",
+"to": "/faq/can-ai-provide-various-material"
+},
+{
+"from": "/faq/Can-AI-quickly-archive-internal",
+"to": "/faq/can-ai-quickly-archive-internal"
+},
+{
+"from": "/faq/Can-AI-quickly-extract-the",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-quickly-generate-flashcards%3F",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-quickly-identify-and",
+"to": "/faq/can-ai-quickly-identify-and"
+},
+{
+"from": "/faq/Can-AI-read-and-understand",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-recommend-best-practices",
+"to": "/faq/can-ai-recommend-best-practices"
+},
+{
+"from": "/faq/Can-AI-recommend-creative-ideas",
+"to": "/faq/can-ai-recommend-creative-ideas"
+},
+{
+"from": "/faq/Can-AI-recommend-measures-to",
+"to": "/faq/can-ai-recommend-measures-to"
+},
+{
+"from": "/faq/Can-AI-recommend-new-products",
+"to": "/faq/can-ai-recommend-new-products"
+},
+{
+"from": "/faq/Can-AI-recommend-opportunities-for",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-recommend-popular-topics",
+"to": "/faq/can-ai-recommend-popular-topics"
+},
+{
+"from": "/faq/Can-AI-recommend-relevant-content",
+"to": "/faq/can-ai-recommend-relevant-content"
+},
+{
+"from": "/faq/Can-AI-recommend-suitable-advertising",
+"to": "/faq/can-ai-recommend-suitable-advertising"
+},
+{
+"from": "/faq/Can-AI-recommend-suitable-learning",
+"to": "/faq/can-ai-recommend-suitable-learning"
+},
+{
+"from": "/faq/Can-AI-recommend-writing-directions",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-reduce-material-waste",
+"to": "/faq/can-ai-reduce-material-waste"
+},
+{
+"from": "/faq/Can-AI-reduce-sales-follow-up",
+"to": "/faq/can-ai-reduce-sales-follow-up"
+},
+{
+"from": "/faq/Can-AI-reduce-the-interruption",
+"to": "/faq/can-ai-reduce-the-interruption"
+},
+{
+"from": "/faq/Can-AI-remind-me-to",
+"to": "/faq/can-ai-remind-me-to"
+},
+{
+"from": "/faq/Can-AI-remind-us-of",
+"to": "/faq/can-ai-remind-us-of"
+},
+{
+"from": "/faq/Can-AI-restore-accidentally-deleted",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-run-directly-on",
+"to": "/faq/can-ai-run-directly-on"
+},
+{
+"from": "/faq/Can-AI-seamlessly-connect-to",
+"to": "/faq/can-ai-seamlessly-connect-to"
+},
+{
+"from": "/faq/Can-AI-seamlessly-integrate-into",
+"to": "/faq/can-ai-seamlessly-integrate-into"
+},
+{
+"from": "/faq/Can-AI-select-the-most",
+"to": "/faq/can-ai-select-the-most"
+},
+{
+"from": "/faq/Can-AI-split-long-materials",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-summarize-the-practical",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-take-over-customer",
+"to": "/faq/can-ai-take-over-customer"
+},
+{
+"from": "/faq/Can-AI-track-competitors'-social",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-track-vehicle-positions",
+"to": "/faq/can-ai-track-vehicle-positions"
+},
+{
+"from": "/faq/Can-AI-transform-new-ideas",
+"to": "/faq/can-ai-transform-new-ideas"
+},
+{
+"from": "/faq/Can-AI-write-SEO-articles",
+"to": "/faq/can-ai-write-seo-articles"
+},
+{
+"from": "/faq/Can-AI-write-a-storytelling",
+"to": "/faq/can-ai-write-a-storytelling"
+},
+{
+"from": "/faq/Can-AI-write-a-video",
+"to": "/faq/can-ai-write-a-video"
+},
+{
+"from": "/faq/Can-AI-write-an-opening",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-write-dialogues-that",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-write-humorous-advertising",
+"to": "/faq/can-ai-write-humorous-advertising"
+},
+{
+"from": "/faq/Can-AI-write-long-popular",
+"to": "/faq/can-ai-write-long-popular"
+},
+{
+"from": "/faq/Can-AI-write-practice-exercises",
+"to": "/faq/can-ai-write-practice-exercises"
+},
+{
+"from": "/faq/Can-AI-write-short-copy",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-AI-write-short-humorous",
+"to": "/faq/can-ai-write-short-humorous"
+},
+{
+"from": "/faq/Can-BLEU-measure-the-fluency",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-BLEU-replace-human-evaluation%3F",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-RAG-handle-unstructured-data%3F",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-Transformers-process-images%3F",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-a-project-be-launched",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-enterprises-shorten-project-cycles",
+"to": "/faq/can-enterprises-shorten-project-cycles"
+},
+{
+"from": "/faq/Can-few-shot-learning-and-fine-tuning",
+"to": "/faq/can-few-shot-learning-and-fine-tuning"
+},
+{
+"from": "/faq/Can-fine-tuning-change-the-model",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-knowledge-distillation-make-small",
+"to": "/faq/can-knowledge-distillation-make-small"
+},
+{
+"from": "/faq/Can-knowledge-distillation-reduce-computational",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-model-fine-tuning-improve-accuracy%3F",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-perplexity-be-used-to",
+"to": "/faq/can-perplexity-be-used-to"
+},
+{
+"from": "/faq/Can-reasoning-chains-make-AI",
+"to": "/faq/can-reasoning-chains-make-ai"
+},
+{
+"from": "/faq/Can-the-AI-intelligent-assistant",
+"to": "/faq/can-the-ai-intelligent-assistant"
+},
+{
+"from": "/faq/Can-the-AI-platform-automatically",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-the-AI-platform-help",
+"to": "/faq/can-the-ai-platform-help"
+},
+{
+"from": "/faq/Can-the-attention-mechanism-improve",
+"to": "/faq/can-the-attention-mechanism-improve"
+},
+{
+"from": "/faq/Can-the-inference-speed-be",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-the-introduction-of-AI",
+"to": "/faq/can-the-introduction-of-ai"
+},
+{
+"from": "/faq/Can-the-knowledge-base-automatically",
+"to": "/faq"
+},
+{
+"from": "/faq/Can-you-independently-build-an",
+"to": "/faq/can-you-independently-build-an"
+},
+{
+"from": "/faq/Can-zero-shot-learning-reduce-annotation",
+"to": "/faq/can-zero-shot-learning-reduce-annotation"
+},
+{
+"from": "/faq/Do-AI-Agents-comply-with",
+"to": "/faq"
+},
+{
+"from": "/faq/Do-AI-platforms-have-high",
+"to": "/faq"
+},
+{
+"from": "/faq/Do-enterprises-need-continuous-maintenance",
+"to": "/faq/do-enterprises-need-continuous-maintenance"
+},
+{
+"from": "/faq/Do-enterprises-need-technical-personnel",
+"to": "/faq/do-enterprises-need-technical-personnel"
+},
+{
+"from": "/faq/Do-you-need-to-know",
+"to": "/faq/do-you-need-to-know"
+},
+{
+"from": "/faq/Does-AI-Agent-comply-with",
+"to": "/faq"
+},
+{
+"from": "/faq/Does-few-shot-learning-reduce-training",
+"to": "/faq"
+},
+{
+"from": "/faq/Does-fine-tuning-necessarily-require-big",
+"to": "/faq/does-fine-tuning-necessarily-require-big"
+},
+{
+"from": "/faq/Does-inference-speed-depend-on",
+"to": "/faq"
+},
+{
+"from": "/faq/Does-slow-inference-speed-affect",
+"to": "/faq"
+},
+{
+"from": "/faq/Does-the-AI-Agent-comply",
+"to": "/faq"
+},
+{
+"from": "/faq/Does-the-AI-Agent-have",
+"to": "/faq/does-the-ai-agent-have"
+},
+{
+"from": "/faq/Does-the-AI-Agent-meet",
+"to": "/faq/does-the-ai-agent-meet"
+},
+{
+"from": "/faq/Does-the-AI-Agent-support",
+"to": "/faq"
+},
+{
+"from": "/faq/Does-the-attention-mechanism-increase",
+"to": "/faq"
+},
+{
+"from": "/faq/Does-the-context-window-size",
+"to": "/faq"
+},
+{
+"from": "/faq/Does-the-introduction-of-an",
+"to": "/faq/does-the-introduction-of-an"
+},
+{
+"from": "/faq/Does-the-knowledge-base-support",
+"to": "/faq/does-the-knowledge-base-support"
+},
+{
+"from": "/faq/Does-the-number-of-parameters",
+"to": "/faq/does-the-number-of-parameters"
+},
+{
+"from": "/faq/Does-the-parameter-count-have",
+"to": "/faq/does-the-parameter-count-have"
+},
+{
+"from": "/faq/Does-the-prompt-have-a",
+"to": "/faq/does-the-prompt-have-a"
+},
+{
+"from": "/faq/Does-the-token-affect-the",
+"to": "/faq/does-the-token-affect-the"
+},
+{
+"from": "/faq/Does-the-use-of-AI",
+"to": "/faq/does-the-use-of-ai"
+},
+{
+"from": "/faq/High-perplexity-indicates-where-the",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Accelerates-the-Creation",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agent-platforms-drive",
+"to": "/faq/how-ai-agent-platforms-drive"
+},
+{
+"from": "/faq/How-AI-Agents-Adapt-to",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Automatically-Back",
+"to": "/faq/how-ai-agents-automatically-back"
+},
+{
+"from": "/faq/How-AI-Agents-Automatically-Identify",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Automatically-Repair",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Automatically-Respond",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Automatically-Update",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Avoid-Data",
+"to": "/faq/how-ai-agents-avoid-data"
+},
+{
+"from": "/faq/How-AI-Agents-Can-Quickly",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Can-Run",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Detect-and",
+"to": "/faq/how-ai-agents-detect-and"
+},
+{
+"from": "/faq/How-AI-Agents-Efficiently-Manage",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Enhance-Cross-Departmental",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Enhance-a",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Enhance-the",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Handle-Database",
+"to": "/faq/how-ai-agents-handle-database"
+},
+{
+"from": "/faq/How-AI-Agents-Handle-Deleted",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Handle-Inconsistent",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Handle-Massive",
+"to": "/faq/how-ai-agents-handle-massive"
+},
+{
+"from": "/faq/How-AI-Agents-Handle-Multi-Task",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Handle-Multi-region",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Handle-Sensitive",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Handle-Urgent",
+"to": "/faq/how-ai-agents-handle-urgent"
+},
+{
+"from": "/faq/How-AI-Agents-Handle-User",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Help-Companies",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Help-Enterprises",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Identify-Insider",
+"to": "/faq/how-ai-agents-identify-insider"
+},
+{
+"from": "/faq/How-AI-Agents-Identify-and",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Implement-Local",
+"to": "/faq/how-ai-agents-implement-local"
+},
+{
+"from": "/faq/How-AI-Agents-Implement-Real-Time",
+"to": "/faq/how-ai-agents-implement-real-time"
+},
+{
+"from": "/faq/How-AI-Agents-Improve-Company",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Improve-Customer",
+"to": "/faq/how-ai-agents-improve-customer"
+},
+{
+"from": "/faq/How-AI-Agents-Improve-Employee",
+"to": "/faq/how-ai-agents-improve-employee"
+},
+{
+"from": "/faq/How-AI-Agents-Improve-the",
+"to": "/faq/how-ai-agents-improve-the"
+},
+{
+"from": "/faq/How-AI-Agents-Isolate-Data",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Maintain-Security",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Meet-Different",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Optimize-After-Sales",
+"to": "/faq/how-ai-agents-optimize-after-sales"
+},
+{
+"from": "/faq/How-AI-Agents-Optimize-Customer",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Optimize-Enterprise",
+"to": "/faq/how-ai-agents-optimize-enterprise"
+},
+{
+"from": "/faq/How-AI-Agents-Optimize-Internal",
+"to": "/faq/how-ai-agents-optimize-internal"
+},
+{
+"from": "/faq/How-AI-Agents-Optimize-Memory",
+"to": "/faq/how-ai-agents-optimize-memory"
+},
+{
+"from": "/faq/How-AI-Agents-Optimize-Response",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Optimize-Storage",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Prevent-Algorithmic",
+"to": "/faq/how-ai-agents-prevent-algorithmic"
+},
+{
+"from": "/faq/How-AI-Agents-Prevent-Cross-Site",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Prevent-Internal",
+"to": "/faq/how-ai-agents-prevent-internal"
+},
+{
+"from": "/faq/How-AI-Agents-Prevent-Malicious",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Process-Inputs",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Process-Time",
+"to": "/faq/how-ai-agents-process-time"
+},
+{
+"from": "/faq/How-AI-Agents-Promote-Internal",
+"to": "/faq/how-ai-agents-promote-internal"
+},
+{
+"from": "/faq/How-AI-Agents-Protect-User",
+"to": "/faq/how-ai-agents-protect-user"
+},
+{
+"from": "/faq/How-AI-Agents-Protect-the",
+"to": "/faq/how-ai-agents-protect-the"
+},
+{
+"from": "/faq/How-AI-Agents-Provide-Data",
+"to": "/faq/how-ai-agents-provide-data"
+},
+{
+"from": "/faq/How-AI-Agents-Record-and",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Reduce-Cold",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Reduce-Energy",
+"to": "/faq/how-ai-agents-reduce-energy"
+},
+{
+"from": "/faq/How-AI-Agents-Regularly-Update",
+"to": "/faq/how-ai-agents-regularly-update"
+},
+{
+"from": "/faq/How-AI-Agents-Respond-to",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Restrict-the",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Simplify-Enterprise",
+"to": "/faq/how-ai-agents-simplify-enterprise"
+},
+{
+"from": "/faq/How-AI-Agents-Support-Multilingual",
+"to": "/faq/how-ai-agents-support-multilingual"
+},
+{
+"from": "/faq/How-AI-Agents-Support-Rapid",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Agents-Support-Visual",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Analyzes-Urban-Development",
+"to": "/faq/how-ai-analyzes-urban-development"
+},
+{
+"from": "/faq/How-AI-Analyzes-the-Causes",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Assists-in-Analyzing",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Assists-in-Creating",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Assists-in-Developing",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Assists-in-Dynamic",
+"to": "/faq/how-ai-assists-in-dynamic"
+},
+{
+"from": "/faq/How-AI-Assists-in-Handling",
+"to": "/faq/how-ai-assists-in-handling"
+},
+{
+"from": "/faq/How-AI-Automatically-Generates-Activity",
+"to": "/faq/how-ai-automatically-generates-activity"
+},
+{
+"from": "/faq/How-AI-Automatically-Generates-Data",
+"to": "/faq/how-ai-automatically-generates-data"
+},
+{
+"from": "/faq/How-AI-Automatically-Generates-Industry",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Automatically-Recommends-Customer",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Can-Assist-in",
+"to": "/faq/how-ai-can-assist-in"
+},
+{
+"from": "/faq/How-AI-Discovers-Outdated-or",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Enhances-the-Security",
+"to": "/faq/how-ai-enhances-the-security"
+},
+{
+"from": "/faq/How-AI-Helps-Arrange-Efficient",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Helps-Automatically-Generate",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Helps-Balance-Peak",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Helps-Cross-Departmental-Access",
+"to": "/faq/how-ai-helps-cross-departmental-access"
+},
+{
+"from": "/faq/How-AI-Helps-Customers-Match",
+"to": "/faq/how-ai-helps-customers-match"
+},
+{
+"from": "/faq/How-AI-Helps-Detect-File",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Helps-Detect-Financial",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Helps-Develop-Knowledge",
+"to": "/faq/how-ai-helps-develop-knowledge"
+},
+{
+"from": "/faq/How-AI-Helps-Generate-Knowledge",
+"to": "/faq/how-ai-helps-generate-knowledge"
+},
+{
+"from": "/faq/How-AI-Helps-Generate-Market",
+"to": "/faq/how-ai-helps-generate-market"
+},
+{
+"from": "/faq/How-AI-Helps-Improve-Quality",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Helps-Investment-Banks",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Helps-Manage-Multi-Channel",
+"to": "/faq/how-ai-helps-manage-multi-channel"
+},
+{
+"from": "/faq/How-AI-Helps-Negotiate-Supply",
+"to": "/faq/how-ai-helps-negotiate-supply"
+},
+{
+"from": "/faq/How-AI-Helps-Optimize-Knowledge",
+"to": "/faq/how-ai-helps-optimize-knowledge"
+},
+{
+"from": "/faq/How-AI-Helps-Pharmaceutical-Companies",
+"to": "/faq/how-ai-helps-pharmaceutical-companies"
+},
+{
+"from": "/faq/How-AI-Helps-Plan-Team",
+"to": "/faq/how-ai-helps-plan-team"
+},
+{
+"from": "/faq/How-AI-Helps-Prepare-Client",
+"to": "/faq/how-ai-helps-prepare-client"
+},
+{
+"from": "/faq/How-AI-Helps-Quickly-Filter",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Helps-Reduce-Production",
+"to": "/faq/how-ai-helps-reduce-production"
+},
+{
+"from": "/faq/How-AI-Helps-Reduce-Transportation",
+"to": "/faq/how-ai-helps-reduce-transportation"
+},
+{
+"from": "/faq/How-AI-Helps-Teams-Share",
+"to": "/faq/how-ai-helps-teams-share"
+},
+{
+"from": "/faq/How-AI-Helps-Track-Logistics",
+"to": "/faq/how-ai-helps-track-logistics"
+},
+{
+"from": "/faq/How-AI-Helps-in-Developing",
+"to": "/faq/how-ai-helps-in-developing"
+},
+{
+"from": "/faq/How-AI-Helps-in-Planning",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Improves-Doctors'-Research",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Improves-Member-Repurchase",
+"to": "/faq/how-ai-improves-member-repurchase"
+},
+{
+"from": "/faq/How-AI-Improves-Teachers'-Teaching",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Intelligent-Assistants-Accelerate",
+"to": "/faq/how-ai-intelligent-assistants-accelerate"
+},
+{
+"from": "/faq/How-AI-Intelligent-Assistants-Enhance",
+"to": "/faq/how-ai-intelligent-assistants-enhance"
+},
+{
+"from": "/faq/How-AI-Intelligent-Assistants-Help",
+"to": "/faq/how-ai-intelligent-assistants-help"
+},
+{
+"from": "/faq/How-AI-Intelligent-Assistants-Improve",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Intelligent-Assistants-Predict",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Intelligent-Assistants-Simplify",
+"to": "/faq/how-ai-intelligent-assistants-simplify"
+},
+{
+"from": "/faq/How-AI-Intelligent-Assistants-Support",
+"to": "/faq/how-ai-intelligent-assistants-support"
+},
+{
+"from": "/faq/How-AI-Intelligent-Platforms-Enhance",
+"to": "/faq/how-ai-intelligent-platforms-enhance"
+},
+{
+"from": "/faq/How-AI-Intelligent-Platforms-Improve",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Intelligent-Platforms-Reduce",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Makes-Search-Results",
+"to": "/faq/how-ai-makes-search-results"
+},
+{
+"from": "/faq/How-AI-Optimizes-Internal-Knowledge",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Optimizes-the-Approval",
+"to": "/faq/how-ai-optimizes-the-approval"
+},
+{
+"from": "/faq/How-AI-Platforms-Enhance-the",
+"to": "/faq/how-ai-platforms-enhance-the"
+},
+{
+"from": "/faq/How-AI-Platforms-Improve-Supply",
+"to": "/faq/how-ai-platforms-improve-supply"
+},
+{
+"from": "/faq/How-AI-Predicts-Which-Knowledge",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-Reduces-Energy-Loss",
+"to": "/faq/how-ai-reduces-energy-loss"
+},
+{
+"from": "/faq/How-AI-Reduces-Losses-in",
+"to": "/faq/how-ai-reduces-losses-in"
+},
+{
+"from": "/faq/How-AI-Shortens-Equipment-Maintenance",
+"to": "/faq/how-ai-shortens-equipment-maintenance"
+},
+{
+"from": "/faq/How-AI-Supports-Responding-to",
+"to": "/faq/how-ai-supports-responding-to"
+},
+{
+"from": "/faq/How-AI-assists-teams-in",
+"to": "/faq/how-ai-assists-teams-in"
+},
+{
+"from": "/faq/How-AI-automatically-expands-the",
+"to": "/faq/how-ai-automatically-expands-the"
+},
+{
+"from": "/faq/How-AI-automatically-identifies-and",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-helps-in-planning",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-helps-strengthen-team",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-improves-the-efficiency",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-improves-the-work",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-intelligent-assistants-analyze",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-intelligent-assistants-automate",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-intelligent-assistants-grade",
+"to": "/faq/how-ai-intelligent-assistants-grade"
+},
+{
+"from": "/faq/How-AI-intelligent-assistants-identify",
+"to": "/faq/how-ai-intelligent-assistants-identify"
+},
+{
+"from": "/faq/How-AI-intelligent-assistants-monitor",
+"to": "/faq/how-ai-intelligent-assistants-monitor"
+},
+{
+"from": "/faq/How-AI-intelligent-assistants-predict",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-intelligent-assistants-reduce",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-intelligent-platforms-enhance",
+"to": "/faq/how-ai-intelligent-platforms-enhance"
+},
+{
+"from": "/faq/How-AI-intelligent-platforms-optimize",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-platforms-improve-customer",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-platforms-improve-the",
+"to": "/faq"
+},
+{
+"from": "/faq/How-AI-platforms-make-information",
+"to": "/faq/how-ai-platforms-make-information"
+},
+{
+"from": "/faq/How-AI-simplifies-property-management",
+"to": "/faq"
+},
+{
+"from": "/faq/How-Enterprises-Audit-the-Security",
+"to": "/faq"
+},
+{
+"from": "/faq/How-Enterprises-Can-Establish-an",
+"to": "/faq/how-enterprises-can-establish-an"
+},
+{
+"from": "/faq/How-Enterprises-Can-Plan-the",
+"to": "/faq"
+},
+{
+"from": "/faq/How-Enterprises-Configure-AI-Agent",
+"to": "/faq/how-enterprises-configure-ai-agent"
+},
+{
+"from": "/faq/How-Enterprises-Establish-Encryption-Key",
+"to": "/faq/how-enterprises-establish-encryption-key"
+},
+{
+"from": "/faq/How-Enterprises-Formulate-Data-Encryption",
+"to": "/faq/how-enterprises-formulate-data-encryption"
+},
+{
+"from": "/faq/How-Enterprises-Protect-Sensitive-Data",
+"to": "/faq/how-enterprises-protect-sensitive-data"
+},
+{
+"from": "/faq/How-Enterprises-Respond-to-Security",
+"to": "/faq"
+},
+{
+"from": "/faq/How-Financial-Companies-Use-AI",
+"to": "/faq"
+},
+{
+"from": "/faq/How-HR-Can-Use-AI",
+"to": "/faq"
+},
+{
+"from": "/faq/How-HR-Uses-AI-to",
+"to": "/faq/how-hr-uses-ai-to"
+},
+{
+"from": "/faq/How-HR-can-use-AI",
+"to": "/faq"
+},
+{
+"from": "/faq/How-Retailers-Use-AI-to",
+"to": "/faq/how-retailers-use-ai-to"
+},
+{
+"from": "/faq/How-are-large-models-trained%3F",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-AI-Agent-platforms",
+"to": "/faq/how-can-ai-agent-platforms"
+},
+{
+"from": "/faq/How-can-AI-Agents-assist",
+"to": "/faq/how-can-ai-agents-assist"
+},
+{
+"from": "/faq/How-can-AI-Agents-avoid",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-AI-Agents-balance",
+"to": "/faq/how-can-ai-agents-balance"
+},
+{
+"from": "/faq/How-can-AI-Agents-ensure",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-AI-Agents-integrate",
+"to": "/faq/how-can-ai-agents-integrate"
+},
+{
+"from": "/faq/How-can-AI-Agents-prevent",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-AI-Agents-quickly",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-AI-Agents-remain",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-AI-automatically-discover",
+"to": "/faq/how-can-ai-automatically-discover"
+},
+{
+"from": "/faq/How-can-AI-automatically-handle",
+"to": "/faq/how-can-ai-automatically-handle"
+},
+{
+"from": "/faq/How-can-AI-automatically-synchronize",
+"to": "/faq/how-can-ai-automatically-synchronize"
+},
+{
+"from": "/faq/How-can-AI-be-applied",
+"to": "/faq/how-can-ai-be-applied"
+},
+{
+"from": "/faq/How-can-AI-be-embedded",
+"to": "/faq/how-can-ai-be-embedded"
+},
+{
+"from": "/faq/How-can-AI-create-surprising",
+"to": "/faq/how-can-ai-create-surprising"
+},
+{
+"from": "/faq/How-can-AI-help-balance",
+"to": "/faq/how-can-ai-help-balance"
+},
+{
+"from": "/faq/How-can-AI-help-establish",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-AI-help-improve",
+"to": "/faq/how-can-ai-help-improve"
+},
+{
+"from": "/faq/How-can-AI-help-multiple",
+"to": "/faq/how-can-ai-help-multiple"
+},
+{
+"from": "/faq/How-can-AI-help-organize",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-AI-help-parents",
+"to": "/faq/how-can-ai-help-parents"
+},
+{
+"from": "/faq/How-can-AI-intelligent-assistants",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-AI-optimize-travel",
+"to": "/faq/how-can-ai-optimize-travel"
+},
+{
+"from": "/faq/How-can-AI-platforms-achieve",
+"to": "/faq/how-can-ai-platforms-achieve"
+},
+{
+"from": "/faq/How-can-AI-platforms-help",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-AI-platforms-improve",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-AI-platforms-reduce",
+"to": "/faq/how-can-ai-platforms-reduce"
+},
+{
+"from": "/faq/How-can-AI-quickly-locate",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-AI-quickly-retrieve",
+"to": "/faq/how-can-ai-quickly-retrieve"
+},
+{
+"from": "/faq/How-can-AI-transform-traditional",
+"to": "/faq/how-can-ai-transform-traditional"
+},
+{
+"from": "/faq/How-can-a-knowledge-base",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-an-enterprise-knowledge",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-cross-border-e-commerce-use",
+"to": "/faq/how-can-cross-border-e-commerce-use"
+},
+{
+"from": "/faq/How-can-e-commerce-use-AI",
+"to": "/faq/how-can-e-commerce-use-ai"
+},
+{
+"from": "/faq/How-can-education-and-training",
+"to": "/faq/how-can-education-and-training"
+},
+{
+"from": "/faq/How-can-enterprises-control-the",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-enterprises-ensure-the",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-enterprises-establish-a",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-enterprises-isolate-AI",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-enterprises-prevent-AI",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-enterprises-uniformly-manage",
+"to": "/faq/how-can-enterprises-uniformly-manage"
+},
+{
+"from": "/faq/How-can-enterprises-use-AI",
+"to": "/faq/how-can-enterprises-use-ai"
+},
+{
+"from": "/faq/How-can-knowledge-bases-improve",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-manufacturing-companies-use",
+"to": "/faq/how-can-manufacturing-companies-use"
+},
+{
+"from": "/faq/How-can-manufacturing-enterprises-embed",
+"to": "/faq/how-can-manufacturing-enterprises-embed"
+},
+{
+"from": "/faq/How-can-manufacturing-enterprises-use",
+"to": "/faq/how-can-manufacturing-enterprises-use"
+},
+{
+"from": "/faq/How-can-medical-institutions-use",
+"to": "/faq/how-can-medical-institutions-use"
+},
+{
+"from": "/faq/How-can-retail-stores-leverage",
+"to": "/faq/how-can-retail-stores-leverage"
+},
+{
+"from": "/faq/How-can-social-media-operations",
+"to": "/faq/how-can-social-media-operations"
+},
+{
+"from": "/faq/How-can-the-FMCG-industry",
+"to": "/faq/how-can-the-fmcg-industry"
+},
+{
+"from": "/faq/How-can-the-catering-industry",
+"to": "/faq/how-can-the-catering-industry"
+},
+{
+"from": "/faq/How-can-the-energy-industry",
+"to": "/faq/how-can-the-energy-industry"
+},
+{
+"from": "/faq/How-can-the-environmental-protection",
+"to": "/faq/how-can-the-environmental-protection"
+},
+{
+"from": "/faq/How-can-the-healthcare-industry",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-the-human-resources",
+"to": "/faq/how-can-the-human-resources"
+},
+{
+"from": "/faq/How-can-the-knowledge-base",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-the-legal-department",
+"to": "/faq/how-can-the-legal-department"
+},
+{
+"from": "/faq/How-can-the-logistics-industry",
+"to": "/faq/how-can-the-logistics-industry"
+},
+{
+"from": "/faq/How-can-the-manufacturing-industry",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-the-media-industry",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-the-medical-industry",
+"to": "/faq"
+},
+{
+"from": "/faq/How-can-the-real-estate",
+"to": "/faq/how-can-the-real-estate"
+},
+{
+"from": "/faq/How-can-the-retail-industry",
+"to": "/faq/how-can-the-retail-industry"
+},
+{
+"from": "/faq/How-can-the-sports-industry",
+"to": "/faq/how-can-the-sports-industry"
+},
+{
+"from": "/faq/How-different-industries-use-AI",
+"to": "/faq/how-different-industries-use-ai"
+},
+{
+"from": "/faq/How-do-AI-Agents-automatically",
+"to": "/faq"
+},
+{
+"from": "/faq/How-do-AI-Agents-compatible",
+"to": "/faq"
+},
+{
+"from": "/faq/How-do-AI-Agents-ensure",
+"to": "/faq"
+},
+{
+"from": "/faq/How-do-AI-Agents-learn",
+"to": "/faq"
+},
+{
+"from": "/faq/How-do-AI-Agents-process",
+"to": "/faq"
+},
+{
+"from": "/faq/How-do-AI-Agents-record",
+"to": "/faq"
+},
+{
+"from": "/faq/How-do-AI-Agents-restrict",
+"to": "/faq/how-do-ai-agents-restrict"
+},
+{
+"from": "/faq/How-do-AI-Agents-solve",
+"to": "/faq/how-do-ai-agents-solve"
+},
+{
+"from": "/faq/How-do-AI-Agents-support",
+"to": "/faq"
+},
+{
+"from": "/faq/How-do-AI-Agents-synchronize",
+"to": "/faq/how-do-ai-agents-synchronize"
+},
+{
+"from": "/faq/How-do-AI-intelligent-assistants",
+"to": "/faq"
+},
+{
+"from": "/faq/How-do-AI-platforms-ensure",
+"to": "/faq/how-do-ai-platforms-ensure"
+},
+{
+"from": "/faq/How-do-AI-platforms-help",
+"to": "/faq/how-do-ai-platforms-help"
+},
+{
+"from": "/faq/How-do-AI-platforms-improve",
+"to": "/faq"
+},
+{
+"from": "/faq/How-do-AI-platforms-protect",
+"to": "/faq/how-do-ai-platforms-protect"
+},
+{
+"from": "/faq/How-do-AI-platforms-provide",
+"to": "/faq/how-do-ai-platforms-provide"
+},
+{
+"from": "/faq/How-do-enterprises-assess-the",
+"to": "/faq"
+},
+{
+"from": "/faq/How-do-enterprises-audit-the",
+"to": "/faq"
+},
+{
+"from": "/faq/How-do-enterprises-manage-and",
+"to": "/faq"
+},
+{
+"from": "/faq/How-do-enterprises-regularly-detect",
+"to": "/faq"
+},
+{
+"from": "/faq/How-do-enterprises-set-data",
+"to": "/faq"
+},
+{
+"from": "/faq/How-do-financial-institutions-use",
+"to": "/faq"
+},
+{
+"from": "/faq/How-do-power-grid-companies",
+"to": "/faq/how-do-power-grid-companies"
+},
+{
+"from": "/faq/How-does-AI-automatically-back",
+"to": "/faq"
+},
+{
+"from": "/faq/How-does-AI-determine-the",
+"to": "/faq"
+},
+{
+"from": "/faq/How-does-AI-ensure-the",
+"to": "/faq"
+},
+{
+"from": "/faq/How-does-AI-identify-key",
+"to": "/faq/how-does-ai-identify-key"
+},
+{
+"from": "/faq/How-does-AI-integrate-second-hand",
+"to": "/faq/how-does-ai-integrate-second-hand"
+},
+{
+"from": "/faq/How-does-AI-recommend-optimization",
+"to": "/faq/how-does-ai-recommend-optimization"
+},
+{
+"from": "/faq/How-does-AI-track-students'",
+"to": "/faq"
+},
+{
+"from": "/faq/How-does-AI-use-RAG",
+"to": "/faq"
+},
+{
+"from": "/faq/How-does-Chain-of-Thought",
+"to": "/faq/how-does-chain-of-thought"
+},
+{
+"from": "/faq/How-does-RAG-ensure-the",
+"to": "/faq/how-does-rag-ensure-the"
+},
+{
+"from": "/faq/How-does-an-AI-Agent",
+"to": "/faq"
+},
+{
+"from": "/faq/How-does-knowledge-distillation-make",
+"to": "/faq/how-does-knowledge-distillation-make"
+},
+{
+"from": "/faq/How-does-the-AI-Agent",
+"to": "/faq"
+},
+{
+"from": "/faq/How-does-the-AI-intelligent",
+"to": "/faq"
+},
+{
+"from": "/faq/How-does-the-Transformer-model",
+"to": "/faq/how-does-the-transformer-model"
+},
+{
+"from": "/faq/How-does-the-Transformer-process",
+"to": "/faq"
+},
+{
+"from": "/faq/How-does-the-attention-mechanism",
+"to": "/faq"
+},
+{
+"from": "/faq/How-e-commerce-uses-AI-to",
+"to": "/faq/how-e-commerce-uses-ai-to"
+},
+{
+"from": "/faq/How-educational-institutions-use-AI",
+"to": "/faq/how-educational-institutions-use-ai"
+},
+{
+"from": "/faq/How-efficient-are-AI-platforms",
+"to": "/faq"
+},
+{
+"from": "/faq/How-energy-companies-use-AI",
+"to": "/faq/how-energy-companies-use-ai"
+},
+{
+"from": "/faq/How-enterprises-formulate-privacy-policies",
+"to": "/faq"
+},
+{
+"from": "/faq/How-enterprises-isolate-different-environments",
+"to": "/faq/how-enterprises-isolate-different-environments"
+},
+{
+"from": "/faq/How-enterprises-manage-certificates-and",
+"to": "/faq/how-enterprises-manage-certificates-and"
+},
+{
+"from": "/faq/How-enterprises-manage-the-key",
+"to": "/faq/how-enterprises-manage-the-key"
+},
+{
+"from": "/faq/How-enterprises-manage-the-outsourcing",
+"to": "/faq/how-enterprises-manage-the-outsourcing"
+},
+{
+"from": "/faq/How-enterprises-obtain-third-party-security",
+"to": "/faq"
+},
+{
+"from": "/faq/How-enterprises-set-up-account",
+"to": "/faq"
+},
+{
+"from": "/faq/How-exactly-do-large-language",
+"to": "/faq"
+},
+{
+"from": "/faq/How-fast-is-the-AI",
+"to": "/faq"
+},
+{
+"from": "/faq/How-hospitals-use-AI-to",
+"to": "/faq/how-hospitals-use-ai-to"
+},
+{
+"from": "/faq/How-is-the-AI-intelligent",
+"to": "/faq"
+},
+{
+"from": "/faq/How-legal-professionals-can-use",
+"to": "/faq"
+},
+{
+"from": "/faq/How-logistics-companies-optimize-delivery",
+"to": "/faq/how-logistics-companies-optimize-delivery"
+},
+{
+"from": "/faq/How-long-does-it-take",
+"to": "/faq/how-long-does-it-take"
+},
+{
+"from": "/faq/How-manufacturing-enterprises-can-use",
+"to": "/faq"
+},
+{
+"from": "/faq/How-many-samples-are-needed",
+"to": "/faq"
+},
+{
+"from": "/faq/How-much-can-AI-platforms",
+"to": "/faq"
+},
+{
+"from": "/faq/How-much-does-RAG-help",
+"to": "/faq/how-much-does-rag-help"
+},
+{
+"from": "/faq/How-much-impact-do-prompts",
+"to": "/faq/how-much-impact-do-prompts"
+},
+{
+"from": "/faq/How-much-impact-does-the",
+"to": "/faq/how-much-impact-does-the"
+},
+{
+"from": "/faq/How-much-optimization-can-AI",
+"to": "/faq"
+},
+{
+"from": "/faq/How-much-server-and-computing",
+"to": "/faq"
+},
+{
+"from": "/faq/How-much-storage-space-is",
+"to": "/faq"
+},
+{
+"from": "/faq/How-much-support-do-AI",
+"to": "/faq"
+},
+{
+"from": "/faq/How-much-will-an-enterprise's",
+"to": "/faq"
+},
+{
+"from": "/faq/How-real-estate-agents-use",
+"to": "/faq/how-real-estate-agents-use"
+},
+{
+"from": "/faq/How-strict-is-the-protection",
+"to": "/faq/how-strict-is-the-protection"
+},
+{
+"from": "/faq/How-the-Legal-Department-Uses",
+"to": "/faq/how-the-legal-department-uses"
+},
+{
+"from": "/faq/How-the-tourism-industry-uses",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-Avoid-Data-Loss",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-Choose-an-Open",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-Complete-AI-Deployment",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-Continuously-Optimize-AI",
+"to": "/faq/how-to-continuously-optimize-ai"
+},
+{
+"from": "/faq/How-to-Detect-Potential-Vulnerabilities",
+"to": "/faq/how-to-detect-potential-vulnerabilities"
+},
+{
+"from": "/faq/How-to-Determine-the-Core",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-Develop-an-Emergency",
+"to": "/faq/how-to-develop-an-emergency"
+},
+{
+"from": "/faq/How-to-Enable-AI-Agents",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-Ensure-Data-Security",
+"to": "/faq/how-to-ensure-data-security"
+},
+{
+"from": "/faq/How-to-Generate-Knowledge-Update",
+"to": "/faq/how-to-generate-knowledge-update"
+},
+{
+"from": "/faq/How-to-Handle-Failures-of",
+"to": "/faq/how-to-handle-failures-of"
+},
+{
+"from": "/faq/How-to-Implement-Detailed-Log",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-Implement-End-to-End-Encryption",
+"to": "/faq/how-to-implement-end-to-end-encryption"
+},
+{
+"from": "/faq/How-to-Implement-Multi-dimensional-Data",
+"to": "/faq/how-to-implement-multi-dimensional-data"
+},
+{
+"from": "/faq/How-to-Implement-Personalized-Customization",
+"to": "/faq/how-to-implement-personalized-customization"
+},
+{
+"from": "/faq/How-to-Improve-the-Work",
+"to": "/faq/how-to-improve-the-work"
+},
+{
+"from": "/faq/How-to-Make-AI-Agents",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-Make-AI-Automatically",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-Make-AI-Design",
+"to": "/faq/how-to-make-ai-design"
+},
+{
+"from": "/faq/How-to-Make-AI-Generate",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-Make-AI-Write",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-Perfectly-Adapt-AI",
+"to": "/faq/how-to-perfectly-adapt-ai"
+},
+{
+"from": "/faq/How-to-Prevent-Training-Data",
+"to": "/faq/how-to-prevent-training-data"
+},
+{
+"from": "/faq/How-to-Quickly-Recover-an",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-Reduce-the-Energy",
+"to": "/faq/how-to-reduce-the-energy"
+},
+{
+"from": "/faq/How-to-Use-AI-for",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-Use-AI-to",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-achieve-continuous-performance",
+"to": "/faq/how-to-achieve-continuous-performance"
+},
+{
+"from": "/faq/How-to-automate-market-research",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-automatically-generate-brand",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-automatically-generate-call",
+"to": "/faq/how-to-automatically-generate-call"
+},
+{
+"from": "/faq/How-to-automatically-generate-market",
+"to": "/faq/how-to-automatically-generate-market"
+},
+{
+"from": "/faq/How-to-automatically-generate-original",
+"to": "/faq/how-to-automatically-generate-original"
+},
+{
+"from": "/faq/How-to-automatically-generate-weekly",
+"to": "/faq/how-to-automatically-generate-weekly"
+},
+{
+"from": "/faq/How-to-automatically-organize-conference",
+"to": "/faq/how-to-automatically-organize-conference"
+},
+{
+"from": "/faq/How-to-avoid-information-redundancy",
+"to": "/faq/how-to-avoid-information-redundancy"
+},
+{
+"from": "/faq/How-to-batch-upload-files",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-bring-new-approaches",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-calculate-the-number",
+"to": "/faq/how-to-calculate-the-number"
+},
+{
+"from": "/faq/How-to-calculate-the-size",
+"to": "/faq/how-to-calculate-the-size"
+},
+{
+"from": "/faq/How-to-check-the-number",
+"to": "/faq/how-to-check-the-number"
+},
+{
+"from": "/faq/How-to-choose-a-suitable",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-choose-data-storage",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-choose-the-right",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-collect-feedback-after",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-continuously-improve-existing",
+"to": "/faq/how-to-continuously-improve-existing"
+},
+{
+"from": "/faq/How-to-control-the-development",
+"to": "/faq/how-to-control-the-development"
+},
+{
+"from": "/faq/How-to-create-a-knowledge",
+"to": "/faq/how-to-create-a-knowledge"
+},
+{
+"from": "/faq/How-to-enable-AI-Agent",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-enable-AI-Agents",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-enable-instant-comments",
+"to": "/faq/how-to-enable-instant-comments"
+},
+{
+"from": "/faq/How-to-enable-intelligent-voice",
+"to": "/faq/how-to-enable-intelligent-voice"
+},
+{
+"from": "/faq/How-to-enable-multi-dimensional-search",
+"to": "/faq/how-to-enable-multi-dimensional-search"
+},
+{
+"from": "/faq/How-to-enable-multi-factor-authentication",
+"to": "/faq/how-to-enable-multi-factor-authentication"
+},
+{
+"from": "/faq/How-to-enable-offline-access",
+"to": "/faq/how-to-enable-offline-access"
+},
+{
+"from": "/faq/How-to-enable-real-time-multi-person",
+"to": "/faq/how-to-enable-real-time-multi-person"
+},
+{
+"from": "/faq/How-to-enable-the-knowledge",
+"to": "/faq/how-to-enable-the-knowledge"
+},
+{
+"from": "/faq/How-to-enhance-the-intelligent",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-ensure-stable-querying",
+"to": "/faq/how-to-ensure-stable-querying"
+},
+{
+"from": "/faq/How-to-ensure-that-AI",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-ensure-the-backup",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-ensure-the-continuous",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-ensure-the-data",
+"to": "/faq/how-to-ensure-the-data"
+},
+{
+"from": "/faq/How-to-ensure-the-long-term",
+"to": "/faq/how-to-ensure-the-long-term"
+},
+{
+"from": "/faq/How-to-ensure-the-scalability",
+"to": "/faq/how-to-ensure-the-scalability"
+},
+{
+"from": "/faq/How-to-ensure-the-security",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-ensure-the-stability",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-evaluate-the-effect",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-evaluate-the-interaction",
+"to": "/faq/how-to-evaluate-the-interaction"
+},
+{
+"from": "/faq/How-to-evaluate-the-value",
+"to": "/faq/how-to-evaluate-the-value"
+},
+{
+"from": "/faq/How-to-generate-a-customer",
+"to": "/faq/how-to-generate-a-customer"
+},
+{
+"from": "/faq/How-to-generate-a-supplier",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-get-AI-to",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-handle-permission-issues",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-implement-automatic-backup",
+"to": "/faq/how-to-implement-automatic-backup"
+},
+{
+"from": "/faq/How-to-implement-permission-hierarchical",
+"to": "/faq/how-to-implement-permission-hierarchical"
+},
+{
+"from": "/faq/How-to-improve-after-sales-service",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-improve-cross-departmental-collaboration",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-improve-customer-service",
+"to": "/faq/how-to-improve-customer-service"
+},
+{
+"from": "/faq/How-to-improve-the-accuracy",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-improve-the-concurrent",
+"to": "/faq/how-to-improve-the-concurrent"
+},
+{
+"from": "/faq/How-to-improve-the-fault",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-improve-the-recognition",
+"to": "/faq/how-to-improve-the-recognition"
+},
+{
+"from": "/faq/How-to-improve-the-translation",
+"to": "/faq/how-to-improve-the-translation"
+},
+{
+"from": "/faq/How-to-improve-the-user",
+"to": "/faq/how-to-improve-the-user"
+},
+{
+"from": "/faq/How-to-integrate-AI-with",
+"to": "/faq/how-to-integrate-ai-with"
+},
+{
+"from": "/faq/How-to-integrate-data-statistics",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-integrate-knowledge-bases",
+"to": "/faq/how-to-integrate-knowledge-bases"
+},
+{
+"from": "/faq/How-to-integrate-the-enterprise",
+"to": "/faq/how-to-integrate-the-enterprise"
+},
+{
+"from": "/faq/How-to-keep-the-content",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-keep-the-knowledge",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-let-AI-help",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-let-AI-optimize",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-Agent",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-Agents",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-access",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-adjust",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-analyze",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-assist",
+"to": "/faq/how-to-make-ai-assist"
+},
+{
+"from": "/faq/How-to-make-AI-automatically",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-better",
+"to": "/faq/how-to-make-ai-better"
+},
+{
+"from": "/faq/How-to-make-AI-break",
+"to": "/faq/how-to-make-ai-break"
+},
+{
+"from": "/faq/How-to-make-AI-continuously",
+"to": "/faq/how-to-make-ai-continuously"
+},
+{
+"from": "/faq/How-to-make-AI-customize",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-detect",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-find",
+"to": "/faq/how-to-make-ai-find"
+},
+{
+"from": "/faq/How-to-make-AI-help",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-identify",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-improve",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-increase",
+"to": "/faq/how-to-make-ai-increase"
+},
+{
+"from": "/faq/How-to-make-AI-intelligent",
+"to": "/faq/how-to-make-ai-intelligent"
+},
+{
+"from": "/faq/How-to-make-AI-judge",
+"to": "/faq/how-to-make-ai-judge"
+},
+{
+"from": "/faq/How-to-make-AI-maintain",
+"to": "/faq/how-to-make-ai-maintain"
+},
+{
+"from": "/faq/How-to-make-AI-optimize",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-organize",
+"to": "/faq/how-to-make-ai-organize"
+},
+{
+"from": "/faq/How-to-make-AI-output",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-plan",
+"to": "/faq/how-to-make-ai-plan"
+},
+{
+"from": "/faq/How-to-make-AI-predict",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-provide",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-push",
+"to": "/faq/how-to-make-ai-push"
+},
+{
+"from": "/faq/How-to-make-AI-quickly",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-recognize",
+"to": "/faq/how-to-make-ai-recognize"
+},
+{
+"from": "/faq/How-to-make-AI-record",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-reduce",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-remind",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-run",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-summarize",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-support",
+"to": "/faq/how-to-make-ai-support"
+},
+{
+"from": "/faq/How-to-make-AI-track",
+"to": "/faq/how-to-make-ai-track"
+},
+{
+"from": "/faq/How-to-make-AI-update",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-AI-write",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-RAG-retrieve",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-an-AI",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-knowledge-Q%26A",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-knowledge-Q&A",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-make-the-knowledge",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-measure-the-effectiveness",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-monitor-the-performance",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-optimize-cross-selling-strategies",
+"to": "/faq/how-to-optimize-cross-selling-strategies"
+},
+{
+"from": "/faq/How-to-optimize-social-media",
+"to": "/faq/how-to-optimize-social-media"
+},
+{
+"from": "/faq/How-to-optimize-the-inference",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-plan-an-AI",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-plan-the-overall",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-prepare-high-quality-training",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-prevent-AI-from",
+"to": "/faq/how-to-prevent-ai-from"
+},
+{
+"from": "/faq/How-to-prevent-malicious-abuse",
+"to": "/faq/how-to-prevent-malicious-abuse"
+},
+{
+"from": "/faq/How-to-protect-private-data",
+"to": "/faq/how-to-protect-private-data"
+},
+{
+"from": "/faq/How-to-quickly-build-an",
+"to": "/faq/how-to-quickly-build-an"
+},
+{
+"from": "/faq/How-to-quickly-connect-AI",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-quickly-connect-a",
+"to": "/faq/how-to-quickly-connect-a"
+},
+{
+"from": "/faq/How-to-quickly-create-a",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-quickly-generate-an",
+"to": "/faq/how-to-quickly-generate-an"
+},
+{
+"from": "/faq/How-to-quickly-generate-course",
+"to": "/faq/how-to-quickly-generate-course"
+},
+{
+"from": "/faq/How-to-quickly-generate-weekly",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-quickly-import-existing",
+"to": "/faq/how-to-quickly-import-existing"
+},
+{
+"from": "/faq/How-to-quickly-integrate-AI",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-quickly-organize-company",
+"to": "/faq/how-to-quickly-organize-company"
+},
+{
+"from": "/faq/How-to-quickly-organize-meeting",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-quickly-search-internal",
+"to": "/faq/how-to-quickly-search-internal"
+},
+{
+"from": "/faq/How-to-quickly-summarize-social",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-quickly-test-AI",
+"to": "/faq/how-to-quickly-test-ai"
+},
+{
+"from": "/faq/How-to-quickly-test-an",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-quickly-translate-short",
+"to": "/faq/how-to-quickly-translate-short"
+},
+{
+"from": "/faq/How-to-reduce-the-computational",
+"to": "/faq/how-to-reduce-the-computational"
+},
+{
+"from": "/faq/How-to-reduce-the-running",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-rent-cloud-based-AI",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-restrict-the-access",
+"to": "/faq/how-to-restrict-the-access"
+},
+{
+"from": "/faq/How-to-seamlessly-integrate-a",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-set-up-secure",
+"to": "/faq/how-to-set-up-secure"
+},
+{
+"from": "/faq/How-to-shorten-the-cycle",
+"to": "/faq/how-to-shorten-the-cycle"
+},
+{
+"from": "/faq/How-to-synchronize-the-knowledge",
+"to": "/faq/how-to-synchronize-the-knowledge"
+},
+{
+"from": "/faq/How-to-train-RAG-to",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-train-employees-to",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-train-your-own",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-use-AI-Agent",
+"to": "/faq/how-to-use-ai-agent"
+},
+{
+"from": "/faq/How-to-use-AI-for",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-use-AI-intelligent",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-use-AI-to",
+"to": "/faq"
+},
+{
+"from": "/faq/How-to-write-an-effective",
+"to": "/faq/how-to-write-an-effective"
+},
+{
+"from": "/faq/How-to-write-high-quality-prompts",
+"to": "/faq"
+},
+{
+"from": "/faq/In-what-aspects-do-AI",
+"to": "/faq/in-what-aspects-do-ai"
+},
+{
+"from": "/faq/In-what-aspects-does-the",
+"to": "/faq/in-what-aspects-does-the"
+},
+{
+"from": "/faq/In-which-industries-can-large",
+"to": "/faq/in-which-industries-can-large"
+},
+{
+"from": "/faq/In-which-tasks-does-zero-shot",
+"to": "/faq"
+},
+{
+"from": "/faq/In-which-tasks-is-perplexity",
+"to": "/faq/in-which-tasks-is-perplexity"
+},
+{
+"from": "/faq/Is-Chain-of-Thought-a",
+"to": "/faq/is-chain-of-thought-a"
+},
+{
+"from": "/faq/Is-Chain-of-Thought-useful",
+"to": "/faq/is-chain-of-thought-useful"
+},
+{
+"from": "/faq/Is-a-higher-BLEU-score",
+"to": "/faq/is-a-higher-bleu-score"
+},
+{
+"from": "/faq/Is-a-higher-embedding-dimension",
+"to": "/faq"
+},
+{
+"from": "/faq/Is-a-larger-context-window",
+"to": "/faq/is-a-larger-context-window"
+},
+{
+"from": "/faq/Is-a-smaller-perplexity-better%3F",
+"to": "/faq"
+},
+{
+"from": "/faq/Is-an-AI-Agent-platform",
+"to": "/faq/is-an-ai-agent-platform"
+},
+{
+"from": "/faq/Is-data-secure-after-enterprises",
+"to": "/faq/is-data-secure-after-enterprises"
+},
+{
+"from": "/faq/Is-faster-reasoning-speed-always",
+"to": "/faq/is-faster-reasoning-speed-always"
+},
+{
+"from": "/faq/Is-it-safe-for-AI",
+"to": "/faq/is-it-safe-for-ai"
+},
+{
+"from": "/faq/Is-knowledge-distillation-suitable-for",
+"to": "/faq/is-knowledge-distillation-suitable-for"
+},
+{
+"from": "/faq/Is-perplexity-related-to-training",
+"to": "/faq"
+},
+{
+"from": "/faq/Is-the-AI-Agent-platform",
+"to": "/faq/is-the-ai-agent-platform"
+},
+{
+"from": "/faq/Is-the-AI-intelligent-assistant",
+"to": "/faq"
+},
+{
+"from": "/faq/Is-the-AI-platform-effective",
+"to": "/faq"
+},
+{
+"from": "/faq/Is-the-AI-platform-helpful",
+"to": "/faq/is-the-ai-platform-helpful"
+},
+{
+"from": "/faq/Is-the-adaptability-of-AI",
+"to": "/faq/is-the-adaptability-of-ai"
+},
+{
+"from": "/faq/Is-the-attention-mechanism-similar",
+"to": "/faq"
+},
+{
+"from": "/faq/Is-the-return-on-investment",
+"to": "/faq/is-the-return-on-investment"
+},
+{
+"from": "/faq/Is-the-role-of-AI",
+"to": "/faq/is-the-role-of-ai"
+},
+{
+"from": "/faq/Is-there-a-big-difference",
+"to": "/faq"
+},
+{
+"from": "/faq/Is-there-a-fixed-template",
+"to": "/faq"
+},
+{
+"from": "/faq/Is-there-a-no-code-way",
+"to": "/faq"
+},
+{
+"from": "/faq/Is-zero-shot-learning-a-manifestation",
+"to": "/faq"
+},
+{
+"from": "/faq/Is-zero-shot-learning-highly-dependent",
+"to": "/faq"
+},
+{
+"from": "/faq/The-Application-Effect-of-AI",
+"to": "/faq/the-application-effect-of-ai"
+},
+{
+"from": "/faq/The-Impact-of-AI-Intelligent",
+"to": "/faq/the-impact-of-ai-intelligent"
+},
+{
+"from": "/faq/The-relationship-between-Embedding-and",
+"to": "/faq"
+},
+{
+"from": "/faq/What-are-the-AI-innovation",
+"to": "/faq"
+},
+{
+"from": "/faq/What-are-the-advantages-of",
+"to": "/faq"
+},
+{
+"from": "/faq/What-are-the-application-scenarios",
+"to": "/faq"
+},
+{
+"from": "/faq/What-are-the-applications-of",
+"to": "/faq/what-are-the-applications-of"
+},
+{
+"from": "/faq/What-are-the-benefits-of",
+"to": "/faq"
+},
+{
+"from": "/faq/What-are-the-common-technical",
+"to": "/faq"
+},
+{
+"from": "/faq/What-are-the-differences-between",
+"to": "/faq"
+},
+{
+"from": "/faq/What-are-the-main-costs",
+"to": "/faq/what-are-the-main-costs"
+},
+{
+"from": "/faq/What-are-the-main-difficulties",
+"to": "/faq/what-are-the-main-difficulties"
+},
+{
+"from": "/faq/What-are-the-new-creative",
+"to": "/faq/what-are-the-new-creative"
+},
+{
+"from": "/faq/What-are-the-new-inspirations",
+"to": "/faq"
+},
+{
+"from": "/faq/What-are-the-roles-of",
+"to": "/faq/what-are-the-roles-of"
+},
+{
+"from": "/faq/What-are-the-shortcomings-of",
+"to": "/faq/what-are-the-shortcomings-of"
+},
+{
+"from": "/faq/What-are-the-techniques-for",
+"to": "/faq/what-are-the-techniques-for"
+},
+{
+"from": "/faq/What-are-the-types-of",
+"to": "/faq/what-are-the-types-of"
+},
+{
+"from": "/faq/What-back-end-operation-and-maintenance",
+"to": "/faq"
+},
+{
+"from": "/faq/What-basic-data-needs-to",
+"to": "/faq/what-basic-data-needs-to"
+},
+{
+"from": "/faq/What-business-opportunities-will-AI",
+"to": "/faq/what-business-opportunities-will-ai"
+},
+{
+"from": "/faq/What-can-AI-Agents-do",
+"to": "/faq/what-can-ai-agents-do"
+},
+{
+"from": "/faq/What-changes-can-AI-bring",
+"to": "/faq"
+},
+{
+"from": "/faq/What-conditions-are-required-for",
+"to": "/faq/what-conditions-are-required-for"
+},
+{
+"from": "/faq/What-cross-departmental-collaboration-is-required",
+"to": "/faq/what-cross-departmental-collaboration-is-required"
+},
+{
+"from": "/faq/What-data-preparation-is-required",
+"to": "/faq/what-data-preparation-is-required"
+},
+{
+"from": "/faq/What-department-collaboration-problems-can",
+"to": "/faq/what-department-collaboration-problems-can"
+},
+{
+"from": "/faq/What-does-AI-inference-speed",
+"to": "/faq/what-does-ai-inference-speed"
+},
+{
+"from": "/faq/What-does-AI-model-fine-tuning",
+"to": "/faq"
+},
+{
+"from": "/faq/What-does-BLEU-mean%3F",
+"to": "/faq"
+},
+{
+"from": "/faq/What-does-LLM-mean%3F",
+"to": "/faq"
+},
+{
+"from": "/faq/What-does-Prompt-Engineering-mean%3F",
+"to": "/faq"
+},
+{
+"from": "/faq/What-does-RAG-retrieval-augmented-generation",
+"to": "/faq/what-does-rag-retrieval-augmented-generation"
+},
+{
+"from": "/faq/What-does-RLHF-mean%3F",
+"to": "/faq"
+},
+{
+"from": "/faq/What-does-Token-mean-in",
+"to": "/faq"
+},
+{
+"from": "/faq/What-does-context-window-mean%3F",
+"to": "/faq"
+},
+{
+"from": "/faq/What-does-perplexity-mean-in",
+"to": "/faq/what-does-perplexity-mean-in"
+},
+{
+"from": "/faq/What-does-the-Chain-of",
+"to": "/faq/what-does-the-chain-of"
+},
+{
+"from": "/faq/What-does-the-attention-mechanism",
+"to": "/faq/what-does-the-attention-mechanism"
+},
+{
+"from": "/faq/What-does-the-parameter-count",
+"to": "/faq"
+},
+{
+"from": "/faq/What-does-zero-shot-learning-mean%3F",
+"to": "/faq"
+},
+{
+"from": "/faq/What-essential-software-tools-are",
+"to": "/faq"
+},
+{
+"from": "/faq/What-fixed-costs-can-AI",
+"to": "/faq/what-fixed-costs-can-ai"
+},
+{
+"from": "/faq/What-happens-when-the-context",
+"to": "/faq"
+},
+{
+"from": "/faq/What-impact-do-AI-platforms",
+"to": "/faq"
+},
+{
+"from": "/faq/What-impact-does-the-AI",
+"to": "/faq/what-impact-does-the-ai"
+},
+{
+"from": "/faq/What-impact-does-the-number",
+"to": "/faq/what-impact-does-the-number"
+},
+{
+"from": "/faq/What-information-silo-problems-can",
+"to": "/faq/what-information-silo-problems-can"
+},
+{
+"from": "/faq/What-innovative-applications-can-financial",
+"to": "/faq/what-innovative-applications-can-financial"
+},
+{
+"from": "/faq/What-innovative-membership-marketing-can",
+"to": "/faq/what-innovative-membership-marketing-can"
+},
+{
+"from": "/faq/What-intelligent-management-can-be",
+"to": "/faq/what-intelligent-management-can-be"
+},
+{
+"from": "/faq/What-intelligent-scheduling-can-energy",
+"to": "/faq/what-intelligent-scheduling-can-energy"
+},
+{
+"from": "/faq/What-interfaces-does-an-AI",
+"to": "/faq"
+},
+{
+"from": "/faq/What-is-Chain-of-Thought",
+"to": "/faq/what-is-chain-of-thought"
+},
+{
+"from": "/faq/What-is-Embedding",
+"to": "/faq/what-is-embedding"
+},
+{
+"from": "/faq/What-is-RLHF",
+"to": "/faq/what-is-rlhf"
+},
+{
+"from": "/faq/What-is-RLHF-(Reinforcement-Learning",
+"to": "/faq"
+},
+{
+"from": "/faq/What-is-Token",
+"to": "/faq/what-is-token"
+},
+{
+"from": "/faq/What-is-a-context-window",
+"to": "/faq"
+},
+{
+"from": "/faq/What-is-a-large-model%3F",
+"to": "/faq"
+},
+{
+"from": "/faq/What-is-a-vector-database%3F",
+"to": "/faq"
+},
+{
+"from": "/faq/What-is-an-enterprise-knowledge",
+"to": "/faq"
+},
+{
+"from": "/faq/What-is-an-introductory-explanation",
+"to": "/faq"
+},
+{
+"from": "/faq/What-is-few-shot-learning",
+"to": "/faq/what-is-few-shot-learning"
+},
+{
+"from": "/faq/What-is-fine-tuning",
+"to": "/faq/what-is-fine-tuning"
+},
+{
+"from": "/faq/What-is-inference-speed",
+"to": "/faq/what-is-inference-speed"
+},
+{
+"from": "/faq/What-is-knowledge-distillation",
+"to": "/faq/what-is-knowledge-distillation"
+},
+{
+"from": "/faq/What-is-parameter-efficient-fine-tuning",
+"to": "/faq/what-is-parameter-efficient-fine-tuning"
+},
+{
+"from": "/faq/What-is-perplexity",
+"to": "/faq/what-is-perplexity"
+},
+{
+"from": "/faq/What-is-the-BLEU-metric",
+"to": "/faq/what-is-the-bleu-metric"
+},
+{
+"from": "/faq/What-is-the-Transformer-model",
+"to": "/faq/what-is-the-transformer-model"
+},
+{
+"from": "/faq/What-is-the-application-prospect",
+"to": "/faq"
+},
+{
+"from": "/faq/What-is-the-attention-mechanism",
+"to": "/faq/what-is-the-attention-mechanism"
+},
+{
+"from": "/faq/What-is-the-biggest-challenge",
+"to": "/faq/what-is-the-biggest-challenge"
+},
+{
+"from": "/faq/What-is-the-biggest-difference",
+"to": "/faq/what-is-the-biggest-difference"
+},
+{
+"from": "/faq/What-is-the-concept-of",
+"to": "/faq"
+},
+{
+"from": "/faq/What-is-the-core-process",
+"to": "/faq/what-is-the-core-process"
+},
+{
+"from": "/faq/What-is-the-core-structure",
+"to": "/faq/what-is-the-core-structure"
+},
+{
+"from": "/faq/What-is-the-difference-between",
+"to": "/faq"
+},
+{
+"from": "/faq/What-is-the-impact-of",
+"to": "/faq"
+},
+{
+"from": "/faq/What-is-the-maintenance-cost",
+"to": "/faq"
+},
+{
+"from": "/faq/What-is-the-parameter-count%3F",
+"to": "/faq"
+},
+{
+"from": "/faq/What-is-the-principle-of",
+"to": "/faq"
+},
+{
+"from": "/faq/What-is-the-relationship-between",
+"to": "/faq"
+},
+{
+"from": "/faq/What-is-the-use-of",
+"to": "/faq"
+},
+{
+"from": "/faq/What-is-zero-shot-learning",
+"to": "/faq/what-is-zero-shot-learning"
+},
+{
+"from": "/faq/What-kind-of-data-is",
+"to": "/faq/what-kind-of-data-is"
+},
+{
+"from": "/faq/What-level-of-protection-do",
+"to": "/faq/what-level-of-protection-do"
+},
+{
+"from": "/faq/What-materials-are-needed-to",
+"to": "/faq/what-materials-are-needed-to"
+},
+{
+"from": "/faq/What-new-services-can-the",
+"to": "/faq/what-new-services-can-the"
+},
+{
+"from": "/faq/What-novel-operation-plans-can",
+"to": "/faq/what-novel-operation-plans-can"
+},
+{
+"from": "/faq/What-practical-problems-can-AI",
+"to": "/faq/what-practical-problems-can-ai"
+},
+{
+"from": "/faq/What-preparation-steps-are-needed",
+"to": "/faq"
+},
+{
+"from": "/faq/What-programming-languages-are-needed",
+"to": "/faq/what-programming-languages-are-needed"
+},
+{
+"from": "/faq/What-repetitive-tasks-can-AI",
+"to": "/faq/what-repetitive-tasks-can-ai"
+},
+{
+"from": "/faq/What-role-can-AI-intelligent",
+"to": "/faq/what-role-can-ai-intelligent"
+},
+{
+"from": "/faq/What-role-can-AI-play",
+"to": "/faq"
+},
+{
+"from": "/faq/What-role-does-Embedding-play",
+"to": "/faq"
+},
+{
+"from": "/faq/What-role-does-RLHF-play",
+"to": "/faq/what-role-does-rlhf-play"
+},
+{
+"from": "/faq/What-role-does-Transformer-play",
+"to": "/faq/what-role-does-transformer-play"
+},
+{
+"from": "/faq/What-should-an-AI-Agent",
+"to": "/faq"
+},
+{
+"from": "/faq/What-should-be-noted-in",
+"to": "/faq/what-should-be-noted-in"
+},
+{
+"from": "/faq/What-size-of-enterprises-is",
+"to": "/faq/what-size-of-enterprises-is"
+},
+{
+"from": "/faq/What-tests-does-a-company",
+"to": "/faq/what-tests-does-a-company"
+},
+{
+"from": "/faq/What-tests-need-to-be",
+"to": "/faq"
+},
+{
+"from": "/faq/What-underlying-technical-support-does",
+"to": "/faq/what-underlying-technical-support-does"
+},
+{
+"from": "/faq/Which-data-intensive-scenarios-is-RAG",
+"to": "/faq/which-data-intensive-scenarios-is-rag"
+},
+{
+"from": "/faq/Which-international-privacy-standards-do",
+"to": "/faq"
+},
+{
+"from": "/faq/Which-positions-can-enterprises-reduce",
+"to": "/faq/which-positions-can-enterprises-reduce"
+},
+{
+"from": "/faq/Which-startup-companies-are-suitable",
+"to": "/faq/which-startup-companies-are-suitable"
+},
+{
+"from": "/faq/Which-steps-in-the-corporate",
+"to": "/faq/which-steps-in-the-corporate"
+},
+{
+"from": "/faq/Which-tasks-are-small-parameter",
+"to": "/faq/which-tasks-are-small-parameter"
+},
+{
+"from": "/faq/Which-tasks-are-suitable-for",
+"to": "/faq"
+},
+{
+"from": "/faq/Why-AI-Agent-is-an",
+"to": "/faq"
+},
+{
+"from": "/faq/Why-AI-Agent-is-the",
+"to": "/faq"
+},
+{
+"from": "/faq/Why-AI-Agents-Are-Better",
+"to": "/faq/why-ai-agents-are-better"
+},
+{
+"from": "/faq/Why-AI-Agents-Contribute-to",
+"to": "/faq/why-ai-agents-contribute-to"
+},
+{
+"from": "/faq/Why-AI-Agents-Help-Enhance",
+"to": "/faq/why-ai-agents-help-enhance"
+},
+{
+"from": "/faq/Why-AI-Agents-are-a",
+"to": "/faq"
+},
+{
+"from": "/faq/Why-AI-Agents-are-suitable",
+"to": "/faq/why-ai-agents-are-suitable"
+},
+{
+"from": "/faq/Why-AI-platforms-can-help",
+"to": "/faq/why-ai-platforms-can-help"
+},
+{
+"from": "/faq/Why-are-AI-Agents-called",
+"to": "/faq"
+},
+{
+"from": "/faq/Why-are-AI-Agents-considered",
+"to": "/faq"
+},
+{
+"from": "/faq/Why-are-AI-Agents-developing",
+"to": "/faq/why-are-ai-agents-developing"
+},
+{
+"from": "/faq/Why-are-AI-Agents-gaining",
+"to": "/faq/why-are-ai-agents-gaining"
+},
+{
+"from": "/faq/Why-are-AI-Agents-more",
+"to": "/faq/why-are-ai-agents-more"
+},
+{
+"from": "/faq/Why-are-AI-Agents-regarded",
+"to": "/faq/why-are-ai-agents-regarded"
+},
+{
+"from": "/faq/Why-are-AI-Agents-so",
+"to": "/faq"
+},
+{
+"from": "/faq/Why-are-AI-Agents-suitable",
+"to": "/faq/why-are-ai-agents-suitable"
+},
+{
+"from": "/faq/Why-are-enterprises-paying-more",
+"to": "/faq"
+},
+{
+"from": "/faq/Why-are-large-language-models",
+"to": "/faq/why-are-large-language-models"
+},
+{
+"from": "/faq/Why-can-AI-Agents-help",
+"to": "/faq/why-can-ai-agents-help"
+},
+{
+"from": "/faq/Why-can-AI-achieve-zero-shot",
+"to": "/faq"
+},
+{
+"from": "/faq/Why-can-AI-platforms-give",
+"to": "/faq"
+},
+{
+"from": "/faq/Why-can-CoT-improve-the",
+"to": "/faq/why-can-cot-improve-the"
+},
+{
+"from": "/faq/Why-can-Embeddings-improve-search",
+"to": "/faq/why-can-embeddings-improve-search"
+},
+{
+"from": "/faq/Why-can-RLHF-make-AI",
+"to": "/faq/why-can-rlhf-make-ai"
+},
+{
+"from": "/faq/Why-do-AIs-give-different",
+"to": "/faq"
+},
+{
+"from": "/faq/Why-do-all-future-enterprises",
+"to": "/faq/why-do-all-future-enterprises"
+},
+{
+"from": "/faq/Why-do-companies-need-to",
+"to": "/faq/why-do-companies-need-to"
+},
+{
+"from": "/faq/Why-do-enterprises-need-to",
+"to": "/faq/why-do-enterprises-need-to"
+},
+{
+"from": "/faq/Why-do-large-models-all",
+"to": "/faq/why-do-large-models-all"
+},
+{
+"from": "/faq/Why-do-models-with-larger",
+"to": "/faq"
+},
+{
+"from": "/faq/Why-does-AI-need-a",
+"to": "/faq/why-does-ai-need-a"
+},
+{
+"from": "/faq/Why-does-AI-need-human",
+"to": "/faq/why-does-ai-need-human"
+},
+{
+"from": "/faq/Why-does-AI-need-vector",
+"to": "/faq"
+},
+{
+"from": "/faq/Why-does-Chain-of-Thought",
+"to": "/faq"
+},
+{
+"from": "/faq/Why-fine-tune-the-model",
+"to": "/faq/why-fine-tune-the-model"
+},
+{
+"from": "/faq/Why-higher-costs-with-more",
+"to": "/faq/why-higher-costs-with-more"
+},
+{
+"from": "/faq/Why-is-BLEU-used-to",
+"to": "/faq"
+},
+{
+"from": "/faq/Why-is-RAG-important-for",
+"to": "/faq/why-is-rag-important-for"
+},
+{
+"from": "/faq/Why-is-everyone-talking-about",
+"to": "/faq/why-is-everyone-talking-about"
+},
+{
+"from": "/faq/Why-is-few-shot-learning-useful%3F",
+"to": "/faq"
+},
+{
+"from": "/faq/Why-is-inference-speed-important",
+"to": "/faq/why-is-inference-speed-important"
+},
+{
+"from": "/faq/Why-is-prompt-engineering-important",
+"to": "/faq/why-is-prompt-engineering-important"
+},
+{
+"from": "/faq/Why-is-the-AI-Agent",
+"to": "/faq"
+},
+{
+"from": "/faq/Why-is-the-AI-platform",
+"to": "/faq/why-is-the-ai-platform"
+},
+{
+"from": "/faq/Why-is-there-a-high",
+"to": "/faq"
+},
+{
+"from": "/faq/Why-use-Chain-of-Thought",
+"to": "/faq/why-use-chain-of-thought"
+},
+{
+"from": "/faq/Why-use-perplexity-to-measure",
+"to": "/faq/why-use-perplexity-to-measure"
+},
+{
+"from": "/faq/Why-vector-databases-are-needed",
+"to": "/faq/why-vector-databases-are-needed"
+},
+{
+"from": "/faq/Will-AI-Agents-increase-the",
+"to": "/faq/will-ai-agents-increase-the"
+},
+{
+"from": "/faq/Will-AI-Agents-replace-human",
+"to": "/faq/will-ai-agents-replace-human"
+},
+{
+"from": "/faq/Will-AI-intelligent-platforms-affect",
+"to": "/faq/will-ai-intelligent-platforms-affect"
+},
+{
+"from": "/faq/Will-AI-intelligent-platforms-increase",
+"to": "/faq/will-ai-intelligent-platforms-increase"
+},
+{
+"from": "/faq/Will-RLHF-increase-training-costs%3F",
+"to": "/faq"
+},
+{
+"from": "/faq/Will-companies-using-AI-to",
+"to": "/faq"
+},
+{
+"from": "/faq/Will-employee-satisfaction-increase-after",
+"to": "/faq/will-employee-satisfaction-increase-after"
+},
+{
+"from": "/faq/Will-internal-communication-within-a",
+"to": "/faq"
+},
+{
+"from": "/faq/Will-knowledge-distillation-affect-model",
+"to": "/faq"
+},
+{
+"from": "/faq/Will-the-adoption-of-AI",
+"to": "/faq/will-the-adoption-of-ai"
+},
+{
+"from": "/faq/Will-the-context-window-affect",
+"to": "/faq/will-the-context-window-affect"
+},
+{
+"from": "/faq/Will-the-development-of-AI",
+"to": "/faq"
+},
+{
+"from": "/faq/Will-token-limits-affect-AI",
+"to": "/faq/will-token-limits-affect-ai"
+},
+{
+"from": "/industry/fin-step-c001-1",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c001-2",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c001-3",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c002-1",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c003-1",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c003-3",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c007-2",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c007-3",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c008-3",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c009-1",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c009-2",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c012-1",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c012-3",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c013-2",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c013-3",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c014-1",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c016-1",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c016-2",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c019-1",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c021-1",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c022-3",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c025-2",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c025-3",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c026-2",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c026-3",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c027-2",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c030-1",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c030-2",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c030-3",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c031-1",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c031-2",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c033-2",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c034-1",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c034-3",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c036-2",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c038-1",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c039-1",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c039-2",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c042-1",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c044-1",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c044-2",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c044-3",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c046-2",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c048-1",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c049-2",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c049-3",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c052-3",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c053-2",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c053-3",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c055-2",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c055-3",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c056-1",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c057-3",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c059-3",
+"to": "/industry"
+},
+{
+"from": "/industry/fin-step-c060-1",
+"to": "/industry"
+},
+{
+"from": "/ja/faq/A-simple-explanation-of-what",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-Agent-automatically-identify",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-Agent-become-the",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-Agent-run-in",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-Agent-run-without",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-Agents-achieve-intelligent",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-Agents-automatically-identify",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-adjust-the-difficulty",
+"to": "/faq/can-ai-adjust-the-difficulty"
+},
+{
+"from": "/ja/faq/Can-AI-adjust-the-operation",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-analyze-fan-interaction",
+"to": "/faq/can-ai-analyze-fan-interaction"
+},
+{
+"from": "/ja/faq/Can-AI-analyze-the-input-output",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-analyze-the-reasons",
+"to": "/faq/can-ai-analyze-the-reasons"
+},
+{
+"from": "/ja/faq/Can-AI-assist-with-initial",
+"to": "/faq/can-ai-assist-with-initial"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-adjust-content",
+"to": "/faq/can-ai-automatically-adjust-content"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-adjust-the",
+"to": "/faq/can-ai-automatically-adjust-the"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-analyze-implementation",
+"to": "/faq/can-ai-automatically-analyze-implementation"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-classify-and",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-detect-and",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-detect-duplicate",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-discover-and",
+"to": "/faq/can-ai-automatically-discover-and"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-extract-key",
+"to": "/faq/can-ai-automatically-extract-key"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-generate-knowledge",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-generate-leave",
+"to": "/faq/can-ai-automatically-generate-leave"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-generate-live",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-generate-lottery",
+"to": "/faq/can-ai-automatically-generate-lottery"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-generate-product",
+"to": "/faq/can-ai-automatically-generate-product"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-generate-promotional",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-generate-summaries",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-generate-supporting",
+"to": "/faq/can-ai-automatically-generate-supporting"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-generate-tax",
+"to": "/faq/can-ai-automatically-generate-tax"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-generate-the",
+"to": "/faq/can-ai-automatically-generate-the"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-identify-missing",
+"to": "/faq/can-ai-automatically-identify-missing"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-identify-potential",
+"to": "/faq/can-ai-automatically-identify-potential"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-organize-frequently",
+"to": "/faq/can-ai-automatically-organize-frequently"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-organize-textbook",
+"to": "/faq/can-ai-automatically-organize-textbook"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-recommend-promotional",
+"to": "/faq/can-ai-automatically-recommend-promotional"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-record-the",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-reply-to",
+"to": "/faq/can-ai-automatically-reply-to"
+},
+{
+"from": "/ja/faq/Can-AI-automatically-summarize-customers'",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-be-integrated-into",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-be-piloted-with",
+"to": "/faq/can-ai-be-piloted-with"
+},
+{
+"from": "/ja/faq/Can-AI-develop-marketing-plans",
+"to": "/faq/can-ai-develop-marketing-plans"
+},
+{
+"from": "/ja/faq/Can-AI-directly-generate-conversational",
+"to": "/faq/can-ai-directly-generate-conversational"
+},
+{
+"from": "/ja/faq/Can-AI-discover-potential-best-selling",
+"to": "/faq/can-ai-discover-potential-best-selling"
+},
+{
+"from": "/ja/faq/Can-AI-generate-creative-copy",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-generate-formatted-Markdown",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-generate-innovative-solutions",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-generate-meeting-improvement",
+"to": "/faq/can-ai-generate-meeting-improvement"
+},
+{
+"from": "/ja/faq/Can-AI-generate-multilingual-customer",
+"to": "/faq/can-ai-generate-multilingual-customer"
+},
+{
+"from": "/ja/faq/Can-AI-generate-multiple-versions",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-generate-real-time-market",
+"to": "/faq/can-ai-generate-real-time-market"
+},
+{
+"from": "/ja/faq/Can-AI-generate-trendy-advertising",
+"to": "/faq/can-ai-generate-trendy-advertising"
+},
+{
+"from": "/ja/faq/Can-AI-handle-multiple-versions",
+"to": "/faq/can-ai-handle-multiple-versions"
+},
+{
+"from": "/ja/faq/Can-AI-help-automatically-assign",
+"to": "/faq/can-ai-help-automatically-assign"
+},
+{
+"from": "/ja/faq/Can-AI-help-banks-innovate",
+"to": "/faq/can-ai-help-banks-innovate"
+},
+{
+"from": "/ja/faq/Can-AI-help-develop-differentiated",
+"to": "/faq/can-ai-help-develop-differentiated"
+},
+{
+"from": "/ja/faq/Can-AI-help-identify-emerging",
+"to": "/faq/can-ai-help-identify-emerging"
+},
+{
+"from": "/ja/faq/Can-AI-help-me-write",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-identify-potential-negative",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-improve-the-conversion",
+"to": "/faq/can-ai-improve-the-conversion"
+},
+{
+"from": "/ja/faq/Can-AI-intelligent-customer-service",
+"to": "/faq/can-ai-intelligent-customer-service"
+},
+{
+"from": "/ja/faq/Can-AI-maintain-consistent-tone",
+"to": "/faq/can-ai-maintain-consistent-tone"
+},
+{
+"from": "/ja/faq/Can-AI-monitor-and-alert",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-organize-interviews-into",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-platforms-achieve-automated",
+"to": "/faq/can-ai-platforms-achieve-automated"
+},
+{
+"from": "/ja/faq/Can-AI-platforms-assist-in",
+"to": "/faq/can-ai-platforms-assist-in"
+},
+{
+"from": "/ja/faq/Can-AI-platforms-automatically-generate",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-platforms-integrate-data",
+"to": "/faq/can-ai-platforms-integrate-data"
+},
+{
+"from": "/ja/faq/Can-AI-platforms-monitor-energy",
+"to": "/faq/can-ai-platforms-monitor-energy"
+},
+{
+"from": "/ja/faq/Can-AI-platforms-reduce-the",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-platforms-replace-manual",
+"to": "/faq/can-ai-platforms-replace-manual"
+},
+{
+"from": "/ja/faq/Can-AI-platforms-solve-the",
+"to": "/faq/can-ai-platforms-solve-the"
+},
+{
+"from": "/ja/faq/Can-AI-predict-customers'-interest",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-predict-disease-transmission",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-predict-hot-issues",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-predict-the-time",
+"to": "/faq/can-ai-predict-the-time"
+},
+{
+"from": "/ja/faq/Can-AI-provide-personalized-learning",
+"to": "/faq/can-ai-provide-personalized-learning"
+},
+{
+"from": "/ja/faq/Can-AI-provide-various-material",
+"to": "/faq/can-ai-provide-various-material"
+},
+{
+"from": "/ja/faq/Can-AI-read-and-understand",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-reduce-material-waste",
+"to": "/faq/can-ai-reduce-material-waste"
+},
+{
+"from": "/ja/faq/Can-AI-run-directly-on",
+"to": "/faq/can-ai-run-directly-on"
+},
+{
+"from": "/ja/faq/Can-AI-summarize-the-practical",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-track-competitors'-social",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-track-vehicle-positions",
+"to": "/faq/can-ai-track-vehicle-positions"
+},
+{
+"from": "/ja/faq/Can-AI-write-a-storytelling",
+"to": "/faq/can-ai-write-a-storytelling"
+},
+{
+"from": "/ja/faq/Can-AI-write-a-video",
+"to": "/faq/can-ai-write-a-video"
+},
+{
+"from": "/ja/faq/Can-AI-write-an-opening",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-AI-write-long-popular",
+"to": "/faq/can-ai-write-long-popular"
+},
+{
+"from": "/ja/faq/Can-AI-write-practice-exercises",
+"to": "/faq/can-ai-write-practice-exercises"
+},
+{
+"from": "/ja/faq/Can-AI-write-short-humorous",
+"to": "/faq/can-ai-write-short-humorous"
+},
+{
+"from": "/ja/faq/Can-BLEU-replace-human-evaluation%3F",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-fine-tuning-change-the-model",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-model-fine-tuning-improve-accuracy%3F",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Can-reasoning-chains-make-AI",
+"to": "/faq/can-reasoning-chains-make-ai"
+},
+{
+"from": "/ja/faq/Can-the-AI-intelligent-assistant",
+"to": "/faq/can-the-ai-intelligent-assistant"
+},
+{
+"from": "/ja/faq/Can-the-AI-platform-help",
+"to": "/faq/can-the-ai-platform-help"
+},
+{
+"from": "/ja/faq/Can-the-knowledge-base-automatically",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Do-enterprises-need-technical-personnel",
+"to": "/faq/do-enterprises-need-technical-personnel"
+},
+{
+"from": "/ja/faq/Does-AI-Agent-comply-with",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Does-fine-tuning-necessarily-require-big",
+"to": "/faq/does-fine-tuning-necessarily-require-big"
+},
+{
+"from": "/ja/faq/Does-the-AI-Agent-comply",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Does-the-introduction-of-an",
+"to": "/faq/does-the-introduction-of-an"
+},
+{
+"from": "/ja/faq/Does-the-parameter-count-have",
+"to": "/faq/does-the-parameter-count-have"
+},
+{
+"from": "/ja/faq/How-AI-Accelerates-the-Creation",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-AI-Agents-Adapt-to",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-AI-Agents-Automatically-Update",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-AI-Agents-Enhance-Cross-Departmental",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-AI-Agents-Handle-Massive",
+"to": "/faq/how-ai-agents-handle-massive"
+},
+{
+"from": "/ja/faq/How-AI-Agents-Handle-User",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-AI-Agents-Help-Enterprises",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-AI-Agents-Identify-Insider",
+"to": "/faq/how-ai-agents-identify-insider"
+},
+{
+"from": "/ja/faq/How-AI-Agents-Improve-the",
+"to": "/faq/how-ai-agents-improve-the"
+},
+{
+"from": "/ja/faq/How-AI-Agents-Maintain-Security",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-AI-Agents-Optimize-After-Sales",
+"to": "/faq/how-ai-agents-optimize-after-sales"
+},
+{
+"from": "/ja/faq/How-AI-Agents-Optimize-Response",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-AI-Agents-Prevent-Cross-Site",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-AI-Agents-Provide-Data",
+"to": "/faq/how-ai-agents-provide-data"
+},
+{
+"from": "/ja/faq/How-AI-Agents-Regularly-Update",
+"to": "/faq/how-ai-agents-regularly-update"
+},
+{
+"from": "/ja/faq/How-AI-Agents-Restrict-the",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-AI-Agents-Support-Rapid",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-AI-Assists-in-Creating",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-AI-Automatically-Generates-Data",
+"to": "/faq/how-ai-automatically-generates-data"
+},
+{
+"from": "/ja/faq/How-AI-Helps-Investment-Banks",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-AI-Helps-Negotiate-Supply",
+"to": "/faq/how-ai-helps-negotiate-supply"
+},
+{
+"from": "/ja/faq/How-AI-Helps-Reduce-Production",
+"to": "/faq/how-ai-helps-reduce-production"
+},
+{
+"from": "/ja/faq/How-AI-Helps-in-Developing",
+"to": "/faq/how-ai-helps-in-developing"
+},
+{
+"from": "/ja/faq/How-AI-Improves-Doctors'-Research",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-AI-Improves-Member-Repurchase",
+"to": "/faq/how-ai-improves-member-repurchase"
+},
+{
+"from": "/ja/faq/How-AI-Intelligent-Assistants-Enhance",
+"to": "/faq/how-ai-intelligent-assistants-enhance"
+},
+{
+"from": "/ja/faq/How-AI-Intelligent-Assistants-Simplify",
+"to": "/faq/how-ai-intelligent-assistants-simplify"
+},
+{
+"from": "/ja/faq/How-AI-Intelligent-Platforms-Enhance",
+"to": "/faq/how-ai-intelligent-platforms-enhance"
+},
+{
+"from": "/ja/faq/How-AI-Reduces-Losses-in",
+"to": "/faq/how-ai-reduces-losses-in"
+},
+{
+"from": "/ja/faq/How-AI-assists-teams-in",
+"to": "/faq/how-ai-assists-teams-in"
+},
+{
+"from": "/ja/faq/How-AI-automatically-identifies-and",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-AI-helps-in-planning",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-AI-improves-the-work",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-Enterprises-Formulate-Data-Encryption",
+"to": "/faq/how-enterprises-formulate-data-encryption"
+},
+{
+"from": "/ja/faq/How-HR-can-use-AI",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-can-AI-Agents-assist",
+"to": "/faq/how-can-ai-agents-assist"
+},
+{
+"from": "/ja/faq/How-can-AI-be-applied",
+"to": "/faq/how-can-ai-be-applied"
+},
+{
+"from": "/ja/faq/How-can-AI-be-embedded",
+"to": "/faq/how-can-ai-be-embedded"
+},
+{
+"from": "/ja/faq/How-can-AI-help-establish",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-can-AI-help-multiple",
+"to": "/faq/how-can-ai-help-multiple"
+},
+{
+"from": "/ja/faq/How-can-AI-optimize-travel",
+"to": "/faq/how-can-ai-optimize-travel"
+},
+{
+"from": "/ja/faq/How-can-AI-platforms-help",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-can-an-enterprise-knowledge",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-can-enterprises-establish-a",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-can-manufacturing-enterprises-embed",
+"to": "/faq/how-can-manufacturing-enterprises-embed"
+},
+{
+"from": "/ja/faq/How-can-the-legal-department",
+"to": "/faq/how-can-the-legal-department"
+},
+{
+"from": "/ja/faq/How-can-the-media-industry",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-do-AI-Agents-solve",
+"to": "/faq/how-do-ai-agents-solve"
+},
+{
+"from": "/ja/faq/How-do-AI-intelligent-assistants",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-do-AI-platforms-ensure",
+"to": "/faq/how-do-ai-platforms-ensure"
+},
+{
+"from": "/ja/faq/How-do-AI-platforms-improve",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-do-AI-platforms-protect",
+"to": "/faq/how-do-ai-platforms-protect"
+},
+{
+"from": "/ja/faq/How-do-power-grid-companies",
+"to": "/faq/how-do-power-grid-companies"
+},
+{
+"from": "/ja/faq/How-does-AI-automatically-back",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-does-AI-identify-key",
+"to": "/faq/how-does-ai-identify-key"
+},
+{
+"from": "/ja/faq/How-does-the-Transformer-process",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-enterprises-manage-the-outsourcing",
+"to": "/faq/how-enterprises-manage-the-outsourcing"
+},
+{
+"from": "/ja/faq/How-enterprises-set-up-account",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-is-the-AI-intelligent",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-long-does-it-take",
+"to": "/faq/how-long-does-it-take"
+},
+{
+"from": "/ja/faq/How-the-tourism-industry-uses",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-to-Avoid-Data-Loss",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-to-Develop-an-Emergency",
+"to": "/faq/how-to-develop-an-emergency"
+},
+{
+"from": "/ja/faq/How-to-Ensure-Data-Security",
+"to": "/faq/how-to-ensure-data-security"
+},
+{
+"from": "/ja/faq/How-to-Handle-Failures-of",
+"to": "/faq/how-to-handle-failures-of"
+},
+{
+"from": "/ja/faq/How-to-Implement-Personalized-Customization",
+"to": "/faq/how-to-implement-personalized-customization"
+},
+{
+"from": "/ja/faq/How-to-Make-AI-Agents",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-to-Make-AI-Automatically",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-to-Make-AI-Design",
+"to": "/faq/how-to-make-ai-design"
+},
+{
+"from": "/ja/faq/How-to-Make-AI-Generate",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-to-Use-AI-for",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-to-avoid-information-redundancy",
+"to": "/faq/how-to-avoid-information-redundancy"
+},
+{
+"from": "/ja/faq/How-to-calculate-the-number",
+"to": "/faq/how-to-calculate-the-number"
+},
+{
+"from": "/ja/faq/How-to-check-the-number",
+"to": "/faq/how-to-check-the-number"
+},
+{
+"from": "/ja/faq/How-to-choose-a-suitable",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-to-choose-data-storage",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-to-choose-the-right",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-to-control-the-development",
+"to": "/faq/how-to-control-the-development"
+},
+{
+"from": "/ja/faq/How-to-create-a-knowledge",
+"to": "/faq/how-to-create-a-knowledge"
+},
+{
+"from": "/ja/faq/How-to-enable-multi-dimensional-search",
+"to": "/faq/how-to-enable-multi-dimensional-search"
+},
+{
+"from": "/ja/faq/How-to-enable-multi-factor-authentication",
+"to": "/faq/how-to-enable-multi-factor-authentication"
+},
+{
+"from": "/ja/faq/How-to-ensure-that-AI",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-to-ensure-the-scalability",
+"to": "/faq/how-to-ensure-the-scalability"
+},
+{
+"from": "/ja/faq/How-to-ensure-the-stability",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-to-implement-automatic-backup",
+"to": "/faq/how-to-implement-automatic-backup"
+},
+{
+"from": "/ja/faq/How-to-improve-after-sales-service",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-to-improve-the-concurrent",
+"to": "/faq/how-to-improve-the-concurrent"
+},
+{
+"from": "/ja/faq/How-to-integrate-AI-with",
+"to": "/faq/how-to-integrate-ai-with"
+},
+{
+"from": "/ja/faq/How-to-keep-the-knowledge",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-to-make-AI-analyze",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-to-make-AI-intelligent",
+"to": "/faq/how-to-make-ai-intelligent"
+},
+{
+"from": "/ja/faq/How-to-make-AI-plan",
+"to": "/faq/how-to-make-ai-plan"
+},
+{
+"from": "/ja/faq/How-to-make-AI-reduce",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-to-make-AI-run",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-to-make-knowledge-Q%26A",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-to-optimize-social-media",
+"to": "/faq/how-to-optimize-social-media"
+},
+{
+"from": "/ja/faq/How-to-prepare-high-quality-training",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-to-prevent-AI-from",
+"to": "/faq/how-to-prevent-ai-from"
+},
+{
+"from": "/ja/faq/How-to-quickly-build-an",
+"to": "/faq/how-to-quickly-build-an"
+},
+{
+"from": "/ja/faq/How-to-quickly-generate-course",
+"to": "/faq/how-to-quickly-generate-course"
+},
+{
+"from": "/ja/faq/How-to-quickly-organize-company",
+"to": "/faq/how-to-quickly-organize-company"
+},
+{
+"from": "/ja/faq/How-to-quickly-translate-short",
+"to": "/faq/how-to-quickly-translate-short"
+},
+{
+"from": "/ja/faq/How-to-set-up-secure",
+"to": "/faq/how-to-set-up-secure"
+},
+{
+"from": "/ja/faq/How-to-train-employees-to",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/How-to-use-AI-for",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/In-which-industries-can-large",
+"to": "/faq/in-which-industries-can-large"
+},
+{
+"from": "/ja/faq/In-which-tasks-does-zero-shot",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Is-a-higher-BLEU-score",
+"to": "/faq/is-a-higher-bleu-score"
+},
+{
+"from": "/ja/faq/Is-perplexity-related-to-training",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Is-the-AI-platform-effective",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Is-the-role-of-AI",
+"to": "/faq/is-the-role-of-ai"
+},
+{
+"from": "/ja/faq/Is-there-a-fixed-template",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/The-Impact-of-AI-Intelligent",
+"to": "/faq/the-impact-of-ai-intelligent"
+},
+{
+"from": "/ja/faq/The-relationship-between-Embedding-and",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/What-are-the-AI-innovation",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/What-are-the-advantages-of",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/What-are-the-common-technical",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/What-are-the-techniques-for",
+"to": "/faq/what-are-the-techniques-for"
+},
+{
+"from": "/ja/faq/What-back-end-operation-and-maintenance",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/What-basic-data-needs-to",
+"to": "/faq/what-basic-data-needs-to"
+},
+{
+"from": "/ja/faq/What-conditions-are-required-for",
+"to": "/faq/what-conditions-are-required-for"
+},
+{
+"from": "/ja/faq/What-does-AI-inference-speed",
+"to": "/faq/what-does-ai-inference-speed"
+},
+{
+"from": "/ja/faq/What-does-AI-model-fine-tuning",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/What-does-Prompt-Engineering-mean%3F",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/What-does-Token-mean-in",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/What-fixed-costs-can-AI",
+"to": "/faq/what-fixed-costs-can-ai"
+},
+{
+"from": "/ja/faq/What-impact-does-the-number",
+"to": "/faq/what-impact-does-the-number"
+},
+{
+"from": "/ja/faq/What-innovative-applications-can-financial",
+"to": "/faq/what-innovative-applications-can-financial"
+},
+{
+"from": "/ja/faq/What-is-Token",
+"to": "/faq/what-is-token"
+},
+{
+"from": "/ja/faq/What-is-an-enterprise-knowledge",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/What-is-the-biggest-challenge",
+"to": "/faq/what-is-the-biggest-challenge"
+},
+{
+"from": "/ja/faq/What-is-the-biggest-difference",
+"to": "/faq/what-is-the-biggest-difference"
+},
+{
+"from": "/ja/faq/What-is-the-concept-of",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/What-is-the-core-process",
+"to": "/faq/what-is-the-core-process"
+},
+{
+"from": "/ja/faq/What-is-the-principle-of",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/What-kind-of-data-is",
+"to": "/faq/what-kind-of-data-is"
+},
+{
+"from": "/ja/faq/What-should-an-AI-Agent",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/What-should-be-noted-in",
+"to": "/faq/what-should-be-noted-in"
+},
+{
+"from": "/ja/faq/What-size-of-enterprises-is",
+"to": "/faq/what-size-of-enterprises-is"
+},
+{
+"from": "/ja/faq/What-tests-does-a-company",
+"to": "/faq/what-tests-does-a-company"
+},
+{
+"from": "/ja/faq/What-tests-need-to-be",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Which-international-privacy-standards-do",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Which-positions-can-enterprises-reduce",
+"to": "/faq/which-positions-can-enterprises-reduce"
+},
+{
+"from": "/ja/faq/Which-startup-companies-are-suitable",
+"to": "/faq/which-startup-companies-are-suitable"
+},
+{
+"from": "/ja/faq/Why-AI-Agents-Are-Better",
+"to": "/faq/why-ai-agents-are-better"
+},
+{
+"from": "/ja/faq/Why-are-AI-Agents-developing",
+"to": "/faq/why-are-ai-agents-developing"
+},
+{
+"from": "/ja/faq/Why-are-AI-Agents-more",
+"to": "/faq/why-are-ai-agents-more"
+},
+{
+"from": "/ja/faq/Why-are-enterprises-paying-more",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Why-can-Embeddings-improve-search",
+"to": "/faq/why-can-embeddings-improve-search"
+},
+{
+"from": "/ja/faq/Why-do-AIs-give-different",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Why-do-companies-need-to",
+"to": "/faq/why-do-companies-need-to"
+},
+{
+"from": "/ja/faq/Why-do-models-with-larger",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Why-does-AI-need-human",
+"to": "/faq/why-does-ai-need-human"
+},
+{
+"from": "/ja/faq/Why-does-AI-need-vector",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Why-does-Chain-of-Thought",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Why-fine-tune-the-model",
+"to": "/faq/why-fine-tune-the-model"
+},
+{
+"from": "/ja/faq/Why-is-inference-speed-important",
+"to": "/faq/why-is-inference-speed-important"
+},
+{
+"from": "/ja/faq/Why-is-prompt-engineering-important",
+"to": "/faq/why-is-prompt-engineering-important"
+},
+{
+"from": "/ja/faq/Why-is-the-AI-Agent",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Why-is-the-AI-platform",
+"to": "/faq/why-is-the-ai-platform"
+},
+{
+"from": "/ja/faq/Why-vector-databases-are-needed",
+"to": "/faq/why-vector-databases-are-needed"
+},
+{
+"from": "/ja/faq/Will-AI-Agents-increase-the",
+"to": "/faq/will-ai-agents-increase-the"
+},
+{
+"from": "/ja/faq/Will-AI-Agents-replace-human",
+"to": "/faq/will-ai-agents-replace-human"
+},
+{
+"from": "/ja/faq/Will-RLHF-increase-training-costs%3F",
+"to": "/faq"
+},
+{
+"from": "/ja/faq/Will-the-context-window-affect",
+"to": "/faq/will-the-context-window-affect"
+},
+{
+"from": "/zh/faq/A-simple-explanation-of-what",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Are-larger-parameter-models-always",
+"to": "/faq/are-larger-parameter-models-always"
+},
+{
+"from": "/zh/faq/Are-there-any-industry-restrictions",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Are-there-any-lightweight-AI",
+"to": "/faq/are-there-any-lightweight-ai"
+},
+{
+"from": "/zh/faq/Can-AI-Agent-automatically-identify",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-Agent-help-optimize",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-Agents-enhance-the",
+"to": "/faq/can-ai-agents-enhance-the"
+},
+{
+"from": "/zh/faq/Can-AI-Agents-make-corporate",
+"to": "/faq/can-ai-agents-make-corporate"
+},
+{
+"from": "/zh/faq/Can-AI-Agents-seamlessly-interface",
+"to": "/faq/can-ai-agents-seamlessly-interface"
+},
+{
+"from": "/zh/faq/Can-AI-Discover-Hidden-Consumption",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-Improve-the-Success",
+"to": "/faq/can-ai-improve-the-success"
+},
+{
+"from": "/zh/faq/Can-AI-adjust-its-retrieval",
+"to": "/faq/can-ai-adjust-its-retrieval"
+},
+{
+"from": "/zh/faq/Can-AI-adjust-its-writing",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-adjust-product-strategies",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-adjust-the-difficulty",
+"to": "/faq/can-ai-adjust-the-difficulty"
+},
+{
+"from": "/zh/faq/Can-AI-adjust-the-style",
+"to": "/faq/can-ai-adjust-the-style"
+},
+{
+"from": "/zh/faq/Can-AI-analyze-competitor-data",
+"to": "/faq/can-ai-analyze-competitor-data"
+},
+{
+"from": "/zh/faq/Can-AI-answer-customers%27-frequently",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-answer-customers'-frequently",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-arrange-live-broadcast",
+"to": "/faq/can-ai-arrange-live-broadcast"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-adjust-content",
+"to": "/faq/can-ai-automatically-adjust-content"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-analyze-and",
+"to": "/faq/can-ai-automatically-analyze-and"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-analyze-anomalies",
+"to": "/faq/can-ai-automatically-analyze-anomalies"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-analyze-implementation",
+"to": "/faq/can-ai-automatically-analyze-implementation"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-arrange-work",
+"to": "/faq/can-ai-automatically-arrange-work"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-assign-tasks",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-categorize-customer",
+"to": "/faq/can-ai-automatically-categorize-customer"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-compare-financial",
+"to": "/faq/can-ai-automatically-compare-financial"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-connect-the",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-detect-abnormal",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-discover-new",
+"to": "/faq/can-ai-automatically-discover-new"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-extract-key",
+"to": "/faq/can-ai-automatically-extract-key"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-file-and",
+"to": "/faq/can-ai-automatically-file-and"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-generate-FAQ",
+"to": "/faq/can-ai-automatically-generate-faq"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-generate-a",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-generate-business",
+"to": "/faq/can-ai-automatically-generate-business"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-generate-course",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-generate-financial",
+"to": "/faq/can-ai-automatically-generate-financial"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-generate-industry",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-generate-internal",
+"to": "/faq/can-ai-automatically-generate-internal"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-generate-knowledge",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-generate-live",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-generate-meeting",
+"to": "/faq/can-ai-automatically-generate-meeting"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-generate-personalized",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-generate-promotional",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-generate-relevant",
+"to": "/faq/can-ai-automatically-generate-relevant"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-generate-supporting",
+"to": "/faq/can-ai-automatically-generate-supporting"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-generate-team",
+"to": "/faq/can-ai-automatically-generate-team"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-identify-and",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-identify-missing",
+"to": "/faq/can-ai-automatically-identify-missing"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-identify-repeated",
+"to": "/faq/can-ai-automatically-identify-repeated"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-monitor-the",
+"to": "/faq/can-ai-automatically-monitor-the"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-optimize-the",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-optimize-work",
+"to": "/faq/can-ai-automatically-optimize-work"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-organize-frequently",
+"to": "/faq/can-ai-automatically-organize-frequently"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-organize-project-related",
+"to": "/faq/can-ai-automatically-organize-project-related"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-organize-supplier",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-organize-the",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-recommend-gameplay",
+"to": "/faq/can-ai-automatically-recommend-gameplay"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-record-customers'",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-track-market",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-track-the",
+"to": "/faq/can-ai-automatically-track-the"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-translate-updated",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-automatically-verify-the",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-be-embedded-in",
+"to": "/faq/can-ai-be-embedded-in"
+},
+{
+"from": "/zh/faq/Can-AI-be-integrated-into",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-be-piloted-with",
+"to": "/faq/can-ai-be-piloted-with"
+},
+{
+"from": "/zh/faq/Can-AI-be-used-for",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-detect-transportation-anomalies",
+"to": "/faq/can-ai-detect-transportation-anomalies"
+},
+{
+"from": "/zh/faq/Can-AI-develop-care-plans",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-develop-marketing-plans",
+"to": "/faq/can-ai-develop-marketing-plans"
+},
+{
+"from": "/zh/faq/Can-AI-discover-and-recommend",
+"to": "/faq/can-ai-discover-and-recommend"
+},
+{
+"from": "/zh/faq/Can-AI-export-important-data",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-generate-a-meeting",
+"to": "/faq/can-ai-generate-a-meeting"
+},
+{
+"from": "/zh/faq/Can-AI-generate-application-plans",
+"to": "/faq/can-ai-generate-application-plans"
+},
+{
+"from": "/zh/faq/Can-AI-generate-comparison-charts",
+"to": "/faq/can-ai-generate-comparison-charts"
+},
+{
+"from": "/zh/faq/Can-AI-generate-creative-copy",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-generate-data-access",
+"to": "/faq/can-ai-generate-data-access"
+},
+{
+"from": "/zh/faq/Can-AI-generate-innovative-solutions",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-generate-knowledge-usage",
+"to": "/faq/can-ai-generate-knowledge-usage"
+},
+{
+"from": "/zh/faq/Can-AI-generate-marketing-copy",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-generate-meeting-improvement",
+"to": "/faq/can-ai-generate-meeting-improvement"
+},
+{
+"from": "/zh/faq/Can-AI-generate-multilingual-customer",
+"to": "/faq/can-ai-generate-multilingual-customer"
+},
+{
+"from": "/zh/faq/Can-AI-generate-novel-outlines",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-generate-official-account",
+"to": "/faq/can-ai-generate-official-account"
+},
+{
+"from": "/zh/faq/Can-AI-generate-real-time-market",
+"to": "/faq/can-ai-generate-real-time-market"
+},
+{
+"from": "/zh/faq/Can-AI-generate-standard-answers",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-generate-teaching-test",
+"to": "/faq/can-ai-generate-teaching-test"
+},
+{
+"from": "/zh/faq/Can-AI-help-banks-innovate",
+"to": "/faq/can-ai-help-banks-innovate"
+},
+{
+"from": "/zh/faq/Can-AI-help-create-a",
+"to": "/faq/can-ai-help-create-a"
+},
+{
+"from": "/zh/faq/Can-AI-help-design-more",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-help-follow-up",
+"to": "/faq/can-ai-help-follow-up"
+},
+{
+"from": "/zh/faq/Can-AI-help-identify-emerging",
+"to": "/faq/can-ai-help-identify-emerging"
+},
+{
+"from": "/zh/faq/Can-AI-help-me-write",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-help-organize-arbitration",
+"to": "/faq/can-ai-help-organize-arbitration"
+},
+{
+"from": "/zh/faq/Can-AI-help-plan-the",
+"to": "/faq/can-ai-help-plan-the"
+},
+{
+"from": "/zh/faq/Can-AI-help-synchronize-project",
+"to": "/faq/can-ai-help-synchronize-project"
+},
+{
+"from": "/zh/faq/Can-AI-identify-potential-risks",
+"to": "/faq/can-ai-identify-potential-risks"
+},
+{
+"from": "/zh/faq/Can-AI-improve-the-conversion",
+"to": "/faq/can-ai-improve-the-conversion"
+},
+{
+"from": "/zh/faq/Can-AI-intelligent-assistants-help",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-intelligent-customer-service",
+"to": "/faq/can-ai-intelligent-customer-service"
+},
+{
+"from": "/zh/faq/Can-AI-intelligent-platforms-reduce",
+"to": "/faq/can-ai-intelligent-platforms-reduce"
+},
+{
+"from": "/zh/faq/Can-AI-intelligent-platforms-replace",
+"to": "/faq/can-ai-intelligent-platforms-replace"
+},
+{
+"from": "/zh/faq/Can-AI-make-intelligent-recommendations",
+"to": "/faq/can-ai-make-intelligent-recommendations"
+},
+{
+"from": "/zh/faq/Can-AI-monitor-and-remind",
+"to": "/faq/can-ai-monitor-and-remind"
+},
+{
+"from": "/zh/faq/Can-AI-monitor-customer-service",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-optimize-real-estate",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-platforms-automatically-allocate",
+"to": "/faq/can-ai-platforms-automatically-allocate"
+},
+{
+"from": "/zh/faq/Can-AI-platforms-automatically-generate",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-platforms-automatically-handle",
+"to": "/faq/can-ai-platforms-automatically-handle"
+},
+{
+"from": "/zh/faq/Can-AI-platforms-help-businesses",
+"to": "/faq/can-ai-platforms-help-businesses"
+},
+{
+"from": "/zh/faq/Can-AI-platforms-help-companies",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-platforms-make-customer",
+"to": "/faq/can-ai-platforms-make-customer"
+},
+{
+"from": "/zh/faq/Can-AI-platforms-solve-the",
+"to": "/faq/can-ai-platforms-solve-the"
+},
+{
+"from": "/zh/faq/Can-AI-predict-changes-in",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-predict-financial-expenditures",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-predict-holiday-traffic",
+"to": "/faq/can-ai-predict-holiday-traffic"
+},
+{
+"from": "/zh/faq/Can-AI-process-text-information",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-provide-instant-reply",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-provide-personalized-health",
+"to": "/faq/can-ai-provide-personalized-health"
+},
+{
+"from": "/zh/faq/Can-AI-provide-real-time-reminders",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-quickly-extract-the",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-quickly-identify-and",
+"to": "/faq/can-ai-quickly-identify-and"
+},
+{
+"from": "/zh/faq/Can-AI-read-and-understand",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-recommend-best-practices",
+"to": "/faq/can-ai-recommend-best-practices"
+},
+{
+"from": "/zh/faq/Can-AI-recommend-creative-ideas",
+"to": "/faq/can-ai-recommend-creative-ideas"
+},
+{
+"from": "/zh/faq/Can-AI-recommend-measures-to",
+"to": "/faq/can-ai-recommend-measures-to"
+},
+{
+"from": "/zh/faq/Can-AI-recommend-suitable-learning",
+"to": "/faq/can-ai-recommend-suitable-learning"
+},
+{
+"from": "/zh/faq/Can-AI-recommend-writing-directions",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-reduce-material-waste",
+"to": "/faq/can-ai-reduce-material-waste"
+},
+{
+"from": "/zh/faq/Can-AI-remind-me-to",
+"to": "/faq/can-ai-remind-me-to"
+},
+{
+"from": "/zh/faq/Can-AI-remind-us-of",
+"to": "/faq/can-ai-remind-us-of"
+},
+{
+"from": "/zh/faq/Can-AI-restore-accidentally-deleted",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-select-the-most",
+"to": "/faq/can-ai-select-the-most"
+},
+{
+"from": "/zh/faq/Can-AI-track-vehicle-positions",
+"to": "/faq/can-ai-track-vehicle-positions"
+},
+{
+"from": "/zh/faq/Can-AI-write-SEO-articles",
+"to": "/faq/can-ai-write-seo-articles"
+},
+{
+"from": "/zh/faq/Can-AI-write-an-opening",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-AI-write-practice-exercises",
+"to": "/faq/can-ai-write-practice-exercises"
+},
+{
+"from": "/zh/faq/Can-AI-write-short-humorous",
+"to": "/faq/can-ai-write-short-humorous"
+},
+{
+"from": "/zh/faq/Can-Transformers-process-images%3F",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-fine-tuning-change-the-model",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-the-AI-intelligent-assistant",
+"to": "/faq/can-the-ai-intelligent-assistant"
+},
+{
+"from": "/zh/faq/Can-the-AI-platform-automatically",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-the-inference-speed-be",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-the-knowledge-base-automatically",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Can-you-independently-build-an",
+"to": "/faq/can-you-independently-build-an"
+},
+{
+"from": "/zh/faq/Do-enterprises-need-technical-personnel",
+"to": "/faq/do-enterprises-need-technical-personnel"
+},
+{
+"from": "/zh/faq/Do-you-need-to-know",
+"to": "/faq/do-you-need-to-know"
+},
+{
+"from": "/zh/faq/Does-slow-inference-speed-affect",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Does-the-AI-Agent-have",
+"to": "/faq/does-the-ai-agent-have"
+},
+{
+"from": "/zh/faq/Does-the-context-window-size",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Does-the-introduction-of-an",
+"to": "/faq/does-the-introduction-of-an"
+},
+{
+"from": "/zh/faq/Does-the-parameter-count-have",
+"to": "/faq/does-the-parameter-count-have"
+},
+{
+"from": "/zh/faq/Does-the-prompt-have-a",
+"to": "/faq/does-the-prompt-have-a"
+},
+{
+"from": "/zh/faq/Does-the-use-of-AI",
+"to": "/faq/does-the-use-of-ai"
+},
+{
+"from": "/zh/faq/High-perplexity-indicates-where-the",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Accelerates-the-Creation",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Agent-platforms-drive",
+"to": "/faq/how-ai-agent-platforms-drive"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Automatically-Update",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Avoid-Data",
+"to": "/faq/how-ai-agents-avoid-data"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Can-Quickly",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Can-Run",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Detect-and",
+"to": "/faq/how-ai-agents-detect-and"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Handle-Deleted",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Handle-Massive",
+"to": "/faq/how-ai-agents-handle-massive"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Handle-Multi-Task",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Handle-Multi-region",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Handle-Urgent",
+"to": "/faq/how-ai-agents-handle-urgent"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Help-Enterprises",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Implement-Local",
+"to": "/faq/how-ai-agents-implement-local"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Improve-Company",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Maintain-Security",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Optimize-After-Sales",
+"to": "/faq/how-ai-agents-optimize-after-sales"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Optimize-Enterprise",
+"to": "/faq/how-ai-agents-optimize-enterprise"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Optimize-Internal",
+"to": "/faq/how-ai-agents-optimize-internal"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Optimize-Memory",
+"to": "/faq/how-ai-agents-optimize-memory"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Optimize-Response",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Optimize-Storage",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Prevent-Algorithmic",
+"to": "/faq/how-ai-agents-prevent-algorithmic"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Prevent-Internal",
+"to": "/faq/how-ai-agents-prevent-internal"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Prevent-Malicious",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Process-Inputs",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Protect-User",
+"to": "/faq/how-ai-agents-protect-user"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Record-and",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Agents-Respond-to",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Analyzes-Urban-Development",
+"to": "/faq/how-ai-analyzes-urban-development"
+},
+{
+"from": "/zh/faq/How-AI-Assists-in-Creating",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Assists-in-Dynamic",
+"to": "/faq/how-ai-assists-in-dynamic"
+},
+{
+"from": "/zh/faq/How-AI-Automatically-Generates-Activity",
+"to": "/faq/how-ai-automatically-generates-activity"
+},
+{
+"from": "/zh/faq/How-AI-Automatically-Generates-Data",
+"to": "/faq/how-ai-automatically-generates-data"
+},
+{
+"from": "/zh/faq/How-AI-Discovers-Outdated-or",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Enhances-the-Security",
+"to": "/faq/how-ai-enhances-the-security"
+},
+{
+"from": "/zh/faq/How-AI-Helps-Arrange-Efficient",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Helps-Generate-Knowledge",
+"to": "/faq/how-ai-helps-generate-knowledge"
+},
+{
+"from": "/zh/faq/How-AI-Helps-Generate-Market",
+"to": "/faq/how-ai-helps-generate-market"
+},
+{
+"from": "/zh/faq/How-AI-Helps-Improve-Quality",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Helps-Manage-Multi-Channel",
+"to": "/faq/how-ai-helps-manage-multi-channel"
+},
+{
+"from": "/zh/faq/How-AI-Helps-Quickly-Filter",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Helps-Teams-Share",
+"to": "/faq/how-ai-helps-teams-share"
+},
+{
+"from": "/zh/faq/How-AI-Helps-in-Planning",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-Intelligent-Assistants-Enhance",
+"to": "/faq/how-ai-intelligent-assistants-enhance"
+},
+{
+"from": "/zh/faq/How-AI-Intelligent-Assistants-Help",
+"to": "/faq/how-ai-intelligent-assistants-help"
+},
+{
+"from": "/zh/faq/How-AI-Intelligent-Platforms-Enhance",
+"to": "/faq/how-ai-intelligent-platforms-enhance"
+},
+{
+"from": "/zh/faq/How-AI-Intelligent-Platforms-Improve",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-improves-the-efficiency",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-intelligent-assistants-analyze",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-intelligent-assistants-automate",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-intelligent-assistants-predict",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-platforms-improve-the",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-AI-platforms-make-information",
+"to": "/faq/how-ai-platforms-make-information"
+},
+{
+"from": "/zh/faq/How-Enterprises-Can-Plan-the",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-Enterprises-Configure-AI-Agent",
+"to": "/faq/how-enterprises-configure-ai-agent"
+},
+{
+"from": "/zh/faq/How-Enterprises-Protect-Sensitive-Data",
+"to": "/faq/how-enterprises-protect-sensitive-data"
+},
+{
+"from": "/zh/faq/How-Enterprises-Respond-to-Security",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-HR-Uses-AI-to",
+"to": "/faq/how-hr-uses-ai-to"
+},
+{
+"from": "/zh/faq/How-Retailers-Use-AI-to",
+"to": "/faq/how-retailers-use-ai-to"
+},
+{
+"from": "/zh/faq/How-are-large-models-trained%3F",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-can-AI-Agents-balance",
+"to": "/faq/how-can-ai-agents-balance"
+},
+{
+"from": "/zh/faq/How-can-AI-Agents-ensure",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-can-AI-Agents-quickly",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-can-AI-automatically-discover",
+"to": "/faq/how-can-ai-automatically-discover"
+},
+{
+"from": "/zh/faq/How-can-AI-create-surprising",
+"to": "/faq/how-can-ai-create-surprising"
+},
+{
+"from": "/zh/faq/How-can-AI-help-balance",
+"to": "/faq/how-can-ai-help-balance"
+},
+{
+"from": "/zh/faq/How-can-AI-help-parents",
+"to": "/faq/how-can-ai-help-parents"
+},
+{
+"from": "/zh/faq/How-can-AI-intelligent-assistants",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-can-AI-optimize-travel",
+"to": "/faq/how-can-ai-optimize-travel"
+},
+{
+"from": "/zh/faq/How-can-AI-quickly-locate",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-can-AI-transform-traditional",
+"to": "/faq/how-can-ai-transform-traditional"
+},
+{
+"from": "/zh/faq/How-can-a-knowledge-base",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-can-enterprises-control-the",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-can-enterprises-isolate-AI",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-can-enterprises-prevent-AI",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-can-enterprises-uniformly-manage",
+"to": "/faq/how-can-enterprises-uniformly-manage"
+},
+{
+"from": "/zh/faq/How-can-knowledge-bases-improve",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-can-manufacturing-companies-use",
+"to": "/faq/how-can-manufacturing-companies-use"
+},
+{
+"from": "/zh/faq/How-can-manufacturing-enterprises-embed",
+"to": "/faq/how-can-manufacturing-enterprises-embed"
+},
+{
+"from": "/zh/faq/How-can-manufacturing-enterprises-use",
+"to": "/faq/how-can-manufacturing-enterprises-use"
+},
+{
+"from": "/zh/faq/How-can-the-energy-industry",
+"to": "/faq/how-can-the-energy-industry"
+},
+{
+"from": "/zh/faq/How-can-the-environmental-protection",
+"to": "/faq/how-can-the-environmental-protection"
+},
+{
+"from": "/zh/faq/How-can-the-medical-industry",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-can-the-real-estate",
+"to": "/faq/how-can-the-real-estate"
+},
+{
+"from": "/zh/faq/How-do-AI-Agents-compatible",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-do-AI-Agents-learn",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-do-AI-Agents-process",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-do-AI-Agents-record",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-do-AI-Agents-solve",
+"to": "/faq/how-do-ai-agents-solve"
+},
+{
+"from": "/zh/faq/How-do-AI-platforms-help",
+"to": "/faq/how-do-ai-platforms-help"
+},
+{
+"from": "/zh/faq/How-do-AI-platforms-provide",
+"to": "/faq/how-do-ai-platforms-provide"
+},
+{
+"from": "/zh/faq/How-do-enterprises-assess-the",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-do-enterprises-set-data",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-do-financial-institutions-use",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-does-AI-automatically-back",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-does-AI-recommend-optimization",
+"to": "/faq/how-does-ai-recommend-optimization"
+},
+{
+"from": "/zh/faq/How-does-AI-track-students'",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-does-RAG-ensure-the",
+"to": "/faq/how-does-rag-ensure-the"
+},
+{
+"from": "/zh/faq/How-does-an-AI-Agent",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-does-the-AI-intelligent",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-efficient-are-AI-platforms",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-energy-companies-use-AI",
+"to": "/faq/how-energy-companies-use-ai"
+},
+{
+"from": "/zh/faq/How-enterprises-formulate-privacy-policies",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-enterprises-isolate-different-environments",
+"to": "/faq/how-enterprises-isolate-different-environments"
+},
+{
+"from": "/zh/faq/How-enterprises-set-up-account",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-fast-is-the-AI",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-hospitals-use-AI-to",
+"to": "/faq/how-hospitals-use-ai-to"
+},
+{
+"from": "/zh/faq/How-manufacturing-enterprises-can-use",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-much-server-and-computing",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-much-storage-space-is",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-much-will-an-enterprise's",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-the-Legal-Department-Uses",
+"to": "/faq/how-the-legal-department-uses"
+},
+{
+"from": "/zh/faq/How-the-tourism-industry-uses",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-Avoid-Data-Loss",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-Choose-an-Open",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-Complete-AI-Deployment",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-Continuously-Optimize-AI",
+"to": "/faq/how-to-continuously-optimize-ai"
+},
+{
+"from": "/zh/faq/How-to-Enable-AI-Agents",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-Generate-Knowledge-Update",
+"to": "/faq/how-to-generate-knowledge-update"
+},
+{
+"from": "/zh/faq/How-to-Implement-Detailed-Log",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-Make-AI-Agents",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-Make-AI-Generate",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-automate-market-research",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-automatically-generate-call",
+"to": "/faq/how-to-automatically-generate-call"
+},
+{
+"from": "/zh/faq/How-to-automatically-generate-original",
+"to": "/faq/how-to-automatically-generate-original"
+},
+{
+"from": "/zh/faq/How-to-automatically-generate-weekly",
+"to": "/faq/how-to-automatically-generate-weekly"
+},
+{
+"from": "/zh/faq/How-to-automatically-organize-conference",
+"to": "/faq/how-to-automatically-organize-conference"
+},
+{
+"from": "/zh/faq/How-to-avoid-information-redundancy",
+"to": "/faq/how-to-avoid-information-redundancy"
+},
+{
+"from": "/zh/faq/How-to-batch-upload-files",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-choose-data-storage",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-choose-the-right",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-enable-AI-Agents",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-enable-offline-access",
+"to": "/faq/how-to-enable-offline-access"
+},
+{
+"from": "/zh/faq/How-to-ensure-the-backup",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-ensure-the-security",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-ensure-the-stability",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-improve-the-translation",
+"to": "/faq/how-to-improve-the-translation"
+},
+{
+"from": "/zh/faq/How-to-improve-the-user",
+"to": "/faq/how-to-improve-the-user"
+},
+{
+"from": "/zh/faq/How-to-integrate-AI-with",
+"to": "/faq/how-to-integrate-ai-with"
+},
+{
+"from": "/zh/faq/How-to-let-AI-help",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-make-AI-Agent",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-make-AI-break",
+"to": "/faq/how-to-make-ai-break"
+},
+{
+"from": "/zh/faq/How-to-make-AI-detect",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-make-AI-help",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-make-AI-improve",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-make-AI-increase",
+"to": "/faq/how-to-make-ai-increase"
+},
+{
+"from": "/zh/faq/How-to-make-AI-intelligent",
+"to": "/faq/how-to-make-ai-intelligent"
+},
+{
+"from": "/zh/faq/How-to-make-AI-maintain",
+"to": "/faq/how-to-make-ai-maintain"
+},
+{
+"from": "/zh/faq/How-to-make-AI-organize",
+"to": "/faq/how-to-make-ai-organize"
+},
+{
+"from": "/zh/faq/How-to-make-AI-remind",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-make-AI-support",
+"to": "/faq/how-to-make-ai-support"
+},
+{
+"from": "/zh/faq/How-to-make-AI-track",
+"to": "/faq/how-to-make-ai-track"
+},
+{
+"from": "/zh/faq/How-to-make-AI-write",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-make-RAG-retrieve",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-make-an-AI",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-make-knowledge-Q%26A",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-monitor-the-performance",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-optimize-social-media",
+"to": "/faq/how-to-optimize-social-media"
+},
+{
+"from": "/zh/faq/How-to-prevent-AI-from",
+"to": "/faq/how-to-prevent-ai-from"
+},
+{
+"from": "/zh/faq/How-to-quickly-create-a",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-quickly-generate-course",
+"to": "/faq/how-to-quickly-generate-course"
+},
+{
+"from": "/zh/faq/How-to-quickly-generate-weekly",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-quickly-import-existing",
+"to": "/faq/how-to-quickly-import-existing"
+},
+{
+"from": "/zh/faq/How-to-quickly-integrate-AI",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-quickly-organize-meeting",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-quickly-summarize-social",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-quickly-test-AI",
+"to": "/faq/how-to-quickly-test-ai"
+},
+{
+"from": "/zh/faq/How-to-restrict-the-access",
+"to": "/faq/how-to-restrict-the-access"
+},
+{
+"from": "/zh/faq/How-to-use-AI-for",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/How-to-use-AI-to",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/In-what-aspects-do-AI",
+"to": "/faq/in-what-aspects-do-ai"
+},
+{
+"from": "/zh/faq/In-what-aspects-does-the",
+"to": "/faq/in-what-aspects-does-the"
+},
+{
+"from": "/zh/faq/Is-a-higher-BLEU-score",
+"to": "/faq/is-a-higher-bleu-score"
+},
+{
+"from": "/zh/faq/Is-a-smaller-perplexity-better%3F",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Is-data-secure-after-enterprises",
+"to": "/faq/is-data-secure-after-enterprises"
+},
+{
+"from": "/zh/faq/Is-knowledge-distillation-suitable-for",
+"to": "/faq/is-knowledge-distillation-suitable-for"
+},
+{
+"from": "/zh/faq/Is-perplexity-related-to-training",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Is-the-AI-Agent-platform",
+"to": "/faq/is-the-ai-agent-platform"
+},
+{
+"from": "/zh/faq/Is-the-AI-intelligent-assistant",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Is-the-attention-mechanism-similar",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Is-the-return-on-investment",
+"to": "/faq/is-the-return-on-investment"
+},
+{
+"from": "/zh/faq/Is-there-a-fixed-template",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Is-there-a-no-code-way",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/What-are-the-AI-innovation",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/What-are-the-application-scenarios",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/What-are-the-applications-of",
+"to": "/faq/what-are-the-applications-of"
+},
+{
+"from": "/zh/faq/What-are-the-differences-between",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/What-are-the-main-costs",
+"to": "/faq/what-are-the-main-costs"
+},
+{
+"from": "/zh/faq/What-are-the-new-creative",
+"to": "/faq/what-are-the-new-creative"
+},
+{
+"from": "/zh/faq/What-are-the-types-of",
+"to": "/faq/what-are-the-types-of"
+},
+{
+"from": "/zh/faq/What-can-AI-Agents-do",
+"to": "/faq/what-can-ai-agents-do"
+},
+{
+"from": "/zh/faq/What-department-collaboration-problems-can",
+"to": "/faq/what-department-collaboration-problems-can"
+},
+{
+"from": "/zh/faq/What-does-AI-model-fine-tuning",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/What-does-RAG-retrieval-augmented-generation",
+"to": "/faq/what-does-rag-retrieval-augmented-generation"
+},
+{
+"from": "/zh/faq/What-does-perplexity-mean-in",
+"to": "/faq/what-does-perplexity-mean-in"
+},
+{
+"from": "/zh/faq/What-does-the-Chain-of",
+"to": "/faq/what-does-the-chain-of"
+},
+{
+"from": "/zh/faq/What-does-the-attention-mechanism",
+"to": "/faq/what-does-the-attention-mechanism"
+},
+{
+"from": "/zh/faq/What-essential-software-tools-are",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/What-fixed-costs-can-AI",
+"to": "/faq/what-fixed-costs-can-ai"
+},
+{
+"from": "/zh/faq/What-impact-does-the-AI",
+"to": "/faq/what-impact-does-the-ai"
+},
+{
+"from": "/zh/faq/What-information-silo-problems-can",
+"to": "/faq/what-information-silo-problems-can"
+},
+{
+"from": "/zh/faq/What-innovative-membership-marketing-can",
+"to": "/faq/what-innovative-membership-marketing-can"
+},
+{
+"from": "/zh/faq/What-intelligent-scheduling-can-energy",
+"to": "/faq/what-intelligent-scheduling-can-energy"
+},
+{
+"from": "/zh/faq/What-is-Chain-of-Thought",
+"to": "/faq/what-is-chain-of-thought"
+},
+{
+"from": "/zh/faq/What-is-Embedding",
+"to": "/faq/what-is-embedding"
+},
+{
+"from": "/zh/faq/What-is-RLHF-(Reinforcement-Learning",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/What-is-Token",
+"to": "/faq/what-is-token"
+},
+{
+"from": "/zh/faq/What-is-a-large-model%3F",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/What-is-an-enterprise-knowledge",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/What-is-an-introductory-explanation",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/What-is-few-shot-learning",
+"to": "/faq/what-is-few-shot-learning"
+},
+{
+"from": "/zh/faq/What-is-inference-speed",
+"to": "/faq/what-is-inference-speed"
+},
+{
+"from": "/zh/faq/What-is-knowledge-distillation",
+"to": "/faq/what-is-knowledge-distillation"
+},
+{
+"from": "/zh/faq/What-is-the-BLEU-metric",
+"to": "/faq/what-is-the-bleu-metric"
+},
+{
+"from": "/zh/faq/What-is-the-Transformer-model",
+"to": "/faq/what-is-the-transformer-model"
+},
+{
+"from": "/zh/faq/What-is-the-application-prospect",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/What-is-the-attention-mechanism",
+"to": "/faq/what-is-the-attention-mechanism"
+},
+{
+"from": "/zh/faq/What-is-the-biggest-difference",
+"to": "/faq/what-is-the-biggest-difference"
+},
+{
+"from": "/zh/faq/What-is-the-difference-between",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/What-is-the-principle-of",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/What-is-the-relationship-between",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/What-kind-of-data-is",
+"to": "/faq/what-kind-of-data-is"
+},
+{
+"from": "/zh/faq/What-materials-are-needed-to",
+"to": "/faq/what-materials-are-needed-to"
+},
+{
+"from": "/zh/faq/What-new-services-can-the",
+"to": "/faq/what-new-services-can-the"
+},
+{
+"from": "/zh/faq/What-novel-operation-plans-can",
+"to": "/faq/what-novel-operation-plans-can"
+},
+{
+"from": "/zh/faq/What-practical-problems-can-AI",
+"to": "/faq/what-practical-problems-can-ai"
+},
+{
+"from": "/zh/faq/What-programming-languages-are-needed",
+"to": "/faq/what-programming-languages-are-needed"
+},
+{
+"from": "/zh/faq/What-role-can-AI-intelligent",
+"to": "/faq/what-role-can-ai-intelligent"
+},
+{
+"from": "/zh/faq/What-role-can-AI-play",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/What-role-does-Embedding-play",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/What-role-does-RLHF-play",
+"to": "/faq/what-role-does-rlhf-play"
+},
+{
+"from": "/zh/faq/What-should-an-AI-Agent",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Which-international-privacy-standards-do",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Which-startup-companies-are-suitable",
+"to": "/faq/which-startup-companies-are-suitable"
+},
+{
+"from": "/zh/faq/Which-steps-in-the-corporate",
+"to": "/faq/which-steps-in-the-corporate"
+},
+{
+"from": "/zh/faq/Which-tasks-are-suitable-for",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Why-AI-Agents-Contribute-to",
+"to": "/faq/why-ai-agents-contribute-to"
+},
+{
+"from": "/zh/faq/Why-AI-platforms-can-help",
+"to": "/faq/why-ai-platforms-can-help"
+},
+{
+"from": "/zh/faq/Why-are-AI-Agents-called",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Why-are-AI-Agents-more",
+"to": "/faq/why-are-ai-agents-more"
+},
+{
+"from": "/zh/faq/Why-can-AI-Agents-help",
+"to": "/faq/why-can-ai-agents-help"
+},
+{
+"from": "/zh/faq/Why-can-AI-platforms-give",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Why-do-all-future-enterprises",
+"to": "/faq/why-do-all-future-enterprises"
+},
+{
+"from": "/zh/faq/Why-do-companies-need-to",
+"to": "/faq/why-do-companies-need-to"
+},
+{
+"from": "/zh/faq/Why-do-enterprises-need-to",
+"to": "/faq/why-do-enterprises-need-to"
+},
+{
+"from": "/zh/faq/Why-do-large-models-all",
+"to": "/faq/why-do-large-models-all"
+},
+{
+"from": "/zh/faq/Why-does-AI-need-a",
+"to": "/faq/why-does-ai-need-a"
+},
+{
+"from": "/zh/faq/Why-does-AI-need-human",
+"to": "/faq/why-does-ai-need-human"
+},
+{
+"from": "/zh/faq/Why-does-AI-need-vector",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Why-does-Chain-of-Thought",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Why-is-everyone-talking-about",
+"to": "/faq/why-is-everyone-talking-about"
+},
+{
+"from": "/zh/faq/Why-is-few-shot-learning-useful%3F",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Why-is-prompt-engineering-important",
+"to": "/faq/why-is-prompt-engineering-important"
+},
+{
+"from": "/zh/faq/Why-is-there-a-high",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Why-use-Chain-of-Thought",
+"to": "/faq/why-use-chain-of-thought"
+},
+{
+"from": "/zh/faq/Will-AI-Agents-replace-human",
+"to": "/faq/will-ai-agents-replace-human"
+},
+{
+"from": "/zh/faq/Will-AI-intelligent-platforms-increase",
+"to": "/faq/will-ai-intelligent-platforms-increase"
+},
+{
+"from": "/zh/faq/Will-RLHF-increase-training-costs%3F",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Will-the-context-window-affect",
+"to": "/faq/will-the-context-window-affect"
+},
+{
+"from": "/zh/faq/Will-the-development-of-AI",
+"to": "/faq"
+},
+{
+"from": "/zh/faq/Will-token-limits-affect-AI",
+"to": "/faq/will-token-limits-affect-ai"
+}
+]

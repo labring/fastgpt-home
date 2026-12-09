@@ -6,7 +6,8 @@ const {
   buildRedirects,
   getTechIdentities,
   getPublishedFaqIds,
-  parseNginxRedirectMap
+  parseNginxRedirectMap,
+  parseWorkerRedirectMap
 } = require('./lib/redirects');
 const {
   INDEXNOW_KEYS,
@@ -252,9 +253,7 @@ function parseWorkerRedirects() {
   const workerPath = path.join(outDir, '_worker.js');
   assert(fs.existsSync(workerPath), 'Missing Cloudflare worker');
   const worker = fs.readFileSync(workerPath, 'utf8');
-  const entries = worker.match(/const redirects = new Map\((\[[\s\S]*\])\);/)?.[1];
-  assert(entries, 'Cloudflare worker has no redirect map');
-  return { redirects: new Map(JSON.parse(entries)), worker };
+  return { redirects: parseWorkerRedirectMap(worker), worker };
 }
 
 function parseNginxRedirects() {

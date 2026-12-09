@@ -176,15 +176,37 @@ function recordVariantExportRollbackInventory(record, variant) {
   record.rollback.inventory.push({ variant, ...summary });
 }
 
-function retainFailureArtifacts(variant) {
-  const retainedPath = path.join(RETAIN_DIR, variant);
+const FAILURE_NEXT_CACHE_FILES = ['site-identity.json', 'preview-metrics.json'];
+
+function copyFailureNextDiagnostics(nextDir, targetNextDir) {
+  if (!fs.existsSync(nextDir)) return;
+  fs.mkdirSync(targetNextDir, { recursive: true });
+  for (const entry of fs.readdirSync(nextDir, { withFileTypes: true })) {
+    if (!entry.isFile()) continue;
+    fs.copyFileSync(path.join(nextDir, entry.name), path.join(targetNextDir, entry.name));
+  }
+  for (const fileName of FAILURE_NEXT_CACHE_FILES) {
+    const sourcePath = path.join(nextDir, 'cache', fileName);
+    if (!fs.existsSync(sourcePath) || !fs.lstatSync(sourcePath).isFile()) continue;
+    const targetPath = path.join(targetNextDir, 'cache', fileName);
+    fs.mkdirSync(path.dirname(targetPath), { recursive: true });
+    fs.copyFileSync(sourcePath, targetPath);
+  }
+}
+
+function retainFailureArtifacts(
+  variant,
+  { nextDir = NEXT_DIR, outDir = OUT_DIR, retainDir = RETAIN_DIR } = {}
+) {
+  const retainedPath = path.join(retainDir, variant);
   fs.rmSync(retainedPath, { recursive: true, force: true });
-  fs.mkdirSync(RETAIN_DIR, { recursive: true });
+  fs.mkdirSync(retainDir, { recursive: true });
   fs.mkdirSync(retainedPath, { recursive: true });
-  if (fs.existsSync(NEXT_DIR))
-    fs.cpSync(NEXT_DIR, path.join(retainedPath, '.next'), { recursive: true });
-  if (fs.existsSync(OUT_DIR))
-    fs.cpSync(OUT_DIR, path.join(retainedPath, 'out'), { recursive: true });
+  // Exclude bulky .next/server, .next/static, and .next/cache/webpack trees (~150k+ files)
+  // so actions/upload-artifact does not hit @actions/glob stack limits on failure.
+  copyFailureNextDiagnostics(nextDir, path.join(retainedPath, '.next'));
+  if (fs.existsSync(outDir))
+    fs.cpSync(outDir, path.join(retainedPath, 'out'), { recursive: true });
   return retainedPath;
 }
 

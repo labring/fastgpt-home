@@ -10,6 +10,7 @@ const {
   buildLegacyFaqMaps,
   buildRedirects,
   parseNginxRedirectMap,
+  parseWorkerRedirectMap,
   writeCloudflareWorker,
   writeNginxRedirectMap
 } = require('./lib/redirects');
@@ -52,6 +53,12 @@ test('Cloudflare Worker enforces .io/zh* 301s, /wiki 301, and legacy uppercase/p
     const legacyFaqMaps = buildLegacyFaqMaps(ROOT);
     writeCloudflareWorker(tempDir, ioRedirects, false, {}, legacyFaqMaps);
     const workerSource = fs.readFileSync(path.join(tempDir, '_worker.js'), 'utf8');
+    // Verify parseWorkerRedirectMap stays strictly scoped to redirects despite legacy FAQ Maps.
+    const parsedRedirects = parseWorkerRedirectMap(workerSource);
+    assert.equal(parsedRedirects.size, ioRedirects.size);
+    for (const [source, target] of ioRedirects) {
+      assert.equal(parsedRedirects.get(source), target);
+    }
     const context = { Headers, Map, Request, Response, URL };
     vm.runInNewContext(workerSource.replace('export default', 'globalThis.worker ='), context);
 

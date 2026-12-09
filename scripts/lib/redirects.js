@@ -759,6 +759,14 @@ function parseNginxRedirectMap(content) {
   };
 }
 
+function parseWorkerRedirectMap(content) {
+  const entries = content.match(/^const redirects = new Map\((\[[^\r\n]*\])\);\r?$/m)?.[1];
+  if (!entries) {
+    throw new Error('Cloudflare worker has no redirect map');
+  }
+  return new Map(JSON.parse(entries));
+}
+
 module.exports = {
   buildLegacyFaqMaps,
   buildPublishedCrossHostPaths,
@@ -769,6 +777,7 @@ module.exports = {
   getTechPaths,
   getTechRoutesToRemove,
   parseNginxRedirectMap,
+  parseWorkerRedirectMap,
   writeCloudflareWorker,
   writeNginxRedirectMap
 };

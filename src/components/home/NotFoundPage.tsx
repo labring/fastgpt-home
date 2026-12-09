@@ -12,94 +12,15 @@ import vi from '@/locales/vi.json';
 import zhHant from '@/locales/zh-hant.json';
 import zh from '@/locales/zh.json';
 import { defaultLocale } from '@/lib/i18n';
-import { localeNames, type LocaleCode } from '@/lib/locales';
-import { getOwnedLocaleUrl, getPublishedLocaleCodes, isPreviewSite } from '@/lib/siteRouting';
+import { type LocaleCode } from '@/lib/locales';
+import { getPublishedLocaleCodes } from '@/lib/siteRouting';
 import { getDefaultLocalePath } from '@/lib/localizedRoutes';
-import {
-  comparisonPublishedLocaleCodes,
-  contactPublishedLocaleCodes,
-  faqPublishedLocaleCodes,
-  techPublishedLocaleCodes
-} from '@/lib/publishedLocales';
 import CloudEntryLink from '@/components/home/CloudEntryLink';
-import { guideSlugs } from '@/content/guides/registry';
-import { TECH_ENTRIES, getTechEntriesForLocale } from '@/components/tech-center/data';
-import { getTechnicalReviewPath } from '@/lib/technicalRouting';
-import type { RecoveryData } from '@/components/home/NotFoundRecovery';
 import NotFoundRecovery from '@/components/home/NotFoundRecoveryLoader';
 
 const dictionaries = { en, 'zh-hant': zhHant, zh, ja, ar, vi, th, id, ms };
 const languages = getPublishedLocaleCodes();
 const fallbackLocale = languages.includes(defaultLocale) ? defaultLocale : languages[0];
-const recoveryGroups = [
-  { sections: ['guide'], label: 'Guide', path: '/guide', locales: techPublishedLocaleCodes },
-  { sections: ['faq'], label: 'FAQ', path: '/faq', locales: faqPublishedLocaleCodes },
-  {
-    sections: ['contact'],
-    label: 'Contact',
-    path: '/contact',
-    locales: contactPublishedLocaleCodes
-  },
-  {
-    sections: ['compare'],
-    label: 'Compare',
-    path: '/compare',
-    locales: comparisonPublishedLocaleCodes
-  },
-  {
-    sections: [
-      'tech-center',
-      'reference',
-      'api',
-      'dataset',
-      'deploy',
-      'integration',
-      'node',
-      'troubleshoot',
-      'tutorial'
-    ],
-    label: 'Tech Center',
-    path: '/tech-center',
-    locales: techPublishedLocaleCodes
-  }
-] as const;
-const publishedTechRecoveryLocales = techPublishedLocaleCodes.filter(
-  (locale) => getTechEntriesForLocale(locale).length > 0
-);
-const recoveryPayload = recoveryGroups.map((group) => {
-  const locales = group.label === 'Tech Center' ? publishedTechRecoveryLocales : group.locales;
-  return {
-    sections: group.sections,
-    links: locales.map((locale) => ({
-      href: isPreviewSite
-        ? group.label === 'Tech Center' || group.label === 'Guide'
-          ? getTechnicalReviewPath(locale, group.path)
-          : getDefaultLocalePath(locale, group.path)
-        : getOwnedLocaleUrl(locale, group.path),
-      label: `${localeNames[locale]} · ${group.label}`
-    }))
-  };
-});
-// Resolve known shared article paths to their actual published variants on the static 404 page.
-const articleRecovery: Record<string, { href: string; label: string }[]> = {};
-for (const locale of techPublishedLocaleCodes) {
-  const paths = [
-    ...guideSlugs.map((slug) => `/guide/${slug}`),
-    ...TECH_ENTRIES.filter(
-      (entry) =>
-        entry.slug.startsWith(`/${locale}/guide/`) || entry.slug.startsWith(`/${locale}/reference/`)
-    ).map((entry) => entry.slug.replace(/^\/(zh|en)/, ''))
-  ];
-  for (const articlePath of paths) {
-    (articleRecovery[articlePath] ??= []).push({
-      href: isPreviewSite
-        ? getTechnicalReviewPath(locale, articlePath)
-        : getOwnedLocaleUrl(locale, articlePath),
-      label: localeNames[locale]
-    });
-  }
-}
-const recoveryData: RecoveryData = { groups: recoveryPayload, articles: articleRecovery };
 const localeVisibilityCss = `
   html${languages
     .filter((lang) => lang !== fallbackLocale)
@@ -212,7 +133,7 @@ function NotFoundContent({ lang }: { lang: LocaleCode }) {
                 <Home className="h-4 w-4" />
                 {t.home}
               </Link>
-              <NotFoundRecovery data={recoveryData} />
+              <NotFoundRecovery />
             </div>
 
             <Link

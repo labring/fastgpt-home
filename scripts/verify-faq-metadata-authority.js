@@ -52,11 +52,11 @@ function decodeHtml(value) {
     .replaceAll('&gt;', '>');
 }
 
-function resolveHtml(route) {
+function resolveHtml(route, outDir = OUT_DIR) {
   const relativeRoute = route.replace(/^\/+|\/+$/g, '');
   const candidates = [
-    path.join(OUT_DIR, `${relativeRoute}.html`),
-    path.join(OUT_DIR, relativeRoute, 'index.html')
+    path.join(outDir, `${relativeRoute}.html`),
+    path.join(outDir, relativeRoute, 'index.html')
   ];
   const htmlPath = candidates.find((candidate) => fs.existsSync(candidate));
   assert(htmlPath, `Missing static HTML for ${route}`);
@@ -159,11 +159,13 @@ function verifySourceContract() {
   return { authority, additions, finalRecords, routeIdentity };
 }
 
-function verifyStaticHtml(variant, context) {
+function verifyStaticHtml(variant, context, outDir = OUT_DIR) {
   if (variant === 'cn') return 'skipped-cn';
+  const categorySlugs = readJson(path.join(ROOT, 'src/faq/category-slugs.json'));
+  const publishedEnglishCategorySlugs = new Set(Object.keys(categorySlugs.bilingual || {}));
   for (const addition of context.additions) {
     const route = `/faq/${addition.sourceSlug}`;
-    const html = resolveHtml(route);
+    const html = resolveHtml(route, outDir);
     const expected = normalizeFaqMetadataPolicy(addition);
     assert.equal(getTitle(html), expected.title, `Addition title mismatch: ${addition.contentId}`);
     assert.equal(
@@ -196,7 +198,20 @@ function verifyStaticHtml(variant, context) {
       decodeHtml(match[1])
     )) {
       if (!href.startsWith('/faq/')) continue;
-      const target = href.replace(/\/$/, '').split('?')[0];
+      const target = href.replace(/[?#].*$/, '').replace(/\/$/, '');
+      if (target.startsWith('/faq/category/')) {
+        let categorySlug;
+        try {
+          categorySlug = decodeURIComponent(target.slice('/faq/category/'.length));
+        } catch {
+          assert.fail(`Internal FAQ category link has malformed slug: ${href}`);
+        }
+        assert(
+          publishedEnglishCategorySlugs.has(categorySlug),
+          `Internal FAQ category link has unknown slug: ${href}`
+        );
+        continue;
+      }
       assert(
         context.routeIdentity.bySourceSlug.has(target.slice('/faq/'.length)),
         `Internal FAQ link has unknown identity: ${href}`

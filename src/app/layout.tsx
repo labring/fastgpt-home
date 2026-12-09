@@ -6,6 +6,7 @@ import { cn } from '@/lib/utils';
 import { defaultLocale } from '@/lib/i18n';
 import { htmlLangScript } from '@/lib/htmlLang';
 import { contactLinkAttributionScript } from '@/lib/contactLinkAttribution';
+import { topBannerBootstrapScript } from '@/lib/topBannerDismissal';
 import { localeDirections, localeHtmlLangs } from '@/lib/locales';
 import '@/styles/globals.css';
 import 'katex/dist/katex.min.css';
@@ -66,6 +67,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         {/* Synchronously set html[lang] from URL path — must run before hydration */}
         <script dangerouslySetInnerHTML={{ __html: htmlLangScript }} />
+        {/* Hide a previously dismissed top banner before first paint. */}
+        <script dangerouslySetInnerHTML={{ __html: topBannerBootstrapScript }} />
         {/* Preserve approved attribution query keys before interactive hydration. */}
         <script dangerouslySetInnerHTML={{ __html: contactLinkAttributionScript }} />
       </head>

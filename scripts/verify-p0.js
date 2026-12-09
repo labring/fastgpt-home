@@ -66,6 +66,25 @@ function verifyFaqPage(route) {
   assert(html.includes('"@type":"FAQPage"'), `${route} is missing FAQPage JSON-LD`);
 }
 
+function verifyFaqIndexSlimming() {
+  const faqHtml = resolveHtml('/faq');
+  const faqBytes = Buffer.byteLength(faqHtml, 'utf8');
+  assert(
+    faqBytes <= 250_000,
+    `/faq static HTML exceeds slimming budget: ${faqBytes} bytes (expected <= 250,000)`
+  );
+  assert(
+    faqHtml.includes('/faq/category/deployment-and-security'),
+    '/faq HTML must expose crawlable static category hub links'
+  );
+  const expectedIndexFile =
+    variant === 'cn' ? 'faq-index.zh.json' : variant === 'io' ? 'faq-index.en.json' : 'faq-index.zh.json';
+  assert(
+    fs.existsSync(path.join(outDir, expectedIndexFile)),
+    `Missing exported lazy FAQ search index: ${expectedIndexFile}`
+  );
+}
+
 async function verifyImage() {
   const imagePath = path.join(rootDir, 'public', 'faq-social-preview.png');
   const exportedImagePath = path.join(outDir, 'faq-social-preview.png');
@@ -301,6 +320,8 @@ async function main() {
   await verifyCloudflareRedirects();
 
   verifyFaqPage('/faq');
+  verifyFaqIndexSlimming();
+  verifyFaqPage('/faq/category/deployment-and-security');
   verifyFaqPage(`/faq/${faqId}`);
 
   console.log(`P0 verification passed for ${baseUrl}`);

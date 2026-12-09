@@ -263,14 +263,6 @@ async function verifyHttpSurface(port, worker, env) {
     );
   }
 
-  const zhRedirect = await request('/zh/price?source=worker-release');
-  assert.equal(zhRedirect.status, 301, 'CN-owned /zh/* redirect status');
-  assert.equal(
-    zhRedirect.headers.get('location'),
-    `${env.cn}/price?source=worker-release`,
-    'CN-owned /zh/* redirect target'
-  );
-
   const localizedFallback = await request('/fr/price?source=worker-release');
   const defaultPrice = await request('/price');
   assert.equal(localizedFallback.status, 200, 'Locale fallback status');
@@ -279,6 +271,17 @@ async function verifyHttpSurface(port, worker, env) {
     await defaultPrice.text(),
     'Locale fallback content'
   );
+
+  const zhRedirect = await request('/zh/price?source=worker-release');
+  assert.equal(zhRedirect.status, 301, 'Published /zh/* route must 301 to fastgpt.cn');
+  assert.equal(
+    zhRedirect.headers.get('location'),
+    'https://fastgpt.cn/price?source=worker-release',
+    'Published /zh/* redirect target'
+  );
+
+  const zhMissing = await request('/zh/__worker_release_missing__');
+  assert.equal(zhMissing.status, 404, 'Unpublished /zh/* route must return local 404');
 
   const missing = await request('/__worker_release_missing__');
   assert.equal(missing.status, 404, 'Unpublished routes must return a real 404');

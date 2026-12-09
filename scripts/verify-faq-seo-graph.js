@@ -333,7 +333,16 @@ function walkFiles(dir) {
 
 function htmlRouteFiles(outDir) {
   const faqRoot = path.join(outDir, 'faq');
-  return walkFiles(faqRoot).filter((filePath) => path.basename(filePath) !== 'index.html');
+  return walkFiles(faqRoot).filter((filePath) => {
+    if (path.basename(filePath) === 'index.html') return false;
+    const relative = path.relative(faqRoot, filePath).split(path.sep).join('/');
+    return !relative.startsWith('category/') && relative !== 'category.html';
+  });
+}
+
+function htmlCategoryFiles(outDir) {
+  const categoryRoot = path.join(outDir, 'faq', 'category');
+  return walkFiles(categoryRoot).filter((filePath) => path.basename(filePath) !== 'index.html');
 }
 
 function routeKeyFromHtmlPath(filePath, outDir) {
@@ -423,7 +432,42 @@ function verifyHtmlGraph(outDir, variant, identity) {
   }
 
   assert.equal(seenRoutes.size, expected.size, `FAQ HTML route cardinality mismatch for ${variant}: expected ${expected.size}, found ${seenRoutes.size}`);
-  console.log(`[verify-faq-seo-graph] HTML checks passed (${variant}, ${seenRoutes.size} FAQ pages; case-sensitive filesystem required)`);
+
+  // Verify static FAQ category hub pages cover every published FAQ route via crawlable links.
+  const categoryManifest = readJson(path.join(ROOT, 'src/faq/category-slugs.json'));
+  const expectedCategorySlugs =
+    variant === 'cn'
+      ? [...Object.keys(categoryManifest.bilingual), ...Object.keys(categoryManifest.zhOnly)]
+      : Object.keys(categoryManifest.bilingual);
+  const categoryFiles = htmlCategoryFiles(outDir);
+  const categoryLinkedFaqRoutes = new Set();
+  const seenCategorySlugs = new Set();
+  for (const filePath of categoryFiles) {
+    const relative = path.relative(path.join(outDir, 'faq', 'category'), filePath).split(path.sep).join('/');
+    const slug = relative.replace(/\/index\.html$/, '').replace(/\.html$/, '');
+    seenCategorySlugs.add(slug);
+    const html = fs.readFileSync(filePath, 'utf8');
+    const expectedCanonical = `${baseUrl}/faq/category/${encodeURIComponent(slug)}`;
+    assert.equal(new URL(getCanonical(html)).href, new URL(expectedCanonical).href, `FAQ category ${slug} canonical mismatch`);
+    for (const match of html.matchAll(/\bhref=["']\/faq\/([^/"'#?]+)["']/gi)) {
+      categoryLinkedFaqRoutes.add(decodeURIComponent(match[1]));
+    }
+  }
+  assert.deepEqual(
+    [...seenCategorySlugs].sort(),
+    [...expectedCategorySlugs].sort(),
+    `FAQ category hub slug mismatch for ${variant}`
+  );
+  for (const routeKey of expected.keys()) {
+    assert(
+      categoryLinkedFaqRoutes.has(routeKey),
+      `FAQ detail route ${routeKey} is unreachable from static /faq/category/* hubs (${variant})`
+    );
+  }
+
+  console.log(
+    `[verify-faq-seo-graph] HTML checks passed (${variant}, ${seenRoutes.size} FAQ pages, ${seenCategorySlugs.size} category hubs; case-sensitive filesystem required)`
+  );
 }
 
 function parseArgs(argv) {

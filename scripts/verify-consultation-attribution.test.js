@@ -1159,3 +1159,122 @@ test('ContactForm renders passive privacy notice, open-source links, and localiz
     assert(copy.openSourceCommunityLinkText, `${locale}: missing openSourceCommunityLinkText`);
   }
 });
+
+test('classifyVisit prioritizes paid click IDs over missing or unknown utm_medium while preserving explicit medium', () => {
+  const env = browser();
+  const { classifyVisit } = env.load('src/lib/leadAttribution.ts');
+  const now = '2026-12-08T10:00:00.000Z';
+
+  const bingPaidWithSource = classifyVisit({
+    search: '?utm_source=bing&msclkid=abc123',
+    referrer: 'https://www.bing.com/search?q=fastgpt',
+    landingUrl: 'https://fastgpt.cn/guide/fastgpt-vs-dify?utm_source=bing&msclkid=abc123',
+    now
+  });
+  assert.equal(bingPaidWithSource.channel_l1, 'paid_search');
+  assert.equal(bingPaidWithSource.channel_l2, 'bing');
+  assert.equal(bingPaidWithSource.is_paid, true);
+  assert.equal(bingPaidWithSource.click_id, 'abc123');
+
+  const upperMsclkid = classifyVisit({
+    search: '?utm_source=bing.com&utm_medium=custom_tag&MSCLKID=UPPER-99',
+    referrer: '',
+    landingUrl: 'https://fastgpt.cn/?MSCLKID=UPPER-99',
+    now
+  });
+  assert.equal(upperMsclkid.channel_l1, 'paid_search');
+  assert.equal(upperMsclkid.channel_l2, 'bing.com');
+  assert.equal(upperMsclkid.is_paid, true);
+  assert.equal(upperMsclkid.click_id, 'UPPER-99');
+
+  const explicitEmail = classifyVisit({
+    search: '?utm_source=bing&utm_medium=email&msclkid=abc123',
+    referrer: '',
+    landingUrl: 'https://fastgpt.cn/?utm_source=bing&utm_medium=email&msclkid=abc123',
+    now
+  });
+  assert.equal(explicitEmail.channel_l1, 'owned');
+  assert.equal(explicitEmail.is_paid, false);
+
+  const organicSearchFallback = classifyVisit({
+    search: '?utm_source=bing.com',
+    referrer: '',
+    landingUrl: 'https://fastgpt.cn/?utm_source=bing.com',
+    now
+  });
+  assert.equal(organicSearchFallback.channel_l1, 'organic_search');
+  assert.equal(organicSearchFallback.is_paid, false);
+});
+
+test('contactLinkAttribution forwards source_page_path from upstream pages and ContactForm submits landing + source page', async () => {
+  const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+  env.window.location = new URL('https://fastgpt.cn/guide/rag-deploy?utm_source=bing&msclkid=clk-42');
+  const sdk = env.load('src/lib/leadAttribution.ts');
+  sdk.trackVisit();
+
+  vm.runInContext(
+    env.load('src/lib/contactLinkAttribution.ts').contactLinkAttributionScript,
+    env.context
+  );
+  const anchor = new env.Element('/contact?source=home-cn');
+  env.listeners.click({ target: anchor });
+  const forwardedUrl = new URL(anchor.href, env.window.location.origin);
+  assert.equal(forwardedUrl.pathname, '/contact');
+  assert.equal(forwardedUrl.searchParams.get('source_page_path'), '/guide/rag-deploy');
+  assert.equal(forwardedUrl.searchParams.get('utm_source'), 'bing');
+  assert.equal(forwardedUrl.searchParams.get('msclkid'), 'clk-42');
+
+  // Navigate to /contact with forwarded query and submit page form
+  env.window.location = forwardedUrl;
+  const requests = [];
+  env.mocks['@/lib/fetchWithTimeout'] = {
+    fetchWithTimeout: async (url, options) => {
+      if (url.endsWith('/contacts/submit')) requests.push(JSON.parse(options.body));
+      return { ok: true, json: async () => ({ submission_id: 'lead-1' }) };
+    }
+  };
+  await renderForm(env, { variant: 'page' }).submit();
+  assert.equal(requests.length, 1);
+  assert.equal(requests[0].source_page_path, '/guide/rag-deploy');
+  assert.equal(requests[0].first_landing_url, 'https://fastgpt.cn/guide/rag-deploy');
+  assert.equal(requests[0].channel_l1, 'paid_search');
+  assert.equal(requests[0].last_touch_channel, 'paid_search · bing');
+  assert.equal(requests[0].is_paid, true);
+  assert.equal(requests[0].click_id, 'clk-42');
+  assert.equal(requests[0].utm_source, 'bing');
+
+  // Direct visit to /contact records /contact as source_page_path
+  const directEnv = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+  directEnv.window.location = new URL('https://fastgpt.cn/contact');
+  directEnv.document.referrer = 'https://www.google.com/';
+  const directRequests = [];
+  directEnv.mocks['@/lib/fetchWithTimeout'] = {
+    fetchWithTimeout: async (url, options) => {
+      if (url.endsWith('/contacts/submit')) directRequests.push(JSON.parse(options.body));
+      return { ok: true, json: async () => ({ submission_id: 'lead-2' }) };
+    }
+  };
+  await renderForm(directEnv, { variant: 'page' }).submit();
+  assert.equal(directRequests.length, 1);
+  assert.equal(directRequests[0].source_page_path, '/contact');
+  assert.equal(directRequests[0].first_landing_url, 'https://fastgpt.cn/contact');
+  assert.equal(directRequests[0].channel_l1, 'organic_search');
+
+  // Modal submission on an article page records the article page path
+  const modalEnv = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+  modalEnv.window.location = new URL('https://fastgpt.cn/faq/how-to-check-the-number');
+  const modalRequests = [];
+  modalEnv.mocks['@/lib/fetchWithTimeout'] = {
+    fetchWithTimeout: async (url, options) => {
+      if (url.endsWith('/contacts/submit')) modalRequests.push(JSON.parse(options.body));
+      return { ok: true, json: async () => ({ submission_id: 'lead-3' }) };
+    }
+  };
+  const capture = modalEnv
+    .load('src/lib/rybbitConversion.ts')
+    .createRybbitConsultCapture('faq_detail_sidebar_consult');
+  await renderForm(modalEnv, { variant: 'modal', rybbitConsultCapture: capture }).submit();
+  assert.equal(modalRequests.length, 1);
+  assert.equal(modalRequests[0].source_page_path, '/faq/how-to-check-the-number');
+  assert.equal(modalRequests[0].first_landing_url, 'https://fastgpt.cn/faq/how-to-check-the-number');
+});

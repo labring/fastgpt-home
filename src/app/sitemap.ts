@@ -1,9 +1,11 @@
 import { MetadataRoute } from 'next';
 import { faqContentLocaleCodes, getFaqIds } from '@/faq';
+import { getFaqCategorySlugs } from '@/faq/categories';
 import {
   currentSiteVariant,
   getDefaultLocaleForSiteVariant,
   getLocaleOwner,
+  getOwnedFaqCategoryUrl,
   getOwnedFaqUrl,
   getOwnedLocaleUrl,
   getPublishedLocaleCodes
@@ -81,6 +83,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   for (const locale of publishedFaqLocales) {
     addEntry(getOwnedFaqUrl(locale), undefined, true);
+    for (const categorySlug of getFaqCategorySlugs(locale)) {
+      addEntry(getOwnedFaqCategoryUrl(locale, categorySlug));
+    }
   }
 
   for (const locale of publishedFaqLocales) {

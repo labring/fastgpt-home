@@ -6,10 +6,11 @@
  * 去掉微信 openid/scene 那一层（将来接公众号/小程序再补）。
  *
  * 判定优先级：
- *   ① UTM 参数存在 → 按 utm_medium 映射 Paid / Owned / Organic
- *   ② 广告 Click ID（无 UTM 时）→ 强制 Paid
- *   ③ HTTP Referrer → 搜索引擎 / AI 平台(LLM) / 社媒 / 其他外域
- *   ④ 全部失败 → Direct（兜底，永不覆盖已有归因）
+ *   ① 显式 UTM medium → 按 utm_medium 映射 Paid / Owned / Referral
+ *   ② 广告 Click ID（即使携带 utm_source 但缺少/未识别 utm_medium，仍优先判为付费）→ 强制 Paid
+ *   ③ 未识别 medium 的 UTM 参数 → 按 utm_source 匹配搜索引擎或 Referral
+ *   ④ HTTP Referrer → 搜索引擎 / AI 平台(LLM) / 社媒 / 其他外域
+ *   ⑤ 全部失败 → Direct（兜底，永不覆盖已有归因）
  *
  * channel_l1 为 canonical key（后端 / 飞书侧做中文映射），channel_l2 为具体来源名。
  */
@@ -167,6 +168,34 @@ function buildLabel(l1: ChannelL1, l2: string): string {
   return l2 ? `${l1} · ${l2}` : l1;
 }
 
+function getParamCaseInsensitive(params: URLSearchParams, name: string): string {
+  const direct = params.get(name);
+  if (direct) return direct;
+  const target = name.toLowerCase();
+  for (const [key, value] of params.entries()) {
+    if (key.toLowerCase() === target && value) return value;
+  }
+  return '';
+}
+
+interface ClickIdSignal {
+  click_id: string;
+  channel_l1: ChannelL1;
+  channel_l2: string;
+}
+
+function resolveClickIdSignal(params: URLSearchParams): ClickIdSignal | null {
+  const gclid = getParamCaseInsensitive(params, 'gclid');
+  if (gclid) return { click_id: gclid, channel_l1: 'paid_search', channel_l2: 'Google Ads' };
+  const msclkid = getParamCaseInsensitive(params, 'msclkid');
+  if (msclkid) return { click_id: msclkid, channel_l1: 'paid_search', channel_l2: 'Bing Ads' };
+  const bdVid = getParamCaseInsensitive(params, 'bd_vid');
+  if (bdVid) return { click_id: bdVid, channel_l1: 'paid_search', channel_l2: '百度 SEM' };
+  const ttclid = getParamCaseInsensitive(params, 'ttclid');
+  if (ttclid) return { click_id: ttclid, channel_l1: 'paid_feed', channel_l2: '巨量引擎' };
+  return null;
+}
+
 /**
  * 五段降级判定。输入当前访问的 query string 和 referrer，输出归一化渠道。
  */
@@ -183,12 +212,8 @@ export function classifyVisit(input: {
   const utm_term = params.get('utm_term') || '';
   const utm_content = params.get('utm_content') || '';
 
-  const click_id =
-    params.get('gclid') ||
-    params.get('msclkid') ||
-    params.get('bd_vid') ||
-    params.get('ttclid') ||
-    '';
+  const clickSignal = resolveClickIdSignal(params);
+  const click_id = clickSignal?.click_id || '';
 
   const base = {
     utm_source,
@@ -210,9 +235,9 @@ export function classifyVisit(input: {
     ...base
   });
 
-  // ① UTM 参数存在即覆盖一切
-  if (utm_source || utm_medium) {
-    const l2 = utm_source || '(unknown)';
+  // ① 显式可识别的 utm_medium 优先级最高
+  if (utm_medium) {
+    const l2 = utm_source || clickSignal?.channel_l2 || '(unknown)';
     if (/cpc|ppc|paid|sem|cpm|adwords/.test(utm_medium)) {
       return make('paid_search', l2, true);
     }
@@ -228,22 +253,23 @@ export function classifyVisit(input: {
     if (/affiliate|partner|referral/.test(utm_medium)) {
       return make('referral', l2, false);
     }
-    // 带 UTM 但 medium 未知：按 source 是不是搜索引擎兜底
+  }
+
+  // ② 广告 Click ID 优先于缺少或未识别 utm_medium 的兜底判定，避免 msclkid/gclid 误归自然搜索
+  if (clickSignal) {
+    return make(clickSignal.channel_l1, utm_source || clickSignal.channel_l2, true);
+  }
+
+  // ③ 带 UTM 但 medium 缺失/未知：按 source 是不是搜索引擎兜底
+  if (utm_source || utm_medium) {
+    const l2 = utm_source || '(unknown)';
     if (matchDomain(utm_source.toLowerCase(), SEARCH_ENGINES)) {
       return make('organic_search', l2, false);
     }
     return make('referral', l2, false);
   }
 
-  // ② 广告 Click ID（无 UTM）
-  if (click_id) {
-    if (params.get('gclid')) return make('paid_search', 'Google Ads', true);
-    if (params.get('msclkid')) return make('paid_search', 'Bing Ads', true);
-    if (params.get('bd_vid')) return make('paid_search', '百度 SEM', true);
-    if (params.get('ttclid')) return make('paid_feed', '巨量引擎', true);
-  }
-
-  // ③ HTTP Referrer 分类
+  // ④ HTTP Referrer 分类
   const ref = (input.referrer || '').toLowerCase();
   if (ref) {
     let host = '';
@@ -419,6 +445,154 @@ export function getLastTouchUtmSnapshot(): AdsUtmParams | null {
   } catch {
     return null;
   }
+}
+
+/** Normalize a relative page pathname (or same-origin URL) for CRM source_page_path. */
+export function normalizeSourcePagePath(value: string | null | undefined): string {
+  const trimmed = (value ?? '').trim();
+  if (!trimmed) return '';
+  let candidate = trimmed;
+  if (/^https?:\/\//i.test(candidate)) {
+    try {
+      candidate = new URL(candidate).pathname;
+    } catch {
+      return '';
+    }
+  }
+  candidate = candidate.split('?')[0].split('#')[0].trim();
+  if (!candidate.startsWith('/') || candidate.startsWith('//')) return '';
+  return candidate.slice(0, 2048);
+}
+
+const CONTACT_ROUTE_PATTERN = /(?:^|\/)contact(?:\/embed)?\/?$/i;
+
+function extractPathFromEntryPageUrl(entryPageUrl: string | undefined): string {
+  if (!entryPageUrl) return '';
+  const separatorIndex = entryPageUrl.indexOf('｜');
+  const candidate = separatorIndex === -1 ? entryPageUrl : entryPageUrl.slice(separatorIndex + 1);
+  return normalizeSourcePagePath(candidate);
+}
+
+/**
+ * Resolve the submitting trigger page path for CRM `source_page_path`:
+ * - Modal triggers record the page where the user opened the dialog.
+ * - `/contact` page submissions prefer the forwarded `source_page_path` query param
+ *   (or same-origin non-contact referrer), falling back to the current pathname.
+ */
+export function resolveSubmissionSourcePagePath(options?: {
+  variant?: 'modal' | 'page';
+  entryPageUrl?: string;
+}): string {
+  if (typeof window === 'undefined') return '';
+  const currentPath = normalizeSourcePagePath(window.location.pathname) || '/';
+
+  if (options?.variant === 'modal') {
+    const capturedPath = extractPathFromEntryPageUrl(options.entryPageUrl);
+    return capturedPath || currentPath;
+  }
+
+  const forwarded = normalizeSourcePagePath(
+    new URLSearchParams(window.location.search).get('source_page_path')
+  );
+  if (forwarded) return forwarded;
+
+  if (CONTACT_ROUTE_PATTERN.test(currentPath) && typeof document !== 'undefined' && document.referrer) {
+    try {
+      const refUrl = new URL(document.referrer);
+      if (refUrl.origin === window.location.origin) {
+        const refPath = normalizeSourcePagePath(refUrl.pathname);
+        if (refPath && !CONTACT_ROUTE_PATTERN.test(refPath)) {
+          return refPath;
+        }
+      }
+    } catch {
+      /* ignore invalid referrer */
+    }
+  }
+
+  return currentPath;
+}
+
+export interface LeadAttributionSnapshotFields {
+  first_landing_url: string;
+  first_touch_channel: string;
+  first_touch_source: string;
+  first_touch_at: string;
+  last_touch_channel: string;
+  last_touch_source: string;
+  channel_l1: string;
+  channel_l2: string;
+  is_paid: boolean;
+  click_id: string;
+  referrer_url: string;
+}
+
+/** Read bounded first/last-touch attribution snapshot fields for `/contacts/submit`. */
+export function getLeadAttributionSnapshot(): LeadAttributionSnapshotFields {
+  const payload = getAttributionPayload();
+  return {
+    first_landing_url: payload.first_landing_url.slice(0, 2048),
+    first_touch_channel: payload.first_touch_channel.slice(0, 128),
+    first_touch_source: payload.first_touch_source.slice(0, 128),
+    first_touch_at: payload.first_touch_at.slice(0, 64),
+    last_touch_channel: payload.last_touch_channel.slice(0, 128),
+    last_touch_source: payload.last_touch_source.slice(0, 128),
+    channel_l1: payload.channel_l1.slice(0, 64),
+    channel_l2: payload.channel_l2.slice(0, 128),
+    is_paid: Boolean(payload.is_paid),
+    click_id: payload.click_id.slice(0, 256),
+    referrer_url: payload.referrer_url.slice(0, 2048)
+  };
+}
+
+export interface ContactSubmissionAttributionFields extends LeadAttributionSnapshotFields {
+  source_page_path: string;
+  utm_source: string;
+  utm_medium: string;
+  utm_campaign: string;
+  utm_term: string;
+  utm_content: string;
+}
+
+/**
+ * Assemble full lead attribution fields for `ContactForm` submissions to `/contacts/submit`.
+ * URL UTM parameters win per field, falling back to stored last-touch, then first-touch.
+ */
+export function buildContactAttributionFields(options?: {
+  variant?: 'modal' | 'page';
+  entryPageUrl?: string;
+  storedUtm?: AdsUtmParams | null;
+}): ContactSubmissionAttributionFields {
+  const snapshot = getLeadAttributionSnapshot();
+  const payload = getAttributionPayload();
+  const params =
+    typeof window === 'undefined'
+      ? new URLSearchParams()
+      : new URLSearchParams(window.location.search);
+  const storedUtm = options?.storedUtm ?? getLastTouchUtmSnapshot();
+  const pickUtm = (
+    key: keyof AdsUtmParams,
+    cap: number
+  ): string =>
+    (
+      params.get(key)?.trim() ||
+      storedUtm?.[key]?.trim() ||
+      payload[key]?.trim() ||
+      ''
+    ).slice(0, cap);
+
+  return {
+    ...snapshot,
+    source_page_path: resolveSubmissionSourcePagePath({
+      variant: options?.variant,
+      entryPageUrl: options?.entryPageUrl
+    }),
+    utm_source: pickUtm('utm_source', 128),
+    utm_medium: pickUtm('utm_medium', 128),
+    utm_campaign: pickUtm('utm_campaign', 256),
+    utm_term: pickUtm('utm_term', 256),
+    utm_content: pickUtm('utm_content', 256)
+  };
 }
 
 /** Submit anonymous attribution to CRM after the local browser snapshot changes. */

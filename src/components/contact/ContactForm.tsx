@@ -3,6 +3,8 @@
 import { FormEvent, useEffect, useRef, useState } from 'react';
 import { AlertTriangle, CheckCircle2, LoaderCircle } from 'lucide-react';
 import {
+  buildContactAttributionFields,
+  getLastTouchUtmSnapshot,
   getSubmissionSource,
   getVisitorId,
   reportAnonymousAttribution,
@@ -251,7 +253,13 @@ export default function ContactForm({
     setStatus('submitting');
     try {
       const resolvedSubmissionSource = getSubmissionSource(submissionSource);
+      const storedUtm = getLastTouchUtmSnapshot();
       trackVisit();
+      const attributionFields = buildContactAttributionFields({
+        variant,
+        entryPageUrl: rybbitConsultCapture?.entryPageUrl,
+        storedUtm
+      });
       // Attribution is best-effort telemetry and must not block the contact
       // form when its tracking endpoint is unavailable.
       void reportAnonymousAttribution();
@@ -269,7 +277,8 @@ export default function ContactForm({
           budget: null,
           notes: values.notes.trim() || null,
           visitor_id: currentVisitorId,
-          source: resolvedSubmissionSource
+          source: resolvedSubmissionSource,
+          ...attributionFields
         })
       });
 

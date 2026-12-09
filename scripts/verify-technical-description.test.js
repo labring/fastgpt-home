@@ -12,6 +12,7 @@ const entry = {
   categoryLabel: 'Troubleshooting'
 };
 let dateMetadata = '';
+let generatedLastmodFixture = {};
 const source = fs.readFileSync(path.join(__dirname, '../src/lib/tech-center-content.ts'), 'utf8');
 const context = {
   exports: {},
@@ -26,6 +27,7 @@ const context = {
       };
     }
     if (name.startsWith('node:')) return require(name);
+    if (name.endsWith('generated-lastmod.json')) return generatedLastmodFixture;
     if (name.endsWith('/relatedLinks')) return { getRelatedLinks: () => [] };
     if (name.endsWith('/data')) {
       return {
@@ -129,8 +131,21 @@ test('article dates use Markdown while aggregate dates retain the index shortcut
     assert.equal(context.exports.getTechCenterLastModified('zh'), undefined);
     dateMetadata = 'date_modified: 2026-09-28\n';
     assert.equal(getTechArticle('troubleshoot', 'description-example').dateModified, '2026-09-28');
+
+    // Git lastmod manifest provides real fallback dates when frontmatter/index dateModified is absent.
+    generatedLastmodFixture[entry.slug] = '2026-09-01T12:17:04Z';
+    assert.equal(
+      context.exports.getTechArticleLastModified(entry).toISOString(),
+      '2026-09-01T12:17:04.000Z'
+    );
+    entry.dateModified = '2026-09-27';
+    assert.equal(
+      context.exports.getTechArticleLastModified(entry).toISOString(),
+      '2026-09-27T00:00:00.000Z'
+    );
   } finally {
     delete entry.dateModified;
+    delete generatedLastmodFixture[entry.slug];
     dateMetadata = '';
   }
 });

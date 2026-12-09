@@ -8,6 +8,7 @@ import { CrmSubmitError, isValidContact, resolveCrmSubmitError } from '@/lib/con
 import { fetchWithTimeout } from '@/lib/fetchWithTimeout';
 import {
   getLastTouchUtmSnapshot,
+  getLeadAttributionSnapshot,
   getVisitorId,
   reportAnonymousAttribution,
   trackVisit
@@ -112,6 +113,7 @@ export default function AdsLeadForm({ copy }: { copy: AdsLeadFormCopy }) {
         consentAt
       });
       trackVisit();
+      const attributionSnapshot = getLeadAttributionSnapshot();
       // Best-effort anonymous attribution must not block the lead submission.
       void reportAnonymousAttribution();
       const response = await fetchWithTimeout(`${CRM_API_URL}/contacts/submit`, {
@@ -128,6 +130,7 @@ export default function AdsLeadForm({ copy }: { copy: AdsLeadFormCopy }) {
           budget: null,
           notes: null,
           source: ADS_SUBMISSION_SOURCE,
+          ...attributionSnapshot,
           ...attribution
         })
       });

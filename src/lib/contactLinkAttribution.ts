@@ -49,11 +49,23 @@ export const contactLinkAttributionScript = `
 
     var incoming = new URLSearchParams(window.location.search);
     var forwarded = new URLSearchParams();
+    var currentPath = window.location.pathname || '';
+    var isCurrentContact = /(?:^|\\/)contact(?:\\/embed)?\\/?$/i.test(currentPath);
     keys.forEach(function(key) {
       // Preserve an explicit landing source, with the CTA source as the default.
-      var value = key === 'source'
-        ? ((incoming.get(key) || '').trim() || linkDefault.source)
-        : incoming.get(key);
+      var value;
+      if (key === 'source') {
+        value = (incoming.get(key) || '').trim() || linkDefault.source;
+      } else if (key === 'source_page_path') {
+        var explicitPath = (incoming.get(key) || '').trim();
+        if (explicitPath.charAt(0) === '/' && explicitPath.slice(0, 2) !== '//') {
+          value = explicitPath.split('?')[0].split('#')[0];
+        } else if (!isCurrentContact && currentPath.charAt(0) === '/' && currentPath.slice(0, 2) !== '//') {
+          value = currentPath;
+        }
+      } else {
+        value = incoming.get(key);
+      }
       var maxLength = valueCaps[key];
       if (value && maxLength) {
         value = value.trim().slice(0, maxLength);

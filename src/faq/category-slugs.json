@@ -1,0 +1,56 @@
+{
+  "bilingual": {
+    "data-and-document-processing": {
+      "zh": "数据与文档处理",
+      "en": "Data & Document Processing"
+    },
+    "deployment-and-security": {
+      "zh": "部署与安全",
+      "en": "Deployment & Security"
+    },
+    "content-and-creativity": {
+      "zh": "内容创作",
+      "en": "Content & Creativity"
+    },
+    "industry-applications": {
+      "zh": "行业应用",
+      "en": "Industry Applications"
+    },
+    "concepts-and-selection": {
+      "zh": "概念与选型",
+      "en": "Concepts & Selection"
+    },
+    "office-and-collaboration-automation": {
+      "zh": "办公与协作自动化",
+      "en": "Office & Collaboration Automation"
+    },
+    "platform-value-and-trends": {
+      "zh": "平台价值与趋势",
+      "en": "Platform Value & Trends"
+    },
+    "integration-and-development": {
+      "zh": "集成与开发",
+      "en": "Integration & Development"
+    },
+    "customer-service-and-support": {
+      "zh": "客户服务与支持",
+      "en": "Customer Service & Support"
+    }
+  },
+  "zhOnly": {
+    "private-deployment": "私有化部署",
+    "enterprise-knowledge-base": "企业知识库",
+    "selection-and-comparison": "选型对比",
+    "development-and-integration": "开发集成",
+    "industry-scenarios": "行业场景",
+    "ai-customer-service": "智能客服",
+    "agent-and-workflow": "Agent 与工作流",
+    "poc-and-implementation": "POC 与实施",
+    "open-source-and-commercial": "开源与商业版",
+    "security-and-compliance": "安全合规",
+    "category-basics": "品类认知",
+    "cost-and-usage": "成本与用量",
+    "document-parsing": "文档解析",
+    "evaluation-and-benchmarking": "效果评测"
+  }
+}

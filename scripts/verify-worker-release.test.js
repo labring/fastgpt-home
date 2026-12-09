@@ -400,6 +400,12 @@ test('Generated IO Worker redirects /zh/* to fastgpt.cn and falls back unsupport
       'https://fastgpt.cn/price?source=worker-release'
     );
 
+    const zhMissing = await fetch(`http://127.0.0.1:${port}/zh/__worker_release_missing__`, {
+      redirect: 'manual',
+      signal: AbortSignal.timeout(5_000)
+    });
+    assert.equal(zhMissing.status, 404);
+
     const fallback = await fetch(`http://127.0.0.1:${port}/fr/price?source=worker-release`, {
       redirect: 'manual',
       signal: AbortSignal.timeout(5_000)

@@ -184,6 +184,7 @@ function isFaqDetailFile(filePath) {
   if (faqIndex < 0) return false;
 
   const afterFaq = relativePath.slice(faqIndex + 1);
+  if (afterFaq[0] === 'category' || afterFaq[0] === 'category.html') return false;
   return afterFaq.length > 0 && !(afterFaq.length === 1 && afterFaq[0] === 'index.html');
 }
 
@@ -226,7 +227,14 @@ function verifyDefaultLocaleMigrationCoverage() {
 }
 
 function main() {
-  const routes = ['/', '/price', '/contact', '/faq', `/faq/${sampleFaqId}`];
+  const routes = [
+    '/',
+    '/price',
+    '/contact',
+    '/faq',
+    '/faq/category/deployment-and-security',
+    `/faq/${sampleFaqId}`
+  ];
 
   for (const route of [
     '/en',
@@ -248,7 +256,9 @@ function main() {
 
   for (const [route, html] of htmlByRoute) {
     verifyHeadingSequence(route, html);
-    verifyPageMetadata(route, html, { enforceLength: route.includes('/faq/') });
+    verifyPageMetadata(route, html, {
+      enforceLength: route.includes('/faq/') && !route.includes('/faq/category/')
+    });
   }
 
   for (const route of ['/en', '/zh'].filter((candidate) => resolveHtml(candidate, false))) {

@@ -84,7 +84,11 @@ test('Cloudflare Worker enforces .io/zh* 301s, /wiki 301, and legacy uppercase/p
       ['/zh-CN', 'https://fastgpt.cn/'],
       ['/zh-CN/?utm_source=test', 'https://fastgpt.cn/?utm_source=test'],
       ['/zh/price?utm_source=test', 'https://fastgpt.cn/price?utm_source=test'],
-      ['/zh//evil.com/path', 'https://fastgpt.cn/evil.com/path'],
+      ['/zh/customers?utm_source=test', 'https://fastgpt.cn/customers?utm_source=test'],
+      [
+        '/zh/faq/category/deployment-and-security',
+        'https://fastgpt.cn/faq/category/deployment-and-security'
+      ],
       ['/wiki', 'https://fastgpt.cn/wiki'],
       ['/wiki/', 'https://fastgpt.cn/wiki'],
       ['/en', 'https://fastgpt.io/'],
@@ -104,6 +108,11 @@ test('Cloudflare Worker enforces .io/zh* 301s, /wiki 301, and legacy uppercase/p
         '/ja/faq/What-does-AI-inference-speed',
         'https://fastgpt.io/faq/what-does-ai-inference-speed'
       ],
+      ['/ja/faq/Non-Existent-Legacy-Slug', 'https://fastgpt.io/faq'],
+      [
+        '/faq/What-does-AI-inference-speed',
+        'https://fastgpt.io/faq/what-does-ai-inference-speed'
+      ],
       [
         '/zh/faq/How-to-quickly-create-a?from=legacy',
         'https://fastgpt.cn/faq/how-to-quickly-create-a-demo-prototype-using-ai?from=legacy'
@@ -116,6 +125,15 @@ test('Cloudflare Worker enforces .io/zh* 301s, /wiki 301, and legacy uppercase/p
       const res = await context.worker.fetch(new Request(`https://fastgpt.io${reqPath}`), mockEnv);
       assert.equal(res.status, 301, `Expected 301 for ${reqPath}`);
       assert.equal(res.headers.get('location'), expectedLocation, `Location mismatch for ${reqPath}`);
+    }
+
+    // Unpublished /zh/* and malformed double-slash paths must return 404 locally (no 301 -> 404 chains).
+    for (const unpublishedZhPath of ['/zh//evil.com/path', '/zh/definitely-unpublished-route']) {
+      const res = await context.worker.fetch(
+        new Request(`https://fastgpt.io${unpublishedZhPath}`),
+        mockEnv
+      );
+      assert.equal(res.status, 404, `Expected 404 for unpublished ${unpublishedZhPath}`);
     }
 
     // Traditional Chinese on fastgpt.io must NOT be caught by /zh redirect rules.
@@ -165,6 +183,7 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
     fs.writeFileSync(path.join(outDir, 'troubleshoot', 'sample.html'), '<h1>Article</h1>');
     fs.writeFileSync(path.join(outDir, 'deploy', 'sample.html'), '<h1>Deploy</h1>');
     fs.writeFileSync(path.join(outDir, 'ads', 'sample.html'), '<h1>Ad</h1>');
+    fs.writeFileSync(path.join(outDir, 'wiki.html'), '<h1>CN Wiki</h1>');
     fs.writeFileSync(
       path.join(outDir, 'faq', 'what-does-ai-inference-speed.html'),
       '<h1>Canonical FAQ</h1>'
@@ -253,15 +272,21 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
     const adsRes = await httpGet(port, '/ads');
     assert.equal(adsRes.status, 404);
 
-    // 4. Legacy uppercase & locale-prefixed FAQ URLs return exact 301s.
+    // 4. Legacy uppercase, cross-host published /en/*, & locale-prefixed FAQ URLs return exact 301s.
     const nginxRedirectCases = [
       ['/en', 'https://fastgpt.io/'],
+      ['/en/price?utm=1', 'https://fastgpt.io/price?utm=1'],
+      [
+        '/en/faq/category/deployment-and-security',
+        'https://fastgpt.io/faq/category/deployment-and-security'
+      ],
       ['/zh', 'https://fastgpt.cn/'],
       ['/zh-CN', 'https://fastgpt.cn/'],
       [
         '/ja/faq/What-does-AI-inference-speed',
-        'https://fastgpt.cn/faq/what-does-ai-inference-speed'
+        'https://fastgpt.io/faq/what-does-ai-inference-speed'
       ],
+      ['/ja/faq/Deleted-Historical-Slug', 'https://fastgpt.io/faq'],
       [
         '/zh/faq/How-to-quickly-create-a?k=1',
         'https://fastgpt.cn/faq/how-to-quickly-create-a-demo-prototype-using-ai?k=1'
@@ -281,6 +306,12 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
       const res = await httpGet(port, reqPath);
       assert.equal(res.status, 301, `Expected 301 for ${reqPath}`);
       assert.equal(res.location, expectedLocation, `Location mismatch for ${reqPath}`);
+    }
+
+    // 4b. Unpublished /en/* routes (including CN-only /wiki) must return 404 on fastgpt.cn, not 301 -> 404 or Chinese fallback.
+    for (const unpublishedEnPath of ['/en/wiki', '/en/definitely-unpublished-route']) {
+      const res = await httpGet(port, unpublishedEnPath);
+      assert.equal(res.status, 404, `Expected 404 for ${unpublishedEnPath}`);
     }
 
     // 5. Canonical lowercase FAQ stays HTTP 200.

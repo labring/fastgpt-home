@@ -30,6 +30,7 @@ function load(file) {
   const localRequire = (name) => {
     if (name.endsWith('.module.css')) return {};
     if (name === 'next/image') return (props) => React.createElement('img', props);
+    if (name === 'next/link') return ({ href, children, ...rest }) => React.createElement('a', { href, ...rest }, children);
     if (name === 'server-only') return {};
     if (name.startsWith('@/')) return load(path.join(root, 'src', name.slice(2)));
     if (name.startsWith('.')) return load(path.resolve(path.dirname(resolved), name));
@@ -61,10 +62,10 @@ function visibleText(html) {
     .filter(Boolean);
 }
 
-for (const variant of ['cn', 'io']) {
+for (const variant of ['cn', 'io', 'preview']) {
   test(`footer preserves approved copy, links and attributes on ${variant}`, () => {
     env.NEXT_PUBLIC_SITE_VARIANT = variant;
-    env.NEXT_PUBLIC_USER_URL = `https://cloud.fastgpt.${variant}`;
+    env.NEXT_PUBLIC_USER_URL = `https://cloud.fastgpt.${variant === 'cn' ? 'cn' : 'io'}`;
     cache.clear();
     const Footer = load(path.join(root, 'src/components/home/Footer.tsx')).default;
     const localeFiles = fs
@@ -81,15 +82,17 @@ for (const variant of ['cn', 'io']) {
       const contactLocale = ['zh', 'zh-hant'].includes(locale) ? locale : 'en';
       const route = (language, page) =>
         `${language === defaultLocale ? '' : `/${language}`}/${page}`;
+      const reviewRoute = (language, page) =>
+        variant === 'preview' ? `/${language}/${page}` : `/${page}`;
       const routes = {
         '{cloud}': env.NEXT_PUBLIC_USER_URL,
         '{contact}': route(contactLocale, 'contact'),
-        '{guide}': '/guide',
+        '{guide}': reviewRoute(publishedLocale, 'guide'),
         '{learning}': locale === 'zh' ? '/videos' : 'https://video.fastgpt.cn/videos',
         '{cases}': locale === 'zh' ? '/customers' : 'https://fastgpt.cn/customers',
         '{faq}': route(publishedLocale, 'faq'),
         '{tech}': route(publishedLocale, 'tech-center'),
-        '{industry}': '/industry',
+        '{industry}': reviewRoute(publishedLocale, 'industry'),
         '{price}': '/price',
         '{wiki}': '/wiki',
         '{troubleshoot}': '/troubleshoot'
@@ -103,6 +106,7 @@ for (const variant of ['cn', 'io']) {
               ...baseline.links.slice(10)
             ]
           : baseline.links;
+      const expectChinaFiling = variant === 'cn' || (variant === 'preview' && locale === 'zh');
 
       for (const police of [undefined, 'Police filing baseline']) {
         for (const registration of [undefined, 'Registration baseline']) {
@@ -110,9 +114,12 @@ for (const variant of ['cn', 'io']) {
           env.NEXT_PUBLIC_FILING_ADDRESS = registration;
           const context = `${variant}/${locale}, police=${!!police}, registration=${!!registration}`;
           const html = renderToStaticMarkup(React.createElement(Footer, { t, locale }));
+          const expectedFilingText = expectChinaFiling
+            ? [police, registration].filter(Boolean)
+            : [];
           assert.deepEqual(
             visibleText(html),
-            [...baseline.text[file], ...[police, registration].filter(Boolean)],
+            [...baseline.text[file], ...expectedFilingText],
             context
           );
           const anchors = [...html.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/g)];
@@ -123,10 +130,12 @@ for (const variant of ['cn', 'io']) {
           assert.equal(techLinks.length, 1, `${context}: unique published technical center entry`);
           assert.equal(techLinks[0].target, undefined, context);
           assert.equal(techLinks[0].rel, undefined, context);
-          const filingLinks = [
-            ...(police ? ['https://beian.mps.gov.cn/'] : []),
-            ...(registration ? ['https://beian.miit.gov.cn/'] : [])
-          ];
+          const filingLinks = expectChinaFiling
+            ? [
+                ...(police ? ['https://beian.mps.gov.cn/'] : []),
+                ...(registration ? ['https://beian.miit.gov.cn/'] : [])
+              ]
+            : [];
           assert.deepEqual(
             links.map((link) => link.href),
             [
@@ -183,3 +192,48 @@ for (const variant of ['cn', 'io']) {
     }
   });
 }
+
+test('EnterpriseFooter isolates China ICP and police filings to cn and Simplified Chinese preview', () => {
+  const sampleLocale = {
+    title: 'FastGPT Enterprise Appliance Title',
+    description1: 'd1',
+    description2: 'd2',
+    description3: 'd3',
+    description4: 'd4',
+    description5: 'd5',
+    description6: 'd6'
+  };
+  const sampleCta = { title: 'Contact' };
+  for (const [variant, lang, expectFiling] of [
+    ['cn', 'zh', true],
+    ['io', 'en', false],
+    ['io', 'zh', false],
+    ['preview', 'zh', true],
+    ['preview', 'en', false]
+  ]) {
+    env.NEXT_PUBLIC_SITE_VARIANT = variant;
+    env.NEXT_PUBLIC_POLICE_FILING = 'Police filing baseline';
+    env.NEXT_PUBLIC_FILING_ADDRESS = 'Registration baseline';
+    cache.clear();
+    const EnterpriseFooter = load(
+      path.join(root, 'src/components/enterprise/EnterpriseFooter.tsx')
+    ).default;
+    const html = renderToStaticMarkup(
+      React.createElement(EnterpriseFooter, {
+        locale: sampleLocale,
+        CTALocale: sampleCta,
+        lang
+      })
+    );
+    assert.equal(
+      html.includes('beian.mps.gov.cn'),
+      expectFiling,
+      `${variant}/${lang} police filing boundary`
+    );
+    assert.equal(
+      html.includes('beian.miit.gov.cn'),
+      expectFiling,
+      `${variant}/${lang} ICP filing boundary`
+    );
+  }
+});

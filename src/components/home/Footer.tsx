@@ -1,4 +1,4 @@
-import { getPublicationUrls, getReviewLocalePath } from '@/lib/siteRouting';
+import { getPublicationUrls, getReviewLocalePath, shouldShowChinaFiling } from '@/lib/siteRouting';
 import FastGPTLogo from '@/components/home/FastGPTLogo';
 import { assets } from '@/components/home/assets';
 import Image from 'next/image';
@@ -183,6 +183,7 @@ const socials: { label: string; href: string; src: string }[] = [
 export default function Footer({ t, locale }: { t: FooterT; locale?: string }) {
   const columns = buildColumns(t.columns, locale);
   const qrs = buildQrs(t.qr);
+  const showChinaFiling = shouldShowChinaFiling(locale);
   return (
     <footer className={styles.footer}>
       <div className={styles.container}>
@@ -267,7 +268,7 @@ export default function Footer({ t, locale }: { t: FooterT; locale?: string }) {
             >
               {t.copyright.replace('{year}', String(new Date().getFullYear()))}
             </a>
-            {process.env.NEXT_PUBLIC_POLICE_FILING && (
+            {showChinaFiling && process.env.NEXT_PUBLIC_POLICE_FILING && (
               <a
                 href="https://beian.mps.gov.cn/"
                 target="_blank"
@@ -276,7 +277,7 @@ export default function Footer({ t, locale }: { t: FooterT; locale?: string }) {
                 {process.env.NEXT_PUBLIC_POLICE_FILING}
               </a>
             )}
-            {process.env.NEXT_PUBLIC_FILING_ADDRESS && (
+            {showChinaFiling && process.env.NEXT_PUBLIC_FILING_ADDRESS && (
               <a
                 href="https://beian.miit.gov.cn/"
                 target="_blank"

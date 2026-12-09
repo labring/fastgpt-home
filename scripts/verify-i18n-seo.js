@@ -292,6 +292,8 @@ function verifyRedirects() {
 
   assert.equal(redirects.get('/zh'), `${baseUrls.cn}/`, 'Worker must redirect /zh to CN');
   assert.equal(redirects.get('/zh-CN'), `${baseUrls.cn}/`, 'Worker must redirect /zh-CN to CN');
+  assert.equal(redirects.get('/zh-hans'), `${baseUrls.cn}/`, 'Worker must redirect /zh-hans to CN');
+  assert.equal(redirects.get('/zh-sg'), `${baseUrls.cn}/`, 'Worker must redirect /zh-sg to CN');
   assert.equal(redirects.get('/wiki'), `${baseUrls.cn}/wiki`, 'Worker must redirect /wiki to CN');
   assert.equal(redirects.get('/en'), `${baseUrls.io}/`, 'Worker must redirect /en to IO');
   assert(!redirects.has('/ja/faq'), 'Worker redirects an unpublished Japanese FAQ');

@@ -141,3 +141,10 @@ export function getPublicationUrls(value: string) {
         .replaceAll('https://cloud.fastgpt.io', 'https://cloud.fastgpt.cn')
     : value;
 }
+
+/** Show Mainland China ICP and police filings only on the China Site and Simplified Chinese previews. */
+export function shouldShowChinaFiling(locale?: string) {
+  if (currentSiteVariant === 'cn') return true;
+  if (currentSiteVariant === 'preview') return normalizeLocale(locale) === 'zh';
+  return false;
+}

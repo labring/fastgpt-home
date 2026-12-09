@@ -83,12 +83,25 @@ test('Cloudflare Worker enforces .io/zh* 301s, /wiki 301, and legacy uppercase/p
       ['/zh/', 'https://fastgpt.cn/'],
       ['/zh-CN', 'https://fastgpt.cn/'],
       ['/zh-CN/?utm_source=test', 'https://fastgpt.cn/?utm_source=test'],
+      ['/zh-hans', 'https://fastgpt.cn/'],
+      ['/zh-Hans/', 'https://fastgpt.cn/'],
+      ['/zh-HANS/?utm_source=test', 'https://fastgpt.cn/?utm_source=test'],
+      ['/zh-sg', 'https://fastgpt.cn/'],
+      ['/zh-SG/?utm_source=test', 'https://fastgpt.cn/?utm_source=test'],
       ['/zh/price?utm_source=test', 'https://fastgpt.cn/price?utm_source=test'],
+      ['/zh-hans/price?utm_source=test', 'https://fastgpt.cn/price?utm_source=test'],
+      ['/zh-Hans/price?utm_source=test', 'https://fastgpt.cn/price?utm_source=test'],
+      ['/zh-sg/price?utm_source=test', 'https://fastgpt.cn/price?utm_source=test'],
       ['/zh/customers?utm_source=test', 'https://fastgpt.cn/customers?utm_source=test'],
       [
         '/zh/faq/category/deployment-and-security',
         'https://fastgpt.cn/faq/category/deployment-and-security'
       ],
+      [
+        '/zh-hans/faq/How-to-quickly-create-a?from=legacy',
+        'https://fastgpt.cn/faq/how-to-quickly-create-a-demo-prototype-using-ai?from=legacy'
+      ],
+      ['/zh-sg/faq/Non-Existent-Legacy-Slug', 'https://fastgpt.cn/faq'],
       ['/wiki', 'https://fastgpt.cn/wiki'],
       ['/wiki/', 'https://fastgpt.cn/wiki'],
       ['/en', 'https://fastgpt.io/'],
@@ -127,14 +140,36 @@ test('Cloudflare Worker enforces .io/zh* 301s, /wiki 301, and legacy uppercase/p
       assert.equal(res.headers.get('location'), expectedLocation, `Location mismatch for ${reqPath}`);
     }
 
-    // Unpublished /zh/* and malformed double-slash paths must return 404 locally (no 301 -> 404 chains).
-    for (const unpublishedZhPath of ['/zh//evil.com/path', '/zh/definitely-unpublished-route']) {
+    // Unpublished /zh* and malformed double-slash paths must return 404 locally (no 301 -> 404 chains).
+    for (const unpublishedZhPath of [
+      '/zh//evil.com/path',
+      '/zh/definitely-unpublished-route',
+      '/zh-hans/definitely-unpublished-route',
+      '/zh-sg//evil.com/path'
+    ]) {
       const res = await context.worker.fetch(
         new Request(`https://fastgpt.io${unpublishedZhPath}`),
         mockEnv
       );
       assert.equal(res.status, 404, `Expected 404 for unpublished ${unpublishedZhPath}`);
     }
+
+    // Unknown foreign locales must return 404 instead of silently serving English 200 duplicates.
+    for (const unknownLocalePath of ['/fr/price', '/de/price', '/ko/price']) {
+      const res = await context.worker.fetch(
+        new Request(`https://fastgpt.io${unknownLocalePath}`),
+        mockEnv
+      );
+      assert.equal(res.status, 404, `Expected 404 for unknown locale ${unknownLocalePath}`);
+    }
+
+    // Published non-English IO locales still fall back to English for untranslated subpaths.
+    const jaFallbackRes = await context.worker.fetch(
+      new Request('https://fastgpt.io/ja/price'),
+      mockEnv
+    );
+    assert.equal(jaFallbackRes.status, 200);
+    assert.equal(await jaFallbackRes.text(), 'OK:/price');
 
     // Traditional Chinese on fastgpt.io must NOT be caught by /zh redirect rules.
     const zhHantRes = await context.worker.fetch(
@@ -176,8 +211,12 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
     fs.mkdirSync(path.join(outDir, 'deploy'), { recursive: true });
     fs.mkdirSync(path.join(outDir, 'ads'), { recursive: true });
     fs.mkdirSync(path.join(outDir, 'faq'), { recursive: true });
+    fs.mkdirSync(path.join(outDir, 'contact'), { recursive: true });
     fs.writeFileSync(path.join(outDir, 'index.html'), '<h1>Home</h1>');
     fs.writeFileSync(path.join(outDir, '404.html'), '<h1>404</h1>');
+    fs.writeFileSync(path.join(outDir, 'price.html'), '<h1>Price</h1>');
+    fs.writeFileSync(path.join(outDir, 'contact.html'), '<h1>Contact</h1>');
+    fs.writeFileSync(path.join(outDir, 'contact', 'embed.html'), '<h1>Contact Embed</h1>');
     fs.writeFileSync(path.join(outDir, 'tech-center.html'), '<h1>Tech Center</h1>');
     fs.writeFileSync(path.join(outDir, 'troubleshoot.html'), '<h1>Troubleshoot Hub</h1>');
     fs.writeFileSync(path.join(outDir, 'troubleshoot', 'sample.html'), '<h1>Article</h1>');
@@ -282,6 +321,25 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
       ],
       ['/zh', 'https://fastgpt.cn/'],
       ['/zh-CN', 'https://fastgpt.cn/'],
+      ['/zh-hans', 'https://fastgpt.cn/'],
+      ['/zh-Hans/', 'https://fastgpt.cn/'],
+      ['/zh-HANS/?utm=1', 'https://fastgpt.cn/?utm=1'],
+      ['/zh-sg', 'https://fastgpt.cn/'],
+      ['/zh/price?utm=1', 'https://fastgpt.cn/price?utm=1'],
+      ['/zh-CN/price?utm=1', 'https://fastgpt.cn/price?utm=1'],
+      ['/zh-hans/price?utm=1', 'https://fastgpt.cn/price?utm=1'],
+      ['/zh-SG/price?utm=1', 'https://fastgpt.cn/price?utm=1'],
+      ['/zh/contact/embed?source=test', 'https://fastgpt.cn/contact/embed?source=test'],
+      ['/zh-hans/contact/embed?source=test', 'https://fastgpt.cn/contact/embed?source=test'],
+      ['/ja', 'https://fastgpt.io/ja'],
+      ['/ja/price?utm=1', 'https://fastgpt.io/ja/price?utm=1'],
+      ['/ja/blog', 'https://fastgpt.io/ja/blog'],
+      ['/zh-hant', 'https://fastgpt.io/zh-hant'],
+      ['/zh-hant/price?utm=1', 'https://fastgpt.io/zh-hant/price?utm=1'],
+      ['/zh-hant/contact', 'https://fastgpt.io/zh-hant/contact'],
+      ['/zh-hant/contact/embed', 'https://fastgpt.io/zh-hant/contact/embed'],
+      ['/ar', 'https://fastgpt.io/ar'],
+      ['/vi/price', 'https://fastgpt.io/vi/price'],
       [
         '/ja/faq/What-does-AI-inference-speed',
         'https://fastgpt.io/faq/what-does-ai-inference-speed'
@@ -291,6 +349,11 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
         '/zh/faq/How-to-quickly-create-a?k=1',
         'https://fastgpt.cn/faq/how-to-quickly-create-a-demo-prototype-using-ai?k=1'
       ],
+      [
+        '/zh-hans/faq/How-to-quickly-create-a?k=1',
+        'https://fastgpt.cn/faq/how-to-quickly-create-a-demo-prototype-using-ai?k=1'
+      ],
+      ['/zh-sg/faq/Deleted-Historical-Slug', 'https://fastgpt.cn/faq'],
       [
         '/en/faq/How-Enterprises-Can-Plan-the',
         'https://fastgpt.io/faq/how-enterprises-can-plan-the-security-architecture-of-ai-agents'
@@ -308,10 +371,26 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
       assert.equal(res.location, expectedLocation, `Location mismatch for ${reqPath}`);
     }
 
-    // 4b. Unpublished /en/* routes (including CN-only /wiki) must return 404 on fastgpt.cn, not 301 -> 404 or Chinese fallback.
-    for (const unpublishedEnPath of ['/en/wiki', '/en/definitely-unpublished-route']) {
-      const res = await httpGet(port, unpublishedEnPath);
-      assert.equal(res.status, 404, `Expected 404 for ${unpublishedEnPath}`);
+    // 4b. Unpublished foreign/legacy locale routes must return 404 on fastgpt.cn, never Chinese 200 fallback.
+    for (const unpublishedPath of [
+      '/en/wiki',
+      '/en/definitely-unpublished-route',
+      '/zh/definitely-unpublished-route',
+      '/zh-hans/definitely-unpublished-route',
+      '/zh//evil.com/path',
+      '/ja/guide',
+      '/ja/definitely-unpublished-route',
+      '/fr/price',
+      '/de'
+    ]) {
+      const res = await httpGet(port, unpublishedPath);
+      assert.equal(res.status, 404, `Expected 404 for ${unpublishedPath}`);
+    }
+
+    // 4c. Canonical CN embeddable contact endpoints remain HTTP 200.
+    for (const canonicalContact of ['/contact', '/contact/embed']) {
+      const res = await httpGet(port, canonicalContact);
+      assert.equal(res.status, 200, `Expected 200 for ${canonicalContact}`);
     }
 
     // 5. Canonical lowercase FAQ stays HTTP 200.

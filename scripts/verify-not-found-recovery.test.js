@@ -7,7 +7,21 @@ const React = require('react');
 const { renderToStaticMarkup } = require('react-dom/server');
 const { PathnameContext } = require('next/dist/shared/lib/hooks-client-context.shared-runtime');
 const { variantEnvironment } = require('./lib/release-artifacts');
+const { generateNotFoundRecovery } = require('./generate-not-found-recovery');
 const ROOT = path.resolve(__dirname, '..');
+
+test('generated 404 recovery manifest stays in sync and out of NotFoundPage RSC props', () => {
+  generateNotFoundRecovery(ROOT, { check: true });
+  const pageSource = fs.readFileSync(
+    path.join(ROOT, 'src/components/home/NotFoundPage.tsx'),
+    'utf8'
+  );
+  assert.doesNotMatch(
+    pageSource,
+    /TECH_ENTRIES|guideSlugs|<NotFoundRecovery\s+data=/,
+    'NotFoundPage must keep recovery data inside the lazy client chunk instead of RSC props'
+  );
+});
 
 // Load the real page, routing data, loader and recovery component. Only unrelated visual
 // leaves and Next's browser-only loading boundary are substituted in this Node check.

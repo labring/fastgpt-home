@@ -1,5 +1,6 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
+const os = require('node:os');
 const path = require('node:path');
 const test = require('node:test');
 const {
@@ -9,7 +10,12 @@ const {
   loadCommitted,
   validateAuthority
 } = require('./generate-faq-metadata-authority');
-const { loadRouteIdentity, readEnglishFaq } = require('./generate-faq-metadata');
+const {
+  loadRouteIdentity,
+  normalizeFaqMetadataPolicy,
+  readEnglishFaq
+} = require('./generate-faq-metadata');
+const { verifyStaticHtml } = require('./verify-faq-metadata-authority');
 
 const ROOT = path.resolve(__dirname, '..');
 
@@ -88,4 +94,64 @@ test('the approved increment remains an exact source projection', () => {
     'do-ai-agents-comply-with-children-s-privacy-protection-regulations'
   );
   assert(fs.existsSync(AUTHORITY_PATH));
+});
+
+test('static HTML verification accepts published English FAQ category hub links and rejects unknown slugs', () => {
+  const { additions, routeIdentity } = context();
+  const sample = additions[0];
+  const expected = normalizeFaqMetadataPolicy(sample);
+  const route = `/faq/${sample.sourceSlug}`;
+
+  const renderFixtureHtml = (extraLinks) => `<!doctype html>
+<html>
+<head>
+  <title>${expected.title}</title>
+  <meta name="description" content="${expected.description}" />
+  <meta name="keywords" content="${sample.keywords.replaceAll(', ', ',')}" />
+  <link rel="canonical" href="https://fastgpt.io${route}" />
+  <link rel="alternate" hreflang="en" href="https://fastgpt.io${route}" />
+  <link rel="alternate" hreflang="zh-CN" href="https://fastgpt.cn${route}" />
+  <link rel="alternate" hreflang="zh" href="https://fastgpt.cn${route}" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://fastgpt.cn${route}" />
+  <link rel="alternate" hreflang="x-default" href="https://fastgpt.io${route}" />
+</head>
+<body>
+  <a href="/faq">FAQ</a>
+  <a href="/faq/how-to-check-the-number">Related</a>
+  ${extraLinks}
+</body>
+</html>`;
+
+  const tempOut = fs.mkdtempSync(path.join(os.tmpdir(), 'fastgpt-faq-meta-auth-'));
+  try {
+    const htmlPath = path.join(tempOut, 'faq', `${sample.sourceSlug}.html`);
+    fs.mkdirSync(path.dirname(htmlPath), { recursive: true });
+    const miniContext = { additions: [sample], routeIdentity };
+
+    fs.writeFileSync(
+      htmlPath,
+      renderFixtureHtml('<a href="/faq/category/customer-service-and-support">Category</a>')
+    );
+    assert.equal(verifyStaticHtml('io', miniContext, tempOut), 'passed');
+
+    fs.writeFileSync(
+      htmlPath,
+      renderFixtureHtml('<a href="/faq/category/private-deployment">CN-only Category</a>')
+    );
+    assert.throws(
+      () => verifyStaticHtml('io', miniContext, tempOut),
+      /Internal FAQ category link has unknown slug: \/faq\/category\/private-deployment/
+    );
+
+    fs.writeFileSync(
+      htmlPath,
+      renderFixtureHtml('<a href="/faq/not-a-real-faq-slug">Broken FAQ</a>')
+    );
+    assert.throws(
+      () => verifyStaticHtml('io', miniContext, tempOut),
+      /Internal FAQ link has unknown identity: \/faq\/not-a-real-faq-slug/
+    );
+  } finally {
+    fs.rmSync(tempOut, { recursive: true, force: true });
+  }
 });

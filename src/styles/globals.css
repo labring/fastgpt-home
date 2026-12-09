@@ -1868,3 +1868,8 @@ body:has(.comparison-page-shell) {
     opacity: 1;
   }
 }
+
+/* Hide the dismissible top banner before React hydration when already dismissed. */
+html[data-top-banner-dismissed='true'] [data-top-banner] {
+  display: none !important;
+}

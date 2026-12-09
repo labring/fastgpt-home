@@ -10,3 +10,7 @@ export function getFaqPath(locale: string, id?: string) {
   const path = `/faq/${encodeURIComponent(id)}`;
   return getDefaultLocalePath(locale, path);
 }
+
+export function getFaqCategoryPath(locale: string, slug: string) {
+  return getDefaultLocalePath(locale, `/faq/category/${encodeURIComponent(slug)}`);
+}

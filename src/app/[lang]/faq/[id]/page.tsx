@@ -8,6 +8,7 @@ import {
   resolveFaqContentId,
   resolveFaqLocale
 } from '@/faq';
+import { getFaqCategorySlug } from '@/faq/categories';
 import { notFound } from 'next/navigation';
 import { defaultLocale, getDictionary } from '@/lib/i18n';
 import { getFaqAlternates, getFaqLanguageSwitchPaths } from '@/lib/faqSeo';
@@ -19,7 +20,7 @@ import {
   getOwnedLocaleUrl,
   getBuildLocaleCodes
 } from '@/lib/siteRouting';
-import { getFaqPath } from '@/lib/localizedRoutes';
+import { getFaqCategoryPath, getFaqPath } from '@/lib/localizedRoutes';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import ContentSidebarCta from '@/components/ContentSidebarCta';
 import FAQCard from '@/components/faq/FAQCard';
@@ -58,6 +59,7 @@ export default async function FAQDetailPage({
   }
 
   const relatedFAQs = getRelatedFaqs(routeKey, faqLangName);
+  const categorySlug = getFaqCategorySlug(faqItem.Category);
 
   const paragraphs = faqItem.Answers.split('\n\n');
   const summary = paragraphs[0] || '';
@@ -107,9 +109,12 @@ export default async function FAQDetailPage({
             <article className="min-w-0 lg:col-start-1 lg:row-start-1">
               <header className="max-w-[820px]">
                 <div className="mb-5 flex items-center gap-3 text-[12px] leading-4 text-slate-500">
-                  <span className="inline-flex min-h-7 items-center rounded-[6px] bg-slate-100 px-3 font-semibold text-slate-700">
+                  <a
+                    href={getFaqCategoryPath(langName, categorySlug)}
+                    className="inline-flex min-h-7 items-center rounded-[6px] bg-slate-100 px-3 font-semibold text-slate-700 transition-colors hover:bg-slate-200 hover:text-[#020617]"
+                  >
                     {faqItem.Category}
-                  </span>
+                  </a>
                   <span>{dict.FAQ?.badge || 'FAQ'}</span>
                 </div>
                 <h1 className="m-0 break-words text-[36px] font-semibold leading-[45px] text-[#020617] [text-wrap:balance] md:text-[48px] md:leading-[58px]">

@@ -7,34 +7,92 @@ import { X } from 'lucide-react';
 
 const PAGE_SIZE = 30;
 
-interface FAQItem {
-  Category: string;
-  Question: string;
-  Answers: string;
+export interface FAQIndexEntry {
+  id: string;
+  category: string;
+  question: string;
+  answer: string;
+}
+
+export interface FAQCategoryLink {
+  slug: string;
+  label: string;
+  count: number;
+  href: string;
 }
 
 interface FAQListProps {
-  faqData: Record<string, FAQItem>;
-  locale: any;
+  initialFaqs: FAQIndexEntry[];
+  categories: FAQCategoryLink[];
+  totalCount: number;
+  indexUrl: string;
+  locale: Record<string, string>;
   langName: string;
 }
 
-export default function FAQList({ faqData, locale, langName }: FAQListProps) {
+export default function FAQList({
+  initialFaqs,
+  categories: categoryDirectory,
+  totalCount,
+  indexUrl,
+  locale,
+  langName
+}: FAQListProps) {
   const [selectedCategory, setSelectedCategory] = useState('All');
   const [searchQuery, setSearchQuery] = useState('');
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const [fullIndex, setFullIndex] = useState<FAQIndexEntry[] | null>(null);
+  const [isLoadingIndex, setIsLoadingIndex] = useState(false);
+  const [loadError, setLoadError] = useState(false);
+  const indexPromiseRef = useRef<Promise<FAQIndexEntry[] | null> | null>(null);
   const sentinelRef = useRef<HTMLDivElement>(null);
   const searchRef = useRef<HTMLInputElement>(null);
 
-  const handleCategoryChange = useCallback((cat: string) => {
-    setSelectedCategory(cat);
-    setVisibleCount(PAGE_SIZE);
-  }, []);
+  const ensureFullIndex = useCallback(() => {
+    if (fullIndex) return Promise.resolve(fullIndex);
+    if (indexPromiseRef.current) return indexPromiseRef.current;
 
-  const handleSearchChange = useCallback((e: React.ChangeEvent<HTMLInputElement>) => {
-    setSearchQuery(e.target.value);
-    setVisibleCount(PAGE_SIZE);
-  }, []);
+    setIsLoadingIndex(true);
+    setLoadError(false);
+    const request = fetch(indexUrl)
+      .then((response) => {
+        if (!response.ok) throw new Error(`Failed to fetch FAQ index: ${response.status}`);
+        return response.json() as Promise<FAQIndexEntry[]>;
+      })
+      .then((items) => {
+        setFullIndex(items);
+        setIsLoadingIndex(false);
+        return items;
+      })
+      .catch(() => {
+        indexPromiseRef.current = null;
+        setIsLoadingIndex(false);
+        setLoadError(true);
+        return null;
+      });
+
+    indexPromiseRef.current = request;
+    return request;
+  }, [fullIndex, indexUrl]);
+
+  const handleCategoryChange = useCallback(
+    (cat: string) => {
+      setSelectedCategory(cat);
+      setVisibleCount(PAGE_SIZE);
+      if (cat !== 'All') void ensureFullIndex();
+    },
+    [ensureFullIndex]
+  );
+
+  const handleSearchChange = useCallback(
+    (e: React.ChangeEvent<HTMLInputElement>) => {
+      const nextValue = e.target.value;
+      setSearchQuery(nextValue);
+      setVisibleCount(PAGE_SIZE);
+      if (nextValue.trim()) void ensureFullIndex();
+    },
+    [ensureFullIndex]
+  );
 
   const handleClear = useCallback(() => {
     setSearchQuery('');
@@ -42,30 +100,31 @@ export default function FAQList({ faqData, locale, langName }: FAQListProps) {
     searchRef.current?.focus();
   }, []);
 
-  const categories = useMemo(() => {
-    const categorySet = new Set<string>();
-    Object.values(faqData).forEach((item) => {
-      categorySet.add(item.Category);
-    });
-    return ['All', ...Array.from(categorySet).sort()];
-  }, [faqData]);
+  const filterCategories = useMemo(
+    () => ['All', ...categoryDirectory.map((item) => item.label)],
+    [categoryDirectory]
+  );
+
+  const activeItems = fullIndex ?? initialFaqs;
 
   const filteredFAQs = useMemo(() => {
-    const query = searchQuery.toLowerCase();
-    return Object.entries(faqData).filter(([, item]) => {
+    const query = searchQuery.trim().toLowerCase();
+    return activeItems.filter((item) => {
       const categoryMatch =
-        selectedCategory === 'All' || item.Category === selectedCategory;
+        selectedCategory === 'All' || item.category === selectedCategory;
       const searchMatch =
         !query ||
-        item.Question.toLowerCase().includes(query) ||
-        item.Answers.toLowerCase().includes(query) ||
-        item.Category.toLowerCase().includes(query);
+        item.question.toLowerCase().includes(query) ||
+        item.answer.toLowerCase().includes(query) ||
+        item.category.toLowerCase().includes(query);
       return categoryMatch && searchMatch;
     });
-  }, [faqData, selectedCategory, searchQuery]);
+  }, [activeItems, selectedCategory, searchQuery]);
 
   const visibleFAQs = filteredFAQs.slice(0, visibleCount);
-  const hasMore = visibleCount < filteredFAQs.length;
+  const hasMore = fullIndex
+    ? visibleCount < filteredFAQs.length
+    : visibleCount < totalCount;
 
   useEffect(() => {
     const sentinel = sentinelRef.current;
@@ -74,6 +133,7 @@ export default function FAQList({ faqData, locale, langName }: FAQListProps) {
     const observer = new IntersectionObserver(
       (entries) => {
         if (entries[0].isIntersecting) {
+          void ensureFullIndex();
           setVisibleCount((c) => c + PAGE_SIZE);
         }
       },
@@ -82,7 +142,7 @@ export default function FAQList({ faqData, locale, langName }: FAQListProps) {
 
     observer.observe(sentinel);
     return () => observer.disconnect();
-  }, [hasMore]);
+  }, [hasMore, ensureFullIndex]);
 
   const [focused, setFocused] = useState(false);
 
@@ -107,10 +167,14 @@ export default function FAQList({ faqData, locale, langName }: FAQListProps) {
     return () => vv.removeEventListener('resize', handleResize);
   }, [focused]);
 
+  const isZh = langName.startsWith('zh');
+  const loadingText = isZh ? '正在加载全部问题…' : 'Loading full FAQ index…';
+  const retryText = isZh ? '索引加载失败，点击重试' : 'Failed to load full index. Retry';
+
   return (
     <div className="w-full">
       {/* Search Bar with embedded Filter */}
-      <div className="mb-12 flex justify-center">
+      <div className="mb-8 flex justify-center">
         <div
           className="w-full max-w-[600px] flex items-center"
           style={{
@@ -126,13 +190,21 @@ export default function FAQList({ faqData, locale, langName }: FAQListProps) {
         >
           <div className="pl-3 py-1.5 w-[140px] md:w-auto flex-shrink-0">
             <FAQFilter
-              categories={categories}
+              categories={filterCategories}
               selected={selectedCategory}
               onSelect={handleCategoryChange}
               locale={locale}
             />
           </div>
-          <div style={{ width: 1, height: 20, backgroundColor: '#d4d4d4', flexShrink: 0, margin: '0 8px' }} />
+          <div
+            style={{
+              width: 1,
+              height: 20,
+              backgroundColor: '#d4d4d4',
+              flexShrink: 0,
+              margin: '0 8px'
+            }}
+          />
           <input
             ref={searchRef}
             type="text"
@@ -141,7 +213,11 @@ export default function FAQList({ faqData, locale, langName }: FAQListProps) {
             onChange={handleSearchChange}
             onFocus={() => {
               setFocused(true);
-              setTimeout(() => searchRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' }), 300);
+              void ensureFullIndex();
+              setTimeout(
+                () => searchRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' }),
+                300
+              );
             }}
             onBlur={() => setFocused(false)}
             className="flex-1 px-3 bg-transparent border-0 focus:outline-none text-[14px] min-w-0"
@@ -149,7 +225,9 @@ export default function FAQList({ faqData, locale, langName }: FAQListProps) {
           />
           {searchQuery && (
             <button
+              type="button"
               onClick={handleClear}
+              aria-label={locale.clearFilters || 'Clear search'}
               className="flex items-center justify-center mr-3 flex-shrink-0"
               style={{ width: 20, height: 20, color: '#6d6d6d' }}
             >
@@ -159,31 +237,71 @@ export default function FAQList({ faqData, locale, langName }: FAQListProps) {
         </div>
       </div>
 
+      {/* Static crawlable category hub links */}
+      {categoryDirectory.length > 0 && (
+        <nav
+          aria-label={locale.filterByCategory || (isZh ? '按分类浏览' : 'Browse by category')}
+          className="mb-12 flex flex-wrap items-center justify-center gap-2"
+        >
+          {categoryDirectory.map((category) => (
+            <a
+              key={category.slug}
+              href={category.href}
+              className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white/80 px-3.5 py-1.5 text-[13px] leading-5 text-slate-700 transition-colors hover:border-slate-300 hover:bg-white hover:text-[#020617]"
+            >
+              <span>{category.label}</span>
+              <span className="text-[12px] text-slate-400">{category.count}</span>
+            </a>
+          ))}
+        </nav>
+      )}
+
       {/* FAQ Grid */}
       {visibleFAQs.length > 0 ? (
         <>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[80px]">
-            {visibleFAQs.map(([id, item]) => (
+            {visibleFAQs.map((item) => (
               <FAQCard
-                key={id}
-                id={id}
-                data={item}
+                key={item.id}
+                id={item.id}
+                data={{
+                  Category: item.category,
+                  Question: item.question,
+                  Answers: item.answer
+                }}
                 langName={langName}
                 locale={locale}
                 headingLevel="h2"
               />
             ))}
           </div>
-          {hasMore && (
-            <div ref={sentinelRef} className="h-10 mt-4" />
+          {isLoadingIndex && (
+            <p className="mt-8 text-center text-[14px] text-slate-500">{loadingText}</p>
           )}
+          {loadError && (
+            <div className="mt-8 text-center">
+              <button
+                type="button"
+                onClick={() => void ensureFullIndex()}
+                className="rounded-full border border-slate-200 bg-white px-4 py-1.5 text-[13px] text-slate-700 hover:border-slate-300"
+              >
+                {retryText}
+              </button>
+            </div>
+          )}
+          {hasMore && <div ref={sentinelRef} className="h-10 mt-4" />}
         </>
+      ) : isLoadingIndex ? (
+        <div className="text-center py-12">
+          <p className="text-[15px] text-slate-500">{loadingText}</p>
+        </div>
       ) : (
         <div className="text-center py-12">
           <p className="text-[16px]" style={{ color: 'rgb(71, 85, 105)' }}>
             {locale.noResults || '未找到匹配的问题'}
           </p>
           <button
+            type="button"
             onClick={() => {
               setSearchQuery('');
               setSelectedCategory('All');

@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-    "prebuild": "node scripts/prepare-build.js && node scripts/generate-robots.js && node scripts/generate-llms.js",
+    "prebuild": "node scripts/prepare-build.js && node scripts/generate-robots.js && node scripts/generate-llms.js && node scripts/generate-tech-center-lastmod.js && node scripts/generate-faq-index.js",
     "build": "node scripts/build-next-with-rsc-watch.js && node scripts/split-sitemap.js && node scripts/clean-locale-output.js && node scripts/clean-faq-rsc.js && node scripts/fix-html-lang.js && npm run generate:blog-pagefind",
     "start": "npx serve@latest out",
     "lint": "eslint \"src/**/*.{js,jsx,ts,tsx}\"",

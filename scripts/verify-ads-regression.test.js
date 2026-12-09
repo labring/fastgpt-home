@@ -137,6 +137,34 @@ function form(options = {}) {
     },
     '@/lib/leadAttribution': {
       getLastTouchUtmSnapshot: () => (options.noStorage ? null : storedUtm),
+      getLeadAttributionSnapshot: () =>
+        options.noStorage
+          ? {
+              first_landing_url: 'https://fastgpt.cn/ads/brand',
+              first_touch_channel: 'direct',
+              first_touch_source: 'direct',
+              first_touch_at: '2026-09-20T01:00:00.000Z',
+              last_touch_channel: 'direct',
+              last_touch_source: 'direct',
+              channel_l1: 'direct',
+              channel_l2: '',
+              is_paid: false,
+              click_id: '',
+              referrer_url: ''
+            }
+          : {
+              first_landing_url: 'https://fastgpt.cn/ads/brand',
+              first_touch_channel: 'paid_search · bing',
+              first_touch_source: 'bing',
+              first_touch_at: '2026-09-20T01:00:00.000Z',
+              last_touch_channel: 'paid_search · bing',
+              last_touch_source: 'bing',
+              channel_l1: 'paid_search',
+              channel_l2: 'bing',
+              is_paid: true,
+              click_id: 'msclk-1',
+              referrer_url: 'https://www.bing.com/'
+            },
       getVisitorId: () => options.visitorId ?? 'visitor-1',
       trackVisit: () => {
         events.push('visit');
@@ -198,7 +226,7 @@ function form(options = {}) {
   };
 }
 
-test('submission sends all 19 fields, using current URL and per-field storage fallback', async () => {
+test('submission sends all lead + attribution snapshot fields, using current URL and per-field storage fallback', async () => {
   const env = form();
   env.window.location.search = '?utm_source=bing&utm_campaign=&utm_term=updated';
   env.storedUtm.utm_content = 'updated-content';
@@ -218,6 +246,17 @@ test('submission sends all 19 fields, using current URL and per-field storage fa
     budget: null,
     notes: null,
     source: 'bing_ads',
+    first_landing_url: 'https://fastgpt.cn/ads/brand',
+    first_touch_channel: 'paid_search · bing',
+    first_touch_source: 'bing',
+    first_touch_at: '2026-09-20T01:00:00.000Z',
+    last_touch_channel: 'paid_search · bing',
+    last_touch_source: 'bing',
+    channel_l1: 'paid_search',
+    channel_l2: 'bing',
+    is_paid: true,
+    click_id: 'msclk-1',
+    referrer_url: 'https://www.bing.com/',
     utm_source: 'bing',
     utm_medium: 'cpc',
     utm_campaign: 'stored-campaign',
@@ -240,7 +279,9 @@ test('direct visits preserve empty attribution fields and valid phone submission
   for (const field of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content']) {
     assert.equal(env.requests[0].payload[field], '');
   }
-  assert.equal(Object.keys(env.requests[0].payload).length, 19);
+  assert.equal(env.requests[0].payload.first_landing_url, 'https://fastgpt.cn/ads/brand');
+  assert.equal(env.requests[0].payload.channel_l1, 'direct');
+  assert.equal(Object.keys(env.requests[0].payload).length, 30);
 });
 
 test('consent can be revoked, reticked, and must be renewed after reset', async () => {

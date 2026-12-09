@@ -5,6 +5,8 @@ const { EXPECTED_FAQ_COUNTS } = require('./release-record');
 const GENERATED_PUBLIC_PATHS = [
   'public/llms.txt',
   'public/robots.txt',
+  'public/faq-index.zh.json',
+  'public/faq-index.en.json',
   'public/ar/llms.txt',
   'public/en/llms.txt',
   'public/id/llms.txt',
@@ -117,6 +119,7 @@ function faqRouteKey(filePath) {
   const relativePath = path.relative(OUT_DIR, filePath).replaceAll(path.sep, '/');
   if (!relativePath.startsWith('faq/')) return undefined;
   const route = relativePath.slice('faq/'.length);
+  if (route.startsWith('category/') || route === 'category.html') return undefined;
   if (route.endsWith('/index.html')) return route.slice(0, -'/index.html'.length);
   if (route.endsWith('.html')) return route.slice(0, -'.html'.length);
   return undefined;

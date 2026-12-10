@@ -304,7 +304,7 @@ test('Site analytics preserve vendor queues, scope, loading, and deployment wiri
     assert.ok(policies.length > 0, file);
     for (const policy of policies) {
       const connect = policy.match(/connect-src ([^;]+)/)?.[1].split(/\s+/);
-      for (const host of ['https://hm.baidu.com', '*.clarity.ms', 'https://c.bing.com', '*.sealos.app']) {
+      for (const host of ['https://hm.baidu.com', '*.clarity.ms', 'https://c.bing.com', 'https://crm.fastai.site']) {
         assert.ok(connect?.includes(host), `${file}: connect-src must allow ${host}`);
       }
     }

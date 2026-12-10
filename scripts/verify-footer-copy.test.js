@@ -61,10 +61,10 @@ function visibleText(html) {
     .filter(Boolean);
 }
 
-for (const variant of ['cn', 'io']) {
+for (const variant of ['cn', 'io', 'preview']) {
   test(`footer preserves approved copy, links and attributes on ${variant}`, () => {
     env.NEXT_PUBLIC_SITE_VARIANT = variant;
-    env.NEXT_PUBLIC_USER_URL = `https://cloud.fastgpt.${variant}`;
+    env.NEXT_PUBLIC_USER_URL = `https://cloud.fastgpt.${variant === 'cn' ? 'cn' : 'io'}`;
     cache.clear();
     const Footer = load(path.join(root, 'src/components/home/Footer.tsx')).default;
     const localeFiles = fs
@@ -81,15 +81,17 @@ for (const variant of ['cn', 'io']) {
       const contactLocale = ['zh', 'zh-hant'].includes(locale) ? locale : 'en';
       const route = (language, page) =>
         `${language === defaultLocale ? '' : `/${language}`}/${page}`;
+      const reviewRoute = (language, page) =>
+        variant === 'preview' ? `/${language}/${page}` : `/${page}`;
       const routes = {
         '{cloud}': env.NEXT_PUBLIC_USER_URL,
         '{contact}': route(contactLocale, 'contact'),
-        '{guide}': '/guide',
+        '{guide}': reviewRoute(publishedLocale, 'guide'),
         '{learning}': locale === 'zh' ? '/videos' : 'https://video.fastgpt.cn/videos',
         '{cases}': locale === 'zh' ? '/customers' : 'https://fastgpt.cn/customers',
         '{faq}': route(publishedLocale, 'faq'),
         '{tech}': route(publishedLocale, 'tech-center'),
-        '{industry}': '/industry',
+        '{industry}': reviewRoute(publishedLocale, 'industry'),
         '{price}': '/price',
         '{wiki}': '/wiki',
         '{troubleshoot}': '/troubleshoot'
@@ -103,6 +105,7 @@ for (const variant of ['cn', 'io']) {
               ...baseline.links.slice(10)
             ]
           : baseline.links;
+      const expectChinaFiling = variant === 'cn' || (variant === 'preview' && locale === 'zh');
 
       for (const police of [undefined, 'Police filing baseline']) {
         for (const registration of [undefined, 'Registration baseline']) {
@@ -110,9 +113,12 @@ for (const variant of ['cn', 'io']) {
           env.NEXT_PUBLIC_FILING_ADDRESS = registration;
           const context = `${variant}/${locale}, police=${!!police}, registration=${!!registration}`;
           const html = renderToStaticMarkup(React.createElement(Footer, { t, locale }));
+          const expectedFilingText = expectChinaFiling
+            ? [police, registration].filter(Boolean)
+            : [];
           assert.deepEqual(
             visibleText(html),
-            [...baseline.text[file], ...[police, registration].filter(Boolean)],
+            [...baseline.text[file], ...expectedFilingText],
             context
           );
           const anchors = [...html.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/g)];
@@ -123,10 +129,12 @@ for (const variant of ['cn', 'io']) {
           assert.equal(techLinks.length, 1, `${context}: unique published technical center entry`);
           assert.equal(techLinks[0].target, undefined, context);
           assert.equal(techLinks[0].rel, undefined, context);
-          const filingLinks = [
-            ...(police ? ['https://beian.mps.gov.cn/'] : []),
-            ...(registration ? ['https://beian.miit.gov.cn/'] : [])
-          ];
+          const filingLinks = expectChinaFiling
+            ? [
+                ...(police ? ['https://beian.mps.gov.cn/'] : []),
+                ...(registration ? ['https://beian.miit.gov.cn/'] : [])
+              ]
+            : [];
           assert.deepEqual(
             links.map((link) => link.href),
             [

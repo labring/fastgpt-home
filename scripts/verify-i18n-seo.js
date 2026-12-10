@@ -290,12 +290,11 @@ function verifyRedirects() {
     return;
   }
 
-  assert.equal(redirects.get('/zh'), `${baseUrls.cn}/`, 'Worker must redirect /zh to CN');
-  assert.equal(redirects.get('/zh-CN'), `${baseUrls.cn}/`, 'Worker must redirect /zh-CN to CN');
   assert.equal(redirects.get('/wiki'), `${baseUrls.cn}/wiki`, 'Worker must redirect /wiki to CN');
   assert.equal(redirects.get('/en'), `${baseUrls.io}/`, 'Worker must redirect /en to IO');
   assert(!redirects.has('/ja/faq'), 'Worker redirects an unpublished Japanese FAQ');
   assert(!redirects.has('/ja/contact'), 'Worker redirects an unpublished Japanese Contact');
+  // Runtime Simplified Chinese and /en/* alias responses are verified by the preceding P0 gate.
   assert(worker.includes('fallbackUrl.pathname = match[1] || \'/\''));
 }
 

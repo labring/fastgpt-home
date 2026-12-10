@@ -1,8 +1,16 @@
 const fs = require('node:fs');
 const path = require('node:path');
-const { getProductionBaseUrls } = require('./site-variant');
+const {
+  getDefaultLocale,
+  getProductionBaseUrls,
+  getPublishedLocaleCodes
+} = require('./site-variant');
 
 const EN_ROUTE_REGISTRY = path.join('src', 'faq', 'generated-en-route-registry.json');
+const IO_PREFIXED_LOCALES = getPublishedLocaleCodes('io').filter(
+  (locale) => locale !== getDefaultLocale('io')
+);
+const PREVIEW_FALLBACK_LOCALES = getPublishedLocaleCodes('preview');
 
 function readObjectKeys(rootDir, relativePath, variableName) {
   const filePath = path.join(rootDir, relativePath);
@@ -443,24 +451,14 @@ function buildRedirects(rootDir, env = process.env) {
   addRedirect(ioRedirects, '/docs/:path*', 'https://doc.fastgpt.io/docs/:path*');
 
   // Enforce production locale ownership on legacy prefixed roots and CN-only /wiki (ADR 0002).
-  addRedirect(ioRedirects, '/zh', `${cnUrl}/`);
-  addRedirect(ioRedirects, '/zh-CN', `${cnUrl}/`);
-  addRedirect(ioRedirects, '/zh-cn', `${cnUrl}/`);
+  // Simplified Chinese root/subpath aliases (/zh*, /zh-cn*, /zh-hans*, /zh-sg*) are handled by
+  // runtime regex rules in the IO Worker and CN Nginx locations without duplicating literal entries.
   addRedirect(ioRedirects, '/wiki', `${cnUrl}/wiki`);
   addRedirect(ioRedirects, '/en', `${ioUrl}/`);
   addRedirect(ioRedirects, '/en/faq', `${ioUrl}/faq`);
-  addRedirect(ioRedirects, '/zh/faq', `${cnUrl}/faq`);
-  addRedirect(ioRedirects, '/zh-CN/faq', `${cnUrl}/faq`);
-  addRedirect(ioRedirects, '/zh-cn/faq', `${cnUrl}/faq`);
 
   addRedirect(cnRedirects, '/en', `${ioUrl}/`);
   addRedirect(cnRedirects, '/en/faq', `${ioUrl}/faq`);
-  addRedirect(cnRedirects, '/zh', `${cnUrl}/`);
-  addRedirect(cnRedirects, '/zh-CN', `${cnUrl}/`);
-  addRedirect(cnRedirects, '/zh-cn', `${cnUrl}/`);
-  addRedirect(cnRedirects, '/zh/faq', `${cnUrl}/faq`);
-  addRedirect(cnRedirects, '/zh-CN/faq', `${cnUrl}/faq`);
-  addRedirect(cnRedirects, '/zh-cn/faq', `${cnUrl}/faq`);
 
   for (const [source, targetPath] of getRetiredDeepContentRedirects()) {
     addRedirect(cnRedirects, source, `${cnUrl}${targetPath}`);
@@ -485,6 +483,24 @@ function buildRedirects(rootDir, env = process.env) {
     const source = `/en${publishedPath}`;
     if (!cnRedirects.has(source)) {
       addRedirect(cnRedirects, source, `${ioUrl}${publishedPath}`);
+    }
+  }
+
+  // Cross-host redirects on fastgpt.cn for published non-English International Site locales
+  // (ADR 0002): only redirect routes in each locale's Published Locale Set; others stay 404.
+  const zhBlogPaths = readPublishedBlogPaths(rootDir, 'zh');
+  const enBlogPaths = readPublishedBlogPaths(rootDir, 'en');
+  for (const locale of IO_PREFIXED_LOCALES) {
+    const localeBlogPaths = locale === 'zh-hant' ? zhBlogPaths : enBlogPaths;
+    const publishedLocalePaths = ['', '/price', '/blog', ...localeBlogPaths];
+    if (locale === 'zh-hant') {
+      publishedLocalePaths.push('/contact', '/contact/embed');
+    }
+    for (const suffix of publishedLocalePaths) {
+      const source = `/${locale}${suffix}`;
+      if (!cnRedirects.has(source)) {
+        addRedirect(cnRedirects, source, `${ioUrl}${source}`);
+      }
     }
   }
 
@@ -516,14 +532,14 @@ function writeCloudflareWorker(
   const legacyRuntimeLogic = noindex
     ? ''
     : `
-    const zhRootMatch = url.pathname.match(/^\\/zh(?:-cn)?\\/?$/i);
+    const zhRootMatch = url.pathname.match(/^\\/zh(?:-(?:cn|hans|sg))?\\/?$/i);
     if (zhRootMatch) {
       const redirectUrl = new URL('/', cnOrigin);
       redirectUrl.search = url.search;
       return Response.redirect(redirectUrl, 301);
     }
 
-    const zhSubMatch = url.pathname.match(/^\\/zh(?:-cn)?\\/(.+?)\\/?$/i);
+    const zhSubMatch = url.pathname.match(/^\\/zh(?:-(?:cn|hans|sg))?\\/(.+?)\\/?$/i);
     if (zhSubMatch) {
       const rawRest = zhSubMatch[1];
       if (!rawRest.startsWith('/')) {
@@ -542,7 +558,7 @@ function writeCloudflareWorker(
           return Response.redirect(redirectUrl, 301);
         }
       }
-      // Unpublished /zh/* routes return a local 404 rather than chaining 301 -> 404 or serving English copy.
+      // Unpublished /zh* routes return a local 404 rather than chaining 301 -> 404 or serving English copy.
       const notFoundUrl = new URL('/404', url);
       const notFoundAsset = await env.ASSETS.fetch(new Request(notFoundUrl, request));
       return new Response(notFoundAsset.body, {
@@ -570,7 +586,48 @@ function writeCloudflareWorker(
         return Response.redirect(redirectUrl, 301);
       }
     }
+
+    const enRootMatch = url.pathname.match(/^\\/en\\/?$/i);
+    if (enRootMatch) {
+      const redirectUrl = new URL('/', ioOrigin);
+      redirectUrl.search = url.search;
+      return Response.redirect(redirectUrl, 301);
+    }
+
+    const enSubMatch = url.pathname.match(/^\\/en\\/(.+?)\\/?$/i);
+    if (enSubMatch) {
+      const rawRest = enSubMatch[1];
+      if (!rawRest.startsWith('/')) {
+        const subPath = '/' + rawRest;
+        if (
+          !/[A-Z]/.test(subPath) &&
+          !/\\.[a-z0-9]+$/i.test(subPath) &&
+          !/^\\/(?:index|404|_not-found|zh|zh-cn|zh-hans|zh-sg|zh-hant|en|ja|ar|vi|th|id|ms)(?:\\/|$)/i.test(
+            subPath
+          )
+        ) {
+          const probeUrl = new URL(subPath, url);
+          const probe = await env.ASSETS.fetch(new Request(probeUrl, { method: 'GET' }));
+          if (probe.body && typeof probe.body.cancel === 'function') {
+            await probe.body.cancel();
+          }
+          if (probe.status === 200) {
+            const redirectUrl = new URL(subPath, ioOrigin);
+            redirectUrl.search = url.search;
+            return Response.redirect(redirectUrl, 301);
+          }
+        }
+      }
+      const notFoundUrl = new URL('/404', url);
+      const notFoundAsset = await env.ASSETS.fetch(new Request(notFoundUrl, request));
+      return new Response(notFoundAsset.body, {
+        status: 404,
+        statusText: 'Not Found',
+        headers: notFoundAsset.headers
+      });
+    }
 `;
+  const fallbackLocalePattern = (noindex ? PREVIEW_FALLBACK_LOCALES : IO_PREFIXED_LOCALES).join('|');
   const worker = `const redirectAuthority = ${JSON.stringify(metadata)};
 const redirects = new Map(${redirectEntries});
 const cnOrigin = ${JSON.stringify(cnOrigin)};
@@ -597,7 +654,7 @@ export default {
 ${legacyRuntimeLogic}
     let response = await env.ASSETS.fetch(request);
     if (response.status === 404) {
-      const match = url.pathname.match(/^\\/[a-z]{2}(?:-[a-z]{2,8})?(?=\\/|$)(.*)$/i);
+      const match = url.pathname.match(/^\\/(?:${fallbackLocalePattern})(?=\\/|$)(.*)$/i);
       if (match) {
         const fallbackUrl = new URL(url);
         fallbackUrl.pathname = match[1] || '/';
@@ -689,7 +746,7 @@ function writeNginxRedirectMap(
   lines.push(
     'map $uri $legacy_faq_slug {',
     '  default "";',
-    '  ~*^/(?:zh|zh-cn|en|ja)/faq/([^/]+)/?$ $1;',
+    '  ~*^/(?:zh|zh-cn|zh-hans|zh-sg|en|ja)/faq/([^/]+)/?$ $1;',
     '  ~^/faq/([^/]*[A-Z][^/]*)/?$ $1;',
     '}',
     '',
@@ -720,8 +777,12 @@ function writeNginxRedirectMap(
     'map $uri $legacy_faq_redirect_target {',
     '  default "";',
     '  ~*^/(?:en|ja)/faq/[^/]+/?$ $legacy_en_faq_target;',
-    '  ~*^/(?:zh|zh-cn)/faq/[^/]+/?$ $legacy_cn_faq_target;',
+    '  ~*^/(?:zh|zh-cn|zh-hans|zh-sg)/faq/[^/]+/?$ $legacy_cn_faq_target;',
     `  ~^/faq/[^/]*[A-Z][^/]*/?$ ${unprefixedFaqTargetVar};`,
+    '}',
+    '',
+    'map $uri $cn_canonical_origin {',
+    `  default "${escapeNginxQuoted(cnOrigin)}";`,
     '}',
     ''
   );

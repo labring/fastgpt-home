@@ -158,6 +158,10 @@ async function verifyHttpSurface(port, worker, env) {
     'Homepage must render English at /'
   );
   assertCanonical(homeHtml, env.io);
+  assert(
+    !homeHtml.includes('beian.miit.gov.cn') && !homeHtml.includes('beian.mps.gov.cn'),
+    'International Site homepage must not render Mainland China ICP or police filings'
+  );
 
   const faqId = getPublishedFaqIds(ROOT).english[0];
   const deepPath = `/faq/${faqId}`;
@@ -263,25 +267,61 @@ async function verifyHttpSurface(port, worker, env) {
     );
   }
 
-  const localizedFallback = await request('/fr/price?source=worker-release');
-  const defaultPrice = await request('/price');
-  assert.equal(localizedFallback.status, 200, 'Locale fallback status');
+  const localizedFallback = await request('/ja/guide?source=worker-release');
+  const defaultGuide = await request('/guide');
+  assert.equal(localizedFallback.status, 200, 'Published IO locale fallback status');
   assert.equal(
     await localizedFallback.text(),
-    await defaultPrice.text(),
-    'Locale fallback content'
+    await defaultGuide.text(),
+    'Published IO locale fallback content'
   );
 
-  const zhRedirect = await request('/zh/price?source=worker-release');
-  assert.equal(zhRedirect.status, 301, 'Published /zh/* route must 301 to fastgpt.cn');
-  assert.equal(
-    zhRedirect.headers.get('location'),
-    'https://fastgpt.cn/price?source=worker-release',
-    'Published /zh/* redirect target'
-  );
+  const unknownLocale = await request('/fr/price?source=worker-release');
+  assert.equal(unknownLocale.status, 404, 'Unknown locale prefix must return 404');
 
-  const zhMissing = await request('/zh/__worker_release_missing__');
-  assert.equal(zhMissing.status, 404, 'Unpublished /zh/* route must return local 404');
+  for (const zhPrefix of ['/zh', '/zh-hans', '/zh-sg']) {
+    const zhRedirect = await request(`${zhPrefix}/price?source=worker-release`);
+    assert.equal(zhRedirect.status, 301, `Published ${zhPrefix}/* route must 301 to fastgpt.cn`);
+    assert.equal(
+      zhRedirect.headers.get('location'),
+      'https://fastgpt.cn/price?source=worker-release',
+      `Published ${zhPrefix}/* redirect target`
+    );
+  }
+
+  for (const missingRoute of [
+    '/zh/__worker_release_missing__',
+    '/zh-hans/__worker_release_missing__',
+    '/en/__worker_release_missing__'
+  ]) {
+    const missingRes = await request(missingRoute);
+    assert.equal(missingRes.status, 404, `Unpublished ${missingRoute} must return local 404`);
+  }
+
+  for (const enSubpath of ['/price', '/guide']) {
+    const enRedirect = await request(`/en${enSubpath}?source=worker-release`);
+    assert.equal(enRedirect.status, 301, `Published /en${enSubpath} must 301 to canonical IO path`);
+    const enLocation = enRedirect.headers.get('location');
+    assert(enLocation, `Published /en${enSubpath} must include Location header`);
+    assert.equal(
+      normalizeRedirectLocation(enLocation),
+      `${enSubpath}?source=worker-release`,
+      `Published /en${enSubpath} redirect path and query`
+    );
+    const enBaseline = await worker.fetch(new Request(`${env.io}/en${enSubpath}?source=worker-release`), {
+      ASSETS: {
+        fetch: async (assetReq) =>
+          new URL(assetReq.url).pathname === enSubpath
+            ? new Response('ok', { status: 200 })
+            : new Response('missing', { status: 404 })
+      }
+    });
+    assert.equal(
+      enBaseline.headers.get('location'),
+      `${env.io}${enSubpath}?source=worker-release`,
+      `Published /en${enSubpath} production redirect origin`
+    );
+  }
 
   const missing = await request('/__worker_release_missing__');
   assert.equal(missing.status, 404, 'Unpublished routes must return a real 404');

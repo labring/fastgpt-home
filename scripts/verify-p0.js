@@ -212,13 +212,11 @@ function verifyNginxHeaders() {
     'Nginx must redirect legacy uppercase and locale-prefixed FAQ paths'
   );
   assert(
-    nginxConfig.includes('$locale_fallback_path'),
-    'Nginx must internally fall back locale-prefixed routes'
+    !nginxConfig.includes('$locale_fallback_path'),
+    'Nginx CN runtime must not silently fall back foreign or unknown locale prefixes to 200'
   );
   assert(
-    nginxConfig.includes(
-      'try_files $uri $uri.html $uri/index.html $locale_fallback_path $locale_fallback_path.html $locale_fallback_path/index.html =404;'
-    ),
+    nginxConfig.includes('try_files $uri $uri.html $uri/index.html =404;'),
     'Nginx try_files must check explicit index.html rather than bare directories to avoid redirect loops'
   );
   assert(nginxConfig.includes('map_hash_bucket_size 256;'), 'Nginx map hash bucket is too small');
@@ -248,8 +246,6 @@ async function verifyCloudflareRedirects() {
   if (variant === 'preview') {
     assert(worker.includes("X-Robots-Tag', 'noindex, nofollow"));
   } else {
-    assert.equal(redirects.get('/zh'), 'https://fastgpt.cn/', 'Worker must 301 /zh to fastgpt.cn');
-    assert.equal(redirects.get('/zh-CN'), 'https://fastgpt.cn/', 'Worker must 301 /zh-CN to fastgpt.cn');
     assert.equal(redirects.get('/wiki'), 'https://fastgpt.cn/wiki', 'Worker must 301 /wiki to fastgpt.cn');
     assert.equal(redirects.get('/en'), 'https://fastgpt.io/', 'Worker must 301 /en to fastgpt.io');
     assert(worker.includes("fallbackUrl.pathname = match[1] || '/';"));
@@ -258,7 +254,7 @@ async function verifyCloudflareRedirects() {
   const context = { Headers, Map, Request, Response, URL };
   vm.runInNewContext(worker.replace('export default', 'globalThis.worker ='), context);
   const requests = [];
-  const fallbackProbePath = variant === 'preview' ? '/zh/price?source=locale-fallback-test' : '/fr/price?source=locale-fallback-test';
+  const fallbackProbePath = variant === 'preview' ? '/zh/price?source=locale-fallback-test' : '/ja/price?source=locale-fallback-test';
   const response = await context.worker.fetch(
     new Request(`${baseUrl}${fallbackProbePath}`),
     {
@@ -280,14 +276,78 @@ async function verifyCloudflareRedirects() {
     '/price?source=locale-fallback-test'
   ]);
   if (variant === 'io') {
-    const zhSubResponse = await context.worker.fetch(
-      new Request(`${baseUrl}/zh/price?source=locale-redirect-test`),
-      { ASSETS: { async fetch() { return new Response('unexpected', { status: 500 }); } } }
+    const unknownLocaleResponse = await context.worker.fetch(
+      new Request(`${baseUrl}/fr/price?source=locale-fallback-test`),
+      {
+        ASSETS: {
+          async fetch(request) {
+            const url = new URL(request.url);
+            return url.pathname === '/price'
+              ? new Response('default language', { status: 200 })
+              : new Response('missing', { status: 404 });
+          }
+        }
+      }
     );
-    assert.equal(zhSubResponse.status, 301);
     assert.equal(
-      zhSubResponse.headers.get('location'),
-      'https://fastgpt.cn/price?source=locale-redirect-test'
+      unknownLocaleResponse.status,
+      404,
+      'Unknown locale prefixes must return 404 instead of English fallback 200'
+    );
+    for (const [reqPath, expectedTarget] of [
+      ['/zh?source=locale-redirect-test', 'https://fastgpt.cn/?source=locale-redirect-test'],
+      ['/zh-CN?source=locale-redirect-test', 'https://fastgpt.cn/?source=locale-redirect-test'],
+      ['/zh-hans?source=locale-redirect-test', 'https://fastgpt.cn/?source=locale-redirect-test'],
+      ['/zh-sg?source=locale-redirect-test', 'https://fastgpt.cn/?source=locale-redirect-test'],
+      ['/zh/faq?source=locale-redirect-test', 'https://fastgpt.cn/faq?source=locale-redirect-test'],
+      ['/zh-hans/faq?source=locale-redirect-test', 'https://fastgpt.cn/faq?source=locale-redirect-test'],
+      ['/zh/price?source=locale-redirect-test', 'https://fastgpt.cn/price?source=locale-redirect-test'],
+      ['/zh-hans/price?source=locale-redirect-test', 'https://fastgpt.cn/price?source=locale-redirect-test'],
+      ['/zh-Hans/price?source=locale-redirect-test', 'https://fastgpt.cn/price?source=locale-redirect-test'],
+      ['/zh-sg/price?source=locale-redirect-test', 'https://fastgpt.cn/price?source=locale-redirect-test']
+    ]) {
+      const zhResponse = await context.worker.fetch(
+        new Request(`${baseUrl}${reqPath}`),
+        { ASSETS: { async fetch() { return new Response('unexpected', { status: 500 }); } } }
+      );
+      assert.equal(zhResponse.status, 301, `Expected 301 for ${reqPath}`);
+      assert.equal(zhResponse.headers.get('location'), expectedTarget, `Location mismatch for ${reqPath}`);
+    }
+    const unpublishedZhHansResponse = await context.worker.fetch(
+      new Request(`${baseUrl}/zh-hans/definitely-unpublished`),
+      { ASSETS: { async fetch() { return new Response('Not Found', { status: 404 }); } } }
+    );
+    assert.equal(
+      unpublishedZhHansResponse.status,
+      404,
+      'Unpublished /zh-hans/* routes must return local 404'
+    );
+    const enSubResponse = await context.worker.fetch(
+      new Request(`${baseUrl}/en/price?source=locale-redirect-test`),
+      {
+        ASSETS: {
+          async fetch(request) {
+            const url = new URL(request.url);
+            return url.pathname === '/price'
+              ? new Response('default language', { status: 200 })
+              : new Response('missing', { status: 404 });
+          }
+        }
+      }
+    );
+    assert.equal(enSubResponse.status, 301, 'Published /en/* routes must 301 to canonical IO path');
+    assert.equal(
+      enSubResponse.headers.get('location'),
+      'https://fastgpt.io/price?source=locale-redirect-test'
+    );
+    const unpublishedEnResponse = await context.worker.fetch(
+      new Request(`${baseUrl}/en/definitely-unpublished`),
+      { ASSETS: { async fetch() { return new Response('Not Found', { status: 404 }); } } }
+    );
+    assert.equal(
+      unpublishedEnResponse.status,
+      404,
+      'Unpublished /en/* routes must return local 404'
     );
     const legacyFaqResponse = await context.worker.fetch(
       new Request(`${baseUrl}/en/faq/How-to-Check-the-Number?utm_source=test`),

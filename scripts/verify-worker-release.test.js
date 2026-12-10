@@ -248,6 +248,8 @@ test('Worker release uses its dedicated environment credential', () => {
   assert(Object.hasOwn(triggers, 'workflow_dispatch'));
   assert.equal(job.environment, 'international-worker-production');
   assert.equal(job.env.NEXT_PUBLIC_SITE_VARIANT, 'io');
+  assert.equal(job.env.NEXT_PUBLIC_FILING_ADDRESS, undefined);
+  assert.equal(job.env.NEXT_PUBLIC_POLICE_FILING, undefined);
   assert.equal(credentialSteps.length, 2);
   for (const step of credentialSteps) {
     assert.equal(step.env.CLOUDFLARE_API_TOKEN, '${{ secrets.CLOUDFLARE_WORKER_API_TOKEN }}');
@@ -359,7 +361,7 @@ test('Wrangler serves HTML and TXT as Static Assets without attaching them as Wo
   }
 });
 
-test('Generated IO Worker redirects /zh/* to fastgpt.cn and falls back unsupported locales on Wrangler', async () => {
+test('Generated IO Worker redirects /zh* to fastgpt.cn and limits fallback to published IO locales on Wrangler', async () => {
   const fixture = createWorkerArtifact();
   let child;
   try {
@@ -390,23 +392,46 @@ test('Generated IO Worker redirects /zh/* to fastgpt.cn and falls back unsupport
     child = runtime.child;
     await waitForWrangler(port, child, runtime.getOutput);
 
-    const zhRedirect = await fetch(`http://127.0.0.1:${port}/zh/price?source=worker-release`, {
+    for (const zhPrefix of ['/zh', '/zh-hans', '/zh-sg']) {
+      const zhRedirect = await fetch(
+        `http://127.0.0.1:${port}${zhPrefix}/price?source=worker-release`,
+        {
+          redirect: 'manual',
+          signal: AbortSignal.timeout(5_000)
+        }
+      );
+      assert.equal(zhRedirect.status, 301, `${zhPrefix}/price status`);
+      assert.equal(
+        zhRedirect.headers.get('location'),
+        'https://fastgpt.cn/price?source=worker-release'
+      );
+    }
+
+    const enRedirect = await fetch(`http://127.0.0.1:${port}/en/price?source=worker-release`, {
       redirect: 'manual',
       signal: AbortSignal.timeout(5_000)
     });
-    assert.equal(zhRedirect.status, 301);
+    assert.equal(enRedirect.status, 301, '/en/price status');
     assert.equal(
-      zhRedirect.headers.get('location'),
-      'https://fastgpt.cn/price?source=worker-release'
+      normalizeRedirectLocation(enRedirect.headers.get('location')),
+      '/price?source=worker-release'
     );
 
-    const zhMissing = await fetch(`http://127.0.0.1:${port}/zh/__worker_release_missing__`, {
-      redirect: 'manual',
-      signal: AbortSignal.timeout(5_000)
-    });
-    assert.equal(zhMissing.status, 404);
+    for (const missingRoute of [
+      '/zh/__worker_release_missing__',
+      '/zh-hans/__worker_release_missing__',
+      '/en/__worker_release_missing__',
+      '/en/PRICE',
+      '/fr/price?source=worker-release'
+    ]) {
+      const missingRes = await fetch(`http://127.0.0.1:${port}${missingRoute}`, {
+        redirect: 'manual',
+        signal: AbortSignal.timeout(5_000)
+      });
+      assert.equal(missingRes.status, 404, `${missingRoute} status`);
+    }
 
-    const fallback = await fetch(`http://127.0.0.1:${port}/fr/price?source=worker-release`, {
+    const fallback = await fetch(`http://127.0.0.1:${port}/ja/price?source=worker-release`, {
       redirect: 'manual',
       signal: AbortSignal.timeout(5_000)
     });

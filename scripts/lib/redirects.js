@@ -1,11 +1,16 @@
 const fs = require('node:fs');
 const path = require('node:path');
-const { getProductionBaseUrls } = require('./site-variant');
+const {
+  getDefaultLocale,
+  getProductionBaseUrls,
+  getPublishedLocaleCodes
+} = require('./site-variant');
 
 const EN_ROUTE_REGISTRY = path.join('src', 'faq', 'generated-en-route-registry.json');
-const SIMPLIFIED_CHINESE_ALIASES = ['zh', 'zh-CN', 'zh-cn', 'zh-hans', 'zh-Hans', 'zh-sg', 'zh-SG'];
-const IO_PREFIXED_LOCALES = ['zh-hant', 'ja', 'ar', 'vi', 'th', 'id', 'ms'];
-const IO_CONTACT_PUBLISHED_PREFIXED_LOCALES = ['zh-hant'];
+const IO_PREFIXED_LOCALES = getPublishedLocaleCodes('io').filter(
+  (locale) => locale !== getDefaultLocale('io')
+);
+const PREVIEW_FALLBACK_LOCALES = getPublishedLocaleCodes('preview');
 
 function readObjectKeys(rootDir, relativePath, variableName) {
   const filePath = path.join(rootDir, relativePath);
@@ -446,12 +451,8 @@ function buildRedirects(rootDir, env = process.env) {
   addRedirect(ioRedirects, '/docs/:path*', 'https://doc.fastgpt.io/docs/:path*');
 
   // Enforce production locale ownership on legacy prefixed roots and CN-only /wiki (ADR 0002).
-  for (const alias of SIMPLIFIED_CHINESE_ALIASES) {
-    addRedirect(ioRedirects, `/${alias}`, `${cnUrl}/`);
-    addRedirect(ioRedirects, `/${alias}/faq`, `${cnUrl}/faq`);
-    addRedirect(cnRedirects, `/${alias}`, `${cnUrl}/`);
-    addRedirect(cnRedirects, `/${alias}/faq`, `${cnUrl}/faq`);
-  }
+  // Simplified Chinese root/subpath aliases (/zh*, /zh-cn*, /zh-hans*, /zh-sg*) are handled by
+  // runtime regex rules in the IO Worker and CN Nginx locations without duplicating literal entries.
   addRedirect(ioRedirects, '/wiki', `${cnUrl}/wiki`);
   addRedirect(ioRedirects, '/en', `${ioUrl}/`);
   addRedirect(ioRedirects, '/en/faq', `${ioUrl}/faq`);
@@ -492,7 +493,7 @@ function buildRedirects(rootDir, env = process.env) {
   for (const locale of IO_PREFIXED_LOCALES) {
     const localeBlogPaths = locale === 'zh-hant' ? zhBlogPaths : enBlogPaths;
     const publishedLocalePaths = ['', '/price', '/blog', ...localeBlogPaths];
-    if (IO_CONTACT_PUBLISHED_PREFIXED_LOCALES.includes(locale)) {
+    if (locale === 'zh-hant') {
       publishedLocalePaths.push('/contact', '/contact/embed');
     }
     for (const suffix of publishedLocalePaths) {
@@ -586,9 +587,7 @@ function writeCloudflareWorker(
       }
     }
 `;
-  const fallbackLocalePattern = noindex
-    ? ['en', 'zh', ...IO_PREFIXED_LOCALES].join('|')
-    : IO_PREFIXED_LOCALES.join('|');
+  const fallbackLocalePattern = (noindex ? PREVIEW_FALLBACK_LOCALES : IO_PREFIXED_LOCALES).join('|');
   const worker = `const redirectAuthority = ${JSON.stringify(metadata)};
 const redirects = new Map(${redirectEntries});
 const cnOrigin = ${JSON.stringify(cnOrigin)};
@@ -742,30 +741,8 @@ function writeNginxRedirectMap(
     `  ~^/faq/[^/]*[A-Z][^/]*/?$ ${unprefixedFaqTargetVar};`,
     '}',
     '',
-    'map $uri $legacy_zh_subpath {',
-    '  default "";',
-    '  ~*^/(?:zh|zh-cn|zh-hans|zh-sg)(/[^/].*?)/?$ $1;',
-    '}',
-    '',
-    'map $legacy_zh_subpath $legacy_zh_subpath_target {',
-    '  default "";'
-  );
-  if (variant === 'cn' && legacyFaqMaps?.cnPublishedPaths) {
-    for (const publishedPath of [...legacyFaqMaps.cnPublishedPaths].sort()) {
-      if (publishedPath === '/') continue;
-      lines.push(
-        `  "${escapeNginxQuoted(publishedPath)}" "${escapeNginxQuoted(`${cnOrigin}${publishedPath}`)}";`
-      );
-    }
-  }
-  lines.push(
-    '}',
-    '',
-    'map $uri $legacy_zh_redirect_target {',
-    variant === 'cn' ? '  default $legacy_zh_subpath_target;' : '  default "";',
-    ...(variant === 'cn'
-      ? [`  ~*^/(?:zh|zh-cn|zh-hans|zh-sg)/?$ "${escapeNginxQuoted(`${cnOrigin}/`)}";`]
-      : []),
+    'map $uri $cn_canonical_origin {',
+    `  default "${escapeNginxQuoted(cnOrigin)}";`,
     '}',
     ''
   );

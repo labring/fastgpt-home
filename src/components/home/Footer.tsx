@@ -1,4 +1,4 @@
-import { getPublicationUrls, getReviewLocalePath, shouldShowChinaFiling } from '@/lib/siteRouting';
+import { currentSiteVariant, getPublicationUrls, getReviewLocalePath } from '@/lib/siteRouting';
 import FastGPTLogo from '@/components/home/FastGPTLogo';
 import { assets } from '@/components/home/assets';
 import Image from 'next/image';
@@ -183,7 +183,9 @@ const socials: { label: string; href: string; src: string }[] = [
 export default function Footer({ t, locale }: { t: FooterT; locale?: string }) {
   const columns = buildColumns(t.columns, locale);
   const qrs = buildQrs(t.qr);
-  const showChinaFiling = shouldShowChinaFiling(locale);
+  const showChinaFiling =
+    currentSiteVariant === 'cn' ||
+    (currentSiteVariant === 'preview' && normalizeLocale(locale) === 'zh');
   return (
     <footer className={styles.footer}>
       <div className={styles.container}>

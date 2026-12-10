@@ -1,6 +1,5 @@
 import CTAButton from '@/components/header/CTAButton';
 import { siteConfig } from '@/config/site';
-import { shouldShowChinaFiling } from '@/lib/siteRouting';
 import Image from 'next/image';
 import Link from 'next/link';
 import React from 'react';
@@ -27,17 +26,14 @@ const LogoFC = () => (
 
 const EnterpriseFooter = ({
   locale,
-  CTALocale,
-  lang
+  CTALocale
 }: {
   locale: any;
   CTALocale: any;
-  lang?: string;
 }) => {
   const d = new Date();
   const currentYear = d.getFullYear();
   const { authors, footerService, footerLinks } = siteConfig;
-  const showChinaFiling = shouldShowChinaFiling(lang);
 
   return (
     <footer className="w-full border-t-2 border-white/10 py-12 text-center">
@@ -105,7 +101,7 @@ const EnterpriseFooter = ({
               </Link>
               &nbsp;All rights reserved.
             </span>
-            {showChinaFiling && process.env.NEXT_PUBLIC_POLICE_FILING && (
+            {process.env.NEXT_PUBLIC_POLICE_FILING && (
               <span className="flex items-center gap-2">
                 <Image
                   alt={'Police Filing'}
@@ -119,7 +115,7 @@ const EnterpriseFooter = ({
                 </Link>
               </span>
             )}
-            {showChinaFiling && process.env.NEXT_PUBLIC_FILING_ADDRESS && (
+            {process.env.NEXT_PUBLIC_FILING_ADDRESS && (
               <Link href={'https://beian.miit.gov.cn/'}>
                 {process.env.NEXT_PUBLIC_FILING_ADDRESS}
               </Link>

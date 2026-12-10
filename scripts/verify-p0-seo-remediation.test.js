@@ -88,6 +88,10 @@ test('Cloudflare Worker enforces .io/zh* 301s, /wiki 301, and legacy uppercase/p
       ['/zh-HANS/?utm_source=test', 'https://fastgpt.cn/?utm_source=test'],
       ['/zh-sg', 'https://fastgpt.cn/'],
       ['/zh-SG/?utm_source=test', 'https://fastgpt.cn/?utm_source=test'],
+      ['/zh/faq', 'https://fastgpt.cn/faq'],
+      ['/zh-CN/faq/', 'https://fastgpt.cn/faq'],
+      ['/zh-hans/faq?utm_source=test', 'https://fastgpt.cn/faq?utm_source=test'],
+      ['/zh-SG/faq/', 'https://fastgpt.cn/faq'],
       ['/zh/price?utm_source=test', 'https://fastgpt.cn/price?utm_source=test'],
       ['/zh-hans/price?utm_source=test', 'https://fastgpt.cn/price?utm_source=test'],
       ['/zh-Hans/price?utm_source=test', 'https://fastgpt.cn/price?utm_source=test'],
@@ -212,11 +216,31 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
     fs.mkdirSync(path.join(outDir, 'ads'), { recursive: true });
     fs.mkdirSync(path.join(outDir, 'faq'), { recursive: true });
     fs.mkdirSync(path.join(outDir, 'contact'), { recursive: true });
+    fs.mkdirSync(path.join(outDir, 'industry', 'index-layout'), { recursive: true });
+    fs.mkdirSync(path.join(outDir, 'guide'), { recursive: true });
+    fs.mkdirSync(path.join(outDir, 'zh'), { recursive: true });
+    fs.mkdirSync(path.join(outDir, '_next', 'static'), { recursive: true });
     fs.writeFileSync(path.join(outDir, 'index.html'), '<h1>Home</h1>');
     fs.writeFileSync(path.join(outDir, '404.html'), '<h1>404</h1>');
+    fs.writeFileSync(path.join(outDir, '_not-found.html'), '<h1>Not Found</h1>');
     fs.writeFileSync(path.join(outDir, 'price.html'), '<h1>Price</h1>');
+    fs.writeFileSync(path.join(outDir, 'faq.html'), '<h1>FAQ Hub</h1>');
     fs.writeFileSync(path.join(outDir, 'contact.html'), '<h1>Contact</h1>');
     fs.writeFileSync(path.join(outDir, 'contact', 'embed.html'), '<h1>Contact Embed</h1>');
+    fs.writeFileSync(path.join(outDir, 'zh.html'), '<h1>Prefixed ZH</h1>');
+    fs.writeFileSync(path.join(outDir, 'zh', 'contact.html'), '<h1>Prefixed ZH Contact</h1>');
+    fs.writeFileSync(path.join(outDir, 'logo.svg'), '<svg/>');
+    fs.writeFileSync(path.join(outDir, 'robots.txt'), 'User-Agent: *\n');
+    fs.writeFileSync(path.join(outDir, '_next', 'static', 'test.js'), 'console.log(1);');
+    fs.writeFileSync(
+      path.join(outDir, 'industry', 'biomed-d001-c001-f001.html'),
+      '<h1>Industry Article</h1>'
+    );
+    fs.writeFileSync(
+      path.join(outDir, 'industry', 'index-layout', 'index.html'),
+      '<h1>Industry Index Layout</h1>'
+    );
+    fs.writeFileSync(path.join(outDir, 'guide', 'published-guide.html'), '<h1>Guide</h1>');
     fs.writeFileSync(path.join(outDir, 'tech-center.html'), '<h1>Tech Center</h1>');
     fs.writeFileSync(path.join(outDir, 'troubleshoot.html'), '<h1>Troubleshoot Hub</h1>');
     fs.writeFileSync(path.join(outDir, 'troubleshoot', 'sample.html'), '<h1>Article</h1>');
@@ -320,17 +344,41 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
         'https://fastgpt.io/faq/category/deployment-and-security'
       ],
       ['/zh', 'https://fastgpt.cn/'],
+      ['/zh/', 'https://fastgpt.cn/'],
       ['/zh-CN', 'https://fastgpt.cn/'],
       ['/zh-hans', 'https://fastgpt.cn/'],
       ['/zh-Hans/', 'https://fastgpt.cn/'],
       ['/zh-HANS/?utm=1', 'https://fastgpt.cn/?utm=1'],
       ['/zh-sg', 'https://fastgpt.cn/'],
+      ['/zh/faq', 'https://fastgpt.cn/faq'],
+      ['/ZH-HANS/faq/', 'https://fastgpt.cn/faq'],
       ['/zh/price?utm=1', 'https://fastgpt.cn/price?utm=1'],
+      ['/zh/price/?utm=1', 'https://fastgpt.cn/price?utm=1'],
       ['/zh-CN/price?utm=1', 'https://fastgpt.cn/price?utm=1'],
       ['/zh-hans/price?utm=1', 'https://fastgpt.cn/price?utm=1'],
       ['/zh-SG/price?utm=1', 'https://fastgpt.cn/price?utm=1'],
+      ['/zh-sg//price', 'https://fastgpt.cn/price'],
+      ['/zh/industry/../price?utm=1', 'https://fastgpt.cn/price?utm=1'],
+      ['/zh%2fprice?utm=1', 'https://fastgpt.cn/price?utm=1'],
+      ['/zh/contact', 'https://fastgpt.cn/contact'],
       ['/zh/contact/embed?source=test', 'https://fastgpt.cn/contact/embed?source=test'],
       ['/zh-hans/contact/embed?source=test', 'https://fastgpt.cn/contact/embed?source=test'],
+      ['/zh-Hans/contact/embed/?source=test', 'https://fastgpt.cn/contact/embed?source=test'],
+      [
+        '/zh/industry/biomed-d001-c001-f001?utm=1',
+        'https://fastgpt.cn/industry/biomed-d001-c001-f001?utm=1'
+      ],
+      [
+        '/zh-hans/industry/biomed-d001-c001-f001',
+        'https://fastgpt.cn/industry/biomed-d001-c001-f001'
+      ],
+      [
+        '/zh-SG/industry/biomed-d001-c001-f001/?utm=1',
+        'https://fastgpt.cn/industry/biomed-d001-c001-f001?utm=1'
+      ],
+      ['/zh/industry/index-layout', 'https://fastgpt.cn/industry/index-layout'],
+      ['/zh-hans/industry/index-layout/?utm=1', 'https://fastgpt.cn/industry/index-layout?utm=1'],
+      ['/zh/guide/published-guide', 'https://fastgpt.cn/guide/published-guide'],
       ['/ja', 'https://fastgpt.io/ja'],
       ['/ja/price?utm=1', 'https://fastgpt.io/ja/price?utm=1'],
       ['/ja/blog', 'https://fastgpt.io/ja/blog'],
@@ -369,15 +417,47 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
       const res = await httpGet(port, reqPath);
       assert.equal(res.status, 301, `Expected 301 for ${reqPath}`);
       assert.equal(res.location, expectedLocation, `Location mismatch for ${reqPath}`);
+      const targetUrl = new URL(res.location);
+      if (
+        targetUrl.origin === 'https://fastgpt.cn' &&
+        !targetUrl.pathname.startsWith('/faq/how-to-quickly-create-a')
+      ) {
+        const landed = await httpGet(port, targetUrl.pathname);
+        assert.equal(
+          landed.status,
+          200,
+          `Same-host 301 target for ${reqPath} must land on 200: ${targetUrl.pathname}`
+        );
+      }
     }
 
-    // 4b. Unpublished foreign/legacy locale routes must return 404 on fastgpt.cn, never Chinese 200 fallback.
+    // 4b. Unpublished, uppercase, reserved, nested-locale, and static-asset prefixed routes must return 404 on fastgpt.cn.
     for (const unpublishedPath of [
       '/en/wiki',
       '/en/definitely-unpublished-route',
       '/zh/definitely-unpublished-route',
       '/zh-hans/definitely-unpublished-route',
+      '/zh/industry/definitely-unpublished-route',
       '/zh//evil.com/path',
+      '/zh/PRICE',
+      '/zh-hans/CONTACT/embed',
+      '/zh/index',
+      '/zh-HANS/index/',
+      '/zh/404',
+      '/zh-sg/404?utm=1',
+      '/zh/_not-found',
+      '/zh/zh',
+      '/zh/en',
+      '/zh/zh/price',
+      '/zh/zh/contact',
+      '/zh/en/price',
+      '/zh/ja/price',
+      '/zh/zh-hant/contact',
+      '/zh/logo.svg',
+      '/zh/robots.txt',
+      '/zh/_next/static/test.js',
+      '/zh/pricing',
+      '/zh/docs',
       '/ja/guide',
       '/ja/definitely-unpublished-route',
       '/fr/price',
@@ -387,10 +467,15 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
       assert.equal(res.status, 404, `Expected 404 for ${unpublishedPath}`);
     }
 
-    // 4c. Canonical CN embeddable contact endpoints remain HTTP 200.
-    for (const canonicalContact of ['/contact', '/contact/embed']) {
-      const res = await httpGet(port, canonicalContact);
-      assert.equal(res.status, 200, `Expected 200 for ${canonicalContact}`);
+    // 4c. Canonical CN embeddable contact and industry endpoints remain HTTP 200.
+    for (const canonicalRoute of [
+      '/contact',
+      '/contact/embed',
+      '/industry/biomed-d001-c001-f001',
+      '/industry/index-layout'
+    ]) {
+      const res = await httpGet(port, canonicalRoute);
+      assert.equal(res.status, 200, `Expected 200 for ${canonicalRoute}`);
     }
 
     // 5. Canonical lowercase FAQ stays HTTP 200.

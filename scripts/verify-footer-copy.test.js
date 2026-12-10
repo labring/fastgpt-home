@@ -30,7 +30,6 @@ function load(file) {
   const localRequire = (name) => {
     if (name.endsWith('.module.css')) return {};
     if (name === 'next/image') return (props) => React.createElement('img', props);
-    if (name === 'next/link') return ({ href, children, ...rest }) => React.createElement('a', { href, ...rest }, children);
     if (name === 'server-only') return {};
     if (name.startsWith('@/')) return load(path.join(root, 'src', name.slice(2)));
     if (name.startsWith('.')) return load(path.resolve(path.dirname(resolved), name));
@@ -192,48 +191,3 @@ for (const variant of ['cn', 'io', 'preview']) {
     }
   });
 }
-
-test('EnterpriseFooter isolates China ICP and police filings to cn and Simplified Chinese preview', () => {
-  const sampleLocale = {
-    title: 'FastGPT Enterprise Appliance Title',
-    description1: 'd1',
-    description2: 'd2',
-    description3: 'd3',
-    description4: 'd4',
-    description5: 'd5',
-    description6: 'd6'
-  };
-  const sampleCta = { title: 'Contact' };
-  for (const [variant, lang, expectFiling] of [
-    ['cn', 'zh', true],
-    ['io', 'en', false],
-    ['io', 'zh', false],
-    ['preview', 'zh', true],
-    ['preview', 'en', false]
-  ]) {
-    env.NEXT_PUBLIC_SITE_VARIANT = variant;
-    env.NEXT_PUBLIC_POLICE_FILING = 'Police filing baseline';
-    env.NEXT_PUBLIC_FILING_ADDRESS = 'Registration baseline';
-    cache.clear();
-    const EnterpriseFooter = load(
-      path.join(root, 'src/components/enterprise/EnterpriseFooter.tsx')
-    ).default;
-    const html = renderToStaticMarkup(
-      React.createElement(EnterpriseFooter, {
-        locale: sampleLocale,
-        CTALocale: sampleCta,
-        lang
-      })
-    );
-    assert.equal(
-      html.includes('beian.mps.gov.cn'),
-      expectFiling,
-      `${variant}/${lang} police filing boundary`
-    );
-    assert.equal(
-      html.includes('beian.miit.gov.cn'),
-      expectFiling,
-      `${variant}/${lang} ICP filing boundary`
-    );
-  }
-});

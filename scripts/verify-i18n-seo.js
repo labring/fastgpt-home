@@ -2,6 +2,7 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const vm = require('node:vm');
 const {
   buildRedirects,
   getTechIdentities,
@@ -267,7 +268,7 @@ function verifyRedirectProjection(actual, expected, label) {
   }
 }
 
-function verifyRedirects() {
+async function verifyRedirects() {
   assert(!fs.existsSync(path.join(outDir, '_redirects')), 'Legacy Cloudflare redirects were exported');
 
   const projection = buildRedirects(rootDir);
@@ -290,15 +291,32 @@ function verifyRedirects() {
     return;
   }
 
-  assert.equal(redirects.get('/zh'), `${baseUrls.cn}/`, 'Worker must redirect /zh to CN');
-  assert.equal(redirects.get('/zh-CN'), `${baseUrls.cn}/`, 'Worker must redirect /zh-CN to CN');
-  assert.equal(redirects.get('/zh-hans'), `${baseUrls.cn}/`, 'Worker must redirect /zh-hans to CN');
-  assert.equal(redirects.get('/zh-sg'), `${baseUrls.cn}/`, 'Worker must redirect /zh-sg to CN');
   assert.equal(redirects.get('/wiki'), `${baseUrls.cn}/wiki`, 'Worker must redirect /wiki to CN');
   assert.equal(redirects.get('/en'), `${baseUrls.io}/`, 'Worker must redirect /en to IO');
   assert(!redirects.has('/ja/faq'), 'Worker redirects an unpublished Japanese FAQ');
   assert(!redirects.has('/ja/contact'), 'Worker redirects an unpublished Japanese Contact');
   assert(worker.includes('fallbackUrl.pathname = match[1] || \'/\''));
+
+  const context = { Headers, Map, Request, Response, URL };
+  vm.runInNewContext(worker.replace('export default', 'globalThis.worker ='), context);
+  for (const [reqPath, expectedTarget] of [
+    ['/zh', `${baseUrls.cn}/`],
+    ['/zh-CN', `${baseUrls.cn}/`],
+    ['/zh-hans', `${baseUrls.cn}/`],
+    ['/zh-sg', `${baseUrls.cn}/`],
+    ['/zh/faq', `${baseUrls.cn}/faq`],
+    ['/zh-hans/faq', `${baseUrls.cn}/faq`]
+  ]) {
+    const response = await context.worker.fetch(new Request(`${baseUrls.io}${reqPath}`), {
+      ASSETS: { async fetch() { return new Response('unexpected', { status: 500 }); } }
+    });
+    assert.equal(response.status, 301, `Worker must redirect ${reqPath} to CN`);
+    assert.equal(
+      response.headers.get('location'),
+      expectedTarget,
+      `Worker redirect target mismatch for ${reqPath}`
+    );
+  }
 }
 
 function verifyPublishedRoutes() {
@@ -418,10 +436,10 @@ function verifyCompareMetadataLengths() {
   }
 }
 
-function main() {
+async function main() {
   verifyRobotsFile();
   verifyIndexNowKeyFile();
-  verifyRedirects();
+  await verifyRedirects();
   verifyPublishedRoutes();
   verifyNotFoundFallback();
   verifyContactExperience();
@@ -482,9 +500,7 @@ function main() {
   console.log(`i18n SEO verification passed for ${variant} (${baseUrl})`);
 }
 
-try {
-  main();
-} catch (error) {
+main().catch((error) => {
   console.error(error);
   process.exit(1);
-}
+});

@@ -322,6 +322,33 @@ async function verifyCloudflareRedirects() {
       404,
       'Unpublished /zh-hans/* routes must return local 404'
     );
+    const enSubResponse = await context.worker.fetch(
+      new Request(`${baseUrl}/en/price?source=locale-redirect-test`),
+      {
+        ASSETS: {
+          async fetch(request) {
+            const url = new URL(request.url);
+            return url.pathname === '/price'
+              ? new Response('default language', { status: 200 })
+              : new Response('missing', { status: 404 });
+          }
+        }
+      }
+    );
+    assert.equal(enSubResponse.status, 301, 'Published /en/* routes must 301 to canonical IO path');
+    assert.equal(
+      enSubResponse.headers.get('location'),
+      'https://fastgpt.io/price?source=locale-redirect-test'
+    );
+    const unpublishedEnResponse = await context.worker.fetch(
+      new Request(`${baseUrl}/en/definitely-unpublished`),
+      { ASSETS: { async fetch() { return new Response('Not Found', { status: 404 }); } } }
+    );
+    assert.equal(
+      unpublishedEnResponse.status,
+      404,
+      'Unpublished /en/* routes must return local 404'
+    );
     const legacyFaqResponse = await context.worker.fetch(
       new Request(`${baseUrl}/en/faq/How-to-Check-the-Number?utm_source=test`),
       { ASSETS: { async fetch() { return new Response('unexpected', { status: 500 }); } } }

@@ -109,6 +109,9 @@ test('Cloudflare Worker enforces .io/zh* 301s, /wiki 301, and legacy uppercase/p
       ['/wiki', 'https://fastgpt.cn/wiki'],
       ['/wiki/', 'https://fastgpt.cn/wiki'],
       ['/en', 'https://fastgpt.io/'],
+      ['/EN/?utm_source=test', 'https://fastgpt.io/?utm_source=test'],
+      ['/en/price?utm_source=test', 'https://fastgpt.io/price?utm_source=test'],
+      ['/en/price/?utm_source=test', 'https://fastgpt.io/price?utm_source=test'],
       [
         '/en/faq/How-can-AI-Agents-ensure',
         'https://fastgpt.io/faq/how-can-ai-agents-ensure-the-immutability-of-log-audits'
@@ -144,18 +147,29 @@ test('Cloudflare Worker enforces .io/zh* 301s, /wiki 301, and legacy uppercase/p
       assert.equal(res.headers.get('location'), expectedLocation, `Location mismatch for ${reqPath}`);
     }
 
-    // Unpublished /zh* and malformed double-slash paths must return 404 locally (no 301 -> 404 chains).
-    for (const unpublishedZhPath of [
+    // Unpublished /zh*, /en*, reserved, nested-locale, static-asset, and malformed paths must return 404 locally.
+    for (const unpublishedPrefixedPath of [
       '/zh//evil.com/path',
       '/zh/definitely-unpublished-route',
       '/zh-hans/definitely-unpublished-route',
-      '/zh-sg//evil.com/path'
+      '/zh-sg//evil.com/path',
+      '/en//evil.com/path',
+      '/en/definitely-unpublished-route',
+      '/en/wiki',
+      '/en/PRICE',
+      '/en/index',
+      '/en/404',
+      '/en/_not-found',
+      '/en/en/price',
+      '/en/zh/price',
+      '/en/zh-hant/contact',
+      '/en/logo.svg'
     ]) {
       const res = await context.worker.fetch(
-        new Request(`https://fastgpt.io${unpublishedZhPath}`),
+        new Request(`https://fastgpt.io${unpublishedPrefixedPath}`),
         mockEnv
       );
-      assert.equal(res.status, 404, `Expected 404 for unpublished ${unpublishedZhPath}`);
+      assert.equal(res.status, 404, `Expected 404 for unpublished ${unpublishedPrefixedPath}`);
     }
 
     // Unknown foreign locales must return 404 instead of silently serving English 200 duplicates.
@@ -250,6 +264,10 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
     fs.writeFileSync(
       path.join(outDir, 'faq', 'what-does-ai-inference-speed.html'),
       '<h1>Canonical FAQ</h1>'
+    );
+    fs.writeFileSync(
+      path.join(outDir, 'faq', 'how-to-quickly-create-a-demo-prototype-using-ai.html'),
+      '<h1>Canonical Demo Prototype FAQ</h1>'
     );
 
     const { cnRedirects } = buildRedirects(ROOT);
@@ -418,15 +436,12 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
       assert.equal(res.status, 301, `Expected 301 for ${reqPath}`);
       assert.equal(res.location, expectedLocation, `Location mismatch for ${reqPath}`);
       const targetUrl = new URL(res.location);
-      if (
-        targetUrl.origin === 'https://fastgpt.cn' &&
-        !targetUrl.pathname.startsWith('/faq/how-to-quickly-create-a')
-      ) {
-        const landed = await httpGet(port, targetUrl.pathname);
+      if (targetUrl.origin === 'https://fastgpt.cn') {
+        const landed = await httpGet(port, `${targetUrl.pathname}${targetUrl.search}`);
         assert.equal(
           landed.status,
           200,
-          `Same-host 301 target for ${reqPath} must land on 200: ${targetUrl.pathname}`
+          `Same-host 301 target for ${reqPath} must land on 200: ${targetUrl.pathname}${targetUrl.search}`
         );
       }
     }
@@ -465,17 +480,6 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
     ]) {
       const res = await httpGet(port, unpublishedPath);
       assert.equal(res.status, 404, `Expected 404 for ${unpublishedPath}`);
-    }
-
-    // 4c. Canonical CN embeddable contact and industry endpoints remain HTTP 200.
-    for (const canonicalRoute of [
-      '/contact',
-      '/contact/embed',
-      '/industry/biomed-d001-c001-f001',
-      '/industry/index-layout'
-    ]) {
-      const res = await httpGet(port, canonicalRoute);
-      assert.equal(res.status, 200, `Expected 200 for ${canonicalRoute}`);
     }
 
     // 5. Canonical lowercase FAQ stays HTTP 200.

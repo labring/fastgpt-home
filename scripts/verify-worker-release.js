@@ -289,9 +289,38 @@ async function verifyHttpSurface(port, worker, env) {
     );
   }
 
-  for (const missingZhRoute of ['/zh/__worker_release_missing__', '/zh-hans/__worker_release_missing__']) {
-    const zhMissing = await request(missingZhRoute);
-    assert.equal(zhMissing.status, 404, `Unpublished ${missingZhRoute} must return local 404`);
+  for (const missingRoute of [
+    '/zh/__worker_release_missing__',
+    '/zh-hans/__worker_release_missing__',
+    '/en/__worker_release_missing__'
+  ]) {
+    const missingRes = await request(missingRoute);
+    assert.equal(missingRes.status, 404, `Unpublished ${missingRoute} must return local 404`);
+  }
+
+  for (const enSubpath of ['/price', '/guide']) {
+    const enRedirect = await request(`/en${enSubpath}?source=worker-release`);
+    assert.equal(enRedirect.status, 301, `Published /en${enSubpath} must 301 to canonical IO path`);
+    const enLocation = enRedirect.headers.get('location');
+    assert(enLocation, `Published /en${enSubpath} must include Location header`);
+    assert.equal(
+      normalizeRedirectLocation(enLocation),
+      `${enSubpath}?source=worker-release`,
+      `Published /en${enSubpath} redirect path and query`
+    );
+    const enBaseline = await worker.fetch(new Request(`${env.io}/en${enSubpath}?source=worker-release`), {
+      ASSETS: {
+        fetch: async (assetReq) =>
+          new URL(assetReq.url).pathname === enSubpath
+            ? new Response('ok', { status: 200 })
+            : new Response('missing', { status: 404 })
+      }
+    });
+    assert.equal(
+      enBaseline.headers.get('location'),
+      `${env.io}${enSubpath}?source=worker-release`,
+      `Published /en${enSubpath} production redirect origin`
+    );
   }
 
   const missing = await request('/__worker_release_missing__');

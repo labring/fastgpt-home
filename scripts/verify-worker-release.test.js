@@ -407,9 +407,21 @@ test('Generated IO Worker redirects /zh* to fastgpt.cn and limits fallback to pu
       );
     }
 
+    const enRedirect = await fetch(`http://127.0.0.1:${port}/en/price?source=worker-release`, {
+      redirect: 'manual',
+      signal: AbortSignal.timeout(5_000)
+    });
+    assert.equal(enRedirect.status, 301, '/en/price status');
+    assert.equal(
+      normalizeRedirectLocation(enRedirect.headers.get('location')),
+      '/price?source=worker-release'
+    );
+
     for (const missingRoute of [
       '/zh/__worker_release_missing__',
       '/zh-hans/__worker_release_missing__',
+      '/en/__worker_release_missing__',
+      '/en/PRICE',
       '/fr/price?source=worker-release'
     ]) {
       const missingRes = await fetch(`http://127.0.0.1:${port}${missingRoute}`, {

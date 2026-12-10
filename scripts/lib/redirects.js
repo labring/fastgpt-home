@@ -586,6 +586,46 @@ function writeCloudflareWorker(
         return Response.redirect(redirectUrl, 301);
       }
     }
+
+    const enRootMatch = url.pathname.match(/^\\/en\\/?$/i);
+    if (enRootMatch) {
+      const redirectUrl = new URL('/', ioOrigin);
+      redirectUrl.search = url.search;
+      return Response.redirect(redirectUrl, 301);
+    }
+
+    const enSubMatch = url.pathname.match(/^\\/en\\/(.+?)\\/?$/i);
+    if (enSubMatch) {
+      const rawRest = enSubMatch[1];
+      if (!rawRest.startsWith('/')) {
+        const subPath = '/' + rawRest;
+        if (
+          !/[A-Z]/.test(subPath) &&
+          !/\\.[a-z0-9]+$/i.test(subPath) &&
+          !/^\\/(?:index|404|_not-found|zh|zh-cn|zh-hans|zh-sg|zh-hant|en|ja|ar|vi|th|id|ms)(?:\\/|$)/i.test(
+            subPath
+          )
+        ) {
+          const probeUrl = new URL(subPath, url);
+          const probe = await env.ASSETS.fetch(new Request(probeUrl, { method: 'GET' }));
+          if (probe.body && typeof probe.body.cancel === 'function') {
+            await probe.body.cancel();
+          }
+          if (probe.status === 200) {
+            const redirectUrl = new URL(subPath, ioOrigin);
+            redirectUrl.search = url.search;
+            return Response.redirect(redirectUrl, 301);
+          }
+        }
+      }
+      const notFoundUrl = new URL('/404', url);
+      const notFoundAsset = await env.ASSETS.fetch(new Request(notFoundUrl, request));
+      return new Response(notFoundAsset.body, {
+        status: 404,
+        statusText: 'Not Found',
+        headers: notFoundAsset.headers
+      });
+    }
 `;
   const fallbackLocalePattern = (noindex ? PREVIEW_FALLBACK_LOCALES : IO_PREFIXED_LOCALES).join('|');
   const worker = `const redirectAuthority = ${JSON.stringify(metadata)};

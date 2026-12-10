@@ -2,7 +2,6 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
-const vm = require('node:vm');
 const {
   buildRedirects,
   getTechIdentities,
@@ -268,7 +267,7 @@ function verifyRedirectProjection(actual, expected, label) {
   }
 }
 
-async function verifyRedirects() {
+function verifyRedirects() {
   assert(!fs.existsSync(path.join(outDir, '_redirects')), 'Legacy Cloudflare redirects were exported');
 
   const projection = buildRedirects(rootDir);
@@ -295,28 +294,8 @@ async function verifyRedirects() {
   assert.equal(redirects.get('/en'), `${baseUrls.io}/`, 'Worker must redirect /en to IO');
   assert(!redirects.has('/ja/faq'), 'Worker redirects an unpublished Japanese FAQ');
   assert(!redirects.has('/ja/contact'), 'Worker redirects an unpublished Japanese Contact');
+  // Runtime Simplified Chinese and /en/* alias responses are verified by the preceding P0 gate.
   assert(worker.includes('fallbackUrl.pathname = match[1] || \'/\''));
-
-  const context = { Headers, Map, Request, Response, URL };
-  vm.runInNewContext(worker.replace('export default', 'globalThis.worker ='), context);
-  for (const [reqPath, expectedTarget] of [
-    ['/zh', `${baseUrls.cn}/`],
-    ['/zh-CN', `${baseUrls.cn}/`],
-    ['/zh-hans', `${baseUrls.cn}/`],
-    ['/zh-sg', `${baseUrls.cn}/`],
-    ['/zh/faq', `${baseUrls.cn}/faq`],
-    ['/zh-hans/faq', `${baseUrls.cn}/faq`]
-  ]) {
-    const response = await context.worker.fetch(new Request(`${baseUrls.io}${reqPath}`), {
-      ASSETS: { async fetch() { return new Response('unexpected', { status: 500 }); } }
-    });
-    assert.equal(response.status, 301, `Worker must redirect ${reqPath} to CN`);
-    assert.equal(
-      response.headers.get('location'),
-      expectedTarget,
-      `Worker redirect target mismatch for ${reqPath}`
-    );
-  }
 }
 
 function verifyPublishedRoutes() {
@@ -436,10 +415,10 @@ function verifyCompareMetadataLengths() {
   }
 }
 
-async function main() {
+function main() {
   verifyRobotsFile();
   verifyIndexNowKeyFile();
-  await verifyRedirects();
+  verifyRedirects();
   verifyPublishedRoutes();
   verifyNotFoundFallback();
   verifyContactExperience();
@@ -500,7 +479,9 @@ async function main() {
   console.log(`i18n SEO verification passed for ${variant} (${baseUrl})`);
 }
 
-main().catch((error) => {
+try {
+  main();
+} catch (error) {
   console.error(error);
   process.exit(1);
-});
+}

@@ -1,0 +1,42 @@
+---
+title: Enterprise Document Search, Permission Sync, and Citation Configuration Hub
+slug: /en/guide/enterprise-document-search-permissions-citations
+page_type: hub
+source: https://doc.fastgpt.io/guide/build/workflow/nodes/dataset_search
+source_type: 深度场景内容
+meta_title: Enterprise Search, Permissions & Citations | FastGPT Guide
+meta_description: Configure FastGPT enterprise document search, permission-aware retrieval, source citations, HTTP identity propagation, deployment checks, and validation.
+delivery_metadata: {"source_front_matter":{"task_id":"W21-hub-03","article_id":"W21-hub-03-en","language":"en","content_type":"hub","product_version":"v4.18.0","review_date":"2026-12-07","translation_group":"enterprise-document-search-permissions-citations","source_file":"聚合导航-W21/英文/W21-hub-03-en.md","sha256":"5fa6fe366c11a62c76d64f290e2289df0bd03f7f1b373df408753133f996b645","meta_title":"Enterprise Search, Permissions & Citations | FastGPT Guide","meta_description":"Configure FastGPT enterprise document search, permission-aware retrieval, source citations, HTTP identity propagation, deployment checks, and validation.","paired_zh_sha256":"159cec49d3e667e13f04caf79f9f9c8f059a5c7031717231bd8e9c2ed8c28896"},"editorial_notes":["**Source**: \"Enterprise Document Search, Permission Sync, and Citation Configuration Hub\" is compiled and verified against FastGPT v4.18.0 official documentation as of 2026-12-07; actual behavior depends on deployment version and configuration."]}
+schema_type: Article
+date_modified: 2026-12-07
+---
+
+# Enterprise Document Search, Permission Sync, and Citation Configuration Hub
+
+When PDFs, Word files, policy documents, and project materials are connected to a question-answering knowledge base, deployment verification must cover document intake, retrieval recall, answer citations, caller identity, and external API acceptance. In FastGPT v4.18.0, workflows use a graph scheduling engine to execute nodes. The dataset search node can return a citation array containing source information, while the HTTP request node can pass runtime user, application, and session details to enterprise services. This hub is organized by implementation task so architects, developers, operators, and knowledge administrators can verify components, data flows, identities, fields, and validation records.
+
+## 1. Verify Document Intake and Knowledge Base Processing
+
+Applicable scenario: a large number of PDFs, Word documents, spreadsheet attachments, or internal policies must become searchable resources, and answers must point back to original passages. During preparation, organize source files, owning departments, visibility scope, update dates, document owners, and permitted embedding models. Key checks include confirming that files are imported and processed, that chunks are retrievable, that source metadata remains on collections or chunks, and that all knowledge bases selected by one search node use the same embedding model. For mixed-format enterprise documents, parsing quality should first be tested with real contracts, policies, and manuals before recall is evaluated. The official [Workflow Core Mechanics and Scheduling Principles](https://doc.fastgpt.io/guide/build/workflow/intro) explain how nodes execute according to dependencies, helping identify where processed data enters the workflow.
+
+## 2. Orchestrate Retrieval, Answers, and Source Traceability
+
+Applicable scenario: after a question is submitted, the system searches enterprise materials, passes retrieved passages to the large language model, and preserves sources in the response. Preparation should include typical questions, expected target documents, permission groups, no-result questions, and questions requiring follow-up clarification. Key checks include connecting the start node, dataset search node, and AI conversation node on the canvas; using the user question or an upstream rewritten query as retrieval input; passing dataset citations into the AI conversation node; and using citation-array length to route empty results to a clarification or fixed-response branch. The [Dataset Search Workflow Node](https://doc.fastgpt.io/guide/build/workflow/nodes/dataset_search) documentation states that the citation array can have zero length and contains retrieved passages plus source information, making it the reference for source tracing and empty-result branching.
+
+## 3. Check Retrieval Parameters, Tag Filters, and Permission Boundaries
+
+Applicable scenario: departments, roles, or project members may retrieve only authorized materials, and recall must balance similarity, response budget, and reranking strategy. Preparation should include user identity fields, department or role attributes, collection tags, knowledge base authorization lists, model-service quotas, and a retrieval-parameter baseline. Key checks include search mode, similarity threshold, reranking, query expansion, and the token return budget; confirming that tag-filter fields and operators match collection-tag design; and confirming that the caller has access to the knowledge base, model, and required commercial capabilities. Test records should state the user identity, matched collections, filtered collections, citation count, and run details rather than only the final answer text.
+
+## 4. Connect Enterprise Interfaces and Pass Caller Identity
+
+Applicable scenario: knowledge-base Q&A must call a permission center, document system, ticketing system, or business API so an external service can return fields, validate permissions, or supplement business data. Preparation should include endpoint URLs, request methods, query parameters, headers, request bodies, authentication tokens, failure codes, field descriptions, and test accounts. Key checks include referencing global variables, system variables, and upstream node outputs in URL, Params, Headers, and Body; passing a token through Authorization; and aligning fields such as userId, appId, chatId, and responseChatItemId with enterprise-side receipt logs. The [HTTP Request Workflow Node](https://doc.fastgpt.io/guide/build/workflow/nodes/http) documents Params, Headers, Body configuration, and available runtime system variables for interface integration.
+
+## 5. Build a Deployment Component Inventory and Data-Flow Record
+
+Applicable scenario: moving from pilot to production requires operators, security teams, and business owners to understand system components, data movement, and the caller at each step. Preparation should list FastGPT applications, workflow nodes, knowledge bases, embedding models, reranking services, large-model services, external HTTP interfaces, identity providers, and storage components. Key checks include recording, for every path, component name, input fields, output fields, triggering node, execution status, error information, and data retention location. Connection records should use a consistent format covering component, data flow, caller identity, and interface acceptance: the component identifies dataset search, AI conversation, or HTTP request; the data flow identifies the user question, retrieved citations, prompt, or API payload; the caller identity identifies the user, application, or service token; and interface acceptance records the receipt result from the model service, enterprise API, or permission center.
+
+## 6. Complete Implementation Validation with Interface Identity and Field Documentation
+
+Applicable scenario: PDF and Word Q&A must provide stable source tracing, and external systems must recognize the caller and the meaning of each field. Preparation should include interface identity notes, a field dictionary, sample payloads, sample answers, original-document locators, and exception cases. Key checks include running a question set with both authorized and unauthorized accounts; confirming that source information in the citation array locates the original material; confirming that user, application, and session identifiers in HTTP headers and bodies match enterprise logs; and checking branch behavior for empty results, interface failure, insufficient model quota, and permission denial. Validation output should include a deployment component inventory, interface identity and field notes, invocation records, and numbered run screenshots to support later auditing, scaling, and knowledge-base governance.
+
+Deployment behavior and permissions depend on your FastGPT version and configuration.

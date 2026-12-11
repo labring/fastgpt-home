@@ -8588,5 +8588,255 @@
     "publicPath": "/reference/private-ai-deployment-inventory-data-flow-record",
     "sourceType": "深度场景内容",
     "minutes": 14
+  },
+  {
+    "identity": "en|/compare/contract-review-rules-vs-llm-comparison",
+    "title": "Deterministic Branch Rules vs. LLM Clause Comparison in Document Review Matrix",
+    "description": "Deterministic Branch Rules vs. LLM Clause Comparison in Document Review Matrix Enterprise document review should separate evidence acquisition, rule execu…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/contract-review-rules-vs-llm-comparison",
+    "sourceType": "深度场景内容",
+    "minutes": 18
+  },
+  {
+    "identity": "en|/compare/coze-migration-simple-vs-chatagent",
+    "title": "Simple vs. ChatAgent Selection Matrix for Workflow and Bot Migration in FastGPT",
+    "description": "Simple vs. ChatAgent Selection Matrix for Workflow and Bot Migration in FastGPT Default to a simple app when migrating a Coze Bot. It supports global vari…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/coze-migration-simple-vs-chatagent",
+    "sourceType": "深度场景内容",
+    "minutes": 18
+  },
+  {
+    "identity": "en|/compare/coze-migration-workbuddy-vs-cli",
+    "title": "WorkBuddy Automated Migration vs. Step-by-Step FastGPT CLI: Control Boundary Matrix",
+    "description": "WorkBuddy Automated Migration vs. Step-by-Step FastGPT CLI: Control Boundary Matrix For teams with existing nodes, business APIs, and custom code, migrati…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/coze-migration-workbuddy-vs-cli",
+    "sourceType": "深度场景内容",
+    "minutes": 17
+  },
+  {
+    "identity": "en|/compare/fastgpt-community-vs-commercial-sso",
+    "title": "Comparing FastGPT Community and Commercial Editions for Governance, SSO, and Support",
+    "description": "Comparing FastGPT Community and Commercial Editions for Governance, SSO, and Support For organizations evaluating an open-source AI knowledge base, a priv…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/fastgpt-community-vs-commercial-sso",
+    "sourceType": "深度场景内容",
+    "minutes": 20
+  },
+  {
+    "identity": "en|/compare/local-models-vs-cloud-model-apis",
+    "title": "Local Models vs. External Model APIs via FastGPT Model Providers: Governance Matrix",
+    "description": "Local Models vs. External Model APIs via FastGPT Model Providers: Governance Matrix In FastGPT v4.18.0, both locally deployed models and cloud model APIs…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/local-models-vs-cloud-model-apis",
+    "sourceType": "深度场景内容",
+    "minutes": 15
+  },
+  {
+    "identity": "en|/compare/multi-department-app-cloning-vs-workflow-branching",
+    "title": "Independent App Cloning vs. Workflow Branching for Multi-Department Governance Matrix",
+    "description": "Independent App Cloning vs. Workflow Branching for Multi-Department Governance Matrix When employee question-answering assistants or enterprise consulting…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/multi-department-app-cloning-vs-workflow-branching",
+    "sourceType": "深度场景内容",
+    "minutes": 19
+  },
+  {
+    "identity": "en|/compare/private-cloud-vs-air-gapped-deployment",
+    "title": "Private Cloud vs. Air-Gapped On-Premises Deployment: Components and Proxy Matrix",
+    "description": "Private Cloud vs. Air-Gapped On-Premises Deployment: Components and Proxy Matrix FastGPT private cloud and air-gapped on-premises deployments use the same…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/private-cloud-vs-air-gapped-deployment",
+    "sourceType": "深度场景内容",
+    "minutes": 19
+  },
+  {
+    "identity": "en|/compare/read-only-api-vs-approval-writeback",
+    "title": "Read-Only Business Queries vs. Write-Back Approval Workflows: Security Matrix",
+    "description": "Read-Only Business Queries vs. Write-Back Approval Workflows: Security Matrix FastGPT v4.18.0 can orchestrate travel requests, CRM lookups, product knowle…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/read-only-api-vs-approval-writeback",
+    "sourceType": "深度场景内容",
+    "minutes": 17
+  },
+  {
+    "identity": "en|/compare/semantic-retrieval-vs-live-http-mcp-queries",
+    "title": "Knowledge Retrieval vs. Live HTTP/MCP API Queries: Responsibility Matrix",
+    "description": "Knowledge Retrieval vs. Live HTTP/MCP API Queries: Responsibility Matrix For CRM, database, and internal-system question answering, FastGPT responsibiliti…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/semantic-retrieval-vs-live-http-mcp-queries",
+    "sourceType": "深度场景内容",
+    "minutes": 17
+  },
+  {
+    "identity": "en|/compare/support-vs-policy-qa-permissions-and-auth",
+    "title": "Collection Permissions and Auth Path Matrix: External Support vs. Internal Policy",
+    "description": "Collection Permissions and Auth Path Matrix: External Support vs. Internal Policy External customer support and internal policy question answering can bot…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/support-vs-policy-qa-permissions-and-auth",
+    "sourceType": "深度场景内容",
+    "minutes": 20
+  },
+  {
+    "identity": "en|/guide/api-data-for-reports-contracts-and-templates",
+    "title": "API Data Fetching and Review Hub for Daily Reports, Contract Checks, and Templates",
+    "description": "API Data Fetching and Review Hub for Daily Reports, Contract Checks, and Templates FastGPT v4.18.0 organizes workflow nodes through a graph scheduling eng…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/api-data-for-reports-contracts-and-templates",
+    "sourceType": "深度场景内容",
+    "minutes": 16
+  },
+  {
+    "identity": "en|/guide/coze-canvas-to-fastgpt-workbuddy-cli",
+    "title": "From Coze Canvas JSON to FastGPT Deployment: WorkBuddy Automation and Eight-Stage CLI Guide",
+    "description": "From Coze Canvas JSON to FastGPT Deployment: WorkBuddy Automation and Eight-Stage CLI Guide Migrating Coze browser canvas JSON into FastGPT currently has…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/coze-canvas-to-fastgpt-workbuddy-cli",
+    "sourceType": "深度场景内容",
+    "minutes": 27
+  },
+  {
+    "identity": "en|/guide/coze-to-fastgpt-migration-checklist",
+    "title": "Pre-Migration Checklist and Documentation Hub for Moving Workflows into FastGPT",
+    "description": "Pre-Migration Checklist and Documentation Hub for Moving Workflows into FastGPT Before moving Coze workflow assets into FastGPT, confirm migration boundar…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/coze-to-fastgpt-migration-checklist",
+    "sourceType": "深度场景内容",
+    "minutes": 14
+  },
+  {
+    "identity": "en|/guide/coze-to-fastgpt-migration-troubleshooting",
+    "title": "Troubleshooting Ten Common Coze-to-FastGPT Migration Errors: ID Truncation, Auth, Avatars, and Output",
+    "description": "Troubleshooting Ten Common Coze-to-FastGPT Migration Errors: ID Truncation, Auth, Avatars, and Output During Coze asset migration into FastGPT China Cloud…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/coze-to-fastgpt-migration-troubleshooting",
+    "sourceType": "深度场景内容",
+    "minutes": 21
+  },
+  {
+    "identity": "en|/guide/coze-to-fastgpt-node-mapping",
+    "title": "FastGPT Migration Architecture: Coze Node Mapping, Simple vs. ChatAgent, and Manual Boundaries",
+    "description": "FastGPT Migration Architecture: Coze Node Mapping, Simple vs. ChatAgent, and Manual Boundaries When migrating Coze workflows and Bots to FastGPT China Clo…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/coze-to-fastgpt-node-mapping",
+    "sourceType": "深度场景内容",
+    "minutes": 24
+  },
+  {
+    "identity": "en|/guide/coze-workflows-and-assets-to-fastgpt-china-cloud",
+    "title": "Migrating Coze Workflows and Assets to FastGPT China Cloud Before Legacy Plans Retire",
+    "description": "Migrating Coze Workflows and Assets to FastGPT China Cloud Before Legacy Plans Retire Volcano Engine’s legacy Coze plans are scheduled to retire on 2026-1…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/coze-workflows-and-assets-to-fastgpt-china-cloud",
+    "sourceType": "深度场景内容",
+    "minutes": 23
+  },
+  {
+    "identity": "en|/guide/crm-erp-approval-http-mcp-integration",
+    "title": "Integrating CRM, ERP, and Approval Systems via HTTP and MCP Tools Hub",
+    "description": "Integrating CRM, ERP, and Approval Systems via HTTP and MCP Tools Hub FastGPT uses workflows to handle enterprise knowledge retrieval, HTTP API calls, for…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/crm-erp-approval-http-mcp-integration",
+    "sourceType": "深度场景内容",
+    "minutes": 16
+  },
+  {
+    "identity": "en|/guide/enterprise-document-search-permissions-citations",
+    "title": "Enterprise Document Search, Permission Sync, and Citation Configuration Hub",
+    "description": "Enterprise Document Search, Permission Sync, and Citation Configuration Hub When PDFs, Word files, policy documents, and project materials are connected t…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/enterprise-document-search-permissions-citations",
+    "sourceType": "深度场景内容",
+    "minutes": 14
+  },
+  {
+    "identity": "en|/guide/multi-department-agent-deployment-api-ownership",
+    "title": "Deployment Ownership and API Responsibility Hub for Multi-Department AI Agents",
+    "description": "Deployment Ownership and API Responsibility Hub for Multi-Department AI Agents When enterprise agents for policy questions, employee assistance, and consu…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/multi-department-agent-deployment-api-ownership",
+    "sourceType": "深度场景内容",
+    "minutes": 14
+  },
+  {
+    "identity": "en|/guide/private-deployment-vector-stores-model-providers",
+    "title": "Private Deployment Components, Vector Store Selection, and Model Provider Hub",
+    "description": "Private Deployment Components, Vector Store Selection, and Model Provider Hub FastGPT is suitable for evaluating private AI knowledge bases and open-sourc…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/private-deployment-vector-stores-model-providers",
+    "sourceType": "深度场景内容",
+    "minutes": 16
+  },
+  {
+    "identity": "en|/guide/self-hosted-ai-upgrades-environment-audit",
+    "title": "Self-Hosted AI Operations Hub: Version Upgrades, Env Variables, and Audit Logs",
+    "description": "Self-Hosted AI Operations Hub: Version Upgrades, Env Variables, and Audit Logs FastGPT supports technical teams evaluating privately deployed enterprise c…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/self-hosted-ai-upgrades-environment-audit",
+    "sourceType": "深度场景内容",
+    "minutes": 14
+  },
+  {
+    "identity": "en|/guide/support-policy-qa-publishing-authentication",
+    "title": "Publishing Channels and Auth Boundary Hub for Support and Policy Q&A",
+    "description": "Publishing Channels and Auth Boundary Hub for Support and Policy Q&A FastGPT is suitable for turning product manuals, after-sales policies, company rules,…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/support-policy-qa-publishing-authentication",
+    "sourceType": "深度场景内容",
+    "minutes": 12
+  },
+  {
+    "identity": "en|/reference/enterprise-api-workflow-auth-parameter-receipt-record",
+    "title": "Enterprise API Workflow Auth Identity, Parameter Mapping, and Receipt Record",
+    "description": "Enterprise API Workflow Auth Identity, Parameter Mapping, and Receipt Record Page Purpose and Sample Boundaries This page provides a verification baseline…",
+    "category": "reference",
+    "locale": "en",
+    "publicPath": "/reference/enterprise-api-workflow-auth-parameter-receipt-record",
+    "sourceType": "深度场景内容",
+    "minutes": 17
+  },
+  {
+    "identity": "en|/reference/self-hosted-fastgpt-upgrade-handover-record",
+    "title": "Self-Hosted FastGPT Component Inventory, Vector Store, and Upgrade Handover Record",
+    "description": "Self-Hosted FastGPT Component Inventory, Vector Store, and Upgrade Handover Record Page Scope and Evidence Standard This record supports selection reviews…",
+    "category": "reference",
+    "locale": "en",
+    "publicPath": "/reference/self-hosted-fastgpt-upgrade-handover-record",
+    "sourceType": "深度场景内容",
+    "minutes": 16
+  },
+  {
+    "identity": "en|/reference/self-hosted-knowledge-qa-retrieval-acceptance-record",
+    "title": "Self-Hosted Knowledge Q&A Source Version and Citation Acceptance Record",
+    "description": "Self-Hosted Knowledge Q&A Source Version and Citation Acceptance Record Page Purpose and Applicable Questions This page supports document verification, ci…",
+    "category": "reference",
+    "locale": "en",
+    "publicPath": "/reference/self-hosted-knowledge-qa-retrieval-acceptance-record",
+    "sourceType": "深度场景内容",
+    "minutes": 14
   }
 ]

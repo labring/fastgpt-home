@@ -1,12 +1,12 @@
 #!/usr/bin/env node
 /**
- * Baidu ordinary indexing (普通收录) incremental push CLI for fastgpt.cn (cn).
+ * Baidu ordinary indexing (普通收录) incremental push CLI for fastgpt.cn (CN only).
  * Reuses the pre-deploy sitemap snapshot produced for IndexNow and filters out
- * low-value programmatic industry/combo subpages by default to preserve daily quota.
+ * low-value programmatic /industry/* and /combo pages to preserve daily quota.
  *
  * Usage:
- *   BAIDU_PUSH_TOKEN=... node scripts/submit-baidu.js --diff --variant cn --out-dir <dir> --before <file> [--max-urls 100] [--dry-run]
- *   BAIDU_PUSH_TOKEN=... node scripts/submit-baidu.js --submit --variant cn --urls "https://fastgpt.cn/..." [--max-urls 100] [--dry-run]
+ *   BAIDU_PUSH_TOKEN=... node scripts/submit-baidu.js --diff --out-dir <dir> --before <file> [--max-urls 100] [--dry-run]
+ *   BAIDU_PUSH_TOKEN=... node scripts/submit-baidu.js --submit --urls "https://fastgpt.cn/..." [--max-urls 100] [--dry-run]
  */
 
 const fs = require('node:fs');
@@ -61,12 +61,22 @@ function getBaiduPriorityRank(url) {
   return 2;
 }
 
-function selectBaiduUrls(
-  urls,
-  host,
-  { maxUrls = DEFAULT_MAX_URLS, includeLowValue = false } = {}
-) {
-  const limit = Number.isInteger(maxUrls) && maxUrls > 0 ? Math.min(maxUrls, HARD_MAX_URLS) : DEFAULT_MAX_URLS;
+function parseMaxUrls(rawValue) {
+  if (rawValue === undefined) return DEFAULT_MAX_URLS;
+  const trimmed = String(rawValue).trim();
+  if (!/^\d+$/.test(trimmed)) {
+    throw new Error(`--max-urls must be an integer between 1 and ${HARD_MAX_URLS}`);
+  }
+  const parsed = Number(trimmed);
+  if (!Number.isSafeInteger(parsed) || parsed <= 0 || parsed > HARD_MAX_URLS) {
+    throw new Error(`--max-urls must be an integer between 1 and ${HARD_MAX_URLS}`);
+  }
+  return parsed;
+}
+
+function selectBaiduUrls(urls, host, { maxUrls = DEFAULT_MAX_URLS } = {}) {
+  const limit =
+    Number.isInteger(maxUrls) && maxUrls > 0 ? Math.min(maxUrls, HARD_MAX_URLS) : DEFAULT_MAX_URLS;
   const seen = new Set();
   const eligible = [];
   let filteredOut = 0;
@@ -75,7 +85,7 @@ function selectBaiduUrls(
     const url = String(rawUrl || '').trim();
     if (!url || seen.has(url) || !isEligibleUrl(url, host)) continue;
     seen.add(url);
-    if (!includeLowValue && isLowValueBaiduUrl(url)) {
+    if (isLowValueBaiduUrl(url)) {
       filteredOut += 1;
       continue;
     }
@@ -101,35 +111,150 @@ function redactToken(message, token) {
   return text;
 }
 
-async function postBaiduPush({
-  site,
-  token,
-  urls,
-  endpoint = BAIDU_PUSH_ENDPOINT,
-  dryRun = false,
-  ...fetchOpts
-}) {
-  if (!urls.length) {
-    return { status: 'skipped', planned: 0, submitted: 0, remain: null, httpStatus: null };
+function parseBaiduResponse(rawText, requestedCount, httpStatus, token) {
+  let body;
+  try {
+    body = JSON.parse(rawText);
+  } catch {
+    return {
+      status: 'failed',
+      planned: requestedCount,
+      submitted: 0,
+      remain: null,
+      notSameSite: 0,
+      notValid: 0,
+      httpStatus,
+      error: 'Baidu push returned non-JSON response'
+    };
+  }
+
+  if (!body || typeof body !== 'object' || Array.isArray(body)) {
+    return {
+      status: 'failed',
+      planned: requestedCount,
+      submitted: 0,
+      remain: null,
+      notSameSite: 0,
+      notValid: 0,
+      httpStatus,
+      error: 'Baidu push returned unexpected JSON payload'
+    };
+  }
+
+  if (Object.hasOwn(body, 'error') && body.error !== undefined && body.error !== null) {
+    const detail = typeof body.message === 'string' && body.message.trim() ? `: ${body.message.trim()}` : '';
+    return {
+      status: 'failed',
+      planned: requestedCount,
+      submitted: 0,
+      remain: null,
+      notSameSite: 0,
+      notValid: 0,
+      httpStatus,
+      error: redactToken(`Baidu push API error ${body.error}${detail}`, token)
+    };
+  }
+
+  if (
+    typeof body.success !== 'number' ||
+    !Number.isInteger(body.success) ||
+    body.success < 0 ||
+    body.success > requestedCount
+  ) {
+    return {
+      status: 'failed',
+      planned: requestedCount,
+      submitted: 0,
+      remain: null,
+      notSameSite: 0,
+      notValid: 0,
+      httpStatus,
+      error: `Baidu push returned invalid success count: ${String(body.success)}`
+    };
+  }
+
+  if (body.not_same_site !== undefined && !Array.isArray(body.not_same_site)) {
+    return {
+      status: 'failed',
+      planned: requestedCount,
+      submitted: 0,
+      remain: null,
+      notSameSite: 0,
+      notValid: 0,
+      httpStatus,
+      error: 'Baidu push returned malformed not_same_site field'
+    };
+  }
+  if (body.not_valid !== undefined && !Array.isArray(body.not_valid)) {
+    return {
+      status: 'failed',
+      planned: requestedCount,
+      submitted: 0,
+      remain: null,
+      notSameSite: 0,
+      notValid: 0,
+      httpStatus,
+      error: 'Baidu push returned malformed not_valid field'
+    };
+  }
+
+  const notSameSite = Array.isArray(body.not_same_site) ? body.not_same_site.length : 0;
+  const notValid = Array.isArray(body.not_valid) ? body.not_valid.length : 0;
+  const remain =
+    typeof body.remain === 'number' && Number.isInteger(body.remain) && body.remain >= 0
+      ? body.remain
+      : null;
+
+  if (body.success === 0) {
+    return {
+      status: 'failed',
+      planned: requestedCount,
+      submitted: 0,
+      remain,
+      notSameSite,
+      notValid,
+      httpStatus,
+      error: `Baidu push accepted 0 of ${requestedCount} URL(s) (not_same_site=${notSameSite}, not_valid=${notValid})`
+    };
+  }
+
+  if (body.success < requestedCount || notSameSite > 0 || notValid > 0) {
+    return {
+      status: 'partial',
+      planned: requestedCount,
+      submitted: body.success,
+      remain,
+      notSameSite,
+      notValid,
+      httpStatus,
+      error: `Baidu push accepted ${body.success} of ${requestedCount} URL(s) (not_same_site=${notSameSite}, not_valid=${notValid})`
+    };
+  }
+
+  return {
+    status: 'submitted',
+    planned: requestedCount,
+    submitted: body.success,
+    remain,
+    notSameSite,
+    notValid,
+    httpStatus
+  };
+}
+
+async function postBaiduPush({ site, token, urls, ...fetchOpts }) {
+  if (!Array.isArray(urls) || !urls.length) {
+    throw new Error('postBaiduPush requires at least one URL');
   }
   if (urls.length > HARD_MAX_URLS) {
     throw new Error(`Baidu push batch limit is ${HARD_MAX_URLS}, received ${urls.length}`);
   }
-  if (dryRun) {
-    return { status: 'dry-run', planned: urls.length, submitted: 0, remain: null, httpStatus: null };
-  }
   const cleanToken = String(token || '').trim();
   if (!cleanToken) {
-    return {
-      status: 'skipped-no-token',
-      planned: urls.length,
-      submitted: 0,
-      remain: null,
-      httpStatus: null
-    };
+    throw new Error('BAIDU_PUSH_TOKEN is required to submit URLs');
   }
 
-  const targetUrl = `${endpoint}?site=${encodeURIComponent(site)}&token=${encodeURIComponent(cleanToken)}`;
+  const targetUrl = `${BAIDU_PUSH_ENDPOINT}?site=${encodeURIComponent(site)}&token=${encodeURIComponent(cleanToken)}`;
   try {
     const response = await fetchWithRetry(
       targetUrl,
@@ -143,22 +268,16 @@ async function postBaiduPush({
       },
       { retryDelayMs: 1_000, ...fetchOpts }
     );
-    const body = await response.json().catch(() => ({}));
-    return {
-      status: 'submitted',
-      planned: urls.length,
-      submitted: typeof body.success === 'number' ? body.success : urls.length,
-      remain: typeof body.remain === 'number' ? body.remain : null,
-      notSameSite: Array.isArray(body.not_same_site) ? body.not_same_site.length : 0,
-      notValid: Array.isArray(body.not_valid) ? body.not_valid.length : 0,
-      httpStatus: response.status
-    };
+    const rawText = await response.text();
+    return parseBaiduResponse(rawText, urls.length, response.status, cleanToken);
   } catch (error) {
     return {
       status: 'failed',
       planned: urls.length,
       submitted: 0,
       remain: null,
+      notSameSite: 0,
+      notValid: 0,
       httpStatus: error.status ?? null,
       error: redactToken(error.message, cleanToken)
     };
@@ -173,14 +292,10 @@ async function main(argv = process.argv.slice(2), deps = {}) {
     options: {
       diff: { type: 'boolean' },
       submit: { type: 'boolean' },
-      variant: { type: 'string' },
       'out-dir': { type: 'string' },
       before: { type: 'string' },
       urls: { type: 'string' },
       'max-urls': { type: 'string' },
-      'include-low-value': { type: 'boolean' },
-      token: { type: 'string' },
-      'require-token': { type: 'boolean' },
       'dry-run': { type: 'boolean' }
     }
   });
@@ -188,28 +303,15 @@ async function main(argv = process.argv.slice(2), deps = {}) {
   const modes = ['diff', 'submit'].filter((name) => values[name]);
   if (modes.length !== 1) throw new Error('Specify exactly one mode: --diff or --submit');
   const mode = modes[0];
-  if (values.variant !== 'cn') {
-    throw new Error('Baidu ordinary push only supports --variant cn');
-  }
-
-  let maxUrls = DEFAULT_MAX_URLS;
-  if (values['max-urls'] !== undefined) {
-    const parsed = Number.parseInt(values['max-urls'], 10);
-    if (!Number.isInteger(parsed) || parsed <= 0 || parsed > HARD_MAX_URLS) {
-      throw new Error(`--max-urls must be an integer between 1 and ${HARD_MAX_URLS}`);
-    }
-    maxUrls = parsed;
-  }
+  const maxUrls = parseMaxUrls(values['max-urls']);
+  const dryRun = Boolean(values['dry-run']);
 
   const baseUrl = getProductionBaseUrls().cn;
   const host = new URL(baseUrl).hostname;
   const env = deps.env ?? process.env;
-  const token = (values.token ?? env.BAIDU_PUSH_TOKEN ?? '').trim();
+  const token = String(env.BAIDU_PUSH_TOKEN ?? '').trim();
 
-  if (!values['dry-run'] && !token) {
-    if (values['require-token']) {
-      throw new Error('BAIDU_PUSH_TOKEN is required when --require-token is set');
-    }
+  if (!dryRun && !token) {
     console.log('[baidu-push] skipped: BAIDU_PUSH_TOKEN is not configured');
     return 0;
   }
@@ -231,10 +333,7 @@ async function main(argv = process.argv.slice(2), deps = {}) {
     );
     const diff = diffSitemaps(before, after);
     // Baidu push only indexes live pages; omit removed URLs.
-    selected = selectBaiduUrls([...diff.added, ...diff.modified], host, {
-      maxUrls,
-      includeLowValue: Boolean(values['include-low-value'])
-    });
+    selected = selectBaiduUrls([...diff.added, ...diff.modified], host, { maxUrls });
   } else {
     if (!values.urls) throw new Error('--submit requires --urls "..."');
     const list = values.urls.split(/[\s,]+/).filter(Boolean);
@@ -243,19 +342,8 @@ async function main(argv = process.argv.slice(2), deps = {}) {
     if (invalid.length) {
       throw new Error(`Invalid or out-of-scope URL(s) for ${host}: ${invalid.slice(0, 5).join(', ')}`);
     }
-    selected = selectBaiduUrls(list, host, {
-      maxUrls,
-      includeLowValue: Boolean(values['include-low-value'])
-    });
+    selected = selectBaiduUrls(list, host, { maxUrls });
   }
-
-  const result = await postBaiduPush({
-    site: baseUrl,
-    token,
-    urls: selected.urls,
-    dryRun: Boolean(values['dry-run']),
-    ...deps
-  });
 
   if (selected.filteredOut > 0) {
     console.log(
@@ -267,15 +355,25 @@ async function main(argv = process.argv.slice(2), deps = {}) {
       `[baidu-push] truncated ${selected.truncated} URL(s) above limit=${maxUrls} (total=${selected.total})`
     );
   }
+
+  let result;
+  if (!selected.urls.length) {
+    result = { status: 'skipped', planned: 0, submitted: 0, remain: null, httpStatus: null };
+  } else if (dryRun) {
+    result = { status: 'dry-run', planned: selected.urls.length, submitted: 0, remain: null, httpStatus: null };
+  } else {
+    result = await postBaiduPush({ site: baseUrl, token, urls: selected.urls, ...deps });
+  }
+
   console.log(
-    `[baidu-push] variant=cn mode=${mode} status=${result.status} planned=${result.planned} submitted=${result.submitted} remain=${result.remain ?? 'n/a'} filtered=${selected.filteredOut} truncated=${selected.truncated}`
+    `[baidu-push] mode=${mode} status=${result.status} planned=${result.planned} submitted=${result.submitted} remain=${result.remain ?? 'n/a'} filtered=${selected.filteredOut} truncated=${selected.truncated}`
   );
   for (const sample of selected.urls.slice(0, 10)) {
     console.log(`  - ${sample}`);
   }
 
-  if (result.status === 'failed') {
-    console.error(`[baidu-push] submit failed for ${host}: ${result.error}`);
+  if (result.status === 'failed' || result.status === 'partial') {
+    console.error(`[baidu-push] submit ${result.status} for ${host}: ${result.error}`);
     return 1;
   }
   return 0;
@@ -299,6 +397,7 @@ module.exports = {
   HARD_MAX_URLS,
   isLowValueBaiduUrl,
   main,
+  parseMaxUrls,
   postBaiduPush,
   redactToken,
   selectBaiduUrls

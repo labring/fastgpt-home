@@ -60,7 +60,7 @@ export const metadata = {
   },
   openGraph: siteConfig.openGraph,
   twitter: siteConfig.twitter,
-  ...(Object.keys(siteMetadataOther).length > 0 ? { other: siteMetadataOther } : {})
+  other: siteMetadataOther
 };
 export const viewport: Viewport = {
   themeColor: siteConfig.themeColors

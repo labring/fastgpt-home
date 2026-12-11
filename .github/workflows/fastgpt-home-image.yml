@@ -149,4 +149,4 @@ jobs:
         continue-on-error: true
         env:
           BAIDU_PUSH_TOKEN: ${{ secrets.BAIDU_PUSH_TOKEN }}
-        run: node scripts/submit-baidu.js --diff --variant cn --out-dir .release-artifacts/site/cn-configured/payload/out --before "${{ runner.temp }}/indexnow-cn-before.json"
+        run: node scripts/submit-baidu.js --diff --out-dir .release-artifacts/site/cn-configured/payload/out --before "${{ runner.temp }}/indexnow-cn-before.json"

@@ -8,6 +8,7 @@ const {
   BAIDU_PUSH_ENDPOINT,
   isLowValueBaiduUrl,
   main,
+  parseMaxUrls,
   postBaiduPush,
   redactToken,
   selectBaiduUrls
@@ -22,6 +23,15 @@ test('isLowValueBaiduUrl filters programmatic industry and combo subpages while 
   assert.equal(isLowValueBaiduUrl('https://fastgpt.cn/industry'), false);
   assert.equal(isLowValueBaiduUrl('https://fastgpt.cn/compare/dify-vs-fastgpt'), false);
   assert.equal(isLowValueBaiduUrl('https://fastgpt.cn/price'), false);
+});
+
+test('parseMaxUrls accepts positive integers within 1..2000 and rejects malformed values', () => {
+  assert.equal(parseMaxUrls(undefined), 100);
+  assert.equal(parseMaxUrls('1'), 1);
+  assert.equal(parseMaxUrls('2000'), 2000);
+  for (const invalid of ['', '0', '-5', '1.5', '100junk', '2001', 'NaN', '1e2']) {
+    assert.throws(() => parseMaxUrls(invalid), /--max-urls/, `Expected rejection for ${invalid}`);
+  }
 });
 
 test('selectBaiduUrls prioritizes commercial and editorial pages, drops low-value URLs, and caps quota', () => {
@@ -50,48 +60,24 @@ test('selectBaiduUrls prioritizes commercial and editorial pages, drops low-valu
   ]);
 });
 
-test('postBaiduPush supports dry-run, missing-token skip, retries 5xx, and redacts token on failure', async () => {
-  const requests = [];
-  let mode = 'retry';
+test('postBaiduPush verifies strict JSON acceptance, distinguishes partial acceptance, retries 5xx, and redacts token', async () => {
   const secretToken = 'baidu-secret-token-xyz';
-  const fetchImpl = async (url, init) => {
-    requests.push({ url, body: init.body });
-    if (mode === 'retry') {
-      if (requests.length === 1) {
-        return new Response('busy', { status: 503 });
-      }
+  const urls = ['https://fastgpt.cn/price', 'https://fastgpt.cn/compare/dify-vs-fastgpt'];
+
+  // 1. Retries 503 and succeeds only when all requested URLs are accepted
+  const requests = [];
+  const ok = await postBaiduPush({
+    site: 'https://fastgpt.cn',
+    token: secretToken,
+    urls,
+    fetchImpl: async (url, init) => {
+      requests.push({ url, body: init.body });
+      if (requests.length === 1) return new Response('busy', { status: 503 });
       return new Response(JSON.stringify({ remain: 95, success: 2 }), {
         status: 200,
         headers: { 'content-type': 'application/json' }
       });
-    }
-    return new Response(`invalid token ${secretToken}`, { status: 401 });
-  };
-
-  assert.equal(
-    (await postBaiduPush({ site: 'https://fastgpt.cn', token: '', urls: ['https://fastgpt.cn/price'], fetchImpl }))
-      .status,
-    'skipped-no-token'
-  );
-  assert.equal(
-    (
-      await postBaiduPush({
-        site: 'https://fastgpt.cn',
-        token: '',
-        urls: ['https://fastgpt.cn/price'],
-        dryRun: true,
-        fetchImpl
-      })
-    ).status,
-    'dry-run'
-  );
-  assert.equal(requests.length, 0);
-
-  const ok = await postBaiduPush({
-    site: 'https://fastgpt.cn',
-    token: secretToken,
-    urls: ['https://fastgpt.cn/price', 'https://fastgpt.cn/compare/dify-vs-fastgpt'],
-    fetchImpl,
+    },
     retries: 2,
     retryDelayMs: 0
   });
@@ -103,26 +89,81 @@ test('postBaiduPush supports dry-run, missing-token skip, retries 5xx, and redac
     requests[0].url,
     `${BAIDU_PUSH_ENDPOINT}?site=${encodeURIComponent('https://fastgpt.cn')}&token=${secretToken}`
   );
-  assert.equal(requests[0].body, 'https://fastgpt.cn/price\nhttps://fastgpt.cn/compare/dify-vs-fastgpt\n');
+  assert.equal(requests[0].body, `${urls.join('\n')}\n`);
 
-  mode = 'unauthorized';
-  requests.length = 0;
+  // 2. Non-JSON, empty object, missing/invalid success, 2xx error field, and success=0 must fail
+  const invalidBodies = [
+    '<html>proxy error</html>',
+    '{}',
+    JSON.stringify({ remain: 100 }),
+    JSON.stringify({ error: 401, message: `bad token ${secretToken}` }),
+    JSON.stringify({ success: -1 }),
+    JSON.stringify({ success: 1.5 }),
+    JSON.stringify({ success: '2' }),
+    JSON.stringify({ success: 3 }),
+    JSON.stringify({ success: 0, remain: 0 }),
+    JSON.stringify({ success: 2, not_valid: 'malformed' })
+  ];
+  for (const body of invalidBodies) {
+    const res = await postBaiduPush({
+      site: 'https://fastgpt.cn',
+      token: secretToken,
+      urls,
+      fetchImpl: async () => new Response(body, { status: 200 }),
+      retries: 0,
+      retryDelayMs: 0
+    });
+    assert.equal(res.status, 'failed', `Expected failed for body: ${body}`);
+    assert.equal(res.submitted, 0, `Expected submitted=0 for body: ${body}`);
+    assert.ok(!res.error.includes(secretToken));
+  }
+
+  // 3. Partial acceptance preserves accepted count and reports status=partial
+  const partial = await postBaiduPush({
+    site: 'https://fastgpt.cn',
+    token: secretToken,
+    urls,
+    fetchImpl: async () =>
+      new Response(
+        JSON.stringify({
+          remain: 94,
+          success: 1,
+          not_valid: ['https://fastgpt.cn/compare/dify-vs-fastgpt']
+        }),
+        { status: 200 }
+      ),
+    retries: 0,
+    retryDelayMs: 0
+  });
+  assert.equal(partial.status, 'partial');
+  assert.equal(partial.submitted, 1);
+  assert.equal(partial.notValid, 1);
+  assert.equal(partial.remain, 94);
+
+  // 4. HTTP 401 stops without retry and redacts token
+  let unauthorizedCalls = 0;
   const failed = await postBaiduPush({
     site: 'https://fastgpt.cn',
     token: secretToken,
-    urls: ['https://fastgpt.cn/price'],
-    fetchImpl,
+    urls: [urls[0]],
+    fetchImpl: async () => {
+      unauthorizedCalls += 1;
+      return new Response(`invalid token ${secretToken}`, { status: 401 });
+    },
     retries: 2,
     retryDelayMs: 0
   });
   assert.equal(failed.status, 'failed');
   assert.equal(failed.httpStatus, 401);
-  assert.equal(requests.length, 1);
+  assert.equal(unauthorizedCalls, 1);
   assert.ok(!failed.error.includes(secretToken));
-  assert.equal(redactToken('http://data.zz.baidu.com/urls?site=a&token=secret123', 'secret123'), 'http://data.zz.baidu.com/urls?site=a&token=<redacted>');
+  assert.equal(
+    redactToken('http://data.zz.baidu.com/urls?site=a&token=secret123', 'secret123'),
+    'http://data.zz.baidu.com/urls?site=a&token=<redacted>'
+  );
 });
 
-test('main skips cleanly without token, filters industry/removed URLs on diff, and rejects io variant', async () => {
+test('main handles diff, manual --submit, dry-run, token skip, partial exit code 1, and strict CLI flags', async () => {
   const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'fastgpt-baidu-'));
   try {
     const snapFile = path.join(tempDir, 'before.json');
@@ -149,40 +190,100 @@ test('main skips cleanly without token, filters industry/removed URLs on diff, a
       ].join('\n')
     );
 
+    // Malformed --max-urls fails before any network call
+    let called = 0;
+    const countFetch = async () => {
+      called += 1;
+      return new Response('{}', { status: 200 });
+    };
+    await assert.rejects(
+      main(['--diff', '--out-dir', outDir, '--before', snapFile, '--max-urls', '1.5'], {
+        env: { BAIDU_PUSH_TOKEN: 'live-token' },
+        fetchImpl: countFetch
+      }),
+      /--max-urls/
+    );
+    await assert.rejects(
+      main(['--diff', '--out-dir', outDir, '--before', snapFile, '--max-urls', '100junk'], {
+        env: { BAIDU_PUSH_TOKEN: 'live-token' },
+        fetchImpl: countFetch
+      }),
+      /--max-urls/
+    );
+    assert.equal(called, 0);
+
+    // Removed flags are rejected by strict parseArgs
+    for (const removedFlag of [
+      ['--diff', '--variant', 'cn', '--out-dir', outDir, '--before', snapFile],
+      ['--diff', '--token', 'abc', '--out-dir', outDir, '--before', snapFile],
+      ['--diff', '--require-token', '--out-dir', outDir, '--before', snapFile],
+      ['--diff', '--include-low-value', '--out-dir', outDir, '--before', snapFile]
+    ]) {
+      await assert.rejects(main(removedFlag, { env: {} }), /Unknown option/);
+    }
+
+    // Skips cleanly when token is unset; dry-run works without token and makes no network call
     assert.equal(
-      await main(['--diff', '--variant', 'cn', '--out-dir', outDir, '--before', snapFile], {
-        env: {}
+      await main(['--diff', '--out-dir', outDir, '--before', snapFile], { env: {}, fetchImpl: countFetch }),
+      0
+    );
+    assert.equal(
+      await main(['--diff', '--out-dir', outDir, '--before', snapFile, '--dry-run'], {
+        env: {},
+        fetchImpl: countFetch
       }),
       0
     );
+    assert.equal(called, 0);
 
+    // Diff submits only added + modified non-low-value URLs
     const submitted = [];
-    const fetchImpl = async (_url, init) => {
-      submitted.push(init.body.trim().split('\n'));
-      return new Response(JSON.stringify({ remain: 98, success: 2 }), {
-        status: 200,
-        headers: { 'content-type': 'application/json' }
-      });
-    };
-
     assert.equal(
-      await main(['--diff', '--variant', 'cn', '--out-dir', outDir, '--before', snapFile], {
+      await main(['--diff', '--out-dir', outDir, '--before', snapFile], {
         env: { BAIDU_PUSH_TOKEN: 'live-token' },
-        fetchImpl,
+        fetchImpl: async (_url, init) => {
+          submitted.push(init.body.trim().split('\n'));
+          return new Response(JSON.stringify({ remain: 98, success: 2 }), { status: 200 });
+        },
         retryDelayMs: 0
       }),
       0
     );
-    // Removed /guide/old and low-value /industry/* /combo/* must not be submitted
     assert.deepEqual(submitted, [
       ['https://fastgpt.cn/compare/dify-vs-fastgpt', 'https://fastgpt.cn/blog/new-post']
     ]);
 
+    // Partial acceptance exits with code 1
+    assert.equal(
+      await main(['--diff', '--out-dir', outDir, '--before', snapFile], {
+        env: { BAIDU_PUSH_TOKEN: 'live-token' },
+        fetchImpl: async () =>
+          new Response(JSON.stringify({ remain: 1, success: 1 }), { status: 200 }),
+        retryDelayMs: 0
+      }),
+      1
+    );
+
+    // Manual --submit --urls works for smoke tests & backfill, and rejects out-of-scope hosts
+    const manualSubmitted = [];
+    assert.equal(
+      await main(['--submit', '--urls', 'https://fastgpt.cn/price'], {
+        env: { BAIDU_PUSH_TOKEN: 'live-token' },
+        fetchImpl: async (_url, init) => {
+          manualSubmitted.push(init.body.trim().split('\n'));
+          return new Response(JSON.stringify({ remain: 97, success: 1 }), { status: 200 });
+        },
+        retryDelayMs: 0
+      }),
+      0
+    );
+    assert.deepEqual(manualSubmitted, [['https://fastgpt.cn/price']]);
+
     await assert.rejects(
-      main(['--submit', '--variant', 'io', '--urls', 'https://fastgpt.io/price'], {
+      main(['--submit', '--urls', 'https://fastgpt.io/price'], {
         env: { BAIDU_PUSH_TOKEN: 'live-token' }
       }),
-      /only supports --variant cn/
+      /Invalid or out-of-scope/
     );
   } finally {
     fs.rmSync(tempDir, { recursive: true, force: true });
@@ -209,6 +310,7 @@ test('production workflows wait for CN rollout before search push and wire verif
   assert.equal(cnJob.steps[indexNowIdx].if, "steps.cn_rollout.outcome == 'success'");
   assert.equal(cnJob.steps[baiduIdx].if, "steps.cn_rollout.outcome == 'success'");
   assert.equal(cnJob.steps[baiduIdx]['continue-on-error'], true);
+  assert.doesNotMatch(cnJob.steps[baiduIdx].run, /--variant/);
 
   const ioWorkflow = yaml.load(
     fs.readFileSync(path.join(ROOT, '.github/workflows/international-worker-release.yml'), 'utf8')

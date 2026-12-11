@@ -8,6 +8,7 @@ import { htmlLangScript } from '@/lib/htmlLang';
 import { contactLinkAttributionScript } from '@/lib/contactLinkAttribution';
 import { topBannerBootstrapScript } from '@/lib/topBannerDismissal';
 import { localeDirections, localeHtmlLangs } from '@/lib/locales';
+import { currentSiteVariant } from '@/lib/siteRouting';
 import '@/styles/globals.css';
 import 'katex/dist/katex.min.css';
 import { Viewport } from 'next';
@@ -28,6 +29,23 @@ const fontDisplay = FontDisplay({
   display: 'swap'
 });
 
+const siteMetadataOther: Record<string, string> = {};
+if (currentSiteVariant === 'cn') {
+  siteMetadataOther['applicable-device'] = 'pc,mobile';
+}
+const baiduSiteVerification = process.env.NEXT_PUBLIC_BAIDU_KEY?.trim();
+if (baiduSiteVerification) {
+  siteMetadataOther['baidu-site-verification'] = baiduSiteVerification;
+}
+const googleSiteVerification = process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION_ID?.trim();
+if (googleSiteVerification) {
+  siteMetadataOther['google-site-verification'] = googleSiteVerification;
+}
+const bingSiteVerification = process.env.NEXT_PUBLIC_BING_VERIFICATION?.trim();
+if (bingSiteVerification) {
+  siteMetadataOther['msvalidate.01'] = bingSiteVerification;
+}
+
 export const metadata = {
   title: siteConfig.name,
   description: siteConfig.description,
@@ -42,14 +60,7 @@ export const metadata = {
   },
   openGraph: siteConfig.openGraph,
   twitter: siteConfig.twitter,
-  other: {
-    'baidu-site-verification': process.env.NEXT_PUBLIC_BAIDU_KEY
-      ? process.env.NEXT_PUBLIC_BAIDU_KEY
-      : '',
-    'google-site-verification': process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION_ID
-      ? process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION_ID
-      : ''
-  }
+  ...(Object.keys(siteMetadataOther).length > 0 ? { other: siteMetadataOther } : {})
 };
 export const viewport: Viewport = {
   themeColor: siteConfig.themeColors

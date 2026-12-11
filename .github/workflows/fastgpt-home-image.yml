@@ -24,7 +24,9 @@ jobs:
     env:
       NEXT_PUBLIC_BAIDU_TONGJI: 49747f8b12850fd2f7824a9b7f3a4467
       NEXT_PUBLIC_CLARITY_TONGJI: ybhfsnxoxi
-      NEXT_PUBLIC_BAIDU_KEY: ${{ secrets.NEXT_PUBLIC_BAIDU_KEY }}
+      NEXT_PUBLIC_BAIDU_KEY: ${{ vars.NEXT_PUBLIC_BAIDU_KEY || secrets.NEXT_PUBLIC_BAIDU_KEY }}
+      NEXT_PUBLIC_GOOGLE_VERIFICATION_ID: ${{ vars.NEXT_PUBLIC_GOOGLE_VERIFICATION_ID || secrets.NEXT_PUBLIC_GOOGLE_VERIFICATION_ID }}
+      NEXT_PUBLIC_BING_VERIFICATION: ${{ vars.NEXT_PUBLIC_BING_VERIFICATION || secrets.NEXT_PUBLIC_BING_VERIFICATION }}
       NEXT_PUBLIC_HOME_URL: ${{ secrets.NEXT_PUBLIC_HOME_URL }}
       NEXT_PUBLIC_SITE_VARIANT: cn
       NEXT_PUBLIC_CN_HOME_URL: https://fastgpt.cn
@@ -124,6 +126,27 @@ jobs:
           printf '%s' "$KUBE_CONFIG" | base64 --decode > "$KUBECONFIG"
           kubectl set image deployment/fastgpt-home "fastgpt-home=$IMAGE_NAME@$IMAGE_DIGEST"
 
+      - name: Wait for CN rollout before search engine push
+        id: cn_rollout
+        continue-on-error: true
+        env:
+          KUBE_CONFIG: ${{ secrets.KUBE_CONFIG }}
+        run: |
+          set -euo pipefail
+          umask 077
+          export KUBECONFIG="$(mktemp)"
+          trap 'rm -f "$KUBECONFIG"' EXIT
+          printf '%s' "$KUBE_CONFIG" | base64 --decode > "$KUBECONFIG"
+          kubectl rollout status deployment/fastgpt-home --timeout=300s
+
       - name: Submit changed CN URLs to IndexNow
+        if: steps.cn_rollout.outcome == 'success'
         continue-on-error: true
         run: node scripts/submit-indexnow.js --diff --variant cn --out-dir .release-artifacts/site/cn-configured/payload/out --before "${{ runner.temp }}/indexnow-cn-before.json"
+
+      - name: Submit changed CN URLs to Baidu
+        if: steps.cn_rollout.outcome == 'success'
+        continue-on-error: true
+        env:
+          BAIDU_PUSH_TOKEN: ${{ secrets.BAIDU_PUSH_TOKEN }}
+        run: node scripts/submit-baidu.js --diff --variant cn --out-dir .release-artifacts/site/cn-configured/payload/out --before "${{ runner.temp }}/indexnow-cn-before.json"

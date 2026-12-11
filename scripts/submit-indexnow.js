@@ -297,6 +297,9 @@ if (require.main === module) {
 module.exports = {
   INDEXNOW_ENDPOINT,
   diffSitemaps,
+  fetchWithRetry,
+  isEligibleUrl,
+  isIndustryUrl,
   loadSitemap,
   main,
   postIndexNow

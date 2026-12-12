@@ -465,6 +465,12 @@ export function normalizeSourcePagePath(value: string | null | undefined): strin
 }
 
 const CONTACT_ROUTE_PATTERN = /(?:^|\/)contact(?:\/embed)?\/?$/i;
+const TRUSTED_DOCS_REFERRER_HOSTS = new Set([
+  'doc.fastgpt.cn',
+  'doc.fastgpt.io',
+  'doc.fastgpt.in',
+  'doc.tryfastgpt.ai'
+]);
 
 function extractPathFromEntryPageUrl(entryPageUrl: string | undefined): string {
   if (!entryPageUrl) return '';
@@ -475,9 +481,11 @@ function extractPathFromEntryPageUrl(entryPageUrl: string | undefined): string {
 
 /**
  * Resolve the submitting trigger page path for CRM `source_page_path`:
- * - Modal triggers record the page where the user opened the dialog.
- * - `/contact` page submissions prefer the forwarded `source_page_path` query param
- *   (or same-origin non-contact referrer), falling back to the current pathname.
+ * - In-page modal triggers record the page where the user opened the dialog.
+ * - Standalone `/contact` and `/contact/embed` submissions (including iframe embeds that render
+ *   `ContactForm` with `variant="modal"` and no `entryPageUrl`) prefer the forwarded
+ *   `source_page_path` query param (or non-contact referrer from the same origin or trusted docs
+ *   hosts when a non-root path is preserved), falling back to the current pathname.
  */
 export function resolveSubmissionSourcePagePath(options?: {
   variant?: 'modal' | 'page';
@@ -488,20 +496,31 @@ export function resolveSubmissionSourcePagePath(options?: {
 
   if (options?.variant === 'modal') {
     const capturedPath = extractPathFromEntryPageUrl(options.entryPageUrl);
-    return capturedPath || currentPath;
+    if (capturedPath) return capturedPath;
+    if (!CONTACT_ROUTE_PATTERN.test(currentPath)) {
+      return currentPath;
+    }
   }
 
   const forwarded = normalizeSourcePagePath(
     new URLSearchParams(window.location.search).get('source_page_path')
   );
-  if (forwarded) return forwarded;
+  if (forwarded && !CONTACT_ROUTE_PATTERN.test(forwarded)) return forwarded;
 
   if (CONTACT_ROUTE_PATTERN.test(currentPath) && typeof document !== 'undefined' && document.referrer) {
     try {
       const refUrl = new URL(document.referrer);
-      if (refUrl.origin === window.location.origin) {
+      const isSameOrigin = refUrl.origin === window.location.origin;
+      const isTrustedDocsHost =
+        (refUrl.protocol === 'https:' || refUrl.protocol === 'http:') &&
+        TRUSTED_DOCS_REFERRER_HOSTS.has(refUrl.hostname.toLowerCase());
+      if (isSameOrigin || isTrustedDocsHost) {
         const refPath = normalizeSourcePagePath(refUrl.pathname);
-        if (refPath && !CONTACT_ROUTE_PATTERN.test(refPath)) {
+        if (
+          refPath &&
+          !CONTACT_ROUTE_PATTERN.test(refPath) &&
+          (isSameOrigin || refPath !== '/')
+        ) {
           return refPath;
         }
       }

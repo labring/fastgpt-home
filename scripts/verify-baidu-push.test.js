@@ -1,0 +1,321 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
+const test = require('node:test');
+const yaml = require('js-yaml');
+const {
+  BAIDU_PUSH_ENDPOINT,
+  isLowValueBaiduUrl,
+  main,
+  parseMaxUrls,
+  postBaiduPush,
+  redactToken,
+  selectBaiduUrls
+} = require('./submit-baidu');
+
+const ROOT = path.resolve(__dirname, '..');
+
+test('isLowValueBaiduUrl filters programmatic industry and combo subpages while keeping hubs and core pages', () => {
+  assert.equal(isLowValueBaiduUrl('https://fastgpt.cn/industry/finance-d007-c047-f007'), true);
+  assert.equal(isLowValueBaiduUrl('https://fastgpt.cn/combo/fastgpt-qwen'), true);
+  assert.equal(isLowValueBaiduUrl('https://fastgpt.cn/combo'), true);
+  assert.equal(isLowValueBaiduUrl('https://fastgpt.cn/industry'), false);
+  assert.equal(isLowValueBaiduUrl('https://fastgpt.cn/compare/dify-vs-fastgpt'), false);
+  assert.equal(isLowValueBaiduUrl('https://fastgpt.cn/price'), false);
+});
+
+test('parseMaxUrls accepts positive integers within 1..2000 and rejects malformed values', () => {
+  assert.equal(parseMaxUrls(undefined), 100);
+  assert.equal(parseMaxUrls('1'), 1);
+  assert.equal(parseMaxUrls('2000'), 2000);
+  for (const invalid of ['', '0', '-5', '1.5', '100junk', '2001', 'NaN', '1e2']) {
+    assert.throws(() => parseMaxUrls(invalid), /--max-urls/, `Expected rejection for ${invalid}`);
+  }
+});
+
+test('selectBaiduUrls prioritizes commercial and editorial pages, drops low-value URLs, and caps quota', () => {
+  const result = selectBaiduUrls(
+    [
+      'https://fastgpt.cn/faq/a',
+      'https://fastgpt.cn/industry/finance-d001-c001-f001',
+      'https://fastgpt.cn/combo/foo',
+      'https://fastgpt.cn/guide/rag-deploy',
+      'https://fastgpt.cn/compare/dify-vs-fastgpt',
+      'https://fastgpt.cn/price',
+      'https://fastgpt.io/price',
+      'https://fastgpt.cn/price?utm_source=baidu'
+    ],
+    'fastgpt.cn',
+    { maxUrls: 3 }
+  );
+
+  assert.equal(result.filteredOut, 2);
+  assert.equal(result.total, 4);
+  assert.equal(result.truncated, 1);
+  assert.deepEqual(result.urls, [
+    'https://fastgpt.cn/compare/dify-vs-fastgpt',
+    'https://fastgpt.cn/price',
+    'https://fastgpt.cn/guide/rag-deploy'
+  ]);
+});
+
+test('postBaiduPush verifies strict JSON acceptance, distinguishes partial acceptance, retries 5xx, and redacts token', async () => {
+  const secretToken = 'baidu-secret-token-xyz';
+  const urls = ['https://fastgpt.cn/price', 'https://fastgpt.cn/compare/dify-vs-fastgpt'];
+
+  // 1. Retries 503 and succeeds only when all requested URLs are accepted
+  const requests = [];
+  const ok = await postBaiduPush({
+    site: 'https://fastgpt.cn',
+    token: secretToken,
+    urls,
+    fetchImpl: async (url, init) => {
+      requests.push({ url, body: init.body });
+      if (requests.length === 1) return new Response('busy', { status: 503 });
+      return new Response(JSON.stringify({ remain: 95, success: 2 }), {
+        status: 200,
+        headers: { 'content-type': 'application/json' }
+      });
+    },
+    retries: 2,
+    retryDelayMs: 0
+  });
+  assert.equal(ok.status, 'submitted');
+  assert.equal(ok.submitted, 2);
+  assert.equal(ok.remain, 95);
+  assert.equal(requests.length, 2);
+  assert.equal(
+    requests[0].url,
+    `${BAIDU_PUSH_ENDPOINT}?site=${encodeURIComponent('https://fastgpt.cn')}&token=${secretToken}`
+  );
+  assert.equal(requests[0].body, `${urls.join('\n')}\n`);
+
+  // 2. Non-JSON, empty object, missing/invalid success, 2xx error field, and success=0 must fail
+  const invalidBodies = [
+    '<html>proxy error</html>',
+    '{}',
+    JSON.stringify({ remain: 100 }),
+    JSON.stringify({ error: 401, message: `bad token ${secretToken}` }),
+    JSON.stringify({ success: -1 }),
+    JSON.stringify({ success: 1.5 }),
+    JSON.stringify({ success: '2' }),
+    JSON.stringify({ success: 3 }),
+    JSON.stringify({ success: 0, remain: 0 }),
+    JSON.stringify({ success: 2, not_valid: 'malformed' })
+  ];
+  for (const body of invalidBodies) {
+    const res = await postBaiduPush({
+      site: 'https://fastgpt.cn',
+      token: secretToken,
+      urls,
+      fetchImpl: async () => new Response(body, { status: 200 }),
+      retries: 0,
+      retryDelayMs: 0
+    });
+    assert.equal(res.status, 'failed', `Expected failed for body: ${body}`);
+    assert.equal(res.submitted, 0, `Expected submitted=0 for body: ${body}`);
+    assert.ok(!res.error.includes(secretToken));
+  }
+
+  // 3. Partial acceptance preserves accepted count and reports status=partial
+  const partial = await postBaiduPush({
+    site: 'https://fastgpt.cn',
+    token: secretToken,
+    urls,
+    fetchImpl: async () =>
+      new Response(
+        JSON.stringify({
+          remain: 94,
+          success: 1,
+          not_valid: ['https://fastgpt.cn/compare/dify-vs-fastgpt']
+        }),
+        { status: 200 }
+      ),
+    retries: 0,
+    retryDelayMs: 0
+  });
+  assert.equal(partial.status, 'partial');
+  assert.equal(partial.submitted, 1);
+  assert.equal(partial.notValid, 1);
+  assert.equal(partial.remain, 94);
+
+  // 4. HTTP 401 stops without retry and redacts token
+  let unauthorizedCalls = 0;
+  const failed = await postBaiduPush({
+    site: 'https://fastgpt.cn',
+    token: secretToken,
+    urls: [urls[0]],
+    fetchImpl: async () => {
+      unauthorizedCalls += 1;
+      return new Response(`invalid token ${secretToken}`, { status: 401 });
+    },
+    retries: 2,
+    retryDelayMs: 0
+  });
+  assert.equal(failed.status, 'failed');
+  assert.equal(failed.httpStatus, 401);
+  assert.equal(unauthorizedCalls, 1);
+  assert.ok(!failed.error.includes(secretToken));
+  assert.equal(
+    redactToken('http://data.zz.baidu.com/urls?site=a&token=secret123', 'secret123'),
+    'http://data.zz.baidu.com/urls?site=a&token=<redacted>'
+  );
+});
+
+test('main handles diff, manual --submit, dry-run, token skip, partial exit code 1, and strict CLI flags', async () => {
+  const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'fastgpt-baidu-'));
+  try {
+    const snapFile = path.join(tempDir, 'before.json');
+    fs.writeFileSync(
+      snapFile,
+      JSON.stringify({
+        'https://fastgpt.cn/': null,
+        'https://fastgpt.cn/guide/old': '2026-10-01',
+        'https://fastgpt.cn/compare/dify-vs-fastgpt': '2026-10-01'
+      })
+    );
+    const outDir = path.join(tempDir, 'out');
+    fs.mkdirSync(outDir);
+    fs.writeFileSync(
+      path.join(outDir, 'sitemap.xml'),
+      [
+        '<urlset>',
+        '  <url><loc>https://fastgpt.cn/</loc></url>',
+        '  <url><loc>https://fastgpt.cn/compare/dify-vs-fastgpt</loc><lastmod>2026-12-11</lastmod></url>',
+        '  <url><loc>https://fastgpt.cn/blog/new-post</loc><lastmod>2026-12-11</lastmod></url>',
+        '  <url><loc>https://fastgpt.cn/industry/finance-d001-c001-f001</loc><lastmod>2026-12-11</lastmod></url>',
+        '  <url><loc>https://fastgpt.cn/combo/foo</loc><lastmod>2026-12-11</lastmod></url>',
+        '</urlset>'
+      ].join('\n')
+    );
+
+    // Malformed --max-urls fails before any network call
+    let called = 0;
+    const countFetch = async () => {
+      called += 1;
+      return new Response('{}', { status: 200 });
+    };
+    await assert.rejects(
+      main(['--diff', '--out-dir', outDir, '--before', snapFile, '--max-urls', '1.5'], {
+        env: { BAIDU_PUSH_TOKEN: 'live-token' },
+        fetchImpl: countFetch
+      }),
+      /--max-urls/
+    );
+    await assert.rejects(
+      main(['--diff', '--out-dir', outDir, '--before', snapFile, '--max-urls', '100junk'], {
+        env: { BAIDU_PUSH_TOKEN: 'live-token' },
+        fetchImpl: countFetch
+      }),
+      /--max-urls/
+    );
+    assert.equal(called, 0);
+
+    // Removed flags are rejected by strict parseArgs
+    for (const removedFlag of [
+      ['--diff', '--variant', 'cn', '--out-dir', outDir, '--before', snapFile],
+      ['--diff', '--token', 'abc', '--out-dir', outDir, '--before', snapFile],
+      ['--diff', '--require-token', '--out-dir', outDir, '--before', snapFile],
+      ['--diff', '--include-low-value', '--out-dir', outDir, '--before', snapFile]
+    ]) {
+      await assert.rejects(main(removedFlag, { env: {} }), /Unknown option/);
+    }
+
+    // Skips cleanly when token is unset; dry-run works without token and makes no network call
+    assert.equal(
+      await main(['--diff', '--out-dir', outDir, '--before', snapFile], { env: {}, fetchImpl: countFetch }),
+      0
+    );
+    assert.equal(
+      await main(['--diff', '--out-dir', outDir, '--before', snapFile, '--dry-run'], {
+        env: {},
+        fetchImpl: countFetch
+      }),
+      0
+    );
+    assert.equal(called, 0);
+
+    // Diff submits only added + modified non-low-value URLs
+    const submitted = [];
+    assert.equal(
+      await main(['--diff', '--out-dir', outDir, '--before', snapFile], {
+        env: { BAIDU_PUSH_TOKEN: 'live-token' },
+        fetchImpl: async (_url, init) => {
+          submitted.push(init.body.trim().split('\n'));
+          return new Response(JSON.stringify({ remain: 98, success: 2 }), { status: 200 });
+        },
+        retryDelayMs: 0
+      }),
+      0
+    );
+    assert.deepEqual(submitted, [
+      ['https://fastgpt.cn/compare/dify-vs-fastgpt', 'https://fastgpt.cn/blog/new-post']
+    ]);
+
+    // Partial acceptance exits with code 1
+    assert.equal(
+      await main(['--diff', '--out-dir', outDir, '--before', snapFile], {
+        env: { BAIDU_PUSH_TOKEN: 'live-token' },
+        fetchImpl: async () =>
+          new Response(JSON.stringify({ remain: 1, success: 1 }), { status: 200 }),
+        retryDelayMs: 0
+      }),
+      1
+    );
+
+    // Manual --submit --urls works for smoke tests & backfill, and rejects out-of-scope hosts
+    const manualSubmitted = [];
+    assert.equal(
+      await main(['--submit', '--urls', 'https://fastgpt.cn/price'], {
+        env: { BAIDU_PUSH_TOKEN: 'live-token' },
+        fetchImpl: async (_url, init) => {
+          manualSubmitted.push(init.body.trim().split('\n'));
+          return new Response(JSON.stringify({ remain: 97, success: 1 }), { status: 200 });
+        },
+        retryDelayMs: 0
+      }),
+      0
+    );
+    assert.deepEqual(manualSubmitted, [['https://fastgpt.cn/price']]);
+
+    await assert.rejects(
+      main(['--submit', '--urls', 'https://fastgpt.io/price'], {
+        env: { BAIDU_PUSH_TOKEN: 'live-token' }
+      }),
+      /Invalid or out-of-scope/
+    );
+  } finally {
+    fs.rmSync(tempDir, { recursive: true, force: true });
+  }
+});
+
+test('production workflows wait for CN rollout before search push and wire verification env vars', () => {
+  const cnWorkflow = yaml.load(
+    fs.readFileSync(path.join(ROOT, '.github/workflows/fastgpt-home-image.yml'), 'utf8')
+  );
+  const cnJob = cnWorkflow.jobs['build-fastgpt-landingpage-images'];
+  assert.ok(cnJob.env.NEXT_PUBLIC_GOOGLE_VERIFICATION_ID);
+  assert.ok(cnJob.env.NEXT_PUBLIC_BING_VERIFICATION);
+  assert.ok(cnJob.env.NEXT_PUBLIC_BAIDU_KEY);
+
+  const rolloutIdx = cnJob.steps.findIndex((s) => s.id === 'cn_rollout');
+  const indexNowIdx = cnJob.steps.findIndex((s) => s.name === 'Submit changed CN URLs to IndexNow');
+  const baiduIdx = cnJob.steps.findIndex((s) => s.name === 'Submit changed CN URLs to Baidu');
+  assert.ok(rolloutIdx >= 0, 'Missing cn_rollout wait step');
+  assert.ok(indexNowIdx > rolloutIdx, 'IndexNow must run after cn_rollout');
+  assert.ok(baiduIdx > rolloutIdx, 'Baidu push must run after cn_rollout');
+  assert.equal(cnJob.steps[rolloutIdx]['continue-on-error'], true);
+  assert.match(cnJob.steps[rolloutIdx].run, /kubectl rollout status deployment\/fastgpt-home/);
+  assert.equal(cnJob.steps[indexNowIdx].if, "steps.cn_rollout.outcome == 'success'");
+  assert.equal(cnJob.steps[baiduIdx].if, "steps.cn_rollout.outcome == 'success'");
+  assert.equal(cnJob.steps[baiduIdx]['continue-on-error'], true);
+  assert.doesNotMatch(cnJob.steps[baiduIdx].run, /--variant/);
+
+  const ioWorkflow = yaml.load(
+    fs.readFileSync(path.join(ROOT, '.github/workflows/international-worker-release.yml'), 'utf8')
+  );
+  const ioJob = ioWorkflow.jobs.deploy;
+  assert.ok(ioJob.env.NEXT_PUBLIC_BING_VERIFICATION);
+  assert.ok(ioJob.env.NEXT_PUBLIC_GOOGLE_VERIFICATION_ID);
+});

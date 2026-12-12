@@ -65,3 +65,16 @@ test('root layout and 404 post-build cleanup enforce a single robots meta tag', 
     /variant === 'preview' \? 'noindex, nofollow' : 'noindex, follow'/
   );
 });
+
+test('root layout scopes applicable-device to CN and wires optional search engine verification metas', () => {
+  const layout = read('src/app/layout.tsx');
+
+  assert.match(layout, /currentSiteVariant === 'cn'/);
+  assert.match(layout, /siteMetadataOther\['applicable-device'\] = 'pc,mobile'/);
+  assert.match(layout, /NEXT_PUBLIC_BAIDU_KEY/);
+  assert.match(layout, /siteMetadataOther\['baidu-site-verification'\]/);
+  assert.match(layout, /NEXT_PUBLIC_GOOGLE_VERIFICATION_ID/);
+  assert.match(layout, /siteMetadataOther\['google-site-verification'\]/);
+  assert.match(layout, /NEXT_PUBLIC_BING_VERIFICATION/);
+  assert.match(layout, /siteMetadataOther\['msvalidate\.01'\]/);
+});

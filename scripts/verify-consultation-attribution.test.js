@@ -1278,3 +1278,69 @@ test('contactLinkAttribution forwards source_page_path from upstream pages and C
   assert.equal(modalRequests[0].source_page_path, '/faq/how-to-check-the-number');
   assert.equal(modalRequests[0].first_landing_url, 'https://fastgpt.cn/faq/how-to-check-the-number');
 });
+
+test('/contact/embed preserves forwarded source_page_path and trusted docs referrers without collapsing to /contact/embed', async () => {
+  // 1. Docs iframe passes source_page_path query param to /contact/embed (which uses variant="modal" without rybbitConsultCapture)
+  const queryEnv = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+  queryEnv.window.location = new URL(
+    'https://fastgpt.cn/contact/embed?source=docs&utm_source=docs&utm_medium=referral&source_page_path=%2Fself-host%2Fdeploy%2Fdocker'
+  );
+  queryEnv.document.referrer = 'https://doc.fastgpt.cn/';
+  const queryRequests = [];
+  queryEnv.mocks['@/lib/fetchWithTimeout'] = {
+    fetchWithTimeout: async (url, options) => {
+      if (url.endsWith('/contacts/submit')) queryRequests.push(JSON.parse(options.body));
+      return { ok: true, json: async () => ({ submission_id: 'embed-1' }) };
+    }
+  };
+  await renderForm(queryEnv, { variant: 'modal' }).submit();
+  assert.equal(queryRequests.length, 1);
+  assert.equal(queryRequests[0].source, 'docs');
+  assert.equal(queryRequests[0].source_page_path, '/self-host/deploy/docker');
+
+  // 2. Full docs URL passed via source_page_path is normalized to its pathname
+  const fullUrlEnv = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+  fullUrlEnv.window.location = new URL(
+    'https://fastgpt.cn/zh/contact/embed?source=docs&source_page_path=https%3A%2F%2Fdoc.fastgpt.cn%2Fguide%2Fgetting-started%3Ftab%3D1'
+  );
+  const fullUrlRequests = [];
+  fullUrlEnv.mocks['@/lib/fetchWithTimeout'] = {
+    fetchWithTimeout: async (url, options) => {
+      if (url.endsWith('/contacts/submit')) fullUrlRequests.push(JSON.parse(options.body));
+      return { ok: true, json: async () => ({ submission_id: 'embed-2' }) };
+    }
+  };
+  await renderForm(fullUrlEnv, { variant: 'modal' }).submit();
+  assert.equal(fullUrlRequests.length, 1);
+  assert.equal(fullUrlRequests[0].source_page_path, '/guide/getting-started');
+
+  // 3. Trusted docs referrer with a non-root path works as fallback when source_page_path query is absent
+  const refPathEnv = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+  refPathEnv.window.location = new URL('https://fastgpt.cn/contact/embed?source=docs');
+  refPathEnv.document.referrer = 'https://doc.fastgpt.cn/guide/version/commercial';
+  const refPathRequests = [];
+  refPathEnv.mocks['@/lib/fetchWithTimeout'] = {
+    fetchWithTimeout: async (url, options) => {
+      if (url.endsWith('/contacts/submit')) refPathRequests.push(JSON.parse(options.body));
+      return { ok: true, json: async () => ({ submission_id: 'embed-3' }) };
+    }
+  };
+  await renderForm(refPathEnv, { variant: 'modal' }).submit();
+  assert.equal(refPathRequests.length, 1);
+  assert.equal(refPathRequests[0].source_page_path, '/guide/version/commercial');
+
+  // 4. Cross-origin origin-only referrer (strict-origin-when-cross-origin) must NOT misattribute to '/'
+  const originOnlyEnv = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+  originOnlyEnv.window.location = new URL('https://fastgpt.cn/contact/embed?source=docs');
+  originOnlyEnv.document.referrer = 'https://doc.fastgpt.cn/';
+  const originOnlyRequests = [];
+  originOnlyEnv.mocks['@/lib/fetchWithTimeout'] = {
+    fetchWithTimeout: async (url, options) => {
+      if (url.endsWith('/contacts/submit')) originOnlyRequests.push(JSON.parse(options.body));
+      return { ok: true, json: async () => ({ submission_id: 'embed-4' }) };
+    }
+  };
+  await renderForm(originOnlyEnv, { variant: 'modal' }).submit();
+  assert.equal(originOnlyRequests.length, 1);
+  assert.equal(originOnlyRequests[0].source_page_path, '/contact/embed');
+});

@@ -1,0 +1,42 @@
+---
+title: Deployment Ownership and API Responsibility Hub for Multi-Department AI Agents
+slug: /en/guide/multi-department-agent-deployment-api-ownership
+page_type: hub
+source: https://doc.fastgpt.io/guide/build/workflow/intro
+source_type: 深度场景内容
+meta_title: Multi-Department AI Agent Deployment Ownership Hub
+meta_description: Guide to deployment ownership, permissions, workflow branches, dataset search, capacity checks, and HTTP API contracts for enterprise AI agents.
+delivery_metadata: {"source_front_matter":{"task_id":"W21-hub-02","article_id":"W21-hub-02-en","language":"en","content_type":"hub","product_version":"v4.18.0","review_date":"2026-12-07","translation_group":"multi-department-agent-deployment-api-ownership","source_file":"聚合导航-W21/英文/W21-hub-02-en.md","sha256":"addb1ba07ef15aca4c8c6854be3f0161b311ca51381ef5d765b3fc9faf65c4dd","meta_title":"Multi-Department AI Agent Deployment Ownership Hub","meta_description":"Guide to deployment ownership, permissions, workflow branches, dataset search, capacity checks, and HTTP API contracts for enterprise AI agents.","paired_zh_sha256":"fed1c8b79dac887dc28f460b81d051619139c799508d981345e619fe3c12f6ab"},"editorial_notes":["**Source**: \"Deployment Ownership and API Responsibility Hub for Multi-Department AI Agents\" is compiled and verified against FastGPT v4.18.0 official documentation as of 2026-12-07; actual behavior depends on deployment version and configuration."]}
+schema_type: Article
+date_modified: 2026-12-07
+---
+
+# Deployment Ownership and API Responsibility Hub for Multi-Department AI Agents
+
+When enterprise agents for policy questions, employee assistance, and consultation bots are rolled out across departments, responsibilities should be organized around reusable assets, branch orchestration, permission boundaries, deployment components, and API obligations. Before private deployment of a knowledge base tool, technical teams should confirm source business materials, application design, model and vector-store capacity, calling identities, and field contracts. Business departments provide trusted policies, product information, and service scripts, and specify what may be retrieved, cited, and answered externally. In FastGPT v4.18.0, workflows are driven by a graph scheduling engine; the dataset search node can select one or more knowledge bases using the same embedding model, while the HTTP node can call external addresses and reference runtime variables. These official documents provide the basis for reuse, branching, and API integration.
+
+## Division Pages by Reuse Objective
+
+Applicable scenario: one corporate information set serves HR, administration, sales, customer service, and other applications, while each department keeps independent prompts, retrieval scope, and response tone. Preparation covers department material catalogs, owners, update frequency, knowledge-base partitioning, embedding-model consistency, and sensitivity classification. Key checks confirm the knowledge bases used by each app, retrieved content, citation limits, empty-result handling, and document-processing completion. Claims of benefit should come from original policies, product manuals, ticket records, or explicit application design, rather than abstract concepts alone. For further reading, [Workflow Core Mechanics and Scheduling Principles](https://doc.fastgpt.io/guide/build/workflow/intro) explains node dependencies, concurrent execution, and skip propagation.
+
+## Process Design Pages by Branch Orchestration
+
+Applicable scenario: an employee assistant distinguishes travel, reimbursement, onboarding, and contract questions, while a consultation bot routes customer intent to knowledge answers, human handoff, or fixed replies. Preparation includes classification rules, branch conditions, default replies, follow-up question strategy, and exception-handling language. Key checks trace each canvas connection through waiting, active, and skipped states; verify cascading effects when a classifier or condition path is not selected; and determine whether concurrent independent nodes alter external write order. When departments share a main flow, common identity, logging, retrieval, and reply nodes can be centralized, while department differences remain in conditional branches, variables, and knowledge-base scope.
+
+## Retrieval Verification Pages by Permission Boundary
+
+Applicable scenario: departments may access only authorized materials, or collection tags restrict retrieval within one knowledge base. Preparation includes department-to-person mapping, knowledge-base authorization lists, collection tags, calling accounts, model quotas, and retrieval test questions. Key checks confirm that the calling identity has access to the knowledge base, model, and related services; validate tag-filter fields and operators; and verify that unauthorized materials never appear in citation arrays. The dataset search node supports retrieval string arrays, tag filtering, similarity thresholds, reranking, and query expansion. An empty array means no usable chunk exists, but the workflow can continue through a judge into a follow-up question or fixed-reply branch. Configuration details are available in [Dataset search Workflow Node](https://doc.fastgpt.io/guide/build/workflow/nodes/dataset_search).
+
+## Capacity Confirmation Pages by Deployment Component Inventory
+
+Applicable scenario: technical teams evaluate private deployment of an AI knowledge base or expand a pilot to more departments. Preparation includes business concurrency, document scale, vector dimensions, retrieval-latency targets, model-provider accounts, object storage, databases, and vector-store options. Key checks produce a deployment component inventory that records Web, API, database, vector store, object storage, model service, workflow runtime, and network entry items. Capacity is assessed from load-test results. PgVector's default single-container baseline supports million-scale vectors and roughly five-million-scale text entries; Milvus must be version 2.5.16 or later and supports ten-million-scale vectors and more than ten-million-scale text entries. Model providers are configured under Admin, Model Providers; keys, quotas, availability, and department access policies should be checked.
+
+## Integration Pages by API Identity and Field Specification
+
+Applicable scenario: agents must call approval, ticket, CRM, appointment, order, or unified identity APIs. Preparation includes endpoint URL, method, Params, Headers, Body, authentication method, field types, required fields, error codes, timeout, and retry conventions. Key checks establish a connection record covering component, data flow, calling identity, and API acceptance. The component identifies a workflow node or external system; data flow lists request and response fields; calling identity records the user, application, or service credential; API acceptance records the counterpart system's validation result and returned identifier. The HTTP node follows usage patterns similar to Postman or Apifox and can reference system variables such as userId, appId, chatId, variables, cTime, and histories, plus upstream outputs, in URLs, headers, params, and bodies. Field contracts can be checked in [HTTP Request Workflow Node](https://doc.fastgpt.io/guide/build/workflow/nodes/http).
+
+## Acceptance Record Pages by Implementation Validation
+
+Applicable scenario: an open-source knowledge-base product enters enterprise pilot acceptance, and “can answer” must be refined into traceable evidence for deployment, permissions, and interfaces. Preparation includes department test accounts, representative questions, source-material versions, knowledge-base processing records, API test cases, branch screenshots, and run details. Key checks use the same question with authorized and unauthorized identities, use empty-result questions to validate branches, and use external write APIs to validate field mapping and acceptance responses. The component inventory, data flows, calling identities, and API acceptance records are then linked to the specific application version. Every judgment should retain an official release source, actual configuration page, or run detail so operations, business teams, and interface providers can collaborate using the same evidence.
+
+Deployment behavior and permissions depend on your FastGPT version and configuration.

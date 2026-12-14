@@ -177,14 +177,16 @@ function renderForm(env, props = {}, initialValues = {}) {
     return [node, ...[node.props?.children].flat(Infinity).flatMap(fields)];
   }
   for (const { type, props: field } of fields(render())) {
-    if (type === 'input' && field.type === 'text') {
+    if (type === 'input' && ['text', 'tel', 'email'].includes(field.type)) {
       field.onChange({
         target: {
           value:
             field.name in initialValues
               ? initialValues[field.name]
               : field.name === 'phone'
-              ? 'test@example.test'
+              ? '13800138000'
+              : field.name === 'email'
+              ? ''
               : 'Example'
         }
       });
@@ -809,9 +811,9 @@ function collectNodes(node) {
   return [node, ...[node.props?.children].flat(Infinity).flatMap(collectNodes)];
 }
 
-test('isValidContact matches CRM validation for domestic, international, landline, fullwidth, and email values', () => {
+test('isValidPhone and isValidEmail match CRM validation for phone-only and optional email fields', () => {
   const env = browser();
-  const { isValidContact } = env.load('src/lib/contactSubmission.ts');
+  const { isValidPhone, isValidEmail } = env.load('src/lib/contactSubmission.ts');
   for (const valid of [
     '13800138000',
     '+86 138-0013-8000',
@@ -822,10 +824,9 @@ test('isValidContact matches CRM validation for domestic, international, landlin
     '021-88881234',
     '0755-88881234',
     '（010）66668888',
-    '400-800-1234',
-    'sales@example.com'
+    '400-800-1234'
   ]) {
-    assert.equal(isValidContact(valid), true, `expected valid: ${valid}`);
+    assert.equal(isValidPhone(valid), true, `expected valid phone: ${valid}`);
   }
   for (const invalid of [
     '',
@@ -834,15 +835,25 @@ test('isValidContact matches CRM validation for domestic, international, landlin
     '123456',
     '0000000000',
     '010-12345',
+    'sales@example.com',
     'sales@example',
     '@example.com'
   ]) {
-    assert.equal(isValidContact(invalid), false, `expected invalid: ${invalid}`);
+    assert.equal(isValidPhone(invalid), false, `expected invalid phone: ${invalid}`);
+  }
+  for (const valid of ['sales@example.com', '  alice.smith+biz@company.co.uk  ']) {
+    assert.equal(isValidEmail(valid), true, `expected valid email: ${valid}`);
+  }
+  for (const invalid of ['', '   ', '13800138000', 'sales@example', '@example.com']) {
+    assert.equal(isValidEmail(invalid), false, `expected invalid email: ${invalid}`);
   }
 });
 
-test('ContactForm accepts landlines and fullwidth international phone numbers on submit', async () => {
-  for (const phone of ['021-88881234', '＋86 138－0013－8000']) {
+test('ContactForm accepts landlines, fullwidth international phones, and optional email on submit while blocking invalid email or email-in-phone', async () => {
+  for (const [phone, email, expectedEmail] of [
+    ['021-88881234', '', null],
+    ['＋86 138－0013－8000', '  sales@example.com  ', 'sales@example.com']
+  ]) {
     const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
     const requests = [];
     env.mocks['@/lib/fetchWithTimeout'] = {
@@ -851,15 +862,38 @@ test('ContactForm accepts landlines and fullwidth international phone numbers on
         return { ok: true, status: 201, json: async () => ({ submission_id: 'sub-1' }) };
       }
     };
-    const form = renderForm(env, {}, { phone });
+    const form = renderForm(env, {}, { phone, email });
     await form.submit();
     assert.equal(requests.length, 1, phone);
     assert.equal(requests[0].phone, phone);
+    assert.equal(requests[0].email, expectedEmail);
     assert.equal(form.render().props.role, 'status', phone);
+  }
+
+  for (const [values, expectedInvalidField] of [
+    [{ phone: 'sales@example.com', email: '' }, 'phone'],
+    [{ phone: '13800138000', email: 'not-an-email' }, 'email']
+  ]) {
+    const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+    const requests = [];
+    env.mocks['@/lib/fetchWithTimeout'] = {
+      fetchWithTimeout: async (url, options) => {
+        if (url.endsWith('/contacts/submit')) requests.push(JSON.parse(options.body));
+        return { ok: true, status: 201, json: async () => ({ submission_id: 'sub-blocked' }) };
+      }
+    };
+    const form = renderForm(env, {}, values);
+    await form.submit();
+    assert.equal(requests.length, 0, expectedInvalidField);
+    const nodes = collectNodes(form.render());
+    const targetInput = nodes.find(
+      (node) => node.type === 'input' && node.props?.name === expectedInvalidField
+    );
+    assert.equal(targetInput.props['aria-invalid'], true, expectedInvalidField);
   }
 });
 
-test('ContactForm surfaces zh CRM 429 and 422 details and highlights phone errors', async () => {
+test('ContactForm surfaces zh CRM 429 and 422 details and highlights phone or email errors', async () => {
   {
     const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
     env.mocks['@/lib/fetchWithTimeout'] = {
@@ -879,7 +913,7 @@ test('ContactForm surfaces zh CRM 429 and 422 details and highlights phone error
   }
 
   for (const detail of [
-    '请输入有效的手机号或邮箱',
+    '请输入有效的手机号或电话号码',
     [{ loc: ['body', 'phone'], msg: 'invalid phone' }]
   ]) {
     const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
@@ -894,16 +928,38 @@ test('ContactForm surfaces zh CRM 429 and 422 details and highlights phone error
     await form.submit();
     const nodes = collectNodes(form.render());
     const alert = nodes.find((node) => node.type === 'div' && node.props?.role === 'alert');
-    assert.match(JSON.stringify(alert), /请输入有效的手机号或邮箱/);
+    assert.match(JSON.stringify(alert), /请输入有效的手机号或电话号码/);
     const phoneInput = nodes.find((node) => node.type === 'input' && node.props?.name === 'phone');
     assert.equal(phoneInput.props['aria-invalid'], true);
+  }
+
+  for (const detail of [
+    '请输入有效的邮箱地址',
+    [{ loc: ['body', 'email'], msg: 'invalid email' }]
+  ]) {
+    const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+    env.mocks['@/lib/fetchWithTimeout'] = {
+      fetchWithTimeout: async () => ({
+        ok: false,
+        status: 422,
+        json: async () => ({ detail })
+      })
+    };
+    const form = renderForm(env, {}, { email: 'sales@example.com' });
+    await form.submit();
+    const nodes = collectNodes(form.render());
+    const alert = nodes.find((node) => node.type === 'div' && node.props?.role === 'alert');
+    assert.match(JSON.stringify(alert), /请输入有效的邮箱地址/);
+    const emailInput = nodes.find((node) => node.type === 'input' && node.props?.name === 'email');
+    assert.equal(emailInput.props['aria-invalid'], true);
   }
 });
 
 test('ContactForm localizes CRM 422 and 429 errors for non-zh locales without leaking Chinese detail', async () => {
-  for (const [status, detail, expectedPattern, expectPhoneInvalid] of [
-    [429, '24 小时内最多提交 5 次咨询，请稍后再试', /Too many submissions/i, false],
-    [422, '请输入有效的手机号或邮箱', /valid phone number or email/i, true]
+  for (const [status, detail, expectedPattern, expectPhoneInvalid, expectEmailInvalid] of [
+    [429, '24 小时内最多提交 5 次咨询，请稍后再试', /Too many submissions/i, false, false],
+    [422, '请输入有效的手机号或电话号码', /valid phone number/i, true, false],
+    [422, '请输入有效的邮箱地址', /valid email address/i, false, true]
   ]) {
     const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
     env.mocks['@/lib/fetchWithTimeout'] = {
@@ -922,7 +978,9 @@ test('ContactForm localizes CRM 422 and 429 errors for non-zh locales without le
     assert.match(alertText, expectedPattern);
     assert.doesNotMatch(alertText, /[\u4e00-\u9fff]/);
     const phoneInput = nodes.find((node) => node.type === 'input' && node.props?.name === 'phone');
+    const emailInput = nodes.find((node) => node.type === 'input' && node.props?.name === 'email');
     assert.equal(phoneInput.props['aria-invalid'], expectPhoneInvalid);
+    assert.equal(emailInput.props['aria-invalid'], expectEmailInvalid);
   }
 });
 
@@ -937,6 +995,7 @@ test('resolveCrmSubmitError bounds hanging 422 and 429 error body reads', async 
         genericError: 'generic',
         rateLimitError: 'rate-limit',
         phoneError: 'phone',
+        emailError: 'email',
         bodyTimeoutMs: 20
       }
     ),
@@ -945,9 +1004,10 @@ test('resolveCrmSubmitError bounds hanging 422 and 429 error body reads', async 
   assert.notEqual(outcome, 'timed-out');
   assert.equal(outcome.message, 'rate-limit');
   assert.equal(outcome.invalidPhone, false);
+  assert.equal(outcome.invalidEmail, false);
 });
 
-test('ContactForm renders 5 streamlined fields and submits nulls for removed CRM fields', async () => {
+test('ContactForm renders required phone plus optional email fields and submits nulls for removed CRM fields', async () => {
   const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
   const requests = [];
   env.mocks['@/lib/fetchWithTimeout'] = {
@@ -965,10 +1025,22 @@ test('ContactForm renders 5 streamlined fields and submits nulls for removed CRM
     false,
     'ContactForm should no longer render custom or native select dropdowns'
   );
-  const textNames = nodes
-    .filter((node) => node.type === 'input' && node.props?.type === 'text')
-    .map((node) => node.props.name);
-  assert.deepEqual(textNames, ['name', 'phone', 'company']);
+  const textInputs = nodes.filter(
+    (node) => node.type === 'input' && ['text', 'tel', 'email'].includes(node.props?.type)
+  );
+  assert.deepEqual(
+    textInputs.map((node) => ({
+      name: node.props.name,
+      type: node.props.type,
+      required: Boolean(node.props.required)
+    })),
+    [
+      { name: 'name', type: 'text', required: true },
+      { name: 'company', type: 'text', required: true },
+      { name: 'phone', type: 'tel', required: true },
+      { name: 'email', type: 'email', required: false }
+    ]
+  );
 
   const topicRadios = nodes.filter(
     (node) => node.type === 'input' && node.props?.type === 'radio' && node.props?.name === 'consultation_topic'
@@ -985,7 +1057,8 @@ test('ContactForm renders 5 streamlined fields and submits nulls for removed CRM
   await form.submit();
   assert.equal(requests.length, 1);
   assert.equal(requests[0].name, 'Example');
-  assert.equal(requests[0].phone, 'test@example.test');
+  assert.equal(requests[0].phone, '13800138000');
+  assert.equal(requests[0].email, null);
   assert.equal(requests[0].company, 'Example');
   assert.equal(requests[0].consultation_topic, 'SaaS 版');
   assert.equal(requests[0].position, null);
@@ -1089,6 +1162,7 @@ test('readContactFormDraft preserves surviving fields from legacy 9-field drafts
     {
       name: '张工',
       phone: '13800138000',
+      email: '',
       company: '环际科技',
       consultationTopic: '私有化部署',
       notes: '需要私有化部署'
@@ -1109,7 +1183,8 @@ test('readContactFormDraft preserves surviving fields from legacy 9-field drafts
     { ...readContactFormDraft() },
     {
       name: 'Alice',
-      phone: 'alice@example.com',
+      phone: '',
+      email: 'alice@example.com',
       company: 'Acme',
       consultationTopic: '',
       notes: ''
@@ -1153,6 +1228,9 @@ test('ContactForm renders passive privacy notice, open-source links, and localiz
   assert.equal(getContactCopy('zh').fields.notes, '留言内容');
   for (const locale of ['zh', 'zh-hant', 'en', 'ja', 'ar', 'vi', 'th', 'id', 'ms']) {
     const copy = getContactCopy(locale);
+    assert(copy.fields.phone, `${locale}: missing phone label`);
+    assert(copy.fields.email, `${locale}: missing email label`);
+    assert(copy.emailError, `${locale}: missing emailError`);
     assert(copy.fields.notes, `${locale}: missing notes label`);
     assert(copy.privacyLinkText, `${locale}: missing privacyLinkText`);
     assert(copy.openSourceDocsLinkText, `${locale}: missing openSourceDocsLinkText`);

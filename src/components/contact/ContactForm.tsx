@@ -455,7 +455,7 @@ export default function ContactForm({
                 value={values[name]}
                 required={!isOptional}
                 maxLength={
-                  name === 'phone' || name === 'email' ? 254 : name === 'company' ? 200 : 120
+                  name === 'phone' ? 32 : name === 'email' ? 254 : name === 'company' ? 200 : 120
                 }
                 onChange={(event) => updateValue(name, event.target.value)}
                 onBlur={() => handleFieldBlur(name)}

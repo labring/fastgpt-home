@@ -209,7 +209,7 @@ export default function AdsLeadForm({ copy }: { copy: AdsLeadFormCopy }) {
             type={field === 'phone' ? 'tel' : 'text'}
             inputMode={field === 'phone' ? 'tel' : undefined}
             required
-            maxLength={field === 'phone' ? 254 : 120}
+            maxLength={field === 'phone' ? 32 : 120}
             autoComplete={field === 'name' ? 'name' : field === 'phone' ? 'tel' : 'organization'}
             placeholder={PLACEHOLDERS[field]}
             value={values[field]}

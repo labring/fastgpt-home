@@ -1,6 +1,6 @@
 'use client';
 
-import { FormEvent, useEffect, useRef, useState } from 'react';
+import { FormEvent, useEffect, useState } from 'react';
 import { AlertTriangle, CheckCircle2, LoaderCircle } from 'lucide-react';
 import {
   buildContactAttributionFields,
@@ -11,7 +11,12 @@ import {
   trackVisit
 } from '@/lib/leadAttribution';
 import { fetchWithTimeout } from '@/lib/fetchWithTimeout';
-import { CrmSubmitError, isValidContact, resolveCrmSubmitError } from '@/lib/contactSubmission';
+import {
+  CrmSubmitError,
+  isValidEmail,
+  isValidPhone,
+  resolveCrmSubmitError
+} from '@/lib/contactSubmission';
 import {
   clearContactFormDraft,
   readContactFormDraft,
@@ -97,8 +102,8 @@ function getRequiredFieldError(
   return template.replace('{field}', label);
 }
 
-const REQUIRED_CONTACT_FIELDS = ['name', 'phone', 'company', 'consultationTopic'] as const;
-const TEXT_CONTACT_FIELDS = ['name', 'phone', 'company'] as const;
+const REQUIRED_CONTACT_FIELDS = ['name', 'company', 'phone', 'consultationTopic'] as const;
+const TEXT_CONTACT_FIELDS = ['name', 'company', 'phone', 'email'] as const;
 
 export default function ContactForm({
   locale,
@@ -109,7 +114,6 @@ export default function ContactForm({
   onClose
 }: ContactFormProps) {
   const copy = getContactCopy(locale);
-  const formRef = useRef<HTMLFormElement>(null);
   const defaultConsultationTopic = resolveDefaultConsultationTopic(rybbitConsultCapture?.sourceId);
   const [values, setValues] = useState<ContactFormValues>({
     ...INITIAL_CONTACT_FORM,
@@ -161,13 +165,18 @@ export default function ContactForm({
   }, []);
 
   const validateField = (name: keyof ContactFormValues, value: string) => {
+    if (name === 'email') {
+      if (!value.trim()) return '';
+      return isValidEmail(value) ? '' : copy.emailError;
+    }
+
     const isRequired = (REQUIRED_CONTACT_FIELDS as readonly string[]).includes(name);
     if (!isRequired) return '';
 
     const isSelect = name === 'consultationTopic';
     if (!value.trim()) return getRequiredFieldError(copy, name, isSelect);
 
-    if (name === 'phone' && !isValidContact(value)) {
+    if (name === 'phone' && !isValidPhone(value)) {
       return copy.phoneError;
     }
 
@@ -203,7 +212,7 @@ export default function ContactForm({
 
   const validateForm = () => {
     const nextErrors: Partial<Record<keyof ContactFormValues, string>> = {};
-    for (const field of REQUIRED_CONTACT_FIELDS) {
+    for (const field of [...REQUIRED_CONTACT_FIELDS, 'email'] as const) {
       const message = validateField(field, values[field]);
       if (message) nextErrors[field] = message;
     }
@@ -211,8 +220,9 @@ export default function ContactForm({
     setTouchedFields((current) => ({
       ...current,
       name: true,
-      phone: true,
       company: true,
+      phone: true,
+      email: Boolean(values.email.trim()),
       consultationTopic: true
     }));
     setFieldErrors(nextErrors);
@@ -248,7 +258,6 @@ export default function ContactForm({
       setError(copy.visitorError);
       return;
     }
-    if (!formRef.current?.reportValidity()) return;
 
     setStatus('submitting');
     try {
@@ -269,6 +278,7 @@ export default function ContactForm({
         body: JSON.stringify({
           name: values.name.trim(),
           phone: values.phone.trim(),
+          email: values.email.trim() || null,
           company: values.company.trim(),
           position: null,
           used_open_source: null,
@@ -287,11 +297,16 @@ export default function ContactForm({
           locale,
           genericError: copy.genericError,
           rateLimitError: copy.rateLimitError,
-          phoneError: copy.phoneError
+          phoneError: copy.phoneError,
+          emailError: copy.emailError
         });
         if (resolvedError.invalidPhone) {
           setTouchedFields((current) => ({ ...current, phone: true }));
           setFieldError('phone', copy.phoneError);
+        }
+        if (resolvedError.invalidEmail) {
+          setTouchedFields((current) => ({ ...current, email: true }));
+          setFieldError('email', copy.emailError);
         }
         throw new CrmSubmitError(resolvedError.message);
       }
@@ -393,10 +408,11 @@ export default function ContactForm({
 
   return (
     <form
-      ref={formRef}
       onSubmit={handleSubmit}
       noValidate
-      className={variant === 'modal' ? 'px-5 py-7 sm:px-8 sm:py-8' : 'px-5 pb-6 pt-5 sm:px-8 sm:pb-8'}
+      className={
+        variant === 'modal' ? 'px-5 py-7 sm:px-8 sm:py-8' : 'px-5 pb-6 pt-5 sm:px-8 sm:pb-8'
+      }
     >
       <input type="hidden" name="visitor_id" value={visitorId} />
       <div
@@ -408,24 +424,25 @@ export default function ContactForm({
       >
         {TEXT_CONTACT_FIELDS.map((name) => {
           const fieldError = fieldErrors[name];
+          const isOptional = name === 'email';
           return (
-            <label
-              key={name}
-              className={'block min-w-0 ' + (name === 'company' ? 'sm:col-span-2' : '')}
-            >
-              <FieldLabel required requiredText={copy.required}>
+            <label key={name} className="block min-w-0">
+              <FieldLabel
+                required={!isOptional}
+                requiredText={copy.required}
+                optionalText={isOptional ? copy.optional : undefined}
+              >
                 {copy.fields[name]}
               </FieldLabel>
               <input
                 name={name}
-                type="text"
-                inputMode={name === 'phone' ? 'text' : undefined}
-                autoComplete={
-                  name === 'name' ? 'name' : name === 'phone' ? 'tel' : 'organization'
-                }
+                type={name === 'phone' ? 'tel' : name === 'email' ? 'email' : 'text'}
+                autoComplete={name === 'company' ? 'organization' : name === 'phone' ? 'tel' : name}
                 value={values[name]}
-                required
-                maxLength={name === 'phone' ? 254 : name === 'company' ? 200 : 120}
+                required={!isOptional}
+                maxLength={
+                  name === 'phone' ? 32 : name === 'email' ? 254 : name === 'company' ? 200 : 120
+                }
                 onChange={(event) => updateValue(name, event.target.value)}
                 onBlur={() => handleFieldBlur(name)}
                 placeholder={copy.placeholders[name]}

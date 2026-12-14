@@ -3,12 +3,14 @@ import {
   INITIAL_CONTACT_FORM,
   type ContactFormValues
 } from '@/components/contact/contactCopy';
+import { isValidEmail } from '@/lib/contactSubmission';
 
 export const CONTACT_FORM_STORAGE_KEY = 'fastgpt_contact_form_draft';
 
 const CONTACT_FORM_FIELDS: readonly (keyof ContactFormValues)[] = [
   'name',
   'phone',
+  'email',
   'company',
   'consultationTopic',
   'notes'
@@ -47,6 +49,12 @@ function normalizeContactFormDraft(value: unknown): ContactFormValues | null {
 
   if (draft.consultationTopic && !VALID_CONSULTATION_TOPICS.has(draft.consultationTopic)) {
     draft.consultationTopic = '';
+  }
+
+  // Migrate legacy drafts where an email was stored in the combined contact field.
+  if (draft.phone && !draft.email && isValidEmail(draft.phone)) {
+    draft.email = draft.phone.trim();
+    draft.phone = '';
   }
 
   return draft;

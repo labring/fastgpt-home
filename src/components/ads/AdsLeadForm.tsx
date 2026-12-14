@@ -4,7 +4,7 @@ import { FormEvent, useState } from 'react';
 import type { AdsLeadFormCopy } from '@/content/ads/pages';
 import { ADS_SUBMISSION_SOURCE, buildAdsAttributionFields } from '@/lib/adsAttribution';
 import { CONTACT_OPTIONS } from '@/components/contact/contactCopy';
-import { CrmSubmitError, isValidContact, resolveCrmSubmitError } from '@/lib/contactSubmission';
+import { CrmSubmitError, isValidPhone, resolveCrmSubmitError } from '@/lib/contactSubmission';
 import { fetchWithTimeout } from '@/lib/fetchWithTimeout';
 import {
   getLastTouchUtmSnapshot,
@@ -24,19 +24,19 @@ const CRM_API_URL = process.env.NEXT_PUBLIC_CRM_API_URL?.trim().replace(/\/$/, '
 
 const FIELD_LABELS = {
   name: '姓名',
-  phone: '手机或邮箱',
+  phone: '手机号',
   company: '公司名称',
   consultationTopic: '咨询主题'
 } as const;
 
 const PLACEHOLDERS = {
   name: '请输入姓名',
-  phone: '请输入手机号或邮箱',
+  phone: '请输入手机号或电话号码',
   company: '请输入公司名称',
   consultationTopic: '请选择'
 } as const;
 
-const PHONE_ERROR = '请输入有效的手机号或邮箱。';
+const PHONE_ERROR = '请输入有效的手机号或电话号码。';
 const CONSENT_ERROR = '请先勾选同意隐私政策，再提交咨询。';
 const VISITOR_ERROR = '无法获取访客标识，请允许浏览器使用本地存储后重试。';
 const SUBMITTING_TEXT = '正在提交…';
@@ -68,7 +68,7 @@ export default function AdsLeadForm({ copy }: { copy: AdsLeadFormCopy }) {
     event.preventDefault();
     setError('');
 
-    if (!isValidContact(values.phone)) {
+    if (!isValidPhone(values.phone)) {
       setError(PHONE_ERROR);
       return;
     }
@@ -206,9 +206,9 @@ export default function AdsLeadForm({ copy }: { copy: AdsLeadFormCopy }) {
             className={styles.input}
             id={`ads-${field}`}
             name={field}
-            type="text"
+            type={field === 'phone' ? 'tel' : 'text'}
             required
-            maxLength={field === 'phone' ? 254 : 120}
+            maxLength={field === 'phone' ? 32 : 120}
             autoComplete={field === 'name' ? 'name' : field === 'phone' ? 'tel' : 'organization'}
             placeholder={PLACEHOLDERS[field]}
             value={values[field]}

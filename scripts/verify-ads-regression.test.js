@@ -203,7 +203,7 @@ function form(options = {}) {
   }
   for (const [name, value] of Object.entries({
     name: ' Example ',
-    phone: options.phone ?? ' test@example.test ',
+    phone: options.phone ?? ' 13800138000 ',
     company: ' Company ',
     consultationTopic: 'SaaS'
   }))
@@ -237,7 +237,7 @@ test('submission sends all lead + attribution snapshot fields, using current URL
   assert.equal(env.requests[0].headers['Content-Type'], 'application/json');
   assert.deepEqual(env.requests[0].payload, {
     name: 'Example',
-    phone: 'test@example.test',
+    phone: '13800138000',
     company: 'Company',
     consultation_topic: 'SaaS',
     position: null,
@@ -300,14 +300,15 @@ test('consent can be revoked, reticked, and must be renewed after reset', async 
     elements(env.render()).find((node) => node.props?.name === 'consent').props.checked,
     false
   );
-  env.change('phone', 'test@example.test');
+  env.change('phone', '13800138000');
   await env.submit();
   assert.equal(env.requests.length, 1);
 });
 
-test('invalid contact, missing consent, visitor ID or CRM prevent real submissions', async () => {
+test('invalid phone (including email-only), missing consent, visitor ID or CRM prevent real submissions', async () => {
   for (const options of [
     { phone: 'bad' },
+    { phone: 'sales@example.com' },
     { consent: false },
     { visitorId: '' },
     { noCrm: true }
@@ -368,9 +369,9 @@ test('ads form surfaces CRM 422 and 429 error details and falls back cleanly on 
       {
         ok: false,
         status: 422,
-        errorBody: { detail: '请输入有效的手机号或邮箱' }
+        errorBody: { detail: '请输入有效的手机号或电话号码' }
       },
-      '请输入有效的手机号或邮箱'
+      '请输入有效的手机号或电话号码'
     ]
   ]) {
     const env = form(options);

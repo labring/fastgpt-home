@@ -3,6 +3,7 @@ import type { LocaleCode } from '@/lib/locales';
 export type ContactFormValues = {
   name: string;
   phone: string;
+  email: string;
   company: string;
   consultationTopic: string;
   notes: string;
@@ -11,6 +12,7 @@ export type ContactFormValues = {
 export const INITIAL_CONTACT_FORM: ContactFormValues = {
   name: '',
   phone: '',
+  email: '',
   company: '',
   consultationTopic: '',
   notes: ''
@@ -52,6 +54,7 @@ type ContactCopy = {
   genericError: string;
   rateLimitError: string;
   phoneError: string;
+  emailError: string;
   requiredError: string;
   validation: {
     requiredText: string;
@@ -70,14 +73,16 @@ const zh: ContactCopy = {
   optional: '选填',
   fields: {
     name: '姓名',
-    phone: '联系方式',
+    phone: '联系电话',
+    email: '邮箱',
     company: '公司名称',
     consultationTopic: '想咨询的内容',
     notes: '留言内容'
   },
   placeholders: {
     name: '请输入姓名',
-    phone: '请输入手机号或邮箱',
+    phone: '请输入手机号或电话号码',
+    email: '请输入常用邮箱',
     company: '请输入公司名称',
     notes: '可补充业务场景或方便联系的时间，不填也可直接提交'
   },
@@ -102,7 +107,8 @@ const zh: ContactCopy = {
   visitorError: '无法获取 CRM 访客标识，请允许浏览器使用本地存储后重试。',
   genericError: '提交失败，请稍后重试。',
   rateLimitError: '提交过于频繁，请稍后再试。',
-  phoneError: '请输入有效的手机号或邮箱。',
+  phoneError: '请输入有效的手机号或电话号码。',
+  emailError: '请输入有效的邮箱地址。',
   requiredError: '请完整填写必填项。',
   validation: {
     requiredText: '请输入{field}',
@@ -121,14 +127,16 @@ const en: ContactCopy = {
   optional: 'Optional',
   fields: {
     name: 'Name',
-    phone: 'Contact information',
+    phone: 'Phone number',
+    email: 'Email',
     company: 'Company',
     consultationTopic: 'What would you like to discuss?',
     notes: 'Message'
   },
   placeholders: {
     name: 'Your name',
-    phone: 'Your phone number or email',
+    phone: 'Your phone number',
+    email: 'Your email',
     company: 'Company name',
     notes: 'Share your use case or preferred time to connect, or submit directly'
   },
@@ -160,7 +168,8 @@ const en: ContactCopy = {
     'We could not create your CRM visitor ID. Allow local browser storage and try again.',
   genericError: 'Your inquiry could not be sent. Please try again later.',
   rateLimitError: 'Too many submissions. Please try again later.',
-  phoneError: 'Enter a valid phone number or email.',
+  phoneError: 'Enter a valid phone number.',
+  emailError: 'Enter a valid email address.',
   requiredError: 'Complete all required fields.',
   validation: {
     requiredText: 'Enter {field}',
@@ -180,14 +189,16 @@ const zhHant: ContactCopy = {
   optional: '選填',
   fields: {
     name: '姓名',
-    phone: '聯絡方式',
+    phone: '聯絡電話',
+    email: '電子郵件',
     company: '公司名稱',
     consultationTopic: '想諮詢的內容',
     notes: '留言內容'
   },
   placeholders: {
     name: '請輸入姓名',
-    phone: '請輸入手機號碼或電子郵件',
+    phone: '請輸入手機號碼或電話號碼',
+    email: '請輸入常用電子郵件',
     company: '請輸入公司名稱',
     notes: '可補充業務情境或方便聯絡的時間，不填也可直接提交'
   },
@@ -217,7 +228,8 @@ const zhHant: ContactCopy = {
   visitorError: '無法取得 CRM 訪客識別碼，請允許瀏覽器使用本機儲存後重試。',
   genericError: '提交失敗，請稍後重試。',
   rateLimitError: '提交過於頻繁，請稍後再試。',
-  phoneError: '請輸入有效的手機號碼或電子郵件。',
+  phoneError: '請輸入有效的手機號碼或電話號碼。',
+  emailError: '請輸入有效的電子郵件地址。',
   requiredError: '請完整填寫必填項目。',
   validation: {
     requiredText: '請輸入{field}',
@@ -236,14 +248,16 @@ const ja: ContactCopy = {
   optional: '任意',
   fields: {
     name: 'お名前',
-    phone: 'ご連絡先',
+    phone: '電話番号',
+    email: 'メールアドレス',
     company: '会社名',
     consultationTopic: 'お問い合わせ内容',
     notes: 'メッセージ'
   },
   placeholders: {
     name: 'お名前を入力してください',
-    phone: '電話番号またはメールアドレスを入力してください',
+    phone: '電話番号を入力してください',
+    email: 'メールアドレスを入力してください',
     company: '会社名を入力してください',
     notes: '利用シーンやご連絡しやすい時間帯をご記入いただけます（未入力でも送信可能）'
   },
@@ -270,10 +284,12 @@ const ja: ContactCopy = {
   configErrorTitle: 'ビジネス相談は現在利用できません',
   configErrorBody: 'CRM サービスが設定されていません。サイト管理者にお問い合わせください。',
   previewNotice: '現在はプレビュー環境のため、フォームから実際のリードは送信されません。',
-  visitorError: 'CRM の訪問者 ID を取得できませんでした。ブラウザのローカルストレージを許可してから再試行してください。',
+  visitorError:
+    'CRM の訪問者 ID を取得できませんでした。ブラウザのローカルストレージを許可してから再試行してください。',
   genericError: '送信に失敗しました。しばらくしてから再試行してください。',
   rateLimitError: '送信が頻繁すぎます。しばらくしてからもう一度お試しください。',
-  phoneError: '有効な電話番号またはメールアドレスを入力してください。',
+  phoneError: '有効な電話番号を入力してください。',
+  emailError: '有効なメールアドレスを入力してください。',
   requiredError: '必須項目をすべて入力してください。',
   validation: {
     requiredText: '{field}を入力してください',
@@ -292,14 +308,16 @@ const ar: ContactCopy = {
   optional: 'اختياري',
   fields: {
     name: 'الاسم',
-    phone: 'وسيلة الاتصال',
+    phone: 'رقم الهاتف',
+    email: 'البريد الإلكتروني',
     company: 'اسم الشركة',
     consultationTopic: 'موضوع الاستشارة',
     notes: 'رسالتك'
   },
   placeholders: {
     name: 'أدخل اسمك',
-    phone: 'أدخل رقم الهاتف أو البريد الإلكتروني',
+    phone: 'أدخل رقم الهاتف',
+    email: 'أدخل البريد الإلكتروني',
     company: 'أدخل اسم الشركة',
     notes: 'يمكنك مشاركة سيناريو الاستخدام أو الوقت المناسب للتواصل، أو الإرسال مباشرة'
   },
@@ -326,10 +344,12 @@ const ar: ContactCopy = {
   configErrorTitle: 'الاستشارة التجارية غير متاحة حالياً',
   configErrorBody: 'خدمة CRM غير مهيأة بعد، يرجى التواصل مع مسؤول الموقع.',
   previewNotice: 'أنت الآن في بيئة معاينة، ولن يتم إرسال بيانات حقيقية من النموذج.',
-  visitorError: 'تعذّر الحصول على معرّف زائر CRM، يرجى السماح للمتصفح باستخدام التخزين المحلي ثم إعادة المحاولة.',
+  visitorError:
+    'تعذّر الحصول على معرّف زائر CRM، يرجى السماح للمتصفح باستخدام التخزين المحلي ثم إعادة المحاولة.',
   genericError: 'فشل الإرسال، يرجى المحاولة لاحقاً.',
   rateLimitError: 'إرسال متكرر جداً، يرجى المحاولة لاحقاً.',
-  phoneError: 'يرجى إدخال رقم هاتف أو بريد إلكتروني صالح.',
+  phoneError: 'يرجى إدخال رقم هاتف صالح.',
+  emailError: 'يرجى إدخال بريد إلكتروني صالح.',
   requiredError: 'يرجى ملء جميع الحقول المطلوبة.',
   validation: {
     requiredText: 'يرجى إدخال {field}',
@@ -348,16 +368,19 @@ const vi: ContactCopy = {
   optional: 'Tùy chọn',
   fields: {
     name: 'Họ và tên',
-    phone: 'Thông tin liên hệ',
+    phone: 'Số điện thoại',
+    email: 'Email',
     company: 'Tên công ty',
     consultationTopic: 'Nội dung cần tư vấn',
     notes: 'Nội dung lời nhắn'
   },
   placeholders: {
     name: 'Vui lòng nhập họ và tên',
-    phone: 'Vui lòng nhập số điện thoại hoặc email',
+    phone: 'Vui lòng nhập số điện thoại',
+    email: 'Vui lòng nhập email',
     company: 'Vui lòng nhập tên công ty',
-    notes: 'Chia sẻ bối cảnh sử dụng hoặc thời gian thuận tiện liên hệ, có thể gửi ngay mà không cần điền'
+    notes:
+      'Chia sẻ bối cảnh sử dụng hoặc thời gian thuận tiện liên hệ, có thể gửi ngay mà không cần điền'
   },
   options: {
     私有化部署: 'Triển khai riêng',
@@ -376,16 +399,19 @@ const vi: ContactCopy = {
   openSourceCommunityLinkText: 'Cộng đồng GitHub',
   openSourceSuffix: '.',
   successTitle: 'Đã gửi yêu cầu tư vấn',
-  successBody: 'Chúng tôi đã nhận được thông tin của bạn, đội ngũ kinh doanh sẽ sớm liên hệ với bạn.',
+  successBody:
+    'Chúng tôi đã nhận được thông tin của bạn, đội ngũ kinh doanh sẽ sớm liên hệ với bạn.',
   returnHome: 'Về trang chủ',
   submitAnother: 'Gửi thêm một yêu cầu khác',
   configErrorTitle: 'Tư vấn doanh nghiệp tạm thời không khả dụng',
   configErrorBody: 'Dịch vụ CRM chưa được cấu hình, vui lòng liên hệ quản trị viên trang web.',
   previewNotice: 'Đây là môi trường xem trước, biểu mẫu sẽ không gửi dữ liệu khách hàng thực.',
-  visitorError: 'Không thể lấy mã định danh khách truy cập CRM, vui lòng cho phép trình duyệt sử dụng bộ nhớ cục bộ rồi thử lại.',
+  visitorError:
+    'Không thể lấy mã định danh khách truy cập CRM, vui lòng cho phép trình duyệt sử dụng bộ nhớ cục bộ rồi thử lại.',
   genericError: 'Gửi thất bại, vui lòng thử lại sau.',
   rateLimitError: 'Gửi quá thường xuyên, vui lòng thử lại sau.',
-  phoneError: 'Vui lòng nhập số điện thoại hoặc email hợp lệ.',
+  phoneError: 'Vui lòng nhập số điện thoại hợp lệ.',
+  emailError: 'Vui lòng nhập địa chỉ email hợp lệ.',
   requiredError: 'Vui lòng điền đầy đủ các trường bắt buộc.',
   validation: {
     requiredText: 'Vui lòng nhập {field}',
@@ -404,14 +430,16 @@ const th: ContactCopy = {
   optional: 'ไม่บังคับ',
   fields: {
     name: 'ชื่อ',
-    phone: 'ช่องทางการติดต่อ',
+    phone: 'เบอร์โทรศัพท์',
+    email: 'อีเมล',
     company: 'ชื่อบริษัท',
     consultationTopic: 'หัวข้อที่ต้องการปรึกษา',
     notes: 'ข้อความเพิ่มเติม'
   },
   placeholders: {
     name: 'กรุณากรอกชื่อ',
-    phone: 'กรุณากรอกเบอร์โทรศัพท์หรืออีเมล',
+    phone: 'กรุณากรอกเบอร์โทรศัพท์',
+    email: 'กรุณากรอกอีเมล',
     company: 'กรุณากรอกชื่อบริษัท',
     notes: 'ระบุกรณีการใช้งานหรือเวลาที่สะดวกให้ติดต่อ หรือส่งได้ทันทีโดยไม่ต้องกรอก'
   },
@@ -438,10 +466,12 @@ const th: ContactCopy = {
   configErrorTitle: 'บริการปรึกษาธุรกิจไม่พร้อมใช้งานชั่วคราว',
   configErrorBody: 'ยังไม่ได้กำหนดค่าบริการ CRM โปรดติดต่อผู้ดูแลเว็บไซต์',
   previewNotice: 'ขณะนี้อยู่ในสภาพแวดล้อมตัวอย่าง ฟอร์มจะไม่ส่งข้อมูลลูกค้าจริง',
-  visitorError: 'ไม่สามารถระบุตัวตนผู้เยี่ยมชม CRM ได้ โปรดอนุญาตให้เบราว์เซอร์ใช้ที่เก็บข้อมูลในเครื่องแล้วลองอีกครั้ง',
+  visitorError:
+    'ไม่สามารถระบุตัวตนผู้เยี่ยมชม CRM ได้ โปรดอนุญาตให้เบราว์เซอร์ใช้ที่เก็บข้อมูลในเครื่องแล้วลองอีกครั้ง',
   genericError: 'ส่งไม่สำเร็จ โปรดลองอีกครั้งในภายหลัง',
   rateLimitError: 'ส่งบ่อยเกินไป โปรดลองอีกครั้งในภายหลัง',
-  phoneError: 'กรุณากรอกเบอร์โทรศัพท์หรืออีเมลที่ถูกต้อง',
+  phoneError: 'กรุณากรอกเบอร์โทรศัพท์ที่ถูกต้อง',
+  emailError: 'กรุณากรอกที่อยู่อีเมลที่ถูกต้อง',
   requiredError: 'กรุณากรอกข้อมูลในช่องที่จำเป็นให้ครบถ้วน',
   validation: {
     requiredText: 'กรุณากรอก{field}',
@@ -460,14 +490,16 @@ const id: ContactCopy = {
   optional: 'Opsional',
   fields: {
     name: 'Nama',
-    phone: 'Kontak',
+    phone: 'Nomor Telepon',
+    email: 'Email',
     company: 'Nama Perusahaan',
     consultationTopic: 'Topik yang ingin dikonsultasikan',
     notes: 'Pesan'
   },
   placeholders: {
     name: 'Masukkan nama',
-    phone: 'Masukkan nomor ponsel atau email',
+    phone: 'Masukkan nomor telepon',
+    email: 'Masukkan alamat email',
     company: 'Masukkan nama perusahaan',
     notes: 'Bagikan skenario penggunaan atau waktu yang nyaman dihubungi, atau kirim langsung'
   },
@@ -494,10 +526,12 @@ const id: ContactCopy = {
   configErrorTitle: 'Konsultasi Bisnis Tidak Tersedia',
   configErrorBody: 'Layanan CRM belum dikonfigurasi, silakan hubungi administrator situs.',
   previewNotice: 'Ini adalah lingkungan pratinjau, formulir tidak akan mengirimkan prospek nyata.',
-  visitorError: 'Tidak dapat memperoleh ID pengunjung CRM, silakan izinkan browser menggunakan penyimpanan lokal lalu coba lagi.',
+  visitorError:
+    'Tidak dapat memperoleh ID pengunjung CRM, silakan izinkan browser menggunakan penyimpanan lokal lalu coba lagi.',
   genericError: 'Pengiriman gagal, silakan coba lagi nanti.',
   rateLimitError: 'Terlalu sering mengirim, silakan coba lagi nanti.',
-  phoneError: 'Masukkan nomor ponsel atau email yang valid.',
+  phoneError: 'Masukkan nomor telepon yang valid.',
+  emailError: 'Masukkan alamat email yang valid.',
   requiredError: 'Silakan lengkapi semua kolom wajib diisi.',
   validation: {
     requiredText: 'Masukkan {field}',
@@ -516,14 +550,16 @@ const ms: ContactCopy = {
   optional: 'Pilihan',
   fields: {
     name: 'Nama',
-    phone: 'Maklumat Hubungan',
+    phone: 'Nombor Telefon',
+    email: 'E-mel',
     company: 'Nama Syarikat',
     consultationTopic: 'Topik Perundingan',
     notes: 'Mesej'
   },
   placeholders: {
     name: 'Sila masukkan nama',
-    phone: 'Sila masukkan nombor telefon atau e-mel',
+    phone: 'Sila masukkan nombor telefon',
+    email: 'Sila masukkan alamat e-mel',
     company: 'Sila masukkan nama syarikat',
     notes: 'Kongsi senario penggunaan atau masa sesuai untuk dihubungi, atau hantar terus'
   },
@@ -544,16 +580,19 @@ const ms: ContactCopy = {
   openSourceCommunityLinkText: 'Komuniti GitHub',
   openSourceSuffix: '.',
   successTitle: 'Pertanyaan Telah Dihantar',
-  successBody: 'Kami telah menerima maklumat anda, pasukan perniagaan akan menghubungi anda secepat mungkin.',
+  successBody:
+    'Kami telah menerima maklumat anda, pasukan perniagaan akan menghubungi anda secepat mungkin.',
   returnHome: 'Kembali ke Laman Utama',
   submitAnother: 'Hantar Satu Lagi',
   configErrorTitle: 'Perundingan Perniagaan Tidak Tersedia Buat Masa Ini',
   configErrorBody: 'Perkhidmatan CRM belum dikonfigurasikan, sila hubungi pentadbir laman web.',
   previewNotice: 'Ini ialah persekitaran pratonton, borang tidak akan menghantar lead sebenar.',
-  visitorError: 'Tidak dapat mendapatkan ID pelawat CRM, sila benarkan pelayar menggunakan storan setempat dan cuba lagi.',
+  visitorError:
+    'Tidak dapat mendapatkan ID pelawat CRM, sila benarkan pelayar menggunakan storan setempat dan cuba lagi.',
   genericError: 'Penghantaran gagal, sila cuba lagi kemudian.',
   rateLimitError: 'Terlalu kerap menghantar, sila cuba lagi kemudian.',
-  phoneError: 'Sila masukkan nombor telefon atau e-mel yang sah.',
+  phoneError: 'Sila masukkan nombor telefon yang sah.',
+  emailError: 'Sila masukkan alamat e-mel yang sah.',
   requiredError: 'Sila lengkapkan semua medan wajib.',
   validation: {
     requiredText: 'Sila masukkan {field}',

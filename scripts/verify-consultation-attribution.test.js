@@ -852,7 +852,9 @@ test('isValidPhone and isValidEmail match CRM validation for phone-only and opti
 test('ContactForm accepts landlines, fullwidth international phones, and optional email on submit while blocking invalid email or email-in-phone', async () => {
   for (const [phone, email, expectedEmail] of [
     ['021-88881234', '', null],
-    ['＋86 138－0013－8000', '  sales@example.com  ', 'sales@example.com']
+    ['021-88881234', '\u3000', null],
+    ['＋86 138－0013－8000', '  sales@example.com  ', 'sales@example.com'],
+    ['＋86 138－0013－8000', '\u3000sales@example.com\u3000', 'sales@example.com']
   ]) {
     const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
     const requests = [];
@@ -863,8 +865,9 @@ test('ContactForm accepts landlines, fullwidth international phones, and optiona
       }
     };
     const form = renderForm(env, {}, { phone, email });
+    assert.equal(form.render().props.ref, undefined, 'ContactForm must rely on custom validation without native reportValidity ref');
     await form.submit();
-    assert.equal(requests.length, 1, phone);
+    assert.equal(requests.length, 1, `${phone} / ${JSON.stringify(email)}`);
     assert.equal(requests[0].phone, phone);
     assert.equal(requests[0].email, expectedEmail);
     assert.equal(form.render().props.role, 'status', phone);
@@ -953,6 +956,68 @@ test('ContactForm surfaces zh CRM 429 and 422 details and highlights phone or em
     const emailInput = nodes.find((node) => node.type === 'input' && node.props?.name === 'email');
     assert.equal(emailInput.props['aria-invalid'], true);
   }
+
+  for (const detail of [
+    [
+      { loc: ['body', 'phone'], msg: 'invalid phone' },
+      { loc: ['body', 'email'], msg: 'invalid email' }
+    ],
+    [
+      { loc: ['body', 'email'], msg: 'invalid email' },
+      { loc: ['body', 'contact'], msg: 'invalid contact' }
+    ]
+  ]) {
+    const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+    env.mocks['@/lib/fetchWithTimeout'] = {
+      fetchWithTimeout: async () => ({
+        ok: false,
+        status: 422,
+        json: async () => ({ detail })
+      })
+    };
+    const form = renderForm(env, {}, { email: 'sales@example.com' });
+    await form.submit();
+    const nodes = collectNodes(form.render());
+    const alert = nodes.find((node) => node.type === 'div' && node.props?.role === 'alert');
+    assert.match(JSON.stringify(alert), /请输入有效的手机号或电话号码/);
+    const phoneInput = nodes.find((node) => node.type === 'input' && node.props?.name === 'phone');
+    const emailInput = nodes.find((node) => node.type === 'input' && node.props?.name === 'email');
+    assert.equal(phoneInput.props['aria-invalid'], true);
+    assert.equal(emailInput.props['aria-invalid'], true);
+  }
+});
+
+test('resolveCrmSubmitError tolerates malformed non-string loc segments on 422 and 429', async () => {
+  const env = browser();
+  const { resolveCrmSubmitError } = env.load('src/lib/contactSubmission.ts');
+  const malformedPayload = { detail: [{ loc: [{ toString: null }] }] };
+
+  const res422 = await resolveCrmSubmitError(
+    { status: 422, json: async () => malformedPayload },
+    {
+      locale: 'zh',
+      genericError: 'generic',
+      rateLimitError: 'rate-limit',
+      phoneError: 'phone',
+      emailError: 'email'
+    }
+  );
+  assert.deepEqual({ ...res422 }, { message: 'generic', invalidPhone: false, invalidEmail: false });
+
+  const res429 = await resolveCrmSubmitError(
+    { status: 429, json: async () => malformedPayload },
+    {
+      locale: 'zh',
+      genericError: 'generic',
+      rateLimitError: 'rate-limit',
+      phoneError: 'phone',
+      emailError: 'email'
+    }
+  );
+  assert.deepEqual(
+    { ...res429 },
+    { message: 'rate-limit', invalidPhone: false, invalidEmail: false }
+  );
 });
 
 test('ContactForm localizes CRM 422 and 429 errors for non-zh locales without leaking Chinese detail', async () => {

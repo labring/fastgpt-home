@@ -51,11 +51,10 @@ export function isValidPhone(value: string): boolean {
 
 /**
  * Accept standard email addresses for the optional email field.
- * Mirrors CRM backend `_is_valid_email`.
+ * Mirrors CRM backend `_EMAIL_PATTERN`.
  */
 export function isValidEmail(value: string): boolean {
-  const trimmed = value.trim();
-  return Boolean(trimmed) && EMAIL_PATTERN.test(trimmed);
+  return EMAIL_PATTERN.test(value.trim());
 }
 
 async function readJsonWithTimeout(
@@ -81,45 +80,6 @@ async function readJsonWithTimeout(
   }
 }
 
-function parseCrmDetail(payload: unknown): {
-  detail: string;
-  targetsPhoneField: boolean;
-  targetsEmailField: boolean;
-} {
-  if (!payload || typeof payload !== 'object') {
-    return { detail: '', targetsPhoneField: false, targetsEmailField: false };
-  }
-
-  const rawDetail = (payload as { detail?: unknown }).detail;
-  if (typeof rawDetail === 'string') {
-    const detail = rawDetail.trim();
-    const targetsPhoneField =
-      detail.includes('手机号') || detail.includes('电话') || detail.includes('联系电话');
-    const targetsEmailField = !targetsPhoneField && detail.includes('邮箱');
-    return {
-      detail,
-      targetsPhoneField,
-      targetsEmailField
-    };
-  }
-
-  if (Array.isArray(rawDetail)) {
-    const hasLoc = (names: string[]) =>
-      rawDetail.some((item) => {
-        if (!item || typeof item !== 'object') return false;
-        const loc = (item as { loc?: unknown }).loc;
-        return Array.isArray(loc) && loc.some((segment) => names.includes(String(segment)));
-      });
-    return {
-      detail: '',
-      targetsPhoneField: hasLoc(['phone', 'contact']),
-      targetsEmailField: hasLoc(['email'])
-    };
-  }
-
-  return { detail: '', targetsPhoneField: false, targetsEmailField: false };
-}
-
 /**
  * Resolve a user-facing error message from a failed CRM submission response.
  * Only 422/429 responses attempt a bounded JSON read so 5xx/proxy stalls still
@@ -139,7 +99,9 @@ export async function resolveCrmSubmitError(
     response,
     options.bodyTimeoutMs ?? CRM_ERROR_BODY_TIMEOUT_MS
   );
-  const { detail, targetsPhoneField, targetsEmailField } = parseCrmDetail(payload);
+  const rawDetail =
+    payload && typeof payload === 'object' ? (payload as { detail?: unknown }).detail : undefined;
+  const detail = typeof rawDetail === 'string' ? rawDetail.trim() : '';
 
   if (status === 429) {
     return {
@@ -149,25 +111,30 @@ export async function resolveCrmSubmitError(
     };
   }
 
-  if (targetsPhoneField) {
-    return {
-      message: isSimplifiedChinese && detail ? detail : options.phoneError,
-      invalidPhone: true,
-      invalidEmail: false
-    };
+  let invalidPhone = false;
+  let invalidEmail = false;
+  if (detail) {
+    invalidPhone = detail.includes('手机号') || detail.includes('电话');
+    invalidEmail = !invalidPhone && detail.includes('邮箱');
+  } else if (Array.isArray(rawDetail)) {
+    for (const item of rawDetail) {
+      if (!item || typeof item !== 'object') continue;
+      const loc = (item as { loc?: unknown }).loc;
+      if (!Array.isArray(loc)) continue;
+      if (loc.includes('phone') || loc.includes('contact')) invalidPhone = true;
+      if (loc.includes('email')) invalidEmail = true;
+    }
   }
 
-  if (targetsEmailField) {
-    return {
-      message: isSimplifiedChinese && detail ? detail : options.emailError || options.genericError,
-      invalidPhone: false,
-      invalidEmail: true
-    };
-  }
+  const fallbackMessage = invalidPhone
+    ? options.phoneError
+    : invalidEmail
+    ? options.emailError || options.genericError
+    : options.genericError;
 
   return {
-    message: isSimplifiedChinese && detail ? detail : options.genericError,
-    invalidPhone: false,
-    invalidEmail: false
+    message: isSimplifiedChinese && detail ? detail : fallbackMessage,
+    invalidPhone,
+    invalidEmail
   };
 }

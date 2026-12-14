@@ -1,6 +1,6 @@
 'use client';
 
-import { FormEvent, useEffect, useRef, useState } from 'react';
+import { FormEvent, useEffect, useState } from 'react';
 import { AlertTriangle, CheckCircle2, LoaderCircle } from 'lucide-react';
 import {
   buildContactAttributionFields,
@@ -114,7 +114,6 @@ export default function ContactForm({
   onClose
 }: ContactFormProps) {
   const copy = getContactCopy(locale);
-  const formRef = useRef<HTMLFormElement>(null);
   const defaultConsultationTopic = resolveDefaultConsultationTopic(rybbitConsultCapture?.sourceId);
   const [values, setValues] = useState<ContactFormValues>({
     ...INITIAL_CONTACT_FORM,
@@ -259,7 +258,6 @@ export default function ContactForm({
       setError(copy.visitorError);
       return;
     }
-    if (!formRef.current?.reportValidity()) return;
 
     setStatus('submitting');
     try {
@@ -410,7 +408,6 @@ export default function ContactForm({
 
   return (
     <form
-      ref={formRef}
       onSubmit={handleSubmit}
       noValidate
       className={
@@ -428,16 +425,6 @@ export default function ContactForm({
         {TEXT_CONTACT_FIELDS.map((name) => {
           const fieldError = fieldErrors[name];
           const isOptional = name === 'email';
-          const inputType = name === 'phone' ? 'tel' : name === 'email' ? 'email' : 'text';
-          const inputMode = name === 'phone' ? 'tel' : name === 'email' ? 'email' : undefined;
-          const autoComplete =
-            name === 'name'
-              ? 'name'
-              : name === 'phone'
-              ? 'tel'
-              : name === 'email'
-              ? 'email'
-              : 'organization';
           return (
             <label key={name} className="block min-w-0">
               <FieldLabel
@@ -449,9 +436,8 @@ export default function ContactForm({
               </FieldLabel>
               <input
                 name={name}
-                type={inputType}
-                inputMode={inputMode}
-                autoComplete={autoComplete}
+                type={name === 'phone' ? 'tel' : name === 'email' ? 'email' : 'text'}
+                autoComplete={name === 'company' ? 'organization' : name === 'phone' ? 'tel' : name}
                 value={values[name]}
                 required={!isOptional}
                 maxLength={

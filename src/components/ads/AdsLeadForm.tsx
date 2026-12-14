@@ -207,7 +207,6 @@ export default function AdsLeadForm({ copy }: { copy: AdsLeadFormCopy }) {
             id={`ads-${field}`}
             name={field}
             type={field === 'phone' ? 'tel' : 'text'}
-            inputMode={field === 'phone' ? 'tel' : undefined}
             required
             maxLength={field === 'phone' ? 32 : 120}
             autoComplete={field === 'name' ? 'name' : field === 'phone' ? 'tel' : 'organization'}

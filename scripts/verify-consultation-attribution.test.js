@@ -1487,3 +1487,104 @@ test('/contact/embed preserves forwarded source_page_path and trusted docs refer
   assert.equal(originOnlyRequests.length, 1);
   assert.equal(originOnlyRequests[0].source_page_path, '/contact/embed');
 });
+
+function renderNodeToHtml(node) {
+  if (node === null || node === undefined || typeof node === 'boolean') return '';
+  if (typeof node === 'string' || typeof node === 'number') return String(node);
+  if (Array.isArray(node)) return node.map(renderNodeToHtml).join('');
+  if (typeof node.type === 'function') return renderNodeToHtml(node.type(node.props || {}));
+  const attrs = Object.entries(node.props || {})
+    .filter(([key, value]) => key !== 'children' && value !== undefined && value !== false)
+    .map(([key, value]) => {
+      if (typeof value === 'function') return '';
+      const attrName = key === 'className' ? 'class' : key;
+      return ` ${attrName}="${value === true ? 'true' : String(value)}"`;
+    })
+    .join('');
+  const children = renderNodeToHtml(node.props?.children);
+  return `<${node.type}${attrs}>${children}</${node.type}>`;
+}
+
+test('verify-i18n-seo Traditional Chinese Contact assertions match rendered split phone/email form across variants', () => {
+  const { EXPECTED_TRADITIONAL_CONTACT_COPY, verifyContactExperience } = require('./verify-i18n-seo');
+
+  const renderTraditionalPage = (envOverrides) => {
+    const env = browser(false, envOverrides);
+    const form = renderForm(env, { locale: 'zh-hant', variant: 'page' });
+    return `<html><button aria-label="Switch language"></button>${renderNodeToHtml(form.render())}</html>`;
+  };
+
+  const makeResolver = (traditionalHtml) => (route) => {
+    if (route === '/contact' || route === '/zh/contact') {
+      return '<html><button aria-label="Switch language"></button></html>';
+    }
+    if (route === '/ja/contact') {
+      return '<html><h1>Contact Us</h1></html>';
+    }
+    if (route === '/zh-hant/contact') {
+      return traditionalHtml;
+    }
+    throw new Error(`Unexpected route: ${route}`);
+  };
+
+  const ioConfiguredHtml = renderTraditionalPage({
+    NEXT_PUBLIC_SITE_VARIANT: 'io',
+    NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test'
+  });
+  verifyContactExperience({
+    variant: 'io',
+    env: { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' },
+    resolveHtml: makeResolver(ioConfiguredHtml)
+  });
+
+  const previewDisabledHtml = renderTraditionalPage({
+    NEXT_PUBLIC_SITE_VARIANT: 'preview',
+    NEXT_PUBLIC_CRM_API_URL: ''
+  });
+  verifyContactExperience({
+    variant: 'preview',
+    env: { NEXT_PUBLIC_CRM_API_URL: '' },
+    resolveHtml: makeResolver(previewDisabledHtml)
+  });
+
+  const previewConfiguredHtml = renderTraditionalPage({
+    NEXT_PUBLIC_SITE_VARIANT: 'preview',
+    NEXT_PUBLIC_CRM_API_URL: 'https://crm-preview.invalid'
+  });
+  verifyContactExperience({
+    variant: 'preview',
+    env: { NEXT_PUBLIC_CRM_API_URL: 'https://crm-preview.invalid' },
+    resolveHtml: makeResolver(previewConfiguredHtml)
+  });
+
+  const ioUnconfiguredHtml = renderTraditionalPage({
+    NEXT_PUBLIC_SITE_VARIANT: 'io',
+    NEXT_PUBLIC_CRM_API_URL: ''
+  });
+  verifyContactExperience({
+    variant: 'io',
+    env: { NEXT_PUBLIC_CRM_API_URL: '' },
+    resolveHtml: makeResolver(ioUnconfiguredHtml)
+  });
+
+  for (const snippet of EXPECTED_TRADITIONAL_CONTACT_COPY) {
+    assert.throws(
+      () =>
+        verifyContactExperience({
+          variant: 'io',
+          env: { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' },
+          resolveHtml: makeResolver(ioConfiguredHtml.replace(snippet, ''))
+        }),
+      /Traditional Chinese Contact is missing/
+    );
+    assert.throws(
+      () =>
+        verifyContactExperience({
+          variant: 'preview',
+          env: { NEXT_PUBLIC_CRM_API_URL: '' },
+          resolveHtml: makeResolver(previewDisabledHtml.replace(snippet, ''))
+        }),
+      /Traditional Chinese Contact is missing/
+    );
+  }
+});

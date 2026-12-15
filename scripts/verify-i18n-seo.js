@@ -348,41 +348,50 @@ function verifyNotFoundFallback() {
   assert(html.includes(selector), `404 page is missing the ${defaultLocale} fallback selector`);
 }
 
-function verifyContactExperience() {
-  const defaultContactHtml = resolveHtml('/contact');
+const EXPECTED_TRADITIONAL_CONTACT_COPY = [
+  'placeholder="請輸入姓名"',
+  'placeholder="請輸入手機號碼或電話號碼"',
+  'placeholder="請輸入常用電子郵件"',
+  'placeholder="請輸入公司名稱"',
+  '>通路合作</span>',
+  '留言內容'
+];
+
+function verifyContactExperience(options = {}) {
+  const activeVariant = options.variant ?? variant;
+  const activeEnv = options.env ?? process.env;
+  const readHtml = options.resolveHtml ?? resolveHtml;
+
+  const defaultContactHtml = readHtml('/contact');
   assert.equal(
     defaultContactHtml.includes('aria-label="Switch language"'),
     true,
     'Default Contact page has an unexpected language switcher state'
   );
 
-  if (variant === 'cn') return;
+  if (activeVariant === 'cn') return;
 
-  const traditionalContactHtml = resolveHtml('/zh-hant/contact');
-  const japaneseContactHtml = resolveHtml('/ja/contact');
+  const traditionalContactHtml = readHtml('/zh-hant/contact');
+  const japaneseContactHtml = readHtml('/ja/contact');
   assert(
     japaneseContactHtml.includes('Contact Us'),
     'Japanese Contact must fall back to the English Contact copy'
   );
-  if (process.env.NEXT_PUBLIC_CRM_API_URL) {
-    for (const expectedCopy of [
-      'placeholder="請輸入姓名"',
-      'placeholder="請輸入手機號碼或電子郵件"',
-      'placeholder="請輸入公司名稱"',
-      '>通路合作</span>',
-      '留言內容'
-    ]) {
+  const crmConfigured = Boolean(activeEnv.NEXT_PUBLIC_CRM_API_URL?.trim());
+  if (crmConfigured || activeVariant === 'preview') {
+    for (const expectedCopy of EXPECTED_TRADITIONAL_CONTACT_COPY) {
       assert(
         traditionalContactHtml.includes(expectedCopy),
         `Traditional Chinese Contact is missing ${expectedCopy}`
       );
     }
-  } else if (variant === 'preview') {
+  }
+  if (!crmConfigured && activeVariant === 'preview') {
     assert(
       traditionalContactHtml.includes('data-crm-preview="true"'),
       'Preview Traditional Chinese Contact is missing its disabled CRM notice'
     );
-  } else {
+  } else if (!crmConfigured) {
     assert(
       traditionalContactHtml.includes('data-crm-config-error="true"'),
       'Traditional Chinese Contact has an unexpected unconfigured state'
@@ -393,9 +402,9 @@ function verifyContactExperience() {
     'Traditional Chinese Contact is missing its language switcher'
   );
 
-  if (variant === 'preview') {
+  if (activeVariant === 'preview') {
     assert(
-      resolveHtml('/zh/contact').includes('aria-label="Switch language"'),
+      readHtml('/zh/contact').includes('aria-label="Switch language"'),
       'Preview Simplified Chinese Contact is missing its language switcher'
     );
   }
@@ -479,9 +488,16 @@ function main() {
   console.log(`i18n SEO verification passed for ${variant} (${baseUrl})`);
 }
 
-try {
-  main();
-} catch (error) {
-  console.error(error);
-  process.exit(1);
+if (require.main === module) {
+  try {
+    main();
+  } catch (error) {
+    console.error(error);
+    process.exit(1);
+  }
 }
+
+module.exports = {
+  EXPECTED_TRADITIONAL_CONTACT_COPY,
+  verifyContactExperience
+};

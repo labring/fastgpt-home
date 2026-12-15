@@ -17,9 +17,9 @@ test('PR preview deployment uses an isolated Worker and the verified artifact', 
   const deploy = job.steps.find((step) => step.id === 'deploy');
 
   assert.equal(workflow.name, 'Preview Home Page — Deploy Worker');
-  assert.equal(job.environment, 'international-worker-production');
+  assert.equal(job.environment, 'international-worker-preview');
   assert.equal(deploy.uses, 'cloudflare/wrangler-action@v3');
-  assert.equal(deploy.with.apiToken, '${{ secrets.CLOUDFLARE_WORKER_API_TOKEN }}');
+  assert.equal(deploy.with.apiToken, '${{ secrets.CLOUDFLARE_PREVIEW_WORKER_API_TOKEN }}');
   assert.equal(deploy.with.accountId, '${{ vars.CLOUDFLARE_ACCOUNT_ID }}');
   assert.equal(deploy.with.wranglerVersion, '4.136.3');
   assert.match(deploy.with.command, /^deploy /);
@@ -37,7 +37,10 @@ test('PR preview deployment uses an isolated Worker and the verified artifact', 
 test('PR preview builds and uploads one disabled artifact', () => {
   const job = load(readWorkflow('preview.yml')).jobs.build;
   assert.equal(job.env.NEXT_PUBLIC_CRM_API_URL, '');
-  assert.equal(job.steps.filter((step) => step.run === 'npm run build:preview').length, 1);
+  assert.equal(
+    job.steps.filter((step) => /\bnpm run build:preview\b/.test(step.run || '')).length,
+    1
+  );
   assert.equal(job.steps.filter((step) => step.uses === 'actions/upload-artifact@v4').length, 1);
   assert(
     !job.steps.some((step) =>
@@ -46,13 +49,27 @@ test('PR preview builds and uploads one disabled artifact', () => {
   );
 });
 
-test('PR preview cleanup deletes the numbered Worker with the same credential boundary', () => {
+test('PR preview cleanup deletes the numbered Worker via an unprivileged close signal without pull_request_target', () => {
+  const closeSignalSource = readWorkflow('preview-worker-close-signal.yml');
+  const closeSignal = load(closeSignalSource);
+  const closeTriggers = closeSignal.on || closeSignal[true];
+  assert.equal(closeSignal.name, 'Preview Worker — Close Signal');
+  assert.deepEqual(closeTriggers.pull_request.types, ['closed']);
+  assert.deepEqual(closeSignal.permissions, {});
+  assert.doesNotMatch(closeSignalSource, /pull_request_target/);
+  assert.doesNotMatch(closeSignalSource, /secrets\./);
+
   const source = readWorkflow('preview-worker-cleanup.yml');
   const workflow = load(source);
+  const triggers = workflow.on || workflow[true];
   const job = workflow.jobs.cleanup;
   const cleanup = job.steps.find((step) => step.name === 'Delete preview Worker');
 
-  assert.equal(job.environment, 'international-worker-production');
+  assert.deepEqual(triggers.workflow_run.workflows, ['Preview Worker — Close Signal']);
+  assert.deepEqual(triggers.workflow_run.types, ['completed']);
+  assert(Object.hasOwn(triggers, 'workflow_dispatch'));
+  assert.doesNotMatch(source, /pull_request_target/);
+  assert.equal(job.environment, 'international-worker-preview');
   assert.equal(cleanup.uses, 'cloudflare/wrangler-action@v3');
   assert.equal(cleanup.with.apiToken, '${{ env.CLOUDFLARE_API_TOKEN }}');
   assert.equal(cleanup.with.accountId, '${{ env.CLOUDFLARE_ACCOUNT_ID }}');
@@ -62,10 +79,10 @@ test('PR preview cleanup deletes the numbered Worker with the same credential bo
     /delete --name \$\{\{ steps\.worker\.outputs\.name \}\} --force/
   );
   assert.match(source, /INPUT_WORKER_NAME/);
-  assert.match(source, /pull_request_target:/);
-  assert.match(source, /Recheck pull request status/);
+  assert.match(source, /recheck pull request status/i);
+  assert.match(source, /pr\.state !== 'closed'/);
   assert.doesNotMatch(source, /continue-on-error: true/);
-  const cleanupConcurrency = load(source).concurrency;
+  const cleanupConcurrency = workflow.concurrency;
   assert.equal(cleanupConcurrency.group, 'preview-worker-publish');
   assert.equal(cleanupConcurrency['cancel-in-progress'], false);
   assert.equal(cleanupConcurrency.queue, 'max');

@@ -50,13 +50,15 @@ module.exports = async function previewRunInputs(github, context, manifest, lega
       // the head-branch lookup below, which the run payload always carries.
     }
   }
-  if (!prs.length && run.head_repository?.full_name && run.head_branch) {
+  const headOwner =
+    run.head_repository?.owner?.login || run.head_repository?.full_name?.split('/')[0];
+  if (!prs.length && headOwner && run.head_branch) {
     prs = (
       await github.rest.pulls.list({
         owner,
         repo,
         state: 'open',
-        head: run.head_repository.full_name
+        head: `${headOwner}:${run.head_branch}`
       })
     ).data.filter((pr) => pr.head.ref === run.head_branch);
   }

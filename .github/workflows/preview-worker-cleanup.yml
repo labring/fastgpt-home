@@ -1,8 +1,9 @@
 name: Preview Worker — Cleanup
 
 on:
-  pull_request_target:
-    types: [closed]
+  workflow_run:
+    workflows: ["Preview Worker — Close Signal"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       worker_name:
@@ -13,6 +14,7 @@ on:
 permissions:
   contents: read
   pull-requests: read
+  actions: read
 
 concurrency:
   group: preview-worker-publish
@@ -24,46 +26,101 @@ env:
 
 jobs:
   cleanup:
-    if: github.repository == 'labring/fastgpt-home'
+    if: >-
+      github.repository == 'labring/fastgpt-home' &&
+      (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-24.04
     environment: international-worker-preview
     env:
-      PR_NUMBER: ${{ github.event.pull_request.number }}
       INPUT_WORKER_NAME: ${{ inputs.worker_name }}
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_PREVIEW_WORKER_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
     steps:
-      - name: Resolve preview Worker identity
+      - name: Resolve preview Worker identity and recheck pull request status
         id: worker
-        run: |
-          set -euo pipefail
-          if [[ "$PR_NUMBER" =~ ^[0-9]+$ ]]; then
-            worker_name="fastgpt-preview-pr-$PR_NUMBER"
-          else
-            worker_name="$INPUT_WORKER_NAME"
-          fi
-          if [[ ! "$worker_name" =~ ^fastgpt-preview-(pr|manual)-[0-9]+$ ]]; then
-            echo "Invalid preview Worker name: $worker_name" >&2
-            exit 1
-          fi
-          echo "name=$worker_name" >> "$GITHUB_OUTPUT"
-
-      - name: Recheck pull request status
-        if: github.event_name == 'pull_request_target'
         uses: actions/github-script@v7
-        env:
-          PR_NUMBER: ${{ github.event.pull_request.number }}
         with:
           script: |
-            const number = Number(process.env.PR_NUMBER);
-            const { data: pr } = await github.rest.pulls.get({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              pull_number: number,
-            });
-            if (pr.state !== 'closed') {
-              core.setFailed(`Pull request #${number} is ${pr.state}; refusing cleanup`);
+            const { owner, repo } = context.repo;
+            let workerName = '';
+
+            if (context.eventName === 'workflow_dispatch') {
+              workerName = (process.env.INPUT_WORKER_NAME || '').trim();
+              if (!/^fastgpt-preview-(pr|manual)-[0-9]+$/.test(workerName)) {
+                throw new Error(`Invalid preview Worker name: ${workerName}`);
+              }
+              const prMatch = workerName.match(/^fastgpt-preview-pr-([0-9]+)$/);
+              if (prMatch) {
+                const number = Number(prMatch[1]);
+                const { data: pr } = await github.rest.pulls.get({ owner, repo, pull_number: number });
+                if (pr.state !== 'closed') {
+                  throw new Error(`Pull request #${number} is ${pr.state}; refusing cleanup`);
+                }
+              }
+            } else {
+              const runId = context.payload.workflow_run?.id;
+              if (!Number.isInteger(runId) || runId <= 0) {
+                throw new Error('Invalid cleanup trigger workflow run ID');
+              }
+              const { data: run } = await github.rest.actions.getWorkflowRun({
+                owner,
+                repo,
+                run_id: runId,
+              });
+              if (
+                run.conclusion !== 'success' ||
+                run.repository?.full_name !== `${owner}/${repo}` ||
+                run.event !== 'pull_request' ||
+                run.path !== '.github/workflows/preview-worker-close-signal.yml'
+              ) {
+                throw new Error('Unexpected cleanup trigger workflow');
+              }
+              let prs = run.pull_requests || [];
+              if (!prs.length) {
+                try {
+                  prs = (
+                    await github.rest.repos.listPullRequestsAssociatedWithCommit({
+                      owner,
+                      repo,
+                      commit_sha: run.head_sha,
+                    })
+                  ).data;
+                } catch {
+                  // Fall back to head owner:branch lookup below when commit association lags.
+                }
+              }
+              const headOwner =
+                run.head_repository?.owner?.login || run.head_repository?.full_name?.split('/')[0];
+              if (!prs.length && headOwner && run.head_branch) {
+                prs = (
+                  await github.rest.pulls.list({
+                    owner,
+                    repo,
+                    state: 'closed',
+                    head: `${headOwner}:${run.head_branch}`,
+                  })
+                ).data.filter((pr) => pr.head.ref === run.head_branch);
+              }
+              const details = await Promise.all(
+                prs.map(async ({ number }) => (await github.rest.pulls.get({ owner, repo, pull_number: number })).data)
+              );
+              const candidates = details.filter(
+                (pr) => pr.head.sha === run.head_sha && pr.base.repo?.full_name === `${owner}/${repo}`
+              );
+              if (candidates.length !== 1) {
+                throw new Error(`Expected 1 closed preview PR for ${run.head_sha}, got ${candidates.length}`);
+              }
+              const pr = candidates[0];
+              if (pr.state !== 'closed') {
+                throw new Error(`Pull request #${pr.number} is ${pr.state}; refusing cleanup`);
+              }
+              workerName = `fastgpt-preview-pr-${pr.number}`;
             }
+
+            if (!/^fastgpt-preview-(pr|manual)-[0-9]+$/.test(workerName)) {
+              throw new Error(`Invalid preview Worker name: ${workerName}`);
+            }
+            core.setOutput('name', workerName);
 
       - name: Delete preview Worker
         uses: cloudflare/wrangler-action@v3

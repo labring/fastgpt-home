@@ -392,7 +392,7 @@ test('preview handoff resolves fork pull requests through the head branch when t
       repos: { listPullRequestsAssociatedWithCommit: async () => ({ data: [] }) },
       pulls: {
         list: async ({ head: headFilter }) => {
-          assert.equal(headFilter, 'yangchuansheng/fastgpt-home');
+          assert.equal(headFilter, 'yangchuansheng:bing-ad');
           return { data: [pr] };
         },
         get: async () => ({ data: pr })

@@ -1,0 +1,20 @@
+name: Preview Worker — Close Signal
+run-name: Close Preview ${{ github.event.pull_request.number }} / ${{ github.sha }}
+
+on:
+  pull_request:
+    types: [closed]
+
+permissions: {}
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+jobs:
+  signal:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Emit unprivileged PR close signal
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: echo "Signaling preview Worker cleanup for closed PR #${PR_NUMBER}"

@@ -50,3 +50,40 @@ References: [Next.js Script loading](https://nextjs.org/docs/app/api-reference/c
 [Baidu SPA tracking](https://tongji.baidu.com/web/help/article?id=324),
 [Clarity installation](https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-setup),
 [Clarity CSP](https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-csp).
+
+## Consultation funnel
+
+Measure sales-qualified opportunities per 1,000 unique site visitors. For each
+site and reporting window, divide the distinct website opportunities that
+sales accepted by the unique visitors in the same cohort and multiply by 1,000.
+Report the accepted count and the share of reviewed opportunities that sales
+accepted. Allow the same time for sales review across cohorts and exclude tests.
+
+Use the same-session submission rate to diagnose the form. Count distinct
+sessions with a `business_consult_click`. Count a session as converted when a
+later `business_consult_submit_success` matches a real CRM lead by
+`submission_id` in that session. Exclude test sessions from both counts.
+Report submissions without a preceding click separately. Count each session
+once across the reporting window, even when a visitor retries or crosses midnight.
+
+For an entry breakdown, match the click's `source` to the subsequent events'
+`source_id`. The success event retains its descriptive `source` for CRM reports.
+The form reports `variant` as `modal` or `page` and uses `direct` when it has
+no captured entry. A case card records `case_center_click`. The footer link
+to self-hosted pricing is ordinary navigation.
+
+| Rybbit event | When it fires |
+| --- | --- |
+| `consult_modal_open` | The dialog displays the loaded form. |
+| `consult_form_first_focus` | The visitor first focuses or edits a field in the form. |
+| `consult_submit_click` | The visitor submits the form, before validation. |
+| `consult_submit_error` | An attempt fails. Group by `reason` and, for client validation, `field`. |
+| `consult_hotline_click` | The visitor activates the dialog's telephone link. Count these clicks separately from leads. |
+
+[ContactForm](../src/components/contact/ContactForm.tsx) reports
+`validation`, `visitor_id`, `crm_validation` (422), `rate_limit` (429),
+`crm_error` (other HTTP errors), or `request_failed` (exceptions).
+The [dialog](../src/components/consultation/ConsultationDialogContent.tsx)
+and form send only the entry ID, variant and applicable error codes or field
+names on these intermediate events. Run `npm run verify:consultation-attribution`
+to check the event payloads and CRM attribution.

@@ -1,5 +1,10 @@
 export const RYBBIT_EVENTS = {
   businessConsultClick: 'business_consult_click',
+  consultModalOpen: 'consult_modal_open',
+  consultFormFirstFocus: 'consult_form_first_focus',
+  consultSubmitClick: 'consult_submit_click',
+  consultSubmitError: 'consult_submit_error',
+  consultHotlineClick: 'consult_hotline_click',
   businessConsultSubmitSuccess: 'business_consult_submit_success',
   cloudServiceClick: 'cloud_service_click',
   caseCenterClick: 'case_center_click',

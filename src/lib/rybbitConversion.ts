@@ -3,9 +3,7 @@ const CONSULT_SOURCE_LABELS: Record<string, string> = {
   home_nav_mobile_menu_consult: '首页-移动端菜单商务咨询',
   home_hero_consult: '首页-Banner商务咨询',
   home_solutions_consult: '首页-解决方案商务咨询',
-  home_case_study_consult: '首页-客户案例商务咨询',
   home_bottom_consult: '首页-底部商务咨询',
-  footer_private_deploy: '全站底部-私有化部署咨询',
   content_article_body_consult: '内容正文-商务咨询',
   tech_article_sidebar_consult: '技术文章-侧栏商务咨询',
   guide_article_sidebar_consult: '指南文章-侧栏商务咨询',
@@ -35,7 +33,7 @@ export type RybbitConsultCapture = {
 export function resolveDefaultConsultationTopic(sourceId?: string): string {
   const normalized = sourceId?.trim();
   if (!normalized) return '';
-  if (normalized === 'footer_private_deploy' || normalized.startsWith('price_self_')) {
+  if (normalized.startsWith('price_self_')) {
     return '私有化部署';
   }
   if (normalized.startsWith('price_cloud_')) {

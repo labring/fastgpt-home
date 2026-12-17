@@ -1,18 +1,20 @@
 import 'server-only';
 import { ATTRIBUTION_QUERY_KEYS, ATTRIBUTION_QUERY_VALUE_CAPS } from '@/lib/attribution/query.mjs';
+import { supportedLocaleCodes } from '@/lib/locales';
 
 const attributionKeysJson = JSON.stringify(ATTRIBUTION_QUERY_KEYS);
 const attributionValueCapsJson = JSON.stringify(ATTRIBUTION_QUERY_VALUE_CAPS);
+const pricePaths = ['/price', ...supportedLocaleCodes.map((locale) => `/${locale}/price`)];
 
 /**
- * Keep Contact links attribution-safe before React hydration. Static export cannot
- * render the current query string into an anchor, so this capture-phase handler
- * updates the destination at the moment a user interacts with the link.
+ * Forward approved landing parameters through consultation entry points
+ * before React hydrates the static page.
  */
 export const contactLinkAttributionScript = `
 (function() {
   var keys = ${attributionKeysJson};
   var valueCaps = ${attributionValueCapsJson};
+  var pricePaths = ${JSON.stringify(pricePaths)};
   var linkDefaults = new WeakMap();
 
   function updateContactHref(event) {
@@ -33,12 +35,12 @@ export const contactLinkAttributionScript = `
       return;
     }
 
-    if (
-      target.origin !== window.location.origin ||
-      !/(?:^|\\/)contact(?:\\/embed)?\\/?$/.test(target.pathname)
-    ) {
-      return;
-    }
+    if (target.origin !== window.location.origin) return;
+    var intermediate =
+      (target.hash === '#self-hosted' && pricePaths.includes(target.pathname)) ||
+      (anchor.getAttribute('data-rybbit-prop-source') === 'home_case_study' &&
+        /^\\/customers\\/[^/]+\\/[^/]+\\/?$/.test(target.pathname));
+    if (!intermediate && !/(?:^|\\/)contact(?:\\/embed)?\\/?$/.test(target.pathname)) return;
 
     var linkDefault = linkDefaults.get(anchor);
     // Component href updates establish a new default; our own writes retain it.
@@ -57,6 +59,8 @@ export const contactLinkAttributionScript = `
       if (key === 'source') {
         value = (incoming.get(key) || '').trim() || linkDefault.source;
       } else if (key === 'source_page_path') {
+        // Only the final sales button supplies the trigger path.
+        if (intermediate) return;
         var explicitPath = (incoming.get(key) || '').trim();
         if (explicitPath.charAt(0) === '/' && explicitPath.slice(0, 2) !== '//') {
           value = explicitPath.split('?')[0].split('#')[0];

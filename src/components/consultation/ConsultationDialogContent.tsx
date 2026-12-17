@@ -1,11 +1,13 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useRef, useState } from 'react';
 import { Clock3, Network, ShieldCheck, Sparkles } from 'lucide-react';
 import ContactForm from '@/components/contact/ContactForm';
 import { getContactCopy } from '@/components/contact/contactCopy';
-import { localeDirections, normalizeLocale } from '@/lib/locales';
+import { localeDirections, type LocaleCode } from '@/lib/locales';
 import type { RybbitConsultCapture } from '@/lib/rybbitConversion';
+import { trackRybbitEvent } from '@/lib/rybbit';
+import { RYBBIT_EVENTS } from '@/lib/rybbitEvents';
 import {
   Dialog,
   DialogContent,
@@ -17,22 +19,25 @@ import {
 const BENEFIT_ICONS = [Sparkles, Clock3, ShieldCheck, Network] as const;
 const HOTLINE_PHONE = '4006992336';
 
-function renderDescriptionWithBoldPhone(text: string) {
-  const parts = text.split(HOTLINE_PHONE);
-  if (parts.length === 1) return text;
-  return parts.flatMap((part, index) =>
-    index < parts.length - 1
-      ? [
-          part,
-          <strong key={index} className="font-bold text-[#101828]">
-            {HOTLINE_PHONE}
-          </strong>
-        ]
-      : [part]
+function renderDescription(text: string, onCall: () => void) {
+  const [before, after] = text.split(HOTLINE_PHONE);
+  if (after === undefined) return text;
+  return (
+    <>
+      <span className="hidden sm:inline">{before}</span>
+      <a
+        href={`tel:${HOTLINE_PHONE}`}
+        onClick={onCall}
+        className="inline-flex min-h-11 items-center font-bold text-[#101828] underline underline-offset-2 hover:text-[#155eef] sm:inline"
+      >
+        {HOTLINE_PHONE}
+      </a>
+      <span className="hidden sm:inline">{after}</span>
+    </>
   );
 }
 
-export type ConsultationDialogCopy = {
+type ConsultationDialogCopy = {
   badge: string;
   title: string;
   description: string;
@@ -40,11 +45,12 @@ export type ConsultationDialogCopy = {
   footer: string;
 };
 
-type ConsultationDialogContentProps = {
-  locale: string;
+export type ConsultationDialogContentProps = {
+  copy: ConsultationDialogCopy;
+  locale: LocaleCode;
   submissionSource?: string;
   rybbitConsultCapture?: RybbitConsultCapture;
-  triggerRef: React.RefObject<HTMLAnchorElement | null>;
+  trigger: HTMLAnchorElement;
   onClose: () => void;
 };
 
@@ -52,38 +58,25 @@ export default function ConsultationDialogContent({
   locale,
   submissionSource,
   rybbitConsultCapture,
-  triggerRef,
+  trigger,
+  copy,
   onClose
 }: ConsultationDialogContentProps) {
-  const dir = localeDirections[normalizeLocale(locale)] || 'ltr';
+  const dir = localeDirections[locale];
   const [submitted, setSubmitted] = useState(false);
-  const [copy, setCopy] = useState<ConsultationDialogCopy | null>(null);
+  const titleRef = useRef<HTMLHeadingElement>(null);
+  const opened = useRef(false);
 
-  useEffect(() => {
-    let cancelled = false;
-    const apply = (next: ConsultationDialogCopy | null) => {
-      if (!cancelled) setCopy(next);
-    };
-    import(`@/locales/${locale}.json`)
-      .then((m) => apply(m.default.Home.consultationDialog))
-      .catch(() =>
-        import('@/locales/en.json')
-          .then((m) => apply(m.default.Home.consultationDialog))
-          .catch(() => apply(null))
-      );
-    return () => {
-      cancelled = true;
-    };
-  }, [locale]);
-
-  if (!copy) {
-    return null;
-  }
+  const eventProps = { source_id: rybbitConsultCapture?.sourceId || 'direct', variant: 'modal' };
 
   return (
-    <Dialog open onOpenChange={(nextOpen) => {
-      if (!nextOpen) onClose();
-    }} modal>
+    <Dialog
+      open
+      onOpenChange={(nextOpen) => {
+        if (!nextOpen) onClose();
+      }}
+      modal
+    >
       <DialogContent
         dir={dir}
         className="home fixed left-1/2 top-1/2 block max-h-[calc(100dvh-2rem)] w-[calc(100%-2rem)] max-w-[1040px] -translate-x-1/2 -translate-y-1/2 gap-0 overflow-y-auto rounded-xl border-[#dfe5ef] bg-white p-0 font-sans text-[#101828] shadow-[0_28px_90px_rgba(15,23,42,0.24)] sm:w-[calc(100%-4rem)] sm:max-w-[1040px]"
@@ -91,9 +84,16 @@ export default function ConsultationDialogContent({
         closeLabel={getContactCopy(locale).close}
         onPointerDownOutside={(event) => event.preventDefault()}
         onInteractOutside={(event) => event.preventDefault()}
+        onOpenAutoFocus={(event) => {
+          event.preventDefault();
+          titleRef.current?.focus();
+          if (opened.current) return;
+          opened.current = true;
+          trackRybbitEvent(RYBBIT_EVENTS.consultModalOpen, eventProps);
+        }}
         onCloseAutoFocus={(event) => {
           event.preventDefault();
-          triggerRef.current?.focus();
+          trigger.focus();
         }}
       >
         <div
@@ -102,7 +102,7 @@ export default function ConsultationDialogContent({
           }`}
         >
           <aside
-            className={`relative overflow-hidden border-b border-[#e4e7ec] bg-[#f7f9fc] px-6 py-7 sm:px-9 sm:py-9 lg:border-b-0 lg:border-e lg:px-10 lg:py-10 ${
+            className={`relative overflow-hidden border-b border-[#e4e7ec] bg-[#f7f9fc] py-3 pe-16 ps-5 sm:px-9 sm:py-9 lg:border-b-0 lg:border-e lg:px-10 lg:py-10 ${
               submitted ? 'hidden' : ''
             }`}
           >
@@ -110,17 +110,23 @@ export default function ConsultationDialogContent({
               aria-hidden
               className="pointer-events-none absolute inset-0 opacity-60 [background-image:linear-gradient(rgba(21,94,239,0.055)_1px,transparent_1px),linear-gradient(90deg,rgba(21,94,239,0.055)_1px,transparent_1px)] [background-size:36px_36px] [mask-image:linear-gradient(to_bottom_right,black,transparent_78%)]"
             />
-            <div className="relative flex h-full flex-col items-center lg:items-start">
-              <div className="inline-flex w-fit items-center gap-2 rounded-full border border-[#c7d7fe] bg-white px-3 py-1.5 text-[12px] font-semibold text-[#155eef] shadow-sm">
+            <div className="relative flex h-full flex-col sm:items-center lg:items-start">
+              <div className="hidden w-fit items-center gap-2 rounded-full border border-[#c7d7fe] bg-white px-3 py-1.5 text-[12px] font-semibold text-[#155eef] shadow-sm sm:inline-flex">
                 {copy.badge}
               </div>
 
-              <DialogHeader className="mt-6 max-w-[430px] text-center lg:mt-7 lg:text-start">
-                <DialogTitle className="m-0 text-[24px] font-semibold leading-[1.3] tracking-tight text-[#101828] sm:text-[28px] lg:text-[30px]">
+              <DialogHeader className="max-w-[430px] flex-row flex-wrap items-center gap-x-4 space-y-0 text-start sm:mt-6 sm:flex-col sm:items-stretch sm:space-y-1.5 sm:text-center lg:mt-7 lg:text-start">
+                <DialogTitle
+                  ref={titleRef}
+                  tabIndex={-1}
+                  className="m-0 text-[20px] font-semibold leading-[1.3] tracking-tight text-[#101828] outline-none sm:text-[28px] lg:text-[30px]"
+                >
                   {copy.title}
                 </DialogTitle>
-                <DialogDescription className="mt-2.5 max-w-[400px] text-[14px] leading-6 text-[#667085]">
-                  {renderDescriptionWithBoldPhone(copy.description)}
+                <DialogDescription className="max-w-[400px] text-[14px] leading-6 text-[#667085] sm:mt-2.5">
+                  {renderDescription(copy.description, () =>
+                    trackRybbitEvent(RYBBIT_EVENTS.consultHotlineClick, eventProps)
+                  )}
                 </DialogDescription>
               </DialogHeader>
 

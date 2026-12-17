@@ -26,10 +26,13 @@ function getCurrentHostname(override?: string): string {
   return window.location.hostname;
 }
 
-function getCurrentCookieString(override?: string): string {
-  if (override !== undefined) return override;
-  if (typeof document === 'undefined') return '';
-  return document.cookie;
+export function getCurrentCookieString(): string {
+  try {
+    return typeof document === 'undefined' ? '' : document.cookie;
+  } catch {
+    // Restricted frames can throw SecurityError even on reads.
+    return '';
+  }
 }
 
 function buildScopeDecision(options: CookieOperationOptions = {}): CookieScopeDecision {

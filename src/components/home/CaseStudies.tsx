@@ -7,7 +7,7 @@ import SectionHeader from '@/components/home/SectionHeader';
 import FadeIn from '@/components/home/motion/FadeIn';
 import { getCasesAssets } from '@/components/home/assets';
 import { RYBBIT_EVENTS, rybbitClickAttrs } from '@/lib/rybbitEvents';
-import { useContactUrl } from '@/components/home/hooks/useContactUrl';
+import { currentSiteVariant, getSiteBaseUrl } from '@/lib/siteRouting';
 
 type MetricIcon = 'arrow' | 'zap' | 'medal';
 type CaseMetric = { value: string; label: string; icon: MetricIcon };
@@ -25,9 +25,9 @@ type CasesT = {
 };
 
 const caseHrefs: Record<string, string> = {
-  cetc: '/customers/finance-insurance-wealth-management/securities-ai-platform-fastgpt',
-  cms: '/customers/manufacturing-production-processing/isap-it-ops-robot-solution',
-  snow: '/customers/e-commerce-retail-trade/retail-ai-dispatch-platform',
+  cetc: '/customers/internet-it-technology/ai-technical-documentation-assistant',
+  cms: '/customers/finance-insurance-wealth-management/financial-report-retrieval-solution',
+  snow: '/customers/manufacturing-production-processing/ai-financial-audit-solution',
   zhaozhao: '/customers/education-training-research-study/ai-intelligent-customer-service'
 };
 
@@ -212,7 +212,7 @@ export default function CaseStudies({ t, locale }: { t: CasesT; locale: string }
                     className="absolute w-[82vw] max-w-[320px] md:w-[650px] md:max-w-none"
                     style={{ pointerEvents: isCenter ? 'auto' : 'none' }}
                   >
-                    <CaseCard data={c} learnMore={t.learnMore} locale={locale} />
+                    <CaseCard data={c} learnMore={t.learnMore} />
                   </m.div>
                 );
               })}
@@ -255,16 +255,9 @@ export default function CaseStudies({ t, locale }: { t: CasesT; locale: string }
   );
 }
 
-function CaseCard({
-  data,
-  learnMore,
-  locale
-}: {
-  data: CaseStudy;
-  learnMore: string;
-  locale: string;
-}) {
-  const contactUrl = useContactUrl(locale);
+function CaseCard({ data, learnMore }: { data: CaseStudy; learnMore: string }) {
+  const path = caseHrefs[data.key] || '/customers';
+  const href = currentSiteVariant === 'io' ? getSiteBaseUrl('cn') + path : path;
 
   return (
     <div
@@ -344,9 +337,8 @@ function CaseCard({
         </div>
 
         <a
-          href={caseHrefs[data.key] || contactUrl}
-          data-consultation-trigger="true"
-          {...rybbitClickAttrs(RYBBIT_EVENTS.businessConsultClick, 'home_case_study_consult', {
+          href={href}
+          {...rybbitClickAttrs(RYBBIT_EVENTS.caseCenterClick, 'home_case_study', {
             case: data.key
           })}
           className="inline-flex items-center justify-center self-start transition-colors h-9 md:h-[46px] px-3 md:px-4 rounded-full text-[13px] md:text-base"

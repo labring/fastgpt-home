@@ -12,7 +12,7 @@ function browser(cookieEnabled = false, env = {}) {
   const cookies = new Map();
   const listeners = {};
   const listenerOptions = {};
-  const mocks = {};
+  const mocks = { '@/lib/runAfterIdle': { runAfterIdle: () => {} } };
   const document = {
     referrer: 'https://www.google.com/',
     documentElement: { lang: 'zh' },
@@ -23,6 +23,7 @@ function browser(cookieEnabled = false, env = {}) {
     removeEventListener: (name) => delete listeners[name]
   };
   Object.defineProperty(document, 'cookie', {
+    configurable: true,
     get: () => [...cookies].map(([key, value]) => `${key}=${value}`).join('; '),
     set: (value) => {
       if (!cookieEnabled) return;
@@ -113,12 +114,10 @@ function browser(cookieEnabled = false, env = {}) {
 
 function openDialog(env, props) {
   const updates = [];
+  env.mocks['./ConsultationDialogContent'] = () => null;
   env.mocks.react = {
-    lazy: (loader) => loader,
-    Suspense: 'Suspense',
     useEffect: (callback) => callback(),
-    useRef: (value) => ({ current: value }),
-    useState: (value) => [value, (next) => updates.push(next)]
+    useState: (value) => [value, (next) => updates.push(next?.props)]
   };
   env.mocks['next/navigation'] = {
     useParams: () => ({}),
@@ -152,10 +151,15 @@ function openDialog(env, props) {
 function renderForm(env, props = {}, initialValues = {}) {
   const state = [];
   let cursor = 0;
-  const formRef = { current: { reportValidity: () => true } };
+  const focused = [];
+  const effects = [];
   env.mocks.react = {
-    useEffect: () => {},
-    useRef: () => formRef,
+    useEffect: (callback) => effects.push(callback),
+    useRef: (initial) => {
+      const index = cursor++;
+      if (!(index in state)) state[index] = { current: initial };
+      return state[index];
+    },
     useState: (initial) => {
       const index = cursor++;
       if (!(index in state)) state[index] = initial;
@@ -170,13 +174,11 @@ function renderForm(env, props = {}, initialValues = {}) {
   const Form = env.load('src/components/contact/ContactForm.tsx').default;
   const render = () => {
     cursor = 0;
+    effects.length = 0;
     return Form({ locale: 'zh', ...props });
   };
-  function fields(node) {
-    if (!node || typeof node !== 'object') return [];
-    return [node, ...[node.props?.children].flat(Infinity).flatMap(fields)];
-  }
-  for (const { type, props: field } of fields(render())) {
+  // Passing null leaves the form untouched for draft and prefill checks.
+  for (const { type, props: field } of initialValues ? collectNodes(render()) : []) {
     if (type === 'input' && ['text', 'tel', 'email'].includes(field.type)) {
       field.onChange({
         target: {
@@ -202,7 +204,28 @@ function renderForm(env, props = {}, initialValues = {}) {
       field.onChange(field.name, field.options[0]);
     }
   }
-  return { render, submit: () => render().props.onSubmit({ preventDefault() {} }) };
+  return {
+    render,
+    focused,
+    async renderWithEffects() {
+      render();
+      for (const effect of effects) effect();
+      await flushBackgroundWork();
+      return render();
+    },
+    submit: () =>
+      render().props.onSubmit({
+        preventDefault() {},
+        currentTarget: {
+          querySelector: (selector) => ({
+            focus() {
+              focused.push(selector);
+              findElement(render(), 'div').props.onFocusCapture();
+            }
+          })
+        }
+      })
+  };
 }
 
 function flushBackgroundWork() {
@@ -210,12 +233,7 @@ function flushBackgroundWork() {
 }
 
 function findElement(node, type) {
-  if (!node || typeof node !== 'object') return undefined;
-  if (node.type === type) return node;
-  for (const child of [node.props?.children].flat(Infinity)) {
-    const match = findElement(child, type);
-    if (match) return match;
-  }
+  return collectNodes(node).find((element) => element.type === type);
 }
 
 test('CRM-disabled Preview retains its form, explanation, disabled submit, and zero requests', async () => {
@@ -271,27 +289,18 @@ test('configured Preview submits intercepted attribution and recovers after CRM 
   assert.equal(requests[1].body.visitor_id, requests[0].body.visitor_id);
 });
 
-test('consultation locale and snapshot props flow from dialog through content to ContactForm', () => {
+test('consultation dialog loads localized content, tracks opening once and preserves its contact fallback', async () => {
   const capture = {
     source: '案例详情-顶部商务咨询',
     entryPageUrl: '案例详情-顶部商务咨询｜https://fastgpt.cn/customers'
   };
   const dialogEnv = browser(false, { NEXT_PUBLIC_SITE_VARIANT: 'preview' });
-  const dialogState = [];
-  let dialogCursor = 0;
+  let rendered;
   const ContentStub = () => null;
+  dialogEnv.mocks['./ConsultationDialogContent'] = ContentStub;
   dialogEnv.mocks.react = {
-    lazy: () => ContentStub,
-    Suspense: 'Suspense',
     useEffect: (callback) => callback(),
-    useRef: (value) => ({ current: value }),
-    useState: (initial) => {
-      const index = dialogCursor++;
-      if (!(index in dialogState)) dialogState[index] = initial;
-      return [dialogState[index], (next) => {
-        dialogState[index] = typeof next === 'function' ? next(dialogState[index]) : next;
-      }];
-    }
+    useState: (initial) => [initial, (next) => { rendered = next; }]
   };
   dialogEnv.mocks['next/navigation'] = {
     useParams: () => ({}),
@@ -302,25 +311,24 @@ test('consultation locale and snapshot props flow from dialog through content to
   const trigger = new dialogEnv.Element('/zh/contact?source=customers');
   trigger.dataset = { rybbitPropSource: 'customers_hero' };
   trigger.closest = () => trigger;
-  dialogEnv.listeners.click({
-    target: trigger,
-    button: 0,
-    preventDefault() {},
-    defaultPrevented: false
-  });
-  dialogCursor = 0;
-  const contentElement = findElement(Dialog(), ContentStub);
+  const open = () => dialogEnv.listeners.click({ target: trigger, button: 0, preventDefault() {} });
+  const pending = open();
+  assert.equal(rendered.props.locale, 'zh');
+  await pending;
+  const contentElement = rendered;
+  assert.equal(contentElement.type, ContentStub);
+  assert.ok(contentElement.props.copy.title);
   assert.equal(contentElement?.props.locale, 'zh');
   assert.equal(contentElement?.props.rybbitConsultCapture?.source, capture.source);
   assert.equal(contentElement?.props.rybbitConsultCapture?.entryPageUrl, capture.entryPageUrl);
 
   const contentEnv = browser();
   const ContactFormStub = () => null;
-  const copy = { badge: '', title: '', description: '', benefits: [], footer: '' };
-  let contentStateCursor = 0;
+  const events = [];
+  contentEnv.window.rybbit = { event: (name, props) => events.push({ name, ...props }) };
   contentEnv.mocks.react = {
-    useEffect: () => {},
-    useState: () => [contentStateCursor++ === 0 ? false : copy, () => {}]
+    useRef: (value) => ({ current: value }),
+    useState: (initial) => [initial, () => {}]
   };
   contentEnv.mocks['@/components/contact/ContactForm'] = ContactFormStub;
   contentEnv.mocks['@/components/contact/contactCopy'] = { getContactCopy: () => ({ close: '' }) };
@@ -339,25 +347,43 @@ test('consultation locale and snapshot props flow from dialog through content to
     Clock3: 'Clock3', Network: 'Network', ShieldCheck: 'ShieldCheck', Sparkles: 'Sparkles'
   };
   const Content = contentEnv.load('src/components/consultation/ConsultationDialogContent.tsx').default;
-  const formElement = findElement(
-    Content({
-      locale: contentElement.props.locale,
-      submissionSource: 'customers',
-      rybbitConsultCapture: capture,
-      triggerRef: { current: null },
-      onClose() {}
-    }),
-    ContactFormStub
-  );
+  const content = Content(contentElement.props);
+  const modal = findElement(content, 'DialogContent');
+  modal.props.onOpenAutoFocus({ preventDefault() {} });
+  modal.props.onOpenAutoFocus({ preventDefault() {} });
+  const hotline = findElement(content, 'a');
+  assert.equal(hotline.props.href, 'tel:4006992336');
+  hotline.props.onClick();
+  assert.deepEqual(events, [
+    { name: 'consult_modal_open', source_id: 'customers_hero', variant: 'modal' },
+    { name: 'consult_hotline_click', source_id: 'customers_hero', variant: 'modal' }
+  ]);
+  const formElement = findElement(content, ContactFormStub);
   assert.equal(formElement?.props.rybbitConsultCapture?.source, capture.source);
   assert.equal(formElement?.props.rybbitConsultCapture?.entryPageUrl, capture.entryPageUrl);
   assert.equal(formElement?.props.locale, 'zh');
 
+  contentElement.props.onClose();
+  dialogEnv.mocks['@/locales/zh.json'] = { Home: {} };
+  let redirected;
+  dialogEnv.window.location.assign = (url) => { redirected = url; };
+  const cancelled = open();
+  rendered.props.onClose();
+  await cancelled;
+  assert.equal(redirected, undefined, 'dismissal must cancel a late redirect');
+
+  await open();
+  assert.equal(rendered, null);
+  const destination = new URL(trigger.href, dialogEnv.window.location.href);
+  destination.searchParams.set('consult_entry', 'customers_hero');
+  assert.equal(redirected, destination.href);
+
   for (const [href, expected] of [['/zh-hant/contact', 'zh-hant'], ['/contact', 'en']]) {
     trigger.href = href;
-    dialogEnv.listeners.click({ target: trigger, button: 0, preventDefault() {} });
-    dialogCursor = 0;
-    assert.equal(findElement(Dialog(), ContentStub)?.props.locale, expected);
+    await open();
+    assert.equal(rendered.type, ContentStub);
+    assert.equal(rendered.props.locale, expected);
+    rendered.props.onClose();
   }
 });
 
@@ -408,10 +434,10 @@ for (const configuredSource of sourceConfigurations) {
     const props = getConsultationLinkProps({ source: 'customers_hero' });
     const {
       prevented,
-      updates: [capture, submissionSource, opened]
+      updates: [{ rybbitConsultCapture: capture, submissionSource }]
     } = openDialog(env, props)();
     assert.equal(prevented, true);
-    assert.equal(opened, true);
+    assert.equal(submissionSource, configuredSource?.trim() || 'customers');
     const requests = [];
     env.mocks['@/lib/fetchWithTimeout'] = {
       fetchWithTimeout: async (url, options) => {
@@ -476,10 +502,10 @@ test('landing sources survive dialog submission without replacing conversion con
     await flushBackgroundWork();
     assert.equal(requests.length, 1);
     assert.equal(requests[0].source, 'partner');
-    assert.equal(events.length, 1);
-    assert.equal(events[0].name, 'business_consult_submit_success');
-    assert.equal(events[0].source, entryLabel);
-    assert.equal(events[0].crm_visitor_id, requests[0].visitor_id);
+    assert.deepEqual(events.map((event) => event.name), ['consult_submit_click', 'business_consult_submit_success']);
+    assert.equal(events[1].source, entryLabel);
+    assert.equal(events[1].source_id, entrySource);
+    assert.equal(events[1].crm_visitor_id, requests[0].visitor_id);
   }
 });
 
@@ -534,13 +560,14 @@ test('independent forms keep their clicked context across overlapping submission
       await flushBackgroundWork();
       assert.equal(successes, 1);
       assert.equal(form.render().props.role, 'status');
-      assert.equal(events.length, 1);
-      assert.equal(events[0].name, 'business_consult_submit_success');
-      assert.equal(events[0].submission_id, source);
-      assert.equal(events[0].crm_visitor_id, env.load('src/lib/leadAttribution.ts').getVisitorId());
-      assert.equal(events[0].source, label);
-      assert.equal(events[0].page_url, page);
-      assert.equal(events[0].entry_page_url, `${label}｜${page}`);
+      assert.deepEqual(events.map((event) => event.name), ['consult_submit_click', 'business_consult_submit_success']);
+      const success = events[1];
+      assert.equal(success.source_id, source);
+      assert.equal(success.submission_id, source);
+      assert.equal(success.crm_visitor_id, env.load('src/lib/leadAttribution.ts').getVisitorId());
+      assert.equal(success.source, label);
+      assert.equal(success.page_url, page);
+      assert.equal(success.entry_page_url, `${label}｜${page}`);
     });
   }
   await forms[1]();
@@ -556,9 +583,9 @@ test('direct forms retain fallbacks and CRM success when analytics fail', async 
     env.window.localStorage.setItem('fastgpt_rybbit_consult_source', 'stale-source');
     const events = [];
     env.window.rybbit = {
-      event: (_name, props) => {
+      event: (name, props) => {
         if (scenario === 'sdk-error') throw new Error('SDK failed');
-        events.push(JSON.parse(JSON.stringify(props)));
+        if (name === 'business_consult_submit_success') events.push(JSON.parse(JSON.stringify(props)));
       }
     };
     env.mocks['@/lib/fetchWithTimeout'] = {
@@ -584,6 +611,8 @@ test('direct forms retain fallbacks and CRM success when analytics fail', async 
     assert.equal(events.length, ['missing', 'empty'].includes(scenario) ? 1 : 0, scenario);
     if (events.length) {
       assert.equal(events[0].source, 'direct-business');
+      assert.equal(events[0].source_id, 'direct');
+      assert.equal(events[0].variant, 'page');
       assert.equal(events[0].page_url, 'https://fastgpt.cn/contact');
       assert.equal(events[0].entry_page_url, 'https://fastgpt.cn/contact');
     }
@@ -721,6 +750,98 @@ test('native contact navigation prefers landing source and retains bounded CTA d
   );
 });
 
+test('self-hosted pricing forwards campaign fields only to same-origin pricing and contact', () => {
+  const env = browser();
+  vm.runInContext(env.load('src/lib/contactLinkAttribution.ts').contactLinkAttributionScript, env.context);
+  const click = (href) => {
+    const target = new env.Element(href);
+    env.listeners.click({ target });
+    return new URL(target.href, env.window.location);
+  };
+  env.window.location = new URL('https://fastgpt.cn/?source=partner&utm_source=bing&email=private');
+  assert.equal(click('/price').search, '');
+  assert.equal(click('/docs/price#self-hosted').search, '');
+  assert.equal(click('https://example.org/price#self-hosted').search, '');
+  for (const prefix of ['', '/zh-hant']) {
+    const price = click(prefix + '/price#self-hosted');
+    assert.equal(price.hash, '#self-hosted');
+    assert.equal(price.search, '?source=partner&utm_source=bing');
+    const landing = env.window.location;
+    env.window.location = price;
+    const contact = click(prefix + '/contact');
+    assert.equal(contact.searchParams.get('source_page_path'), price.pathname);
+    assert.equal(contact.searchParams.get('source'), 'partner');
+    env.window.location = landing;
+  }
+});
+
+test('homepage case links preserve the landing source through the detail consultation', () => {
+  const env = browser();
+  vm.runInContext(env.load('src/lib/contactLinkAttribution.ts').contactLinkAttributionScript, env.context);
+  const detail = '/customers/internet-it-technology/ai-technical-documentation-assistant';
+  const follow = (href, caseCard = false) => {
+    const target = new env.Element(href);
+    if (caseCard) target.setAttribute('data-rybbit-prop-source', 'home_case_study');
+    env.listeners.pointerdown({ target });
+    env.listeners.click({ target });
+    return new URL(target.href, env.window.location);
+  };
+  env.window.location = new URL(
+    'https://fastgpt.cn/?source=partner&utm_source=bing&msclkid=ad42' +
+      '&source_page_path=%2Fprevious&visitor_id=ignore&consult_entry=ignore&email=ignore'
+  );
+  assert.equal(follow(detail).search, '');
+  assert.equal(follow('https://example.org' + detail, true).search, '');
+  env.window.location = follow(detail, true);
+  assert.equal(env.window.location.search, '?source=partner&utm_source=bing&msclkid=ad42');
+  const contact = follow('/contact?source=customers');
+  assert.equal(contact.searchParams.get('source'), 'partner');
+  assert.equal(contact.searchParams.get('source_page_path'), detail);
+  assert.equal(contact.searchParams.get('msclkid'), 'ad42');
+
+  env.window.location = new URL('https://fastgpt.cn/');
+  env.window.location = follow(detail, true);
+  assert.equal(follow('/contact?source=customers').searchParams.get('source'), 'customers');
+});
+
+test('fallback keeps a known entry separate from CRM source and ignores arbitrary IDs', async () => {
+  const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+  const events = [];
+  let lead;
+  env.window.rybbit = { event: (name, props) => events.push({ name, ...props }) };
+  env.mocks['@/lib/fetchWithTimeout'] = {
+    fetchWithTimeout: async (url, options) => {
+      if (url.endsWith('/contacts/submit')) lead = JSON.parse(options.body);
+      return { ok: true, json: async () => ({ submission_id: 'saved' }) };
+    }
+  };
+  env.window.location = new URL('https://fastgpt.cn/contact?source=partner&source_page_path=%2Fprice');
+  for (const id of ['', 'constructor', 'price_self_unknown']) {
+    const direct = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+    direct.window.location = new URL(env.window.location);
+    direct.window.location.searchParams.set('consult_entry', id);
+    const tree = await renderForm(direct, {}, null).renderWithEffects();
+    assert.equal(collectNodes(tree).some((node) => node.props?.checked), false);
+  }
+  env.window.location.searchParams.set('consult_entry', 'price_self_commercial');
+  const form = renderForm(env, {}, null);
+  const tree = await form.renderWithEffects();
+  for (const { props } of collectNodes(tree)) {
+    if (['name', 'company', 'phone'].includes(props?.name)) {
+      props.onChange({ target: { value: props.name === 'phone' ? '13800138000' : 'Example' } });
+    }
+  }
+  await form.submit();
+  await flushBackgroundWork();
+  assert.ok(lead, 'the restored topic must pass validation without reselection');
+  assert.equal(lead.consultation_topic, '私有化部署');
+  assert.equal(lead.source, 'partner');
+  assert.equal(lead.source_page_path, '/price');
+  assert.equal(events.at(-1).name, 'business_consult_submit_success');
+  assert.equal(events.at(-1).source_id, 'price_self_commercial');
+  assert.equal(events.at(-1).entry_page_url, '价格页-私有化商业版商务咨询｜https://fastgpt.cn/price');
+});
+
 test('reused contact links retain empty defaults and accept component href updates', () => {
   for (const initialHref of [
     '/contact#form',
@@ -790,10 +911,14 @@ test('consultation dialog intercepts normal clicks and preserves native link ges
   assert.equal(env.listenerOptions.click, true);
   const { prevented, updates } = click();
   assert.equal(prevented, true);
-  assert.equal(updates[0].source, '案例详情-顶部商务咨询');
-  assert.equal(updates[0].entryPageUrl, '案例详情-顶部商务咨询｜https://fastgpt.cn/customers');
-  assert.equal(updates[1], 'customers');
-  assert.equal(updates[2], true);
+  assert.equal(updates[0].rybbitConsultCapture.source, '案例详情-顶部商务咨询');
+  assert.equal(updates[0].rybbitConsultCapture.entryPageUrl, '案例详情-顶部商务咨询｜https://fastgpt.cn/customers');
+  assert.equal(updates[0].submissionSource, 'customers');
+  assert.deepEqual(click(), { prevented: true, updates: [] });
+  for (const href of ['/customers/example', '/price#self-hosted', 'https://example.test/contact']) {
+    const navigate = openDialog(browser(), { ...props, href });
+    assert.deepEqual(navigate(), { prevented: false, updates: [] });
+  }
   for (const modifier of [
     { ctrlKey: true },
     { metaKey: true },
@@ -846,6 +971,128 @@ test('isValidPhone and isValidEmail match CRM validation for phone-only and opti
   }
   for (const invalid of ['', '   ', '13800138000', 'sales@example', '@example.com']) {
     assert.equal(isValidEmail(invalid), false, `expected invalid email: ${invalid}`);
+  }
+});
+
+test('ContactForm defers phone feedback until blur or submit and focuses the first invalid field', async () => {
+  const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+  const events = [];
+  env.window.rybbit = { event: (name) => events.push(name) };
+  const form = renderForm(env, {}, { phone: '1', consultationTopic: '' });
+  const phone = () => collectNodes(form.render()).find((node) => node.props?.name === 'phone').props;
+  assert.equal(phone()['aria-invalid'], false);
+  phone().onBlur();
+  assert.equal(phone()['aria-invalid'], true);
+  phone().onChange({ target: { value: '13' } });
+  assert.equal(phone()['aria-invalid'], false);
+  await form.submit();
+  assert.equal(phone()['aria-invalid'], true);
+  assert.match(form.focused[0], /phone/);
+  assert.deepEqual(events, ['consult_submit_click', 'consult_submit_error']);
+  phone().onChange({ target: { value: '13800138000' } });
+  await form.submit();
+  assert.match(form.focused[1], /consultation_topic/);
+});
+
+test('consultation funnel tracks the first field and every attempt with safe error categories', async () => {
+  const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+  const events = [];
+  env.window.rybbit = { event: (name, props) => events.push({ name, ...props }) };
+  let status;
+  env.mocks['@/lib/fetchWithTimeout'] = {
+    fetchWithTimeout: async (url) => {
+      if (!url.endsWith('/contacts/submit')) return { ok: true };
+      if (!status) throw new Error('Sensitive message');
+      return { ok: false, status, json: async () => ({ detail: 'Sensitive detail' }) };
+    }
+  };
+  const capture = env.load('src/lib/rybbitConversion.ts').createRybbitConsultCapture('home_hero_consult');
+  const form = renderForm(env, { variant: 'modal', rybbitConsultCapture: capture }, { phone: '1' });
+  assert.deepEqual(events, []);
+  const fields = findElement(form.render(), 'div').props;
+  fields.onFocusCapture();
+  fields.onChangeCapture();
+  findElement(form.render(), 'div').props.onFocusCapture();
+  await form.submit();
+  const meta = { source_id: 'home_hero_consult', variant: 'modal' };
+  const attempt = { name: 'consult_submit_click', ...meta };
+  assert.deepEqual(events.splice(0), [
+    { name: 'consult_form_first_focus', ...meta },
+    attempt,
+    { name: 'consult_submit_error', ...meta, reason: 'validation', field: 'phone' }
+  ]);
+  const phone = () => collectNodes(form.render()).find((node) => node.props?.name === 'phone').props;
+  phone().onChange({ target: { value: '13800138000' } });
+  for (const [code, reason] of [
+    [422, 'crm_validation'],
+    [429, 'rate_limit'],
+    [500, 'crm_error'],
+    [0, 'request_failed']
+  ]) {
+    status = code;
+    const pending = form.submit();
+    assert.equal(phone().readOnly, true);
+    await pending;
+    assert.equal(phone().readOnly, false);
+    assert.deepEqual(events.splice(0), [attempt, { name: 'consult_submit_error', ...meta, reason }]);
+  }
+});
+
+test('CRM submissions bound attribution labels without changing the visitor record or UTM', () => {
+  for (const [source, clickId] of [
+    ['a'.repeat(80), 'b'.repeat(200)],
+    ['a'.repeat(81), 'b'.repeat(201)],
+    ['a'.repeat(128), 'b'],
+    ['a'.repeat(79) + '🚀z', 'b'],
+    ['a'.repeat(105) + '🚀z', 'b'.repeat(199) + '🚀']
+  ]) {
+    const env = browser(true);
+    env.window.location = new URL('https://fastgpt.cn/?utm_medium=cpc');
+    env.window.location.searchParams.set('utm_source', source);
+    env.window.location.searchParams.set('msclkid', clickId);
+    const sdk = env.load('src/lib/leadAttribution.ts');
+    sdk.trackVisit();
+    const fields = sdk.buildContactAttributionFields();
+    assert.equal(fields.utm_source, source);
+    for (const key of ['first_touch_source', 'last_touch_source', 'channel_l2']) {
+      assert.equal(fields[key], Array.from(source).slice(0, 80).join(''));
+    }
+    for (const key of ['first_touch_channel', 'last_touch_channel']) {
+      assert.equal(fields[key], Array.from('paid_search · ' + source).slice(0, 120).join(''));
+    }
+    assert.equal(fields.click_id, Array.from(clickId).length > 200 ? '' : clickId);
+    assert.equal(sdk.getAttributionPayload().click_id, clickId);
+    assert.equal(sdk.getAttributionPayload().first_touch_source, source);
+  }
+});
+
+test('blocked cookies and local storage preserve visitor identity and URL attribution on submit', async () => {
+  for (const incoming of ['', 'from-docs']) {
+    const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+    const blocked = () => {
+      throw new DOMException('Blocked', 'SecurityError');
+    };
+    Object.defineProperty(env.document, 'cookie', { get: blocked, set: blocked });
+    Object.defineProperty(env.window, 'localStorage', { get: blocked });
+    env.window.location = new URL(
+      'https://fastgpt.cn/contact?source=docs&utm_source=ad&visitor_id=' + incoming
+    );
+    const requests = [];
+    env.mocks['@/lib/fetchWithTimeout'] = {
+      fetchWithTimeout: async (url, options) => {
+        if (url.endsWith('/contacts/submit')) requests.push(JSON.parse(options.body));
+        return { ok: true, json: async () => ({ submission_id: 'saved' }) };
+      }
+    };
+    const id = env.load('src/lib/leadAttribution.ts').getVisitorId();
+    assert.ok(id);
+    if (incoming) assert.equal(id, incoming);
+    const form = renderForm(env);
+    await form.submit();
+    assert.equal(form.render().props.role, 'status');
+    assert.equal(requests[0].visitor_id, id);
+    assert.equal(requests[0].source, 'docs');
+    assert.equal(requests[0].utm_source, 'ad');
   }
 });
 
@@ -1044,6 +1291,8 @@ test('ContactForm localizes CRM 422 and 429 errors for non-zh locales without le
     assert.doesNotMatch(alertText, /[\u4e00-\u9fff]/);
     const phoneInput = nodes.find((node) => node.type === 'input' && node.props?.name === 'phone');
     const emailInput = nodes.find((node) => node.type === 'input' && node.props?.name === 'email');
+    if (expectPhoneInvalid) assert.match(form.focused[0], /phone/);
+    if (expectEmailInvalid) assert.match(form.focused[0], /email/);
     assert.equal(phoneInput.props['aria-invalid'], expectPhoneInvalid);
     assert.equal(emailInput.props['aria-invalid'], expectEmailInvalid);
   }
@@ -1133,11 +1382,10 @@ test('ContactForm renders required phone plus optional email fields and submits 
   assert.equal(requests[0].notes, null);
 });
 
-test('ContactForm prefills consultation topic only for explicit-intent entries without polluting drafts', () => {
+test('ContactForm prefills consultation topic only for explicit-intent entries without polluting drafts', async () => {
   for (const [sourceId, expectedTopic] of [
     ['price_self_commercial', '私有化部署'],
     ['price_self_enterprise', '私有化部署'],
-    ['footer_private_deploy', '私有化部署'],
     ['price_cloud_custom', 'SaaS 版'],
     ['home_hero_consult', ''],
     ['customers_hero', ''],
@@ -1149,43 +1397,10 @@ test('ContactForm prefills consultation topic only for explicit-intent entries w
     );
     assert.equal(resolveDefaultConsultationTopic(sourceId), expectedTopic, String(sourceId));
 
-    const state = [];
-    const effects = [];
-    let stateCursor = 0;
-    let refCursor = 0;
-    const refs = [];
-    env.mocks.react = {
-      useEffect: (callback) => effects.push(callback),
-      useRef: (initial) => {
-        const index = refCursor++;
-        if (!(index in refs)) refs[index] = { current: initial };
-        return refs[index];
-      },
-      useState: (initial) => {
-        const index = stateCursor++;
-        if (!(index in state)) state[index] = initial;
-        return [
-          state[index],
-          (next) => {
-            state[index] = typeof next === 'function' ? next(state[index]) : next;
-          }
-        ];
-      }
-    };
-    const ContactForm = env.load('src/components/contact/ContactForm.tsx').default;
     const capture = sourceId ? createRybbitConsultCapture(sourceId) : undefined;
-    const render = () => {
-      stateCursor = 0;
-      refCursor = 0;
-      effects.length = 0;
-      return ContactForm({ locale: 'zh', variant: 'modal', rybbitConsultCapture: capture });
-    };
-
-    let tree = render();
-    for (const run of [...effects]) run();
-    tree = render();
-    for (const run of [...effects]) run();
-
+    const form = renderForm(env, { variant: 'modal', rybbitConsultCapture: capture }, null);
+    await form.renderWithEffects();
+    const tree = await form.renderWithEffects();
     const selectedRadio = collectNodes(tree).find(
       (node) =>
         node.type === 'input' &&
@@ -1200,6 +1415,75 @@ test('ContactForm prefills consultation topic only for explicit-intent entries w
       `untouched prefill for ${sourceId} must not write a draft to localStorage`
     );
   }
+});
+
+test('restoring a draft takes priority over the fallback topic without rewriting storage', async () => {
+  const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+  env.window.location = new URL('https://fastgpt.cn/contact?consult_entry=price_self_commercial');
+  const key = 'fastgpt_contact_form_draft';
+  const draft = JSON.stringify({ name: 'Example', consultationTopic: '渠道合作' });
+  env.window.localStorage.setItem(key, draft);
+  const form = renderForm(env, {}, null);
+  await form.renderWithEffects();
+  const tree = await form.renderWithEffects();
+  assert.equal(collectNodes(tree).find((node) => node.props?.checked)?.props.value, '渠道合作');
+  assert.equal(env.window.localStorage.getItem(key), draft);
+});
+
+test('a successful submission only clears the draft it started with', async () => {
+  for (const scenario of ['same', 'edited', 'new']) {
+    const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+    const { CONTACT_FORM_STORAGE_KEY: key } = env.load('src/lib/contactFormStorage.ts');
+    const storage = env.window.localStorage;
+    const submitted = JSON.stringify({ name: 'Example', phone: '13800138000' });
+    const newer = JSON.stringify({ name: 'Example', phone: '13800138000', notes: 'Call tomorrow' });
+    if (scenario !== 'new') storage.setItem(key, submitted);
+    let finish;
+    env.mocks['@/lib/fetchWithTimeout'] = {
+      fetchWithTimeout: (url) =>
+        url.endsWith('/contacts/submit')
+          ? new Promise((resolve) => { finish = resolve; })
+          : Promise.resolve({ ok: true })
+    };
+    const form = renderForm(env, { variant: 'modal' });
+    const pending = form.submit();
+    if (scenario !== 'same') storage.setItem(key, newer);
+    finish({ ok: true, json: async () => ({ submission_id: 'saved' }) });
+    await pending;
+    const success = form.render();
+    assert.equal(success.props.role, 'status');
+    assert.equal(storage.getItem(key), scenario === 'same' ? null : newer, scenario);
+    findElement(success, 'button').props.onClick();
+    assert.equal(storage.getItem(key), scenario === 'same' ? null : newer, scenario);
+  }
+});
+
+test('retrying after a CRM error clears the corrected draft on success', async () => {
+  const env = browser(false, { NEXT_PUBLIC_CRM_API_URL: 'https://crm.example.test' });
+  const { CONTACT_FORM_STORAGE_KEY: key } = env.load('src/lib/contactFormStorage.ts');
+  const storage = env.window.localStorage;
+  let attempts = 0;
+  env.mocks['@/lib/fetchWithTimeout'] = {
+    fetchWithTimeout: async (url) =>
+      url.endsWith('/contacts/submit') && attempts++ === 0
+        ? { ok: false, status: 422, json: async () => ({ detail: [{ loc: ['body', 'phone'] }] }) }
+        : { ok: true, json: async () => ({ submission_id: 'saved' }) }
+  };
+  const form = renderForm(env);
+  await form.renderWithEffects();
+  const pending = form.submit();
+  const loading = form.render();
+  assert.equal(findElement(loading, 'fieldset').props.disabled, true);
+  assert.equal(findElement(loading, 'textarea').props.readOnly, true);
+  await pending;
+  assert.equal(JSON.parse(storage.getItem(key)).phone, '13800138000');
+  const phone = collectNodes(form.render()).find((node) => node.props?.name === 'phone');
+  phone.props.onChange({ target: { value: '13800138001' } });
+  await form.renderWithEffects();
+  assert.equal(JSON.parse(storage.getItem(key)).phone, '13800138001');
+  await form.submit();
+  assert.equal(form.render().props.role, 'status');
+  assert.equal(storage.getItem(key), null);
 });
 
 test('readContactFormDraft preserves surviving fields from legacy 9-field drafts', () => {

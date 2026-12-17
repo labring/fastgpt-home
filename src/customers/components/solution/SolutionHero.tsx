@@ -146,7 +146,7 @@ export default function SolutionHero({
                   {...consultationLink}
                   className="inline-flex h-14 w-full min-w-[9.25rem] items-center justify-center whitespace-nowrap rounded-xl bg-brand-600 px-8 text-center text-base font-bold text-white shadow-[0_4px_14px_rgba(37,99,235,0.3)] transition-all hover:-translate-y-0.5 hover:bg-brand-700 hover:shadow-[0_6px_20px_rgba(37,99,235,0.4)] active:bg-brand-800 sm:w-auto cursor-pointer"
                 >
-                  验证该方案
+                  商务咨询
                 </Link>
                 <FreeUseHeroButton
                   href={safeFreeUseUrl}

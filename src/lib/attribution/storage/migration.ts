@@ -8,7 +8,12 @@ import {
   clearLegacyAttribution,
   readLegacyAttribution
 } from './local-storage';
-import { readCookieValues, removeCookieValue, writeCookieValue } from './cookie';
+import {
+  getCurrentCookieString,
+  readCookieValues,
+  removeCookieValue,
+  writeCookieValue
+} from './cookie';
 import type { StorageStatus, StorageStatusReason } from './status';
 
 export interface AttributionStorageOptions {
@@ -49,7 +54,7 @@ function buildSnapshotResult(
 }
 
 export function readAttributionCookiePair(
-  cookieString = typeof document === 'undefined' ? '' : document.cookie
+  cookieString = getCurrentCookieString()
 ): AttributionSnapshotResult {
   const visitorValues = readCookieValues(VISITOR_COOKIE, cookieString);
   const attributionValues = readCookieValues(ATTRIBUTION_COOKIE, cookieString);
@@ -93,7 +98,7 @@ export function writeAttributionCookiePair(
   if (!visitorWrite.ok)
     return buildSnapshotResult('unavailable', visitorWrite.reason, null, visitorWrite.scope);
 
-  const cookieString = typeof document === 'undefined' ? '' : document.cookie;
+  const cookieString = getCurrentCookieString();
   if (
     !readCookieValues(ATTRIBUTION_COOKIE, cookieString).includes(encoded) ||
     !readCookieValues(VISITOR_COOKIE, cookieString).includes(value.visitor_id)

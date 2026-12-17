@@ -1,6 +1,6 @@
 'use client';
 
-import { FormEvent, useEffect, useState } from 'react';
+import { FormEvent, useEffect, useRef, useState } from 'react';
 import { AlertTriangle, CheckCircle2, LoaderCircle } from 'lucide-react';
 import {
   buildContactAttributionFields,
@@ -8,18 +8,15 @@ import {
   getSubmissionSource,
   getVisitorId,
   reportAnonymousAttribution,
+  resolveSubmissionSourcePagePath,
   trackVisit
 } from '@/lib/leadAttribution';
 import { fetchWithTimeout } from '@/lib/fetchWithTimeout';
-import {
-  CrmSubmitError,
-  isValidEmail,
-  isValidPhone,
-  resolveCrmSubmitError
-} from '@/lib/contactSubmission';
+import { isValidEmail, isValidPhone, resolveCrmSubmitError } from '@/lib/contactSubmission';
 import {
   clearContactFormDraft,
   readContactFormDraft,
+  readContactFormDraftSnapshot,
   writeContactFormDraft
 } from '@/lib/contactFormStorage';
 import {
@@ -33,6 +30,7 @@ import { getPublicationUrls, isPreviewSite } from '@/lib/siteRouting';
 import { trackRybbitEvent } from '@/lib/rybbit';
 import {
   getCurrentCanonicalPageUrl,
+  getRedirectedConsultCapture,
   resolveDefaultConsultationTopic,
   type RybbitConsultCapture
 } from '@/lib/rybbitConversion';
@@ -92,29 +90,20 @@ function FieldError({ id, message }: { id: string; message?: string }) {
   );
 }
 
-function getRequiredFieldError(
-  copy: ReturnType<typeof getContactCopy>,
-  field: keyof ContactFormValues,
-  select = false
-) {
-  const label = copy.fields[field];
-  const template = select ? copy.validation.requiredChoice : copy.validation.requiredText;
-  return template.replace('{field}', label);
-}
-
-const REQUIRED_CONTACT_FIELDS = ['name', 'company', 'phone', 'consultationTopic'] as const;
 const TEXT_CONTACT_FIELDS = ['name', 'company', 'phone', 'email'] as const;
 
 export default function ContactForm({
   locale,
   variant = 'page',
   submissionSource,
-  rybbitConsultCapture,
+  rybbitConsultCapture: clickedEntry,
   onSuccess,
   onClose
 }: ContactFormProps) {
   const copy = getContactCopy(locale);
-  const defaultConsultationTopic = resolveDefaultConsultationTopic(rybbitConsultCapture?.sourceId);
+  const [redirectedEntry, setRedirectedEntry] = useState<RybbitConsultCapture>();
+  const capture = clickedEntry ?? redirectedEntry;
+  const defaultConsultationTopic = resolveDefaultConsultationTopic(capture?.sourceId);
   const [values, setValues] = useState<ContactFormValues>({
     ...INITIAL_CONTACT_FORM,
     consultationTopic: defaultConsultationTopic
@@ -125,71 +114,53 @@ export default function ContactForm({
   const [fieldErrors, setFieldErrors] = useState<Partial<Record<keyof ContactFormValues, string>>>(
     {}
   );
-  const [touchedFields, setTouchedFields] = useState<
-    Partial<Record<keyof ContactFormValues, boolean>>
-  >({});
-  const [hasLoadedDraft, setHasLoadedDraft] = useState(false);
+  const firstFocus = useRef<'pending' | 'automatic' | 'sent'>('pending');
+  const eventProps = { source_id: capture?.sourceId || 'direct', variant };
   const [hasUserEdited, setHasUserEdited] = useState(false);
-
-  useEffect(() => {
-    const draft = readContactFormDraft();
-    if (draft) {
-      setHasUserEdited(true);
-      setValues({
-        ...draft,
-        consultationTopic: draft.consultationTopic || defaultConsultationTopic
-      });
-    } else if (defaultConsultationTopic) {
-      setValues((current) =>
-        current.consultationTopic
-          ? current
-          : { ...current, consultationTopic: defaultConsultationTopic }
-      );
-    }
-    setHasLoadedDraft(true);
-  }, [defaultConsultationTopic]);
-
-  useEffect(() => {
-    if (!hasLoadedDraft || !hasUserEdited) return;
-    if (Object.values(values).some((value) => value.length > 0)) {
-      writeContactFormDraft(values);
-    } else {
-      clearContactFormDraft();
-    }
-  }, [hasLoadedDraft, hasUserEdited, values]);
 
   useEffect(() => {
     queueMicrotask(() => {
       setVisitorId(getVisitorId());
+      const entry =
+        variant === 'page' && !clickedEntry
+          ? getRedirectedConsultCapture(resolveSubmissionSourcePagePath())
+          : undefined;
+      setRedirectedEntry(entry);
+
+      const draft = readContactFormDraft();
+      if (draft || entry) {
+        const topic = resolveDefaultConsultationTopic((clickedEntry ?? entry)?.sourceId);
+        setValues((current) => ({
+          ...(draft ?? current),
+          consultationTopic: draft?.consultationTopic || current.consultationTopic || topic
+        }));
+      }
     });
-  }, []);
+  }, [variant, clickedEntry]);
 
-  const validateField = (name: keyof ContactFormValues, value: string) => {
-    if (name === 'email') {
-      if (!value.trim()) return '';
-      return isValidEmail(value) ? '' : copy.emailError;
+  useEffect(() => {
+    if (!hasUserEdited) return;
+    if (Object.values(values).some(Boolean)) writeContactFormDraft(values);
+    else clearContactFormDraft();
+  }, [hasUserEdited, values]);
+
+  const validateField = (
+    name: (typeof TEXT_CONTACT_FIELDS)[number] | 'consultationTopic',
+    value: string
+  ) => {
+    if (name === 'email') return !value.trim() || isValidEmail(value) ? '' : copy.emailError;
+    if (!value.trim()) {
+      const template =
+        name === 'consultationTopic'
+          ? copy.validation.requiredChoice
+          : copy.validation.requiredText;
+      return template.replace('{field}', copy.fields[name]);
     }
-
-    const isRequired = (REQUIRED_CONTACT_FIELDS as readonly string[]).includes(name);
-    if (!isRequired) return '';
-
-    const isSelect = name === 'consultationTopic';
-    if (!value.trim()) return getRequiredFieldError(copy, name, isSelect);
-
-    if (name === 'phone' && !isValidPhone(value)) {
-      return copy.phoneError;
-    }
-
-    return '';
+    return name === 'phone' && !isValidPhone(value) ? copy.phoneError : '';
   };
 
   const setFieldError = (name: keyof ContactFormValues, message: string) => {
-    setFieldErrors((current) => {
-      const next = { ...current };
-      if (message) next[name] = message;
-      else delete next[name];
-      return next;
-    });
+    setFieldErrors((current) => ({ ...current, [name]: message }));
   };
 
   const updateValue = (name: keyof ContactFormValues, value: string) => {
@@ -197,40 +168,45 @@ export default function ContactForm({
     setValues((current) => ({ ...current, [name]: value }));
     if (error) setError('');
 
-    if (name === 'phone' || name === 'consultationTopic' || touchedFields[name]) {
-      setFieldError(name, validateField(name, value));
-      if (name === 'phone' || name === 'consultationTopic') {
-        setTouchedFields((current) => ({ ...current, [name]: true }));
-      }
-    }
+    if (fieldErrors[name]) setFieldError(name, '');
   };
 
-  const handleFieldBlur = (name: keyof ContactFormValues) => {
-    setTouchedFields((current) => ({ ...current, [name]: true }));
-    setFieldError(name, validateField(name, values[name]));
+  const trackFirstFocus = () => {
+    if (firstFocus.current !== 'pending') return;
+    firstFocus.current = 'sent';
+    trackRybbitEvent(RYBBIT_EVENTS.consultFormFirstFocus, eventProps);
   };
 
-  const validateForm = () => {
+  const focusInvalidField = (form: HTMLFormElement, field: string) => {
+    const name = field === 'consultationTopic' ? 'consultation_topic' : field;
+    // Focus for correction without attributing it to a user-initiated field visit.
+    const previous = firstFocus.current;
+    firstFocus.current = 'automatic';
+    form.querySelector<HTMLInputElement>(`[name="${name}"]`)?.focus();
+    firstFocus.current = previous;
+  };
+
+  const validateForm = (form: HTMLFormElement) => {
     const nextErrors: Partial<Record<keyof ContactFormValues, string>> = {};
-    for (const field of [...REQUIRED_CONTACT_FIELDS, 'email'] as const) {
+    for (const field of [...TEXT_CONTACT_FIELDS, 'consultationTopic'] as const) {
       const message = validateField(field, values[field]);
       if (message) nextErrors[field] = message;
     }
 
-    setTouchedFields((current) => ({
-      ...current,
-      name: true,
-      company: true,
-      phone: true,
-      email: Boolean(values.email.trim()),
-      consultationTopic: true
-    }));
     setFieldErrors(nextErrors);
-    return Object.keys(nextErrors).length === 0;
+    const [field] = Object.keys(nextErrors);
+    if (!field) return true;
+
+    trackRybbitEvent(RYBBIT_EVENTS.consultSubmitError, {
+      ...eventProps,
+      reason: 'validation',
+      field
+    });
+    focusInvalidField(form, field);
+    return false;
   };
 
   const reset = () => {
-    clearContactFormDraft();
     setHasUserEdited(false);
     setValues({
       ...INITIAL_CONTACT_FORM,
@@ -238,7 +214,7 @@ export default function ContactForm({
     });
     setError('');
     setFieldErrors({});
-    setTouchedFields({});
+    firstFocus.current = 'pending';
     setStatus('idle');
   };
 
@@ -251,14 +227,18 @@ export default function ContactForm({
       setError(copy.configErrorBody);
       return;
     }
-    if (!validateForm()) return;
+    trackRybbitEvent(RYBBIT_EVENTS.consultSubmitClick, eventProps);
+    const form = event.currentTarget;
+    if (!validateForm(form)) return;
 
     const currentVisitorId = visitorId || getVisitorId();
     if (!currentVisitorId) {
+      trackRybbitEvent(RYBBIT_EVENTS.consultSubmitError, { ...eventProps, reason: 'visitor_id' });
       setError(copy.visitorError);
       return;
     }
 
+    const submittedDraft = readContactFormDraftSnapshot();
     setStatus('submitting');
     try {
       const resolvedSubmissionSource = getSubmissionSource(submissionSource);
@@ -266,7 +246,7 @@ export default function ContactForm({
       trackVisit();
       const attributionFields = buildContactAttributionFields({
         variant,
-        entryPageUrl: rybbitConsultCapture?.entryPageUrl,
+        entryPageUrl: capture?.entryPageUrl,
         storedUtm
       });
       // Attribution is best-effort telemetry and must not block the contact
@@ -300,26 +280,38 @@ export default function ContactForm({
           phoneError: copy.phoneError,
           emailError: copy.emailError
         });
-        if (resolvedError.invalidPhone) {
-          setTouchedFields((current) => ({ ...current, phone: true }));
-          setFieldError('phone', copy.phoneError);
+        if (resolvedError.invalidPhone) setFieldError('phone', copy.phoneError);
+        if (resolvedError.invalidEmail) setFieldError('email', copy.emailError);
+        if (resolvedError.invalidPhone || resolvedError.invalidEmail) {
+          focusInvalidField(form, resolvedError.invalidPhone ? 'phone' : 'email');
         }
-        if (resolvedError.invalidEmail) {
-          setTouchedFields((current) => ({ ...current, email: true }));
-          setFieldError('email', copy.emailError);
-        }
-        throw new CrmSubmitError(resolvedError.message);
+        trackRybbitEvent(RYBBIT_EVENTS.consultSubmitError, {
+          ...eventProps,
+          reason:
+            response.status === 422
+              ? 'crm_validation'
+              : response.status === 429
+              ? 'rate_limit'
+              : 'crm_error'
+        });
+        setError(resolvedError.message);
+        setStatus('idle');
+        return;
       }
 
       const pageUrl = getCurrentCanonicalPageUrl();
-      const rybbitContext = {
-        crmVisitorId: currentVisitorId,
-        source: rybbitConsultCapture?.source || resolvedSubmissionSource,
-        pageUrl,
-        entryPageUrl: rybbitConsultCapture?.entryPageUrl || pageUrl
+      const successProps = {
+        ...eventProps,
+        crm_visitor_id: currentVisitorId,
+        source: capture?.source || resolvedSubmissionSource,
+        page_url: pageUrl,
+        entry_page_url: capture?.entryPageUrl || pageUrl
       };
 
-      clearContactFormDraft();
+      // Another form may have saved new edits while this request was in flight.
+      if (submittedDraft !== null && readContactFormDraftSnapshot() === submittedDraft) {
+        clearContactFormDraft();
+      }
       setHasUserEdited(false);
       setStatus('success');
       onSuccess?.();
@@ -329,19 +321,20 @@ export default function ContactForm({
         .then((result) => {
           if (typeof result.submission_id === 'string') {
             trackRybbitEvent(RYBBIT_EVENTS.businessConsultSubmitSuccess, {
-              submission_id: result.submission_id,
-              crm_visitor_id: rybbitContext.crmVisitorId,
-              source: rybbitContext.source,
-              page_url: rybbitContext.pageUrl,
-              entry_page_url: rybbitContext.entryPageUrl
+              ...successProps,
+              submission_id: result.submission_id
             });
           }
         })
         .catch(() => {
           // Analytics failures must not turn a saved CRM lead into an error.
         });
-    } catch (submitError) {
-      setError(submitError instanceof CrmSubmitError ? submitError.message : copy.genericError);
+    } catch {
+      trackRybbitEvent(RYBBIT_EVENTS.consultSubmitError, {
+        ...eventProps,
+        reason: 'request_failed'
+      });
+      setError(copy.genericError);
       setStatus('idle');
     }
   };
@@ -411,14 +404,18 @@ export default function ContactForm({
       onSubmit={handleSubmit}
       noValidate
       className={
-        variant === 'modal' ? 'px-5 py-7 sm:px-8 sm:py-8' : 'px-5 pb-6 pt-5 sm:px-8 sm:pb-8'
+        variant === 'modal'
+          ? 'px-5 py-4 sm:px-8 sm:py-8 max-sm:[&_input]:text-base max-sm:[&_textarea]:text-base'
+          : 'px-5 pb-6 pt-5 sm:px-8 sm:pb-8'
       }
     >
       <input type="hidden" name="visitor_id" value={visitorId} />
       <div
+        onFocusCapture={trackFirstFocus}
+        onChangeCapture={trackFirstFocus}
         className={
           variant === 'modal'
-            ? 'grid grid-cols-1 gap-x-5 gap-y-2.5 sm:grid-cols-2 sm:gap-y-3'
+            ? 'grid grid-cols-1 gap-x-5 sm:grid-cols-2 sm:gap-y-3'
             : 'grid grid-cols-1 gap-x-5 gap-y-4 sm:grid-cols-2'
         }
       >
@@ -440,11 +437,12 @@ export default function ContactForm({
                 autoComplete={name === 'company' ? 'organization' : name === 'phone' ? 'tel' : name}
                 value={values[name]}
                 required={!isOptional}
+                readOnly={status === 'submitting'}
                 maxLength={
                   name === 'phone' ? 32 : name === 'email' ? 254 : name === 'company' ? 200 : 120
                 }
                 onChange={(event) => updateValue(name, event.target.value)}
-                onBlur={() => handleFieldBlur(name)}
+                onBlur={() => setFieldError(name, validateField(name, values[name]))}
                 placeholder={copy.placeholders[name]}
                 aria-invalid={Boolean(fieldError)}
                 aria-describedby={fieldError ? name + '-error' : undefined}
@@ -460,7 +458,7 @@ export default function ContactForm({
           );
         })}
 
-        <fieldset className="min-w-0 sm:col-span-2">
+        <fieldset disabled={status === 'submitting'} className="min-w-0 sm:col-span-2">
           <legend>
             <FieldLabel required requiredText={copy.required}>
               {copy.fields.consultationTopic}
@@ -521,12 +519,13 @@ export default function ContactForm({
           <textarea
             name="notes"
             value={values.notes}
+            readOnly={status === 'submitting'}
             maxLength={1000}
             rows={variant === 'modal' ? 3 : 4}
             onChange={(event) => updateValue('notes', event.target.value)}
             placeholder={copy.placeholders.notes}
             className={`contact-notes-textarea w-full rounded-md border border-[#d0d5dd] bg-white px-3 py-2.5 text-[14px] leading-6 text-[#101828] outline-none placeholder:text-[#98a2b3] transition-colors focus:border-[#155eef] focus:ring-2 focus:ring-[#155eef]/15 ${
-              variant === 'modal' ? 'h-24 min-h-24 max-h-24 resize-none' : 'resize-y'
+              variant === 'modal' ? 'h-[72px] resize-none sm:h-24' : 'resize-y'
             }`}
           />
         </label>
@@ -546,7 +545,7 @@ export default function ContactForm({
         type="submit"
         disabled={status === 'submitting' || !CRM_API_URL}
         className={`${
-          variant === 'modal' ? 'mt-5' : 'mt-6'
+          variant === 'modal' ? 'mt-3 sm:mt-5' : 'mt-6'
         } inline-flex h-11 w-full items-center justify-center gap-2 rounded-md bg-[#155eef] px-5 text-[14px] font-medium text-white transition-colors hover:bg-[#004eeb] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#155eef] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:bg-[#84adff]`}
       >
         {status === 'submitting' && <LoaderCircle className="animate-spin" size={17} aria-hidden />}

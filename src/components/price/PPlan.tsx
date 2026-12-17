@@ -1,7 +1,7 @@
 'use client';
 
 import { getPublicationUrls } from '@/lib/siteRouting';
-import { useState } from 'react';
+import { useState, useSyncExternalStore } from 'react';
 import { Switch } from '@heroui/react';
 import Check from '@/components/icons/check';
 import { PRICE_PLANS_CLOUD, PRICE_PLANS_SELF, PRICE_PLANS_SELF_BUTTON_MAP } from '@/config/price';
@@ -11,7 +11,10 @@ import { useContactUrl } from '@/components/home/hooks/useContactUrl';
 import { useStartUrl } from '@/components/home/hooks/useStartUrl';
 import { RYBBIT_EVENTS, rybbitClickAttrs } from '@/lib/rybbitEvents';
 
-type Key = 'cloud' | 'self';
+function subscribeToPlan(onChange: () => void) {
+  window.addEventListener('hashchange', onChange);
+  return () => window.removeEventListener('hashchange', onChange);
+}
 
 function CloudPlanLink({ source, children }: { source: string; children: React.ReactNode }) {
   const href = useStartUrl();
@@ -73,7 +76,11 @@ function PPlanFeatureItem({
 }
 
 export default function PPlan({ langName, locale }: { langName: string; locale: any }) {
-  const [deploy, setDeploy] = useState<Key>('cloud');
+  const deploy = useSyncExternalStore(
+    subscribeToPlan,
+    () => (window.location.hash === '#self-hosted' ? 'self' : 'cloud'),
+    () => 'cloud'
+  );
   const [annual, setAnnual] = useState(false);
   const cloudPlans = PRICE_PLANS_CLOUD[langName] || PRICE_PLANS_CLOUD.en;
   const selfPlans = PRICE_PLANS_SELF[langName] || PRICE_PLANS_SELF.en;
@@ -88,8 +95,12 @@ export default function PPlan({ langName, locale }: { langName: string; locale: 
           style={{ backgroundColor: '#f5f6f8', padding: 4, gap: 8 }}
         >
           <button
-            onClick={() => setDeploy('cloud')}
-            className="rounded-full text-[14px] font-medium transition-all"
+            id="cloud"
+            aria-pressed={deploy === 'cloud'}
+            onClick={() => {
+              window.location.hash = 'cloud';
+            }}
+            className="scroll-mt-56 md:scroll-mt-64 rounded-full text-[14px] font-medium transition-all"
             style={{
               padding: '0 14px',
               height: 36,
@@ -101,8 +112,12 @@ export default function PPlan({ langName, locale }: { langName: string; locale: 
             {locale.cloud}
           </button>
           <button
-            onClick={() => setDeploy('self')}
-            className="rounded-full text-[14px] font-medium transition-all"
+            id="self-hosted"
+            aria-pressed={deploy === 'self'}
+            onClick={() => {
+              window.location.hash = 'self-hosted';
+            }}
+            className="scroll-mt-56 md:scroll-mt-64 rounded-full text-[14px] font-medium transition-all"
             style={{
               padding: '0 14px',
               height: 36,

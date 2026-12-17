@@ -29,7 +29,7 @@ function load(file) {
   }).outputText;
   const localRequire = (name) => {
     if (name.endsWith('.module.css')) return {};
-    if (name === 'next/image') return (props) => React.createElement('img', props);
+    if (name === 'next/image') return ({ src, alt }) => React.createElement('img', { src, alt });
     if (name === 'server-only') return {};
     if (name.startsWith('@/')) return load(path.join(root, 'src', name.slice(2)));
     if (name.startsWith('.')) return load(path.resolve(path.dirname(resolved), name));
@@ -78,14 +78,16 @@ for (const variant of ['cn', 'io', 'preview']) {
         .footer;
       const defaultLocale = variant === 'cn' ? 'zh' : 'en';
       const publishedLocale = locale === 'zh' ? 'zh' : 'en';
-      const contactLocale = ['zh', 'zh-hant'].includes(locale) ? locale : 'en';
       const route = (language, page) =>
         `${language === defaultLocale ? '' : `/${language}`}/${page}`;
       const reviewRoute = (language, page) =>
         variant === 'preview' ? `/${language}/${page}` : `/${page}`;
       const routes = {
         '{cloud}': env.NEXT_PUBLIC_USER_URL,
-        '{contact}': route(contactLocale, 'contact'),
+        '{selfHosted}':
+          variant === 'preview' || (locale !== 'en' && locale !== 'zh')
+            ? `/${locale}/price#self-hosted`
+            : '/price#self-hosted',
         '{guide}': reviewRoute(publishedLocale, 'guide'),
         '{learning}': locale === 'zh' ? '/videos' : 'https://video.fastgpt.cn/videos',
         '{cases}': locale === 'zh' ? '/customers' : 'https://fastgpt.cn/customers',
@@ -155,16 +157,15 @@ for (const variant of ['cn', 'io', 'preview']) {
             assert.equal(link.target, external ? '_blank' : undefined, context);
             assert.equal(link.rel, external ? 'noopener noreferrer nofollow' : undefined, context);
             const cloud = link.href === routes['{cloud}'];
-            const contact = link.href === routes['{contact}'];
-            assert.equal(link['data-consultation-trigger'], contact ? 'true' : undefined, context);
+            assert.equal(link['data-consultation-trigger'], undefined, context);
             assert.equal(
               link['data-rybbit-event'],
-              cloud ? 'cloud_service_click' : contact ? 'business_consult_click' : undefined,
+              cloud ? 'cloud_service_click' : undefined,
               context
             );
             assert.equal(
               link['data-rybbit-prop-source'],
-              cloud ? 'footer_cloud' : contact ? 'footer_private_deploy' : undefined,
+              cloud ? 'footer_cloud' : undefined,
               context
             );
           });
@@ -191,3 +192,50 @@ for (const variant of ['cn', 'io', 'preview']) {
     }
   });
 }
+
+test('home prioritizes consultation and keeps trial and case links distinct', () => {
+  for (const file of Object.keys(baseline.text)) {
+    const locale = file.replace('.json', '');
+    env.NEXT_PUBLIC_SITE_VARIANT = locale === 'zh' ? 'cn' : 'io';
+    env.NEXT_PUBLIC_USER_URL = `https://cloud.fastgpt.${env.NEXT_PUBLIC_SITE_VARIANT}`;
+    cache.clear();
+    const home = load(path.join(root, 'src/locales', file)).Home;
+    const Hero = load(path.join(root, 'src/components/home/Hero.tsx')).default;
+    const links = (component, t) =>
+      [...renderToStaticMarkup(React.createElement(component, { t, locale, stars: 0 }))
+        .matchAll(/<a\b[^>]*>/g)].map(([tag]) => attributes(tag));
+    const [consult, trial] = links(Hero, home.hero).filter((link) =>
+      link['data-rybbit-prop-source']?.startsWith('home_hero_')
+    );
+    assert.equal(consult['data-rybbit-prop-source'], 'home_hero_consult', locale);
+    assert.match(consult.class, /(?:^|\s)bg-btn-dark(?:\s|$)/, locale);
+    assert.equal(consult.href, locale === 'zh-hant' ? '/zh-hant/contact' : '/contact');
+    assert.equal(consult['data-rybbit-event'], 'business_consult_click');
+    assert.equal(consult['data-consultation-trigger'], 'true');
+    assert.equal(trial['data-rybbit-prop-source'], 'home_hero_trial', locale);
+    assert.match(trial.class, /(?:^|\s)bg-btn-light-bg(?:\s|$)/, locale);
+    assert.equal(trial.href, env.NEXT_PUBLIC_USER_URL);
+    assert.equal(trial['data-rybbit-event'], 'cloud_service_click');
+    assert.equal(trial['data-consultation-trigger'], undefined);
+    for (const site of [env.NEXT_PUBLIC_SITE_VARIANT, 'preview']) {
+      env.NEXT_PUBLIC_SITE_VARIANT = site;
+      cache.clear();
+      const Cases = load(path.join(root, 'src/components/home/CaseStudies.tsx')).default;
+      const cases = links(Cases, home.cases);
+      assert.equal(cases.length, home.cases.items.length);
+      for (const link of cases) {
+        assert.equal(link['data-rybbit-event'], 'case_center_click');
+        assert.equal(link['data-rybbit-prop-source'], 'home_case_study');
+        assert.equal(link['data-consultation-trigger'], undefined);
+        const prefix = site === 'io' ? 'https://fastgpt.cn/customers/' : '/customers/';
+        assert(link.href.startsWith(prefix));
+        const detail = path.join(
+          root,
+          'content/customers/solutions',
+          link.href.slice(prefix.length) + '.json'
+        );
+        assert(JSON.parse(fs.readFileSync(detail, 'utf8')).content.trim(), link.href);
+      }
+    }
+  }
+});

@@ -4,12 +4,9 @@ import { assets } from '@/components/home/assets';
 import Image from 'next/image';
 import { siteConfig } from '@/config/site';
 import CloudEntryLink from '@/components/home/CloudEntryLink';
-import { RYBBIT_EVENTS, rybbitClickAttrs } from '@/lib/rybbitEvents';
-import { isContactHref } from '@/lib/consultation';
 import { getDefaultLocalePath } from '@/lib/clientNavigation';
 import { getGuideReviewPath } from '@/lib/guideSeo';
 import { normalizeLocale } from '@/lib/locales';
-import { getContactPublishedLocale } from '@/lib/publishedLocales';
 import styles from './Footer.module.css';
 
 type ColumnLink = { label: string; href: string; external?: boolean; cloudEntrySource?: string };
@@ -62,7 +59,7 @@ function buildColumns(t: FooterT['columns'], locale?: string): Column[] {
         },
         {
           label: t.service.items.private,
-          href: getDefaultLocalePath(getContactPublishedLocale(normalizedLocale), '/contact'),
+          href: getReviewLocalePath(normalizedLocale, '/price#self-hosted'),
           external: false
         },
         {
@@ -222,15 +219,8 @@ export default function Footer({ t, locale }: { t: FooterT; locale?: string }) {
                       <a
                         key={item.label}
                         href={item.href}
-                        data-consultation-trigger={isContactHref(item.href) ? 'true' : undefined}
                         {...(item.external
                           ? { target: '_blank', rel: 'noopener noreferrer nofollow' }
-                          : {})}
-                        {...(isContactHref(item.href)
-                          ? rybbitClickAttrs(
-                              RYBBIT_EVENTS.businessConsultClick,
-                              'footer_private_deploy'
-                            )
                           : {})}
                         className={styles.link}
                       >

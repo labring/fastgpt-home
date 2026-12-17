@@ -7,7 +7,7 @@ import SectionHeader from '@/components/home/SectionHeader';
 import FadeIn from '@/components/home/motion/FadeIn';
 import { getCasesAssets } from '@/components/home/assets';
 import { RYBBIT_EVENTS, rybbitClickAttrs } from '@/lib/rybbitEvents';
-import { getSiteBaseUrl } from '@/lib/siteRouting';
+import { currentSiteVariant, getSiteBaseUrl } from '@/lib/siteRouting';
 
 type MetricIcon = 'arrow' | 'zap' | 'medal';
 type CaseMetric = { value: string; label: string; icon: MetricIcon };
@@ -212,7 +212,7 @@ export default function CaseStudies({ t, locale }: { t: CasesT; locale: string }
                     className="absolute w-[82vw] max-w-[320px] md:w-[650px] md:max-w-none"
                     style={{ pointerEvents: isCenter ? 'auto' : 'none' }}
                   >
-                    <CaseCard data={c} learnMore={t.learnMore} locale={locale} />
+                    <CaseCard data={c} learnMore={t.learnMore} />
                   </m.div>
                 );
               })}
@@ -255,17 +255,9 @@ export default function CaseStudies({ t, locale }: { t: CasesT; locale: string }
   );
 }
 
-function CaseCard({
-  data,
-  learnMore,
-  locale
-}: {
-  data: CaseStudy;
-  learnMore: string;
-  locale: string;
-}) {
+function CaseCard({ data, learnMore }: { data: CaseStudy; learnMore: string }) {
   const path = caseHrefs[data.key] || '/customers';
-  const href = locale === 'zh' ? path : getSiteBaseUrl('cn') + path;
+  const href = currentSiteVariant === 'io' ? getSiteBaseUrl('cn') + path : path;
 
   return (
     <div

@@ -1,6 +1,6 @@
 'use client';
 
-import { lazy, Suspense, useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type ReactElement } from 'react';
 import { useParams, usePathname } from 'next/navigation';
 import { isSupportedLocale, normalizeLocale, type LocaleCode } from '@/lib/locales';
 import { getDefaultLocaleForSiteVariant } from '@/lib/siteRouting';
@@ -11,10 +11,6 @@ import type { ConsultationDialogContentProps } from './ConsultationDialogContent
 const CONSULTATION_TRIGGER_SELECTOR = 'a[data-consultation-trigger="true"]';
 const HOME_SOURCE = process.env.NEXT_PUBLIC_ATTRIBUTION_SOURCE?.trim();
 const CUSTOMERS_SOURCE = process.env.NEXT_PUBLIC_CUSTOMERS_SOURCE?.trim() || 'customers';
-
-type DialogRequest = Omit<ConsultationDialogContentProps, 'onClose' | 'fallback'> & {
-  href: string;
-};
 
 const loadingCopy: Record<LocaleCode, [string, string]> = {
   zh: ['正在加载咨询表单', '关闭'],
@@ -29,18 +25,6 @@ const loadingCopy: Record<LocaleCode, [string, string]> = {
 };
 
 const loadContent = () => import('./ConsultationDialogContent');
-const ConsultationDialogContent = lazy(() =>
-  loadContent().catch(() => ({
-    default: ({ fallback }: ConsultationDialogContentProps) => fallback
-  }))
-);
-
-function ContactRedirect({ href }: { href: string }) {
-  useEffect(() => {
-    window.location.assign(href);
-  }, [href]);
-  return null;
-}
 
 function LoadingDialog({
   locale,
@@ -94,8 +78,7 @@ export default function ConsultationDialog() {
   const params = useParams<{ lang?: string }>();
   const pathname = usePathname();
   const locale = normalizeLocale(params?.lang || getDefaultLocaleForSiteVariant());
-  const [dialog, setDialog] = useState<DialogRequest | null>(null);
-  const opening = useRef(false);
+  const [dialog, setDialog] = useState<ReactElement | null>(null);
 
   useEffect(
     () =>
@@ -106,7 +89,13 @@ export default function ConsultationDialog() {
   );
 
   useEffect(() => {
-    const handleConsultationClick = (event: MouseEvent) => {
+    let active: Omit<ConsultationDialogContentProps, 'copy'> | null = null;
+    const onClose = () => {
+      active = null;
+      setDialog(null);
+    };
+
+    const handleConsultationClick = async (event: MouseEvent) => {
       if (
         !(event.target instanceof Element) ||
         event.button !== 0 ||
@@ -132,42 +121,42 @@ export default function ConsultationDialog() {
       if (url.origin !== window.location.origin || url.pathname.replace(/\/$/, '') !== path) return;
 
       event.preventDefault();
-      if (opening.current) return;
-      opening.current = true;
+      if (active) return;
       const sourceId = trigger.dataset.rybbitPropSource?.trim();
-      const dialogLocale = localized ? prefix : locale;
-      setDialog({
-        locale: dialogLocale,
-        href: url.href,
+      const request = {
+        locale: localized ? prefix : locale,
         trigger,
         submissionSource: pathname?.startsWith('/customers') ? CUSTOMERS_SOURCE : HOME_SOURCE,
         rybbitConsultCapture: sourceId ? createRybbitConsultCapture(sourceId) : undefined,
-        copyPromise: import(`@/locales/${dialogLocale}.json`)
-          .then((m) => m.default.Home.consultationDialog)
-          .catch(() => null)
-      });
+        onClose
+      };
+      active = request;
+      setDialog(<LoadingDialog {...request} />);
+
+      const loaded = await Promise.all([
+        loadContent(),
+        import(`@/locales/${request.locale}.json`).then((m) => m.default.Home.consultationDialog)
+      ]).catch(() => null);
+
+      // A closed or superseded request must never reopen or navigate.
+      if (active !== request) return;
+      if (!loaded || !loaded[1]) {
+        onClose();
+        if (sourceId) url.searchParams.set('consult_entry', sourceId);
+        window.location.assign(url.href);
+        return;
+      }
+      const [{ default: Content }, copy] = loaded;
+      setDialog(<Content {...request} copy={copy} />);
     };
 
     // Capture before Next Link starts client navigation.
     document.addEventListener('click', handleConsultationClick, true);
-    return () => document.removeEventListener('click', handleConsultationClick, true);
+    return () => {
+      document.removeEventListener('click', handleConsultationClick, true);
+      if (active) onClose();
+    };
   }, [pathname, locale]);
 
-  if (!dialog) return null;
-  const onClose = () => {
-    opening.current = false;
-    setDialog(null);
-  };
-
-  return (
-    <Suspense
-      fallback={<LoadingDialog locale={dialog.locale} trigger={dialog.trigger} onClose={onClose} />}
-    >
-      <ConsultationDialogContent
-        {...dialog}
-        fallback={<ContactRedirect href={dialog.href} />}
-        onClose={onClose}
-      />
-    </Suspense>
-  );
+  return dialog;
 }

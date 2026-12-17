@@ -1,6 +1,6 @@
 'use client';
 
-import { use, useRef, useState, type ReactElement } from 'react';
+import { useRef, useState } from 'react';
 import { Clock3, Network, ShieldCheck, Sparkles } from 'lucide-react';
 import ContactForm from '@/components/contact/ContactForm';
 import { getContactCopy } from '@/components/contact/contactCopy';
@@ -46,8 +46,7 @@ type ConsultationDialogCopy = {
 };
 
 export type ConsultationDialogContentProps = {
-  copyPromise: Promise<ConsultationDialogCopy | null>;
-  fallback: ReactElement;
+  copy: ConsultationDialogCopy;
   locale: LocaleCode;
   submissionSource?: string;
   rybbitConsultCapture?: RybbitConsultCapture;
@@ -60,16 +59,13 @@ export default function ConsultationDialogContent({
   submissionSource,
   rybbitConsultCapture,
   trigger,
-  copyPromise,
-  fallback,
+  copy,
   onClose
 }: ConsultationDialogContentProps) {
   const dir = localeDirections[locale];
   const [submitted, setSubmitted] = useState(false);
   const titleRef = useRef<HTMLHeadingElement>(null);
   const opened = useRef(false);
-  const copy = use(copyPromise);
-  if (!copy) return fallback;
 
   const eventProps = { source_id: rybbitConsultCapture?.sourceId || 'direct', variant: 'modal' };
 

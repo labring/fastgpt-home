@@ -72,6 +72,13 @@ The form reports `variant` as `modal` or `page` and uses `direct` when it has
 no captured entry. A case card records `case_center_click`. The footer link
 to self-hosted pricing is ordinary navigation.
 
+Same-origin home case links and self-hosted pricing links forward the approved
+campaign parameters and the business `source`. The page where the visitor
+opens the form supplies `source_page_path`. If the dialog fails to load, the
+contact page uses a recognized `consult_entry` to restore the event's
+`source_id` and suggest a topic. A saved topic takes precedence. Use the
+recorded click to verify the entry, since visitors can share the fallback URL.
+
 | Rybbit event | When it fires |
 | --- | --- |
 | `consult_modal_open` | The dialog displays the loaded form. |

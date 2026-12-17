@@ -546,21 +546,27 @@ export interface LeadAttributionSnapshotFields {
   referrer_url: string;
 }
 
+// ContactFormSubmitRequest counts Unicode code points and has tighter limits than visitor storage.
+function limitCrmText(value: string, maxLength: number): string {
+  return value.length <= maxLength ? value : Array.from(value).slice(0, maxLength).join('');
+}
+
 /** Read bounded first/last-touch attribution snapshot fields for `/contacts/submit`. */
 export function getLeadAttributionSnapshot(): LeadAttributionSnapshotFields {
   const payload = getAttributionPayload();
   return {
-    first_landing_url: payload.first_landing_url.slice(0, 2048),
-    first_touch_channel: payload.first_touch_channel.slice(0, 128),
-    first_touch_source: payload.first_touch_source.slice(0, 128),
-    first_touch_at: payload.first_touch_at.slice(0, 64),
-    last_touch_channel: payload.last_touch_channel.slice(0, 128),
-    last_touch_source: payload.last_touch_source.slice(0, 128),
-    channel_l1: payload.channel_l1.slice(0, 64),
-    channel_l2: payload.channel_l2.slice(0, 128),
+    first_landing_url: limitCrmText(payload.first_landing_url, 2048),
+    first_touch_channel: limitCrmText(payload.first_touch_channel, 120),
+    first_touch_source: limitCrmText(payload.first_touch_source, 80),
+    first_touch_at: limitCrmText(payload.first_touch_at, 40),
+    last_touch_channel: limitCrmText(payload.last_touch_channel, 120),
+    last_touch_source: limitCrmText(payload.last_touch_source, 80),
+    channel_l1: limitCrmText(payload.channel_l1, 30),
+    channel_l2: limitCrmText(payload.channel_l2, 80),
     is_paid: Boolean(payload.is_paid),
-    click_id: payload.click_id.slice(0, 256),
-    referrer_url: payload.referrer_url.slice(0, 2048)
+    // A partial ID could attribute the lead to a different click.
+    click_id: Array.from(payload.click_id).length <= 200 ? payload.click_id : '',
+    referrer_url: limitCrmText(payload.referrer_url, 2048)
   };
 }
 

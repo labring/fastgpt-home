@@ -5,6 +5,10 @@ const CONSULT_SOURCE_LABELS: Record<string, string> = {
   home_solutions_consult: '首页-解决方案商务咨询',
   home_bottom_consult: '首页-底部商务咨询',
   content_article_body_consult: '内容正文-商务咨询',
+  blog_article_sidebar_consult: '博客文章-侧栏商务咨询',
+  industry_article_sidebar_consult: '行业文章-侧栏商务咨询',
+  learning_center_hero_consult: '学习中心-顶部商务咨询',
+  learning_center_cta_consult: '学习中心-底部商务咨询',
   tech_article_sidebar_consult: '技术文章-侧栏商务咨询',
   guide_article_sidebar_consult: '指南文章-侧栏商务咨询',
   faq_detail_sidebar_consult: 'FAQ详情-侧栏商务咨询',
@@ -19,10 +23,6 @@ const CONSULT_SOURCE_LABELS: Record<string, string> = {
   customers_bottom: '案例详情-底部商务咨询',
   empty_state: '案例中心-空状态商务咨询'
 };
-
-function getRybbitConsultSourceLabel(source: string): string {
-  return CONSULT_SOURCE_LABELS[source] || '其他页面-商务咨询';
-}
 
 export type RybbitConsultCapture = {
   source: string;
@@ -52,11 +52,20 @@ export function getCurrentCanonicalPageUrl(): string {
   }
 }
 
-export function createRybbitConsultCapture(sourceId: string): RybbitConsultCapture {
-  const source = getRybbitConsultSourceLabel(sourceId);
+export function getRedirectedConsultCapture(sourcePagePath: string) {
+  const id = new URLSearchParams(window.location.search).get('consult_entry');
+  if (!id || !Object.hasOwn(CONSULT_SOURCE_LABELS, id)) return;
+  return createRybbitConsultCapture(id, window.location.origin + sourcePagePath);
+}
+
+export function createRybbitConsultCapture(
+  sourceId: string,
+  pageUrl = getCurrentCanonicalPageUrl()
+): RybbitConsultCapture {
+  const source = CONSULT_SOURCE_LABELS[sourceId] || '其他页面-商务咨询';
   return {
     source,
-    entryPageUrl: `${source}｜${getCurrentCanonicalPageUrl()}`,
+    entryPageUrl: `${source}｜${pageUrl}`,
     sourceId
   };
 }

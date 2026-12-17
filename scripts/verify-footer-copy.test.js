@@ -201,7 +201,6 @@ test('home prioritizes consultation and keeps trial and case links distinct', ()
     cache.clear();
     const home = load(path.join(root, 'src/locales', file)).Home;
     const Hero = load(path.join(root, 'src/components/home/Hero.tsx')).default;
-    const Cases = load(path.join(root, 'src/components/home/CaseStudies.tsx')).default;
     const links = (component, t) =>
       [...renderToStaticMarkup(React.createElement(component, { t, locale, stars: 0 }))
         .matchAll(/<a\b[^>]*>/g)].map(([tag]) => attributes(tag));
@@ -218,19 +217,25 @@ test('home prioritizes consultation and keeps trial and case links distinct', ()
     assert.equal(trial.href, env.NEXT_PUBLIC_USER_URL);
     assert.equal(trial['data-rybbit-event'], 'cloud_service_click');
     assert.equal(trial['data-consultation-trigger'], undefined);
-    const cases = links(Cases, home.cases);
-    assert.equal(cases.length, home.cases.items.length);
-    for (const link of cases) {
-      assert.equal(link['data-rybbit-event'], 'case_center_click');
-      assert.equal(link['data-consultation-trigger'], undefined);
-      const prefix = locale === 'zh' ? '/customers/' : 'https://fastgpt.cn/customers/';
-      assert(link.href.startsWith(prefix));
-      const detail = path.join(
-        root,
-        'content/customers/solutions',
-        link.href.slice(prefix.length) + '.json'
-      );
-      assert(JSON.parse(fs.readFileSync(detail, 'utf8')).content.trim(), link.href);
+    for (const site of [env.NEXT_PUBLIC_SITE_VARIANT, 'preview']) {
+      env.NEXT_PUBLIC_SITE_VARIANT = site;
+      cache.clear();
+      const Cases = load(path.join(root, 'src/components/home/CaseStudies.tsx')).default;
+      const cases = links(Cases, home.cases);
+      assert.equal(cases.length, home.cases.items.length);
+      for (const link of cases) {
+        assert.equal(link['data-rybbit-event'], 'case_center_click');
+        assert.equal(link['data-rybbit-prop-source'], 'home_case_study');
+        assert.equal(link['data-consultation-trigger'], undefined);
+        const prefix = site === 'io' ? 'https://fastgpt.cn/customers/' : '/customers/';
+        assert(link.href.startsWith(prefix));
+        const detail = path.join(
+          root,
+          'content/customers/solutions',
+          link.href.slice(prefix.length) + '.json'
+        );
+        assert(JSON.parse(fs.readFileSync(detail, 'utf8')).content.trim(), link.href);
+      }
     }
   }
 });

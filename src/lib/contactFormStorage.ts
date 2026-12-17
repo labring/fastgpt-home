@@ -60,14 +60,19 @@ function normalizeContactFormDraft(value: unknown): ContactFormValues | null {
   return draft;
 }
 
+export function readContactFormDraftSnapshot(): string | null {
+  try {
+    return getStorage()?.getItem(CONTACT_FORM_STORAGE_KEY) ?? null;
+  } catch {
+    return null;
+  }
+}
+
 export function readContactFormDraft(): ContactFormValues | null {
-  const storage = getStorage();
-  if (!storage) return null;
+  const raw = readContactFormDraftSnapshot();
+  if (!raw) return null;
 
   try {
-    const raw = storage.getItem(CONTACT_FORM_STORAGE_KEY);
-    if (!raw) return null;
-
     const parsed: unknown = JSON.parse(raw);
     return normalizeContactFormDraft(parsed);
   } catch {

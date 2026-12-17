@@ -228,6 +228,7 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
     fs.mkdirSync(path.join(outDir, 'troubleshoot'), { recursive: true });
     fs.mkdirSync(path.join(outDir, 'deploy'), { recursive: true });
     fs.mkdirSync(path.join(outDir, 'ads'), { recursive: true });
+    fs.mkdirSync(path.join(outDir, 'blog'), { recursive: true });
     fs.mkdirSync(path.join(outDir, 'faq'), { recursive: true });
     fs.mkdirSync(path.join(outDir, 'contact'), { recursive: true });
     fs.mkdirSync(path.join(outDir, 'industry', 'index-layout'), { recursive: true });
@@ -245,6 +246,9 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
     fs.writeFileSync(path.join(outDir, 'zh', 'contact.html'), '<h1>Prefixed ZH Contact</h1>');
     fs.writeFileSync(path.join(outDir, 'logo.svg'), '<svg/>');
     fs.writeFileSync(path.join(outDir, 'robots.txt'), 'User-Agent: *\n');
+    fs.writeFileSync(path.join(outDir, 'blog', 'published-post.html'), '<h1>Blog post</h1>');
+    fs.writeFileSync(path.join(outDir, 'blog', 'notes.txt'), 'Original text\n');
+    fs.writeFileSync(path.join(outDir, 'blog', '__next._tree.txt.html'), 'Unexpected HTML fallback');
     fs.writeFileSync(path.join(outDir, '_next', 'static', 'test.js'), 'console.log(1);');
     fs.writeFileSync(
       path.join(outDir, 'industry', 'biomed-d001-c001-f001.html'),
@@ -352,6 +356,17 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
     // 3b. Bare content directory without index or hub (/ads) returns clean 404, NOT 301 loop.
     const adsRes = await httpGet(port, '/ads');
     assert.equal(adsRes.status, 404);
+
+    assert.equal((await httpGet(port, '/blog/__next._tree.txt?_rsc=test')).status, 404);
+    const errors = fs.readFileSync(path.join(tempDir, 'error.log'), 'utf8');
+    assert.doesNotMatch(errors, /__next\._tree\.txt/);
+
+    const notes = await httpGet(port, '/blog/notes.txt');
+    assert.equal(notes.status, 200);
+    assert.equal(notes.body, 'Original text\n');
+    const post = await httpGet(port, '/blog/published-post');
+    assert.equal(post.status, 200);
+    assert.equal(post.body, '<h1>Blog post</h1>');
 
     // 4. Legacy uppercase, cross-host published /en/*, & locale-prefixed FAQ URLs return exact 301s.
     const nginxRedirectCases = [

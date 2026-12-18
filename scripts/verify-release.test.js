@@ -128,7 +128,7 @@ test('Nginx security headers follow the active server and cache locations', () =
   );
 });
 
-test('production deploys the built digest and restores the previous image on rollout failure', () => {
+test('production pins the search check to the deployment returned by the image update', () => {
   const workflow = require('js-yaml').load(
     fs.readFileSync(path.join(ROOT, '.github/workflows/fastgpt-home-image.yml'), 'utf8')
   );
@@ -139,67 +139,38 @@ test('production deploys the built digest and restores the previous image on rol
   );
   assert.deepEqual(workflow.on.push.branches, ['main']);
   assert.equal(workflow.concurrency['cancel-in-progress'], false);
-  const step = job.steps.find((step) => step.name === 'Deploy image and verify rollout');
+  const step = job.steps.find((step) => step.id === 'cn_deploy');
   assert.equal(step.env.IMAGE_DIGEST, '${{ steps.build.outputs.digest }}');
   const temporary = fs.mkdtempSync(path.join(os.tmpdir(), 'release-rollout-'));
-  const trace = path.join(temporary, 'commands.jsonl');
+  const output = path.join(temporary, 'output');
   const digest = `sha256:${'a'.repeat(64)}`;
   try {
     fs.writeFileSync(
       path.join(temporary, 'kubectl'),
-      `#!${process.execPath}
-const fs = require('node:fs');
-const args = process.argv.slice(2);
-const previous = fs.existsSync(process.env.TRACE) ? fs.readFileSync(process.env.TRACE, 'utf8') : '';
-fs.appendFileSync(process.env.TRACE, JSON.stringify(args) + '\\n');
-if (args[0] === 'get') console.log('ghcr.io/labring/fastgpt-home@sha256:' + 'b'.repeat(64));
-if (args[0] === 'rollout' && (process.env.FAIL_ROLLOUT === 'all' ||
-    (process.env.FAIL_ROLLOUT === 'first' && !previous.includes('rollout')))) process.exit(1);
+      `#!/bin/bash
+set -eu
+[[ "$1 $2 $3" == "set image deployment/fastgpt-home" ]]
+[[ "$4" == "fastgpt-home=$IMAGE_NAME@${digest}" ]]
+[[ "$5" == "-o" && "$6" == 'jsonpath={.metadata.uid}:{.metadata.generation}' ]]
+echo 'home:2'
 `,
       { mode: 0o755 }
     );
-    for (const scenario of ['success', 'first', 'all', 'invalid-digest']) {
-      fs.rmSync(trace, { force: true });
-      const result = spawnSync('bash', ['-eu', '-o', 'pipefail', '-c', step.run], {
+    for (const image of ['latest', digest]) {
+      const result = spawnSync('bash', ['-c', step.run], {
         encoding: 'utf8',
         env: {
           ...process.env,
           PATH: `${temporary}:${process.env.PATH}`,
-          TRACE: trace,
+          GITHUB_OUTPUT: output,
           KUBE_CONFIG: Buffer.from('test configuration').toString('base64'),
           IMAGE_NAME: workflow.env.IMAGE_NAME,
-          IMAGE_DIGEST: scenario === 'invalid-digest' ? 'latest' : digest,
-          FAIL_ROLLOUT: scenario
+          IMAGE_DIGEST: image
         }
       });
-      assert.equal(
-        result.status,
-        scenario === 'success' ? 0 : 1,
-        scenario +
-          ': ' +
-          result.stderr +
-          (fs.existsSync(trace) ? fs.readFileSync(trace, 'utf8') : '')
-      );
-      const commands = fs.existsSync(trace)
-        ? fs
-            .readFileSync(trace, 'utf8')
-            .trim()
-            .split('\n')
-            .map((line) => JSON.parse(line))
-        : [];
-      const changes = commands.filter(([command]) => command === 'set');
-      assert.equal(
-        changes.length,
-        scenario === 'invalid-digest' ? 0 : scenario === 'success' ? 1 : 2
-      );
-      if (changes.length)
-        assert.equal(changes[0][3], `fastgpt-home=${workflow.env.IMAGE_NAME}@${digest}`);
-      if (changes.length === 2)
-        assert.equal(
-          changes[1][3],
-          `fastgpt-home=${workflow.env.IMAGE_NAME}@sha256:${'b'.repeat(64)}`
-        );
+      assert.equal(result.status, image === digest ? 0 : 1, result.stderr);
     }
+    assert.equal(fs.readFileSync(output, 'utf8'), 'target=home:2\n');
   } finally {
     fs.rmSync(temporary, { recursive: true, force: true });
   }

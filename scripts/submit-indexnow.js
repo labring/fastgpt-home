@@ -302,5 +302,6 @@ module.exports = {
   isIndustryUrl,
   loadSitemap,
   main,
-  postIndexNow
+  postIndexNow,
+  selectPrioritizedUrls
 };

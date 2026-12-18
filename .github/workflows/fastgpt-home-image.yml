@@ -114,6 +114,7 @@ jobs:
         run: node scripts/submit-indexnow.js --snapshot --variant cn --out "${{ runner.temp }}/indexnow-cn-before.json"
 
       - name: Request deployment of the verified image
+        id: cn_deploy
         env:
           KUBE_CONFIG: ${{ secrets.KUBE_CONFIG }}
           IMAGE_DIGEST: ${{ steps.build.outputs.digest }}
@@ -124,29 +125,22 @@ jobs:
           export KUBECONFIG="$(mktemp)"
           trap 'rm -f "$KUBECONFIG"' EXIT
           printf '%s' "$KUBE_CONFIG" | base64 --decode > "$KUBECONFIG"
-          kubectl set image deployment/fastgpt-home "fastgpt-home=$IMAGE_NAME@$IMAGE_DIGEST"
+          target="$(kubectl set image deployment/fastgpt-home "fastgpt-home=$IMAGE_NAME@$IMAGE_DIGEST" -o jsonpath='{.metadata.uid}:{.metadata.generation}')"
+          echo "target=$target" >> "$GITHUB_OUTPUT"
 
-      - name: Wait for CN rollout before search engine push
+      - name: Verify CN rollout and notify search engines
         id: cn_rollout
         continue-on-error: true
         env:
           KUBE_CONFIG: ${{ secrets.KUBE_CONFIG }}
+          IMAGE_DIGEST: ${{ steps.build.outputs.digest }}
+          DEPLOYMENT_TARGET: ${{ steps.cn_deploy.outputs.target }}
+          BAIDU_PUSH_TOKEN: ${{ secrets.BAIDU_PUSH_TOKEN }}
         run: |
           set -euo pipefail
           umask 077
           export KUBECONFIG="$(mktemp)"
           trap 'rm -f "$KUBECONFIG"' EXIT
           printf '%s' "$KUBE_CONFIG" | base64 --decode > "$KUBECONFIG"
-          kubectl rollout status deployment/fastgpt-home --timeout=300s
-
-      - name: Submit changed CN URLs to IndexNow
-        if: steps.cn_rollout.outcome == 'success'
-        continue-on-error: true
-        run: node scripts/submit-indexnow.js --diff --variant cn --out-dir .release-artifacts/site/cn-configured/payload/out --before "${{ runner.temp }}/indexnow-cn-before.json"
-
-      - name: Submit changed CN URLs to Baidu
-        if: steps.cn_rollout.outcome == 'success'
-        continue-on-error: true
-        env:
-          BAIDU_PUSH_TOKEN: ${{ secrets.BAIDU_PUSH_TOKEN }}
-        run: node scripts/submit-baidu.js --diff --out-dir .release-artifacts/site/cn-configured/payload/out --before "${{ runner.temp }}/indexnow-cn-before.json"
+          unset KUBE_CONFIG
+          node scripts/notify-cn-search.js "$RUNNER_TEMP/indexnow-cn-before.json" .release-artifacts/site/cn-configured/payload/out

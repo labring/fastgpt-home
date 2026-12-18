@@ -16,42 +16,44 @@ function readDeployment(remaining = 15_000) {
   return JSON.parse(execFileSync('kubectl', args, { timeout, encoding: 'utf8' }));
 }
 
-function rolloutState({ metadata, spec, status = {} }, target, image) {
-  const container = spec.template.spec.containers.find((c) => c.name === 'fastgpt-home');
-  if (`${metadata.uid}:${metadata.generation}` !== target || container?.image !== image) {
-    return 'superseded';
-  }
-  if (metadata.deletionTimestamp) return 'deleting';
-  if (status.observedGeneration !== metadata.generation) return 'pending';
-  if (
-    status.conditions?.some(
-      (c) => c.type === 'Progressing' && c.reason === 'ProgressDeadlineExceeded'
-    )
-  ) {
-    return 'failed';
-  }
-
-  const count = spec.replicas;
-  return count > 0 &&
-    status.updatedReplicas === count &&
-    status.replicas === count &&
-    status.availableReplicas === count
-    ? 'ready'
-    : 'pending';
-}
-
 async function notify({
   before,
   outDir,
   target,
   image,
   token,
-  report,
+  report = (line) => console.log(`- ${line}`),
   read = readDeployment,
   now = Date.now,
   sleep = setTimeout,
-  fetchImpl = fetch
+  fetchImpl: send = fetch
 }) {
+  function check(remaining) {
+    try {
+      const { metadata, spec, status = {} } = read(remaining);
+      const container = spec.template.spec.containers.find((c) => c.name === 'fastgpt-home');
+      if (`${metadata.uid}:${metadata.generation}` !== target || container?.image !== image) {
+        return 'superseded';
+      }
+      if (metadata.deletionTimestamp) return 'deleting';
+      if (status.observedGeneration !== metadata.generation) return 'pending';
+      const failed = status.conditions?.some(
+        (c) => c.type === 'Progressing' && c.reason === 'ProgressDeadlineExceeded'
+      );
+      if (failed) return 'failed';
+
+      const count = spec.replicas;
+      const ready =
+        count > 0 &&
+        status.updatedReplicas === count &&
+        status.replicas === count &&
+        status.availableReplicas === count;
+      return ready ? 'ready' : 'pending';
+    } catch {
+      return 'deployment check failed';
+    }
+  }
+
   const site = getProductionBaseUrls().cn;
   const host = new URL(site).hostname;
   let changes;
@@ -65,21 +67,16 @@ async function notify({
     // Missing inputs skip delivery, but the rollout still needs a result.
   }
 
-  function check(timeout) {
-    try {
-      return rolloutState(read(timeout), target, image);
-    } catch {
-      return 'deployment check failed';
-    }
-  }
-
   const deadline = now() + 600_000;
-  let state = target ? check() : 'target unavailable';
-  if (state === 'pending') report('Rollout pending. Search notifications pending.');
-  while (state === 'pending' && now() < deadline) {
+  let state;
+  for (let remaining = deadline - now(); remaining > 0; remaining = deadline - now()) {
+    const previous = state;
+    state = target ? check(remaining) : 'target unavailable';
+    // Allow one failed read in a row. Never retry a confirmed terminal state or a POST.
+    const retry = state === 'deployment check failed' && previous !== state;
+    if ((!retry && state !== 'pending') || now() >= deadline) break;
+    if (!previous) report('Rollout pending. Search notifications pending.');
     await sleep(Math.min(15_000, deadline - now()));
-    const remaining = deadline - now();
-    if (remaining > 0) state = check(remaining);
   }
   if (now() >= deadline) state = 'timeout';
   report(`Rollout: ${state}`);
@@ -90,10 +87,19 @@ async function notify({
     return;
   }
 
-  // Retry readiness only. A lost POST response may already mean acceptance.
   const options = {
     retries: 0,
-    fetchImpl: (url, init) => fetchImpl(url, { ...init, redirect: 'error' })
+    fetchImpl(url, init) {
+      // A string body lets fetch replay a POST after HTTP 421. Send a one-shot stream.
+      const body = new Blob([init.body]);
+      return send(url, {
+        ...init,
+        headers: { ...init.headers, 'content-length': String(body.size) },
+        body: body.stream(),
+        duplex: 'half',
+        redirect: 'error'
+      });
+    }
   };
   const live = [...changes.added, ...changes.modified];
   const index = selectPrioritizedUrls([...live, ...changes.removed], host);
@@ -122,14 +128,7 @@ if (require.main === module) {
   const { BAIDU_PUSH_TOKEN: token, IMAGE_NAME, IMAGE_DIGEST } = process.env;
   delete process.env.BAIDU_PUSH_TOKEN;
   const [target, before, outDir] = process.argv.slice(2);
-  notify({
-    target,
-    before,
-    outDir,
-    token,
-    image: `${IMAGE_NAME}@${IMAGE_DIGEST}`,
-    report: (line) => console.log(`- ${line}`)
-  });
+  notify({ target, before, outDir, token, image: `${IMAGE_NAME}@${IMAGE_DIGEST}` });
 }
 
 module.exports = { notify };

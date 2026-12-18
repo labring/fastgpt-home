@@ -91,6 +91,8 @@ the request succeeded. Check the run summary for the rollout and each search pro
 - **Rollout** checks the deployment UID, generation, and image digest every 15 seconds for
   up to ten minutes. Pending means the controller or replicas are catching up. Ready means
   the controller observed this generation and all desired replicas are updated and available.
+  During the wait, a failed read gets one more check. Two consecutive read failures skip
+  delivery. The fresh check before Baidu must succeed on its first try.
   If the image is unchanged, the check uses the UID and generation read before the update.
   Notifications are skipped if the target cannot be verified, is being deleted, has been replaced,
   exceeds its progress deadline, or does not become ready in time.

@@ -337,7 +337,11 @@ test('China Site search checks the exact rollout and submits the original change
   };
   const pending = { ...ready, status: { ...ready.status, replicas: 3 } };
   const stale = { ...ready, status: { ...ready.status, observedGeneration: 1 } };
-  const replaced = { ...ready, metadata: { uid: 'home', generation: 3 } };
+  const replaced = {
+    ...ready,
+    metadata: { uid: 'home', generation: 3 },
+    status: { ...ready.status, observedGeneration: 3 }
+  };
   const failed = {
     ...pending,
     status: {
@@ -345,7 +349,7 @@ test('China Site search checks the exact rollout and submits the original change
       conditions: [{ type: 'Progressing', status: 'False', reason: 'ProgressDeadlineExceeded' }]
     }
   };
-  async function run(states, overrides = {}) {
+  async function run(states, { readMs = 0, lost, httpStatus = 202, ...inputs } = {}) {
     const posts = [];
     const lines = [];
     const reads = [];
@@ -357,9 +361,11 @@ test('China Site search checks the exact rollout and submits the original change
       target: 'home:2',
       token: 'fake',
       read: () => {
+        const value = states[Math.min(reads.length, states.length - 1)];
         reads.push(elapsed);
-        elapsed += overrides.readMs ?? 0;
-        return states.length > 1 ? states.shift() : states[0];
+        elapsed += readMs;
+        if (value instanceof Error) throw value;
+        return value;
       },
       now: () => elapsed,
       sleep: (ms) => {
@@ -369,16 +375,16 @@ test('China Site search checks the exact rollout and submits the original change
       fetchImpl: async (url, init) => {
         assert.equal(init.method, 'POST');
         assert.equal(init.redirect, 'error');
-        if (url.startsWith(BAIDU_PUSH_ENDPOINT)) {
-          posts.push(['Baidu', ...init.body.trim().split('\n')]);
-          if (overrides.lost) throw new Error('response lost');
-          return Response.json({ success: 1 });
-        }
-        posts.push(['IndexNow', ...JSON.parse(init.body).urlList]);
-        if (overrides.lost) throw new Error('response lost');
-        return new Response(null, { status: overrides.httpStatus ?? 202 });
+        assert.ok(init.body instanceof ReadableStream);
+        const body = await new Response(init.body).text();
+        const baidu = url.startsWith(BAIDU_PUSH_ENDPOINT);
+        posts.push(
+          baidu ? ['Baidu', ...body.trim().split('\n')] : ['IndexNow', ...JSON.parse(body).urlList]
+        );
+        if (lost) throw new Error('response lost');
+        return baidu ? Response.json({ success: 1 }) : new Response(null, { status: httpStatus });
       },
-      ...overrides
+      ...inputs
     });
     return { posts, summary: lines.join('\n'), elapsed, reads };
   }
@@ -393,6 +399,14 @@ test('China Site search checks the exact rollout and submits the original change
   assert.deepEqual(delayed.posts, expected);
   assert.match(delayed.summary, /pending.*ready/s);
   assert.match(delayed.summary, /IndexNow.*submitted.*Baidu.*submitted/s);
+
+  const unavailable = new Error('kubectl get timed out');
+  assert.deepEqual((await run([pending, unavailable, ready])).posts, expected);
+  const stopped = await run([unavailable, unavailable, ready]);
+  assert.deepEqual(stopped.posts, []);
+  assert.deepEqual(stopped.reads, [0, 15_000]);
+  assert.match(stopped.summary, /deployment check failed/);
+  assert.deepEqual((await run([ready, unavailable, ready])).posts, expected.slice(0, 1));
 
   const timeout = await run([pending]);
   assert.equal(timeout.elapsed, 600_000);
@@ -421,8 +435,8 @@ test('China Site search checks the exact rollout and submits the original change
     [[zero], /timeout/],
     [[ready], /target unavailable/, { target: '' }],
     [[null], /check failed/],
-    [[pending, failed], /failed/],
-    [[pending, replaced], /superseded/],
+    [[pending, failed, ready], /failed/],
+    [[pending, replaced, ready], /superseded/],
     [[ready], /superseded/, { image: 'different' }],
     [[ready], /snapshot/, { before: path.join(dir, 'missing') }]
   ]) {

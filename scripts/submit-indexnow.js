@@ -114,6 +114,18 @@ async function loadSitemap(readXml, baseUrl) {
   return entries;
 }
 
+async function readSitemapFiles(beforePath, outDir, baseUrl) {
+  const before = JSON.parse(fs.readFileSync(beforePath, 'utf8'));
+  if (!before || typeof before !== 'object' || Array.isArray(before)) {
+    throw new Error(`Invalid pre-deploy snapshot: ${beforePath}`);
+  }
+  const after = await loadSitemap(
+    (url) => fs.readFileSync(path.join(outDir, new URL(url).pathname), 'utf8'),
+    baseUrl
+  );
+  return { before, after };
+}
+
 function diffSitemaps(before = {}, after = {}) {
   const added = [];
   const modified = [];
@@ -233,16 +245,7 @@ async function main(argv = process.argv.slice(2), deps = {}) {
     if (!values['out-dir'] || !values.before) {
       throw new Error('--diff requires --out-dir <dir> and --before <file>');
     }
-    const beforePath = path.resolve(values.before);
-    const before = JSON.parse(fs.readFileSync(beforePath, 'utf8'));
-    if (!before || typeof before !== 'object' || Array.isArray(before)) {
-      throw new Error(`Invalid pre-deploy snapshot: ${beforePath}`);
-    }
-    const resolvedOut = path.resolve(values['out-dir']);
-    const after = await loadSitemap(
-      (url) => fs.readFileSync(path.join(resolvedOut, new URL(url).pathname.replace(/^\/+/, '')), 'utf8'),
-      baseUrl
-    );
+    const { before, after } = await readSitemapFiles(values.before, values['out-dir'], baseUrl);
     const diff = diffSitemaps(before, after);
     selected = selectPrioritizedUrls([...diff.added, ...diff.modified, ...diff.removed], host);
   } else {
@@ -302,5 +305,7 @@ module.exports = {
   isIndustryUrl,
   loadSitemap,
   main,
-  postIndexNow
+  postIndexNow,
+  readSitemapFiles,
+  selectPrioritizedUrls
 };

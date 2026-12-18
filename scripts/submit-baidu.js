@@ -9,8 +9,6 @@
  *   BAIDU_PUSH_TOKEN=... node scripts/submit-baidu.js --submit --urls "https://fastgpt.cn/..." [--max-urls 100] [--dry-run]
  */
 
-const fs = require('node:fs');
-const path = require('node:path');
 const { parseArgs } = require('node:util');
 const { getProductionBaseUrls } = require('./lib/site-variant');
 const {
@@ -18,7 +16,7 @@ const {
   fetchWithRetry,
   isEligibleUrl,
   isIndustryUrl,
-  loadSitemap
+  readSitemapFiles
 } = require('./submit-indexnow');
 
 // Baidu push API serves valid TLS only on other domains; data.zz.baidu.com uses HTTP.
@@ -321,16 +319,7 @@ async function main(argv = process.argv.slice(2), deps = {}) {
     if (!values['out-dir'] || !values.before) {
       throw new Error('--diff requires --out-dir <dir> and --before <file>');
     }
-    const beforePath = path.resolve(values.before);
-    const before = JSON.parse(fs.readFileSync(beforePath, 'utf8'));
-    if (!before || typeof before !== 'object' || Array.isArray(before)) {
-      throw new Error(`Invalid pre-deploy snapshot: ${beforePath}`);
-    }
-    const resolvedOut = path.resolve(values['out-dir']);
-    const after = await loadSitemap(
-      (url) => fs.readFileSync(path.join(resolvedOut, new URL(url).pathname.replace(/^\/+/, '')), 'utf8'),
-      baseUrl
-    );
+    const { before, after } = await readSitemapFiles(values.before, values['out-dir'], baseUrl);
     const diff = diffSitemaps(before, after);
     // Baidu push only indexes live pages; omit removed URLs.
     selected = selectBaiduUrls([...diff.added, ...diff.modified], host, { maxUrls });

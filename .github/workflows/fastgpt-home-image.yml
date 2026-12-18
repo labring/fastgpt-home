@@ -113,40 +113,28 @@ jobs:
         continue-on-error: true
         run: node scripts/submit-indexnow.js --snapshot --variant cn --out "${{ runner.temp }}/indexnow-cn-before.json"
 
-      - name: Request deployment of the verified image
+      - name: Deploy the verified image and notify search engines
+        id: cn_deploy
         env:
           KUBE_CONFIG: ${{ secrets.KUBE_CONFIG }}
           IMAGE_DIGEST: ${{ steps.build.outputs.digest }}
+          BAIDU_PUSH_TOKEN: ${{ secrets.BAIDU_PUSH_TOKEN }}
         run: |
           set -euo pipefail
           [[ "$IMAGE_DIGEST" =~ ^sha256:[a-f0-9]{64}$ ]] || exit 1
+          export -n BAIDU_PUSH_TOKEN
           umask 077
           export KUBECONFIG="$(mktemp)"
           trap 'rm -f "$KUBECONFIG"' EXIT
           printf '%s' "$KUBE_CONFIG" | base64 --decode > "$KUBECONFIG"
-          kubectl set image deployment/fastgpt-home "fastgpt-home=$IMAGE_NAME@$IMAGE_DIGEST"
+          unset KUBE_CONFIG
 
-      - name: Wait for CN rollout before search engine push
-        id: cn_rollout
-        continue-on-error: true
-        env:
-          KUBE_CONFIG: ${{ secrets.KUBE_CONFIG }}
-        run: |
-          set -euo pipefail
-          umask 077
-          export KUBECONFIG="$(mktemp)"
-          trap 'rm -f "$KUBECONFIG"' EXIT
-          printf '%s' "$KUBE_CONFIG" | base64 --decode > "$KUBECONFIG"
-          kubectl rollout status deployment/fastgpt-home --timeout=300s
+          # set image prints nothing on a no-op. Never adopt a later revision as a fallback.
+          format='jsonpath={.metadata.uid}:{.metadata.generation}'
+          previous="$(kubectl get deployment/fastgpt-home -o "$format" --request-timeout=10s)" || previous=''
+          target="$(kubectl set image deployment/fastgpt-home "fastgpt-home=$IMAGE_NAME@$IMAGE_DIGEST" -o "$format")"
 
-      - name: Submit changed CN URLs to IndexNow
-        if: steps.cn_rollout.outcome == 'success'
-        continue-on-error: true
-        run: node scripts/submit-indexnow.js --diff --variant cn --out-dir .release-artifacts/site/cn-configured/payload/out --before "${{ runner.temp }}/indexnow-cn-before.json"
-
-      - name: Submit changed CN URLs to Baidu
-        if: steps.cn_rollout.outcome == 'success'
-        continue-on-error: true
-        env:
-          BAIDU_PUSH_TOKEN: ${{ secrets.BAIDU_PUSH_TOKEN }}
-        run: node scripts/submit-baidu.js --diff --out-dir .release-artifacts/site/cn-configured/payload/out --before "${{ runner.temp }}/indexnow-cn-before.json"
+          BAIDU_PUSH_TOKEN="${BAIDU_PUSH_TOKEN:-}" node scripts/notify-cn-search.js \
+            "${target:-$previous}" \
+            "$RUNNER_TEMP/indexnow-cn-before.json" .release-artifacts/site/cn-configured/payload/out \
+            | tee -a "$GITHUB_STEP_SUMMARY" || echo "::warning::CN rollout check or search reporting failed"

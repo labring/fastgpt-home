@@ -80,10 +80,28 @@ An explicit JSON or XLSX delivery can be imported with
 `npm run import:technical-content -- --write --source <delivery-directory>`.
 Use `--check` in place of `--write` to compare the delivery with committed content.
 
-Production uses the existing image workflow on upstream `main`. It builds from the triggering
-commit, deploys the returned image digest, waits for Kubernetes rollout, and restores the
-previous image when rollout fails. PR Preview publishes its single CRM-disabled build; the
-manual Guide workflow covers the full release configurations and Docker runtime.
+PR Preview publishes its single CRM-disabled build. The manual Guide workflow covers the
+full release configurations and Docker runtime.
+
+## China Site rollout and search notifications
+
+The image workflow on upstream `main` requests deployment by digest. A green run confirms
+the request succeeded. Check the run summary for the rollout and each search provider.
+
+- **Rollout** checks the deployment UID, generation, and image digest every 15 seconds for
+  up to ten minutes. Pending means the controller or replicas are catching up. Ready means
+  the controller observed this generation and all desired replicas are updated and available.
+  During the wait, a failed read gets one more check. Two consecutive read failures skip
+  delivery. The fresh check before Baidu must succeed on its first try.
+  If the image is unchanged, the check uses the UID and generation read before the update.
+  Notifications are skipped if the target cannot be verified, is being deleted, has been replaced,
+  exceeds its progress deadline, or does not become ready in time.
+- **IndexNow and Baidu** each get at most one POST per run attempt, using the original
+  pre-deployment sitemap and verified export. The summary reports accepted versus planned
+  URLs and truncation. Submitted means API acceptance. Partial or failed delivery leaves
+  publication intact. Check skipped reasons for invalid inputs, missing credentials or a
+  changed rollout. A lost response can mean delivery is uncertain. Check the provider before
+  resubmitting. A rerun takes a fresh snapshot.
 
 ## Customer migration release evidence
 

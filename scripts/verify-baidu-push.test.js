@@ -290,7 +290,7 @@ test('main handles diff, manual --submit, dry-run, token skip, partial exit code
   }
 });
 
-test('production workflows wait for CN rollout before search push and wire verification env vars', () => {
+test('production workflows wire verification variables and snapshot before CN deployment', () => {
   const cnWorkflow = yaml.load(
     fs.readFileSync(path.join(ROOT, '.github/workflows/fastgpt-home-image.yml'), 'utf8')
   );
@@ -299,18 +299,13 @@ test('production workflows wait for CN rollout before search push and wire verif
   assert.ok(cnJob.env.NEXT_PUBLIC_BING_VERIFICATION);
   assert.ok(cnJob.env.NEXT_PUBLIC_BAIDU_KEY);
 
-  const rolloutIdx = cnJob.steps.findIndex((s) => s.id === 'cn_rollout');
-  const indexNowIdx = cnJob.steps.findIndex((s) => s.name === 'Submit changed CN URLs to IndexNow');
-  const baiduIdx = cnJob.steps.findIndex((s) => s.name === 'Submit changed CN URLs to Baidu');
-  assert.ok(rolloutIdx >= 0, 'Missing cn_rollout wait step');
-  assert.ok(indexNowIdx > rolloutIdx, 'IndexNow must run after cn_rollout');
-  assert.ok(baiduIdx > rolloutIdx, 'Baidu push must run after cn_rollout');
-  assert.equal(cnJob.steps[rolloutIdx]['continue-on-error'], true);
-  assert.match(cnJob.steps[rolloutIdx].run, /kubectl rollout status deployment\/fastgpt-home/);
-  assert.equal(cnJob.steps[indexNowIdx].if, "steps.cn_rollout.outcome == 'success'");
-  assert.equal(cnJob.steps[baiduIdx].if, "steps.cn_rollout.outcome == 'success'");
-  assert.equal(cnJob.steps[baiduIdx]['continue-on-error'], true);
-  assert.doesNotMatch(cnJob.steps[baiduIdx].run, /--variant/);
+  const snapshot = cnJob.steps.findIndex((s) => s.run?.includes('--snapshot'));
+  const deploy = cnJob.steps.findIndex((s) => s.id === 'cn_deploy');
+  assert.ok(snapshot >= 0 && snapshot < deploy);
+  assert.equal(cnJob.steps[snapshot]['continue-on-error'], true);
+  assert.equal(cnJob.steps[deploy].env.BAIDU_PUSH_TOKEN, '${{ secrets.BAIDU_PUSH_TOKEN }}');
+  assert.equal(cnJob.steps.filter((s) => s.run?.includes('notify-cn-search.js')).length, 1);
+  assert.ok(!cnJob.steps.some((s) => /submit-(indexnow|baidu)\.js .*--diff/.test(s.run)));
 
   const ioWorkflow = yaml.load(
     fs.readFileSync(path.join(ROOT, '.github/workflows/international-worker-release.yml'), 'utf8')
@@ -318,4 +313,154 @@ test('production workflows wait for CN rollout before search push and wire verif
   const ioJob = ioWorkflow.jobs.deploy;
   assert.ok(ioJob.env.NEXT_PUBLIC_BING_VERIFICATION);
   assert.ok(ioJob.env.NEXT_PUBLIC_GOOGLE_VERIFICATION_ID);
+});
+
+test('China Site search checks the exact rollout and submits the original changes once', async (t) => {
+  const { notify } = require('./notify-cn-search');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'cn-search-'));
+  t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+  const before = path.join(dir, 'before.json');
+  const original = 'https://fastgpt.cn/price';
+  const added = 'https://fastgpt.cn/blog/new';
+  const removed = 'https://fastgpt.cn/blog/old';
+  fs.writeFileSync(before, JSON.stringify({ [original]: null, [removed]: null }));
+  fs.writeFileSync(
+    path.join(dir, 'sitemap.xml'),
+    `<urlset><url><loc>${original}</loc></url><url><loc>${added}</loc></url></urlset>`
+  );
+
+  const image = 'registry/home@sha256:' + 'a'.repeat(64);
+  const ready = {
+    metadata: { uid: 'home', generation: 2 },
+    spec: { replicas: 2, template: { spec: { containers: [{ name: 'fastgpt-home', image }] } } },
+    status: { observedGeneration: 2, replicas: 2, updatedReplicas: 2, availableReplicas: 2 }
+  };
+  const pending = { ...ready, status: { ...ready.status, replicas: 3 } };
+  const stale = { ...ready, status: { ...ready.status, observedGeneration: 1 } };
+  const replaced = {
+    ...ready,
+    metadata: { uid: 'home', generation: 3 },
+    status: { ...ready.status, observedGeneration: 3 }
+  };
+  const failed = {
+    ...pending,
+    status: {
+      ...pending.status,
+      conditions: [{ type: 'Progressing', status: 'False', reason: 'ProgressDeadlineExceeded' }]
+    }
+  };
+  async function run(states, { readMs = 0, lost, httpStatus = 202, ...inputs } = {}) {
+    const posts = [];
+    const lines = [];
+    const reads = [];
+    let elapsed = 0;
+    await notify({
+      before,
+      outDir: dir,
+      image,
+      target: 'home:2',
+      token: 'fake',
+      read: () => {
+        const value = states[Math.min(reads.length, states.length - 1)];
+        reads.push(elapsed);
+        elapsed += readMs;
+        if (value instanceof Error) throw value;
+        return value;
+      },
+      now: () => elapsed,
+      sleep: (ms) => {
+        elapsed += ms;
+      },
+      report: (message) => lines.push(message),
+      fetchImpl: async (url, init) => {
+        assert.equal(init.method, 'POST');
+        assert.equal(init.redirect, 'error');
+        assert.ok(init.body instanceof ReadableStream);
+        const body = await new Response(init.body).text();
+        const baidu = url.startsWith(BAIDU_PUSH_ENDPOINT);
+        posts.push(
+          baidu ? ['Baidu', ...body.trim().split('\n')] : ['IndexNow', ...JSON.parse(body).urlList]
+        );
+        if (lost) throw new Error('response lost');
+        return baidu ? Response.json({ success: 1 }) : new Response(null, { status: httpStatus });
+      },
+      ...inputs
+    });
+    return { posts, summary: lines.join('\n'), elapsed, reads };
+  }
+
+  const expected = [
+    ['IndexNow', added, removed],
+    ['Baidu', added]
+  ];
+  assert.deepEqual((await run([ready])).posts, expected);
+  const delayed = await run([stale, ...Array(21).fill(pending), ready]);
+  assert.equal(delayed.elapsed, 330_000);
+  assert.deepEqual(delayed.posts, expected);
+  assert.match(delayed.summary, /pending.*ready/s);
+  assert.match(delayed.summary, /IndexNow.*submitted.*Baidu.*submitted/s);
+
+  const unavailable = new Error('kubectl get timed out');
+  assert.deepEqual((await run([pending, unavailable, ready])).posts, expected);
+  const stopped = await run([unavailable, unavailable, ready]);
+  assert.deepEqual(stopped.posts, []);
+  assert.deepEqual(stopped.reads, [0, 15_000]);
+  assert.match(stopped.summary, /deployment check failed/);
+  assert.deepEqual((await run([ready, unavailable, ready])).posts, expected.slice(0, 1));
+
+  const timeout = await run([pending]);
+  assert.equal(timeout.elapsed, 600_000);
+  assert.equal(timeout.reads.at(-1), 585_000);
+  assert.match(timeout.summary, /Rollout: timeout/);
+  assert.deepEqual(timeout.posts, []);
+  // The final read starts before the deadline but returns ready after it.
+  const late = await run([...Array(20).fill(pending), ready], { readMs: 14_500 });
+  assert.equal(late.reads.at(-1), 590_000);
+  assert.match(late.summary, /Rollout: timeout/);
+  assert.deepEqual(late.posts, []);
+
+  const zero = {
+    ...ready,
+    spec: { ...ready.spec, replicas: 0 },
+    status: { observedGeneration: 2, updatedReplicas: 0, replicas: 0, availableReplicas: 0 }
+  };
+  for (const [states, reason, overrides] of [
+    [[{ ...ready, metadata: { uid: 'other', generation: 2 } }], /superseded/],
+    [
+      [{ ...ready, metadata: { ...ready.metadata, deletionTimestamp: '2026-12-18T00:00:00Z' } }],
+      /deleting/
+    ],
+    [[{ ...ready, status: { ...ready.status, updatedReplicas: 1 } }], /timeout/],
+    [[{ ...ready, status: { ...ready.status, availableReplicas: 1 } }], /timeout/],
+    [[zero], /timeout/],
+    [[ready], /target unavailable/, { target: '' }],
+    [[null], /check failed/],
+    [[pending, failed, ready], /failed/],
+    [[pending, replaced, ready], /superseded/],
+    [[ready], /superseded/, { image: 'different' }],
+    [[ready], /snapshot/, { before: path.join(dir, 'missing') }]
+  ]) {
+    const result = await run(states, overrides);
+    assert.deepEqual(result.posts, []);
+    assert.match(result.summary, reason);
+    assert.match(result.summary, /IndexNow.*skipped.*Baidu.*skipped/s);
+  }
+  const changing = await run([ready, replaced]);
+  assert.deepEqual(changing.posts, expected.slice(0, 1));
+  assert.match(changing.summary, /Baidu.*skipped.*superseded/s);
+  const rejected = await run([ready], { httpStatus: 503 });
+  assert.deepEqual(rejected.posts, expected);
+  assert.match(rejected.summary, /IndexNow.*failed.*Baidu.*submitted/s);
+  const lost = await run([ready], { lost: true });
+  assert.deepEqual(lost.posts, expected);
+  assert.match(lost.summary, /IndexNow: failed.*Baidu: failed/s);
+  assert.deepEqual((await run([ready], { token: '' })).posts, expected.slice(0, 1));
+
+  for (const invalid of ['{}', '{"error":"not a sitemap"}', 'null', '[]', '{']) {
+    fs.writeFileSync(before, invalid);
+    assert.deepEqual((await run([ready])).posts, []);
+  }
+  fs.writeFileSync(before, JSON.stringify({ [original]: null }));
+  fs.writeFileSync(path.join(dir, 'sitemap.xml'), '<urlset/>');
+  assert.deepEqual((await run([ready])).posts, []);
 });

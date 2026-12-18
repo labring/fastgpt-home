@@ -91,7 +91,9 @@ the request succeeded. Check the run summary for the rollout and each search pro
 - **Rollout** checks the deployment UID, generation, and image digest every 15 seconds for
   up to ten minutes. Pending means the controller or replicas are catching up. Ready means
   the controller observed this generation and all desired replicas are updated and available.
-  A timeout, failed check, progress deadline or superseding deployment skips notifications.
+  If the image is unchanged, the check uses the UID and generation read before the update.
+  Notifications are skipped if the target cannot be verified, is being deleted, has been replaced,
+  exceeds its progress deadline, or does not become ready in time.
 - **IndexNow and Baidu** each get at most one POST per run attempt, using the original
   pre-deployment sitemap and verified export. The summary reports accepted versus planned
   URLs and truncation. Submitted means API acceptance. Partial or failed delivery leaves

@@ -128,7 +128,7 @@ test('Nginx security headers follow the active server and cache locations', () =
   );
 });
 
-test('production pins the search check to the deployment returned by the image update', () => {
+test('production pins search to the deployed revision and isolates notification failures', () => {
   const workflow = require('js-yaml').load(
     fs.readFileSync(path.join(ROOT, '.github/workflows/fastgpt-home-image.yml'), 'utf8')
   );
@@ -141,36 +141,69 @@ test('production pins the search check to the deployment returned by the image u
   assert.equal(workflow.concurrency['cancel-in-progress'], false);
   const step = job.steps.find((step) => step.id === 'cn_deploy');
   assert.equal(step.env.IMAGE_DIGEST, '${{ steps.build.outputs.digest }}');
+  assert.ok(!step['continue-on-error']);
   const temporary = fs.mkdtempSync(path.join(os.tmpdir(), 'release-rollout-'));
-  const output = path.join(temporary, 'output');
+  const output = path.join(temporary, 'summary');
   const digest = `sha256:${'a'.repeat(64)}`;
   try {
     fs.writeFileSync(
       path.join(temporary, 'kubectl'),
       `#!/bin/bash
 set -eu
+[[ -s "$KUBECONFIG" && -z "\${BAIDU_PUSH_TOKEN:-}" ]]
+if [[ "$1" == get ]]; then
+  [[ "$2 $3 $4" == "deployment/fastgpt-home -o jsonpath={.metadata.uid}:{.metadata.generation}" ]]
+  echo home:1
+  exit 0
+fi
 [[ "$1 $2 $3" == "set image deployment/fastgpt-home" ]]
 [[ "$4" == "fastgpt-home=$IMAGE_NAME@${digest}" ]]
 [[ "$5" == "-o" && "$6" == 'jsonpath={.metadata.uid}:{.metadata.generation}' ]]
-echo 'home:2'
+if [[ "$MODE" == fail ]]; then exit 7; fi
+if [[ "$MODE" != unchanged ]]; then echo home:2; fi
 `,
       { mode: 0o755 }
     );
-    for (const image of ['latest', digest]) {
+    fs.writeFileSync(
+      path.join(temporary, 'node'),
+      `#!/bin/bash
+[[ "$BAIDU_PUSH_TOKEN" == test ]] || exit 8
+echo "$@"
+exit 9
+`,
+      { mode: 0o755 }
+    );
+    for (const [mode, expectedStatus, target] of [
+      ['invalid', 1],
+      ['fail', 7],
+      ['changed', 0, 'home:2'],
+      ['unchanged', 0, 'home:1']
+    ]) {
+      fs.rmSync(output, { force: true });
       const result = spawnSync('bash', ['-c', step.run], {
         encoding: 'utf8',
         env: {
           ...process.env,
           PATH: `${temporary}:${process.env.PATH}`,
-          GITHUB_OUTPUT: output,
+          GITHUB_STEP_SUMMARY: output,
+          RUNNER_TEMP: temporary,
+          MODE: mode,
           KUBE_CONFIG: Buffer.from('test configuration').toString('base64'),
+          BAIDU_PUSH_TOKEN: 'test',
           IMAGE_NAME: workflow.env.IMAGE_NAME,
-          IMAGE_DIGEST: image
+          IMAGE_DIGEST: mode === 'invalid' ? 'latest' : digest
         }
       });
-      assert.equal(result.status, image === digest ? 0 : 1, result.stderr);
+      assert.equal(result.status, expectedStatus, result.stderr);
+      if (!target) assert.ok(!fs.existsSync(output));
+      else {
+        assert.match(result.stdout, /::warning::/);
+        assert.equal(
+          fs.readFileSync(output, 'utf8').trim(),
+          `scripts/notify-cn-search.js ${target} ${temporary}/indexnow-cn-before.json .release-artifacts/site/cn-configured/payload/out`
+        );
+      }
     }
-    assert.equal(fs.readFileSync(output, 'utf8'), 'target=home:2\n');
   } finally {
     fs.rmSync(temporary, { recursive: true, force: true });
   }

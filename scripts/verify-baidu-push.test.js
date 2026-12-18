@@ -290,7 +290,7 @@ test('main handles diff, manual --submit, dry-run, token skip, partial exit code
   }
 });
 
-test('production workflows wait for CN rollout before search push and wire verification env vars', () => {
+test('production workflows wire verification variables and snapshot before CN deployment', () => {
   const cnWorkflow = yaml.load(
     fs.readFileSync(path.join(ROOT, '.github/workflows/fastgpt-home-image.yml'), 'utf8')
   );
@@ -301,15 +301,11 @@ test('production workflows wait for CN rollout before search push and wire verif
 
   const snapshot = cnJob.steps.findIndex((s) => s.run?.includes('--snapshot'));
   const deploy = cnJob.steps.findIndex((s) => s.id === 'cn_deploy');
-  const rollout = cnJob.steps.findIndex((s) => s.id === 'cn_rollout');
-  assert.ok(snapshot >= 0 && snapshot < deploy && deploy < rollout);
-  const step = cnJob.steps[rollout];
-  assert.equal(step['continue-on-error'], true);
-  assert.equal(step.env.DEPLOYMENT_TARGET, '${{ steps.cn_deploy.outputs.target }}');
-  assert.equal(step.env.IMAGE_DIGEST, '${{ steps.build.outputs.digest }}');
-  assert.equal(step.env.BAIDU_PUSH_TOKEN, '${{ secrets.BAIDU_PUSH_TOKEN }}');
-  assert.match(step.run, /notify-cn-search\.js .*indexnow-cn-before\.json/);
-  assert.ok(!cnJob.steps.some((s) => s.run?.includes('--diff')));
+  assert.ok(snapshot >= 0 && snapshot < deploy);
+  assert.equal(cnJob.steps[snapshot]['continue-on-error'], true);
+  assert.equal(cnJob.steps[deploy].env.BAIDU_PUSH_TOKEN, '${{ secrets.BAIDU_PUSH_TOKEN }}');
+  assert.equal(cnJob.steps.filter((s) => s.run?.includes('notify-cn-search.js')).length, 1);
+  assert.ok(!cnJob.steps.some((s) => /submit-(indexnow|baidu)\.js .*--diff/.test(s.run)));
 
   const ioWorkflow = yaml.load(
     fs.readFileSync(path.join(ROOT, '.github/workflows/international-worker-release.yml'), 'utf8')
@@ -326,7 +322,8 @@ test('China Site search checks the exact rollout and submits the original change
   const before = path.join(dir, 'before.json');
   const original = 'https://fastgpt.cn/price';
   const added = 'https://fastgpt.cn/blog/new';
-  fs.writeFileSync(before, JSON.stringify({ [original]: null }));
+  const removed = 'https://fastgpt.cn/blog/old';
+  fs.writeFileSync(before, JSON.stringify({ [original]: null, [removed]: null }));
   fs.writeFileSync(
     path.join(dir, 'sitemap.xml'),
     `<urlset><url><loc>${original}</loc></url><url><loc>${added}</loc></url></urlset>`
@@ -351,6 +348,7 @@ test('China Site search checks the exact rollout and submits the original change
   async function run(states, overrides = {}) {
     const posts = [];
     const lines = [];
+    const reads = [];
     let elapsed = 0;
     await notify({
       before,
@@ -358,7 +356,11 @@ test('China Site search checks the exact rollout and submits the original change
       image,
       target: 'home:2',
       token: 'fake',
-      read: () => (states.length > 1 ? states.shift() : states[0]),
+      read: () => {
+        reads.push(elapsed);
+        elapsed += overrides.readMs ?? 0;
+        return states.length > 1 ? states.shift() : states[0];
+      },
       now: () => elapsed,
       sleep: (ms) => {
         elapsed += ms;
@@ -366,31 +368,59 @@ test('China Site search checks the exact rollout and submits the original change
       report: (message) => lines.push(message),
       fetchImpl: async (url, init) => {
         assert.equal(init.method, 'POST');
+        assert.equal(init.redirect, 'error');
         if (url.startsWith(BAIDU_PUSH_ENDPOINT)) {
-          posts.push(['Baidu', init.body.trim()]);
+          posts.push(['Baidu', ...init.body.trim().split('\n')]);
+          if (overrides.lost) throw new Error('response lost');
           return Response.json({ success: 1 });
         }
         posts.push(['IndexNow', ...JSON.parse(init.body).urlList]);
+        if (overrides.lost) throw new Error('response lost');
         return new Response(null, { status: overrides.httpStatus ?? 202 });
       },
       ...overrides
     });
-    return { posts, summary: lines.join('\n'), elapsed };
+    return { posts, summary: lines.join('\n'), elapsed, reads };
   }
 
   const expected = [
-    ['IndexNow', added],
+    ['IndexNow', added, removed],
     ['Baidu', added]
   ];
   assert.deepEqual((await run([ready])).posts, expected);
   const delayed = await run([stale, ...Array(21).fill(pending), ready]);
-  assert.ok(delayed.elapsed > 300_000);
+  assert.equal(delayed.elapsed, 330_000);
   assert.deepEqual(delayed.posts, expected);
   assert.match(delayed.summary, /pending.*ready/s);
   assert.match(delayed.summary, /IndexNow.*submitted.*Baidu.*submitted/s);
 
+  const timeout = await run([pending]);
+  assert.equal(timeout.elapsed, 600_000);
+  assert.equal(timeout.reads.at(-1), 585_000);
+  assert.match(timeout.summary, /Rollout: timeout/);
+  assert.deepEqual(timeout.posts, []);
+  // The final read starts before the deadline but returns ready after it.
+  const late = await run([...Array(20).fill(pending), ready], { readMs: 14_500 });
+  assert.equal(late.reads.at(-1), 590_000);
+  assert.match(late.summary, /Rollout: timeout/);
+  assert.deepEqual(late.posts, []);
+
+  const zero = {
+    ...ready,
+    spec: { ...ready.spec, replicas: 0 },
+    status: { observedGeneration: 2, updatedReplicas: 0, replicas: 0, availableReplicas: 0 }
+  };
   for (const [states, reason, overrides] of [
-    [[pending], /timeout/],
+    [[{ ...ready, metadata: { uid: 'other', generation: 2 } }], /superseded/],
+    [
+      [{ ...ready, metadata: { ...ready.metadata, deletionTimestamp: '2026-12-18T00:00:00Z' } }],
+      /deleting/
+    ],
+    [[{ ...ready, status: { ...ready.status, updatedReplicas: 1 } }], /timeout/],
+    [[{ ...ready, status: { ...ready.status, availableReplicas: 1 } }], /timeout/],
+    [[zero], /timeout/],
+    [[ready], /target unavailable/, { target: '' }],
+    [[null], /check failed/],
     [[pending, failed], /failed/],
     [[pending, replaced], /superseded/],
     [[ready], /superseded/, { image: 'different' }],
@@ -407,5 +437,16 @@ test('China Site search checks the exact rollout and submits the original change
   const rejected = await run([ready], { httpStatus: 503 });
   assert.deepEqual(rejected.posts, expected);
   assert.match(rejected.summary, /IndexNow.*failed.*Baidu.*submitted/s);
+  const lost = await run([ready], { lost: true });
+  assert.deepEqual(lost.posts, expected);
+  assert.match(lost.summary, /IndexNow: failed.*Baidu: failed/s);
   assert.deepEqual((await run([ready], { token: '' })).posts, expected.slice(0, 1));
+
+  for (const invalid of ['{}', '{"error":"not a sitemap"}', 'null', '[]', '{']) {
+    fs.writeFileSync(before, invalid);
+    assert.deepEqual((await run([ready])).posts, []);
+  }
+  fs.writeFileSync(before, JSON.stringify({ [original]: null }));
+  fs.writeFileSync(path.join(dir, 'sitemap.xml'), '<urlset/>');
+  assert.deepEqual((await run([ready])).posts, []);
 });

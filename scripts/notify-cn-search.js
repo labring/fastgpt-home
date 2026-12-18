@@ -1,24 +1,19 @@
 const { execFileSync } = require('node:child_process');
-const fs = require('node:fs');
-const path = require('node:path');
 const { setTimeout } = require('node:timers/promises');
 const { INDEXNOW_KEYS, getProductionBaseUrls } = require('./lib/site-variant');
 const {
   diffSitemaps,
-  loadSitemap,
+  isEligibleUrl,
   postIndexNow,
+  readSitemapFiles,
   selectPrioritizedUrls
 } = require('./submit-indexnow');
 const { postBaiduPush, selectBaiduUrls } = require('./submit-baidu');
 
-function readDeployment() {
-  return JSON.parse(
-    execFileSync(
-      'kubectl',
-      ['get', 'deployment/fastgpt-home', '-o', 'json', '--request-timeout=10s'],
-      { timeout: 15000, encoding: 'utf8' }
-    )
-  );
+function readDeployment(remaining = 15_000) {
+  const args = ['get', 'deployment/fastgpt-home', '-o', 'json', '--request-timeout=10s'];
+  const timeout = Math.min(15_000, remaining);
+  return JSON.parse(execFileSync('kubectl', args, { timeout, encoding: 'utf8' }));
 }
 
 function rolloutState({ metadata, spec, status = {} }, target, image) {
@@ -26,6 +21,7 @@ function rolloutState({ metadata, spec, status = {} }, target, image) {
   if (`${metadata.uid}:${metadata.generation}` !== target || container?.image !== image) {
     return 'superseded';
   }
+  if (metadata.deletionTimestamp) return 'deleting';
   if (status.observedGeneration !== metadata.generation) return 'pending';
   if (
     status.conditions?.some(
@@ -34,6 +30,7 @@ function rolloutState({ metadata, spec, status = {} }, target, image) {
   ) {
     return 'failed';
   }
+
   const count = spec.replicas;
   return count > 0 &&
     status.updatedReplicas === count &&
@@ -59,45 +56,32 @@ async function notify({
   const host = new URL(site).hostname;
   let changes;
   try {
-    const snapshot = JSON.parse(fs.readFileSync(before, 'utf8'));
-    if (
-      !snapshot ||
-      typeof snapshot !== 'object' ||
-      !Object.keys(snapshot).length ||
-      Array.isArray(snapshot)
-    ) {
-      throw new Error('Invalid snapshot');
+    const { before: snapshot, after } = await readSitemapFiles(before, outDir, site);
+    const urls = Object.keys(snapshot);
+    if (urls.length && urls.every((url) => isEligibleUrl(url, host)) && Object.keys(after).length) {
+      changes = diffSitemaps(snapshot, after);
     }
-    const after = await loadSitemap(
-      (url) => fs.readFileSync(path.join(outDir, new URL(url).pathname), 'utf8'),
-      site
-    );
-    if (Object.keys(after).length) changes = diffSitemaps(snapshot, after);
   } catch {
-    // Still report rollout status when the sitemap inputs are unavailable.
+    // Missing inputs skip delivery, but the rollout still needs a result.
   }
 
-  function check() {
+  function check(timeout) {
     try {
-      return rolloutState(read(), target, image);
+      return rolloutState(read(timeout), target, image);
     } catch {
       return 'deployment check failed';
     }
   }
 
   const deadline = now() + 600_000;
-  let state = check();
+  let state = target ? check() : 'target unavailable';
   if (state === 'pending') report('Rollout pending. Search notifications pending.');
-  while (state === 'pending') {
+  while (state === 'pending' && now() < deadline) {
+    await sleep(Math.min(15_000, deadline - now()));
     const remaining = deadline - now();
-    if (remaining <= 0) {
-      state = 'timeout';
-      break;
-    }
-    await sleep(Math.min(15_000, remaining));
-    state = check();
-    if (now() > deadline) state = 'timeout';
+    if (remaining > 0) state = check(remaining);
   }
+  if (now() >= deadline) state = 'timeout';
   report(`Rollout: ${state}`);
   if (state !== 'ready' || !changes) {
     const reason = state !== 'ready' ? state : 'snapshot or export unavailable';
@@ -106,7 +90,7 @@ async function notify({
     return;
   }
 
-  // Only readiness checks repeat. A lost POST response may already mean acceptance.
+  // Retry readiness only. A lost POST response may already mean acceptance.
   const options = {
     retries: 0,
     fetchImpl: (url, init) => fetchImpl(url, { ...init, redirect: 'error' })
@@ -135,17 +119,16 @@ async function notify({
 }
 
 if (require.main === module) {
-  const env = process.env;
+  const { BAIDU_PUSH_TOKEN: token, IMAGE_NAME, IMAGE_DIGEST } = process.env;
+  delete process.env.BAIDU_PUSH_TOKEN;
+  const [target, before, outDir] = process.argv.slice(2);
   notify({
-    before: process.argv[2],
-    outDir: process.argv[3],
-    target: env.DEPLOYMENT_TARGET,
-    image: `${env.IMAGE_NAME}@${env.IMAGE_DIGEST}`,
-    token: env.BAIDU_PUSH_TOKEN,
-    report: (line) => {
-      console.log(line);
-      fs.appendFileSync(env.GITHUB_STEP_SUMMARY, `- ${line}\n`);
-    }
+    target,
+    before,
+    outDir,
+    token,
+    image: `${IMAGE_NAME}@${IMAGE_DIGEST}`,
+    report: (line) => console.log(`- ${line}`)
   });
 }
 

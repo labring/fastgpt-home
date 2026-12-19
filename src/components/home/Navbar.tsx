@@ -1,7 +1,6 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState } from 'react';
-import Link from 'next/link';
 import { useParams, usePathname } from 'next/navigation';
 import { defaultLocale } from '@/lib/i18n';
 import { getNavHref } from '@/lib/clientNavigation';
@@ -23,10 +22,6 @@ interface NavLink {
 
 type NavCta = { trial: string; consult: string };
 type NavbarVariant = 'default' | 'comparison';
-
-function isExternalHref(href: string) {
-  return /^(https?:)?\/\//.test(href);
-}
 
 function getNavLinkRybbitAttrs(link: NavLink) {
   if (link.href === '/videos' || link.href.includes('video.fastgpt.cn/videos')) {
@@ -175,6 +170,30 @@ export default function Navbar({
     };
   }, []);
 
+  function renderLinks(className: string, onClick?: () => void) {
+    return resolvedLinks.map((link) => {
+      const href = getNavHref(link.href, lang);
+      const external = /^(https?:)?\/\//.test(link.href);
+      const current =
+        !external && (pathname === href || (href !== '/' && pathname.startsWith(`${href}/`)));
+
+      return (
+        <a
+          key={link.label}
+          href={href}
+          target={external ? '_blank' : undefined}
+          rel={external ? 'noopener noreferrer nofollow' : undefined}
+          aria-current={current ? 'page' : undefined}
+          {...getNavLinkRybbitAttrs(link)}
+          className={className}
+          onClick={onClick}
+        >
+          {link.label}
+        </a>
+      );
+    });
+  }
+
   return (
     <>
       <LanguageRecommendation
@@ -198,7 +217,8 @@ export default function Navbar({
         <div className="absolute inset-0 backdrop-blur-[10px] bg-[rgba(255,255,255,0.05)] border-b border-hairline-soft" />
         <div className="relative h-[64px] md:h-auto px-[16px] md:px-[32px] py-0 md:py-[16px] flex items-center justify-between w-full max-w-[1440px] mx-auto">
           <div className="flex items-center gap-8">
-            <Link href="/" className="flex items-center gap-1" aria-label="FastGPT Home">
+            {/* eslint-disable-next-line @next/next/no-html-link-for-pages -- Static exports omit the RSC files that next/link requests. */}
+            <a href="/" className="flex items-center gap-1" aria-label="FastGPT Home">
               <Image src="/logo-nav.svg" width={22} height={22} alt="FastGPT" draggable={false} />
               <span
                 className="text-[18px] font-semibold text-ink tracking-[-0.36px]"
@@ -206,29 +226,10 @@ export default function Navbar({
               >
                 FastGPT
               </span>
-            </Link>
+            </a>
 
             <div className="hidden md:flex items-center gap-6 text-[14px] text-ink-sub">
-              {resolvedLinks.map((link) => {
-                const href = getNavHref(link.href, lang);
-                const current =
-                  !isExternalHref(link.href) &&
-                  (pathname === href || (href !== '/' && pathname.startsWith(`${href}/`)));
-
-                return (
-                  <Link
-                    key={link.label}
-                    href={href}
-                    target={isExternalHref(link.href) ? '_blank' : undefined}
-                    rel={isExternalHref(link.href) ? 'noopener noreferrer nofollow' : undefined}
-                    aria-current={current ? 'page' : undefined}
-                    {...getNavLinkRybbitAttrs(link)}
-                    className="hover:text-ink transition-colors"
-                  >
-                    {link.label}
-                  </Link>
-                );
-              })}
+              {renderLinks('hover:text-ink transition-colors')}
             </div>
           </div>
 
@@ -324,27 +325,7 @@ export default function Navbar({
             onClick={(e) => e.stopPropagation()}
           >
             <nav className="flex flex-col gap-1 pt-6">
-              {resolvedLinks.map((link) => {
-                const href = getNavHref(link.href, lang);
-                const current =
-                  !isExternalHref(link.href) &&
-                  (pathname === href || (href !== '/' && pathname.startsWith(`${href}/`)));
-
-                return (
-                  <Link
-                    key={link.label}
-                    href={href}
-                    target={isExternalHref(link.href) ? '_blank' : undefined}
-                    rel={isExternalHref(link.href) ? 'noopener noreferrer nofollow' : undefined}
-                    aria-current={current ? 'page' : undefined}
-                    {...getNavLinkRybbitAttrs(link)}
-                    className="py-3 hover:text-ink transition-colors"
-                    onClick={() => setMobileOpen(false)}
-                  >
-                    {link.label}
-                  </Link>
-                );
-              })}
+              {renderLinks('py-3 hover:text-ink transition-colors', () => setMobileOpen(false))}
               {hasLanguageSwitcher && (
                 <button
                   className="py-3 text-left flex items-center justify-between hover:text-ink transition-colors"

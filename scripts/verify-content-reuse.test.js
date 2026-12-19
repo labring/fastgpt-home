@@ -44,22 +44,30 @@ function loader(overrides = {}) {
   return load;
 }
 
-test('the shared navbar uses document links for routes exported without RSC payloads', () => {
+test('the shared navbar links directly to static pages', () => {
   const React = require('react');
   const { renderToStaticMarkup } = require('react-dom/server');
+  // The mobile menu mounts after interaction, so SSR alone cannot catch its Link imports.
+  const source = fs.readFileSync(path.join(root, 'src/components/home/Navbar.tsx'), 'utf8');
+  const { importedFiles } = ts.preProcessFile(source);
+  assert(!importedFiles.some((file) => file.fileName === 'next/link'), 'Unexpected RSC link');
+
   const load = loader({
-    'next/navigation': { usePathname: () => '/', useParams: () => ({}) },
-    'next/link': ({ href }) => assert.fail(`Unexpected RSC navigation for ${href}`)
+    'next/navigation': { usePathname: () => '/', useParams: () => ({}) }
   });
   const Navbar = load('@/components/home/Navbar').default;
   const { links, Home } = load('@/locales/zh.json');
-  const { getNavHref } = load('@/lib/clientNavigation');
   const html = renderToStaticMarkup(
     React.createElement(Navbar, { links, t: Home.navCta, locale: 'zh' })
   );
-  const routes = ['/price', '/customers', '/blog'].map((path) => getNavHref(path, 'zh'));
-  for (const href of ['/', ...routes]) {
-    assert(html.includes(`href="${href}"`), href);
+  const anchors = html.match(/<a\b[^>]*>/g) ?? [];
+  const prefix = load('@/lib/siteRouting').currentSiteVariant === 'cn' ? '' : '/zh';
+  assert(anchors.some((a) => a.includes(' href="/"') && a.includes(' aria-label="FastGPT Home"')));
+  for (const route of ['/price', '/customers', '/blog']) {
+    assert(
+      anchors.some((a) => a.includes(` href="${prefix}${route}"`)),
+      route
+    );
   }
 });
 

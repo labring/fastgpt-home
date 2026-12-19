@@ -23,10 +23,6 @@ interface NavLink {
 type NavCta = { trial: string; consult: string };
 type NavbarVariant = 'default' | 'comparison';
 
-function isExternalHref(href: string) {
-  return /^(https?:)?\/\//.test(href);
-}
-
 function getNavLinkRybbitAttrs(link: NavLink) {
   if (link.href === '/videos' || link.href.includes('video.fastgpt.cn/videos')) {
     return rybbitClickAttrs(RYBBIT_EVENTS.learningCenterClick, 'home_nav_learning_center');
@@ -174,6 +170,30 @@ export default function Navbar({
     };
   }, []);
 
+  function renderLinks(className: string, onClick?: () => void) {
+    return resolvedLinks.map((link) => {
+      const href = getNavHref(link.href, lang);
+      const external = /^(https?:)?\/\//.test(link.href);
+      const current =
+        !external && (pathname === href || (href !== '/' && pathname.startsWith(`${href}/`)));
+
+      return (
+        <a
+          key={link.label}
+          href={href}
+          target={external ? '_blank' : undefined}
+          rel={external ? 'noopener noreferrer nofollow' : undefined}
+          aria-current={current ? 'page' : undefined}
+          {...getNavLinkRybbitAttrs(link)}
+          className={className}
+          onClick={onClick}
+        >
+          {link.label}
+        </a>
+      );
+    });
+  }
+
   return (
     <>
       <LanguageRecommendation
@@ -209,26 +229,7 @@ export default function Navbar({
             </a>
 
             <div className="hidden md:flex items-center gap-6 text-[14px] text-ink-sub">
-              {resolvedLinks.map((link) => {
-                const href = getNavHref(link.href, lang);
-                const current =
-                  !isExternalHref(link.href) &&
-                  (pathname === href || (href !== '/' && pathname.startsWith(`${href}/`)));
-
-                return (
-                  <a
-                    key={link.label}
-                    href={href}
-                    target={isExternalHref(link.href) ? '_blank' : undefined}
-                    rel={isExternalHref(link.href) ? 'noopener noreferrer nofollow' : undefined}
-                    aria-current={current ? 'page' : undefined}
-                    {...getNavLinkRybbitAttrs(link)}
-                    className="hover:text-ink transition-colors"
-                  >
-                    {link.label}
-                  </a>
-                );
-              })}
+              {renderLinks('hover:text-ink transition-colors')}
             </div>
           </div>
 
@@ -324,27 +325,7 @@ export default function Navbar({
             onClick={(e) => e.stopPropagation()}
           >
             <nav className="flex flex-col gap-1 pt-6">
-              {resolvedLinks.map((link) => {
-                const href = getNavHref(link.href, lang);
-                const current =
-                  !isExternalHref(link.href) &&
-                  (pathname === href || (href !== '/' && pathname.startsWith(`${href}/`)));
-
-                return (
-                  <a
-                    key={link.label}
-                    href={href}
-                    target={isExternalHref(link.href) ? '_blank' : undefined}
-                    rel={isExternalHref(link.href) ? 'noopener noreferrer nofollow' : undefined}
-                    aria-current={current ? 'page' : undefined}
-                    {...getNavLinkRybbitAttrs(link)}
-                    className="py-3 hover:text-ink transition-colors"
-                    onClick={() => setMobileOpen(false)}
-                  >
-                    {link.label}
-                  </a>
-                );
-              })}
+              {renderLinks('py-3 hover:text-ink transition-colors', () => setMobileOpen(false))}
               {hasLanguageSwitcher && (
                 <button
                   className="py-3 text-left flex items-center justify-between hover:text-ink transition-colors"

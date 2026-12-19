@@ -44,6 +44,25 @@ function loader(overrides = {}) {
   return load;
 }
 
+test('the shared navbar uses document links for routes exported without RSC payloads', () => {
+  const React = require('react');
+  const { renderToStaticMarkup } = require('react-dom/server');
+  const load = loader({
+    'next/navigation': { usePathname: () => '/', useParams: () => ({}) },
+    'next/link': ({ href }) => assert.fail(`Unexpected RSC navigation for ${href}`)
+  });
+  const Navbar = load('@/components/home/Navbar').default;
+  const { links, Home } = load('@/locales/zh.json');
+  const { getNavHref } = load('@/lib/clientNavigation');
+  const html = renderToStaticMarkup(
+    React.createElement(Navbar, { links, t: Home.navCta, locale: 'zh' })
+  );
+  const routes = ['/price', '/customers', '/blog'].map((path) => getNavHref(path, 'zh'));
+  for (const href of ['/', ...routes]) {
+    assert(html.includes(`href="${href}"`), href);
+  }
+});
+
 test('self-contained articles keep their own navigation and layout', () => {
   const React = require('react');
   const { renderToStaticMarkup } = require('react-dom/server');

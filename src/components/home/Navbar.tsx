@@ -1,7 +1,6 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState } from 'react';
-import Link from 'next/link';
 import { useParams, usePathname } from 'next/navigation';
 import { defaultLocale } from '@/lib/i18n';
 import { getNavHref } from '@/lib/clientNavigation';
@@ -198,7 +197,8 @@ export default function Navbar({
         <div className="absolute inset-0 backdrop-blur-[10px] bg-[rgba(255,255,255,0.05)] border-b border-hairline-soft" />
         <div className="relative h-[64px] md:h-auto px-[16px] md:px-[32px] py-0 md:py-[16px] flex items-center justify-between w-full max-w-[1440px] mx-auto">
           <div className="flex items-center gap-8">
-            <Link href="/" className="flex items-center gap-1" aria-label="FastGPT Home">
+            {/* eslint-disable-next-line @next/next/no-html-link-for-pages -- Static exports omit the RSC files that next/link requests. */}
+            <a href="/" className="flex items-center gap-1" aria-label="FastGPT Home">
               <Image src="/logo-nav.svg" width={22} height={22} alt="FastGPT" draggable={false} />
               <span
                 className="text-[18px] font-semibold text-ink tracking-[-0.36px]"
@@ -206,7 +206,7 @@ export default function Navbar({
               >
                 FastGPT
               </span>
-            </Link>
+            </a>
 
             <div className="hidden md:flex items-center gap-6 text-[14px] text-ink-sub">
               {resolvedLinks.map((link) => {
@@ -216,7 +216,7 @@ export default function Navbar({
                   (pathname === href || (href !== '/' && pathname.startsWith(`${href}/`)));
 
                 return (
-                  <Link
+                  <a
                     key={link.label}
                     href={href}
                     target={isExternalHref(link.href) ? '_blank' : undefined}
@@ -226,7 +226,7 @@ export default function Navbar({
                     className="hover:text-ink transition-colors"
                   >
                     {link.label}
-                  </Link>
+                  </a>
                 );
               })}
             </div>
@@ -331,7 +331,7 @@ export default function Navbar({
                   (pathname === href || (href !== '/' && pathname.startsWith(`${href}/`)));
 
                 return (
-                  <Link
+                  <a
                     key={link.label}
                     href={href}
                     target={isExternalHref(link.href) ? '_blank' : undefined}
@@ -342,7 +342,7 @@ export default function Navbar({
                     onClick={() => setMobileOpen(false)}
                   >
                     {link.label}
-                  </Link>
+                  </a>
                 );
               })}
               {hasLanguageSwitcher && (

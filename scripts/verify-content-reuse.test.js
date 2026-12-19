@@ -60,12 +60,14 @@ test('the shared navbar links directly to static pages', () => {
   const html = renderToStaticMarkup(
     React.createElement(Navbar, { links, t: Home.navCta, locale: 'zh' })
   );
-  const anchors = html.match(/<a\b[^>]*>/g) ?? [];
+  const anchors = html.match(/<a\b[^>]*>.*?<\/a>/gs) ?? [];
   const prefix = load('@/lib/siteRouting').currentSiteVariant === 'cn' ? '' : '/zh';
   assert(anchors.some((a) => a.includes(' href="/"') && a.includes(' aria-label="FastGPT Home"')));
-  for (const route of ['/price', '/customers', '/blog']) {
+  const labels = { price: '定价', customers: '案例中心', blog: '博客' };
+  for (const [route, label] of Object.entries(labels)) {
+    const href = ` href="${prefix}/${route}"`;
     assert(
-      anchors.some((a) => a.includes(` href="${prefix}${route}"`)),
+      anchors.some((a) => a.includes(href) && a.includes(`>${label}<`)),
       route
     );
   }

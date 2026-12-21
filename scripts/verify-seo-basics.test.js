@@ -34,6 +34,26 @@ test('homepage images declare stable loading and accessibility semantics', () =>
   assert.match(enterprise, /alt=\{item\.title\}/);
 });
 
+test('chinese hero locales use the muted autoplaying promo video with poster fallback', () => {
+  const assets = read('src/components/home/assets.ts');
+  const hero = read('src/components/home/Hero.tsx');
+  const player = read('src/components/home/HeroVideoPlayer.tsx');
+
+  assert.match(
+    assets,
+    /HERO_VIDEO_ZH = 'https:\/\/videos\.fastgpt\.io\/videos\/fastgpt-promo-zh-v1-scrubbed\.mp4'/
+  );
+  assert.match(assets, /normalizedLocale === 'zh' \|\| normalizedLocale === 'zh-hant'/);
+  assert.match(hero, /getHeroVideoAsset\(locale\)/);
+  assert.match(hero, /<HeroVideoPlayer/);
+  assert.match(hero, /poster=\{heroDashboard\}/);
+  assert.match(player, /autoPlay/);
+  assert.match(player, /muted/);
+  assert.match(player, /loop/);
+  assert.match(player, /playsInline/);
+  assert.match(player, /prefers-reduced-motion: reduce/);
+});
+
 test('feature image dimensions match the layout contract', async () => {
   const images = [
     ['producthighlights-Image1.jpg', 1600, 859],

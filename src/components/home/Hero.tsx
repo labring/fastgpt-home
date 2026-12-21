@@ -5,7 +5,8 @@ import { useScroll, useSpring, useTransform } from 'framer-motion';
 import * as m from 'framer-motion/m';
 import { useEffect, useRef, useState, ReactNode } from 'react';
 import Image from 'next/image';
-import { getHeroDashboardAsset } from '@/components/home/assets';
+import { getHeroDashboardAsset, getHeroVideoAsset } from '@/components/home/assets';
+import HeroVideoPlayer from '@/components/home/HeroVideoPlayer';
 import GradientBlobs from '@/components/home/GradientBlobs';
 import { useStartUrl } from '@/components/home/hooks/useStartUrl';
 import { useContactUrl } from '@/components/home/hooks/useContactUrl';
@@ -51,6 +52,7 @@ export default function Hero({ stars: initialStars, locale, t, children }: HeroP
   const contactUrl = useContactUrl(locale);
   const formattedStars = formatGitHubStars(initialStars);
   const heroDashboard = getHeroDashboardAsset(locale);
+  const heroVideo = getHeroVideoAsset(locale);
 
   return (
     <section
@@ -159,9 +161,13 @@ export default function Hero({ stars: initialStars, locale, t, children }: HeroP
           </m.div>
         </div>
 
-        {/* Dashboard image — outside text container, own padding */}
+        {/* Hero showcase — outside text container, own padding */}
         <div
-          className="relative mx-auto mt-0 md:mt-[48px] px-[16px] md:px-[32px] lg:px-[80px]"
+          className={
+            heroVideo
+              ? 'relative w-full max-w-[1440px] mx-auto mt-0 md:mt-[48px] px-[16px] md:px-[32px] lg:px-[80px]'
+              : 'relative mx-auto mt-0 md:mt-[48px] px-[16px] md:px-[32px] lg:px-[80px]'
+          }
           style={{ perspective: 1900 }}
         >
           <m.div
@@ -171,17 +177,26 @@ export default function Hero({ stars: initialStars, locale, t, children }: HeroP
             style={isDesktop ? { rotateX, scale, y: offsetY, transformStyle: 'preserve-3d' } : {}}
             className="hero-image-fade origin-bottom"
           >
-            <Image
-              src={heroDashboard}
-              alt={t.title}
-              width={3600}
-              height={1944}
-              loading="lazy"
-              fetchPriority="low"
-              sizes="100vw"
-              className="block w-full h-auto"
-              draggable={false}
-            />
+            {heroVideo ? (
+              <HeroVideoPlayer
+                src={heroVideo}
+                poster={heroDashboard}
+                title={t.title}
+                locale={locale}
+              />
+            ) : (
+              <Image
+                src={heroDashboard}
+                alt={t.title}
+                width={3600}
+                height={1944}
+                loading="lazy"
+                fetchPriority="low"
+                sizes="100vw"
+                className="block w-full h-auto"
+                draggable={false}
+              />
+            )}
           </m.div>
         </div>
 

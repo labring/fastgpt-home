@@ -51578,5 +51578,255 @@
     "publicPath": "/reference/self-hosted-knowledge-qa-retrieval-acceptance-record",
     "sourceType": "深度场景内容",
     "minutes": 5
+  },
+  {
+    "identity": "zh|/compare/community-vs-commercial-document-governance",
+    "title": "FastGPT开源社区版与企业商业版在文档权限、审计日志与运维治理上的对照",
+    "description": "FastGPT开源社区版与企业商业版在文档权限、审计日志与运维治理上的对照 选型边界先落在资料敏感度、协作层级与留痕要求。社区版可承担私有部署的知识库问答、工作流编排、分享链接与接口服务；商业版通过额外部署 fastgpt-pro 镜像并配置 License，解锁文件级知识库权限、SSO、多租户计费、全局审…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/community-vs-commercial-document-governance",
+    "sourceType": "深度场景内容",
+    "minutes": 6
+  },
+  {
+    "identity": "zh|/compare/contract-branch-rules-vs-semantic-review",
+    "title": "确定性条件分支规则与大模型语义比对在合同单据初审中的协同对照",
+    "description": "确定性条件分支规则与大模型语义比对在合同单据初审中的协同对照 企业合同单据自动初审的选型边界，应先把证据、规则执行和人工结论分开：原始合同文本、发票或验收单等业务资料作为证据；字段齐备、金额阈值、日期先后、主体一致等硬性要求交给确定性条件分支；条款缺失、表述偏离、风险点相似性等语义问题交给大模型和知识库检索…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/contract-branch-rules-vs-semantic-review",
+    "sourceType": "深度场景内容",
+    "minutes": 6
+  },
+  {
+    "identity": "zh|/compare/document-chunks-vs-structured-qa-pairs",
+    "title": "原始长文档分片入库与结构化QA问答对在企业知识组织中的对照",
+    "description": "原始长文档分片入库与结构化QA问答对在企业知识组织中的对照 企业已有制度、合同、产品手册等 PDF、Word 原件，且问答必须回到页码、段落、版本时，走原始长文档分片入库；客服话术、入职答疑、报销口径等问题边界稳定、答案可由业务负责人定稿时，走结构化 QA 问答对。前者保留资料原貌与引用来源，后者把知识压缩…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/document-chunks-vs-structured-qa-pairs",
+    "sourceType": "深度场景内容",
+    "minutes": 4
+  },
+  {
+    "identity": "zh|/compare/private-cloud-vs-on-premises-document-storage",
+    "title": "专有云托管与内网本地化部署在容器组件、对象存储与模型链路上的对照",
+    "description": "专有云托管与内网本地化部署在容器组件、对象存储与模型链路上的对照 选型边界先落在四件事：服务组件运行位置、原始文件存放网络、模型请求出口、日常运维责任归属。专有云托管由服务商在隔离专有环境内承担容器编排、对象存储与升级；内网本地化部署则由技术团队在自有 Linux 服务器通过 Docker Compose…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/private-cloud-vs-on-premises-document-storage",
+    "sourceType": "深度场景内容",
+    "minutes": 6
+  },
+  {
+    "identity": "zh|/compare/product-support-vs-employee-policy-data-access",
+    "title": "外部产品客服与内部员工制度问答在资料范围、标签与鉴权上的对照",
+    "description": "外部产品客服与内部员工制度问答在资料范围、标签与鉴权上的对照 选型边界先看三件事：服务对象是否匿名、资料是否可公开、检索身份是否需要逐人校验。外部产品客服面向客户，输入以产品手册、版本说明、常见问题和服务政策为主，输出强调可直接引用的答案、来源条目与转人工条件。内部员工制度问答面向在职成员，输入以员工手册、…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/product-support-vs-employee-policy-data-access",
+    "sourceType": "深度场景内容",
+    "minutes": 6
+  },
+  {
+    "identity": "zh|/compare/read-only-queries-vs-approval-submissions",
+    "title": "只读业务数据查询与审批单据写入工作流的输入确认及回执边界对照",
+    "description": "只读业务数据查询与审批单据写入工作流的输入确认及回执边界对照 面向出差申请、CRM资料核验与产品知识库问答，FastGPT工作流应先划分只读查询和审批写入：查询链路读取CRM、差旅标准或知识库，返回可核对的信息；写入链路只在用户补齐结构化字段并确认后，通过接口创建审批单。两类输入材料分别为原始业务资料与明确…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/read-only-queries-vs-approval-submissions",
+    "sourceType": "深度场景内容",
+    "minutes": 6
+  },
+  {
+    "identity": "zh|/compare/report-section-drafts-vs-formatted-delivery",
+    "title": "工作流结构化章节初稿生成与正式版式报告成稿交付的链路分工对照",
+    "description": "工作流结构化章节初稿生成与正式版式报告成稿交付的链路分工对照 选型先划定边界：运营日报、周报、月报若核心诉求是从内部系统取数、形成固定字段和可回写记录，应采用结构化报告链路；若核心诉求是依据业务资料按企业模板撰写章节、形成正式版式文本，应采用章节成稿链路。两类链路可在同一应用中衔接，字段责任和验收口径需分开…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/report-section-drafts-vs-formatted-delivery",
+    "sourceType": "深度场景内容",
+    "minutes": 6
+  },
+  {
+    "identity": "zh|/compare/single-turn-document-qa-vs-workflow-agents",
+    "title": "单轮文档问答助手与多步骤业务工作流Agent的输入输出选型对照",
+    "description": "单轮文档问答助手与多步骤业务工作流Agent的输入输出选型对照 选型边界先看任务终点：员工只询问制度、产品、手册等资料中的事实，采用单轮文档问答助手；问题之后还要创建工单、分派审批、回写业务系统或串联多个判断动作，采用多步骤业务工作流Agent。两类方案都可使用企业原始资料，但输入材料形态、字段约束、处理链…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/single-turn-document-qa-vs-workflow-agents",
+    "sourceType": "深度场景内容",
+    "minutes": 5
+  },
+  {
+    "identity": "zh|/compare/static-retrieval-vs-live-api-reporting",
+    "title": "静态制度文档检索与实时业务接口查询在报告生成工作流中的分工对照",
+    "description": "静态制度文档检索与实时业务接口查询在报告生成工作流中的分工对照 先按数据类型选择查询方式。历史制度、操作规范、合同条款等成文资料进入知识库检索；客户余额、订单状态、回款进度等当前业务数据进入接口查询。报告生成时，两类结果分别承担依据引用与事实数值，字段缺失、接口超时、检索为空各自走独立分支，避免把旧文档当作…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/static-retrieval-vs-live-api-reporting",
+    "sourceType": "深度场景内容",
+    "minutes": 5
+  },
+  {
+    "identity": "zh|/compare/visual-workflows-vs-custom-backend-services",
+    "title": "FastGPT可视化工作流编排与外部定制服务开发的职责边界对照",
+    "description": "FastGPT可视化工作流编排与外部定制服务开发的职责边界对照 技术团队评估私有化部署的AI知识库工具，或选择部署简单、上手快的开源AI平台对接企业审批系统时，边界应先落在材料形态、字段约定、处理路径、输出栏目和维护责任上。FastGPT工作流适合在画布内编排可追踪的节点链路；外部定制服务适合承载专有协议、…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/visual-workflows-vs-custom-backend-services",
+    "sourceType": "深度场景内容",
+    "minutes": 6
+  },
+  {
+    "identity": "zh|/guide/crm-form-and-approval-workflow-integration",
+    "title": "连接CRM查询、表单补全与内部审批接口的业务工作流导航入口",
+    "description": "连接CRM查询、表单补全与内部审批接口的业务工作流导航入口 分流原则先看输入材料：一类是自然语言问题、制度文档和知识库片段，适合先走检索增强，再由模型生成答复或待确认字段；另一类是客户编号、申请单、表单文件和接口报文，适合先做字段抽取与校验，再通过HTTP节点调用CRM、审批或回写接口。输出也要提前定界：问…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/crm-form-and-approval-workflow-integration",
+    "sourceType": "深度场景内容",
+    "minutes": 6
+  },
+  {
+    "identity": "zh|/guide/crm-queries-and-controlled-approval-writes",
+    "title": "把既有模型、CRM查询与审批系统接入FastGPT工作流：字段映射与受控写入实操",
+    "description": "把既有模型、CRM查询与审批系统接入FastGPT工作流：字段映射与受控写入实操 企业把产品知识库、客户资料和差旅审批放进同一套智能流程时，最先要划清的边界是模型与业务接口的职责。语言模型负责理解自然语言、抽取字段、生成答复和草拟单据；CRM、审批系统和权限服务仍由各自接口承担查询、校验、写入与流转。Fas…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/crm-queries-and-controlled-approval-writes",
+    "sourceType": "深度场景内容",
+    "minutes": 10
+  },
+  {
+    "identity": "zh|/guide/cross-department-agent-input-and-output-contracts",
+    "title": "跨部门复用企业智能体与文档工作流：输入字段契约与结构化输出设计",
+    "description": "跨部门复用企业智能体与文档工作流：输入字段契约与结构化输出设计 企业把智能体从单点问答推进到跨部门复用时，最先暴露的问题通常在入口：合同、制度、工单、报销单、客户邮件进入同一条流程，若字段名称、必填规则、检索范围和回传结构没有契约，部门间只能复制应用，后续权限、提示词和接口也会分叉。FastGPT 的处理方…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/cross-department-agent-input-and-output-contracts",
+    "sourceType": "深度场景内容",
+    "minutes": 9
+  },
+  {
+    "identity": "zh|/guide/daily-briefings-contract-review-template-writing",
+    "title": "经营日报生成、合同条款初审与企业模板写作的自动化工作流入口",
+    "description": "经营日报生成、合同条款初审与企业模板写作的自动化工作流入口 分流原则：先看输入材料来自业务系统还是制度文档，再确定字段由接口返回还是人工约定，最后按输出栏目选择工作流。定时报表、单据解析、周报月报优先走接口取数；合同、规范、FAQ、题库、翻译类任务优先走知识库检索与原文比对。 经营日报、周报月报：接口指标加…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/daily-briefings-contract-review-template-writing",
+    "sourceType": "深度场景内容",
+    "minutes": 6
+  },
+  {
+    "identity": "zh|/guide/document-agent-data-isolation-and-branching",
+    "title": "从单一文档智能体扩展到多部门复用的资料隔离与流程分支入口",
+    "description": "从单一文档智能体扩展到多部门复用的资料隔离与流程分支入口 分流原则：先按输入材料的归属部门与证据形态拆分检索范围，再按问题意图决定走制度答复、工单查询或人工补充分支；权限在知识库选择、标签过滤与接口鉴权三层收口，输出固定栏目，避免跨部门资料串用。 员工制度问答：差旅报销类文档 输入材料为人力或行政发布的差旅…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/document-agent-data-isolation-and-branching",
+    "sourceType": "深度场景内容",
+    "minutes": 5
+  },
+  {
+    "identity": "zh|/guide/document-ai-upgrades-audit-and-resource-planning",
+    "title": "自维护企业AI文档应用的版本升级、审计权限与资源核算入口",
+    "description": "自维护企业AI文档应用的版本升级、审计权限与资源核算入口 企业私有化部署AI内容助手或AI知识库工具时，维护材料先按两条线分流：一条处理版本、镜像、安全与权限变更，依据正式发布说明核对；另一条处理业务资料与应用编排，依据原始制度文件、问答记录和接口字段形成可审计的检索、引用与成本栏目。FastGPT 开源版…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/document-ai-upgrades-audit-and-resource-planning",
+    "sourceType": "深度场景内容",
+    "minutes": 6
+  },
+  {
+    "identity": "zh|/guide/document-upload-to-citation-verification",
+    "title": "企业文档问答从文件上传解析到原文引用核验的配置入口",
+    "description": "企业文档问答从文件上传解析到原文引用核验的配置入口 企业文档问答先按材料形态分流：PDF合同、制度、报告等版式文件进入知识库导入与分段索引链路；Word通知、表单、会议纪要等可编辑材料进入字段抽取、接口校验与结构化回写链路。检索结果统一收敛为引用数组，答案区只展示命中片段、来源名称与可核对定位信息，未命中时…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/document-upload-to-citation-verification",
+    "sourceType": "深度场景内容",
+    "minutes": 4
+  },
+  {
+    "identity": "zh|/guide/external-support-and-internal-policy-qa-publishing",
+    "title": "对外产品资料客服与对内员工制度问答的输入边界与发布入口",
+    "description": "对外产品资料客服与对内员工制度问答的输入边界与发布入口 配置应用时，先确认服务对象和可用资料。面向客户的产品资料客服，输入以公开发布的产品手册、功能说明、版本公告、售前问答和售后工单结论为主，输出栏目强调可引用来源、版本适用范围、转人工入口；面向员工的制度问答助手，输入以公司制度、流程规范、培训课件、岗位职…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/external-support-and-internal-policy-qa-publishing",
+    "sourceType": "深度场景内容",
+    "minutes": 5
+  },
+  {
+    "identity": "zh|/guide/first-document-agent-and-coze-migration",
+    "title": "企业首项文档智能体搭建与Coze旧版清退前迁移收口导航入口",
+    "description": "企业首项文档智能体搭建与Coze旧版清退前迁移收口导航入口 分流原则：先按任务入口判断，认知选型看开源、RAG、国产与部署门槛；搭建任务按原始业务资料和应用设计材料分开处理；验证任务按连接、检索、迁移结果逐项核对。根据火山引擎企业版套餐调整补充公告，2026 年 1 月 19 日前在火山引擎购买的旧个人进阶…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/first-document-agent-and-coze-migration",
+    "sourceType": "深度场景内容",
+    "minutes": 7
+  },
+  {
+    "identity": "zh|/guide/self-hosted-document-ai-operations-costs",
+    "title": "私有化部署AI文档应用的持续运维：组件数据流、v4.18.1升级核对与成本构成",
+    "description": "私有化部署AI文档应用的持续运维：组件数据流、v4.18.1升级核对与成本构成 私有化部署一套AI文档应用，交付完成只代表服务可以运行，后续还要持续维护配置、资料、版本、权限、模型调用与容量。采购和IT在选型阶段应先看清组件边界、数据流向、升级动作和费用项，避免上线后把知识库运营、系统运维、模型账号管理全部…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/self-hosted-document-ai-operations-costs",
+    "sourceType": "深度场景内容",
+    "minutes": 11
+  },
+  {
+    "identity": "zh|/guide/self-hosted-document-workflows-local-models",
+    "title": "私有化部署文档处理应用与本地模型提供商接入的配置入口",
+    "description": "私有化部署文档处理应用与本地模型提供商接入的配置入口 分流先看三件事：部署位置决定模型与向量库入口，数据流向决定资料是否离开内网，组件责任决定由知识库、工作流还是外部接口承担处理。文档问答类任务进入知识库与检索节点编排；内部系统取数、回写或调用本地服务进入 HTTP 节点；模型接入统一在管理员 → 模型提供…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/self-hosted-document-workflows-local-models",
+    "sourceType": "深度场景内容",
+    "minutes": 5
+  },
+  {
+    "identity": "zh|/guide/traceable-pdf-word-qa-citations",
+    "title": "将PDF与Word建成可溯源企业文档问答：解析分片、标签过滤与引用输出规范",
+    "description": "将PDF与Word建成可溯源企业文档问答：解析分片、标签过滤与引用输出规范 企业文档问答的验收标准落在答案能否指回具体文件与具体段落，回答流畅只属于附加项。资料负责人需要向业务方证明三件事：这段结论出自哪份 PDF 或 Word，出自该文件的哪一段，以及该段落在当前访问身份下是否允许被看到。解析、检索、生成…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/traceable-pdf-word-qa-citations",
+    "sourceType": "深度场景内容",
+    "minutes": 8
+  },
+  {
+    "identity": "zh|/reference/api-report-fields-and-approval-receipt-record",
+    "title": "业务接口联动报告与审批工作流的入参字段、输出栏目与受理回执记录表",
+    "description": "业务接口联动报告与审批工作流的入参字段、输出栏目与受理回执记录表 页面定位与核对口径 本页用于核对 FastGPT 工作流连接企业内部系统、产品知识库、客户关系管理系统和审批系统时的输入材料、字段约定、处理路径及输出证据。记录范围限定为工作流设计与接口联调，不填写模型效果承诺，也不把演示结果写成生产性能。每…",
+    "category": "reference",
+    "locale": "zh",
+    "publicPath": "/reference/api-report-fields-and-approval-receipt-record",
+    "sourceType": "深度场景内容",
+    "minutes": 6
+  },
+  {
+    "identity": "zh|/reference/document-qa-version-and-citation-spot-check",
+    "title": "企业文档问答的输入材料版本、引用段落与人工抽检记录表",
+    "description": "企业文档问答的输入材料版本、引用段落与人工抽检记录表 企业文档问答的核对工作，起点是输入材料的版本登记，落点是引用段落与人工结论的对应关系。同一份制度文件在修订前后会产生不同答案，若记录表只写“已导入知识库”，后续无法判断某条回答依据的是哪一版材料。本页给出两类输入材料的字段约定、工作流处理路径与输出样式，…",
+    "category": "reference",
+    "locale": "zh",
+    "publicPath": "/reference/document-qa-version-and-citation-spot-check",
+    "sourceType": "深度场景内容",
+    "minutes": 4
+  },
+  {
+    "identity": "zh|/reference/self-hosted-document-media-and-upgrade-record",
+    "title": "私有化部署文档应用的容器组件、媒体读取链路与版本升级核对记录表",
+    "description": "私有化部署文档应用的容器组件、媒体读取链路与版本升级核对记录表 本页用于登记一套私有化部署文档问答应用的运行对象与版本基线，供技术团队在升级前后逐项比对。登记范围限定为容器组件、对象存储与媒体读取链路、解析与索引环节、模型渠道、外部接口以及维护责任人。页面只给出核对口径与可填写的记录表，不提供统一耗时或成本…",
+    "category": "reference",
+    "locale": "zh",
+    "publicPath": "/reference/self-hosted-document-media-and-upgrade-record",
+    "sourceType": "深度场景内容",
+    "minutes": 5
   }
 ]

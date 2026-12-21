@@ -38,7 +38,6 @@ function httpGet(port, reqPath) {
         resolve({
           status: res.statusCode,
           location: res.headers.location,
-          headers: res.headers,
           body: Buffer.concat(chunks).toString('utf8')
         })
       );
@@ -532,27 +531,7 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
 
     await verifyContainerPublication({ port }, outDir);
 
-    for (const sampleSuffix of ['d001-c045-f001', 'd003-c014-f011', 'step-c018-1']) {
-      const targetPath = `/industry/finace-${sampleSuffix}`;
-      for (const [reqPath, expectedLocation] of [
-        [`/industry/fin-${sampleSuffix}`, targetPath],
-        [`/industry/fin-${sampleSuffix}/`, targetPath],
-        [`/industry/fin-${sampleSuffix}?utm_source=baidu&page=2`, `${targetPath}?utm_source=baidu&page=2`],
-        [`/industry/fin-${sampleSuffix}/?utm_source=baidu&page=2`, `${targetPath}?utm_source=baidu&page=2`]
-      ]) {
-        const res = await httpGet(port, reqPath);
-        assert.equal(res.status, 301, `Expected single-hop 301 for ${reqPath}`);
-        assert.equal(res.location, expectedLocation, `Location mismatch for ${reqPath}`);
-        assert.equal(res.headers['x-content-type-options'], 'nosniff', `Missing nosniff for ${reqPath}`);
-        const targetRes = await httpGet(port, res.location);
-        assert.equal(targetRes.status, 200, `Expected 200 for ${res.location}`);
-        assert(targetRes.body.includes(`finace-${sampleSuffix}`));
-      }
-    }
-
     for (const missingFinPath of [
-      '/industry/fin-does-not-exist',
-      '/industry/fin-does-not-exist/',
       '/industry/fin-does-not-exist?utm_source=baidu',
       '/industry/fin-D001-c045-f001',
       '/industry/fin-D001-c045-f001/',
@@ -566,10 +545,6 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
       assert.equal(res.status, 404, `Expected direct 404 for ${missingFinPath}`);
       assert.equal(res.location, undefined, `Unexpected redirect for ${missingFinPath}`);
     }
-
-    const financeRes = await httpGet(port, '/industry/finance-d001-c040-f001');
-    assert.equal(financeRes.status, 200);
-    assert(financeRes.body.includes('Finance Industry Article'));
   } finally {
     if (child && child.exitCode === null) {
       child.kill('SIGTERM');

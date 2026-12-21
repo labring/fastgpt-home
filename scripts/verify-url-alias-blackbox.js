@@ -318,6 +318,7 @@ async function verifyContainerPublication(surface, outDir) {
       const response = await requestLocal(surface.port, route);
       assert.equal(response.status, 301, route);
       assert.equal(response.location, location, route);
+      assert.equal(response.headers['x-content-type-options'], 'nosniff', route);
     }
     const landing = await requestLocal(surface.port, target);
     assert.equal(landing.status, 200, target);

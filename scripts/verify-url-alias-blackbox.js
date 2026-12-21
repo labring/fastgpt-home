@@ -307,6 +307,36 @@ async function verifyContainerPublication(surface, outDir) {
   const slashContact = await requestLocal(surface.port, '/contact/?utm_source=qa');
   assert.equal(slashContact.status, 301);
   assert.equal(slashContact.location, '/contact?utm_source=qa');
+  for (const slug of ['d001-c045-f001', 'd003-c014-f011', 'step-c018-1']) {
+    const target = `/industry/finace-${slug}`;
+    for (const [route, location] of [
+      [`/industry/fin-${slug}`, target],
+      [`/industry/fin-${slug}/`, target],
+      [`/industry/fin-${slug}?utm_source=qa`, `${target}?utm_source=qa`],
+      [`/industry/fin-${slug}/?utm_source=qa`, `${target}?utm_source=qa`]
+    ]) {
+      const response = await requestLocal(surface.port, route);
+      assert.equal(response.status, 301, route);
+      assert.equal(response.location, location, route);
+      assert.equal(response.headers['x-content-type-options'], 'nosniff', route);
+    }
+    const landing = await requestLocal(surface.port, target);
+    assert.equal(landing.status, 200, target);
+    assert.deepEqual(
+      landing.body,
+      fs.readFileSync(path.join(outDir, 'industry', `finace-${slug}.html`)),
+      `Runtime bytes differ: ${target}`
+    );
+  }
+  assert.equal((await requestLocal(surface.port, '/industry/fin-does-not-exist')).status, 404);
+  assert.equal((await requestLocal(surface.port, '/industry/fin-does-not-exist/')).status, 404);
+  const financeResponse = await requestLocal(surface.port, '/industry/finance-d001-c040-f001');
+  assert.equal(financeResponse.status, 200, '/industry/finance-d001-c040-f001');
+  assert.deepEqual(
+    financeResponse.body,
+    fs.readFileSync(path.join(outDir, 'industry', 'finance-d001-c040-f001.html')),
+    'Runtime bytes differ: /industry/finance-d001-c040-f001'
+  );
   console.log('[verify-url-alias-blackbox] container publication, 404 and security headers passed');
 }
 
@@ -397,7 +427,11 @@ async function main() {
   }
 }
 
-main().catch((error) => {
-  console.error(`[verify-url-alias-blackbox] ${error.message}`);
-  process.exitCode = 1;
-});
+if (require.main === module) {
+  main().catch((error) => {
+    console.error(`[verify-url-alias-blackbox] ${error.message}`);
+    process.exitCode = 1;
+  });
+}
+
+module.exports = { verifyContainerPublication };

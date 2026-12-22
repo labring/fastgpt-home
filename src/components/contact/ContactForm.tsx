@@ -1,7 +1,7 @@
 'use client';
 
 import { FormEvent, useEffect, useRef, useState } from 'react';
-import { AlertTriangle, CheckCircle2, LoaderCircle } from 'lucide-react';
+import { AlertTriangle, CheckCircle2, LoaderCircle, Sparkles } from 'lucide-react';
 import {
   buildContactAttributionFields,
   getLastTouchUtmSnapshot,
@@ -410,6 +410,15 @@ export default function ContactForm({
       }
     >
       <input type="hidden" name="visitor_id" value={visitorId} />
+      <p
+        data-contact-offer-hook="true"
+        className={`${
+          variant === 'modal' ? 'mb-3.5 sm:mb-5 lg:max-w-[calc(100%-2.5rem)]' : 'mb-5'
+        } inline-flex max-w-full items-center gap-2 rounded-md border border-[#dbe7ff] bg-[#f5f8ff] px-3 py-1.5 text-[13px] font-medium leading-5 text-[#1d2939] sm:text-[14px]`}
+      >
+        <Sparkles className="size-4 shrink-0 text-[#155eef]" strokeWidth={1.9} aria-hidden />
+        <span className="min-w-0">{copy.offerHook}</span>
+      </p>
       <div
         onFocusCapture={trackFirstFocus}
         onChangeCapture={trackFirstFocus}

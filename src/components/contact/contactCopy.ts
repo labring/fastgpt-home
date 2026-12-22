@@ -25,6 +25,7 @@ export const CONTACT_OPTIONS = {
 type ContactCopy = {
   title: string;
   subtitle: string;
+  offerHook: string;
   eyebrow: string;
   close: string;
   back: string;
@@ -66,6 +67,7 @@ const zh: ContactCopy = {
   title: '联系我们',
   subtitle:
     '有任何问题，可拨打 4006992336。表单提交后，我们会尽快给您答复，结合知识库、工作流与智能体能力，为你提供一份可落地的专属方案。',
+  offerHook: '免费申请 POC 与 1v1 方案评估',
   eyebrow: '企业服务',
   close: '关闭',
   back: '返回',
@@ -120,6 +122,7 @@ const en: ContactCopy = {
   title: 'Contact Us',
   subtitle:
     'Have questions? Call 4006992336. Once you submit the form, we will get back to you promptly and combine knowledge base, workflow, and agent capabilities into an actionable, tailored plan.',
+  offerHook: 'Apply for a free POC & 1-on-1 solution review',
   eyebrow: 'Enterprise services',
   close: 'Close',
   back: 'Back',
@@ -182,6 +185,7 @@ const zhHant: ContactCopy = {
   title: '聯絡我們',
   subtitle:
     '有任何問題，可撥打 4006992336。表單提交後，我們會盡快給您答覆，結合知識庫、工作流與智能體能力，為你提供一份可落地的專屬方案。',
+  offerHook: '免費申請 POC 與 1v1 方案評估',
   eyebrow: '企業服務',
   close: '關閉',
   back: '返回',
@@ -241,6 +245,7 @@ const ja: ContactCopy = {
   title: 'お問い合わせ',
   subtitle:
     'ご不明な点がございましたら、4006992336 までお電話ください。フォーム送信後、速やかにご返信し、ナレッジベース、ワークフロー、エージェント機能を組み合わせた実現可能な専用プランをご提案します。',
+  offerHook: '無料 POC と 1対1 ソリューション評価を申し込む',
   eyebrow: 'エンタープライズサービス',
   close: '閉じる',
   back: '戻る',
@@ -301,6 +306,7 @@ const ar: ContactCopy = {
   title: 'تواصل معنا',
   subtitle:
     'هل لديك أي أسئلة؟ يمكنك الاتصال على 4006992336. بعد إرسال النموذج، سنرد عليك في أقرب وقت ونجمع بين قاعدة المعرفة وسير العمل وقدرات الوكيل في خطة مخصصة وقابلة للتنفيذ.',
+  offerHook: 'قدّم طلبًا لتجربة POC مجانية وتقييم حلول فردي (1 على 1)',
   eyebrow: 'خدمات المؤسسات',
   close: 'إغلاق',
   back: 'رجوع',
@@ -361,6 +367,7 @@ const vi: ContactCopy = {
   title: 'Liên hệ chúng tôi',
   subtitle:
     'Nếu có bất kỳ câu hỏi nào, vui lòng gọi 4006992336. Sau khi gửi biểu mẫu, chúng tôi sẽ phản hồi bạn sớm nhất, kết hợp knowledge base, workflow và agent để đưa ra phương án khả thi dành riêng cho bạn.',
+  offerHook: 'Đăng ký POC miễn phí & đánh giá giải pháp 1-1',
   eyebrow: 'Dịch vụ doanh nghiệp',
   close: 'Đóng',
   back: 'Quay lại',
@@ -423,6 +430,7 @@ const th: ContactCopy = {
   title: 'ติดต่อเรา',
   subtitle:
     'หากมีคำถามใดๆ สามารถโทรติดต่อ 4006992336 หลังจากส่งแบบฟอร์มแล้ว เราจะตอบกลับคุณโดยเร็วที่สุด พร้อมผสานฐานความรู้ เวิร์กโฟลว์ และความสามารถของเอเจนต์เป็นแผนเฉพาะที่นำไปใช้งานได้จริง',
+  offerHook: 'สมัครขอ POC ฟรี และประเมินโซลูชันแบบ 1 ต่อ 1',
   eyebrow: 'บริการสำหรับองค์กร',
   close: 'ปิด',
   back: 'ย้อนกลับ',
@@ -483,6 +491,7 @@ const id: ContactCopy = {
   title: 'Hubungi Kami',
   subtitle:
     'Ada pertanyaan? Hubungi 4006992336. Setelah formulir dikirim, kami akan segera membalas Anda dan memadukan knowledge base, workflow, serta kemampuan agent menjadi rencana khusus yang siap diterapkan.',
+  offerHook: 'Ajukan POC gratis & evaluasi solusi 1-on-1',
   eyebrow: 'Layanan Perusahaan',
   close: 'Tutup',
   back: 'Kembali',
@@ -543,6 +552,7 @@ const ms: ContactCopy = {
   title: 'Hubungi Kami',
   subtitle:
     'Ada sebarang soalan? Hubungi 4006992336. Selepas borang dihantar, kami akan membalas anda secepat mungkin dan menggabungkan pangkalan pengetahuan, aliran kerja serta keupayaan ejen menjadi pelan khusus yang boleh dilaksanakan.',
+  offerHook: 'Mohon POC percuma & penilaian penyelesaian 1-ke-1',
   eyebrow: 'Perkhidmatan Perusahaan',
   close: 'Tutup',
   back: 'Kembali',

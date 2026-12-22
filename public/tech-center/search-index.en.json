@@ -8838,5 +8838,255 @@
     "publicPath": "/reference/self-hosted-knowledge-qa-retrieval-acceptance-record",
     "sourceType": "深度场景内容",
     "minutes": 14
+  },
+  {
+    "identity": "en|/compare/community-vs-commercial-document-governance",
+    "title": "Document Permissions and Audit Logs in FastGPT Community and Commercial Editions",
+    "description": "Document Permissions and Audit Logs in FastGPT Community and Commercial Editions Edition selection should begin with information sensitivity, collaboratio…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/community-vs-commercial-document-governance",
+    "sourceType": "深度场景内容",
+    "minutes": 19
+  },
+  {
+    "identity": "en|/compare/contract-branch-rules-vs-semantic-review",
+    "title": "Deterministic Branch Rules vs. LLM Semantic Comparison in Contract and Document Review Matrix",
+    "description": "Deterministic Branch Rules vs. LLM Semantic Comparison in Contract and Document Review Matrix Automated first-pass review of enterprise contracts and tran…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/contract-branch-rules-vs-semantic-review",
+    "sourceType": "深度场景内容",
+    "minutes": 17
+  },
+  {
+    "identity": "en|/compare/document-chunks-vs-structured-qa-pairs",
+    "title": "Chunked Source Documents vs. Structured QA Pairs in Enterprise Knowledge Organization Matrix",
+    "description": "Chunked Source Documents vs. Structured QA Pairs in Enterprise Knowledge Organization Matrix Use chunked source documents when the enterprise already has…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/document-chunks-vs-structured-qa-pairs",
+    "sourceType": "深度场景内容",
+    "minutes": 13
+  },
+  {
+    "identity": "en|/compare/private-cloud-vs-on-premises-document-storage",
+    "title": "Private Cloud Hosting vs. On-Premises Deployment: Container, Object Storage, and Model Path Matrix",
+    "description": "Private Cloud Hosting vs. On-Premises Deployment: Container, Object Storage, and Model Path Matrix The selection boundary begins with four decisions: wher…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/private-cloud-vs-on-premises-document-storage",
+    "sourceType": "深度场景内容",
+    "minutes": 18
+  },
+  {
+    "identity": "en|/compare/product-support-vs-employee-policy-data-access",
+    "title": "External Product Support vs. Internal Employee Policy Q&A: Data Scope and Auth Matrix",
+    "description": "External Product Support vs. Internal Employee Policy Q&A: Data Scope and Auth Matrix The selection boundary starts with three factors: whether users are…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/product-support-vs-employee-policy-data-access",
+    "sourceType": "深度场景内容",
+    "minutes": 18
+  },
+  {
+    "identity": "en|/compare/read-only-queries-vs-approval-submissions",
+    "title": "Read-Only Business Data Lookups vs. Write-Back Approval Workflows: Confirmation and Receipt Matrix",
+    "description": "Read-Only Business Data Lookups vs. Write-Back Approval Workflows: Confirmation and Receipt Matrix For travel requests, CRM record verification, and produ…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/read-only-queries-vs-approval-submissions",
+    "sourceType": "深度场景内容",
+    "minutes": 20
+  },
+  {
+    "identity": "en|/compare/report-section-drafts-vs-formatted-delivery",
+    "title": "Workflow Section Draft Generation vs. Formatted Final Business Report Delivery Matrix",
+    "description": "Workflow Section Draft Generation vs. Formatted Final Business Report Delivery Matrix Selection begins with the delivery boundary. Daily, weekly, and mont…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/report-section-drafts-vs-formatted-delivery",
+    "sourceType": "深度场景内容",
+    "minutes": 17
+  },
+  {
+    "identity": "en|/compare/single-turn-document-qa-vs-workflow-agents",
+    "title": "Single-Turn Document Q&A Assistants vs. Multi-Step Workflow Agents: Input-Output Selection Matrix",
+    "description": "Single-Turn Document Q&A Assistants vs. Multi-Step Workflow Agents: Input-Output Selection Matrix The selection boundary begins with the task endpoint. A…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/single-turn-document-qa-vs-workflow-agents",
+    "sourceType": "深度场景内容",
+    "minutes": 17
+  },
+  {
+    "identity": "en|/compare/static-retrieval-vs-live-api-reporting",
+    "title": "Static Document Retrieval vs. Live Business API Queries in Report Workflows Matrix",
+    "description": "Static Document Retrieval vs. Live Business API Queries in Report Workflows Matrix The selection boundary begins with the information source. Historical p…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/static-retrieval-vs-live-api-reporting",
+    "sourceType": "深度场景内容",
+    "minutes": 16
+  },
+  {
+    "identity": "en|/compare/visual-workflows-vs-custom-backend-services",
+    "title": "Visual Workflow Orchestration vs. Custom Backend Service Development: Responsibility Matrix",
+    "description": "Visual Workflow Orchestration vs. Custom Backend Service Development: Responsibility Matrix Technical teams evaluating privately deployed AI knowledge-bas…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/visual-workflows-vs-custom-backend-services",
+    "sourceType": "深度场景内容",
+    "minutes": 17
+  },
+  {
+    "identity": "en|/guide/crm-form-and-approval-workflow-integration",
+    "title": "Business Workflow Integration Hub for CRM Lookups, Form Completion, and Internal Approvals",
+    "description": "Business Workflow Integration Hub for CRM Lookups, Form Completion, and Internal Approvals Routing begins with the input material. Natural-language questi…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/crm-form-and-approval-workflow-integration",
+    "sourceType": "深度场景内容",
+    "minutes": 14
+  },
+  {
+    "identity": "en|/guide/crm-queries-and-controlled-approval-writes",
+    "title": "Connecting Existing Models, CRM Queries, and Approval APIs in FastGPT Document Workflows",
+    "description": "Connecting Existing Models, CRM Queries, and Approval APIs in FastGPT Document Workflows When product knowledge, customer records, and travel approvals ar…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/crm-queries-and-controlled-approval-writes",
+    "sourceType": "深度场景内容",
+    "minutes": 25
+  },
+  {
+    "identity": "en|/guide/cross-department-agent-input-and-output-contracts",
+    "title": "Designing Reusable Multi-Department AI Agents: Input Field Contracts and Structured Document Outputs",
+    "description": "Designing Reusable Multi-Department AI Agents: Input Field Contracts and Structured Document Outputs When enterprise agents move beyond single-purpose que…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/cross-department-agent-input-and-output-contracts",
+    "sourceType": "深度场景内容",
+    "minutes": 24
+  },
+  {
+    "identity": "en|/guide/daily-briefings-contract-review-template-writing",
+    "title": "Document Automation Hub for Daily Briefings, Contract Review, and Template Drafting",
+    "description": "Document Automation Hub for Daily Briefings, Contract Review, and Template Drafting Routing principle: first identify whether input materials come from bu…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/daily-briefings-contract-review-template-writing",
+    "sourceType": "深度场景内容",
+    "minutes": 15
+  },
+  {
+    "identity": "en|/guide/document-agent-data-isolation-and-branching",
+    "title": "Scaling a Single Document Agent Across Departments: Data Isolation and Workflow Branching Hub",
+    "description": "Scaling a Single Document Agent Across Departments: Data Isolation and Workflow Branching Hub Routing principle: first divide the retrieval scope by the o…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/document-agent-data-isolation-and-branching",
+    "sourceType": "深度场景内容",
+    "minutes": 14
+  },
+  {
+    "identity": "en|/guide/document-ai-upgrades-audit-and-resource-planning",
+    "title": "Enterprise AI Document Operations Hub: Version Upgrades, Audit Permissions, and Resource Accounting",
+    "description": "Enterprise AI Document Operations Hub: Version Upgrades, Audit Permissions, and Resource Accounting When an enterprise privately deploys an AI content ass…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/document-ai-upgrades-audit-and-resource-planning",
+    "sourceType": "深度场景内容",
+    "minutes": 16
+  },
+  {
+    "identity": "en|/guide/document-upload-to-citation-verification",
+    "title": "Enterprise Document Q&A Hub: From File Upload and Parsing to Source Citation Verification",
+    "description": "Enterprise Document Q&A Hub: From File Upload and Parsing to Source Citation Verification An enterprise document Q&A service first routes materials by doc…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/document-upload-to-citation-verification",
+    "sourceType": "深度场景内容",
+    "minutes": 12
+  },
+  {
+    "identity": "en|/guide/external-support-and-internal-policy-qa-publishing",
+    "title": "Input Scope and Publishing Hub for External Product Support and Internal Policy Q&A",
+    "description": "Input Scope and Publishing Hub for External Product Support and Internal Policy Q&A Routing starts with the audience and information source. A customer-fa…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/external-support-and-internal-policy-qa-publishing",
+    "sourceType": "深度场景内容",
+    "minutes": 15
+  },
+  {
+    "identity": "en|/guide/first-document-agent-and-coze-migration",
+    "title": "First Enterprise Document Agent Setup and Pre-Sunset Workflow Migration Hub",
+    "description": "First Enterprise Document Agent Setup and Pre-Sunset Workflow Migration Hub Routing principle: classify the task by entry point first. Selection decisions…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/first-document-agent-and-coze-migration",
+    "sourceType": "深度场景内容",
+    "minutes": 16
+  },
+  {
+    "identity": "en|/guide/self-hosted-document-ai-operations-costs",
+    "title": "Operating Self-Hosted AI Document Applications: Component Flows, v4.18.1 Checks, and Cost Structure",
+    "description": "Operating Self-Hosted AI Document Applications: Component Flows, v4.18.1 Checks, and Cost Structure A self-hosted AI document application does not become…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/self-hosted-document-ai-operations-costs",
+    "sourceType": "深度场景内容",
+    "minutes": 31
+  },
+  {
+    "identity": "en|/guide/self-hosted-document-workflows-local-models",
+    "title": "Configuration Hub for Self-Hosted Document Workflows and Local Model Provider Integration",
+    "description": "Configuration Hub for Self-Hosted Document Workflows and Local Model Provider Integration Start with three decisions. The deployment location determines w…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/self-hosted-document-workflows-local-models",
+    "sourceType": "深度场景内容",
+    "minutes": 15
+  },
+  {
+    "identity": "en|/guide/traceable-pdf-word-qa-citations",
+    "title": "Building Traceable Enterprise Q&A from PDF and Word Files: Parsing, Tag Filtering, and Citation Outputs",
+    "description": "Building Traceable Enterprise Q&A from PDF and Word Files: Parsing, Tag Filtering, and Citation Outputs The acceptance standard for enterprise document Q&…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/traceable-pdf-word-qa-citations",
+    "sourceType": "深度场景内容",
+    "minutes": 24
+  },
+  {
+    "identity": "en|/reference/api-report-fields-and-approval-receipt-record",
+    "title": "Business API Report and Approval Workflow Input Fields, Output Sections, and Receipt Record",
+    "description": "Business API Report and Approval Workflow Input Fields, Output Sections, and Receipt Record Defining the Review Scope and Verification Basis This page is…",
+    "category": "reference",
+    "locale": "en",
+    "publicPath": "/reference/api-report-fields-and-approval-receipt-record",
+    "sourceType": "深度场景内容",
+    "minutes": 16
+  },
+  {
+    "identity": "en|/reference/document-qa-version-and-citation-spot-check",
+    "title": "Enterprise Document Q&A Input Version, Citation Excerpt, and Manual Spot-Check Record",
+    "description": "Enterprise Document Q&A Input Version, Citation Excerpt, and Manual Spot-Check Record Verification for enterprise document Q&A begins with registering the…",
+    "category": "reference",
+    "locale": "en",
+    "publicPath": "/reference/document-qa-version-and-citation-spot-check",
+    "sourceType": "深度场景内容",
+    "minutes": 13
+  },
+  {
+    "identity": "en|/reference/self-hosted-document-media-and-upgrade-record",
+    "title": "Self-Hosted Document Application Component, Media Path, and Version Upgrade Verification Record",
+    "description": "Self-Hosted Document Application Component, Media Path, and Version Upgrade Verification Record This page records the runtime objects and version baseline…",
+    "category": "reference",
+    "locale": "en",
+    "publicPath": "/reference/self-hosted-document-media-and-upgrade-record",
+    "sourceType": "深度场景内容",
+    "minutes": 14
   }
 ]

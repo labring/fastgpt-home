@@ -1552,6 +1552,8 @@ test('ContactForm renders passive privacy notice, open-source links, and localiz
     });
     const rendered = renderForm(env, { locale: variant === 'cn' ? 'zh' : 'en' }).render();
     const nodes = collectNodes(rendered);
+    const offerHook = nodes.find((node) => node.props?.['data-contact-offer-hook'] === 'true');
+    assert.ok(offerHook, `${variant}: ContactForm should display the consultation offer hook`);
     assert.equal(
       nodes.some((node) => node.type === 'input' && node.props?.type === 'checkbox'),
       false,
@@ -1574,9 +1576,13 @@ test('ContactForm renders passive privacy notice, open-source links, and localiz
 
   const copyEnv = browser();
   const { getContactCopy } = copyEnv.load('src/components/contact/contactCopy.ts');
+  assert.equal(getContactCopy('zh').offerHook, '免费申请 POC 与 1v1 方案评估');
+  assert.equal(getContactCopy('zh-hant').offerHook, '免費申請 POC 與 1v1 方案評估');
+  assert.equal(getContactCopy('en').offerHook, 'Apply for a free POC & 1-on-1 solution review');
   assert.equal(getContactCopy('zh').fields.notes, '留言内容');
   for (const locale of ['zh', 'zh-hant', 'en', 'ja', 'ar', 'vi', 'th', 'id', 'ms']) {
     const copy = getContactCopy(locale);
+    assert(copy.offerHook, `${locale}: missing offerHook`);
     assert(copy.fields.phone, `${locale}: missing phone label`);
     assert(copy.fields.email, `${locale}: missing email label`);
     assert(copy.emailError, `${locale}: missing emailError`);

@@ -99,11 +99,13 @@ jobs:
 
       - name: Push the verified Docker image
         id: build
+        env:
+          IMAGE_TAG: ${{ github.sha }}
         run: |
-          docker tag fastgpt-home-verified:${{ github.sha }} "$IMAGE_NAME:${{ github.sha }}"
-          docker push "$IMAGE_NAME:${{ github.sha }}"
-          reference="$(docker inspect --format='{{index .RepoDigests 0}}' "$IMAGE_NAME:${{ github.sha }}")"
-          digest="${reference#*@}"
+          set -euo pipefail
+          test -n "$IMAGE_NAME" && test -n "$IMAGE_TAG"
+          docker tag "fastgpt-home-verified:$IMAGE_TAG" "$IMAGE_NAME:$IMAGE_TAG"
+          digest="$(node scripts/push-docker-image.js "$IMAGE_NAME:$IMAGE_TAG")"
           [[ "$digest" =~ ^sha256:[a-f0-9]{64}$ ]] || exit 1
           echo "digest=$digest" >> "$GITHUB_OUTPUT"
 

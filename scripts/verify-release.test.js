@@ -128,6 +128,147 @@ test('Nginx security headers follow the active server and cache locations', () =
   );
 });
 
+test('production retries transient GHCR push failures and emits a validated sha256 digest before rollout', () => {
+  const workflow = require('js-yaml').load(
+    fs.readFileSync(path.join(ROOT, '.github/workflows/fastgpt-home-image.yml'), 'utf8')
+  );
+  const steps = workflow.jobs['build-fastgpt-landingpage-images'].steps;
+  const loginIndex = steps.findIndex((step) => step.uses === 'docker/login-action@v3');
+  const pushIndex = steps.findIndex((step) => step.id === 'build');
+  const deployIndex = steps.findIndex((step) => step.id === 'cn_deploy');
+  assert.ok(loginIndex >= 0 && pushIndex > loginIndex && deployIndex > pushIndex);
+
+  const step = steps[pushIndex];
+  assert.equal(step.name, 'Push the verified Docker image');
+  assert.equal(step.env?.IMAGE_TAG, '${{ github.sha }}');
+  assert.equal(steps[deployIndex].env.IMAGE_DIGEST, '${{ steps.build.outputs.digest }}');
+
+  const temporary = fs.mkdtempSync(path.join(os.tmpdir(), 'release-push-retry-'));
+  const sha = 'eff9b5aa53207e98dfaa577e8eb1c2a1fc407455';
+  const imageName = workflow.env.IMAGE_NAME;
+  const targetRef = `${imageName}:${sha}`;
+  const validDigest = `sha256:${'b'.repeat(64)}`;
+  const otherDigest = `sha256:${'c'.repeat(64)}`;
+  try {
+    fs.writeFileSync(
+      path.join(temporary, 'docker'),
+      `#!/bin/bash
+set -euo pipefail
+printf '%s\\n' "$*" >> "$DOCKER_LOG"
+case "$1" in
+  tag)
+    [[ "$2" == "fastgpt-home-verified:${sha}" && "$3" == "${targetRef}" ]]
+    if [[ "\${TAG_EXIT:-0}" != "0" ]]; then exit "$TAG_EXIT"; fi
+    exit 0
+    ;;
+  push)
+    [[ "$2" == "${targetRef}" ]]
+    count=0
+    if [[ -f "$PUSH_COUNT" ]]; then count="$(cat "$PUSH_COUNT")"; fi
+    count=$((count + 1))
+    printf '%s' "$count" > "$PUSH_COUNT"
+    if [[ "$count" -le "\${FAIL_PUSHES:-0}" ]]; then
+      echo "unknown blob" >&2
+      exit 1
+    fi
+    exit 0
+    ;;
+  inspect)
+    [[ "$2" == "--format={{range .RepoDigests}}{{println .}}{{end}}" && "$3" == "${targetRef}" ]]
+    if [[ "\${INSPECT_EXIT:-0}" != "0" ]]; then exit "$INSPECT_EXIT"; fi
+    printf '%b' "$INSPECT_OUTPUT"
+    exit 0
+    ;;
+  *)
+    exit 2
+    ;;
+esac
+`,
+      { mode: 0o755 }
+    );
+    fs.writeFileSync(
+      path.join(temporary, 'sleep'),
+      `#!/bin/bash
+printf '%s\\n' "$1" >> "$SLEEP_LOG"
+`,
+      { mode: 0o755 }
+    );
+
+    const runStep = (envOverrides = {}) => {
+      const output = path.join(temporary, 'github-output');
+      const pushCount = path.join(temporary, 'push-count');
+      const dockerLog = path.join(temporary, 'docker-log');
+      const sleepLog = path.join(temporary, 'sleep-log');
+      for (const file of [output, pushCount, dockerLog, sleepLog]) fs.rmSync(file, { force: true });
+      const result = spawnSync('bash', ['-c', step.run], {
+        encoding: 'utf8',
+        env: {
+          ...process.env,
+          PATH: `${temporary}:${process.env.PATH}`,
+          GITHUB_OUTPUT: output,
+          IMAGE_NAME: imageName,
+          IMAGE_TAG: sha,
+          PUSH_COUNT: pushCount,
+          DOCKER_LOG: dockerLog,
+          SLEEP_LOG: sleepLog,
+          INSPECT_OUTPUT: `${imageName}@${validDigest}\\n`,
+          ...envOverrides
+        }
+      });
+      return {
+        ...result,
+        output: fs.existsSync(output) ? fs.readFileSync(output, 'utf8').trim() : '',
+        attempts: fs.existsSync(pushCount) ? Number(fs.readFileSync(pushCount, 'utf8')) : 0,
+        sleeps: fs.existsSync(sleepLog)
+          ? fs.readFileSync(sleepLog, 'utf8').trim().split('\n').filter(Boolean)
+          : [],
+        dockerLog: fs.existsSync(dockerLog) ? fs.readFileSync(dockerLog, 'utf8') : ''
+      };
+    };
+
+    // Direct success pushes once with no backoff and emits the validated sha256 digest
+    const direct = runStep();
+    assert.equal(direct.status, 0, direct.stderr);
+    assert.equal(direct.attempts, 1);
+    assert.deepEqual(direct.sleeps, []);
+    assert.equal(direct.output, `digest=${validDigest}`);
+
+    // Transient unknown blob failures recover with progressive backoff and emit the matching sha256 digest
+    const recovered = runStep({
+      FAIL_PUSHES: '3',
+      INSPECT_OUTPUT: `other.registry/home@${otherDigest}\\n${imageName}@${validDigest}\\n`
+    });
+    assert.equal(recovered.status, 0, recovered.stderr);
+    assert.equal(recovered.attempts, 4);
+    assert.deepEqual(recovered.sleeps, ['5', '15', '30']);
+    assert.equal(recovered.output, `digest=${validDigest}`);
+
+    // Persistent push failures exit non-zero after 4 attempts without inspecting or writing output
+    const exhausted = runStep({ FAIL_PUSHES: '9' });
+    assert.notEqual(exhausted.status, 0);
+    assert.equal(exhausted.attempts, 4);
+    assert.deepEqual(exhausted.sleeps, ['5', '15', '30']);
+    assert.equal(exhausted.output, '');
+    assert.doesNotMatch(exhausted.dockerLog, /^inspect /m);
+
+    // Failed tag, failed inspect, missing repo match, and malformed digests never emit output
+    for (const badCase of [
+      { TAG_EXIT: '1' },
+      { INSPECT_EXIT: '1' },
+      { INSPECT_OUTPUT: '' },
+      { INSPECT_OUTPUT: `other.registry/home@${validDigest}\\n` },
+      { INSPECT_OUTPUT: `${imageName}@sha256:not-a-digest\\n` },
+      { INSPECT_OUTPUT: `${imageName}@sha256:${'A'.repeat(64)}\\n` }
+    ]) {
+      const failed = runStep(badCase);
+      assert.notEqual(failed.status, 0);
+      assert.equal(failed.output, '');
+    }
+  } finally {
+    fs.rmSync(temporary, { recursive: true, force: true });
+  }
+});
+
 test('production pins search to the deployed revision and isolates notification failures', () => {
   const workflow = require('js-yaml').load(
     fs.readFileSync(path.join(ROOT, '.github/workflows/fastgpt-home-image.yml'), 'utf8')

@@ -51828,5 +51828,155 @@
     "publicPath": "/reference/self-hosted-document-media-and-upgrade-record",
     "sourceType": "深度场景内容",
     "minutes": 5
+  },
+  {
+    "identity": "zh|/compare/custom-sdk-plugin-vs-opensandbox-code-vs-http-matrix",
+    "title": "FastGPT自定义系统工具插件、代码运行沙盒与Agent OpenSandbox及HTTP节点的开发边界对照",
+    "description": "FastGPT自定义系统工具插件、代码运行沙盒与Agent OpenSandbox及HTTP节点的开发边界对照 FastGPT 在 fastgpt-plugin v1.3.1 中可把私有 SDK 封装为系统工具或团队插件，输入为工具入参 Schema，输出为标准化结果；选型须先判定内网是否存在稳定 REST…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/custom-sdk-plugin-vs-opensandbox-code-vs-http-matrix",
+    "sourceType": "深度场景内容",
+    "minutes": 8
+  },
+  {
+    "identity": "zh|/compare/docker-upgrade-env-upload-check-and-citation-domain-migration",
+    "title": "FastGPT版本升级与域名改版运维矩阵：v4.18环境变量迁移、上传失效排查与历史聊天引用地址兼容",
+    "description": "FastGPT版本升级与域名改版运维矩阵：v4.18环境变量迁移、上传失效排查与历史聊天引用地址兼容 FastGPT 从 4.17.x 升至 4.18.x 时，先核对 PGURL、STORAGEVENDOR 与 TEAMMODE：输入旧版本地配置和现网对象存储数据卷，输出应是后台系统配置可读写、文件可上传、…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/docker-upgrade-env-upload-check-and-citation-domain-migration",
+    "sourceType": "深度场景内容",
+    "minutes": 7
+  },
+  {
+    "identity": "zh|/compare/multi-issue-ticket-split-dedup-and-live-agent-handover-matrix",
+    "title": "FastGPT政务工单与在线客服流转矩阵：一信多诉拆单、同地点重复投诉查重及转人工已核验字段交接",
+    "description": "FastGPT政务工单与在线客服流转矩阵：一信多诉拆单、同地点重复投诉查重及转人工已核验字段交接 FastGPT 以 contentextract 节点读取含噪声留言，输入原始文本与 extractKeys 中的 array<string 诉求分项，输出可进入循环节点的独立诉求文本；本页据此划定拆单、查重、…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/multi-issue-ticket-split-dedup-and-live-agent-handover-matrix",
+    "sourceType": "深度场景内容",
+    "minutes": 7
+  },
+  {
+    "identity": "zh|/compare/outsourced-workflow-edit-vs-chat-log-privacy-and-handover-matrix",
+    "title": "FastGPT团队权限分工与离职交接矩阵：外包工作流编辑权与对话日志隔离、系统审计收紧及pendingLeave交接",
+    "description": "FastGPT团队权限分工与离职交接矩阵：外包工作流编辑权与对话日志隔离、系统审计收紧及pendingLeave交接 FastGPT 商业版通过团队成员、部门、群组与应用协作者分层授权；外包账号仅在测试实例获得工作流编辑权时，可核对节点输出 formInputResult，生产应用与客户会话保持不可见，输出…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/outsourced-workflow-edit-vs-chat-log-privacy-and-handover-matrix",
+    "sourceType": "深度场景内容",
+    "minutes": 5
+  },
+  {
+    "identity": "zh|/compare/simple-app-vs-workflow-vs-hybrid-chatagent-matrix",
+    "title": "FastGPT简易对话应用、确定性工作流与ChatAgent子应用混用的演进路径对照",
+    "description": "FastGPT简易对话应用、确定性工作流与ChatAgent子应用混用的演进路径对照 FastGPT 以简易对话应用承载纯知识库 FAQ：输入一句售后问题，quoteList 返回命中分段与引用，输出可直接核验答案来源；当流程加入查单、退款审批、批量合同提取时，再按确定性与复用诉求迁移到工作流或独立 Cha…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/simple-app-vs-workflow-vs-hybrid-chatagent-matrix",
+    "sourceType": "深度场景内容",
+    "minutes": 7
+  },
+  {
+    "identity": "zh|/compare/tool-confirmation-type-validation-and-disambiguation-matrix",
+    "title": "FastGPT工具调用安全控制矩阵：查询自动执行与取消点确认、前导零参数类型校验及相近工具消歧",
+    "description": "FastGPT工具调用安全控制矩阵：查询自动执行与取消点确认、前导零参数类型校验及相近工具消歧 FastGPT 通过 userSelect 节点输出 selectResult，把查订单设为 Agent 自动触发、取消订单设为点击确认后才发起 HTTP 请求；输入为用户原话与订单意图，可验证输出为只读分支直接…",
+    "category": "compare",
+    "locale": "zh",
+    "publicPath": "/compare/tool-confirmation-type-validation-and-disambiguation-matrix",
+    "sourceType": "深度场景内容",
+    "minutes": 7
+  },
+  {
+    "identity": "zh|/guide/hybrid-workflow-and-chatagent-approval-pause-resume",
+    "title": "FastGPT确定性工作流与只读ChatAgent混合编排：跨天审批暂停恢复、多轮改口清旧值与并行分支合并",
+    "description": "FastGPT确定性工作流与只读ChatAgent混合编排：跨天审批暂停恢复、多轮改口清旧值与并行分支合并 FastGPT 在外层工作流中以表单输入节点的 formInputResult 接收退款单号与金额，经只读 ChatAgent 子应用查单后输出 quoteList 供判断器核对，可在运行详情中逐节点…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/hybrid-workflow-and-chatagent-approval-pause-resume",
+    "sourceType": "深度场景内容",
+    "minutes": 9
+  },
+  {
+    "identity": "zh|/guide/manufacturing-nameplate-vision-manual-citation-and-crosslingual-id",
+    "title": "FastGPT制造与汽修多模态售后问答入口：铭牌识图查保修手册、原文图文页码定位与中英跨语种记录溯源",
+    "description": "FastGPT制造与汽修多模态售后问答入口：铭牌识图查保修手册、原文图文页码定位与中英跨语种记录溯源 FastGPT 以 fastAgent 视觉链路接收技师拍摄的铭牌原图，输出结构化型号、年款与故障码，并通过 quoteList 回显命中的手册分块、受管图片与章节页码；路由判定准则为：先判输入是否含图片，…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/manufacturing-nameplate-vision-manual-citation-and-crosslingual-id",
+    "sourceType": "深度场景内容",
+    "minutes": 5
+  },
+  {
+    "identity": "zh|/guide/multi-department-app-api-key-billing-and-rotation",
+    "title": "多部门共用FastGPT实例的应用级API Key治理：独立限额、部门用量拆分与零停机密钥轮换",
+    "description": "多部门共用FastGPT实例的应用级API Key治理：独立限额、部门用量拆分与零停机密钥轮换 FastGPT 自 v4.18.0 起在应用发布页提供绑定单个应用的应用 Key，调用方在请求体传入 customUid（如 cs-user-108，上限 1024 字符），可在对话日志『使用者』列逐笔核验终端客…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/multi-department-app-api-key-billing-and-rotation",
+    "sourceType": "深度场景内容",
+    "minutes": 9
+  },
+  {
+    "identity": "zh|/guide/publish-workflow-as-mcp-server-and-refresh-tool-schemas",
+    "title": "将FastGPT工作流发布为MCP Server与直连MCP工具集维护：参数变更刷新、单工具调试与员工身份透传",
+    "description": "将FastGPT工作流发布为MCP Server与直连MCP工具集维护：参数变更刷新、单工具调试与员工身份透传 FastGPT 可把查库存工作流通过 Plugin Start 节点声明商品编码、仓库编码、渠道来源三个结构化入参，完成发布后由外部 MCP 客户端经 Streamable HTTP 调用，可验证…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/publish-workflow-as-mcp-server-and-refresh-tool-schemas",
+    "sourceType": "深度场景内容",
+    "minutes": 9
+  },
+  {
+    "identity": "zh|/guide/rag-latency-waterfall-version-rollback-and-regression-hub",
+    "title": "FastGPT运行可观测性与受控发布入口：检索阶段耗时瀑布图、提示词灰度回滚与差评会话回归测试",
+    "description": "FastGPT运行可观测性与受控发布入口：检索阶段耗时瀑布图、提示词灰度回滚与差评会话回归测试 FastGPT 商业版在「运维管理 → 性能分析」按知识库搜索耗时趋势、失败率、各阶段耗时与单次抽样请求瀑布图定位瓶颈，输入应用标识与时间窗即可看到明细；社区版则通过接口 responseData 返回各节点模块…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/rag-latency-waterfall-version-rollback-and-regression-hub",
+    "sourceType": "深度场景内容",
+    "minutes": 6
+  },
+  {
+    "identity": "zh|/guide/sdk-upload-poll-indexed-and-openai-compatibility-hub",
+    "title": "FastGPT官方SDK与OpenAPI集成入口：知识库上传权限、训练状态轮询、交互续跑与OpenAI SDK迁移",
+    "description": "FastGPT官方SDK与OpenAPI集成入口：知识库上传权限、训练状态轮询、交互续跑与OpenAI SDK迁移 FastGPT 自 v4.18.0 正式推出官方 @fastgpt/sdk、fastgpt-sdk、fastgpt-go 与 Java 17 类型化 SDK；路由判定先看密钥类型：应用 Key…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/sdk-upload-poll-indexed-and-openai-compatibility-hub",
+    "sourceType": "深度场景内容",
+    "minutes": 8
+  },
+  {
+    "identity": "zh|/guide/sse-proxy-buffering-and-embed-session-isolation",
+    "title": "FastGPT流式接口与网页嵌入排障入口：反代SSE缓冲攒包、访客chatId防串话与模型/工作流报错分层",
+    "description": "FastGPT流式接口与网页嵌入排障入口：反代SSE缓冲攒包、访客chatId防串话与模型/工作流报错分层 FastGPT 排障先按链路分层：请求带 stream=true 却在结尾一次性返回整段文本，优先复核反向代理对 SSE 的缓冲；外嵌窗口不同访客看到同一历史，核对 customUid 与 chatI…",
+    "category": "troubleshoot",
+    "locale": "zh",
+    "publicPath": "/guide/sse-proxy-buffering-and-embed-session-isolation",
+    "sourceType": "深度场景内容",
+    "minutes": 8
+  },
+  {
+    "identity": "zh|/reference/app-key-rotation-mcp-refresh-and-version-rollback-record",
+    "title": "FastGPT应用级API Key轮换、MCP工具参数刷新与工作流版本回滚运维核对表",
+    "description": "FastGPT应用级API Key轮换、MCP工具参数刷新与工作流版本回滚运维核对表 本核对表适用于 FastGPT 生产环境应用级 API Key 轮换、远端 MCP 工具集改参同步与工作流历史版本回退三类变更演练：以 customUid 登记使用者、以健康检查接口返回与对话日志 channel name…",
+    "category": "reference",
+    "locale": "zh",
+    "publicPath": "/reference/app-key-rotation-mcp-refresh-and-version-rollback-record",
+    "sourceType": "深度场景内容",
+    "minutes": 6
+  },
+  {
+    "identity": "zh|/reference/bare-server-restore-drill-and-enterprise-rollout-checklist",
+    "title": "FastGPT空白服务器灾备恢复演练与50人试点扩全公司生产上线验收记录表",
+    "description": "FastGPT空白服务器灾备恢复演练与50人试点扩全公司生产上线验收记录表 FastGPT 灾备演练的起点是把 PGURL 与 MILVUSADDRESS 指向空白服务器上的新实例，导入 MongoDB 备份后启动主应用，验证知识库检索返回的 quoteList 与备份前一致，再逐项比对对象存储附件可下载。…",
+    "category": "reference",
+    "locale": "zh",
+    "publicPath": "/reference/bare-server-restore-drill-and-enterprise-rollout-checklist",
+    "sourceType": "深度场景内容",
+    "minutes": 4
   }
 ]

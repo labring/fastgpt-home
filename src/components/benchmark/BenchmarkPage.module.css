@@ -73,25 +73,8 @@
 }
 
 .hero {
-  padding: 112px 0 84px;
+  padding: 96px 0 64px;
   background: transparent;
-}
-
-.crumb {
-  display: flex;
-  gap: 8px;
-  margin-bottom: 26px;
-  color: var(--muted);
-  font-size: 13px;
-}
-
-.crumb a {
-  color: inherit;
-  text-decoration: none;
-}
-
-.crumb a:hover {
-  color: var(--ink);
 }
 
 .gridHero {
@@ -101,33 +84,15 @@
   align-items: start;
 }
 
-.eyebrow {
-  color: var(--blue);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  line-height: 18px;
-  text-transform: uppercase;
-}
-
 .h1 {
   max-width: 800px;
-  margin: 16px 0 22px;
+  margin: 0 0 24px;
   color: var(--ink);
   font-family: var(--home-font-display);
   font-size: clamp(38px, 5vw, 64px);
   font-weight: 500;
   line-height: 1.08;
   letter-spacing: -0.055em;
-}
-
-.lead {
-  max-width: 760px;
-  margin: 0;
-  color: var(--body);
-  font-size: 18px;
-  line-height: 1.72;
-  letter-spacing: -0.01em;
 }
 
 .actions {
@@ -225,11 +190,11 @@
 
 .entryGrid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  margin-top: 70px;
+  margin-top: 48px;
 }
 
 .entry {
-  min-height: 176px;
+  min-height: 144px;
   padding: 24px;
   display: flex;
   flex-direction: column;
@@ -275,7 +240,7 @@
 }
 
 .section {
-  padding: 88px 0;
+  padding: 72px 0;
   border-top: 1px solid rgba(15, 23, 42, 0.06);
   background: rgba(255, 255, 255, 0.88);
 }
@@ -289,7 +254,7 @@
   align-items: end;
   justify-content: space-between;
   gap: 18px;
-  margin-bottom: 28px;
+  margin-bottom: 22px;
 }
 
 .title {
@@ -302,46 +267,12 @@
   letter-spacing: -0.045em;
 }
 
-.sub {
-  max-width: 800px;
-  margin: 10px 0 0;
-  color: var(--body);
-  font-size: 16px;
-  line-height: 1.7;
-}
-
 .cards {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .card {
   padding: 24px;
-}
-
-.badge {
-  display: inline-flex;
-  border-radius: 999px;
-  padding: 5px 10px;
-  background: #eaf2ff;
-  color: #2563eb;
-  font-size: 11px;
-  font-weight: 600;
-  line-height: 16px;
-}
-
-.amber {
-  background: #fff7df;
-  color: #9a6700;
-}
-
-.rose {
-  background: #fff0f2;
-  color: #be123c;
-}
-
-.green {
-  background: #eafaf3;
-  color: #047857;
 }
 
 .controls {
@@ -548,7 +479,7 @@
 }
 
 .result h3 {
-  margin: 12px 0 8px;
+  margin: 0 0 8px;
   color: var(--ink);
   font-size: 16px;
 }
@@ -638,7 +569,7 @@
   }
 
   .hero {
-    padding-top: 58px;
+    padding-top: 48px;
   }
 
   .entryGrid,
@@ -658,10 +589,6 @@
 
   .h1 {
     font-size: 40px;
-  }
-
-  .lead {
-    font-size: 16px;
   }
 
   .cta {

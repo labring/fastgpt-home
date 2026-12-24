@@ -1165,7 +1165,6 @@ export default function BenchmarkPage({ initialView = 'benchmark' }: { initialVi
                 }}
               >
                 <h2 id="consult-title">预约免费 POC</h2>
-                <p className={styles.note}>留下联系方式，顾问会根据你的文档和权限场景安排评测。</p>
                 <label>
                   姓名
                   <input
@@ -1291,19 +1290,9 @@ function BenchmarkOverview({
     <>
       <section className={styles.hero}>
         <div className={styles.inner}>
-          <div className={styles.crumb}>
-            <a href="/">首页</a>
-            <span>/</span>
-            <span>企业知识库 RAG 评测</span>
-          </div>
           <div className={styles.gridHero}>
             <div>
-              <span className={styles.eyebrow}>FastGPT knowledge engineering</span>
               <h1 className={styles.h1}>企业 AI 知识库评测：你的 RAG 系统能让全公司放心用吗？</h1>
-              <p className={styles.lead}>
-                企业知识库选型既要看公开集硬指标，也要经得起内部制度实战。我们用 5
-                个中英公开数据集完成 3,750 次查询，并用差旅制度测试员工查询、财务复核与管理员排障。
-              </p>
               <div className={styles.actions}>
                 <a
                   className={styles.btn + ' ' + styles.dark}
@@ -1336,9 +1325,6 @@ function BenchmarkOverview({
             <article className={styles.entry}>
               <div>
                 <h3>从个人好用到全公司共用</h3>
-                <p>
-                  跨部门统一答复、文件级角色权限隔离，以及第二位管理员接手更新的成本都要纳入验收。
-                </p>
               </div>
               <div className={styles.links}>
                 <a className={styles.link} href="/compare/workbuddy-vs-fastgpt">
@@ -1352,9 +1338,6 @@ function BenchmarkOverview({
             <article className={styles.entry}>
               <div>
                 <h3>直接核对四平台检索实测</h3>
-                <p>
-                  同一套题集看清各平台开重排前后的真实涨跌，再对照私有化联调与版本升级各自归谁负责。
-                </p>
               </div>
               <div className={styles.links}>
                 <a className={styles.link} href="#live-benchmark">
@@ -1373,28 +1356,17 @@ function BenchmarkOverview({
           <div className={styles.head}>
             <div>
               <h2 className={styles.title}>企业知识库上线的三个常见瓶颈</h2>
-              <p className={styles.sub}>
-                检索模式、旧版干扰与权限隔离决定了知识库能否进入生产流程。
-              </p>
             </div>
           </div>
           <div className={styles.cards}>
             <article className={styles.card}>
-              <span className={styles.badge}>检索开关影响大</span>
               <h3>换个检索模式，得分差出十几个点</h3>
-              <p>
-                纯向量、混合检索、混合加重排跑出来是三套成绩。配置重排权重前需要按真实题集压测。
-              </p>
             </article>
             <article className={styles.card}>
-              <span className={styles.badge + ' ' + styles.amber}>旧版干扰</span>
               <h3>废止制度没退场，员工拿过期标准报销</h3>
-              <p>停用旧集合并为同一正文挂多条索引，才能让新旧生效区间各自回到正确答案。</p>
             </article>
             <article className={styles.card}>
-              <span className={styles.badge + ' ' + styles.rose}>权限与排障</span>
               <h3>敏感附件藏不住，答错也追不到源头</h3>
-              <p>文件级权限、版本号与召回切片日志需要一起配置，提示词无法代替检索入口的隔离。</p>
             </article>
           </div>
         </div>
@@ -1404,9 +1376,6 @@ function BenchmarkOverview({
           <div className={styles.head}>
             <div>
               <h2 className={styles.title}>RAG 检索实测全榜</h2>
-              <p className={styles.sub}>
-                切换数据集、检索模式和排序指标，查看 15 套配置的完整指标与质量速度分布。
-              </p>
             </div>
           </div>
           <div className={styles.controls}>
@@ -1526,7 +1495,9 @@ function BenchmarkOverview({
                   >
                     <td className={styles.mono}>{String(i + 1).padStart(2, '0')}</td>
                     <td>
-                      <strong>{r.track}</strong> <span className={styles.badge}>{r.mode}</span>
+                      <strong>
+                        {r.track} · {r.mode}
+                      </strong>
                     </td>
                     <td className={styles.mono + ' ' + (r.ndcg === maxN ? styles.best : '')}>
                       {format(r.ndcg)}
@@ -1547,10 +1518,6 @@ function BenchmarkOverview({
               </tbody>
             </table>
           </div>
-          <p className={styles.note}>
-            公开基准集来源包括 BEIR-SciFact、LegalBench-RAG、MLDR、MultiHop-RAG 与
-            T2Retrieval。生产环境请用自有文档复测。
-          </p>
         </div>
       </section>
       <section className={styles.section}>
@@ -1558,7 +1525,6 @@ function BenchmarkOverview({
           <div className={styles.head}>
             <div>
               <h2 className={styles.title}>一份差旅制度连测四道关</h2>
-              <p className={styles.sub}>切换考题与登录身份，对照常见翻车点和过线标准。</p>
             </div>
           </div>
           <div className={styles.sandbox}>
@@ -1594,11 +1560,11 @@ function BenchmarkOverview({
             </div>
             <div className={styles.sandboxPanel}>
               <div className={styles.query}>
-                <strong>「{cases[caseIndex][0]}」</strong>
-                <span className={styles.badge}>{role}视角</span>
+                <strong>
+                  「{cases[caseIndex][0]}」 · {role}
+                </strong>
               </div>
               <div className={styles.result + ' ' + styles.fail}>
-                <span className={styles.badge + ' ' + styles.rose}>常见翻车点</span>
                 <h3>没做治理时的典型翻车</h3>
                 <p>
                   {caseIndex === 2
@@ -1607,7 +1573,6 @@ function BenchmarkOverview({
                 </p>
               </div>
               <div className={styles.result + ' ' + styles.pass}>
-                <span className={styles.badge + ' ' + styles.green}>过线标准</span>
                 <h3>{role}过线标准</h3>
                 <p>{cases[caseIndex][1]} 当前角色需要同时验证答案、原文依据和权限表现。</p>
               </div>
@@ -1619,9 +1584,6 @@ function BenchmarkOverview({
         <div className={styles.inner}>
           <div className={styles.cta}>
             <h2>用你的文档做一次真实 POC</h2>
-            <p>
-              带上制度、产品手册和权限角色，我们按同一套题集跑检索、回测和交接，给出可复核的选型证据。
-            </p>
             <div className={styles.actions}>
               <a className={styles.btn} href="/contact?topic=私有化部署" data-consult="true">
                 预约免费 POC →
@@ -1654,9 +1616,7 @@ function ComparisonView({
 }) {
   const data = {
     workbuddy: {
-      eyebrow: 'WORKBUDDY + IMA / FASTGPT',
       title: 'WorkBuddy + ima 对比 FastGPT：企业知识库选型',
-      desc: '日常文档整理与写稿留在 WorkBuddy，跨部门统一答复、文件级角色权限隔离与企业协作发布交给 FastGPT.',
       steps: [
         ['01', '个人效率', 'WorkBuddy + ima 适合临时整理资料、写稿与个人工作流。'],
         ['02', '团队共用', 'FastGPT 把权限、引用、版本与多渠道发布纳入同一条链路。'],
@@ -1664,9 +1624,7 @@ function ComparisonView({
       ]
     },
     deepseek: {
-      eyebrow: 'DEEPSEEK / KNOWLEDGE BASE',
       title: 'DeepSeek 企业知识库三种搭法：自建与 FastGPT 对比',
-      desc: '锁定同一版 DeepSeek 模型，对比直接问文件、调 API 自建 RAG 与 FastGPT 接入三条路径的重复操作和研发维护模块。',
       steps: [
         ['01', '直接问文件', '适合一次性查档，权限、版本和回归测试由人工承担。'],
         ['02', 'API 自建 RAG', '需要长期维护分块、检索、日志、权限和升级。'],
@@ -1674,9 +1632,7 @@ function ComparisonView({
       ]
     },
     dify: {
-      eyebrow: 'DIFY / FASTGPT',
       title: 'Dify 对比 FastGPT：检索实测、私有部署与原厂支持',
-      desc: '把插件生态、细粒度知识库维护、同轮 RAG 检索成绩与工单排障流程放进同一份采购评审。',
       steps: [
         ['01', '检索质量', '固定题集对比 Emb、Hybrid 与 Hybrid+Rerank 三种模式。'],
         ['02', '部署边界', '分别确认环境联调、版本升级、模型调用和安全补丁责任。'],
@@ -1696,14 +1652,7 @@ function ComparisonView({
     <>
       <section className={styles.hero}>
         <div className={styles.inner}>
-          <div className={styles.crumb}>
-            <a href="/benchmark">知识库 Benchmark</a>
-            <span>/</span>
-            <span>{data.eyebrow}</span>
-          </div>
-          <span className={styles.eyebrow}>{data.eyebrow}</span>
           <h1 className={styles.h1}>{data.title}</h1>
-          <p className={styles.lead}>{data.desc}</p>
           <div className={styles.actions}>
             <a
               className={styles.btn + ' ' + styles.dark}
@@ -1723,7 +1672,6 @@ function ComparisonView({
           <div className={styles.head}>
             <div>
               <h2 className={styles.title}>三步看清上线路径</h2>
-              <p className={styles.sub}>每一步都有可复测的边界与验收证据。</p>
             </div>
           </div>
           <div className={styles.steps}>
@@ -1743,7 +1691,6 @@ function ComparisonView({
             <div className={styles.head}>
               <div>
                 <h2 className={styles.title}>自建 RAG 会长期维护哪些模块？</h2>
-                <p className={styles.sub}>勾选生产治理项，查看研发团队需要持续承担的工程范围。</p>
               </div>
             </div>
             <div className={styles.chartGrid}>
@@ -1767,10 +1714,6 @@ function ComparisonView({
                     ? '当前属于轻量查档场景'
                     : '若走 API 自建，研发需长期维护这 ' + checks.length + ' 块工程'}
                 </h3>
-                <p>
-                  这些模块都会进入上线后的长期维护清单。FastGPT 接入 DeepSeek
-                  后可配置现成能力，把研发精力留给业务系统。
-                </p>
               </aside>
             </div>
           </div>
@@ -1782,7 +1725,6 @@ function ComparisonView({
             <div className={styles.head}>
               <div>
                 <h2 className={styles.title}>采购评审四问</h2>
-                <p className={styles.sub}>把支持边界写进合同，避免上线后重复解释与工单转交。</p>
               </div>
             </div>
             <div className={styles.tableWrap}>
@@ -1829,7 +1771,6 @@ function ComparisonView({
         <div className={styles.inner}>
           <div className={styles.cta}>
             <h2>带真实业务文档来验收</h2>
-            <p>用同一份题集、同一套权限角色和同一条支持责任链，比较平台是否适合生产。</p>
             <div className={styles.actions}>
               <a className={styles.btn} href="/contact?topic=私有化部署" data-consult="true">
                 预约免费 POC →

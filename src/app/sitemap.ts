@@ -71,6 +71,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   if (currentSiteVariant === 'cn') {
     addEntry(getOwnedLocaleUrl('zh', '/videos'), undefined, true);
     addEntry(getOwnedLocaleUrl('zh', '/wiki'), new Date('2026-09-21'), true);
+    for (const path of [
+      '/benchmark',
+      '/compare/workbuddy-vs-fastgpt',
+      '/compare/deepseek-knowledge-base',
+      '/compare/dify-vs-fastgpt'
+    ]) {
+      addEntry(getOwnedLocaleUrl('zh', path), undefined, true);
+    }
   }
 
   for (const locale of contactPublishedLocaleCodes.filter((locale) =>

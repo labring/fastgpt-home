@@ -54,7 +54,7 @@ export function getBenchmarkMetadata(view: View): Metadata {
 export default async function BenchmarkRoute({ view = 'benchmark' }: { view?: View }) {
   const dict = await getDictionary('zh');
   return (
-    <div className="home overflow-x-hidden comparison-page-shell benchmark-page-shell">
+    <div className="home overflow-x-hidden benchmark-page-shell">
       <HomeThemeFix />
       <Navbar links={dict.links} t={dict.Home.navCta} locale="zh" variant="comparison" />
       <div className="pointer-events-none mx-auto relative container">

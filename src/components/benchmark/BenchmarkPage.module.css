@@ -16,14 +16,6 @@
   font-family: var(--home-font-sans);
 }
 
-:global(.benchmark-page-shell) {
-  background: #ffffff;
-}
-
-:global(.benchmark-page-shell.comparison-page-shell)::before {
-  display: none;
-}
-
 .shell > *:not(.blobs) {
   position: relative;
   z-index: 1;

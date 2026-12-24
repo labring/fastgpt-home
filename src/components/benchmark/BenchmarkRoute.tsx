@@ -56,7 +56,7 @@ export default async function BenchmarkRoute({ view = 'benchmark' }: { view?: Vi
   return (
     <div className="home overflow-x-hidden benchmark-page-shell">
       <HomeThemeFix />
-      <Navbar links={dict.links} t={dict.Home.navCta} locale="zh" variant="comparison" />
+      <Navbar links={dict.links} t={dict.Home.navCta} locale="zh" />
       <div className="pointer-events-none mx-auto relative container">
         <GradientBlobs />
       </div>

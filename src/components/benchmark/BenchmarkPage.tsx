@@ -1044,18 +1044,12 @@ const datasets: Record<string, { name: string; takeaway: string; rows: Row[] }> 
     ]
   }
 };
-const views: Array<{ id: View; label: string; href: string }> = [
-  { id: 'benchmark', label: '01 总览 /benchmark', href: '/benchmark' },
-  { id: 'workbuddy', label: '02 WorkBuddy + ima', href: '/compare/workbuddy-vs-fastgpt' },
-  { id: 'deepseek', label: '03 DeepSeek 三种搭法', href: '/compare/deepseek-knowledge-base' },
-  { id: 'dify', label: '04 Dify 对比页', href: '/compare/dify-vs-fastgpt' }
-];
 const format = (n: number) => n.toFixed(2) + '%';
 const extrema = (list: Row[], key: keyof Row, min = false) =>
   (min ? Math.min : Math.max)(...list.map((r) => Number(r[key])));
 
 export default function BenchmarkPage({ initialView = 'benchmark' }: { initialView?: View }) {
-  const [view, setView] = useState<View>(initialView);
+  const view = initialView;
   const [dataset, setDataset] = useState('macro');
   const [mode, setMode] = useState<'all' | Mode>('all');
   const [sort, setSort] = useState<{ key: keyof Row; dir: 'asc' | 'desc' }>({
@@ -1080,11 +1074,6 @@ export default function BenchmarkPage({ initialView = 'benchmark' }: { initialVi
         ),
     [current, mode, sort]
   );
-  const switchView = (next: View) => {
-    setView(next);
-    window.history.replaceState({}, '', views.find((v) => v.id === next)?.href || '/benchmark');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
   const toggle = (key: string) =>
     setChecks((old) => (old.includes(key) ? old.filter((v) => v !== key) : old.concat(key)));
   const copy = async () => {
@@ -1110,25 +1099,6 @@ export default function BenchmarkPage({ initialView = 'benchmark' }: { initialVi
         }
       }}
     >
-      <div className={styles.bar}>
-        <div className={styles.barIn}>
-          <div className={styles.tabs} role="tablist">
-            {views.map((v) => (
-              <button
-                key={v.id}
-                type="button"
-                role="tab"
-                aria-selected={view === v.id}
-                className={styles.tab + ' ' + (view === v.id ? styles.tabActive : '')}
-                onClick={() => switchView(v.id)}
-              >
-                {v.label}
-              </button>
-            ))}
-          </div>
-          <span className={styles.url}>fastgpt.cn{views.find((v) => v.id === view)?.href}</span>
-        </div>
-      </div>
       <main>
         {view === 'benchmark' ? (
           <BenchmarkOverview

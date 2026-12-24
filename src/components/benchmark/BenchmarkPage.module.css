@@ -27,24 +27,6 @@
   padding: 0 32px;
 }
 
-.bar {
-  border-bottom: 1px solid var(--line);
-  background: rgba(255, 255, 255, 0.78);
-  backdrop-filter: blur(16px);
-}
-
-.barIn {
-  width: min(100%, 1280px);
-  min-height: 64px;
-  margin: 0 auto;
-  padding: 10px 32px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-}
-
-.tabs,
 .pills,
 .actions,
 .links {
@@ -53,7 +35,6 @@
   gap: 8px;
 }
 
-.tab,
 .pill {
   border: 1px solid transparent;
   border-radius: 999px;
@@ -66,13 +47,11 @@
   transition: color 180ms ease, background 180ms ease, border-color 180ms ease, transform 180ms ease;
 }
 
-.tab:hover,
 .pill:hover {
   color: var(--ink);
   background: var(--surface-soft);
 }
 
-.tab:focus-visible,
 .pill:focus-visible,
 .btn:focus-visible,
 .table th button:focus-visible,
@@ -81,7 +60,6 @@
   outline-offset: 3px;
 }
 
-.tabActive,
 .pillActive {
   border-color: rgba(59, 130, 246, 0.18);
   background: var(--surface-blue);
@@ -89,15 +67,9 @@
   font-weight: 600;
 }
 
-.tab:active,
 .pill:active,
 .btn:active {
   transform: translateY(1px);
-}
-
-.url {
-  color: var(--muted);
-  font: 11px ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 .hero {
@@ -660,20 +632,9 @@
 }
 
 @media (max-width: 640px) {
-  .inner,
-  .barIn {
+  .inner {
     padding-right: 16px;
     padding-left: 16px;
-  }
-
-  .barIn {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 8px;
-  }
-
-  .url {
-    display: none;
   }
 
   .hero {
@@ -713,7 +674,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .tab,
   .pill,
   .btn,
   .tip {

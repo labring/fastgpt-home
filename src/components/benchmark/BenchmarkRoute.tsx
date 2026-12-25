@@ -1,12 +1,12 @@
 import type { Metadata } from 'next';
 import Footer from '@/components/home/Footer';
-import GradientBlobs from '@/components/home/GradientBlobs';
 import HomeThemeFix from '@/components/home/HomeThemeFix';
 import Navbar from '@/components/home/Navbar';
 import { getDictionary } from '@/lib/i18n';
 import { getAlternates, getRobotsPolicy, localeMap } from '@/lib/seo';
 import { getOwnedLocaleUrl } from '@/lib/siteRouting';
 import BenchmarkPage from './BenchmarkPage';
+import styles from './BenchmarkPage.module.css';
 
 type View = 'benchmark' | 'workbuddy' | 'deepseek' | 'dify';
 const meta: Record<View, { title: string; description: string; path: string }> = {
@@ -57,11 +57,10 @@ export default async function BenchmarkRoute({ view = 'benchmark' }: { view?: Vi
     <div className="home overflow-x-hidden benchmark-page-shell">
       <HomeThemeFix />
       <Navbar links={dict.links} t={dict.Home.navCta} locale="zh" />
-      <div className="pointer-events-none mx-auto relative container">
-        <GradientBlobs />
-      </div>
       <BenchmarkPage initialView={view} />
-      <Footer t={dict.Home.footer} locale="zh" />
+      <div className={styles.footerNormalize}>
+        <Footer t={dict.Home.footer} locale="zh" />
+      </div>
     </div>
   );
 }

@@ -14,6 +14,7 @@ const {
   writeCloudflareWorker,
   writeNginxRedirectMap
 } = require('./lib/redirects');
+const { verifyContainerPublication } = require('./verify-url-alias-blackbox');
 
 const ROOT = path.resolve(__dirname, '..');
 
@@ -254,6 +255,22 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
       path.join(outDir, 'industry', 'biomed-d001-c001-f001.html'),
       '<h1>Industry Article</h1>'
     );
+    fs.writeFileSync(
+      path.join(outDir, 'industry', 'finance-d001-c040-f001.html'),
+      '<h1>Finance Industry Article</h1>'
+    );
+    const migratedFinSuffixes = fs
+      .readdirSync(path.join(ROOT, 'src', 'content', 'industry', 'zh'))
+      .filter((name) => name.startsWith('finace-') && name.endsWith('.md'))
+      .sort()
+      .map((name) => name.slice('finace-'.length, -'.md'.length));
+    assert.equal(migratedFinSuffixes.length, 1080, 'Expected all 1,080 migrated finace-* slugs');
+    for (const suffix of migratedFinSuffixes) {
+      fs.writeFileSync(
+        path.join(outDir, 'industry', `finace-${suffix}.html`),
+        `<h1>Industry finace-${suffix}</h1>`
+      );
+    }
     fs.writeFileSync(
       path.join(outDir, 'industry', 'index-layout', 'index.html'),
       '<h1>Industry Index Layout</h1>'
@@ -500,6 +517,34 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
     // 5. Canonical lowercase FAQ stays HTTP 200.
     const canonicalRes = await httpGet(port, '/faq/what-does-ai-inference-speed');
     assert.equal(canonicalRes.status, 200);
+
+    // 6. Legacy /industry/fin-* URLs redirect 1:1 to exported /industry/finace-* pages.
+    for (const suffix of migratedFinSuffixes) {
+      const legacyPath = `/industry/fin-${suffix}`;
+      const expectedTarget = `/industry/finace-${suffix}`;
+      const redirectRes = await httpGet(port, legacyPath);
+      assert.equal(redirectRes.status, 301, `Expected 301 for ${legacyPath}`);
+      assert.equal(redirectRes.location, expectedTarget, `Location mismatch for ${legacyPath}`);
+      const targetRes = await httpGet(port, expectedTarget);
+      assert.equal(targetRes.status, 200, `Expected 200 for ${expectedTarget}`);
+    }
+
+    await verifyContainerPublication({ port }, outDir);
+
+    for (const missingFinPath of [
+      '/industry/fin-does-not-exist?utm_source=baidu',
+      '/industry/fin-D001-c045-f001',
+      '/industry/fin-D001-c045-f001/',
+      '/industry/FIN-d001-c045-f001',
+      '/INDUSTRY/fin-d001-c045-f001',
+      '/industry/fin-',
+      '/industry/fin-d001-c045-f001.html',
+      '/industry/fin-d001-c045-f001/__next._tree.txt?_rsc=test'
+    ]) {
+      const res = await httpGet(port, missingFinPath);
+      assert.equal(res.status, 404, `Expected direct 404 for ${missingFinPath}`);
+      assert.equal(res.location, undefined, `Unexpected redirect for ${missingFinPath}`);
+    }
   } finally {
     if (child && child.exitCode === null) {
       child.kill('SIGTERM');

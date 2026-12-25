@@ -9088,5 +9088,155 @@
     "publicPath": "/reference/self-hosted-document-media-and-upgrade-record",
     "sourceType": "深度场景内容",
     "minutes": 14
+  },
+  {
+    "identity": "en|/compare/custom-sdk-plugin-vs-opensandbox-code-vs-http-matrix",
+    "title": "FastGPT System Tool Plugins, Code Execution Sandbox, Agent OpenSandbox, and HTTP Nodes: Integration Matrix",
+    "description": "FastGPT System Tool Plugins, Code Execution Sandbox, Agent OpenSandbox, and HTTP Nodes: Integration Matrix FastGPT allows private SDK capabilities to be e…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/custom-sdk-plugin-vs-opensandbox-code-vs-http-matrix",
+    "sourceType": "深度场景内容",
+    "minutes": 19
+  },
+  {
+    "identity": "en|/compare/docker-upgrade-env-upload-check-and-citation-domain-migration",
+    "title": "FastGPT Upgrade and Domain Change Matrix: v4.18 Env Migration, Upload Failure Checks, and Legacy Citation URL Compatibility",
+    "description": "FastGPT Upgrade and Domain Change Matrix: v4.18 Env Migration, Upload Failure Checks, and Legacy Citation URL Compatibility FastGPT upgrades from 4.17.x t…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/docker-upgrade-env-upload-check-and-citation-domain-migration",
+    "sourceType": "深度场景内容",
+    "minutes": 18
+  },
+  {
+    "identity": "en|/compare/multi-issue-ticket-split-dedup-and-live-agent-handover-matrix",
+    "title": "FastGPT Public Hotline and Live-Agent Handover Matrix: Multi-Issue Ticket Splitting, Duplicate Merging, and Verified Field Transfer",
+    "description": "FastGPT Public Hotline and Live-Agent Handover Matrix: Multi-Issue Ticket Splitting, Duplicate Merging, and Verified Field Transfer FastGPT uses the conte…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/multi-issue-ticket-split-dedup-and-live-agent-handover-matrix",
+    "sourceType": "深度场景内容",
+    "minutes": 21
+  },
+  {
+    "identity": "en|/compare/outsourced-workflow-edit-vs-chat-log-privacy-and-handover-matrix",
+    "title": "FastGPT Role Separation and Offboarding Matrix: Isolating Workflow Edit Rights from Chat Logs and PendingLeave Resource Handover",
+    "description": "FastGPT Role Separation and Offboarding Matrix: Isolating Workflow Edit Rights from Chat Logs and PendingLeave Resource Handover FastGPT commercial editio…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/outsourced-workflow-edit-vs-chat-log-privacy-and-handover-matrix",
+    "sourceType": "深度场景内容",
+    "minutes": 16
+  },
+  {
+    "identity": "en|/compare/simple-app-vs-workflow-vs-hybrid-chatagent-matrix",
+    "title": "FastGPT Simple Chat Apps vs. Deterministic Workflows vs. Hybrid ChatAgent Sub-Apps: Evolution and Rework Matrix",
+    "description": "FastGPT Simple Chat Apps vs. Deterministic Workflows vs. Hybrid ChatAgent Sub-Apps: Evolution and Rework Matrix FastGPT uses a simple chat app for knowled…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/simple-app-vs-workflow-vs-hybrid-chatagent-matrix",
+    "sourceType": "深度场景内容",
+    "minutes": 20
+  },
+  {
+    "identity": "en|/compare/tool-confirmation-type-validation-and-disambiguation-matrix",
+    "title": "FastGPT Tool-Calling Control Matrix: Read-Only Auto-Run vs. Cancel Confirmation, Leading-Zero Validation, and Tool Disambiguation",
+    "description": "FastGPT Tool-Calling Control Matrix: Read-Only Auto-Run vs. Cancel Confirmation, Leading-Zero Validation, and Tool Disambiguation FastGPT uses the userSel…",
+    "category": "compare",
+    "locale": "en",
+    "publicPath": "/compare/tool-confirmation-type-validation-and-disambiguation-matrix",
+    "sourceType": "深度场景内容",
+    "minutes": 18
+  },
+  {
+    "identity": "en|/guide/hybrid-workflow-and-chatagent-approval-pause-resume",
+    "title": "Hybrid Deterministic Workflows and Read-Only ChatAgents in FastGPT: Cross-Day Approval Resume, State Reset, and Parallel Merge",
+    "description": "Hybrid Deterministic Workflows and Read-Only ChatAgents in FastGPT: Cross-Day Approval Resume, State Reset, and Parallel Merge FastGPT uses formInputResul…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/hybrid-workflow-and-chatagent-approval-pause-resume",
+    "sourceType": "深度场景内容",
+    "minutes": 25
+  },
+  {
+    "identity": "en|/guide/manufacturing-nameplate-vision-manual-citation-and-crosslingual-id",
+    "title": "FastGPT Manufacturing & Auto After-Sales Hub: Nameplate Vision Lookup, PDF Image-Page Citations, and Cross-Lingual Ticket IDs",
+    "description": "FastGPT Manufacturing & Auto After-Sales Hub: Nameplate Vision Lookup, PDF Image-Page Citations, and Cross-Lingual Ticket IDs FastGPT receives technician-…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/manufacturing-nameplate-vision-manual-citation-and-crosslingual-id",
+    "sourceType": "深度场景内容",
+    "minutes": 15
+  },
+  {
+    "identity": "en|/guide/multi-department-app-api-key-billing-and-rotation",
+    "title": "Governing App-Scoped API Keys Across Shared FastGPT Instances: Department Usage Filtering and Zero-Downtime Rotation",
+    "description": "Governing App-Scoped API Keys Across Shared FastGPT Instances: Department Usage Filtering and Zero-Downtime Rotation FastGPT provides app-scoped API keys…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/multi-department-app-api-key-billing-and-rotation",
+    "sourceType": "深度场景内容",
+    "minutes": 26
+  },
+  {
+    "identity": "en|/guide/publish-workflow-as-mcp-server-and-refresh-tool-schemas",
+    "title": "Publishing FastGPT Workflows as MCP Servers and Managing Direct MCP Toolsets: Schema Refresh and Employee Auth Passthrough",
+    "description": "Publishing FastGPT Workflows as MCP Servers and Managing Direct MCP Toolsets: Schema Refresh and Employee Auth Passthrough FastGPT can expose an inventory…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/publish-workflow-as-mcp-server-and-refresh-tool-schemas",
+    "sourceType": "深度场景内容",
+    "minutes": 26
+  },
+  {
+    "identity": "en|/guide/rag-latency-waterfall-version-rollback-and-regression-hub",
+    "title": "FastGPT Observability and Controlled Release Hub: Retrieval Latency Waterfalls, Prompt Version Rollback, and Downvoted Chat Regression",
+    "description": "FastGPT Observability and Controlled Release Hub: Retrieval Latency Waterfalls, Prompt Version Rollback, and Downvoted Chat Regression FastGPT Commercial…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/rag-latency-waterfall-version-rollback-and-regression-hub",
+    "sourceType": "深度场景内容",
+    "minutes": 17
+  },
+  {
+    "identity": "en|/guide/sdk-upload-poll-indexed-and-openai-compatibility-hub",
+    "title": "FastGPT Official SDK and OpenAPI Hub: Dataset Upload Polling, Interactive Resume, and OpenAI SDK Migration",
+    "description": "FastGPT Official SDK and OpenAPI Hub: Dataset Upload Polling, Interactive Resume, and OpenAI SDK Migration FastGPT v4.18.0 introduced official SDK support…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/sdk-upload-poll-indexed-and-openai-compatibility-hub",
+    "sourceType": "深度场景内容",
+    "minutes": 18
+  },
+  {
+    "identity": "en|/guide/sse-proxy-buffering-and-embed-session-isolation",
+    "title": "FastGPT Streaming and Web Embed Troubleshooting Hub: Fixing Proxy SSE Buffering, Visitor Session Isolation, and Error Layers",
+    "description": "FastGPT Streaming and Web Embed Troubleshooting Hub: Fixing Proxy SSE Buffering, Visitor Session Isolation, and Error Layers FastGPT troubleshooting shoul…",
+    "category": "troubleshoot",
+    "locale": "en",
+    "publicPath": "/guide/sse-proxy-buffering-and-embed-session-isolation",
+    "sourceType": "深度场景内容",
+    "minutes": 17
+  },
+  {
+    "identity": "en|/reference/app-key-rotation-mcp-refresh-and-version-rollback-record",
+    "title": "FastGPT App API Key Rotation, MCP Schema Refresh, and Workflow Version Rollback Runbook Record",
+    "description": "FastGPT App API Key Rotation, MCP Schema Refresh, and Workflow Version Rollback Runbook Record This runbook supports three controlled production changes i…",
+    "category": "reference",
+    "locale": "en",
+    "publicPath": "/reference/app-key-rotation-mcp-refresh-and-version-rollback-record",
+    "sourceType": "深度场景内容",
+    "minutes": 16
+  },
+  {
+    "identity": "en|/reference/bare-server-restore-drill-and-enterprise-rollout-checklist",
+    "title": "FastGPT Bare-Server Disaster Recovery Drill and Pilot-to-Enterprise Production Readiness Record",
+    "description": "FastGPT Bare-Server Disaster Recovery Drill and Pilot-to-Enterprise Production Readiness Record FastGPT disaster recovery begins by pointing PGURL and MIL…",
+    "category": "reference",
+    "locale": "en",
+    "publicPath": "/reference/bare-server-restore-drill-and-enterprise-rollout-checklist",
+    "sourceType": "深度场景内容",
+    "minutes": 12
   }
 ]

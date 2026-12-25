@@ -1,5 +1,4 @@
 import Image from 'next/image';
-import Link from 'next/link';
 
 import ContentSidebarCta, { type ContentSidebarCtaCopy } from '@/components/ContentSidebarCta';
 import guideStyles from '@/components/guide/GuideArticlePage.module.css';
@@ -60,9 +59,9 @@ export default function GuideArticlePage({
           className={`${techStyles.breadcrumbs} ${guideStyles.breadcrumbs}`}
           aria-label={labels.breadcrumb}
         >
-          <Link href={getDefaultLocalePath(locale)}>{labels.home}</Link>
+          <a href={getDefaultLocalePath(locale)}>{labels.home}</a>
           <span aria-hidden="true">/</span>
-          <Link href={getGuideReviewPath(locale)}>{labels.guide}</Link>
+          <a href={getGuideReviewPath(locale)}>{labels.guide}</a>
           <span aria-hidden="true">/</span>
           <span aria-current="page">{document.source.h1}</span>
         </nav>
@@ -109,17 +108,17 @@ export default function GuideArticlePage({
                 </div>
                 <div className={techStyles.relatedList}>
                   {relatedLinks.map((link) => (
-                    <Link className={techStyles.relatedLink} href={link.target} key={link.target}>
+                    <a className={techStyles.relatedLink} href={link.target} key={link.target}>
                       {link.label}
                       <span aria-hidden="true">↗</span>
-                    </Link>
+                    </a>
                   ))}
                 </div>
               </section>
             )}
             <nav aria-label={labels.back}>
               <p className={techStyles.returnLink}>
-                <Link href={getGuideReviewPath(locale)}>{labels.back}</Link>
+                <a href={getGuideReviewPath(locale)}>{labels.back}</a>
               </p>
             </nav>
           </article>

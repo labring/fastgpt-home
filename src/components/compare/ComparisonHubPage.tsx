@@ -1,5 +1,4 @@
 import Image from 'next/image';
-import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import type { CompareLocale } from '@/content/competitor';
 import { getComparisonPagesForLocale } from '@/content/competitor';
@@ -49,10 +48,10 @@ export default function ComparisonHubPage({ locale }: { locale: CompareLocale })
             <p>{copy.relatedDescription}</p>
             <div className="comparison-hub-mini-grid">
               {featuredPages.map((page) => (
-                <Link href={getHubPageHref(locale, page.slug)} key={page.slug} className="comparison-hub-mini-card">
+                <a href={getHubPageHref(locale, page.slug)} key={page.slug} className="comparison-hub-mini-card">
                   <span>{page.title}</span>
                   <ArrowRight aria-hidden="true" size={16} />
-                </Link>
+                </a>
               ))}
             </div>
           </div>
@@ -61,7 +60,7 @@ export default function ComparisonHubPage({ locale }: { locale: CompareLocale })
 
       <section className="comparison-hub-grid" aria-label={copy.compareLabel}>
         {pages.map((page, index) => (
-          <Link
+          <a
             href={getHubPageHref(locale, page.slug)}
             className="comparison-hub-card"
             key={page.slug}
@@ -84,7 +83,7 @@ export default function ComparisonHubPage({ locale }: { locale: CompareLocale })
                 <ArrowRight aria-hidden="true" size={15} />
               </span>
             </div>
-          </Link>
+          </a>
         ))}
       </section>
     </div>

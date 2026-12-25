@@ -1,5 +1,3 @@
-import Link from 'next/link';
-
 import { guideBuildEntries, type GuidePublicationGroup } from '@/content/guides/registry';
 import { getGuideReviewPath, type GuidePublishedLocale } from '@/lib/guideSeo';
 import { getDefaultLocalePath } from '@/lib/localizedRoutes';
@@ -76,7 +74,7 @@ export default function GuideHubPage({ locale }: { locale: GuidePublishedLocale 
         <nav aria-label={copy.breadcrumbGuide} className={styles.breadcrumb}>
           <ol>
             <li>
-              <Link href={getDefaultLocalePath(locale)}>{copy.breadcrumbHome}</Link>
+              <a href={getDefaultLocalePath(locale)}>{copy.breadcrumbHome}</a>
             </li>
             <li aria-current="page">{copy.breadcrumbGuide}</li>
           </ol>
@@ -105,7 +103,7 @@ export default function GuideHubPage({ locale }: { locale: GuidePublishedLocale 
                       className={index === 0 ? styles.featuredCardItem : undefined}
                       key={entry.slug}
                     >
-                      <Link
+                      <a
                         className={styles.card + (index === 0 ? ' ' + styles.featuredCard : '')}
                         href={getGuideReviewPath(locale, entry.slug)}
                       >
@@ -121,7 +119,7 @@ export default function GuideHubPage({ locale }: { locale: GuidePublishedLocale 
                           {copy.readGuide}
                           <span aria-hidden="true">↗</span>
                         </span>
-                      </Link>
+                      </a>
                     </li>
                   );
                 })}

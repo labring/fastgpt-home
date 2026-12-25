@@ -1,5 +1,4 @@
 import type { ComponentProps } from 'react';
-import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowUpRight } from 'lucide-react';
 import ContentSidebarCta, { type ContentSidebarCtaCopy } from '@/components/ContentSidebarCta';
@@ -99,9 +98,9 @@ export default function TechArticlePage({
         <div className={styles.container}>
           {showBreadcrumbs && (
             <nav className={styles.breadcrumbs} aria-label={copy.breadcrumbs}>
-              <Link href={homeHref}>FastGPT</Link>
+              <a href={homeHref}>FastGPT</a>
               <span aria-hidden="true">/</span>
-              <Link href={hubHref}>{copy.hubName}</Link>
+              <a href={hubHref}>{copy.hubName}</a>
               <span aria-hidden="true">/</span>
               <span aria-current="page">{article.title}</span>
             </nav>
@@ -149,13 +148,13 @@ export default function TechArticlePage({
               {article.stageReturn && (
                 <nav aria-label={locale === 'zh' ? '返回问题清单' : 'Return to issue list'}>
                   <p className={styles.returnLink}>
-                    <Link
+                    <a
                       data-stage-return
                       href={getTechnicalReviewPath(locale, article.stageReturn.path)}
                     >
                       {locale === 'zh' ? '返回问题清单：' : 'Back to issue list: '}
                       {article.stageReturn.title}
-                    </Link>
+                    </a>
                   </p>
                 </nav>
               )}
@@ -186,7 +185,7 @@ export default function TechArticlePage({
                   </div>
                   <div className={styles.relatedList}>
                     {relatedArticles.map((relatedArticle) => (
-                      <Link
+                      <a
                         className={styles.relatedLink}
                         href={getTechnicalReviewPath(locale, getTechEntryPath(relatedArticle))}
                         key={relatedArticle.slug}
@@ -198,7 +197,7 @@ export default function TechArticlePage({
                           {relatedArticle.title}
                         </span>
                         <ArrowUpRight strokeWidth={1.8} aria-hidden="true" />
-                      </Link>
+                      </a>
                     ))}
                   </div>
                 </section>
@@ -210,14 +209,14 @@ export default function TechArticlePage({
                   </div>
                   <div className={styles.relatedList}>
                     {article.relatedLinks.map((relatedLink) => (
-                      <Link
+                      <a
                         className={styles.relatedLink}
                         href={relatedLink.target}
                         key={relatedLink.target}
                       >
                         <span>{relatedLink.label}</span>
                         <ArrowUpRight strokeWidth={1.8} aria-hidden="true" />
-                      </Link>
+                      </a>
                     ))}
                   </div>
                 </section>

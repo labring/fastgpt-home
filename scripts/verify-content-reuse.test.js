@@ -73,6 +73,30 @@ test('the shared navbar links directly to static pages', () => {
   }
 });
 
+test('MarkdownContent renders internal and external links as native anchors', () => {
+  const React = require('react');
+  const { renderToStaticMarkup } = require('react-dom/server');
+  const load = loader({
+    'next/navigation': { usePathname: () => '/', useParams: () => ({}) },
+    '@/components/tech-center/InteractiveModule': () => null
+  });
+  const MarkdownContent = load('@/components/tech-center/MarkdownContent').default;
+  const markdownHtml = renderToStaticMarkup(
+    React.createElement(MarkdownContent, {
+      locale: 'zh',
+      title: 'Test',
+      markdown: '[Pricing](/price) [Section](#details) [Docs](https://example.com)'
+    })
+  );
+  assert.match(markdownHtml, /<a href="\/price">Pricing<\/a>/);
+  assert.match(markdownHtml, /<a href="#details">Section<\/a>/);
+  assert.match(
+    markdownHtml,
+    /<a href="https:\/\/example\.com" target="_blank" rel="noopener noreferrer">Docs<\/a>/
+  );
+  assert.doesNotMatch(markdownHtml, /\bprefetch=/);
+});
+
 test('self-contained articles keep their own navigation and layout', () => {
   const React = require('react');
   const { renderToStaticMarkup } = require('react-dom/server');

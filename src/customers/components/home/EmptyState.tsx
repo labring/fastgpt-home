@@ -1,6 +1,4 @@
 'use client';
-
-import Link from 'next/link';
 import { Search as MagnifyingGlassIcon } from 'lucide-react';
 import { getConsultationLinkProps } from '@customers/lib/consultation';
 
@@ -21,7 +19,7 @@ export default function EmptyState() {
       <p className="text-base text-[#646a73]  max-w-md mx-auto mb-8 px-4 leading-relaxed">
         没找到合适案例？提交业务需求，专家将在 1 天内联系你，协助匹配可落地的 AI 解决方案。
       </p>
-      <Link
+      <a
         {...consultationLink}
         className="group relative inline-flex items-center justify-center px-8 py-3.5 text-base font-bold text-white bg-brand-600 hover:bg-brand-700 active:bg-brand-900 rounded-full transition-all shadow-[0_4px_14px_rgba(37,99,235,0.3)] hover:shadow-[0_6px_20px_rgba(37,99,235,0.4)] hover:-translate-y-0.5 overflow-hidden cursor-pointer"
       >
@@ -42,7 +40,7 @@ export default function EmptyState() {
           </svg>
         </span>
         <div className="absolute inset-0 h-full w-[200%] bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:animate-[shimmer_1.5s_infinite] -skew-x-12"></div>
-      </Link>
+      </a>
     </div>
   );
 }

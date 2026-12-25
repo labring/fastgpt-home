@@ -1,5 +1,4 @@
 import Image from 'next/image';
-import Link from 'next/link';
 import { ArrowDownRight, ArrowLeft, ArrowRight, ExternalLink } from 'lucide-react';
 import type { ComparisonPage as ComparisonPageData, MarkdownBlock } from '@/content/competitor';
 import { getDefaultLocalePath, getFaqPath } from '@/lib/localizedRoutes';
@@ -55,10 +54,10 @@ export default function ComparisonPage({ page }: { page: ComparisonPageData }) {
       )}
       <div className="comparison-page-inner">
         <div className="comparison-topline">
-          <Link href={getFaqPath(page.lang)} className="comparison-back-link">
+          <a href={getFaqPath(page.lang)} className="comparison-back-link">
             <ArrowLeft aria-hidden="true" size={15} />
             <span>{copy.backLabel}</span>
-          </Link>
+          </a>
           <span className="comparison-topline-code">FASTGPT / COMPARE</span>
         </div>
 

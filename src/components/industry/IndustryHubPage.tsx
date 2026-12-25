@@ -1,5 +1,3 @@
-import Link from 'next/link';
-
 import guideStyles from '@/components/guide/GuideHubPage.module.css';
 import type { IndustryLocale } from '@/lib/industryContent';
 import type { IndustryAreaCounts, IndustrySummary } from '@/lib/industryListing';
@@ -43,7 +41,7 @@ export default function IndustryHubPage({
         <nav aria-label={copy.industry} className={guideStyles.breadcrumb}>
           <ol>
             <li>
-              <Link href={getReviewLocalePath(locale)}>{copy.home}</Link>
+              <a href={getReviewLocalePath(locale)}>{copy.home}</a>
             </li>
             <li aria-current="page">{copy.industry}</li>
           </ol>

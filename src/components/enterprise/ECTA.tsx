@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { FaArrowRight } from 'react-icons/fa6';
 import { NormalSection } from '.';
@@ -15,7 +14,7 @@ const ECTA = ({ locale }: Props) => {
 
   return (
     <NormalSection id="ECTA" title={ctaLocale.title} description={ctaLocale.description}>
-      <Link
+      <a
         href={commercial}
         className="my-8 flex justify-center"
         {...(isContactHref(commercial)
@@ -30,7 +29,7 @@ const ECTA = ({ locale }: Props) => {
           {ctaLocale.link}
           <FaArrowRight className="text-base" />
         </Button>
-      </Link>
+      </a>
     </NormalSection>
   );
 };

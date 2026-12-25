@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { ArrowUpRight, Home, Search } from 'lucide-react';
 import FastGPTLogo from '@/components/home/FastGPTLogo';
 import HomeThemeFix from '@/components/home/HomeThemeFix';
@@ -56,7 +55,7 @@ function NotFoundContent({ lang }: { lang: LocaleCode }) {
       className={`not-found-locale not-found-locale-${lang} mx-auto hidden min-h-[100svh] w-full max-w-[1280px] flex-col px-4 py-6 md:px-8`}
     >
       <header className="flex items-center justify-between">
-        <Link
+        <a
           href={getDefaultLocalePath(lang)}
           className="flex items-center gap-2"
           aria-label="FastGPT"
@@ -72,7 +71,7 @@ function NotFoundContent({ lang }: { lang: LocaleCode }) {
           >
             FastGPT
           </span>
-        </Link>
+        </a>
         <CloudEntryLink
           source="not_found_start"
           targetUrl={startUrl}
@@ -126,17 +125,17 @@ function NotFoundContent({ lang }: { lang: LocaleCode }) {
             </p>
 
             <div className="mt-9 flex w-full flex-col flex-wrap items-center justify-center gap-3 sm:flex-row">
-              <Link
+              <a
                 href={getDefaultLocalePath(lang)}
                 className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-[#020617] px-6 text-[15px] font-medium text-white transition-colors hover:bg-[#172033] sm:w-auto"
               >
                 <Home className="h-4 w-4" />
                 {t.home}
-              </Link>
+              </a>
               <NotFoundRecovery />
             </div>
 
-            <Link
+            <a
               href={docsUrl}
               target="_blank"
               rel="noopener noreferrer"
@@ -144,7 +143,7 @@ function NotFoundContent({ lang }: { lang: LocaleCode }) {
             >
               {t.docs}
               <ArrowUpRight className="h-4 w-4" />
-            </Link>
+            </a>
           </div>
         </section>
       </main>

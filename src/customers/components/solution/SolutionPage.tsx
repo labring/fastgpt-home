@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { ArrowRight as ArrowRightIcon } from 'lucide-react';
 import BottomCta from '@customers/components/BottomCta';
 import SolutionArticle from '@customers/components/solution/SolutionArticle';
@@ -58,13 +57,13 @@ export default function SolutionPage({ solution, allSolutions }: SolutionPagePro
           <div className="pointer-events-auto w-full border-b border-transparent bg-white/0 backdrop-blur-2xl">
             <div className="mx-auto max-w-7xl px-4 pb-3 pt-3 sm:px-6 lg:pl-4 lg:pr-8">
               <nav className="flex w-fit items-center text-sm font-medium text-ink-sub">
-                <Link href={homeHref} className="transition-colors hover:text-brand-600">
+                <a href={homeHref} className="transition-colors hover:text-brand-600">
                   案例中心
-                </Link>
+                </a>
                 <span className="mx-2">/</span>
-                <Link href={categoryHref} className="transition-colors hover:text-brand-600">
+                <a href={categoryHref} className="transition-colors hover:text-brand-600">
                   {solution.categoryName}
-                </Link>
+                </a>
                 <span className="mx-2">/</span>
                 <a
                   href="#page-top"
@@ -110,7 +109,7 @@ export default function SolutionPage({ solution, allSolutions }: SolutionPagePro
                 </p>
               </div>
               <div className="mt-2.5 md:absolute md:bottom-1 md:right-0 md:mt-0">
-                <Link
+                <a
                   href={homeHref}
                   className="group inline-flex items-center gap-1 text-sm font-medium text-brand-600 transition-colors hover:text-brand-700"
                 >
@@ -119,7 +118,7 @@ export default function SolutionPage({ solution, allSolutions }: SolutionPagePro
                     strokeWidth={2.5}
                     className="text-xs transition-transform duration-300 group-hover:translate-x-0.5"
                   />
-                </Link>
+                </a>
               </div>
             </div>
             <RelatedSolutions solutions={relatedSolutions} />

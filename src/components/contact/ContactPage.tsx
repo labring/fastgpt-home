@@ -3,7 +3,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { contactPublishedLocaleCodes } from '@/lib/publishedLocales';
 import Image from 'next/image';
-import Link from 'next/link';
 import {
   ArrowDown,
   ArrowLeft,
@@ -237,13 +236,13 @@ export default function ContactPage({ locale, dict }: { locale: string; dict: Di
                 {copy.hero.primaryAction}
                 <ArrowDown size={16} aria-hidden />
               </a>
-              <Link
+              <a
                 href={homeHref}
                 className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-btn-light-border bg-btn-light-bg px-7 text-[14px] font-semibold text-ink backdrop-blur-md transition-[transform,background-color] duration-300 hover:scale-[1.03] hover:bg-white/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               >
                 {copy.hero.secondaryAction}
                 <ArrowRight size={16} aria-hidden />
-              </Link>
+              </a>
             </div>
 
             <section

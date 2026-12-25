@@ -1,6 +1,4 @@
 'use client';
-
-import Link from 'next/link';
 import {
   ArrowLeft as ArrowLeftIcon,
   ChevronLeft as CaretLeftIcon,
@@ -52,7 +50,7 @@ export default function SolutionHero({
     <div className="w-full bg-surface-100  border-b border-surface-300  pt-10 pb-12 relative overflow-hidden">
       {/* 上一篇导航按钮 */}
       {prevSolution && (
-        <Link
+        <a
           href={prevSolution.href}
           className="hidden md:flex absolute left-3 top-1/2 -translate-y-1/2 z-20 w-10 h-10 items-center justify-center rounded-full bg-white/90  backdrop-blur-sm shadow-md border border-surface-300  text-ink-sub  hover:text-brand-600  hover:scale-110 hover:shadow-lg transition-all group"
           aria-label={`上一篇：${prevSolution.title}`}
@@ -61,12 +59,12 @@ export default function SolutionHero({
           <span className="absolute left-full ml-3 top-1/2 -translate-y-1/2 px-3 py-1.5 bg-gray-900/85  text-white  text-xs font-medium rounded-lg whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-lg">
             {prevSolution.title}
           </span>
-        </Link>
+        </a>
       )}
 
       {/* 下一篇导航按钮 */}
       {nextSolution && (
-        <Link
+        <a
           href={nextSolution.href}
           className="hidden md:flex absolute right-3 top-1/2 -translate-y-1/2 z-20 w-10 h-10 items-center justify-center rounded-full bg-white/90  backdrop-blur-sm shadow-md border border-surface-300  text-ink-sub  hover:text-brand-600  hover:scale-110 hover:shadow-lg transition-all group"
           aria-label={`下一篇：${nextSolution.title}`}
@@ -75,7 +73,7 @@ export default function SolutionHero({
           <span className="absolute right-full mr-3 top-1/2 -translate-y-1/2 px-3 py-1.5 bg-gray-900/85  text-white  text-xs font-medium rounded-lg whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-lg">
             {nextSolution.title}
           </span>
-        </Link>
+        </a>
       )}
 
       {/* 右侧封面贴住视口边缘，避免宽屏下受内容容器 max-width 限制产生留白 */}
@@ -99,13 +97,13 @@ export default function SolutionHero({
         <div className="relative flex flex-col md:flex-row items-center md:min-h-[360px] lg:pl-4">
           <div className="flex-1 space-y-5 z-10 md:max-w-[48%] md:pr-12 lg:pr-10">
             <div className="flex items-center gap-2">
-              <Link
+              <a
                 href={backHref}
                 className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-surface-300 bg-white/80 text-ink-sub shadow-[0_1px_2px_rgba(31,35,41,0.04)] backdrop-blur-sm transition-colors hover:border-brand-200 hover:bg-brand-50 hover:text-brand-600       md:hidden"
                 aria-label="返回案例中心"
               >
                 <ArrowLeftIcon strokeWidth={2.5} className="h-4 w-4" />
-              </Link>
+              </a>
               <CategoryBadge
                 label={solution.categoryName}
                 color={solution.categoryColor}
@@ -142,12 +140,12 @@ export default function SolutionHero({
 
             <div className="flex flex-col sm:flex-row items-center justify-start gap-4 pt-4 w-full sm:w-auto">
               <div className="flex w-full flex-col items-stretch gap-3 sm:w-auto sm:flex-row sm:items-center">
-                <Link
+                <a
                   {...consultationLink}
                   className="inline-flex h-14 w-full min-w-[9.25rem] items-center justify-center whitespace-nowrap rounded-xl bg-brand-600 px-8 text-center text-base font-bold text-white shadow-[0_4px_14px_rgba(37,99,235,0.3)] transition-all hover:-translate-y-0.5 hover:bg-brand-700 hover:shadow-[0_6px_20px_rgba(37,99,235,0.4)] active:bg-brand-800 sm:w-auto cursor-pointer"
                 >
                   商务咨询
-                </Link>
+                </a>
                 <FreeUseHeroButton
                   href={safeFreeUseUrl}
                   title={solution.title}

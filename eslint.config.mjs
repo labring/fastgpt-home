@@ -16,6 +16,12 @@ const eslintConfig = [
               name: 'next/link',
               message:
                 'Use native <a> tags for static-export navigation; scripts/clean-faq-rsc.js removes RSC payloads.'
+            },
+            {
+              name: 'next/navigation',
+              importNames: ['useRouter'],
+              message:
+                'Use native document navigation or history.replaceState instead of useRouter; scripts/clean-faq-rsc.js removes RSC payloads.'
             }
           ]
         }

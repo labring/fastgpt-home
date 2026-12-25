@@ -2,7 +2,6 @@
 
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
 import type { ComponentProps } from 'react';
-import { useRouter } from 'next/navigation';
 import { ArrowRight, ChevronLeft, ChevronRight, ExternalLink, Search, X } from 'lucide-react';
 import { getDefaultLocalePath } from '@/lib/localizedRoutes';
 import { techPublishedLocaleCodes } from '@/lib/publishedLocales';
@@ -297,7 +296,6 @@ export default function TechCenterPage({
   languageSwitchPaths: ComponentProps<typeof Navbar>['languageSwitchPaths'];
   searchIndexPath?: string;
 }) {
-  const router = useRouter();
   const copy = locale === 'zh' ? TECH_CENTER_COPY.zh : TECH_CENTER_COPY.en;
   const sourceOptions: { value: SourceFilter; label: string }[] = [
     { value: 'all', label: copy.sourceAll },
@@ -435,9 +433,7 @@ export default function TechCenterPage({
     if (!filteredUrl && params.has('page') && urlPage > 1) {
       params.delete('page');
       const path = getTechnicalReviewPath(locale, getTechCenterPagePath(urlPage));
-      router.replace(`${path}${params.size ? `?${params}` : ''}${window.location.hash}`, {
-        scroll: false
-      });
+      window.location.replace(`${path}${params.size ? `?${params}` : ''}${window.location.hash}`);
       return;
     }
 
@@ -459,7 +455,7 @@ export default function TechCenterPage({
       setUrlStateReady(true);
       if (params.has('q')) searchInputRef.current?.focus();
     });
-  }, [categoryMeta, initialPage, locale, router]);
+  }, [categoryMeta, initialPage, locale]);
 
   useEffect(() => {
     if (!urlStateReady) return;
@@ -469,11 +465,7 @@ export default function TechCenterPage({
     if (isDefaultSectionView && currentPageNumber === 1) {
       url.search = '';
       url.pathname = sectionBasePath!;
-      if (url.pathname !== window.location.pathname) {
-        router.replace(`${url.pathname}${url.hash}`, { scroll: false });
-      } else {
-        window.history.replaceState(null, '', url);
-      }
+      window.history.replaceState(null, '', url);
       return;
     }
 
@@ -495,11 +487,7 @@ export default function TechCenterPage({
     url.pathname = hasFilters
       ? hubHref
       : getTechnicalReviewPath(locale, getTechCenterPagePath(currentPage));
-    if (url.pathname !== window.location.pathname) {
-      router.replace(`${url.pathname}${url.search}${url.hash}`, { scroll: false });
-    } else {
-      window.history.replaceState(null, '', url);
-    }
+    window.history.replaceState(null, '', url);
   }, [
     category,
     currentPage,
@@ -510,7 +498,6 @@ export default function TechCenterPage({
     locale,
     page,
     query,
-    router,
     sectionBasePath,
     sort,
     source,

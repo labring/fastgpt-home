@@ -1,6 +1,4 @@
 'use client';
-
-import Link from 'next/link';
 import { ArrowRight as ArrowRightIcon } from 'lucide-react';
 import { getConsultationLinkProps, type ConsultationContext } from '@customers/lib/consultation';
 
@@ -34,7 +32,7 @@ export default function BottomCta({
           </h2>
           <p className="text-base text-ink-sub  max-w-2xl leading-relaxed">{description}</p>
         </div>
-        <Link
+        <a
           {...consultationLink}
           className="inline-flex shrink-0 items-center justify-center gap-2 bg-brand-600 hover:bg-brand-700 active:bg-brand-800 text-white font-semibold py-3 px-8 rounded-xl transition-all shadow-[0_4px_14px_rgba(37,99,235,0.18)] hover:shadow-[0_6px_20px_rgba(37,99,235,0.28)] text-base group cursor-pointer"
         >
@@ -43,7 +41,7 @@ export default function BottomCta({
             strokeWidth={2.5}
             className="text-base transition-transform duration-300 group-hover:translate-x-1"
           />
-        </Link>
+        </a>
       </div>
     </div>
   );

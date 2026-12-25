@@ -1,5 +1,4 @@
 import { createElement, type ElementType, type ReactNode } from 'react';
-import Link from 'next/link';
 import ContentArticleLink from '@/components/ContentArticleLink';
 import InteractiveModule from '@/components/tech-center/InteractiveModule';
 import { getReviewLocalePath } from '@/lib/siteRouting';
@@ -47,9 +46,9 @@ function renderInline(text: string, locale?: string): ReactNode[] {
       }
       nodes.push(
         href?.startsWith('/') || href?.startsWith('#') ? (
-          <Link key={key++} href={href}>
+          <a key={key++} href={href}>
             {renderInline(match[2], locale)}
-          </Link>
+          </a>
         ) : href ? (
           <a key={key++} href={href} target="_blank" rel="noopener noreferrer">
             {renderInline(match[2], locale)}

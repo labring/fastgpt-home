@@ -2,7 +2,6 @@
 
 import { useState } from 'react';
 import Image from 'next/image';
-import Link from 'next/link';
 import type { ComponentProps } from 'react';
 import Navbar from '@/components/home/Navbar';
 import Footer from '@/components/home/Footer';
@@ -145,9 +144,9 @@ export default function VideosPage({
               >
                 商务咨询 <span aria-hidden="true">→</span>
               </a>
-              <Link className={styles.secondaryCta} href="/">
+              <a className={styles.secondaryCta} href="/">
                 了解 FastGPT
-              </Link>
+              </a>
             </div>
           </div>
         </section>

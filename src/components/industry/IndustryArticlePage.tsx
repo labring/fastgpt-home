@@ -1,5 +1,3 @@
-import Link from 'next/link';
-
 import ContentSidebarCta, { type ContentSidebarCtaCopy } from '@/components/ContentSidebarCta';
 import guideStyles from '@/components/guide/GuideArticlePage.module.css';
 import MarkdownContent, { getMarkdownHeadings } from '@/components/tech-center/MarkdownContent';
@@ -59,7 +57,7 @@ export default function IndustryArticlePage({
           className={`${techStyles.breadcrumbs} ${guideStyles.breadcrumbs}`}
           aria-label={labels.breadcrumbs}
         >
-          <Link href={getReviewLocalePath(locale)}>{labels.home}</Link>
+          <a href={getReviewLocalePath(locale)}>{labels.home}</a>
           <span aria-hidden="true">/</span>
           <span>{labels.industry}</span>
           <span aria-hidden="true">/</span>
@@ -95,18 +93,17 @@ export default function IndustryArticlePage({
                 </div>
                 <div className={techStyles.relatedList}>
                   {relatedArticles.map((relatedArticle) => (
-                    <Link
+                    <a
                       className={techStyles.relatedLink}
                       href={getReviewLocalePath(locale, getIndustryPath(relatedArticle.slug))}
                       key={relatedArticle.slug}
-                      prefetch={false}
                     >
                       <span>
                         <small>{INDUSTRY_AREAS[relatedArticle.area][locale]}</small>
                         {relatedArticle.title}
                       </span>
                       <span aria-hidden="true">↗</span>
-                    </Link>
+                    </a>
                   ))}
                 </div>
               </section>

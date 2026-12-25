@@ -2,7 +2,6 @@
 
 import React from 'react';
 import Image from 'next/image';
-import Link from 'next/link';
 import { ArrowRight as ArrowRightIcon } from 'lucide-react';
 import { withBasePath } from '@customers/lib/base-path';
 import { getSolutionPublicHref } from '@customers/lib/solution-url';
@@ -42,7 +41,7 @@ const SolutionCard = React.memo(function SolutionCard({
     >
       <div className="card-inner relative flex flex-col h-full w-full overflow-hidden rounded-2xl border border-surface-300 bg-white shadow-[0_1px_2px_rgba(31,35,41,0.04)] transition-all duration-300 group-hover:-translate-y-0.5 group-hover:border-[#b8c0cc] group-hover:shadow-[0_14px_32px_rgba(31,35,41,0.10)] transform-gpu">
         {hasContent && (
-          <Link
+          <a
             href={detailHref}
             aria-label={solution.title}
             className="absolute inset-0 z-[1] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500/60"
@@ -99,7 +98,7 @@ const SolutionCard = React.memo(function SolutionCard({
             />
             {hasContent && (
               <div className="relative z-50">
-                <Link
+                <a
                   href={detailHref}
                   className="group/btn flex items-center justify-center gap-1.5 rounded-lg px-2 py-1.5 text-sm font-semibold text-brand-700 transition-all duration-300 hover:bg-brand-50 hover:text-brand-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500/60 focus-visible:ring-offset-2 focus-visible:ring-offset-white cursor-pointer"
                 >
@@ -108,7 +107,7 @@ const SolutionCard = React.memo(function SolutionCard({
                     strokeWidth={2.5}
                     className="text-sm transition-transform duration-300 group-hover/btn:translate-x-0.5"
                   />
-                </Link>
+                </a>
               </div>
             )}
           </div>

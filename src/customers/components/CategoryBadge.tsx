@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { hexToRgba, normalizeHexColor } from '@customers/lib/category-color';
 
 interface CategoryBadgeProps {
@@ -31,9 +30,9 @@ export default function CategoryBadge({
 
   if (href) {
     return (
-      <Link href={href} className={badgeClassName} style={style}>
+      <a href={href} className={badgeClassName} style={style}>
         {label}
-      </Link>
+      </a>
     );
   }
 

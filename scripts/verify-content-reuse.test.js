@@ -73,6 +73,64 @@ test('the shared navbar links directly to static pages', () => {
   }
 });
 
+test('all source modules avoid next/link and preserve native anchor attributes', () => {
+  const React = require('react');
+  const { renderToStaticMarkup } = require('react-dom/server');
+
+  const sourceFiles = [];
+  function collectSourceFiles(dir) {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const fullPath = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        collectSourceFiles(fullPath);
+      } else if (/\.[jt]sx?$/.test(entry.name)) {
+        sourceFiles.push(fullPath);
+      }
+    }
+  }
+  collectSourceFiles(path.join(root, 'src'));
+
+  const offenders = [];
+  for (const filePath of sourceFiles) {
+    const source = fs.readFileSync(filePath, 'utf8');
+    const { importedFiles } = ts.preProcessFile(source, true, true);
+    if (importedFiles.some((file) => file.fileName === 'next/link')) {
+      offenders.push(path.relative(root, filePath));
+    }
+  }
+  assert.deepEqual(offenders, [], `Unexpected next/link imports: ${offenders.join(', ')}`);
+
+  const relatedSolutionsSource = fs.readFileSync(
+    path.join(root, 'src/customers/components/solution/RelatedSolutions.tsx'),
+    'utf8'
+  );
+  const relatedImports = ts.preProcessFile(relatedSolutionsSource, true, true).importedFiles;
+  assert(
+    !relatedImports.some((file) => file.fileName === 'next/navigation'),
+    'RelatedSolutions must navigate with native document loads instead of next/navigation'
+  );
+
+  const load = loader({
+    'next/navigation': { usePathname: () => '/', useParams: () => ({}) },
+    '@/components/tech-center/InteractiveModule': () => null
+  });
+  const MarkdownContent = load('@/components/tech-center/MarkdownContent').default;
+  const markdownHtml = renderToStaticMarkup(
+    React.createElement(MarkdownContent, {
+      locale: 'zh',
+      title: 'Test',
+      markdown: '[Pricing](/price) [Section](#details) [Docs](https://example.com)'
+    })
+  );
+  assert.match(markdownHtml, /<a href="\/price">Pricing<\/a>/);
+  assert.match(markdownHtml, /<a href="#details">Section<\/a>/);
+  assert.match(
+    markdownHtml,
+    /<a href="https:\/\/example\.com" target="_blank" rel="noopener noreferrer">Docs<\/a>/
+  );
+  assert.doesNotMatch(markdownHtml, /\bprefetch=/);
+});
+
 test('self-contained articles keep their own navigation and layout', () => {
   const React = require('react');
   const { renderToStaticMarkup } = require('react-dom/server');

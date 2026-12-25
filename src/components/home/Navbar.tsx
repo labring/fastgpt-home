@@ -217,7 +217,6 @@ export default function Navbar({
         <div className="absolute inset-0 backdrop-blur-[10px] bg-[rgba(255,255,255,0.05)] border-b border-hairline-soft" />
         <div className="relative h-[64px] md:h-auto px-[16px] md:px-[32px] py-0 md:py-[16px] flex items-center justify-between w-full max-w-[1440px] mx-auto">
           <div className="flex items-center gap-8">
-            {/* eslint-disable-next-line @next/next/no-html-link-for-pages -- Static exports omit the RSC files that next/link requests. */}
             <a href="/" className="flex items-center gap-1" aria-label="FastGPT Home">
               <Image src="/logo-nav.svg" width={22} height={22} alt="FastGPT" draggable={false} />
               <span

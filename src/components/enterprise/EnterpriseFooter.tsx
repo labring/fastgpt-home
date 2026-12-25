@@ -1,12 +1,11 @@
 import CTAButton from '@/components/header/CTAButton';
 import { siteConfig } from '@/config/site';
 import Image from 'next/image';
-import Link from 'next/link';
 import React from 'react';
 
 const LogoFC = () => (
   <div className="flex items-center md:gap-x-12">
-    <Link
+    <a
       href="/"
       aria-label="FastGPT"
       title="FastGPT"
@@ -20,7 +19,7 @@ const LogoFC = () => (
         height={32}
       />
       <span className="text-white text-lg">FastGPT</span>
-    </Link>
+    </a>
   </div>
 );
 
@@ -66,7 +65,7 @@ const EnterpriseFooter = ({
         <div className="flex flex-col gap-4 justify-center items-center md:absolute md:top-3 md:right-0 md:gap-8">
           <div className="w-full flex justify-center items-center text-white/75 md:justify-end gap-6">
             {footerLinks.map((link) => (
-              <Link
+              <a
                 key={link.name}
                 href={link.href}
                 target="_blank"
@@ -74,7 +73,7 @@ const EnterpriseFooter = ({
                 className="flex max-w-[24px] flex-col items-center justify-center"
               >
                 {link.icon && React.createElement(link.icon, { className: 'text-2xl' })}
-              </Link>
+              </a>
             ))}
           </div>
         </div>
@@ -86,9 +85,9 @@ const EnterpriseFooter = ({
           <div className="flex space-x-2 text-nowrap gap-3">
             {footerService.map((product) => {
               return (
-                <Link href={product.url} target="_blank" key={product.url}>
+                <a href={product.url} target="_blank" key={product.url}>
                   {product.name}
-                </Link>
+                </a>
               );
             })}
           </div>
@@ -96,9 +95,9 @@ const EnterpriseFooter = ({
           <div className="flex items-center gap-2">
             <span>{`©${currentYear}`}&nbsp;</span>
             <span>
-              <Link href={authors[0].twitter || authors[0].url} target="_blank">
+              <a href={authors[0].twitter || authors[0].url} target="_blank">
                 {authors[0].name}
-              </Link>
+              </a>
               &nbsp;All rights reserved.
             </span>
             {process.env.NEXT_PUBLIC_POLICE_FILING && (
@@ -110,15 +109,15 @@ const EnterpriseFooter = ({
                   height={14}
                   className="ml-2"
                 />
-                <Link href={'https://beian.mps.gov.cn/'}>
+                <a href={'https://beian.mps.gov.cn/'}>
                   {process.env.NEXT_PUBLIC_POLICE_FILING}
-                </Link>
+                </a>
               </span>
             )}
             {process.env.NEXT_PUBLIC_FILING_ADDRESS && (
-              <Link href={'https://beian.miit.gov.cn/'}>
+              <a href={'https://beian.miit.gov.cn/'}>
                 {process.env.NEXT_PUBLIC_FILING_ADDRESS}
-              </Link>
+              </a>
             )}
           </div>
         </div>

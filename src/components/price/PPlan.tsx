@@ -5,7 +5,6 @@ import { useState, useSyncExternalStore } from 'react';
 import { Switch } from '@heroui/react';
 import Check from '@/components/icons/check';
 import { PRICE_PLANS_CLOUD, PRICE_PLANS_SELF, PRICE_PLANS_SELF_BUTTON_MAP } from '@/config/price';
-import Link from 'next/link';
 import { isContactHref } from '@/lib/consultation';
 import { useContactUrl } from '@/components/home/hooks/useContactUrl';
 import { useStartUrl } from '@/components/home/hooks/useStartUrl';
@@ -20,14 +19,14 @@ function CloudPlanLink({ source, children }: { source: string; children: React.R
   const href = useStartUrl();
 
   return (
-    <Link
+    <a
       href={href}
       target="_blank"
       className="mt-auto pt-4"
       {...rybbitClickAttrs(RYBBIT_EVENTS.cloudServiceClick, source)}
     >
       {children}
-    </Link>
+    </a>
   );
 }
 
@@ -235,7 +234,7 @@ export default function PPlan({ langName, locale }: { langName: string; locale: 
                     </button>
                   </CloudPlanLink>
                 ) : (
-                  <Link
+                  <a
                     href={contactUrl}
                     data-consultation-trigger="true"
                     className="mt-auto pt-4"
@@ -250,7 +249,7 @@ export default function PPlan({ langName, locale }: { langName: string; locale: 
                     >
                       {locale.contact}
                     </button>
-                  </Link>
+                  </a>
                 )}
               </div>
             );
@@ -306,7 +305,7 @@ export default function PPlan({ langName, locale }: { langName: string; locale: 
                         <span>
                           {locale.moreFeatures}
                           &nbsp;
-                          <Link
+                          <a
                             href={getPublicationUrls(
                               'https://doc.fastgpt.io/guide/version/commercial'
                             )}
@@ -315,14 +314,14 @@ export default function PPlan({ langName, locale }: { langName: string; locale: 
                             className="underline"
                           >
                             {locale.moreFeaturesLink}
-                          </Link>
+                          </a>
                         </span>
                       </div>
                     </PPlanFeatureItem>
                   )}
                 </div>
 
-                <Link
+                <a
                   href={contactLink ? contactUrl : buttonConfig.href}
                   data-consultation-trigger={contactLink ? 'true' : undefined}
                   {...(contactLink
@@ -339,7 +338,7 @@ export default function PPlan({ langName, locale }: { langName: string; locale: 
                   >
                     {buttonConfig[langName] || buttonConfig.en}
                   </button>
-                </Link>
+                </a>
               </div>
             );
           })}

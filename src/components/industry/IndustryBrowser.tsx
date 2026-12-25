@@ -1,6 +1,4 @@
 'use client';
-
-import Link from 'next/link';
 import { useEffect, useMemo, useRef, useState } from 'react';
 
 import guideStyles from '@/components/guide/GuideHubPage.module.css';
@@ -185,7 +183,7 @@ export default function IndustryBrowser({
       <ul className={guideStyles.cardGrid}>
         {listing.entries.map((article, index) => (
           <li key={article.slug}>
-            <Link className={guideStyles.card} href={article.href} prefetch={false}>
+            <a className={guideStyles.card} href={article.href}>
               <div className={guideStyles.cardTopline}>
                 <span>
                   {String((listing.page - 1) * INDUSTRY_PAGE_SIZE + index + 1).padStart(2, '0')}
@@ -200,7 +198,7 @@ export default function IndustryBrowser({
                 {t.readArticle}
                 <span aria-hidden="true">↗</span>
               </span>
-            </Link>
+            </a>
           </li>
         ))}
       </ul>

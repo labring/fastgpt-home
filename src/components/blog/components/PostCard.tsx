@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 
 import { getHostLocalePath } from '@/lib/siteRouting';
@@ -28,7 +27,7 @@ export default function PostCard({ post, locale, categoryLabel, readMoreLabel }:
         <p className="mt-4 line-clamp-2 h-12 text-base text-gray-500">{post.summary}</p>
       </div>
 
-      <Link
+      <a
         href={href}
         className="group mt-4 inline-flex h-8 w-fit items-center gap-1 text-xl text-primary transition-colors hover:text-primary-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
       >
@@ -38,7 +37,7 @@ export default function PostCard({ post, locale, categoryLabel, readMoreLabel }:
           strokeWidth={1.5}
           aria-hidden="true"
         />
-      </Link>
+      </a>
     </article>
   );
 }

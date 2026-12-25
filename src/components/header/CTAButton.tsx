@@ -4,8 +4,6 @@ import { buildCloudEntryUrl } from '@/lib/cloudEntryUrl';
 import { RYBBIT_EVENTS, rybbitClickAttrs } from '@/lib/rybbitEvents';
 import { useContactUrl } from '@/components/home/hooks/useContactUrl';
 
-import Link from 'next/link';
-
 const CTAButton = ({ locale }: { locale: any }) => {
   const contactUrl = useContactUrl();
   const getLinkConfig = () => {
@@ -15,7 +13,7 @@ const CTAButton = ({ locale }: { locale: any }) => {
   return (
     <div className="flex items-center gap-6">
       <div className="inline-block rotating-border-button">
-        <Link
+        <a
           href={contactUrl}
           {...rybbitClickAttrs(RYBBIT_EVENTS.businessConsultClick, 'enterprise_footer_consult')}
         >
@@ -27,9 +25,9 @@ const CTAButton = ({ locale }: { locale: any }) => {
             {locale.askTitle}
             {/* <FaArrowRight className='text-base' /> */}
           </Button>
-        </Link>
+        </a>
       </div>
-      <Link
+      <a
         href={getLinkConfig()}
         rel="noopener noreferrer nofollow"
         {...rybbitClickAttrs(RYBBIT_EVENTS.cloudServiceClick, 'enterprise_footer_trial')}
@@ -41,7 +39,7 @@ const CTAButton = ({ locale }: { locale: any }) => {
         >
           {locale.title}
         </Button>
-      </Link>
+      </a>
     </div>
   );
 };

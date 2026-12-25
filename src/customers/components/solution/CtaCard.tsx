@@ -1,6 +1,5 @@
 import { memo } from 'react';
 import Image from 'next/image';
-import Link from 'next/link';
 import { ArrowRight as ArrowRightIcon } from 'lucide-react';
 import { withBasePath } from '@customers/lib/base-path';
 import { getConsultationLinkProps, type ConsultationContext } from '@customers/lib/consultation';
@@ -94,7 +93,7 @@ const CtaCard = memo(function CtaCard({ consultationContext, variant = 'desktop'
         </p>
 
         {/* 操作按钮 */}
-        <Link
+        <a
           {...consultationLink}
           className={`flex items-center justify-center gap-2 w-full bg-brand-600 hover:bg-brand-700 active:bg-brand-800 text-white font-semibold px-4 rounded-xl transition-all shadow-[0_4px_14px_rgba(37,99,235,0.25)] ${
             isMobile
@@ -107,7 +106,7 @@ const CtaCard = memo(function CtaCard({ consultationContext, variant = 'desktop'
             strokeWidth={2.5}
             className="text-sm transition-transform duration-300 group-hover:translate-x-1"
           />
-        </Link>
+        </a>
       </div>
     </div>
   );

@@ -1,5 +1,4 @@
 import Image from 'next/image';
-import Link from 'next/link';
 
 import type { BlogListPost } from './PostCard';
 import { getBlogCoverPath, getBlogFeaturedCoverPath } from '../blogThumbnails';
@@ -36,7 +35,7 @@ export default function HighlightPost({
 
   return (
     <article className="min-w-0 h-full">
-      <Link
+      <a
         href={getHostLocalePath(locale, `/blog/${post.slug}`)}
         className={cn(
           'group block min-w-0 rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4 h-full',
@@ -75,7 +74,7 @@ export default function HighlightPost({
             className="object-cover transition-transform duration-500 group-hover:scale-[1.2]"
           />
         </div>
-      </Link>
+      </a>
     </article>
   );
 }

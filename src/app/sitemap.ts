@@ -74,8 +74,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const path of [
       '/benchmark',
       '/compare/workbuddy-vs-fastgpt',
-      '/compare/deepseek-knowledge-base',
-      '/compare/dify-vs-fastgpt'
+      '/compare/deepseek-knowledge-base'
     ]) {
       addEntry(getOwnedLocaleUrl('zh', path), undefined, true);
     }

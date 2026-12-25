@@ -1130,6 +1130,144 @@
   margin-right: 4px;
 }
 
+/* Collapsible benchmark methodology disclosure */
+.methodologyDisclosure {
+  margin-top: 16px;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: var(--home-card-shadow);
+  overflow: hidden;
+}
+
+.methodologySummary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 15px 24px;
+  color: var(--ink-strong);
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+
+.methodologySummary::-webkit-details-marker {
+  display: none;
+}
+
+.methodologySummary:hover {
+  background: #fafbfd;
+}
+
+.methodologyChevron {
+  color: var(--sub);
+  font-size: 13px;
+  transition: transform 160ms ease;
+}
+
+.methodologyDisclosure[open] .methodologyChevron {
+  transform: rotate(180deg);
+}
+
+.methodologyBody {
+  padding: 0 24px 22px;
+  border-top: 1px solid var(--line-soft);
+}
+
+.methodologyTableWrap {
+  overflow-x: auto;
+  margin-top: 16px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+}
+
+.methodologyTable {
+  width: 100%;
+  min-width: 780px;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.methodologyTable th {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--line);
+  background: #fafbfd;
+  color: #475569;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.methodologyTable td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--line-soft);
+  color: var(--body);
+  vertical-align: top;
+}
+
+.methodologyTable tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.methodologyTable td strong {
+  color: var(--ink-strong);
+  font-weight: 600;
+}
+
+.monoCell {
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+.methodologyCaveats {
+  margin-top: 18px;
+}
+
+.methodologyCaveats h4 {
+  margin: 0 0 8px;
+  color: var(--ink-strong);
+  font-size: 13.5px;
+  font-weight: 650;
+}
+
+.methodologyCaveats ul {
+  margin: 0;
+  padding-left: 18px;
+  list-style: disc;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--body);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.methodologySources {
+  margin: 14px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--line-soft);
+  color: var(--sub);
+  font-size: 12.5px;
+  line-height: 1.75;
+}
+
+.methodologySources strong {
+  color: var(--ink-strong);
+  font-weight: 600;
+}
+
+.methodologySources a {
+  color: var(--blue-ink);
+  text-decoration: none;
+}
+
+.methodologySources a:hover {
+  text-decoration: underline;
+}
+
 /* Band 4: unified governance verification frame */
 .govHeaderRow {
   display: flex;
@@ -1609,64 +1747,6 @@
 .bridgeGuide b {
   color: var(--ink-strong);
   font-size: 14px;
-}
-
-.modalBackdrop {
-  position: fixed;
-  inset: 0;
-  z-index: 60;
-  display: grid;
-  place-items: center;
-  padding: 20px;
-  background: rgba(15, 23, 42, 0.45);
-  backdrop-filter: blur(4px);
-}
-
-.modalCard {
-  width: min(440px, 100%);
-  padding: 28px;
-  border-radius: 20px;
-  background: #ffffff;
-  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.24);
-}
-
-.modalCard h2 {
-  margin: 0 0 16px;
-  color: var(--ink-strong);
-  font-size: 20px;
-  font-weight: 600;
-}
-
-.modalCard p {
-  margin: 0 0 20px;
-  color: var(--body);
-  font-size: 14px;
-  line-height: 1.6;
-}
-
-.fieldLabel {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  margin-bottom: 14px;
-  color: var(--ink);
-  font-size: 13px;
-  font-weight: 500;
-}
-
-.fieldInput {
-  height: 40px;
-  padding: 0 12px;
-  border: 1px solid #cbd5e1;
-  border-radius: 10px;
-  font-size: 14px;
-  color: var(--ink-strong);
-  background: #ffffff;
-}
-
-.fieldInput:focus {
-  outline: 2px solid rgba(37, 99, 235, 0.25);
-  border-color: var(--blue);
 }
 
 .toast {

@@ -1,8 +1,9 @@
-/* eslint-disable @next/next/no-html-link-for-pages */
 'use client';
 
 import { useMemo, useState } from 'react';
 import GradientBlobs from '@/components/home/GradientBlobs';
+import { useContactUrl } from '@/components/home/hooks/useContactUrl';
+import { RYBBIT_EVENTS, rybbitClickAttrs } from '@/lib/rybbitEvents';
 import styles from './BenchmarkPage.module.css';
 
 type Mode = 'H+R' | 'Hybrid' | 'Emb';
@@ -16,7 +17,7 @@ type Row = {
   latency: number;
   p95?: number;
 };
-type View = 'benchmark' | 'workbuddy' | 'deepseek' | 'dify';
+type View = 'benchmark' | 'workbuddy' | 'deepseek';
 
 const datasets: Record<string, { name: string; takeaway: string; rows: Row[] }> = {
   macro: {
@@ -1265,6 +1266,7 @@ function cAnchorEdge(px: number, bx: number, bw: number) {
 
 export default function BenchmarkPage({ initialView = 'benchmark' }: { initialView?: View }) {
   const view = initialView;
+  const contactUrl = useContactUrl('zh');
   const [dataset, setDataset] = useState('macro');
   const [mode, setMode] = useState<'all' | Mode>('all');
   const [sort, setSort] = useState<{ key: keyof Row; dir: 'asc' | 'desc' }>({
@@ -1275,10 +1277,6 @@ export default function BenchmarkPage({ initialView = 'benchmark' }: { initialVi
   const [role, setRole] = useState('普通员工');
   const [checks, setChecks] = useState<string[]>([]);
   const [toast, setToast] = useState('');
-  const [consultOpen, setConsultOpen] = useState(false);
-  const [consultSuccess, setConsultSuccess] = useState(false);
-  const [consultName, setConsultName] = useState('');
-  const [consultPhone, setConsultPhone] = useState('');
 
   const current = datasets[dataset];
   const filtered = useMemo(
@@ -1301,7 +1299,7 @@ export default function BenchmarkPage({ initialView = 'benchmark' }: { initialVi
   const copy = async () => {
     try {
       await navigator.clipboard.writeText(
-        '| 采购评审必问问题 | FastGPT | Dify |\n| --- | --- | --- |\n| 首次部署和环境联调由谁配合？ | 原厂团队配合 | 待填写 |'
+        '| 采购评审必问问题 | FastGPT | 备选方案 |\n| --- | --- | --- |\n| 首次部署和环境联调由谁配合？ | 原厂团队配合 | 待填写 |\n| 线上答错或报错时谁接收检索日志？ | 商业客户通过专属工单直交技术团队 | 待填写 |\n| 什么条件下由产品研发团队介入？ | 按商业版支持档位升级 | 待填写 |\n| 大版本升级与黄金集回归如何分工？ | 原厂协助版本范围，业务跑完回归集 | 待填写 |'
       );
       setToast('已复制 4 项采购责任核对表');
     } catch {
@@ -1311,20 +1309,11 @@ export default function BenchmarkPage({ initialView = 'benchmark' }: { initialVi
   };
 
   return (
-    <div
-      className={styles.shell}
-      onClick={(event) => {
-        const target = event.target as HTMLElement;
-        if (target.closest('[data-consult]')) {
-          event.preventDefault();
-          setConsultOpen(true);
-          setConsultSuccess(false);
-        }
-      }}
-    >
+    <div className={styles.shell}>
       <main>
         {view === 'benchmark' ? (
           <BenchmarkOverview
+            contactUrl={contactUrl}
             current={current}
             filtered={filtered}
             dataset={dataset}
@@ -1339,82 +1328,15 @@ export default function BenchmarkPage({ initialView = 'benchmark' }: { initialVi
             setRole={setRole}
           />
         ) : (
-          <ComparisonView view={view} checks={checks} toggle={toggle} copy={copy} />
+          <ComparisonView
+            view={view}
+            contactUrl={contactUrl}
+            checks={checks}
+            toggle={toggle}
+            copy={copy}
+          />
         )}
       </main>
-
-      {consultOpen && (
-        <div
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="consult-title"
-          className={styles.modalBackdrop}
-          onClick={(event) => {
-            if (event.target === event.currentTarget) setConsultOpen(false);
-          }}
-        >
-          <div className={styles.modalCard}>
-            {consultSuccess ? (
-              <>
-                <h2 id="consult-title">咨询信息已收到</h2>
-                <p>解决方案顾问会根据你的文档与部署目标安排 POC。</p>
-                <button
-                  type="button"
-                  className={styles.btnPrimary}
-                  onClick={() => setConsultOpen(false)}
-                >
-                  返回页面
-                </button>
-              </>
-            ) : (
-              <form
-                onSubmit={(event) => {
-                  event.preventDefault();
-                  if (!consultName.trim() || !consultPhone.trim()) {
-                    setToast('请填写姓名和手机号');
-                    setTimeout(() => setToast(''), 2400);
-                    return;
-                  }
-                  setConsultSuccess(true);
-                }}
-              >
-                <h2 id="consult-title">预约免费 POC</h2>
-                <label className={styles.fieldLabel}>
-                  姓名
-                  <input
-                    required
-                    value={consultName}
-                    onChange={(event) => setConsultName(event.target.value)}
-                    className={styles.fieldInput}
-                  />
-                </label>
-                <label className={styles.fieldLabel}>
-                  手机号
-                  <input
-                    required
-                    inputMode="tel"
-                    value={consultPhone}
-                    onChange={(event) => setConsultPhone(event.target.value)}
-                    className={styles.fieldInput}
-                  />
-                </label>
-                <div className={styles.actions}>
-                  <button type="submit" className={styles.btnPrimary}>
-                    提交咨询
-                  </button>
-                  <button
-                    type="button"
-                    className={styles.btnSecondary}
-                    onClick={() => setConsultOpen(false)}
-                  >
-                    取消
-                  </button>
-                </div>
-              </form>
-            )}
-          </div>
-        </div>
-      )}
 
       {toast && (
         <div role="status" className={styles.toast}>
@@ -1426,6 +1348,7 @@ export default function BenchmarkPage({ initialView = 'benchmark' }: { initialVi
 }
 
 function BenchmarkOverview({
+  contactUrl,
   current,
   filtered,
   dataset,
@@ -1439,6 +1362,7 @@ function BenchmarkOverview({
   role,
   setRole
 }: {
+  contactUrl: string;
   current: { name: string; takeaway: string };
   filtered: Row[];
   dataset: string;
@@ -1620,8 +1544,12 @@ function BenchmarkOverview({
               <div className={styles.actions}>
                 <a
                   className={styles.btnPrimary}
-                  href="/contact?topic=私有化部署"
-                  data-consult="true"
+                  href={contactUrl}
+                  data-consultation-trigger="true"
+                  {...rybbitClickAttrs(
+                    RYBBIT_EVENTS.businessConsultClick,
+                    'benchmark_hero_consult'
+                  )}
                 >
                   带自有文档约一次免费 POC →
                 </a>
@@ -2256,6 +2184,151 @@ function BenchmarkOverview({
               </span>
             </div>
           </div>
+
+          {/* Collapsible methodology parameters, caveats, and public dataset sources */}
+          <details className={styles.methodologyDisclosure}>
+            <summary className={styles.methodologySummary}>
+              <span>查看各平台具体配置参数、5 条阅读边界与公开基准数据集出处</span>
+              <span className={styles.methodologyChevron} aria-hidden>
+                ▾
+              </span>
+            </summary>
+            <div className={styles.methodologyBody}>
+              <div className={styles.methodologyTableWrap}>
+                <table className={styles.methodologyTable}>
+                  <thead>
+                    <tr>
+                      <th>实验轨道</th>
+                      <th>分块策略</th>
+                      <th>Embedding 模型</th>
+                      <th>Hybrid 融合</th>
+                      <th>Rerank 配置</th>
+                      <th>运行说明</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>
+                        <strong>FastGPT 纯 Milvus</strong>
+                      </td>
+                      <td>chunk + auto</td>
+                      <td className={styles.monoCell}>text-embedding-3-large</td>
+                      <td>mixedRecall (0.5 / RRF)</td>
+                      <td className={styles.monoCell}>gte-rerank-v2 (0.5)</td>
+                      <td>全文与向量均在 Milvus</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <strong>FastGPT Mongo+Milvus</strong>
+                      </td>
+                      <td>chunk + auto</td>
+                      <td>服务端默认（API 未回传）</td>
+                      <td>mixedRecall (0.5 / RRF)</td>
+                      <td>服务端默认 (0.5)</td>
+                      <td>全文 MongoDB，向量 Milvus</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <strong>Dify</strong>
+                      </td>
+                      <td>automatic</td>
+                      <td className={styles.monoCell}>text-embedding-3-large</td>
+                      <td>向量 0.70 / 关键词 0.30</td>
+                      <td className={styles.monoCell}>gte-rerank-v2</td>
+                      <td>超 250 字分片 RRF；映射率 94.42%</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <strong>RAGFlow</strong>
+                      </td>
+                      <td>naive, 512 token</td>
+                      <td className={styles.monoCell}>text-embedding-3-large</td>
+                      <td>向量 0.30 / 词项 0.70</td>
+                      <td className={styles.monoCell}>gte-rerank-v2 (0.3/0.7)</td>
+                      <td>Hybrid 耗时含关键词提取调用</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <strong>MaxKB</strong>
+                      </td>
+                      <td>平台内置分块</td>
+                      <td className={styles.monoCell}>text-embedding-3-large</td>
+                      <td>blend（内部权重未公开）</td>
+                      <td className={styles.monoCell}>gte-rerank-v2 (Top 20)</td>
+                      <td>部分长尾耗时含连接中断重试</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div className={styles.methodologyCaveats}>
+                <h4>读表前需知悉的 5 条工程边界</h4>
+                <ul>
+                  <li>
+                    这是一组按各平台日常实际配置跑出的端到端对比，成绩同时反映分块、检索与重排三步的配合效果。
+                  </li>
+                  <li>
+                    五个数据集各跑 50 道正式查询，宏平均即 250 道题等权均值；按标准文档 ID
+                    计分，同一篇文档重复召回只计一次。
+                  </li>
+                  <li>
+                    MaxKB 的平均与 P95
+                    延迟包含传输中断后的重试等待时间，纯服务端算力耗时需在同机房内单独压测。
+                  </li>
+                  <li>
+                    Dify H+R 命中片段到评测标准文档的映射成功率为 94.42%，未映射条目按未命中计入。
+                  </li>
+                  <li>
+                    FastGPT Mongo+Milvus 轨道未通过 API
+                    返回具体模型名；高并发吞吐与建库耗时将在固定全部分块与模型参数的下一轮控变量实验中补充。
+                  </li>
+                </ul>
+              </div>
+
+              <p className={styles.methodologySources}>
+                <strong>公开基准测试集官方出处：</strong>
+                <a
+                  href="https://github.com/beir-cellar/beir"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  BEIR-SciFact 科学事实检索集 ↗
+                </a>
+                {' · '}
+                <a
+                  href="https://github.com/zeroentropy-ai/legalbenchrag"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  LegalBench-RAG 法律长文检索集 ↗
+                </a>
+                {' · '}
+                <a
+                  href="https://huggingface.co/datasets/Shitao/MLDR"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  MLDR 多语言长文档检索集 ↗
+                </a>
+                {' · '}
+                <a
+                  href="https://github.com/yixuantt/MultiHop-RAG"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  MultiHop-RAG 多跳检索基准 ↗
+                </a>
+                {' · '}
+                <a
+                  href="https://huggingface.co/datasets/THUIR/T2Ranking"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  T2Retrieval 中文段落检索集 ↗
+                </a>
+              </p>
+            </div>
+          </details>
         </div>
       </section>
 
@@ -2373,8 +2446,12 @@ function BenchmarkOverview({
             <div className={styles.ctaActions}>
               <a
                 className={styles.btnPrimary + ' ' + styles.btnLarge}
-                href="/contact?topic=私有化部署"
-                data-consult="true"
+                href={contactUrl}
+                data-consultation-trigger="true"
+                {...rybbitClickAttrs(
+                  RYBBIT_EVENTS.businessConsultClick,
+                  'benchmark_bottom_consult'
+                )}
               >
                 预约免费 POC →
               </a>
@@ -2391,11 +2468,13 @@ function BenchmarkOverview({
 
 function ComparisonView({
   view,
+  contactUrl,
   checks,
   toggle,
   copy
 }: {
   view: Exclude<View, 'benchmark'>;
+  contactUrl: string;
   checks: string[];
   toggle: (k: string) => void;
   copy: () => void;
@@ -2415,14 +2494,6 @@ function ComparisonView({
         ['01', '直接问文件', '适合一次性查档，权限、版本和回归测试由人工承担。'],
         ['02', 'API 自建 RAG', '需要长期维护分块、检索、日志、权限和升级。'],
         ['03', 'FastGPT 接入', '把工程模块收进可配置平台，研发团队专注业务系统与验收题集。']
-      ]
-    },
-    dify: {
-      title: 'Dify 对比 FastGPT：检索实测、私有部署与原厂支持',
-      steps: [
-        ['01', '检索质量', '固定题集对比 Emb、Hybrid 与 Hybrid+Rerank 三种模式。'],
-        ['02', '部署边界', '分别确认环境联调、版本升级、模型调用和安全补丁责任。'],
-        ['03', '支持链路', '把答错日志、缺陷介入、回归题集与服务档位写进合同。']
       ]
     }
   }[view];
@@ -2444,7 +2515,15 @@ function ComparisonView({
           <div className={styles.heroCenter}>
             <h1 className={styles.h1}>{data.title}</h1>
             <div className={styles.actionsCenter}>
-              <a className={styles.btnPrimary} href="/contact?topic=私有化部署" data-consult="true">
+              <a
+                className={styles.btnPrimary}
+                href={contactUrl}
+                data-consultation-trigger="true"
+                {...rybbitClickAttrs(
+                  RYBBIT_EVENTS.businessConsultClick,
+                  'benchmark_compare_hero_consult'
+                )}
+              >
                 带自有文档约一次免费 POC →
               </a>
               <button type="button" className={styles.btnSecondary} onClick={copy}>
@@ -2506,55 +2585,6 @@ function ComparisonView({
         </section>
       )}
 
-      {view === 'dify' && (
-        <section className={styles.section + ' ' + styles.sectionTint}>
-          <div className={styles.inner}>
-            <div className={styles.sectionHeader}>
-              <h2 className={styles.title}>采购评审四问</h2>
-            </div>
-            <div className={styles.surfaceCard}>
-              <div className={styles.tableScroll}>
-                <table className={styles.table}>
-                  <thead>
-                    <tr>
-                      <th>采购问题</th>
-                      <th>FastGPT</th>
-                      <th>Dify</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {[
-                      [
-                        '首次部署和环境联调由谁上场配合？',
-                        '原厂团队配合确认环境与联调安排',
-                        '待填写'
-                      ],
-                      [
-                        '线上答错或报错时，谁直接接收检索日志？',
-                        '商业客户通过专属工单直交技术团队',
-                        '待填写'
-                      ],
-                      ['什么条件下由产品研发团队直接介入？', '按商业版支持档位升级', '待填写'],
-                      [
-                        '大版本升级与业务回归分别由谁负责？',
-                        '原厂协助版本范围，业务跑完黄金集回归',
-                        '待填写'
-                      ]
-                    ].map((r) => (
-                      <tr key={r[0]}>
-                        {r.map((c) => (
-                          <td key={c}>{c}</td>
-                        ))}
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          </div>
-        </section>
-      )}
-
       <section className={styles.ctaSection}>
         <div className={styles.ctaAuraBackdrop} aria-hidden>
           <div className="pointer-events-none mx-auto relative container">
@@ -2565,7 +2595,15 @@ function ComparisonView({
           <div className={styles.ctaHeroClosing}>
             <h2>带真实业务文档来验收</h2>
             <div className={styles.actionsCenter}>
-              <a className={styles.btnPrimary} href="/contact?topic=私有化部署" data-consult="true">
+              <a
+                className={styles.btnPrimary}
+                href={contactUrl}
+                data-consultation-trigger="true"
+                {...rybbitClickAttrs(
+                  RYBBIT_EVENTS.businessConsultClick,
+                  'benchmark_compare_bottom_consult'
+                )}
+              >
                 预约免费 POC →
               </a>
               <a className={styles.btnSecondary} href="/benchmark">

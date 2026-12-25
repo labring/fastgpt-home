@@ -8,7 +8,7 @@ import { getOwnedLocaleUrl } from '@/lib/siteRouting';
 import BenchmarkPage from './BenchmarkPage';
 import styles from './BenchmarkPage.module.css';
 
-type View = 'benchmark' | 'workbuddy' | 'deepseek' | 'dify';
+type View = 'benchmark' | 'workbuddy' | 'deepseek';
 const meta: Record<View, { title: string; description: string; path: string }> = {
   benchmark: {
     title: '企业知识库 RAG 评测：4 平台 3750 次实测 | FastGPT',
@@ -25,11 +25,6 @@ const meta: Record<View, { title: string; description: string; path: string }> =
     title: 'DeepSeek 企业知识库三种搭法：自建与 FastGPT 对比',
     description: '对比直接问文件、API 自建 RAG 与 FastGPT 接入 DeepSeek 的长期维护边界。',
     path: '/compare/deepseek-knowledge-base'
-  },
-  dify: {
-    title: 'Dify 对比 FastGPT：检索实测、私有部署与原厂支持',
-    description: '对比 Dify 与 FastGPT 的检索质量、私有部署和原厂支持责任。',
-    path: '/compare/dify-vs-fastgpt'
   }
 };
 

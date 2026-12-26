@@ -200,8 +200,12 @@ function verifyNginxHeaders() {
     'Nginx must keep relative redirects scheme-safe behind TLS termination'
   );
   assert(
-    nginxConfig.includes('return 301 $1$is_args$args;'),
-    'Nginx trailing-slash redirect must preserve query parameters'
+    nginxConfig.includes('location ~ ^(.+)/$ {') &&
+      nginxConfig.includes('set $stripped_target $1;') &&
+      nginxConfig.includes('if (-f $document_root$stripped_target.html)') &&
+      nginxConfig.includes('if (-f $document_root$stripped_target/index.html)') &&
+      nginxConfig.includes('return 301 $stripped_target$is_args$args;'),
+    'Nginx trailing-slash redirect must gate query-preserving 301s on exported HTML pages'
   );
   assert(
     nginxConfig.includes('return 301 $locale_redirect_target$is_args$args;'),

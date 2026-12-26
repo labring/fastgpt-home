@@ -300,13 +300,51 @@ async function verifyContainerPublication(surface, outDir) {
     fs.readFileSync(path.join(outDir, 'troubleshoot.html')),
     'Runtime bytes differ: /troubleshoot'
   );
-  const slashTroubleshoot = await requestLocal(surface.port, '/troubleshoot/?utm_source=qa');
-  assert.equal(slashTroubleshoot.status, 301, '/troubleshoot/?utm_source=qa');
-  assert.equal(slashTroubleshoot.location, '/troubleshoot?utm_source=qa');
+  for (const [slashRoute, target, file, frame] of [
+    ['/troubleshoot/?utm_source=qa', '/troubleshoot?utm_source=qa', 'troubleshoot.html', 'DENY'],
+    ['/price/?utm_source=qa', '/price?utm_source=qa', 'price.html', 'DENY'],
+    ['/contact/?utm_source=qa', '/contact?utm_source=qa', 'contact.html', undefined],
+    [
+      '/contact/embed/?utm_source=qa',
+      '/contact/embed?utm_source=qa',
+      path.join('contact', 'embed.html'),
+      undefined
+    ]
+  ]) {
+    const slashResponse = await requestLocal(surface.port, slashRoute);
+    assert.equal(slashResponse.status, 301, slashRoute);
+    assert.equal(slashResponse.location, target, slashRoute);
+    assert.equal(slashResponse.headers['x-content-type-options'], 'nosniff', slashRoute);
+    const landing = await requestLocal(surface.port, target);
+    assert.equal(landing.status, 200, target);
+    assert.equal(landing.headers['x-frame-options'], frame, target);
+    assert.deepEqual(
+      landing.body,
+      fs.readFileSync(path.join(outDir, file)),
+      `Runtime bytes differ: ${target}`
+    );
+  }
   assert.equal((await requestLocal(surface.port, '/ads')).status, 404);
-  const slashContact = await requestLocal(surface.port, '/contact/?utm_source=qa');
-  assert.equal(slashContact.status, 301);
-  assert.equal(slashContact.location, '/contact?utm_source=qa');
+  for (const missingSlashRoute of [
+    '/admin/',
+    '/nonexistent/',
+    '/ads/',
+    '/images/',
+    '/404/',
+    '/index/',
+    '/_not-found/'
+  ]) {
+    const missingSlashResponse = await requestLocal(surface.port, missingSlashRoute);
+    assert.equal(missingSlashResponse.status, 404, missingSlashRoute);
+    assert.equal(missingSlashResponse.location, undefined, missingSlashRoute);
+    assert.equal(missingSlashResponse.headers['x-content-type-options'], 'nosniff', missingSlashRoute);
+    assert.equal(missingSlashResponse.headers['x-frame-options'], 'DENY', missingSlashRoute);
+    assert.deepEqual(
+      missingSlashResponse.body,
+      fs.readFileSync(path.join(outDir, '404.html')),
+      `Runtime bytes differ: ${missingSlashRoute}`
+    );
+  }
   for (const slug of ['d001-c045-f001', 'd003-c014-f011', 'step-c018-1']) {
     const target = `/industry/finace-${slug}`;
     for (const [route, location] of [

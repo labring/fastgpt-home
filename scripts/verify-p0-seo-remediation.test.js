@@ -229,7 +229,8 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
     fs.mkdirSync(path.join(outDir, 'troubleshoot'), { recursive: true });
     fs.mkdirSync(path.join(outDir, 'deploy'), { recursive: true });
     fs.mkdirSync(path.join(outDir, 'ads'), { recursive: true });
-    fs.mkdirSync(path.join(outDir, 'blog'), { recursive: true });
+    fs.mkdirSync(path.join(outDir, 'images'), { recursive: true });
+    fs.mkdirSync(path.join(outDir, 'blog', 'index-dir'), { recursive: true });
     fs.mkdirSync(path.join(outDir, 'faq'), { recursive: true });
     fs.mkdirSync(path.join(outDir, 'contact'), { recursive: true });
     fs.mkdirSync(path.join(outDir, 'industry', 'index-layout'), { recursive: true });
@@ -247,7 +248,10 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
     fs.writeFileSync(path.join(outDir, 'zh', 'contact.html'), '<h1>Prefixed ZH Contact</h1>');
     fs.writeFileSync(path.join(outDir, 'logo.svg'), '<svg/>');
     fs.writeFileSync(path.join(outDir, 'robots.txt'), 'User-Agent: *\n');
+    fs.writeFileSync(path.join(outDir, 'images', 'sample.png'), 'png');
+    fs.writeFileSync(path.join(outDir, 'blog.html'), '<h1>Blog Hub</h1>');
     fs.writeFileSync(path.join(outDir, 'blog', 'published-post.html'), '<h1>Blog post</h1>');
+    fs.writeFileSync(path.join(outDir, 'blog', 'index-dir', 'index.html'), '<h1>Nested Blog Index</h1>');
     fs.writeFileSync(path.join(outDir, 'blog', 'notes.txt'), 'Original text\n');
     fs.writeFileSync(path.join(outDir, 'blog', '__next._tree.txt.html'), 'Unexpected HTML fallback');
     fs.writeFileSync(path.join(outDir, '_next', 'static', 'test.js'), 'console.log(1);');
@@ -355,10 +359,56 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
     assert.equal(tsRes.status, 200);
     assert(tsRes.body.includes('Troubleshoot Hub'));
 
-    // 2. Trailing slash strips via relative Location (never downgrading to http://) and keeps query.
-    const tsSlash = await httpGet(port, '/troubleshoot/?utm=1');
-    assert.equal(tsSlash.status, 301);
-    assert.equal(tsSlash.location, '/troubleshoot?utm=1');
+    // 2. Trailing slash strips via relative Location (never downgrading to http://) and keeps query
+    // only for existing exported pages, resolving to 200 on follow-up.
+    for (const [reqPath, expectedLocation, expectedSnippet] of [
+      ['/troubleshoot/?utm=1', '/troubleshoot?utm=1', 'Troubleshoot Hub'],
+      ['/price/?utm=1', '/price?utm=1', 'Price'],
+      ['/contact/?utm=1', '/contact?utm=1', 'Contact'],
+      ['/contact/embed/?utm=1', '/contact/embed?utm=1', 'Contact Embed'],
+      ['/blog/?utm=1', '/blog?utm=1', 'Blog Hub'],
+      ['/blog/published-post/?utm=1', '/blog/published-post?utm=1', 'Blog post'],
+      ['/industry/index-layout/?utm=1', '/industry/index-layout?utm=1', 'Industry Index Layout'],
+      ['/ads/sample/?utm=1', '/ads/sample?utm=1', 'Ad']
+    ]) {
+      const slashRes = await httpGet(port, reqPath);
+      assert.equal(slashRes.status, 301, `Expected 301 for ${reqPath}`);
+      assert.equal(slashRes.location, expectedLocation, `Location mismatch for ${reqPath}`);
+      const landed = await httpGet(port, expectedLocation);
+      assert.equal(landed.status, 200, `Expected 200 for ${expectedLocation}`);
+      assert(
+        landed.body.includes(expectedSnippet),
+        `Expected ${expectedLocation} body to contain ${expectedSnippet}`
+      );
+    }
+
+    // 2b. Nonexistent paths, bare directories, reserved/error routes, and non-page paths with
+    // trailing slashes return direct 404 with no Location header (never 301 -> 404 chains).
+    for (const missingSlashPath of [
+      '/admin/',
+      '/admin/?utm=1',
+      '/nonexistent/',
+      '/ads/',
+      '/images/',
+      '/images/sample.png/',
+      '/404/',
+      '/404/?utm=1',
+      '/index/',
+      '/INDEX/',
+      '/_not-found/',
+      '/industry/index-layout/index/',
+      '/blog/__next._tree.txt/',
+      '/blog/notes.txt/',
+      '/blog/index-dir/',
+      '/blog/missing-post/',
+      '/logo.svg/',
+      '/price.html/',
+      '//evil.com/'
+    ]) {
+      const res = await httpGet(port, missingSlashPath);
+      assert.equal(res.status, 404, `Expected direct 404 for ${missingSlashPath}`);
+      assert.equal(res.location, undefined, `Unexpected Location header for ${missingSlashPath}`);
+    }
 
     // 3. Remaining technical section roots redirect to filtered Tech Center, while leaf pages stay 200.
     const deployRes = await httpGet(port, '/deploy');
@@ -387,6 +437,7 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
 
     // 4. Legacy uppercase, cross-host published /en/*, & locale-prefixed FAQ URLs return exact 301s.
     const nginxRedirectCases = [
+      ['/pricing/?utm=1', 'https://fastgpt.cn/price?utm=1'],
       ['/en', 'https://fastgpt.io/'],
       ['/en/price?utm=1', 'https://fastgpt.io/price?utm=1'],
       [
@@ -457,8 +508,16 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
         'https://fastgpt.io/faq/how-enterprises-can-plan-the-security-architecture-of-ai-agents'
       ],
       [
+        '/zh/faq/How-to-quickly-create-a/?k=1',
+        'https://fastgpt.cn/faq/how-to-quickly-create-a-demo-prototype-using-ai?k=1'
+      ],
+      [
         '/faq/What-does-AI-inference-speed',
         'https://fastgpt.cn/faq/what-does-ai-inference-speed'
+      ],
+      [
+        '/faq/What-does-AI-inference-speed/?k=1',
+        'https://fastgpt.cn/faq/what-does-ai-inference-speed?k=1'
       ],
       ['/zh/faq/Deleted-Historical-Slug', 'https://fastgpt.cn/faq'],
       ['/en/faq/Deleted-Historical-Slug', 'https://fastgpt.io/faq']

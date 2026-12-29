@@ -546,7 +546,7 @@ function writeCloudflareWorker(
         const subPath = '/' + rawRest;
         const zhFaqMatch = subPath.match(/^\\/faq\\/([^/]+)$/i);
         if (zhFaqMatch) {
-          const normalizedSlug = zhFaqMatch[1].replace(/(?:%3f|\\?)+$/i, '').toLowerCase();
+          const normalizedSlug = zhFaqMatch[1].replace(/(?:%3f)+$/i, '').toLowerCase();
           const targetUrl = legacyCnFaqTargets.get(normalizedSlug) || \`\${cnOrigin}/faq\`;
           const redirectUrl = new URL(targetUrl);
           redirectUrl.search = url.search;
@@ -572,7 +572,7 @@ function writeCloudflareWorker(
     if (legacyFaqMatch) {
       const prefixLocale = legacyFaqMatch[1];
       const rawSlug = legacyFaqMatch[2];
-      const strippedSlug = rawSlug.replace(/(?:%3f|\\?)+$/i, '');
+      const strippedSlug = rawSlug.replace(/(?:%3f)+$/i, '');
       const hasTrailingQuestionMark = strippedSlug !== rawSlug;
       const slugLower = strippedSlug.toLowerCase();
       if (prefixLocale) {
@@ -763,9 +763,7 @@ function writeNginxRedirectMap(
   lines.push(
     'map $uri $legacy_faq_slug {',
     '  default "";',
-    '  ~*^/(?:zh|zh-cn|zh-hans|zh-sg|en|ja)/faq/([^/]*[^/?])\\?*/?$ $1;',
-    '  ~^/faq/([^/A-Z]*[A-Z](?:[^/]*[^/?])?)\\?*/?$ $1;',
-    '  ~^/faq/([^/]*[^/?])\\?+/?$ $1;',
+    '  ~*^/(?:(?:zh|zh-cn|zh-hans|zh-sg|en|ja)/)?faq/([^/]*[^/?])\\?*/?$ $1;',
     '}',
     '',
     'map $legacy_faq_slug $legacy_cn_faq_exact_target {',

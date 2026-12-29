@@ -375,7 +375,98 @@ async function verifyContainerPublication(surface, outDir) {
     fs.readFileSync(path.join(outDir, 'industry', 'finance-d001-c040-f001.html')),
     'Runtime bytes differ: /industry/finance-d001-c040-f001'
   );
+  await verifyLegacyFaqQuestionMarks(surface, outDir, {
+    defaultOrigin: 'https://fastgpt.cn',
+    checkSecurityHeaders: true
+  });
   console.log('[verify-url-alias-blackbox] container publication, 404 and security headers passed');
+}
+
+async function verifyLegacyFaqQuestionMarks(
+  surface,
+  outDir,
+  { defaultOrigin, checkSecurityHeaders = false }
+) {
+  const cases = [
+    [
+      '/faq/Why-is-few-shot-learning-useful%3F?utm_source=qa',
+      `${defaultOrigin}/faq/why-is-few-shot-learning-useful?utm_source=qa`,
+      path.join('faq', 'why-is-few-shot-learning-useful.html')
+    ],
+    [
+      '/zh/faq/What-does-LLM-mean%3F?utm_source=qa',
+      'https://fastgpt.cn/faq/what-does-llm-mean?utm_source=qa',
+      defaultOrigin === 'https://fastgpt.cn' ? path.join('faq', 'what-does-llm-mean.html') : null
+    ],
+    [
+      '/en/faq/Can-Transformers-process-images%3F?utm_source=qa',
+      'https://fastgpt.io/faq/can-transformers-process-images?utm_source=qa',
+      defaultOrigin === 'https://fastgpt.io'
+        ? path.join('faq', 'can-transformers-process-images.html')
+        : null
+    ],
+    [
+      '/ja/faq/What-does-knowledge-distillation-mean%3F?utm_source=qa',
+      'https://fastgpt.io/faq/what-does-knowledge-distillation-mean?utm_source=qa',
+      defaultOrigin === 'https://fastgpt.io'
+        ? path.join('faq', 'what-does-knowledge-distillation-mean.html')
+        : null
+    ],
+    [
+      '/faq/what-does-knowledge-distillation-mean%3F?utm_source=qa',
+      `${defaultOrigin}/faq/what-does-knowledge-distillation-mean?utm_source=qa`,
+      path.join('faq', 'what-does-knowledge-distillation-mean.html')
+    ],
+    [
+      '/faq/what-does-knowledge-distillation-mean%3f?utm_source=qa',
+      `${defaultOrigin}/faq/what-does-knowledge-distillation-mean?utm_source=qa`,
+      path.join('faq', 'what-does-knowledge-distillation-mean.html')
+    ],
+    [
+      '/zh/faq/Non-Existent-Legacy-Slug%3F',
+      'https://fastgpt.cn/faq',
+      defaultOrigin === 'https://fastgpt.cn' ? 'faq.html' : null
+    ]
+  ];
+  for (const [route, location, file] of cases) {
+    const response = await requestLocal(surface.port, route);
+    assert.equal(response.status, 301, route);
+    assert.equal(response.location, location, route);
+    if (checkSecurityHeaders) {
+      assert.equal(response.headers['x-content-type-options'], 'nosniff', route);
+    }
+    if (file) {
+      const targetUrl = new URL(location);
+      const landing = await requestLocal(surface.port, `${targetUrl.pathname}${targetUrl.search}`);
+      assert.equal(landing.status, 200, targetUrl.pathname);
+      assert.deepEqual(
+        landing.body,
+        fs.readFileSync(path.join(outDir, file)),
+        `Runtime bytes differ: ${targetUrl.pathname}`
+      );
+    }
+  }
+  for (const missingFaqRoute of [
+    '/faq/definitely-missing-lower-slug%3F',
+    '/faq/definitely-missing-lower-slug%3f',
+    '/faq/definitely-missing-lower-slug%3F/'
+  ]) {
+    const missingFaqResponse = await requestLocal(surface.port, missingFaqRoute);
+    assert.equal(missingFaqResponse.status, 404, missingFaqRoute);
+    assert.equal(missingFaqResponse.location, undefined, missingFaqRoute);
+    if (checkSecurityHeaders) {
+      assert.equal(
+        missingFaqResponse.headers['x-content-type-options'],
+        'nosniff',
+        missingFaqRoute
+      );
+      assert.deepEqual(
+        missingFaqResponse.body,
+        fs.readFileSync(path.join(outDir, '404.html')),
+        `Runtime bytes differ: ${missingFaqRoute}`
+      );
+    }
+  }
 }
 
 function expectedLocation(target, query) {
@@ -438,6 +529,11 @@ async function main() {
     const surface = await startWorkerSurface(workerPath, options.outDir);
     try {
       const checked = await verifySurface(surface, projection, 'fastgpt.io', true);
+      if (!options.slice) {
+        await verifyLegacyFaqQuestionMarks(surface, options.outDir, {
+          defaultOrigin: 'https://fastgpt.io'
+        });
+      }
       console.log(
         `[verify-url-alias-blackbox] io Worker passed (aliases=${checked}, ` +
           `terminal=all, slice=${options.slice || 'all'}, digest=${authorityDigest})`

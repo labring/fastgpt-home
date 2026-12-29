@@ -69,6 +69,9 @@ test('Cloudflare Worker enforces .io/zh* 301s, /wiki 301, and legacy uppercase/p
           const url = new URL(request.url);
           if (
             url.pathname === '/faq/how-to-check-the-number' ||
+            url.pathname === '/faq/why-is-few-shot-learning-useful' ||
+            url.pathname === '/faq/what-does-knowledge-distillation-mean' ||
+            url.pathname === '/faq/can-transformers-process-images' ||
             url.pathname === '/zh-hant/contact' ||
             url.pathname === '/price'
           ) {
@@ -138,8 +141,66 @@ test('Cloudflare Worker enforces .io/zh* 301s, /wiki 301, and legacy uppercase/p
         '/zh/faq/How-to-quickly-create-a?from=legacy',
         'https://fastgpt.cn/faq/how-to-quickly-create-a-demo-prototype-using-ai?from=legacy'
       ],
+      [
+        '/faq/Why-is-few-shot-learning-useful%3F',
+        'https://fastgpt.io/faq/why-is-few-shot-learning-useful'
+      ],
+      [
+        '/faq/Why-is-few-shot-learning-useful%3F?utm_source=test',
+        'https://fastgpt.io/faq/why-is-few-shot-learning-useful?utm_source=test'
+      ],
+      [
+        '/faq/Why-is-few-shot-learning-useful%3f/',
+        'https://fastgpt.io/faq/why-is-few-shot-learning-useful'
+      ],
+      ['/zh/faq/What-does-LLM-mean%3F', 'https://fastgpt.cn/faq/what-does-llm-mean'],
+      [
+        '/zh/faq/What-does-LLM-mean%3F?utm_source=test',
+        'https://fastgpt.cn/faq/what-does-llm-mean?utm_source=test'
+      ],
+      [
+        '/zh-hans/faq/What-does-LLM-mean%3f/?utm_source=test',
+        'https://fastgpt.cn/faq/what-does-llm-mean?utm_source=test'
+      ],
+      [
+        '/en/faq/Can-Transformers-process-images%3F',
+        'https://fastgpt.io/faq/can-transformers-process-images'
+      ],
+      [
+        '/en/faq/Can-Transformers-process-images%3f?utm_source=test',
+        'https://fastgpt.io/faq/can-transformers-process-images?utm_source=test'
+      ],
+      [
+        '/ja/faq/What-does-knowledge-distillation-mean%3F',
+        'https://fastgpt.io/faq/what-does-knowledge-distillation-mean'
+      ],
+      [
+        '/ja/faq/What-does-knowledge-distillation-mean%3f?utm_source=test',
+        'https://fastgpt.io/faq/what-does-knowledge-distillation-mean?utm_source=test'
+      ],
+      [
+        '/faq/what-does-knowledge-distillation-mean%3F',
+        'https://fastgpt.io/faq/what-does-knowledge-distillation-mean'
+      ],
+      [
+        '/faq/what-does-knowledge-distillation-mean%3f',
+        'https://fastgpt.io/faq/what-does-knowledge-distillation-mean'
+      ],
+      [
+        '/faq/what-does-knowledge-distillation-mean%3F/?utm_source=test',
+        'https://fastgpt.io/faq/what-does-knowledge-distillation-mean?utm_source=test'
+      ],
+      [
+        '/faq/what-does-knowledge-distillation-mean%3F%3F',
+        'https://fastgpt.io/faq/what-does-knowledge-distillation-mean'
+      ],
       ['/en/faq/Non-Existent-Legacy-Slug', 'https://fastgpt.io/faq'],
-      ['/zh/faq/Non-Existent-Legacy-Slug', 'https://fastgpt.cn/faq']
+      ['/en/faq/Non-Existent-Legacy-Slug%3F', 'https://fastgpt.io/faq'],
+      ['/ja/faq/Non-Existent-Legacy-Slug%3F', 'https://fastgpt.io/faq'],
+      ['/zh/faq/Non-Existent-Legacy-Slug', 'https://fastgpt.cn/faq'],
+      ['/zh/faq/Non-Existent-Legacy-Slug%3F', 'https://fastgpt.cn/faq'],
+      ['/zh-hans/faq/Non-Existent-Legacy-Slug%3f', 'https://fastgpt.cn/faq'],
+      ['/faq/Non-Existent-Upper-Slug%3F', 'https://fastgpt.io/faq']
     ];
 
     for (const [reqPath, expectedLocation] of redirectCases) {
@@ -204,12 +265,27 @@ test('Cloudflare Worker enforces .io/zh* 301s, /wiki 301, and legacy uppercase/p
     );
     assert.equal(canonicalFaqRes.status, 200);
 
-    // Lowercase non-existent FAQ must remain real 404.
-    const missingLowerRes = await context.worker.fetch(
-      new Request('https://fastgpt.io/faq/definitely-missing-lower-slug'),
-      mockEnv
-    );
-    assert.equal(missingLowerRes.status, 404);
+    // Lowercase non-existent FAQ (with or without trailing %3F/%3f) must remain real 404.
+    for (const missingLowerPath of [
+      '/faq/definitely-missing-lower-slug',
+      '/faq/definitely-missing-lower-slug%3F',
+      '/faq/definitely-missing-lower-slug%3f',
+      '/faq/definitely-missing-lower-slug%3F/',
+      '/faq/definitely-missing-lower-slug%3F?utm_source=test',
+      '/faq/%3F',
+      '/faq/%3f'
+    ]) {
+      const missingLowerRes = await context.worker.fetch(
+        new Request(`https://fastgpt.io${missingLowerPath}`),
+        mockEnv
+      );
+      assert.equal(missingLowerRes.status, 404, `Expected 404 for ${missingLowerPath}`);
+      assert.equal(
+        missingLowerRes.headers.get('location'),
+        null,
+        `Unexpected Location header for ${missingLowerPath}`
+      );
+    }
   } finally {
     fs.rmSync(tempDir, { recursive: true, force: true });
   }
@@ -293,6 +369,18 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
     fs.writeFileSync(
       path.join(outDir, 'faq', 'how-to-quickly-create-a-demo-prototype-using-ai.html'),
       '<h1>Canonical Demo Prototype FAQ</h1>'
+    );
+    fs.writeFileSync(
+      path.join(outDir, 'faq', 'why-is-few-shot-learning-useful.html'),
+      '<h1>Canonical Few-Shot FAQ</h1>'
+    );
+    fs.writeFileSync(
+      path.join(outDir, 'faq', 'what-does-knowledge-distillation-mean.html'),
+      '<h1>Canonical Knowledge Distillation FAQ</h1>'
+    );
+    fs.writeFileSync(
+      path.join(outDir, 'faq', 'what-does-llm-mean.html'),
+      '<h1>Canonical LLM FAQ</h1>'
     );
 
     const { cnRedirects } = buildRedirects(ROOT);
@@ -519,8 +607,66 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
         '/faq/What-does-AI-inference-speed/?k=1',
         'https://fastgpt.cn/faq/what-does-ai-inference-speed?k=1'
       ],
+      [
+        '/faq/Why-is-few-shot-learning-useful%3F',
+        'https://fastgpt.cn/faq/why-is-few-shot-learning-useful'
+      ],
+      [
+        '/faq/Why-is-few-shot-learning-useful%3F?utm_source=test',
+        'https://fastgpt.cn/faq/why-is-few-shot-learning-useful?utm_source=test'
+      ],
+      [
+        '/faq/Why-is-few-shot-learning-useful%3f/',
+        'https://fastgpt.cn/faq/why-is-few-shot-learning-useful'
+      ],
+      ['/zh/faq/What-does-LLM-mean%3F', 'https://fastgpt.cn/faq/what-does-llm-mean'],
+      [
+        '/zh/faq/What-does-LLM-mean%3F?utm_source=test',
+        'https://fastgpt.cn/faq/what-does-llm-mean?utm_source=test'
+      ],
+      [
+        '/zh-hans/faq/What-does-LLM-mean%3f/?utm_source=test',
+        'https://fastgpt.cn/faq/what-does-llm-mean?utm_source=test'
+      ],
+      [
+        '/en/faq/Can-Transformers-process-images%3F',
+        'https://fastgpt.io/faq/can-transformers-process-images'
+      ],
+      [
+        '/en/faq/Can-Transformers-process-images%3f?utm_source=test',
+        'https://fastgpt.io/faq/can-transformers-process-images?utm_source=test'
+      ],
+      [
+        '/ja/faq/What-does-knowledge-distillation-mean%3F',
+        'https://fastgpt.io/faq/what-does-knowledge-distillation-mean'
+      ],
+      [
+        '/ja/faq/What-does-knowledge-distillation-mean%3f?utm_source=test',
+        'https://fastgpt.io/faq/what-does-knowledge-distillation-mean?utm_source=test'
+      ],
+      [
+        '/faq/what-does-knowledge-distillation-mean%3F',
+        'https://fastgpt.cn/faq/what-does-knowledge-distillation-mean'
+      ],
+      [
+        '/faq/what-does-knowledge-distillation-mean%3f',
+        'https://fastgpt.cn/faq/what-does-knowledge-distillation-mean'
+      ],
+      [
+        '/faq/what-does-knowledge-distillation-mean%3F/?utm_source=test',
+        'https://fastgpt.cn/faq/what-does-knowledge-distillation-mean?utm_source=test'
+      ],
+      [
+        '/faq/what-does-knowledge-distillation-mean%3F%3F',
+        'https://fastgpt.cn/faq/what-does-knowledge-distillation-mean'
+      ],
       ['/zh/faq/Deleted-Historical-Slug', 'https://fastgpt.cn/faq'],
-      ['/en/faq/Deleted-Historical-Slug', 'https://fastgpt.io/faq']
+      ['/zh/faq/Non-Existent-Legacy-Slug%3F', 'https://fastgpt.cn/faq'],
+      ['/zh-hans/faq/Non-Existent-Legacy-Slug%3f', 'https://fastgpt.cn/faq'],
+      ['/en/faq/Deleted-Historical-Slug', 'https://fastgpt.io/faq'],
+      ['/en/faq/Non-Existent-Legacy-Slug%3F', 'https://fastgpt.io/faq'],
+      ['/ja/faq/Non-Existent-Legacy-Slug%3F', 'https://fastgpt.io/faq'],
+      ['/faq/Non-Existent-Upper-Slug%3F', 'https://fastgpt.cn/faq']
     ];
     for (const [reqPath, expectedLocation] of nginxRedirectCases) {
       const res = await httpGet(port, reqPath);
@@ -567,10 +713,17 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
       '/ja/guide',
       '/ja/definitely-unpublished-route',
       '/fr/price',
-      '/de'
+      '/de',
+      '/faq/definitely-missing-lower-slug%3F',
+      '/faq/definitely-missing-lower-slug%3f',
+      '/faq/definitely-missing-lower-slug%3F/',
+      '/faq/definitely-missing-lower-slug%3F?utm_source=test',
+      '/faq/%3F',
+      '/faq/%3f'
     ]) {
       const res = await httpGet(port, unpublishedPath);
       assert.equal(res.status, 404, `Expected 404 for ${unpublishedPath}`);
+      assert.equal(res.location, undefined, `Unexpected Location header for ${unpublishedPath}`);
     }
 
     // 5. Canonical lowercase FAQ stays HTTP 200.

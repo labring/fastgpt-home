@@ -546,8 +546,8 @@ function writeCloudflareWorker(
         const subPath = '/' + rawRest;
         const zhFaqMatch = subPath.match(/^\\/faq\\/([^/]+)$/i);
         if (zhFaqMatch) {
-          const targetUrl =
-            legacyCnFaqTargets.get(zhFaqMatch[1].toLowerCase()) || \`\${cnOrigin}/faq\`;
+          const normalizedSlug = zhFaqMatch[1].replace(/(?:%3f|\\?)+$/i, '').toLowerCase();
+          const targetUrl = legacyCnFaqTargets.get(normalizedSlug) || \`\${cnOrigin}/faq\`;
           const redirectUrl = new URL(targetUrl);
           redirectUrl.search = url.search;
           return Response.redirect(redirectUrl, 301);
@@ -572,18 +572,35 @@ function writeCloudflareWorker(
     if (legacyFaqMatch) {
       const prefixLocale = legacyFaqMatch[1];
       const rawSlug = legacyFaqMatch[2];
-      const slugLower = rawSlug.toLowerCase();
+      const strippedSlug = rawSlug.replace(/(?:%3f|\\?)+$/i, '');
+      const hasTrailingQuestionMark = strippedSlug !== rawSlug;
+      const slugLower = strippedSlug.toLowerCase();
       if (prefixLocale) {
         const targetUrl = legacyEnFaqTargets.get(slugLower) || \`\${ioOrigin}/faq\`;
         const redirectUrl = new URL(targetUrl);
         redirectUrl.search = url.search;
         return Response.redirect(redirectUrl, 301);
       }
-      if (rawSlug !== slugLower) {
+      if (strippedSlug !== slugLower) {
         const targetUrl = ${defaultFaqTargetsVar}.get(slugLower) || \`\${${defaultFaqOriginVar}}/faq\`;
         const redirectUrl = new URL(targetUrl);
         redirectUrl.search = url.search;
         return Response.redirect(redirectUrl, 301);
+      }
+      if (hasTrailingQuestionMark) {
+        const targetUrl = ${defaultFaqTargetsVar}.get(slugLower);
+        if (targetUrl) {
+          const redirectUrl = new URL(targetUrl);
+          redirectUrl.search = url.search;
+          return Response.redirect(redirectUrl, 301);
+        }
+        const notFoundUrl = new URL('/404', url);
+        const notFoundAsset = await env.ASSETS.fetch(new Request(notFoundUrl, request));
+        return new Response(notFoundAsset.body, {
+          status: 404,
+          statusText: 'Not Found',
+          headers: notFoundAsset.headers
+        });
       }
     }
 
@@ -746,12 +763,13 @@ function writeNginxRedirectMap(
   lines.push(
     'map $uri $legacy_faq_slug {',
     '  default "";',
-    '  ~*^/(?:zh|zh-cn|zh-hans|zh-sg|en|ja)/faq/([^/]+)/?$ $1;',
-    '  ~^/faq/([^/]*[A-Z][^/]*)/?$ $1;',
+    '  ~*^/(?:zh|zh-cn|zh-hans|zh-sg|en|ja)/faq/([^/]*[^/?])\\?*/?$ $1;',
+    '  ~^/faq/([^/A-Z]*[A-Z](?:[^/]*[^/?])?)\\?*/?$ $1;',
+    '  ~^/faq/([^/]*[^/?])\\?+/?$ $1;',
     '}',
     '',
-    'map $legacy_faq_slug $legacy_cn_faq_target {',
-    `  default "${escapeNginxQuoted(`${cnOrigin}/faq`)}";`
+    'map $legacy_faq_slug $legacy_cn_faq_exact_target {',
+    '  default "";'
   );
   if (legacyFaqMaps?.cnFaqMap) {
     for (const [slugLower, target] of [...legacyFaqMaps.cnFaqMap].sort(compareRedirectEntries)) {
@@ -761,8 +779,13 @@ function writeNginxRedirectMap(
   lines.push(
     '}',
     '',
-    'map $legacy_faq_slug $legacy_en_faq_target {',
-    `  default "${escapeNginxQuoted(`${ioOrigin}/faq`)}";`
+    'map $legacy_cn_faq_exact_target $legacy_cn_faq_target {',
+    `  "" "${escapeNginxQuoted(`${cnOrigin}/faq`)}";`,
+    '  default $legacy_cn_faq_exact_target;',
+    '}',
+    '',
+    'map $legacy_faq_slug $legacy_en_faq_exact_target {',
+    '  default "";'
   );
   if (legacyFaqMaps?.enFaqMap) {
     for (const [slugLower, target] of [...legacyFaqMaps.enFaqMap].sort(compareRedirectEntries)) {
@@ -771,14 +794,22 @@ function writeNginxRedirectMap(
   }
   const unprefixedFaqTargetVar =
     variant === 'io' ? '$legacy_en_faq_target' : '$legacy_cn_faq_target';
+  const unprefixedFaqExactTargetVar =
+    variant === 'io' ? '$legacy_en_faq_exact_target' : '$legacy_cn_faq_exact_target';
   lines.push(
+    '}',
+    '',
+    'map $legacy_en_faq_exact_target $legacy_en_faq_target {',
+    `  "" "${escapeNginxQuoted(`${ioOrigin}/faq`)}";`,
+    '  default $legacy_en_faq_exact_target;',
     '}',
     '',
     'map $uri $legacy_faq_redirect_target {',
     '  default "";',
     '  ~*^/(?:en|ja)/faq/[^/]+/?$ $legacy_en_faq_target;',
     '  ~*^/(?:zh|zh-cn|zh-hans|zh-sg)/faq/[^/]+/?$ $legacy_cn_faq_target;',
-    `  ~^/faq/[^/]*[A-Z][^/]*/?$ ${unprefixedFaqTargetVar};`,
+    `  ~^/faq/[^/A-Z]*[A-Z][^/]*/?$ ${unprefixedFaqTargetVar};`,
+    `  ~^/faq/[^/]+\\?/?$ ${unprefixedFaqExactTargetVar};`,
     '}',
     '',
     'map $uri $cn_canonical_origin {',

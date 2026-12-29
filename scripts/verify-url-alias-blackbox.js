@@ -375,7 +375,129 @@ async function verifyContainerPublication(surface, outDir) {
     fs.readFileSync(path.join(outDir, 'industry', 'finance-d001-c040-f001.html')),
     'Runtime bytes differ: /industry/finance-d001-c040-f001'
   );
+  for (const [route, location, file] of [
+    [
+      '/faq/Why-is-few-shot-learning-useful%3F?utm_source=qa',
+      'https://fastgpt.cn/faq/why-is-few-shot-learning-useful?utm_source=qa',
+      path.join('faq', 'why-is-few-shot-learning-useful.html')
+    ],
+    [
+      '/zh/faq/What-does-LLM-mean%3F?utm_source=qa',
+      'https://fastgpt.cn/faq/what-does-llm-mean?utm_source=qa',
+      path.join('faq', 'what-does-llm-mean.html')
+    ],
+    [
+      '/en/faq/Can-Transformers-process-images%3F?utm_source=qa',
+      'https://fastgpt.io/faq/can-transformers-process-images?utm_source=qa',
+      null
+    ],
+    [
+      '/ja/faq/What-does-knowledge-distillation-mean%3F?utm_source=qa',
+      'https://fastgpt.io/faq/what-does-knowledge-distillation-mean?utm_source=qa',
+      null
+    ],
+    [
+      '/faq/what-does-knowledge-distillation-mean%3F?utm_source=qa',
+      'https://fastgpt.cn/faq/what-does-knowledge-distillation-mean?utm_source=qa',
+      path.join('faq', 'what-does-knowledge-distillation-mean.html')
+    ],
+    [
+      '/faq/what-does-knowledge-distillation-mean%3f?utm_source=qa',
+      'https://fastgpt.cn/faq/what-does-knowledge-distillation-mean?utm_source=qa',
+      path.join('faq', 'what-does-knowledge-distillation-mean.html')
+    ],
+    ['/zh/faq/Non-Existent-Legacy-Slug%3F', 'https://fastgpt.cn/faq', 'faq.html']
+  ]) {
+    const response = await requestLocal(surface.port, route);
+    assert.equal(response.status, 301, route);
+    assert.equal(response.location, location, route);
+    assert.equal(response.headers['x-content-type-options'], 'nosniff', route);
+    if (file) {
+      const targetUrl = new URL(location);
+      const landing = await requestLocal(surface.port, `${targetUrl.pathname}${targetUrl.search}`);
+      assert.equal(landing.status, 200, targetUrl.pathname);
+      assert.deepEqual(
+        landing.body,
+        fs.readFileSync(path.join(outDir, file)),
+        `Runtime bytes differ: ${targetUrl.pathname}`
+      );
+    }
+  }
+  for (const missingFaqRoute of [
+    '/faq/definitely-missing-lower-slug%3F',
+    '/faq/definitely-missing-lower-slug%3f',
+    '/faq/definitely-missing-lower-slug%3F/'
+  ]) {
+    const missingFaqResponse = await requestLocal(surface.port, missingFaqRoute);
+    assert.equal(missingFaqResponse.status, 404, missingFaqRoute);
+    assert.equal(missingFaqResponse.location, undefined, missingFaqRoute);
+    assert.equal(missingFaqResponse.headers['x-content-type-options'], 'nosniff', missingFaqRoute);
+    assert.deepEqual(
+      missingFaqResponse.body,
+      fs.readFileSync(path.join(outDir, '404.html')),
+      `Runtime bytes differ: ${missingFaqRoute}`
+    );
+  }
   console.log('[verify-url-alias-blackbox] container publication, 404 and security headers passed');
+}
+
+async function verifyWorkerLegacyFaqQuestionMarks(surface, outDir) {
+  for (const [route, location, file] of [
+    [
+      '/faq/Why-is-few-shot-learning-useful%3F?utm_source=qa',
+      'https://fastgpt.io/faq/why-is-few-shot-learning-useful?utm_source=qa',
+      path.join('faq', 'why-is-few-shot-learning-useful.html')
+    ],
+    [
+      '/zh/faq/What-does-LLM-mean%3F?utm_source=qa',
+      'https://fastgpt.cn/faq/what-does-llm-mean?utm_source=qa',
+      null
+    ],
+    [
+      '/en/faq/Can-Transformers-process-images%3F?utm_source=qa',
+      'https://fastgpt.io/faq/can-transformers-process-images?utm_source=qa',
+      path.join('faq', 'can-transformers-process-images.html')
+    ],
+    [
+      '/ja/faq/What-does-knowledge-distillation-mean%3F?utm_source=qa',
+      'https://fastgpt.io/faq/what-does-knowledge-distillation-mean?utm_source=qa',
+      path.join('faq', 'what-does-knowledge-distillation-mean.html')
+    ],
+    [
+      '/faq/what-does-knowledge-distillation-mean%3F?utm_source=qa',
+      'https://fastgpt.io/faq/what-does-knowledge-distillation-mean?utm_source=qa',
+      path.join('faq', 'what-does-knowledge-distillation-mean.html')
+    ],
+    [
+      '/faq/what-does-knowledge-distillation-mean%3f?utm_source=qa',
+      'https://fastgpt.io/faq/what-does-knowledge-distillation-mean?utm_source=qa',
+      path.join('faq', 'what-does-knowledge-distillation-mean.html')
+    ],
+    ['/zh/faq/Non-Existent-Legacy-Slug%3F', 'https://fastgpt.cn/faq', null]
+  ]) {
+    const response = await requestLocal(surface.port, route);
+    assert.equal(response.status, 301, route);
+    assert.equal(response.location, location, route);
+    if (file) {
+      const targetUrl = new URL(location);
+      const landing = await requestLocal(surface.port, `${targetUrl.pathname}${targetUrl.search}`);
+      assert.equal(landing.status, 200, targetUrl.pathname);
+      assert.deepEqual(
+        landing.body,
+        fs.readFileSync(path.join(outDir, file)),
+        `Runtime bytes differ: ${targetUrl.pathname}`
+      );
+    }
+  }
+  for (const missingFaqRoute of [
+    '/faq/definitely-missing-lower-slug%3F',
+    '/faq/definitely-missing-lower-slug%3f',
+    '/faq/definitely-missing-lower-slug%3F/'
+  ]) {
+    const missingFaqResponse = await requestLocal(surface.port, missingFaqRoute);
+    assert.equal(missingFaqResponse.status, 404, missingFaqRoute);
+    assert.equal(missingFaqResponse.location, undefined, missingFaqRoute);
+  }
 }
 
 function expectedLocation(target, query) {
@@ -438,6 +560,9 @@ async function main() {
     const surface = await startWorkerSurface(workerPath, options.outDir);
     try {
       const checked = await verifySurface(surface, projection, 'fastgpt.io', true);
+      if (!options.slice) {
+        await verifyWorkerLegacyFaqQuestionMarks(surface, options.outDir);
+      }
       console.log(
         `[verify-url-alias-blackbox] io Worker passed (aliases=${checked}, ` +
           `terminal=all, slice=${options.slice || 'all'}, digest=${authorityDigest})`
@@ -472,4 +597,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { verifyContainerPublication };
+module.exports = { verifyContainerPublication, verifyWorkerLegacyFaqQuestionMarks };

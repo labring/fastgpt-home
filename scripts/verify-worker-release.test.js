@@ -417,18 +417,71 @@ test('Generated IO Worker redirects /zh* to fastgpt.cn and limits fallback to pu
       '/price?source=worker-release'
     );
 
+    for (const [reqPath, expectedPath] of [
+      [
+        '/faq/Why-is-few-shot-learning-useful%3F?source=worker-release',
+        '/faq/why-is-few-shot-learning-useful?source=worker-release'
+      ],
+      [
+        '/en/faq/Can-Transformers-process-images%3F?source=worker-release',
+        '/faq/can-transformers-process-images?source=worker-release'
+      ],
+      [
+        '/ja/faq/What-does-knowledge-distillation-mean%3F?source=worker-release',
+        '/faq/what-does-knowledge-distillation-mean?source=worker-release'
+      ],
+      [
+        '/faq/what-does-knowledge-distillation-mean%3F?source=worker-release',
+        '/faq/what-does-knowledge-distillation-mean?source=worker-release'
+      ],
+      [
+        '/faq/what-does-knowledge-distillation-mean%3f?source=worker-release',
+        '/faq/what-does-knowledge-distillation-mean?source=worker-release'
+      ]
+    ]) {
+      const faqRedirect = await fetch(`http://127.0.0.1:${port}${reqPath}`, {
+        redirect: 'manual',
+        signal: AbortSignal.timeout(5_000)
+      });
+      assert.equal(faqRedirect.status, 301, `${reqPath} status`);
+      assert.equal(
+        normalizeRedirectLocation(faqRedirect.headers.get('location')),
+        expectedPath,
+        `${reqPath} location`
+      );
+    }
+
+    for (const [reqPath, expectedLocation] of [
+      [
+        '/zh/faq/What-does-LLM-mean%3F?source=worker-release',
+        'https://fastgpt.cn/faq/what-does-llm-mean?source=worker-release'
+      ],
+      ['/zh/faq/Non-Existent-Legacy-Slug%3F', 'https://fastgpt.cn/faq']
+    ]) {
+      const zhFaqRedirect = await fetch(`http://127.0.0.1:${port}${reqPath}`, {
+        redirect: 'manual',
+        signal: AbortSignal.timeout(5_000)
+      });
+      assert.equal(zhFaqRedirect.status, 301, `${reqPath} status`);
+      assert.equal(zhFaqRedirect.headers.get('location'), expectedLocation, `${reqPath} location`);
+    }
+
     for (const missingRoute of [
       '/zh/__worker_release_missing__',
       '/zh-hans/__worker_release_missing__',
       '/en/__worker_release_missing__',
       '/en/PRICE',
-      '/fr/price?source=worker-release'
+      '/fr/price?source=worker-release',
+      '/faq/definitely-missing-lower-slug%3F',
+      '/faq/definitely-missing-lower-slug%3f',
+      '/faq/definitely-missing-lower-slug%3F/'
     ]) {
       const missingRes = await fetch(`http://127.0.0.1:${port}${missingRoute}`, {
         redirect: 'manual',
         signal: AbortSignal.timeout(5_000)
       });
       assert.equal(missingRes.status, 404, `${missingRoute} status`);
+      assert.equal(missingRes.headers.get('location'), null, `${missingRoute} location`);
     }
 
     const fallback = await fetch(`http://127.0.0.1:${port}/ja/price?source=worker-release`, {

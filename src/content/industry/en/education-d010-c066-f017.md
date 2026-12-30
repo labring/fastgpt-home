@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Initial Review of Academic Journal Submission
 slug: /en/industry/education-d010-c066-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Upgrades | Operations
-meta_description: Journal Submissions: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Private Cluster Upgrade Operations Guide
+meta_description: Field conflicts across heterogeneous submission records, FastGPT private cluster image alignment, manual migration triggers, queue lock contention.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Submission Triage, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Initial Review of Academic Journal Submissions: Coordinate Operations and Application Handover

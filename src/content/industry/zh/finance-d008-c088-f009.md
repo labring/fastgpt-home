@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c088-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 油服工程智能尽调报告的引用来源与溯源
-meta_description: 油服工程智能尽调报告的引用来源与溯源：油服工程智能尽调报告的引用来源与溯源，涵盖配置与验证建议
-keywords: 油服工程、智能尽调报告、引用来源与溯源
+meta_title: 油服工程智能尽调报告：FastGPT引用溯源
+meta_description: 聚焦钻井压裂文档、油藏评估与行业标准的跨源冲突，解析FastGPTquoteMaxToken与limit配比、空quoteList阻断及API detail溯源核验。
+keywords: FastGPT, 油服工程, 智能尽调报告, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

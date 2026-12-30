@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的业务依据查询：�
 slug: /zh/industry/education-d001-c036-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜向量索引·依据查询
-meta_description: 围绕专业技术人员职业资格考试报名审核的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：向量索引实操
+meta_description: 针对报名表、学历证明与工作年限证明的跨单据核对冲突，剖析FastGPT向量索引在defaultToken粒度、多向量映射与模型切换窗口期的权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 业务依据查询, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 专业技术人员职业资格考试报名审核的业务依据查询：向量索引

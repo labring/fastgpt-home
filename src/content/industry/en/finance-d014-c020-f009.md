@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c020-f009
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Ordnance and Equipment
-meta_description: Citation Source and Traceability for Ordnance and Equipment Financial Report Analysis
+meta_title: FastGPT Citation Traceability for Defense Industry
+meta_description: Engineering guide for FastGPT citation traceability in defense financial analysis: covers multi-source document field conflicts, quoteList output.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Defense Industry Financial Report Analysis on FastGPT, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Ordnance and Equipment Financial Report Analysis

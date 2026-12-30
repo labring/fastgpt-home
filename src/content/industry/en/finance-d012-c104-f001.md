@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c104-f001
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Glass Marketing
-meta_description: HTTP Interfaces and External Systems for Glass Marketing Content
+meta_title: FastGPT HTTP Integration for Float Glass Production
+meta_description: Production-grade FastGPT HTTP node guidance for float glass production and marketing workflows, covering cross-source field conflicts, private deployment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Float Glass Production and Marketing Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Glass Marketing Content

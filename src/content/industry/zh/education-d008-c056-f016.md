@@ -3,10 +3,11 @@ title: 教师资格考试与认定的授权访问与对外服务：表单与交�
 slug: /zh/industry/education-d008-c056-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜表单交互·授权访问
-meta_description: 围绕教师资格考试与认定的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 教师资格认定表单交互：FastGPT挂起恢复与多源核验工程
+meta_description: 聚焦教师资格认定报名表、体检表与普通话证书的多源核验冲突，剖析FastGPTformInput挂起恢复机制与formInputResult下游校验边界，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 教师资格考试与认定的授权访问与对外服务：表单与交互

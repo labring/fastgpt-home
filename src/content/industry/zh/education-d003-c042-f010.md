@@ -3,10 +3,11 @@ title: 企业销售产品培训的问答受理与缺项补问：引用来源与�
 slug: /zh/industry/education-d003-c042-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 企业销售产品培训｜引用溯源·缺项补问
-meta_description: 围绕企业销售产品培训的问答受理与缺项补问，说明引用来源与溯源的配置前提与核对动作，结合产品手册、销售话术确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业销售产品培训问答受理缺项补问：FastGPT引用溯源
+meta_description: 聚焦产品手册、销售话术与考核题库的跨表冲突，剖析FastGPT检索节点quoteList引用数组与quoteMaxToken、limit的制约权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业销售产品培训, 问答受理与缺项补问, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 企业销售产品培训的问答受理与缺项补问：引用来源与溯源

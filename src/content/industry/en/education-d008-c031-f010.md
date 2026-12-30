@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Modern Apprenticeships and Employer
 slug: /en/industry/education-d008-c031-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Citations | Access
-meta_description: Apprenticeships: review citations for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Apprenticeship Programs
+meta_description: Field-level provenance controls for FastGPT retrieval in apprenticeship programs: quoteList filtering, quoteMaxToken truncation, similarity thresholds.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Class Programs, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citations and Source Traceability for Modern Apprenticeships and Employer-Sponsored Classes: Manage Authorized Access and External Services

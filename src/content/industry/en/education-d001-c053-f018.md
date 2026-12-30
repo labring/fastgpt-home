@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for College Admissions Health Examination 
 slug: /en/industry/education-d001-c053-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Reranking | Evidence
-meta_description: Admissions Health Exams: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Reranking for Admissions Physical Examination
+meta_description: Cross-source field conflicts and OCR noise in admissions physical examination records: FastGPT hybrid retrieval, Cross-Encoder reranking trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Physical Examination Evidence Queries, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for College Admissions Health Examination Organization: Find Supporting Evidence

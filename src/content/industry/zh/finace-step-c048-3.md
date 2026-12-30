@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c048-3
 page_type: 行业作业环节页
 article_section: 证券交易与服务
 is_part_of: FastGPT 技术中心
-meta_title: 证券期货经营机构私募资产管理计划的核对估值、托管数据、投资者报告及清算数据：哪一部分能交给系统
-meta_description: 证券期货经营机构私募资产管理计划的核对估值、托管数据、投资者报告及清算数据：哪一部分能交给系统
-keywords: 证券期货经营机构私募资产管理计划、证券交易与服务、环节3
+meta_title: FastGPT证券期货经营机构：工作流编排实操
+meta_description: 针对私募资管计划中合同费率、估值表科目、指令代码等非标单据，剖析FastGPT工作流编排的变量契约、交互节点挂起与分支路由稳定性，并给出日志级排障与回归验证方法。
+keywords: FastGPT, 证券期货经营机构私募资产管理计划, 核对估值、托管数据、投资者报告及清算数据, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

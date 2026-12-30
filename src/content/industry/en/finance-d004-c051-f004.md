@@ -4,11 +4,12 @@ slug: /en/industry/finance-d004-c051-f004
 page_type: Industry scenario page
 article_section: Compliance and Internal Policy Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexes for Penalty Case Compliance
-meta_description: Vector Models and Indexes for Penalty Case Compliance
+meta_title: FastGPT Vector Indexing for Compliant Penalty Case Retrieval
+meta_description: Production-grade FastGPT architecture guide for penalty case retrieval: covers heterogeneous document conflicts, chunking trade-offs, runtime field.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Compliant Penalty Case Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Penalty Case Compliance

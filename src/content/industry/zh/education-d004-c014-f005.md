@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的材料起草与责任交接：多轮对�
 slug: /zh/industry/education-d004-c014-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜多轮对话·起草交接
-meta_description: 围绕学校德育与班主任工作的材料起草与责任交接，说明多轮对话与提示词的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校德育与班主任工作：材料起草责任多轮对话编排
+meta_description: 聚焦主题班会方案、家访记录等德育单据起草与交接，剖析FastGPT记忆轮数与variables固化主键的权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 材料起草与责任交接, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 学校德育与班主任工作的材料起草与责任交接：多轮对话与提示词

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c110-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电网设备收益率的工作流编排
-meta_description: 电网设备收益率的工作流编排：电网设备收益率的工作流编排，涵盖配置与验证建议。。。
-keywords: 电网设备、收益率与行情日报播报、工作流编排
+meta_title: 电网设备收益率日报的FastGPT工作流编排与多源单据校验
+meta_description: 面向设备手册、运维日志、标准规范、招投标文件与故障工单，解析跨页表头、编码冲突和时间错位，结合FastGPT DAG状态持久化、variables契约与交互分支权衡。
+keywords: FastGPT, 电网设备, 收益率与行情日报播报, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

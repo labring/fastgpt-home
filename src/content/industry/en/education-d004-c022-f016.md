@@ -3,10 +3,11 @@ title: Forms and User Interaction for Student Awards, Financial Aid and Hardship
 slug: /en/industry/education-d004-c022-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Forms | Handover
-meta_description: Student Financial Aid: review forms for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Input for Student Aid: Validation and Handoff
+meta_description: Engineering guide for FastGPT formInput nodes in student aid workflows: cross-table field conflicts, validation node handoff, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid and Hardship Certification, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Student Awards, Financial Aid and Hardship Assessment: Draft Materials and Hand Over Responsibilities

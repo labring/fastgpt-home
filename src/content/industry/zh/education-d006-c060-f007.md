@@ -3,10 +3,11 @@ title: 科研项目年度进展与验收的进度记录与统计核对：对话�
 slug: /zh/industry/education-d006-c060-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目年度进展与验收｜会话记录·进度核对
-meta_description: 围绕科研项目年度进展与验收的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合年度进展报告、中期检查材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目年度进展：对话日志审计实操
+meta_description: 针对年度进展报告与验收材料中成果编号核对、经费绩效汇总的跨单据冲突，剖析FastGPT在chatId与pageSize上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目年度进展与验收, 进度记录与统计核对, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 科研项目年度进展与验收的进度记录与统计核对：对话日志与审计

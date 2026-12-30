@@ -3,10 +3,11 @@ title: 义务教育控辍保学的材料起草与责任交接：上下文与 tok
 slug: /zh/industry/education-d004-c009-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 义务教育控辍保学｜上下文·起草交接
-meta_description: 围绕义务教育控辍保学的材料起草与责任交接，说明上下文与 token的配置前提与核对动作，结合辍学风险台账、劝返记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT义务教育控辍保学：上下文与Token实操
+meta_description: 聚焦辍学风险台账与劝返记录的多源异构冲突，剖析FastGPTmaxContext、quoteMaxToken与maxResponse的预算博弈，给出日志定位与回归验证的工程路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 义务教育控辍保学, 材料起草与责任交接, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 义务教育控辍保学的材料起草与责任交接：上下文与 token

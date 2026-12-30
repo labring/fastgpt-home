@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c086-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 汽车服务财报分析的引用来源与溯源
-meta_description: 汽车服务财报分析的引用来源与溯源：汽车服务财报分析的引用来源与溯源，涵盖配置与验证建议
-keywords: 汽车服务、财报分析与报告生成、引用来源与溯源
+meta_title: 汽车服务财报分析报告生成：FastGPT引用溯源
+meta_description: 围绕主机厂报告、供应链报价、DMS售后日志与协会监测的口径冲突，拆解FastGPT引用数组、裁剪令牌与条数配比，并给出空引用阻断及报文核验路径。
+keywords: FastGPT, 汽车服务, 财报分析与报告生成, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Sino-Foreign Education Establis
 slug: /en/industry/education-d007-c048-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Chat Records | Review
-meta_description: Joint Education: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logging for Filing Review Trails
+meta_description: Cross-document conflicts in cooperative education filings break coarse validation chains. FastGPT chat audit pagination, log store isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Institution Filings and Annual, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Sino-Foreign Education Establishment and Annual Reports: Trace Exceptions and Review Results

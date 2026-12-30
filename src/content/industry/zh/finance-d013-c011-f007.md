@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c011-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 休闲食品融资日报的工作流编排
-meta_description: 休闲食品融资日报的工作流编排：休闲食品融资日报的工作流编排，涵盖配置与验证建议。
-keywords: 休闲食品、融资日报、工作流编排
+meta_title: 休闲食品融资日报：FastGPT工作流编排
+meta_description: 围绕协会产销报告、品牌报价、电商脱敏销售与上市公司公告，拆解FastGPT DAG编排、交互状态持久化、variables契约及日志排障验证方法。
+keywords: FastGPT, 休闲食品, 融资日报, FastGPT工作流编排, selectResult, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

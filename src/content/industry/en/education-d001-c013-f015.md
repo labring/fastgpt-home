@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Teacher Training Credits: Find Suppor
 slug: /en/industry/education-d001-c013-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Retrieval | Evidence
-meta_description: Teacher Credits: review retrieval for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hybrid Retrieval for Training Credit Records
+meta_description: Covers FastGPT rag retrieval for Teacher Training Credit Verification, detailing searchMode constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training Credit Verification, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Teacher Training Credits: Find Supporting Evidence

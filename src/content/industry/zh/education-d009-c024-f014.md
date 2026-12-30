@@ -3,10 +3,11 @@ title: 研究生招生复试录取的多语资料与术语处理：模型接入�
 slug: /zh/industry/education-d009-c024-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生招生复试录取｜模型配置·多语术语
-meta_description: 围绕研究生招生复试录取的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合复试方案、考生成绩表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT研究生招生复试录取：多语资料术语模型接入配置
+meta_description: 面向研究生招生复试录取场景，拆解复试方案、成绩表与调剂名单的跨表冲突，剖析FastGPT五类模型绑定、maxContext与toolChoice参数权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生招生复试录取, 多语资料与术语处理, FastGPT模型接入配置, quoteMaxToken, maxContext
 ---
 
 # 研究生招生复试录取的多语资料与术语处理：模型接入与配置

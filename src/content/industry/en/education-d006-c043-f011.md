@@ -3,10 +3,11 @@ title: Database Connections and Operations for Training Provider Admissions and 
 slug: /en/industry/education-d006-c043-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Databases | Progress
-meta_description: Training Admissions: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Enrollment Tracking: Data Reconciliation and Ops
+meta_description: Covers FastGPT database & ops in enterprise workloads, detailing MONGODB_URI constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Consultation Conversion Tracking, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Training Provider Admissions and Inquiry Follow-Up: Track Progress and Check Statistics

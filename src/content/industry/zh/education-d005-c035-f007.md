@@ -3,10 +3,11 @@ title: 企业自主技能人才评价的资料版本与变更维护：对话日�
 slug: /zh/industry/education-d005-c035-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 企业自主技能人才评价｜会话记录·版本维护
-meta_description: 围绕企业自主技能人才评价的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合企业评价备案表、评价规范确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业自主技能人才评价：资料版本变更对话日志审计
+meta_description: 基于FastGPT企业自主评价备案表与岗位能力指标转换中，对话日志审计接口的chatId分页、total消息计量与detail溯源快照构成排障核心。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业自主技能人才评价, 资料版本与变更维护, FastGPT对话日志审计, chatId, MONGODB_URI
 ---
 
 # 企业自主技能人才评价的资料版本与变更维护：对话日志与审计

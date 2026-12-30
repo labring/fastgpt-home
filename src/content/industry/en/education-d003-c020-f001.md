@@ -3,10 +3,11 @@ title: HTTP Integrations for Grade Entry and Credit Recognition: Handle Question
 slug: /en/industry/education-d003-c020-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | HTTP | Intake
-meta_description: Grades and Credits: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP API Integration for Grade Entry and Credit
+meta_description: Architecture guide for FastGPT HTTP nodes handling grade entry and credit recognition Q&A intake, covering cross-source field conflicts, auth binding.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition Q&A Intake, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Grade Entry and Credit Recognition: Handle Questions and Collect Missing Information

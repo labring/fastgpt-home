@@ -3,10 +3,11 @@ title: HTTP Integrations for Pre-Departure Training and Overseas Safety: Manage 
 slug: /en/industry/education-d008-c047-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | HTTP | Access
-meta_description: Study Abroad Safety: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interfaces for Pre-Departure Training Data
+meta_description: Engineering guide for FastGPT HTTP request nodes handling pre-departure training documents: cross-source field reconciliation, outbound versus inbound.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training and Overseas Safety Reminders, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Pre-Departure Training and Overseas Safety: Manage Authorized Access and External Services

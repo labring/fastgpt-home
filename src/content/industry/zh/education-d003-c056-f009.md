@@ -3,10 +3,11 @@ title: 教师资格考试与认定的问答受理与缺项补问：工具调用�
 slug: /zh/industry/education-d003-c056-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜工具调用·缺项补问
-meta_description: 围绕教师资格考试与认定的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT教师资格考试与认定：问答受理缺项工具调用插件
+meta_description: 针对教师资格认定多源单据核验与缺项补问场景，剖析FastGPT工具调用节点中必填参数锁死、工具描述防撞车与OpenSandbox沙盒边界，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 教师资格考试与认定的问答受理与缺项补问：工具调用与插件

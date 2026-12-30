@@ -3,10 +3,11 @@ title: 学生处分与申诉处理的问答受理与缺项补问：表单与交�
 slug: /zh/industry/education-d003-c023-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 学生处分与申诉处理｜表单交互·缺项补问
-meta_description: 围绕学生处分与申诉处理的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合违纪事实材料、处分决定书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生处分申诉表单交互：FastGPT缺项补问与多源单据核验
+meta_description: 围绕学生处分与申诉处理非标单据与跨表冲突，拆解FastGPT在表单与交互中的formInput与formInputResult参数边界、内网权限控制及运行日志回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生处分与申诉处理, 问答受理与缺项补问, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 学生处分与申诉处理的问答受理与缺项补问：表单与交互

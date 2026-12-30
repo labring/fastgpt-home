@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c001-f012
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for IT Service Marketing
-meta_description: Model Access and Configuration for IT Service Marketing Content
+meta_title: FastGPT Model Integration Guide for IT Service Marketing
+meta_description: Covers field conflict resolution, model channel parameter boundaries, pre-launch verification, and regression troubleshooting for FastGPT deployments.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, IT Service Marketing Content Workflows, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for IT Service Marketing Content

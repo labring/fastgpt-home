@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Research Outcome Registration and Inte
 slug: /en/industry/education-d001-c061-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Reranking | Evidence
-meta_description: Research IP: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hybrid Retrieval and Reranking for IP Evidence
+meta_description: Field conflicts across heterogeneous research output documents, FastGPT hybrid recall merge and Cross-Encoder reranking trade-offs, and log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Evidence Queries, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Research Outcome Registration and Intellectual Property: Find Supporting Evidence

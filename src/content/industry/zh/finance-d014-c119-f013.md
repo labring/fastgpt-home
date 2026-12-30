@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c119-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 综合服务财报分析的知识库检索与召回
-meta_description: 综合服务财报分析的知识库检索与召回：综合服务财报分析的知识库检索与召回，涵盖配置与验证建议
-keywords: 综合服务、财报分析与报告生成、知识库检索与召回
+meta_title: 综合服务财报分析报告生成：FastGPT知识库召回
+meta_description: 聚焦研报、定期报告、监管文件与行业数据表，拆解跨页表格、版本冲突、口径差异下的 FastGPT 检索参数权衡、日志定位与回归验证。
+keywords: FastGPT, 综合服务, 财报分析与报告生成, FastGPT知识库召回, usingReRank, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

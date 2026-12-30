@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Academic Misconduct Reports and I
 slug: /en/industry/education-d003-c063-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Conversation | Intake
-meta_description: Research Misconduct: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Case Intake Architecture Guide
+meta_description: Field conflicts across misconduct case documents, memory-window and variables trade-offs, component constraints, and log-driven regression for FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Case Handling in FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Academic Misconduct Reports and Investigations: Handle Questions and Collect Missing Information

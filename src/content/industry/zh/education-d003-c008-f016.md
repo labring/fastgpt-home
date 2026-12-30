@@ -3,10 +3,11 @@ title: 中小学招生入学组织的问答受理与缺项补问：表单与交�
 slug: /zh/industry/education-d003-c008-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜表单交互·缺项补问
-meta_description: 围绕中小学招生入学组织的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学招生入学组织：问答受理缺项表单交互编排
+meta_description: 聚焦招生方案与报名材料清单的跨表冲突，拆解FastGPT表单节点挂起恢复与下游校验的工程权衡，给出日志定位与回归验证路径，详解表单与交互参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 问答受理与缺项补问, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 中小学招生入学组织的问答受理与缺项补问：表单与交互

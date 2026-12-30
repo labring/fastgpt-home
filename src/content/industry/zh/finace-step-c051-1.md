@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c051-1
 page_type: 行业作业环节页
 article_section: 公募基金
 is_part_of: FastGPT 技术中心
-meta_title: 货币市场基金投资与运营的安排申赎和现金头寸：哪一部分能交给系统
-meta_description: 货币市场基金投资与运营的安排申赎和现金头寸：哪一部分能交给系统：货币市场基金投资与运营的安排申赎和现金头寸：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 货币市场基金投资与运营、公募基金、环节1
+meta_title: 货币基金申赎与头寸编排：FastGPT工作流落地边界
+meta_description: 拆解交易指令跨页表头、到期结构口径冲突与申赎时序错位，用FastGPT变量契约与分支路由约束实现头寸核对，附日志定位与回归验证方法。
+keywords: FastGPT, 货币市场基金投资与运营, 安排申赎和现金头寸, FastGPT工作流编排, variables, nodeId
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

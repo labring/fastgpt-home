@@ -3,10 +3,11 @@ title: 现代学徒制与订单班管理的部署运维与应用交接：数据�
 slug: /zh/industry/education-d010-c031-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 现代学徒制与订单班管理｜部署连接·运维交接
-meta_description: 围绕现代学徒制与订单班管理的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合校企合作协议、订单班培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT现代学徒制与订单班管理：部署运维应用数据库运维
+meta_description: 聚焦校企合作协议、师傅带徒记录等单据的跨表冲突，剖析FastGPTMongoDB与pgvector连接池、日志共库及备份一致性权衡，给出日志报文定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 现代学徒制与订单班管理, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 现代学徒制与订单班管理的部署运维与应用交接：数据库与运维

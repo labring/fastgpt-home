@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Outcome Registration and Intellectu
 slug: /en/industry/education-d005-c061-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Retrieval | Versions
-meta_description: Research IP: review retrieval for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval Recall for IP Records and Versions
+meta_description: Heterogeneous ownership fields, OCR gaps, and version drift across registration forms, patent disclosures, and contracts; FastGPT retrieval parameters.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Records, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Outcome Registration and Intellectual Property: Maintain Document Versions and Changes

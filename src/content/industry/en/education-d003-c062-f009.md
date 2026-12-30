@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Research Ethics Review: Handle Questions and C
 slug: /en/industry/education-d003-c062-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Tool Calls | Intake
-meta_description: Research Ethics: review tool calls for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Calls for Ethics Review Intake
+meta_description: Field conflicts across ethics review forms erode tool argument semantics in FastGPT. Covers functionCall gating, toolChoice strategy, variables-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Ethics Review Intake and Missing-Field Follow-Up, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Research Ethics Review: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Graduate Admissions Interviews and Selection: 
 slug: /en/industry/education-d002-c024-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Tool Calls | Checks
-meta_description: Graduate Admissions: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calls for Admissions Material Verification
+meta_description: FastGPT field alignment, tool-call parameter constraints, OpenSandbox boundaries, and log-based regression checks for cross-source admissions material verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Re-Examination, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Graduate Admissions Interviews and Selection: Compare Documents and Locate Differences

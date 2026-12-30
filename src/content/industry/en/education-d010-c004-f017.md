@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Kindergarten and Family Communication: Coordi
 slug: /en/industry/education-d010-c004-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Upgrades | Operations
-meta_description: Family Communication: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment and Upgrade Operations for Kindergarten
+meta_description: FastGPT field conflicts across home-school records, private cluster upgrade alignment for OpenSandbox and fastAgent, snapshot gating, and post-upgrade recall.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication Handover, FastGPT Deployment & Upgrades, MONGODB_URI, OpenSandbox, enterprise RAG
 ---
 
 # Deployment and Upgrades for Kindergarten and Family Communication: Coordinate Operations and Application Handover

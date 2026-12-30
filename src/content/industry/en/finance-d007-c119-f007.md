@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c119-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Comprehensive Service Yield Rates
-meta_description: Workflow Orchestration for Comprehensive Service Yield Rates
+meta_title: FastGPT Workflow Orchestration for Multi-Source Yield
+meta_description: Production-grade FastGPT workflow design for heterogeneous financial data ingestion, DAG orchestration, state persistence, field contract verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Source Yield Reporting Pipelines, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Comprehensive Service Yield Rates

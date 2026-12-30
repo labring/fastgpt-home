@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c035-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 医美投研知识库建设的上下文与 token
-meta_description: 医美投研知识库建设的上下文与 token：医美投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 医美、投研知识库建设与治理、上下文与 token
+meta_title: 医美投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕临床日志、备案文件、白皮书、舆情与产品参数的非标冲突，拆解FastGPT引用预算、历史消息与回复长度的截断博弈及日志核验路径。
+keywords: FastGPT, 医美, 投研知识库建设与治理, FastGPT上下文与Token, quoteMaxToken, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

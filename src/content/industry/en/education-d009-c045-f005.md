@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Off-Campus Training Registration 
 slug: /en/industry/education-d009-c045-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Conversation | Multilingual
-meta_description: Training Compliance: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Multilingual Compliance
+meta_description: Field conflicts in scanned filing documents erode multi-turn verification. FastGPT chatId, variables, and maxContext constraints govern penalty-response.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Compliance Filing and Penalty Response in, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Off-Campus Training Registration and Compliance: Handle Multilingual Materials and Terminology

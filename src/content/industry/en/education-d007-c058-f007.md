@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Research Project Task Agreement
 slug: /en/industry/education-d007-c058-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Chat Records | Review
-meta_description: Research Agreements: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Research Task Agreements
+meta_description: Field conflicts in research task agreements, FastGPT conversation log pagination, isolated audit log databases, and runtime verification of citation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Agreements, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Research Project Task Agreement Signing: Trace Exceptions and Review Results

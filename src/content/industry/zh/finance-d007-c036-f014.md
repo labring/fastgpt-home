@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c036-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 半导体收益率的表单与交互
-meta_description: 半导体收益率的表单与交互：半导体收益率的表单与交互，涵盖配置与验证建议。。。。。
-keywords: 半导体、收益率与行情日报播报、表单与交互
+meta_title: 半导体收益率行情日报播报：FastGPT表单交互编排
+meta_description: 围绕工艺规范、EDA导出、供需报告与券商研报的混排口径冲突，拆解FastGPT表单节点挂起恢复、结果对象下传及下游正则与主数据查验的权衡和排障路径。
+keywords: FastGPT, 半导体, 收益率与行情日报播报, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

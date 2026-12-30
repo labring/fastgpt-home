@@ -3,10 +3,11 @@ title: 企业合规与安全培训的材料起草与责任交接：知识库检�
 slug: /zh/industry/education-d004-c041-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜知识检索·起草交接
-meta_description: 围绕企业合规与安全培训的材料起草与责任交接，说明知识库检索与召回的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业合规与安全培训材料起草责任交接：FastGPT知识库召回
+meta_description: 聚焦合规培训课件与安全规程等单据，剖析FastGPT法规条款精确检索与岗位风险模糊提问并存的召回难题，给出searchMode、similarity。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 材料起草与责任交接, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 企业合规与安全培训的材料起草与责任交接：知识库检索与召回

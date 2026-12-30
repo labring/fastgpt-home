@@ -3,10 +3,11 @@ title: 成绩录入与学分认定的多语资料与术语处理：文档解析�
 slug: /zh/industry/education-d009-c020-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 成绩录入与学分认定｜文档解析·多语术语
-meta_description: 围绕成绩录入与学分认定的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合成绩单、缓考申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT成绩录入与学分认定：多语资料术语文档解析分块
+meta_description: 聚焦成绩单与学分认定表的多语种非标解析，拆解FastGPTchunkSize与chunkSplitter在跨页表格中的切分博弈，结合三态索引流转与日志报文定位，给出可回归的工程核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成绩录入与学分认定, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 成绩录入与学分认定的多语资料与术语处理：文档解析与分块

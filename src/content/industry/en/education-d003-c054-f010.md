@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Self-Study Exam Records and Graduat
 slug: /en/industry/education-d003-c054-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Citations | Intake
-meta_description: Self-Study Exams: review citations for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Graduation Audit
+meta_description: Citation provenance design for FastGPT retrieval in graduation audit Q&A: quoteList gating, quoteMaxToken clipping, limit sizing, detail badge mapping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Taught Examination Records and Graduation Audit Q&A, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Self-Study Exam Records and Graduation Review: Handle Questions and Collect Missing Information

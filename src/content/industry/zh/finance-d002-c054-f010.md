@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d002-c054-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 多应用路由一体化 AI 平台的数据库与运维
-meta_description: 多应用路由一体化 AI 平台的数据库与运维：多应用路由一体化 AI 平台的数据库与运维，涵盖配置与验证建议
-keywords: 多应用路由、一体化 AI 平台与多应用编排、数据库与运维
+meta_title: FastGPT多应用路由：一体化 AI数据库运维
+meta_description: 围绕应用关联规则JSON、注册信息表与路由工单，解析match_param嵌套冲突、app_mapping脏数据治理，FastGPT三类存储连接池权衡及日志排障回归。
+keywords: FastGPT, 多应用路由, 一体化 AI 平台与多应用编排, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

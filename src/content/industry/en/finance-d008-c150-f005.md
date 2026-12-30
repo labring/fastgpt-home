@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c150-f005
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Iron Ore
-meta_description: Multi-turn Dialogue and Prompt Engineering for Iron Ore Intelligent Due Diligence Reports
+meta_title: FastGPT Architecture Guide for Iron Ore Due Diligence
+meta_description: Production FastGPT architecture guide for iron ore due diligence workflows, covering heterogeneous document field conflicts, context window trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Iron Ore Due Diligence Multi-Turn Conversations and, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Iron Ore Intelligent Due Diligence Reports

@@ -3,10 +3,11 @@ title: 区县教研活动与听评课的进度记录与统计核对：工具调�
 slug: /zh/industry/education-d006-c012-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 区县教研活动与听评课｜工具调用·进度核对
-meta_description: 围绕区县教研活动与听评课的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合教研活动通知、听课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT区县教研活动与听评课：进度记录统计工具调用插件
+meta_description: 聚焦教研活动通知、听课记录、评课纪要与改进清单的跨单据核对，剖析FastGPT工具调用节点参数约束、必填主键追问策略与沙盒插件边界，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 区县教研活动与听评课, 进度记录与统计核对, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 区县教研活动与听评课的进度记录与统计核对：工具调用与插件

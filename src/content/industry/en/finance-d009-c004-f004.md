@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c004-f004
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexes for Specialized Equipment
-meta_description: Vector Models and Indexes for Specialized Equipment Research Report Retrieval
+meta_title: FastGPT Vector Indexing for Specialized Equipment Research
+meta_description: Production-grade FastGPT architecture guide for specialized equipment research retrieval, covering multi-source document noise, chunking pipelines.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Specialized Equipment Research Report Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Specialized Equipment Research Report Retrieval

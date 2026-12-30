@@ -3,10 +3,11 @@ title: 中小学课程表与课后服务排课的异常追溯与人工复核：�
 slug: /zh/industry/education-d007-c010-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学课程表与课后服务排课｜多轮对话·异常追溯
-meta_description: 围绕中小学课程表与课后服务排课的异常追溯与人工复核，说明多轮对话与提示词的配置前提与核对动作，结合总课表、教师任课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学课程表与课：多轮对话编排实操
+meta_description: 聚焦总课表、教师任课表与课后服务项目表的多源冲突，拆解FastGPT记忆轮数截取与variables主键固化在异常追溯中的参数权衡，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学课程表与课后服务排课, 异常追溯与人工复核, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 中小学课程表与课后服务排课的异常追溯与人工复核：多轮对话

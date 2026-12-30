@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c057-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小家电收益率的分享与嵌入
-meta_description: 小家电收益率的分享与嵌入：小家电收益率的分享与嵌入，涵盖配置与验证建议。。。。。
-keywords: 小家电、收益率与行情日报播报、分享与嵌入
+meta_title: 小家电收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 围绕产品参数、电商销售、检测认证、协会监测与券商投研报告，拆解跨页表头、SKU错位、口径冲突下的FastGPT分享入口、SSO回调、QPM与原文暴露控制及日志核验。
+keywords: FastGPT, 小家电, 收益率与行情日报播报, FastGPT分享与嵌入, shareId, customUid
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

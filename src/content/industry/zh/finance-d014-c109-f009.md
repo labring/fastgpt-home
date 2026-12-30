@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c109-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电子元件财报分析的引用来源与溯源
-meta_description: 电子元件财报分析的引用来源与溯源：电子元件财报分析的引用来源与溯源，涵盖配置与验证建议
-keywords: 电子元件、财报分析与报告生成、引用来源与溯源
+meta_title: 电子元件财报分析报告生成：FastGPT引用溯源
+meta_description: 围绕电子元件财报分析与报告生成核心单据与跨表冲突，剖析FastGPT在detail与responseData上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 电子元件, 财报分析与报告生成, FastGPT引用溯源, detail, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 学生处分与申诉处理的材料起草与责任交接：表单与交�
 slug: /zh/industry/education-d004-c023-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 学生处分与申诉处理｜表单交互·起草交接
-meta_description: 围绕学生处分与申诉处理的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合违纪事实材料、处分决定书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生处分申诉表单交互：FastGPT工作流挂起恢复与校验衔接
+meta_description: 聚焦违纪事实材料与申诉书跨表冲突，剖析FastGPT表单节点挂起恢复机制、formInputResult传递与下游代码沙盒校验衔接，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生处分与申诉处理, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 学生处分与申诉处理的材料起草与责任交接：表单与交互

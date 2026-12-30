@@ -3,10 +3,11 @@ title: Sharing and Embedding for School Exam Question Setting and Grading: Manag
 slug: /en/industry/education-d008-c011-f003
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Sharing & Embeds | Access
-meta_description: School Exams: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Sharing and Embedding for Exam Authoring Workflows
+meta_description: Covers FastGPT share & web embed for K-12 Exam Authoring and Grading, detailing chatId and shareId trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Exam Authoring and Grading, FastGPT Share & Web Embed, chatId, shareId, enterprise RAG
 ---
 
 # Sharing and Embedding for School Exam Question Setting and Grading: Manage Authorized Access and External Services

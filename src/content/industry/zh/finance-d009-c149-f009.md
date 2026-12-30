@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c149-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 钢铁贸易研报检索的引用来源与溯源
-meta_description: 钢铁贸易研报检索的引用来源与溯源：钢铁贸易研报检索的引用来源与溯源，涵盖配置与验证建议
-keywords: 钢铁贸易、研报检索与问答、引用来源与溯源
+meta_title: 钢铁贸易研报检索问答：FastGPT引用溯源
+meta_description: 围绕钢厂价台账、港口现货、协会PDF与海运运价，厘清quoteList空数组、quoteMaxToken截断及limit配比，结合FastGPTdetail报文与日志完成溯源排障。
+keywords: FastGPT, 钢铁贸易, 研报检索与问答, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

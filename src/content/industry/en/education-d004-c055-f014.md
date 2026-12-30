@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Adult College Entrance Applicatio
 slug: /en/industry/education-d004-c055-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Model Setup | Handover
-meta_description: Adult Admissions: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Enrollment Document Drafting
+meta_description: Field-level conflicts in enrollment forms and admission rosters drive FastGPT model binding, context window sizing, toolChoice enforcement, index rebuilds.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Education Enrollment and Admission Document Drafting, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Adult College Entrance Applications and Admissions: Draft Materials and Hand Over Responsibilities

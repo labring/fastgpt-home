@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c147-f007
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Paper Industry Research Report
-meta_description: Workflow Orchestration for Paper Industry Research Report Retrieval
+meta_title: FastGPT Workflow Orchestration for Paper Research Retrieval
+meta_description: FastGPT heterogeneous pulp quotes, cross-page association tables, and policy version chains require strict DAG contracts, deterministic routing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Pulp and Paper Research Retrieval, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Paper Industry Research Report Retrieval

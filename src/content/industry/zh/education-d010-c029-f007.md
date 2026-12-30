@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的部署运维与应用交接：对�
 slug: /zh/industry/education-d010-c029-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜会话记录·运维交接
-meta_description: 围绕职业院校人才培养方案制定的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校人才培养：对话日志审计实操
+meta_description: 聚焦人才培养方案制定中岗位能力与课程映射的对话审计，剖析FastGPT按chatId分页拉取消息明细的total计量陷阱与共库I/O争抢，给出日志报文核验与故障定位路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 部署运维与应用交接, FastGPT对话日志审计, chatId, responseChatItemId
 ---
 
 # 职业院校人才培养方案制定的部署运维与应用交接：对话日志与审计

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Academic Misconduct Reports and Investigations
 slug: /en/industry/education-d003-c063-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Tool Calls | Intake
-meta_description: Research Misconduct: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for Misconduct Intake Workflows
+meta_description: Field conflicts across misconduct intake documents, mandatory-parameter locks, dynamic Authorization, and OpenSandbox plugin limits in FastGPT intake.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Intake Questioning and Gap Follow-Up, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Academic Misconduct Reports and Investigations: Handle Questions and Collect Missing Information

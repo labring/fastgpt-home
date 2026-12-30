@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational College Skills Competition Organi
 slug: /en/industry/education-d003-c033-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Retrieval | Intake
-meta_description: Skills Competitions: review retrieval for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Knowledge Retrieval for Vocational Skills
+meta_description: Engineering guide to FastGPT retrieval for vocational skills competition Q&A: heterogeneous document conflicts, recall noise, searchMode and similarity.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Q&A, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational College Skills Competition Organization: Handle Questions and Collect Missing Information

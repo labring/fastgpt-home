@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c025-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 农商行投研知识库建设的文档解析与分块
-meta_description: 农商行投研知识库建设的文档解析与分块：农商行投研知识库建设的文档解析与分块，涵盖配置与验证建议
-keywords: 农商行、投研知识库建设与治理、文档解析与分块
+meta_title: 农商行投研知识库建设治理：FastGPT文档解析分块
+meta_description: 聚焦农商行监管政策、信贷台账与调研报告的解析分块难题，剖析FastGPT的chunkSize与chunkSplitter权衡及三态索引流转。
+keywords: FastGPT, 农商行, 投研知识库建设与治理, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

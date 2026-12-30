@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c129-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Financial Leasing
-meta_description: Vector Models and Indexing for Financial Leasing Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Lease Due Diligence
+meta_description: Production engineering guide for FastGPT vector indexing, chunking, dual-store mapping, queue state handling, and field-level verification for financial.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Financial Lease Due Diligence Workflows, FastGPT Vector Indexing, indexed, indexing, enterprise RAG
 ---
 
 # Vector Models and Indexing for Financial Leasing Intelligent Due Diligence Reports

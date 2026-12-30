@@ -3,10 +3,11 @@ title: 学生处分与申诉处理的资料版本与变更维护：定时任务�
 slug: /zh/industry/education-d005-c023-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 学生处分与申诉处理｜任务触发·版本维护
-meta_description: 围绕学生处分与申诉处理的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合违纪事实材料、处分决定书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生处分与申诉处理资料版本变更维护：FastGPT定时工作流
+meta_description: 聚焦违纪事实材料与申诉书版本核对，拆解FastGPT定时触发与工具终止链路的参数制约，给出批次幂等、日终延迟防护与日志排障的工程验证路径，详解定时任务与自动化参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生处分与申诉处理, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 学生处分与申诉处理的资料版本与变更维护：定时任务与自动化

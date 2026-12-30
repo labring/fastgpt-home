@@ -3,10 +3,11 @@ title: HTTP Integrations for School Safety Inspections and Incident Reporting: T
 slug: /en/industry/education-d007-c016-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | HTTP | Review
-meta_description: Campus Safety: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Hazard Triage: Traceability and Review
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing responseData constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Hazard Triage and Incident Reporting, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for School Safety Inspections and Incident Reporting: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: 普通高校招生录取投档的进度记录与统计核对：数据库�
 slug: /zh/industry/education-d006-c052-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高校招生录取投档｜部署连接·进度核对
-meta_description: 围绕普通高校招生录取投档的进度记录与统计核对，说明数据库与运维的配置前提与核对动作，结合招生计划、投档规则确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高校招生录取投档：进度记录统计数据库运维
+meta_description: 聚焦招生计划、投档规则与录取名册的跨单据核对，剖析FastGPTMongoDB与pgvector连接池耗尽、日志共库膨胀及备份一致性风险，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高校招生录取投档, 进度记录与统计核对, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 普通高校招生录取投档的进度记录与统计核对：数据库与运维

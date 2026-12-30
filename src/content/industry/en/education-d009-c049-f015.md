@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for International Student Admissions and Enrollm
 slug: /en/industry/education-d009-c049-f015
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Retrieval | Multilingual
-meta_description: International Students: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multilingual Retrieval for Admissions Records
+meta_description: Covers FastGPT rag retrieval for FastGPT Knowledge Bases, detailing searchMode and similarity trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, FastGPT Knowledge Bases, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for International Student Admissions and Enrollment Records: Handle Multilingual Materials and Terminology

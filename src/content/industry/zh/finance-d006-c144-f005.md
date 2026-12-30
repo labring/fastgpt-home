@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c144-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通信服务投研知识库建设的多轮对话与提示词
-meta_description: 通信服务投研知识库建设的多轮对话与提示词：通信服务投研知识库建设的多轮对话与提示词，涵盖配置与验证建议
-keywords: 通信服务、投研知识库建设与治理、多轮对话与提示词
+meta_title: 通信服务投研知识库建设治理：FastGPT多轮对话编排
+meta_description: 围绕运营商财报、协会标准、基站日志、频谱公告与白皮书，拆解FastGPT跨页表头、版本冲突、时区单位混用问题，结合chatId记忆截取与variables固化主键。
+keywords: FastGPT, 通信服务, 投研知识库建设与治理, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

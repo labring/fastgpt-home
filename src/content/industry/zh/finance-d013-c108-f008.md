@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c108-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电商服务融资日报的工具调用与插件
-meta_description: 电商服务融资日报的工具调用与插件：电商服务融资日报的工具调用与插件，涵盖配置与验证建议
-keywords: 电商服务、融资日报、工具调用与插件
+meta_title: 电商服务融资日报：FastGPT工具调用插件
+meta_description: 围绕平台流水、SKU报表、评价文本与竞品周报，拆解FastGPT工作流工具节点的functionCall触发、动态鉴权、沙盒额度约束及多源对账排障验证方法。
+keywords: FastGPT, 电商服务, 融资日报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

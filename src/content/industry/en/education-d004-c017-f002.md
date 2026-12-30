@@ -3,10 +3,11 @@ title: Context and Token Budgets for Undergraduate Program Establishment and Adj
 slug: /en/industry/education-d004-c017-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Context & Tokens | Handover
-meta_description: Undergraduate Programs: review context & tokens for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Budgeting for Long-Document Drafting
+meta_description: Covers FastGPT context & token budget in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Long-Document Drafting Pipelines in FastGPT, FastGPT Context & Token Budget, maxContext, messages, enterprise RAG
 ---
 
 # Context and Token Budgets for Undergraduate Program Establishment and Adjustment: Draft Materials and Hand Over Responsibilities

@@ -3,10 +3,11 @@ title: 成人高考报名与录取管理的业务依据查询：知识库检索�
 slug: /zh/industry/education-d001-c055-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 成人高考报名与录取管理｜知识检索·依据查询
-meta_description: 围绕成人高考报名与录取管理的业务依据查询，说明知识库检索与召回的配置前提与核对动作，结合成人高考报名表、照顾加分材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 成人高考报名与录取管理业务依据查询：FastGPT知识库召回
+meta_description: 围绕成人高考报名与录取管理业务依据查询核心单据与跨表冲突，剖析FastGPT在searchMode与usingReRank上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成人高考报名与录取管理, 业务依据查询, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 成人高考报名与录取管理的业务依据查询：知识库检索与召回

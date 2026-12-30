@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c064-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 影视院线智能尽调报告的部署与升级
-meta_description: 影视院线智能尽调报告的部署与升级：影视院线智能尽调报告的部署与升级，涵盖配置与验证建议
-keywords: 影视院线、智能尽调报告、部署与升级
+meta_title: 影视院线智能尽调报告：FastGPT私有部署升级
+meta_description: 围绕院线运营报表、票房导出表、排期日志与备案公示，解析跨页表头、编码错列、时点错位及废止条款治理，落地FastGPT私有化部署、版本对齐、迁移顺序与日志回归。
+keywords: FastGPT, 影视院线, 智能尽调报告, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

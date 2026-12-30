@@ -3,10 +3,11 @@ title: 同行评议组织的资料版本与变更维护：定时任务与自动�
 slug: /zh/industry/education-d005-c067-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜任务触发·版本维护
-meta_description: 围绕同行评议组织的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议组织资料版本变更维护：FastGPT定时工作流
+meta_description: 聚焦审稿邀请、专家意见与修改说明的版本同步，剖析FastGPT定时触发与工作流节点在批次幂等、工具直出与模型汇总间的取舍，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 同行评议组织的资料版本与变更维护：定时任务与自动化

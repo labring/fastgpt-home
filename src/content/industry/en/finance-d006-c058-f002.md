@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c058-f002
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Context and Token for Small Metals Investment Research
-meta_description: Context and Token for Small Metals Investment Research Knowledge Base Construction
+meta_title: FastGPT Context & Token Budget for Minor Metals Investment
+meta_description: Engineering guide for FastGPT token allocation, retrieval alignment, and runtime verification for minor metals investment research knowledge bases.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Minor Metals Investment Research Knowledge Bases, FastGPT Context & Token Budget, quoteMaxToken, messages, enterprise RAG
 ---
 
 # Context and Token for Small Metals Investment Research Knowledge Base Construction

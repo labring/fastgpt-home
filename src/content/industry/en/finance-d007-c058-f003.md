@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c058-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Share and Embed for Minor Metal Yield and Market Daily
-meta_description: Share and Embed for Minor Metal Yield and Market Daily Reports
+meta_title: FastGPT Sharing & Embedding for Minor Metals Daily Reports
+meta_description: Production engineering guide for FastGPT share channel design, covering heterogeneous source data risks, parameter trade-offs, field-level verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Minor Metals Yield Daily Reports, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Share and Embed for Minor Metal Yield and Market Daily Reports

@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的业务依据查询：文档解�
 slug: /zh/industry/education-d001-c048-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜文档解析·依据查询
-meta_description: 围绕中外合作办学机构设立与年报的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中外合作办学年报文档解析与分块：FastGPT参数权衡与排障
+meta_description: 聚焦设立申请书与年报的跨页表格、扫描印章解析痛点，拆解FastGPT分块参数与三态索引机制，给出日志核验与回归验证路径，拆解parsed与indexing参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 中外合作办学机构设立与年报的业务依据查询：文档解析与分块

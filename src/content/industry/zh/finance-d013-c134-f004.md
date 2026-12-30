@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c134-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 调味品融资日报的向量模型与索引
-meta_description: 调味品融资日报的向量模型与索引：调味品融资日报的向量模型与索引，涵盖配置与验证建议
-keywords: 调味品、融资日报、向量模型与索引
+meta_title: 调味品融资日报：FastGPT向量索引
+meta_description: 围绕券商研报、定期报告、协会月报、终端监测与调研纪要，解析FastGPT调味品融资日报中跨页表头、单位口径与商品别名的向量索引链路、参数权衡及故障核验。
+keywords: FastGPT, 调味品, 融资日报, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

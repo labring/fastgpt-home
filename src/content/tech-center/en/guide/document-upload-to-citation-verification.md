@@ -4,11 +4,12 @@ slug: /en/guide/document-upload-to-citation-verification
 page_type: hub
 source: https://doc.fastgpt.io/guide/build/workflow/nodes/dataset_search
 source_type: 深度场景内容
-meta_title: Enterprise Document Q&A: Upload to Citation Verification
-meta_description: Learn how FastGPT routes PDF and Word documents through parsing, retrieval, HTTP validation, citation assembly, and source verification workflows.
+meta_title: FastGPT Document Q&A: Upload to Citation Verification
+meta_description: Route PDF and Word documents in FastGPT through file parsing, chunkSize indexing, HTTP field validation, and quoteList source citation verification.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-hub-03","article_id":"W22-hub-03-en","language":"en","content_type":"hub","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"document-upload-to-citation-verification","source_file":"聚合导航-W22/英文/W22-hub-03-en.md","sha256":"3d6313bfcc68a6904c0c89dae1ba662927e75590164bdaff5835877cdcae27fe","meta_title":"Enterprise Document Q&A: Upload to Citation Verification","meta_description":"Learn how FastGPT routes PDF and Word documents through parsing, retrieval, HTTP validation, citation assembly, and source verification workflows.","paired_zh_sha256":"ab2a773a2dfb242bf66ad8bb247c9e1771e0d5ccaa365ed5476a600cbfae304c"},"editorial_notes":["**Source**: \"Enterprise Document Q&A Hub: From File Upload and Parsing to Source Citation Verification\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, enterprise document Q&A, file upload parsing, chunkSize indexing, quoteList citation, chunk reader
 ---
 
 # Enterprise Document Q&A Hub: From File Upload and Parsing to Source Citation Verification

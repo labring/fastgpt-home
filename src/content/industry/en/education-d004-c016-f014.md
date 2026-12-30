@@ -3,10 +3,11 @@ title: Model Integration and Configuration for School Safety Inspections and Inc
 slug: /en/industry/education-d004-c016-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Model Setup | Handover
-meta_description: Campus Safety: review model setup for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Model Configuration for School Safety Documentation
+meta_description: Field conflicts across safety inspection forms, hazard ledgers, and incident reports; FastGPT model channel binding, context limits, index rebuilds.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Hazard Documentation and Responsibility Handover, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for School Safety Inspections and Incident Reporting: Draft Materials and Hand Over Responsibilities

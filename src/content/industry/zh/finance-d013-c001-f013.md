@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c001-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: IT 服务融资日报的知识库检索与召回
-meta_description: IT 服务融资日报的知识库检索与召回：IT 服务融资日报的知识库检索与召回，涵盖配置与验证建议
-keywords: IT 服务、融资日报、知识库检索与召回
+meta_title: IT 服务融资日报：FastGPT知识库召回
+meta_description: 面向技术文档、运维日志、财报与评测报告的异构召回，解析FastGPT混合检索、重排阈值与引用预算权衡，覆盖版本比对、术语映射及日志排障回归，详解知识库检索与召回参数约束与日志核验路径。
+keywords: FastGPT, IT 服务, 融资日报, FastGPT知识库召回, usingReRank, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

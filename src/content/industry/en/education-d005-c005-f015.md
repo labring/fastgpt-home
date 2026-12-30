@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Kindergarten Safety and Emergency Drills: Ma
 slug: /en/industry/education-d005-c005-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Retrieval | Versions
-meta_description: Kindergarten Safety: review retrieval for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Versioned Safety Records
+meta_description: Engineering guide to FastGPT retrieval for versioned kindergarten safety documents: hybrid recall, rerank trade-offs, quote budget truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Records and Emergency Drill Documentation, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Kindergarten Safety and Emergency Drills: Maintain Document Versions and Changes

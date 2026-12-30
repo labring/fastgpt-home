@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的授权访问与对外服务：工作�
 slug: /zh/industry/education-d008-c054-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜工作流·授权访问
-meta_description: 围绕自学考试考籍与毕业审核的授权访问与对外服务，说明工作流编排的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自学考试考籍与毕业审核：授权访问对外工作流编排
+meta_description: 聚焦自考考籍档案、课程合格证与毕业申请表的多源核对，拆解FastGPT工作流编排中变量契约、分支路由与交互挂起机制，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 授权访问与对外服务, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 自学考试考籍与毕业审核的授权访问与对外服务：工作流编排

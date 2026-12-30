@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Daily Kindergarten Care Management: Maintai
 slug: /en/industry/education-d005-c001-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Vector Indexes | Versions
-meta_description: Kindergarten Care: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Kindergarten Childcare Daily
+meta_description: Field conflicts and non-standard formats in childcare daily records disrupt vector indexing. FastGPT chunking parameters, index queue states.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Childcare Daily Life Management Records, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Daily Kindergarten Care Management: Maintain Document Versions and Changes

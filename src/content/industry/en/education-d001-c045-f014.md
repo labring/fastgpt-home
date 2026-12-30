@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Off-Campus Training Registration 
 slug: /en/industry/education-d001-c045-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Model Setup | Evidence
-meta_description: Training Compliance: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Compliance Query Pipelines
+meta_description: Field conflicts in scanned compliance documents, five-model role binding, parameter constraints, and log-level verification for FastGPT retrieval pipelines.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Filing and Penalty Response Queries, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Off-Campus Training Registration and Compliance: Find Supporting Evidence

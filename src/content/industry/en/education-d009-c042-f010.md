@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Corporate Sales and Product Trainin
 slug: /en/industry/education-d009-c042-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Citations | Multilingual
-meta_description: Sales Training: review citations for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Sales Training
+meta_description: Engineering guide to FastGPT retrieval citation provenance for multilingual sales training: quoteList anchoring, quoteMaxToken and limit trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Sales Training Corpora in FastGPT, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Corporate Sales and Product Training: Handle Multilingual Materials and Terminology

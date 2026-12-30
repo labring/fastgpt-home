@@ -3,10 +3,11 @@ title: HTTP Integrations for School Timetables and After-School Scheduling: Hand
 slug: /en/industry/education-d003-c010-f001
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | HTTP | Intake
-meta_description: School Timetables: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Timetable Q&A Intake Architecture
+meta_description: Field-level alignment, HTTP node variable binding, and runtime verification for timetable and after-school scheduling Q&A intake on FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Timetable and After-School Scheduling Q&A Intake, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for School Timetables and After-School Scheduling: Handle Questions and Collect Missing Information

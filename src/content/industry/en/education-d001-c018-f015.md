@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Undergraduate Curriculum Planning: Find Supp
 slug: /en/industry/education-d001-c018-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Retrieval | Evidence
-meta_description: Program Revision: review retrieval for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for Curriculum Revision Evidence
+meta_description: Heterogeneous document parsing, multi-path recall tuning, and log-based verification for FastGPT knowledge base retrieval across curriculum revision.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Evidence Queries, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Undergraduate Curriculum Planning: Find Supporting Evidence

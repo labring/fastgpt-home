@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Undergraduate Program Establishment
 slug: /en/industry/education-d007-c017-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Citations | Review
-meta_description: Undergraduate Programs: review citations for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Program Configuration
+meta_description: Field conflicts and non-standard formats across program filings disrupt citation provenance. FastGPT quoteList, similarity, and quoteMaxToken constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Configuration and Dynamic Adjustment, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for Undergraduate Program Establishment and Adjustment: Trace Exceptions and Review Results

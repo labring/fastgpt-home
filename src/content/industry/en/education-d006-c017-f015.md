@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Undergraduate Program Establishment and Adju
 slug: /en/industry/education-d006-c017-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Retrieval | Progress
-meta_description: Undergraduate Programs: review retrieval for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for Undergraduate Program Setup
+meta_description: Engineering guide for FastGPT knowledge base retrieval in undergraduate program setup: field conflicts, multi-source noise, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Setup and Dynamic Adjustment, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Undergraduate Program Establishment and Adjustment: Track Progress and Check Statistics

@@ -3,10 +3,11 @@ title: Sharing and Embedding for Graduate Admissions Interviews and Selection: D
 slug: /en/industry/education-d004-c024-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Sharing & Embeds | Handover
-meta_description: Graduate Admissions: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share & Web Embed for Graduate Admissions Review
+meta_description: Architecture guide for FastGPT share links carrying graduate admissions review records: cross-table field conflicts, SSO callback binding, QPM quotas.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Review Materials, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Graduate Admissions Interviews and Selection: Draft Materials and Hand Over Responsibilities

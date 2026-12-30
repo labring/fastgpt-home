@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational School Student Internships: Find Su
 slug: /en/industry/education-d001-c030-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Workflows | Evidence
-meta_description: Student Internships: review workflows for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Internship Compliance Workflow Architecture
+meta_description: Field-contract design, DAG branch control, and runtime verification for FastGPT workflows that resolve internship compliance queries across heterogeneous checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Compliance Queries, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational School Student Internships: Find Supporting Evidence

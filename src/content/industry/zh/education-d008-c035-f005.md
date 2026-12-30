@@ -3,10 +3,11 @@ title: 企业自主技能人才评价的授权访问与对外服务：多轮对�
 slug: /zh/industry/education-d008-c035-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 企业自主技能人才评价｜多轮对话·授权访问
-meta_description: 围绕企业自主技能人才评价的授权访问与对外服务，说明多轮对话与提示词的配置前提与核对动作，结合企业评价备案表、评价规范确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业自主技能人才评价：授权访问对外多轮对话编排
+meta_description: 聚焦企业评价备案表与岗位能力指标映射，拆解FastGPT多轮对话中记忆轮数与variables固化主键的权衡，给出日志报文定位与上线回归的工程核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业自主技能人才评价, 授权访问与对外服务, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 企业自主技能人才评价的授权访问与对外服务：多轮对话与提示词

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c107-f008
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Power Yield and Market Daily
-meta_description: Tool Calling and Plugins for Power Yield and Market Daily Reports
+meta_title: FastGPT Tool Calling and Plugin Architecture for Power
+meta_description: Production-grade FastGPT architecture guide for power generation yield workflows, covering cross-system data conflict resolution, tool call parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Power Generation Yield Reporting, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Power Yield and Market Daily Reports

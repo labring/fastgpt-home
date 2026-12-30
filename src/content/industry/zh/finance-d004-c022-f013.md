@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d004-c022-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 内部制度合规的知识库检索与召回
-meta_description: 内部制度合规的知识库检索与召回：内部制度合规的知识库检索与召回，涵盖配置与验证建议
-keywords: 内部制度、合规与内部制度问答、知识库检索与召回
+meta_title: 内部制度合规内部制度问答：FastGPT知识库召回
+meta_description: 面向合规制度文件、扫描档案与监管指引，解析编号日期冲突、废止条款并存下的多路召回、重排阈值与引用预算权衡，结合FastGPT日志报文排障与回归核验。
+keywords: FastGPT, 内部制度, 合规与内部制度问答, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

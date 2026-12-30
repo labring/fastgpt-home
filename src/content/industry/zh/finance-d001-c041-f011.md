@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d001-c041-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 名单筛查KYC 的文档解析与分块
-meta_description: 名单筛查KYC 的文档解析与分块：名单筛查KYC 的文档解析与分块，涵盖配置与验证建议
-keywords: 名单筛查、KYC 与反洗钱资料核验、文档解析与分块
+meta_title: 名单筛查KYC 反洗钱资料核验：FastGPT文档解析分块
+meta_description: 围绕制裁清单、PEP名单与增量公告中的跨页表格、别名异写、证件掩码和版本冲突，拆解FastGPT解析链路、chunkSize与chunkSplitter权衡及三态索引排障验证。
+keywords: FastGPT, 名单筛查, KYC 与反洗钱资料核验, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

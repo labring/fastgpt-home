@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c047-f005
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for State-owned
-meta_description: Multi-turn Dialogue and Prompt Engineering for State-owned Large Bank Intelligent Due Diligence Reports
+meta_title: FastGPT Multi-Round Due Diligence Architecture for Banking
+meta_description: Production-grade FastGPT architecture guide for state-owned bank intelligent due diligence, covering heterogeneous source conflicts, chatId context.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Round Intelligent Due Diligence Reporting at State-Owned, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for State-owned Large Bank Intelligent Due Diligence Reports

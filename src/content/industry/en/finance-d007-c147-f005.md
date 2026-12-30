@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c147-f005
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Paper
-meta_description: Multi-turn Dialogue and Prompt Engineering for Paper Manufacturing Yield Rates
+meta_title: FastGPT Context Engineering for Pulp & Paper Yield Reporting
+meta_description: Production FastGPT architecture for pulp and paper yield reporting: mitigates cross-page quote OCR corruption, enforces chatId and variables context.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Pulp & Paper Yield Reporting, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Paper Manufacturing Yield Rates

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c105-f005
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Biologics
-meta_description: Multi-turn Dialogue and Prompt Engineering for Biologics Intelligent Due Diligence Reports
+meta_title: FastGPT Multi-Turn Prompts for Biologics Due Diligence
+meta_description: Production FastGPT architecture for biologics due diligence: resolve cross-source field conflicts, harden multi-turn context, lock business primary keys.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Biologics Due Diligence Intelligence Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Biologics Intelligent Due Diligence Reports

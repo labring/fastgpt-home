@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c100-f012
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Property Management
-meta_description: Model Integration and Configuration for Property Management Yield Rates
+meta_title: FastGPT Property Yield Reporting Architecture Guide
+meta_description: Production-grade FastGPT architecture guide for property management yield reporting, covering heterogeneous data conflict resolution, model gateway.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Property Management Yield Reporting, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Property Management Yield Rates

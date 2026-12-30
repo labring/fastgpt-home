@@ -3,10 +3,11 @@ title: 科研项目任务书签订的授权访问与对外服务：引用来源�
 slug: /zh/industry/education-d008-c058-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜引用溯源·授权访问
-meta_description: 围绕科研项目任务书签订的授权访问与对外服务，说明引用来源与溯源的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研任务书签订溯源：FastGPT引用数组与参数裁剪工程
+meta_description: 聚焦任务书与预算书跨表核对，剖析FastGPTquoteList空数组与quoteMaxToken裁剪的制约，给出日志报文定位与回归验证路径，详解引用来源与溯源参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 授权访问与对外服务, FastGPT引用溯源, quoteList, quoteMaxToken
 ---
 
 # 科研项目任务书签订的授权访问与对外服务：引用来源与溯源

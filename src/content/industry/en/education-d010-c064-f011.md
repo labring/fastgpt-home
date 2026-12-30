@@ -3,10 +3,11 @@ title: Database Connections and Operations for University Laboratory Safety Clas
 slug: /en/industry/education-d010-c064-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Databases | Operations
-meta_description: Lab Safety Categories: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Lab Safety Storage: DB Consistency & Ops
+meta_description: FastGPT lab safety classification: MongoDB/pgvector consistency, DB_MAX_LINK tuning, vectorRecallConcurrency, backup isolation, and troubleshooting empty.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Safety Classification in FastGPT, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for University Laboratory Safety Classification: Coordinate Operations and Application Handover

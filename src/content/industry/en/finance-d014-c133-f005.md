@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c133-f005
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Multiturn Conversations and Prompting for Securities
-meta_description: Multiturn Conversations and Prompting for Securities Financial Report Analysis
+meta_title: FastGPT Multi-Turn Prompts for Securities Earnings Report
+meta_description: Production FastGPT architecture guide for securities earnings multi-turn dialogue, covering cross-page table context drift, chatId memory truncation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Securities Earnings Report Analysis, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multiturn Conversations and Prompting for Securities Financial Report Analysis

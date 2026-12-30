@@ -3,10 +3,11 @@ title: 普通高校招生录取投档的业务依据查询：引用来源与溯�
 slug: /zh/industry/education-d001-c052-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高校招生录取投档｜引用溯源·依据查询
-meta_description: 围绕普通高校招生录取投档的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合招生计划、投档规则确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 普通高校招生录取投档业务依据查询：FastGPT引用溯源
+meta_description: 针对招生计划、投档规则、录取名册与退档说明的多源异构核对，剖析FastGPT检索节点quoteList输出机制与quoteMaxToken、limit，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高校招生录取投档, 业务依据查询, FastGPT引用溯源, quoteList, quoteMaxToken
 ---
 
 # 普通高校招生录取投档的业务依据查询：引用来源与溯源

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d005-c010-f014
 page_type: Industry scenario page
 article_section: Customer Service and Account Enquiries
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Product Consultation Customer
-meta_description: Forms and Interactions for Product Consultation Customer Service
+meta_title: FastGPT Interactive Form Nodes for Product Inquiry Customer
+meta_description: Production architecture guidance for FastGPT form nodes, cross-table field conflict baselines, master-data verification boundaries, and runtime packet.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Product Inquiry Customer Service Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and Interactions for Product Consultation Customer Service

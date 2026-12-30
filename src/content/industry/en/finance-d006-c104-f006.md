@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c104-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Glass Industry
-meta_description: Conversation Logging and Auditing for Glass Industry Investment Research Knowledge Base Construction
+meta_title: FastGPT Glass Research Logging & Audit Architecture Guide
+meta_description: Production-grade FastGPT v4.17.3/v4.18.0 architecture guide for glass investment research knowledge bases, covering heterogeneous data conflict surfaces.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Float Glass Investment Research Knowledge Bases on, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Glass Industry Investment Research Knowledge Base Construction

@@ -3,10 +3,11 @@ title: HTTP Integrations for University Laboratory Safety Classification: Mainta
 slug: /en/industry/education-d005-c064-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | HTTP | Versions
-meta_description: Lab Safety Categories: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interfaces for Lab Safety Classification
+meta_description: Field conflicts, auth header constraints, pagination limits, and false-success diagnostics for FastGPT HTTP nodes syncing laboratory safety classification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Safety Classification, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for University Laboratory Safety Classification: Maintain Document Versions and Changes

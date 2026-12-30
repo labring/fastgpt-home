@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Vocational College Curriculum Planning: Han
 slug: /en/industry/education-d009-c029-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Vector Indexes | Multilingual
-meta_description: Vocational Curricula: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Multilingual Terminology
+meta_description: Field conflicts across job competency tables and curriculum standards, FastGPT chunking and vector mapping constraints, index queue state transitions.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Talent Development Plans, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Vocational College Curriculum Planning: Handle Multilingual Materials and Terminology

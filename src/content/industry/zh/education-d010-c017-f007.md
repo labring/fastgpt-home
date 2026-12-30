@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的部署运维与应用交接：对话�
 slug: /zh/industry/education-d010-c017-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜会话记录·运维交接
-meta_description: 围绕本科专业设置与动态调整的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT本科专业设置与动：对话日志审计实操
+meta_description: 聚焦专业设置申请表与培养方案跨单据核对冲突，剖析FastGPT对话审计接口的chatId分页与detail溯源机制，给出日志库拆分决策及排障核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 部署运维与应用交接, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 本科专业设置与动态调整的部署运维与应用交接：对话日志与审计

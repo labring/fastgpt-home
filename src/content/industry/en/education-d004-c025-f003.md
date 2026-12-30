@@ -3,10 +3,11 @@ title: Sharing and Embedding for Graduate Education Process Management: Draft Ma
 slug: /en/industry/education-d004-c025-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Sharing & Embeds | Handover
-meta_description: Graduate Education: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links for Training Document Handover
+meta_description: Field conflicts in graduate training records, FastGPT share-link auth boundaries, embed quota constraints, and packet-level verification for responsible.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Document Handover, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Graduate Education Process Management: Draft Materials and Hand Over Responsibilities

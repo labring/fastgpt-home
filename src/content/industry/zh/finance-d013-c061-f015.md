@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c061-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工程机械融资日报的部署与升级
-meta_description: 工程机械融资日报的部署与升级：工程机械融资日报的部署与升级，涵盖配置与验证建议。
-keywords: 工程机械、融资日报、部署与升级
+meta_title: 工程机械融资日报：FastGPT私有部署升级
+meta_description: 围绕整机规格书、工况日志、招投标公示与故障报告的跨表错位，拆解FastGPT私有化部署、镜像对齐、手动迁移及MONGODB_URI快照回滚的工程权衡与日志核验。
+keywords: FastGPT, 工程机械, 融资日报, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

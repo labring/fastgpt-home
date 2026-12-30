@@ -3,10 +3,11 @@ title: 学位授予与证书信息报送的部署运维与应用交接：对话�
 slug: /zh/industry/education-d010-c026-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 学位授予与证书信息报送｜会话记录·运维交接
-meta_description: 围绕学位授予与证书信息报送的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合学位申请表、论文评阅书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学位授予报送部署运维：对话日志审计与FastGPT参数调优
+meta_description: 围绕学位授予与证书信息报送部署运维与应用交接核心单据与跨表冲突，剖析FastGPT在detail与MONGODB_URI上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学位授予与证书信息报送, 部署运维与应用交接, FastGPT对话日志审计, detail, MONGODB_URI
 ---
 
 # 学位授予与证书信息报送的部署运维与应用交接：对话日志与审计

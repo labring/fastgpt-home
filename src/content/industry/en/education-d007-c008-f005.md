@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for School Admissions and Enrollment 
 slug: /en/industry/education-d007-c008-f005
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Conversation | Review
-meta_description: School Admissions: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Admissions Review: Dialogue Memory and Variables
+meta_description: Cross-document anomaly traceback for K-12 admissions on FastGPT: chatId identity locking, variables key anchoring, maxContext truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Admissions Workflows, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for School Admissions and Enrollment Organization: Trace Exceptions and Review Results

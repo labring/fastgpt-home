@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c076-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 文娱用品研报检索的多轮对话与提示词
-meta_description: 文娱用品研报检索的多轮对话与提示词：文娱用品研报检索的多轮对话与提示词，涵盖配置与验证建议
-keywords: 文娱用品、研报检索与问答、多轮对话与提示词
+meta_title: 文娱用品研报检索问答：FastGPT多轮对话编排
+meta_description: 围绕协会监测报告、品牌公告、电商商品页、线下台账与版权公示，拆解跨表口径冲突下的FastGPT记忆截取、变量固化、上下文污染防控及日志回归验证方法。
+keywords: FastGPT, 文娱用品, 研报检索与问答, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

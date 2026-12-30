@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten Play Activity Organization: Track
 slug: /en/industry/education-d006-c002-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Workflows | Progress
-meta_description: Kindergarten Play: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Architecture for Game Activity Records
+meta_description: FastGPT DAG orchestration for kindergarten game activity records: variables type contracts, branch routing stability, cross-page header mapping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game Activity Records, FastGPT Workflow Orchestration, variables, responseData, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten Play Activity Organization: Track Progress and Check Statistics

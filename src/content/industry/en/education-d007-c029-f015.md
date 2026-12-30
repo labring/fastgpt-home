@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational College Curriculum Planning: Trac
 slug: /en/industry/education-d007-c029-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Retrieval | Review
-meta_description: Vocational Curricula: review retrieval for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for Plan Review
+meta_description: Field conflicts and non-standard formats erode recall granularity in vocational plan review. FastGPT hybrid retrieval, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Talent-Development Plan Review, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational College Curriculum Planning: Trace Exceptions and Review Results

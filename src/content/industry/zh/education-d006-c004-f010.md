@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的进度记录与统计核对：引用来源�
 slug: /zh/industry/education-d006-c004-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜引用溯源·进度核对
-meta_description: 围绕幼儿园家园共育沟通的进度记录与统计核对，说明引用来源与溯源的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园家园共育沟通溯源：FastGPT引用数组与统计核对
+meta_description: 聚焦家长反馈表与家园联系册的引用溯源，剖析FastGPTquoteMaxToken裁剪与limit条数配比，结合detail参数定位空引用故障，给出可回指原文的统计核对验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 进度记录与统计核对, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 幼儿园家园共育沟通的进度记录与统计核对：引用来源与溯源

@@ -3,10 +3,11 @@ title: Model Integration and Configuration for International Student Admissions 
 slug: /en/industry/education-d001-c049-f014
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Model Setup | Evidence
-meta_description: International Students: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Admissions and Enrollment
+meta_description: FastGPT model gateway binds five model types for admissions and enrollment queries. Covers maxContext, maxTokens, quoteMaxToken, toolChoice, pricing.tiers.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Student Admissions and Enrollment Status Management, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for International Student Admissions and Enrollment Records: Find Supporting Evidence

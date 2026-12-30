@@ -9,6 +9,7 @@ meta_description: Learn how FastGPT combines deterministic workflows with read-o
 delivery_metadata: {"source_front_matter":{"task_id":"W23-deep-03","article_id":"W23-deep-03-en","language":"en","content_type":"deep","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"hybrid-workflow-and-chatagent-approval-pause-resume","source_file":"深度内容-W23/英文/W23-deep-03-en.md","sha256":"fb41fa063ee822da8dfe67f7dc59cff861c5e7ed2154d8d5715ff7bf33ec3ab3","meta_title":"FastGPT Hybrid Workflows, Approval Resume and Merge","meta_description":"Learn how FastGPT combines deterministic workflows with read-only ChatAgents for cross-day approvals, state reset, and parallel branch merging.","paired_zh_sha256":"15508e5e121d6237de003105fabcbecab362ac854cec5a9151532c68440bcac2","suggested_path":"/guide/hybrid-workflow-and-chatagent-approval-pause-resume","length":"1773","length_unit":"en_words"},"editorial_notes":["**Source**: \"Hybrid Deterministic Workflows and Read-Only ChatAgents in FastGPT: Cross-Day Approval Resume, State Reset, and Parallel Merge\" is compiled and verified against FastGPT v4.18.3 official documentation as of 2026-12-21; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, workflow orchestration, hybrid ChatAgent, cross-day approval resume, formInputResult, parallel branch merge
 ---
 
 # Hybrid Deterministic Workflows and Read-Only ChatAgents in FastGPT: Cross-Day Approval Resume, State Reset, and Parallel Merge

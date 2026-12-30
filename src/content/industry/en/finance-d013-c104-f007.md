@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c104-f007
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Glass Financing Daily Reports
-meta_description: Workflow Orchestration for Glass Financing Daily Reports
+meta_title: FastGPT Workflow Orchestration for Glass Financing Daily
+meta_description: Covers FastGPT workflow orchestration for Glass Financing Daily Reports, detailing variables constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Glass Financing Daily Reports, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Glass Financing Daily Reports

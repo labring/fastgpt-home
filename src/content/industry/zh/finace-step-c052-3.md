@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c052-3
 page_type: 行业作业环节页
 article_section: 信托
 is_part_of: FastGPT 技术中心
-meta_title: 资产证券化服务信托的持续核对资产池变化、账户余额、触发事件：哪一部分能交给系统
-meta_description: 资产证券化服务信托的持续核对资产池变化、账户余额、触发事件：哪一部分能交给系统：资产证券化服务信托的持续核对资产池变化、账户余额、触发事件：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 资产证券化服务信托、信托、环节3
+meta_title: FastGPT资产证券化服务信托：持续核对资产工作流编排
+meta_description: 解析资产池、账户余额与触发事件核对中跨页表头、印章遮挡、时序错位等脏数据痛点，拆解FastGPT工作流编排的variables契约与分支路由权衡，给出日志定位与回归验证路径。
+keywords: FastGPT, 资产证券化服务信托, 持续核对资产池变化、账户余额、触发事件, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

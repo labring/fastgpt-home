@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Initial Review of Academic Journal Submissi
 slug: /en/industry/education-d001-c066-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Vector Indexes | Evidence
-meta_description: Journal Submissions: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Journal Triage
+meta_description: Engineering guide for FastGPT vector indexing in academic journal triage: cross-table field conflicts, chunking trade-offs, index state transitions.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Manuscript Triage, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Initial Review of Academic Journal Submissions: Find Supporting Evidence

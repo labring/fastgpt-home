@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d004-c114-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 监管办法合规的引用来源与溯源
-meta_description: 监管办法合规的引用来源与溯源：监管办法合规的引用来源与溯源，涵盖配置与验证建议。
-keywords: 监管办法、合规与内部制度问答、引用来源与溯源
+meta_title: 监管办法合规内部制度问答：FastGPT引用溯源
+meta_description: 围绕监管规范性文件、处罚决定书与监管问答的文号错位、废止条款并存等脏数据问题，拆解FastGPT引用数组、裁剪参数与空结果阻断的权衡及排障验证方法。
+keywords: FastGPT, 监管办法, 合规与内部制度问答, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

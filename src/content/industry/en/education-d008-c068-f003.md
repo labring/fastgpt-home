@@ -3,10 +3,11 @@ title: Sharing and Embedding for Journal Review, Proofreading and Editorial Qual
 slug: /en/industry/education-d008-c068-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Sharing & Embeds | Access
-meta_description: Journal Editing: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Sharing and Embedding for Journal Review Workflows
+meta_description: Covers FastGPT share & web embed in enterprise workloads, detailing shareId constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Three-Stage Review and Editorial Quality, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Journal Review, Proofreading and Editorial Quality: Manage Authorized Access and External Services

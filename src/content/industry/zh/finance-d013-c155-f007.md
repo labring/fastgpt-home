@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c155-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 饲料融资日报的工作流编排
-meta_description: 饲料融资日报的工作流编排：饲料融资日报的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 饲料、融资日报、工作流编排
+meta_title: 饲料融资日报：FastGPT工作流编排
+meta_description: 围绕玉米豆粕行情、协会月报、养殖存栏与饲料企业财报，拆解 FastGPT DAG 编排、variables 契约、人工分支及日志回归方法。
+keywords: FastGPT, 饲料, 融资日报, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

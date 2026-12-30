@@ -3,10 +3,11 @@ title: HTTP Integrations for Public Vocational Skills Level Assessment: Trace Ex
 slug: /en/industry/education-d007-c034-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | HTTP | Review
-meta_description: Skills Certification: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes: Certification Anomaly Tracing
+meta_description: Field-level reconciliation of certification reports through FastGPT workflow HTTP nodes, covering outbound versus inbound auth, offset pagination.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Certification Anomaly Tracing, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Public Vocational Skills Level Assessment: Trace Exceptions and Review Results

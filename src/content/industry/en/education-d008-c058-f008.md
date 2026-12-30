@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Project Task Agreement Signing: Manag
 slug: /en/industry/education-d008-c058-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Workflows | Access
-meta_description: Research Agreements: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Task Book Signing
+meta_description: Field conflicts and dirty data propagation in multi-source task books; FastGPT DAG engine with deterministic variable contracts; node-level constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Authorized Access and External Services in Research, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Project Task Agreement Signing: Manage Authorized Access and External Services

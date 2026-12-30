@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的材料核对与差异定位：�
 slug: /zh/industry/education-d002-c048-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜工具调用·材料核对
-meta_description: 围绕中外合作办学机构设立与年报的材料核对与差异定位，说明工具调用与插件的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中外合作办学机构：工具调用插件实操
+meta_description: 聚焦设立申请书与年报跨表冲突，拆解FastGPT工具调用必填锁、toolChoice抑制误触发、OpenSandbox超时边界，并给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 材料核对与差异定位, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 中外合作办学机构设立与年报的材料核对与差异定位：工具调用

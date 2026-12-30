@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c017-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光学光电子智能尽调报告的文档解析与分块
-meta_description: 光学光电子智能尽调报告的文档解析与分块：光学光电子智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 光学光电子、智能尽调报告、文档解析与分块
+meta_title: 光学光电子智能尽调报告：FastGPT文档解析分块
+meta_description: 围绕协会报告、季度简报、产能公示、新品参数与专利公报，拆解跨页表头、单位口径、型号命名和同族专利冲突，结合FastGPT分块参数、索引三态与日志核验给出落地方案。
+keywords: FastGPT, 光学光电子, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

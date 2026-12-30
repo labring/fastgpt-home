@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Research Outcome Registration and
 slug: /en/industry/education-d003-c061-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Conversation | Intake
-meta_description: Research IP: review conversation for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Multi-Turn Follow-Up: Field Conflicts & Memory
+meta_description: Cross-source field conflicts and memory truncation in FastGPT multi-turn follow-up for research output registration and patent disclosure, with variable.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Management, FastGPT Multi-Turn Prompts, messages, variables, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Research Outcome Registration and Intellectual Property: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: Model Integration and Configuration for College Admissions Health Examina
 slug: /en/industry/education-d009-c053-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Model Setup | Multilingual
-meta_description: Admissions Health Exams: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Multilingual Admissions
+meta_description: Model gateway binding, document metadata injection, and runtime verification for multilingual admissions physical examination records on FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Admissions Physical Examination Records, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for College Admissions Health Examination Organization: Handle Multilingual Materials and Terminology

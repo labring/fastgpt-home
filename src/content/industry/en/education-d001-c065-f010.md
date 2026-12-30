@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Laboratory Hazardous Chemical Purch
 slug: /en/industry/education-d001-c065-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | Citations | Evidence
-meta_description: Lab Chemicals: review citations for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Traceability for Hazardous Chemical
+meta_description: Engineering guide for FastGPT citation traceability in hazardous chemical procurement: cross-document field conflicts, quoteList parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Hazardous Chemical Procurement and Ledger Queries in, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Laboratory Hazardous Chemical Purchasing and Records: Find Supporting Evidence

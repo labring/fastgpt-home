@@ -3,10 +3,11 @@ title: Forms and User Interaction for Journal Publication Licensing and Annual V
 slug: /en/industry/education-d008-c069-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Forms | Access
-meta_description: Journal Licensing: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Journal License Verification
+meta_description: Field-level constraints for FastGPT formInput and userSelect nodes handling journal license and annual verification records, with downstream sandbox.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing License and Annual Verification, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Journal Publication Licensing and Annual Verification: Manage Authorized Access and External Services

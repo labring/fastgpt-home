@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c068-f008
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Investment Platform Research
-meta_description: Tool Calling and Plugins for Investment Platform Research Report Retrieval and Q&A
+meta_title: FastGPT Tool Calling for Investment Research Retrieval
+meta_description: Production guide for FastGPT tool calling, plugin design, retrieval verification, and troubleshooting for investment research report workflows.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Investment Research Report Retrieval on FastGPT, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Investment Platform Research Report Retrieval and Q&A

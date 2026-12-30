@@ -3,10 +3,11 @@ title: Database Connections and Operations for Peer Review Organization: Track P
 slug: /en/industry/education-d006-c067-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Databases | Progress
-meta_description: Peer Review: review databases for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Database & Ops for Peer Review Progress Tracking
+meta_description: FastGPT private deployment for peer review: connection pool limits, vector recall concurrency, cross-store backup consistency, and log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Progress Tracking and Statistical Reconciliation, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Peer Review Organization: Track Progress and Check Statistics

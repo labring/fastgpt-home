@@ -3,10 +3,11 @@ title: 学籍异动与毕业资格审核的异常追溯与人工复核：知识�
 slug: /zh/industry/education-d007-c021-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 学籍异动与毕业资格审核｜知识检索·异常追溯
-meta_description: 围绕学籍异动与毕业资格审核的异常追溯与人工复核，说明知识库检索与召回的配置前提与核对动作，结合休复学申请、转专业申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学籍异动与毕业资格审核：异常追溯人工知识库召回
+meta_description: 针对休复学、转专业与毕业审核单据的跨表冲突与脏数据，剖析FastGPT多路检索中searchMode、similarity、limit与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学籍异动与毕业资格审核, 异常追溯与人工复核, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 学籍异动与毕业资格审核的异常追溯与人工复核：知识库检索与召回

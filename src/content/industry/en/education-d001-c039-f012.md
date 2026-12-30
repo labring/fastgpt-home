@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Exam Organization and Misconduct Handli
 slug: /en/industry/education-d001-c039-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Parsing | Evidence
-meta_description: Exam Administration: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Exam Document Retrieval
+meta_description: Heterogeneous exam forms, scanned seal PDFs, and cross-page tables stress FastGPT parsing, chunkSize, chunkSplitter, and parsed-to-indexed state.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Operations and Disciplinary Basis Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Exam Organization and Misconduct Handling: Find Supporting Evidence

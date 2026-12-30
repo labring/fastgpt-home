@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c128-f014
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Shipping Port Marketing Content
-meta_description: Forms and Interactions for Shipping Port Marketing Content
+meta_title: FastGPT Interactive Form Nodes for Shipping Port Marketing
+meta_description: Production FastGPT workflow design for shipping port lead intake: form state machine boundaries, cross-source data reconciliation, field validation rules.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Shipping Port Marketing Content, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and Interactions for Shipping Port Marketing Content

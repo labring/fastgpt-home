@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Corporate Compliance and Safety Tra
 slug: /en/industry/education-d010-c041-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Citations | Operations
-meta_description: Compliance Training: review citations for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Compliance Training
+meta_description: Engineering guide for FastGPT retrieval nodes in compliance training: quoteList boundaries, similarity and quoteMaxToken trade-offs, permission isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Compliance and Security Training Deployments, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Corporate Compliance and Safety Training: Coordinate Operations and Application Handover

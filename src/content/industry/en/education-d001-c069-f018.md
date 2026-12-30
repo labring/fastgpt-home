@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Journal Publication Licensing and Annu
 slug: /en/industry/education-d001-c069-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Reranking | Evidence
-meta_description: Journal Licensing: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hybrid Reranking for Journal Publishing License
+meta_description: Field conflicts across license scans and annual verification forms break coarse retrieval. FastGPT hybrid recall, Cross-Encoder reranking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing License and Annual Verification Queries, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Journal Publication Licensing and Annual Verification: Find Supporting Evidence

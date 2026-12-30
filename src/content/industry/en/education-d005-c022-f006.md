@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Student Awards, Financial Aid and Hard
 slug: /en/industry/education-d005-c022-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Automation | Versions
-meta_description: Student Financial Aid: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Aid Record Versioning Architecture
+meta_description: Architecture for scheduled FastGPT workflows that reconcile aid determination forms, loan receipts, and public notice lists through batch cursors.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid, Loan, and Hardship Determination Records, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Student Awards, Financial Aid and Hardship Assessment: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational Training Subsidy Applications: Hand
 slug: /en/industry/education-d009-c037-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Workflows | Multilingual
-meta_description: Training Subsidies: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Subsidy Claims
+meta_description: Field contract conflicts, DAG routing stability, node constraints, and log-based diagnosis for FastGPT workflows processing multilingual training subsidy.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Training Subsidy Claims, FastGPT Workflow Orchestration, variables, responseData, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational Training Subsidy Applications: Handle Multilingual Materials and Terminology

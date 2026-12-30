@@ -4,11 +4,12 @@ slug: /en/industry/finance-d015-c137-f015
 page_type: Industry scenario page
 article_section: Risk Control and Credit Document Review
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Loan Backlog Risk Control
-meta_description: Deployment and Upgrade for Loan Backlog Risk Control: covering configuration and validation guidance.
+meta_title: FastGPT Post-Ledger Risk Control Deployment and Upgrade
+meta_description: Production-grade FastGPT architecture for post-loan ledger risk control: resolve multi-source document key mismatch, stateful dependency upgrade.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Post-Ledger Risk Control Deployment and Upgrade, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Loan Backlog Risk Control

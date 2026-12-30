@@ -3,10 +3,11 @@ title: 职业院校技能竞赛组织的业务依据查询：上下文与 token
 slug: /zh/industry/education-d001-c033-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校技能竞赛组织｜上下文·依据查询
-meta_description: 围绕职业院校技能竞赛组织的业务依据查询，说明上下文与 token的配置前提与核对动作，结合竞赛规程、报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校技能竞赛：上下文与Token实操
+meta_description: 职业院校技能竞赛规程与评分表跨源查询中，扫描件字段错位与异构系统时序差导致依据冲突，拆解FastGPTmaxContext与quoteMaxToken参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校技能竞赛组织, 业务依据查询, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 职业院校技能竞赛组织的业务依据查询：上下文与 token

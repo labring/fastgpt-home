@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Journal Publication Licensing and Annua
 slug: /en/industry/education-d002-c069-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Parsing | Checks
-meta_description: Journal Licensing: review parsing for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for License Verification
+meta_description: Engineering guide to FastGPT parsing and chunking of journal license scans and verification tables: chunkSplitter and chunkSize constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing License and Annual Verification Materials, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Journal Publication Licensing and Annual Verification: Compare Documents and Locate Differences

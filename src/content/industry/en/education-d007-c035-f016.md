@@ -3,10 +3,11 @@ title: Forms and User Interaction for Enterprise Employee Skills Assessment: Tra
 slug: /en/industry/education-d007-c035-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Forms | Review
-meta_description: Employee Skills: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for skills Evaluation Traceability
+meta_description: FastGPT form nodes for enterprise skills evaluation: cross-table field conflicts, formInput state machine, downstream validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Autonomous skills Talent Evaluation, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Enterprise Employee Skills Assessment: Trace Exceptions and Review Results

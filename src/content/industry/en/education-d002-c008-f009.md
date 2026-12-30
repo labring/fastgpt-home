@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for School Admissions and Enrollment Organization:
 slug: /en/industry/education-d002-c008-f009
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Tool Calls | Checks
-meta_description: School Admissions: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Enrollment Material Reconciliation
+meta_description: FastGPT workflow design for school enrollment reconciliation: joint-key tool constraints, variables-based Authorization isolation, OpenSandbox limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Material Reconciliation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for School Admissions and Enrollment Organization: Compare Documents and Locate Differences

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Student Discipline and Appeals: Manage Autho
 slug: /en/industry/education-d008-c023-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Retrieval | Access
-meta_description: Student Appeals: review retrieval for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for Student Disciplinary and Appeal
+meta_description: Heterogeneous disciplinary and appeal documents stress FastGPT retrieval: multi-route recall tuning, dataset isolation for on-premises deployments.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Processing, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Student Discipline and Appeals: Manage Authorized Access and External Services

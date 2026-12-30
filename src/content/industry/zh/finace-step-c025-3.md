@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c025-3
 page_type: 行业作业环节页
 article_section: 财富管理
 is_part_of: FastGPT 技术中心
-meta_title: 基金及金融产品代销的审查宣传销售材料、关键销售环节留痕：哪一部分能交给系统
-meta_description: 基金及金融产品代销的审查宣传销售材料、关键销售环节留痕：哪一部分能交给系统：基金及金融产品代销的审查宣传销售材料、关键销售环节留痕：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 基金及金融产品代销、财富管理、环节3
+meta_title: FastGPT基金及金融产品代销：审查宣传销售工作流编排
+meta_description: 拆解风险测评与产品评级字段冲突、尽调报告跨页表头、宣传材料名称混用等脏数据，剖析FastGPT工作流中variables类型契约与selectResult分支路由的工程权衡。
+keywords: FastGPT, 基金及金融产品代销, 审查宣传销售材料、关键销售环节留痕, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

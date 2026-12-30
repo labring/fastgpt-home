@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的材料起草与责任交接：工作�
 slug: /zh/industry/education-d004-c054-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜工作流·起草交接
-meta_description: 围绕自学考试考籍与毕业审核的材料起草与责任交接，说明工作流编排的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自学考试考籍与毕业审核：材料起草责任工作流编排
+meta_description: 聚焦自考考籍与毕业审核中课程替代、成绩汇总与条件判定的非标痛点，剖析FastGPT工作流编排的确定性路由与变量契约约束，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 材料起草与责任交接, FastGPT工作流编排, nodeId, selectResult
 ---
 
 # 自学考试考籍与毕业审核的材料起草与责任交接：工作流编排

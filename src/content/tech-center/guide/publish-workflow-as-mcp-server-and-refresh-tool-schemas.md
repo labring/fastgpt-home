@@ -9,6 +9,7 @@ meta_description: 讲解FastGPT将查库存工作流发布为MCP Server、直连
 delivery_metadata: {"source_front_matter":{"task_id":"W23-deep-02","article_id":"W23-deep-02-zh","language":"zh","content_type":"deep","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"publish-workflow-as-mcp-server-and-refresh-tool-schemas","source_file":"深度内容-W23/中文/W23-deep-02-zh.md","sha256":"f86f68ebaaa317548b8cd28b39b29b592b9f6fca8d4bfc8b110e038c8548940a","meta_title":"FastGPT工作流发布MCP Server与工具集维护实操","meta_description":"讲解FastGPT将查库存工作流发布为MCP Server、直连MCP工具集刷新参数、单工具调试及customUid与authProxy互斥的员工身份透传边界。","suggested_path":"/guide/publish-workflow-as-mcp-server-and-refresh-tool-schemas","length":"2341","length_unit":"叙述汉字"},"editorial_notes":["**来源说明**：本文《将FastGPT工作流发布为MCP Server与直连MCP工具集维护：参数变更刷新、单工具调试与员工身份透传》依据 FastGPT v4.18.3 对应官方文档及官方发布资料于 2026-12-21 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, 工作流发布MCP Server, MCP工具集, Streamable HTTP, 参数变更刷新, 员工身份透传
 ---
 
 # 将FastGPT工作流发布为MCP Server与直连MCP工具集维护：参数变更刷新、单工具调试与员工身份透传

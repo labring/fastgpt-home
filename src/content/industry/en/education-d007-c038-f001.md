@@ -3,10 +3,11 @@ title: HTTP Integrations for Continuing Education Training Hour Recognition: Tra
 slug: /en/industry/education-d007-c038-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | HTTP | Review
-meta_description: Continuing Education: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Credit Recognition Traceability
+meta_description: Field conflicts and timing skew across four source systems break credit recognition. FastGPT HTTP node constraints, idempotency keys, pagination limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing Education Credit Recognition, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Continuing Education Training Hour Recognition: Trace Exceptions and Review Results

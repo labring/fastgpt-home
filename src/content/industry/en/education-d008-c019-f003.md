@@ -3,10 +3,11 @@ title: Sharing and Embedding for Course Selection, Timetables and Classroom Allo
 slug: /en/industry/education-d008-c019-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Sharing & Embeds | Access
-meta_description: Course Scheduling: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links for Course Scheduling Systems
+meta_description: Field conflicts in course plans and classroom ledgers propagate to FastGPT share entries; identity callbacks, QPM quotas, and short-redirect probes require.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Classroom Resource Allocation, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Course Selection, Timetables and Classroom Allocation: Manage Authorized Access and External Services

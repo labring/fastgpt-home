@@ -3,10 +3,11 @@ title: Workflow Orchestration for Student Discipline and Appeals: Compare Docume
 slug: /en/industry/education-d002-c023-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Workflows | Checks
-meta_description: Student Appeals: review workflows for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Disciplinary Appeal
+meta_description: FastGPT DAG orchestration for disciplinary appeal reconciliation: heterogeneous document field conflicts, deterministic routing contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Disciplinary Appeal Material Reconciliation and Discrepancy Locali, FastGPT Workflow Orchestration, formInputResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Student Discipline and Appeals: Compare Documents and Locate Differences

@@ -3,10 +3,11 @@ title: 职业培训补贴申领的多语资料与术语处理：引用来源与�
 slug: /zh/industry/education-d009-c037-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 职业培训补贴申领｜引用溯源·多语术语
-meta_description: 围绕职业培训补贴申领的多语资料与术语处理，说明引用来源与溯源的配置前提与核对动作，结合培训开班备案、签到记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业培训补贴申领多语资料术语处理：FastGPT引用溯源
+meta_description: 针对开班备案、签到记录与补贴申请表的多语核对，剖析FastGPT检索节点quoteList输出、quoteMaxToken裁剪与limit配比。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业培训补贴申领, 多语资料与术语处理, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 职业培训补贴申领的多语资料与术语处理：引用来源与溯源

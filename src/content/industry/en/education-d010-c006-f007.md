@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Kindergarten Operations and Qua
 slug: /en/industry/education-d010-c006-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Chat Records | Operations
-meta_description: Kindergarten Quality: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logging for Kindergarten Self-Assessment
+meta_description: Production guide for FastGPT audit logging in kindergarten self-assessment: chatId pagination semantics, total versus session counts, detail traceability.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Kindergarten Operations and Quality Self-Assessment: Coordinate Operations and Application Handover

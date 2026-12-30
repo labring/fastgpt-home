@@ -3,10 +3,11 @@ title: 技工院校学制教育管理的异常追溯与人工复核：表单与�
 slug: /zh/industry/education-d007-c032-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 技工院校学制教育管理｜表单交互·异常追溯
-meta_description: 围绕技工院校学制教育管理的异常追溯与人工复核，说明表单与交互的配置前提与核对动作，结合学籍注册表、教学计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 技工院校学籍异常追溯表单交互与FastGPT参数核验
+meta_description: 针对学籍注册表与技能训练记录跨表冲突，剖析FastGPTformInput挂起恢复机制与formInputResult校验边界，给出代码沙盒正则与主数据查验的排障路径及回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 技工院校学制教育管理, 异常追溯与人工复核, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 技工院校学制教育管理的异常追溯与人工复核：表单与交互

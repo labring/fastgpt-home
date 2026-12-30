@@ -3,10 +3,11 @@ title: Workflow Orchestration for Corporate Sales and Product Training: Track Pr
 slug: /en/industry/education-d006-c042-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Workflows | Progress
-meta_description: Sales Training: review workflows for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Sales Product Training
+meta_description: Field conflicts and heterogeneous timing across sales training documents impose rigid constraints on FastGPT DAG orchestration, variables type contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sales Product Training Progress Records and Statistical, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Corporate Sales and Product Training: Track Progress and Check Statistics

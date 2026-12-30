@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Sino-Foreign Education Establishment and Ann
 slug: /en/industry/education-d001-c048-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Retrieval | Evidence
-meta_description: Joint Education: review retrieval for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Knowledge Retrieval for Sino-Foreign Cooperative
+meta_description: FastGPT retrieval design for Sino-foreign cooperative education filings: cross-document field conflicts, hybrid searchMode trade-offs, similarity and quoteMaxToken.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Filings, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Sino-Foreign Education Establishment and Annual Reports: Find Supporting Evidence

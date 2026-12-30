@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Journal Review, Proofreading and Editor
 slug: /en/industry/education-d009-c068-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Parsing | Multilingual
-meta_description: Journal Editing: review parsing for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Editorial Review Documents
+meta_description: Cross-document field conflicts in editorial review break naive parsing. FastGPT state machines, chunkSplitter tuning, and log verification restore.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Terminology in Three-Stage Editorial Review, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Journal Review, Proofreading and Editorial Quality: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: 科研项目任务书签订的部署运维与应用交接：数据库与�
 slug: /zh/industry/education-d010-c058-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜部署连接·运维交接
-meta_description: 围绕科研项目任务书签订的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研项目任务书签订部署运维应用交接：FastGPT数据库运维
+meta_description: 科研任务书签订需固化获批内容为可验收合同，跨表字段冲突与异构时序差易致退回。FastGPT私有化部署中MONGODB_URI、PG_URL，详解数据库与运维参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 科研项目任务书签订的部署运维与应用交接：数据库与运维

@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational School Student Internships: Track Progre
 slug: /en/industry/education-d006-c030-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | HTTP | Progress
-meta_description: Student Internships: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Internship Data Reconciliation
+meta_description: Cross-source field conflicts in internship agreements, logs, and evaluations; FastGPT HTTP request node variable binding, timeout and pagination.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Internship Management Progress Records and Statistical, FastGPT HTTP API Integration, variables, customUid, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational School Student Internships: Track Progress and Check Statistics

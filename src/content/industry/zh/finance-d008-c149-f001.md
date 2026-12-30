@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c149-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 钢铁贸易智能尽调报告的HTTP 接口与外部系统
-meta_description: 钢铁贸易智能尽调报告的HTTP 接口与外部系统：钢铁贸易智能尽调报告的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 钢铁贸易、智能尽调报告、HTTP 接口与外部系统
+meta_title: 钢铁贸易智能尽调报告：FastGPTHTTP接口集成
+meta_description: 围绕钢厂价格、港口现货、协会PDF、海运运价与ERP成交记录，拆解FastGPT工作流HTTP节点鉴权、变量绑定、超时分页、假成功识别及报文排障验证。
+keywords: FastGPT, 钢铁贸易, 智能尽调报告, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

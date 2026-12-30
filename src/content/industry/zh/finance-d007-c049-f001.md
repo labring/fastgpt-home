@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c049-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 基建工程收益率的HTTP 接口与外部系统
-meta_description: 基建工程收益率的HTTP 接口与外部系统：基建工程收益率的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 基建工程、收益率与行情日报播报、HTTP 接口与外部系统
+meta_title: 基建工程收益率行情日报播报：FastGPTHTTP接口集成
+meta_description: 围绕定额库、施工图、招投标与造价台账，解析跨页表头、印章遮挡、版本并存及时间戳错位下的FastGPT工作流鉴权、变量绑定、超时分页与排障核验。
+keywords: FastGPT, 基建工程, 收益率与行情日报播报, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

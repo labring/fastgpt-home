@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c048-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 城商行投研知识库建设的上下文与 token
-meta_description: 城商行投研知识库建设的上下文与 token：城商行投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 城商行、投研知识库建设与治理、上下文与 token
+meta_title: 城商行投研知识库建设治理：FastGPT上下文与Token
+meta_description: 面向信贷台账、1104报表、区域经济月报、征信档案与研报片段，解析多级表头、口径冲突和废止条款下的FastGPT上下文组装、Token配额权衡及日志排障验证。
+keywords: FastGPT, 城商行, 投研知识库建设与治理, FastGPT上下文与Token, messages, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c131-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 装修装饰研报检索的工具调用与插件
-meta_description: 装修装饰研报检索的工具调用与插件：装修装饰研报检索的工具调用与插件，涵盖配置与验证建议
-keywords: 装修装饰、研报检索与问答、工具调用与插件
+meta_title: 装修装饰研报检索问答：FastGPT工具调用插件
+meta_description: 围绕招投标公告、施工日志、报价库、结算台账与验收规范的跨表冲突，拆解FastGPT工具调用参数约束、插件鉴权边界及日志排障回归方法。
+keywords: FastGPT, 装修装饰, 研报检索与问答, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

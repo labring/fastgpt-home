@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的材料核对与差异定位：引用来�
 slug: /zh/industry/education-d002-c014-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜引用溯源·材料核对
-meta_description: 围绕学校德育与班主任工作的材料核对与差异定位，说明引用来源与溯源的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学校德育材料核对与溯源：FastGPT引用数组与差异定位工程
+meta_description: 针对主题班会方案、家访记录等单据的跨表冲突，剖析FastGPT检索节点quoteList输出与quoteMaxToken裁剪权衡，给出空引用阻断与日志核验的排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 材料核对与差异定位, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 学校德育与班主任工作的材料核对与差异定位：引用来源与溯源

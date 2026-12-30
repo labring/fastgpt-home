@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的异常追溯与人工复核：HTTP
 slug: /zh/industry/education-d007-c029-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜接口调用·异常追溯
-meta_description: 围绕职业院校人才培养方案制定的异常追溯与人工复核，说明HTTP 接口与外部系统的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校人才培养：HTTP接口集成实操
+meta_description: 聚焦培养方案与课程标准、岗位能力分析表跨单据核对，拆解FastGPTHTTP节点variables绑定、responseData假成功识别、分页幂等与日志报文定位。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 异常追溯与人工复核, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 职业院校人才培养方案制定的异常追溯与人工复核：HTTP 接口

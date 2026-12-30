@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Self-Funded Study Abroad Applicatio
 slug: /en/industry/education-d010-c046-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Citations | Operations
-meta_description: Study Abroad Services: review citations for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Study Abroad Workflows
+meta_description: Engineering guide for FastGPT retrieval citation provenance in study abroad application services: quoteList empty-array blocking, quoteMaxToken truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Funded Study Abroad Application Services, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for Self-Funded Study Abroad Application Services: Coordinate Operations and Application Handover

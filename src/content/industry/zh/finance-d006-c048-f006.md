@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c048-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 城商行投研知识库建设的对话日志与审计
-meta_description: 城商行投研知识库建设的对话日志与审计：城商行投研知识库建设的对话日志与审计，涵盖配置与验证建议
-keywords: 城商行、投研知识库建设与治理、对话日志与审计
+meta_title: 城商行投研知识库建设治理：FastGPT对话日志审计
+meta_description: 围绕信贷台账、1104报表、区域经济月报、征信档案与同业研报，拆解多源口径冲突下的FastGPT对话审计链路、分页参数权衡、溯源还原及上线回归方法。
+keywords: FastGPT, 城商行, 投研知识库建设与治理, FastGPT对话日志审计, chatId, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

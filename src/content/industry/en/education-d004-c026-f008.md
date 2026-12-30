@@ -3,10 +3,11 @@ title: Workflow Orchestration for Degree Awards and Certificate Information Repo
 slug: /en/industry/education-d004-c026-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Workflows | Handover
-meta_description: Degree Certificates: review workflows for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Degree Conferral Workflow Architecture Guide
+meta_description: Covers FastGPT workflow orchestration for Multi-Source Academic Records, detailing variables constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Source Academic Records, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Degree Awards and Certificate Information Reporting: Draft Materials and Hand Over Responsibilities

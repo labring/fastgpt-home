@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Corporate Sales and Product Train
 slug: /en/industry/education-d008-c042-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Conversation | Access
-meta_description: Sales Training: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Enterprise Sales Product
+meta_description: FastGPT architecture guide for enterprise sales training: cross-document field conflicts, variables key anchoring, memory truncation, prompt assembly.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training, FastGPT Multi-Turn Prompts, variables, messages, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Corporate Sales and Product Training: Manage Authorized Access and External Services

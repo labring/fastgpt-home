@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的材料起草与责任交接：多轮对话�
 slug: /zh/industry/education-d004-c011-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜多轮对话·起草交接
-meta_description: 围绕中小学考试命题阅卷的材料起草与责任交接，说明多轮对话与提示词的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学考试命题阅卷：材料起草责任多轮对话编排
+meta_description: 聚焦双向细目表与评分细则起草，剖析FastGPT多轮对话中记忆轮数截取与变量固化权衡，给出日志定位与回归验证方法，规避试题超纲与成绩争议。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 材料起草与责任交接, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 中小学考试命题阅卷的材料起草与责任交接：多轮对话与提示词

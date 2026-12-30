@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c136-f004
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Precious Metal Financing
-meta_description: Vector Models and Indexing for Precious Metal Financing Daily Reports
+meta_title: FastGPT Vector Indexing Architecture for Precious Metals
+meta_description: Production FastGPT vector indexing architecture for precious metals financing daily reports: covers heterogeneous document noise, chunk parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Precious Metals Financing Daily Reports, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Precious Metal Financing Daily Reports

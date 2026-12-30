@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的部署运维与应用交接：部署�
 slug: /zh/industry/education-d010-c054-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜部署升级·运维交接
-meta_description: 围绕自学考试考籍与毕业审核的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 自学考试考籍毕业审核部署升级：FastGPT私有化迁移与排障
+meta_description: 聚焦自考考籍毕业审核单据冲突，剖析FastGPT私有化部署升级中MONGODB_URI与PG_URL快照回滚、OpenSandbox版本对齐及迁移任务手动触发顺序。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 自学考试考籍与毕业审核的部署运维与应用交接：部署与升级

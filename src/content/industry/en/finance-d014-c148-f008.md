@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c148-f008
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Hotel and Catering Financial
-meta_description: Tool Calling and Plugins for Hotel and Catering Financial Report Analysis
+meta_title: FastGPT Tool Calling & Plugins for Hotel and Catering
+meta_description: Production-grade FastGPT architecture guide for hotel and catering financial report workflows, covering heterogeneous input risks, functionCall trigger.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Hotel and Catering Financial Report Analysis, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Hotel and Catering Financial Report Analysis

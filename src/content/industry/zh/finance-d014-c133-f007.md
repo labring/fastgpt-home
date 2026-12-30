@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c133-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 证券财报分析的工作流编排
-meta_description: 证券财报分析的工作流编排：证券财报分析的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 证券、财报分析与报告生成、工作流编排
+meta_title: 证券财报分析报告生成：FastGPT工作流编排
+meta_description: 针对定期报告跨页表头、公告代码混用、研报评级版本并存及行情时间戳错位，拆解FastGPT DAG编排、variables契约、交互挂起与日志回归验证路径。
+keywords: FastGPT, 证券, 财报分析与报告生成, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for District Teaching Research and Classroom Rev
 slug: /en/industry/education-d009-c012-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Retrieval | Multilingual
-meta_description: Teaching Reviews: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Teaching-Research Documents
+meta_description: Field conflicts and non-standard OCR formats across teaching-research documents, FastGPT searchMode and budget trade-offs, and log-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching-Research Workflows on FastGPT, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for District Teaching Research and Classroom Reviews: Handle Multilingual Materials and Terminology

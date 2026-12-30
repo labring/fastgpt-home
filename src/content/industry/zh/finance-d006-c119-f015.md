@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c119-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 综合服务投研知识库建设的部署与升级
-meta_description: 综合服务投研知识库建设的部署与升级：综合服务投研知识库建设的部署与升级，涵盖配置与验证建议
-keywords: 综合服务、投研知识库建设与治理、部署与升级
+meta_title: 综合服务投研知识库建设治理：FastGPT私有部署升级
+meta_description: 覆盖券商研报、监管文件、上市公司公告与行业导出表的字段冲突治理，解析FastGPT私有化镜像、MONGODB_URI、PG_URL、OpenSandbox升级权衡及日志回归方法。
+keywords: FastGPT, 综合服务, 投研知识库建设与治理, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

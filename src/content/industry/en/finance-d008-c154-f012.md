@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c154-f012
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Jewelry Intelligent Due
-meta_description: Model Access and Configuration for Jewelry Intelligent Due Diligence Reports
+meta_title: FastGPT Architecture Guide for Jewelry Due Diligence
+meta_description: Production FastGPT architecture guide for jewelry due diligence workflows, covering heterogeneous document field governance, model gateway parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Jewelry Due Diligence Report Model Integration, FastGPT Model Configuration, quoteMaxToken, maxContext, enterprise RAG
 ---
 
 # Model Access and Configuration for Jewelry Intelligent Due Diligence Reports

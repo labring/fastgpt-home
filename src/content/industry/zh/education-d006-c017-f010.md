@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的进度记录与统计核对：引用�
 slug: /zh/industry/education-d006-c017-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜引用溯源·进度核对
-meta_description: 围绕本科专业设置与动态调整的进度记录与统计核对，说明引用来源与溯源的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科专业设置溯源核对：FastGPT引用数组与参数裁剪工程
+meta_description: 针对专业设置申请表与专家论证意见的跨单据冲突，剖析FastGPT检索节点quoteList输出、quoteMaxToken裁剪与limit配比，给出空引用阻断与日志排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 进度记录与统计核对, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 本科专业设置与动态调整的进度记录与统计核对：引用来源与溯源

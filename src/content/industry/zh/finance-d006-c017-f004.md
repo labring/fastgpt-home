@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c017-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光学光电子投研知识库建设的向量模型与索引
-meta_description: 光学光电子投研知识库建设的向量模型与索引：光学光电子投研知识库建设的向量模型与索引，涵盖配置与验证建议
-keywords: 光学光电子、投研知识库建设与治理、向量模型与索引
+meta_title: 光学光电子投研知识库建设治理：FastGPT向量索引
+meta_description: 围绕协会报告、企业简报、产能公示与专利公报的跨页表头、单位口径冲突，拆解FastGPT分块参数、双库映射与模型切换重建盲区，给出日志核验与回归路径。
+keywords: FastGPT, 光学光电子, 投研知识库建设与治理, FastGPT向量索引, PG_URL, defaultToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

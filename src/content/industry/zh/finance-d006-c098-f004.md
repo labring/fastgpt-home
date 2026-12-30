@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c098-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 煤化工投研知识库建设的向量模型与索引
-meta_description: 煤化工投研知识库建设的向量模型与索引：煤化工投研知识库建设的向量模型与索引，涵盖配置与验证建议
-keywords: 煤化工、投研知识库建设与治理、向量模型与索引
+meta_title: 煤化工投研知识库建设治理：FastGPT向量索引
+meta_description: 围绕可研报告、环评公示、期货报表与能源简报，解析跨页表格、产能口径冲突及时间戳错位下的FastGPT分块参数权衡、向量索引同步与排障核验方法。
+keywords: FastGPT, 煤化工, 投研知识库建设与治理, FastGPT向量索引, MILVUS_ADDRESS, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

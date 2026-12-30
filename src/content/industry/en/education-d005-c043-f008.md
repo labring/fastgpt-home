@@ -3,10 +3,11 @@ title: Workflow Orchestration for Training Provider Admissions and Inquiry Follo
 slug: /en/industry/education-d005-c043-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Workflows | Versions
-meta_description: Training Admissions: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Training Enrollment
+meta_description: Covers FastGPT workflow orchestration for Training Enrollment Consulting, detailing variables constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Training Enrollment Consulting, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Training Provider Admissions and Inquiry Follow-Up: Maintain Document Versions and Changes

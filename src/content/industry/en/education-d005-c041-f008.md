@@ -3,10 +3,11 @@ title: Workflow Orchestration for Corporate Compliance and Safety Training: Main
 slug: /en/industry/education-d005-c041-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Workflows | Versions
-meta_description: Compliance Training: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Versioned Compliance
+meta_description: Engineering guide for FastGPT DAG workflows maintaining compliance training artifacts: cross-table field conflicts, temporal skew, parameter contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Versioned Compliance Training Artifacts, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Corporate Compliance and Safety Training: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Corporate Sales and Product Training: Find 
 slug: /en/industry/education-d001-c042-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Vector Indexes | Evidence
-meta_description: Sales Training: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Enterprise Sales Product
+meta_description: Engineering guide to FastGPT vector indexing for sales training: chunking trade-offs, index state transitions, permission alignment, and regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Corporate Sales and Product Training: Find Supporting Evidence

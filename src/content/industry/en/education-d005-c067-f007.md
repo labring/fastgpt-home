@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Peer Review Organization: Maint
 slug: /en/industry/education-d005-c067-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Chat Records | Versions
-meta_description: Peer Review: review chat records for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Audit Logs for Peer Review Version Control
+meta_description: Field conflicts across review invitations, reviewer reports, and revision notes, plus FastGPT audit log pagination constraints, shared-database I/O.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Workflows on FastGPT, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Peer Review Organization: Maintain Document Versions and Changes

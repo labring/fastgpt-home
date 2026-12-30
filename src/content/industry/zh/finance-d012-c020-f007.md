@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c020-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 兵器装备营销内容的工作流编排
-meta_description: 兵器装备营销内容的工作流编排：兵器装备营销内容的工作流编排，涵盖配置与验证建议。
-keywords: 兵器装备、营销内容与获客、工作流编排
+meta_title: 兵器装备军工单据解析与FastGPT营销获客工作流编排
+meta_description: 围绕军工年报、定型公报、招标公告与行业动态，解析跨页表头、型号别名、废止条款及日期错位，依托FastGPT DAG状态机与variables契约设计路由、人工交互和日志排障。
+keywords: FastGPT, 兵器装备, 营销内容与获客, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for School Admissions and Enrollment Organi
 slug: /en/industry/education-d001-c008-f012
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Parsing | Evidence
-meta_description: School Admissions: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Enrollment Records
+meta_description: Parsing and chunking controls for enrollment PDFs in FastGPT: cross-page table splits, sealed-scan OCR selection, chunkSize and chunkSplitter tuning.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for School Admissions and Enrollment Organization: Find Supporting Evidence

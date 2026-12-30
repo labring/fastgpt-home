@@ -3,10 +3,11 @@ title: 留学行前培训与境外安全提醒的多语资料与术语处理：�
 slug: /zh/industry/education-d009-c047-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 留学行前培训与境外安全提醒｜模型配置·多语术语
-meta_description: 围绕留学行前培训与境外安全提醒的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合行前培训课件、安全提示清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT留学行前培训与境：模型接入配置实操
+meta_description: 围绕留学行前培训与境外安全提醒多语资料与术语处理核心单据与跨表冲突，剖析FastGPT在maxContext与maxTokens上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 留学行前培训与境外安全提醒, 多语资料与术语处理, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 留学行前培训与境外安全提醒的多语资料与术语处理：模型配置

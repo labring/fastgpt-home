@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Research Project Task Agreement Signing: Coor
 slug: /en/industry/education-d010-c058-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Upgrades | Operations
-meta_description: Research Agreements: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Task Book Deployment and Upgrade Architecture
+meta_description: Field conflict and dirty-data propagation across task book documents, FastGPT private cluster image alignment, migration ordering, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Books, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Research Project Task Agreement Signing: Coordinate Operations and Application Handover

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c147-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 造纸营销内容的工作流编排
-meta_description: 造纸营销内容的工作流编排 这个品类的数据长什么样 本场景应用于金融/保险/理财行业的造纸企业营销内容与获客环节。造纸行业的业务数据主要来源于ERP系统、原材料采购台账、质检报告系统与营销素材库。生产排程、库存台账按班次或每日更新，质检报告随每批次产品产出更新，营销素材则按项目或临时需求更新
-keywords: 造纸、营销内容与获客、工作流编排
+meta_title: 造纸行业营销内容获客的FastGPT工作流编排落地指南
+meta_description: 聚焦木浆报价扫描件、跨页行业报告、纸种财报与环保政策废止条款，拆解FastGPT DAG编排、variables契约、交互挂起与日志排障验证。
+keywords: FastGPT, 造纸, 营销内容与获客, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

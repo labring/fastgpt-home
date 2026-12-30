@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Pre-Departure Training and Overseas Safety: 
 slug: /en/industry/education-d008-c047-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Retrieval | Access
-meta_description: Study Abroad Safety: review retrieval for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for Pre-Departure Training Records
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Authorized Access and External Service of Pre-Departure, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Pre-Departure Training and Overseas Safety: Manage Authorized Access and External Services

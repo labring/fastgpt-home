@@ -3,10 +3,11 @@ title: Citations and Source Traceability for College Admissions Health Examinati
 slug: /en/industry/education-d002-c053-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Citations | Checks
-meta_description: Admissions Health Exams: review citations for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Admissions Physicals
+meta_description: Covers FastGPT citation traceability in enterprise workloads, detailing quoteList constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Admissions Physical Examination Workflows, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for College Admissions Health Examination Organization: Compare Documents and Locate Differences

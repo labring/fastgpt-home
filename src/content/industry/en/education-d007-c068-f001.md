@@ -3,10 +3,11 @@ title: HTTP Integrations for Journal Review, Proofreading and Editorial Quality:
 slug: /en/industry/education-d007-c068-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | HTTP | Review
-meta_description: Journal Editing: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Journal Review Traceability Architecture
+meta_description: FastGPT HTTP request node design for journal three-tier review traceability: cross-system field binding, pagination integrity, false-success detection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Review Traceability, FastGPT HTTP API Integration, chatId, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Journal Review, Proofreading and Editorial Quality: Trace Exceptions and Review Results

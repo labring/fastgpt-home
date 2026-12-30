@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Public Vocational Skills Level Assessment: T
 slug: /en/industry/education-d007-c034-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Retrieval | Review
-meta_description: Skills Certification: review retrieval for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Certification Anomaly Tracing
+meta_description: FastGPT field conflicts across heterogeneous evaluation documents, searchMode and budget trade-offs, a verification matrix, and log-driven regression closure.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills-Level Certification Retrieval, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Public Vocational Skills Level Assessment: Trace Exceptions and Review Results

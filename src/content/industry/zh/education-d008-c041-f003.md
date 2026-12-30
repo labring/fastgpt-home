@@ -3,10 +3,11 @@ title: 企业合规与安全培训的授权访问与对外服务：分享与嵌�
 slug: /zh/industry/education-d008-c041-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜分享嵌入·授权访问
-meta_description: 围绕企业合规与安全培训的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业合规与安全培训授权访问对外服务：FastGPT分享与嵌入
+meta_description: 聚焦合规培训课件与考试记录跨表冲突，拆解FastGPT分享链接的shareId、customUid与QPM权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 企业合规与安全培训的授权访问与对外服务：分享与嵌入

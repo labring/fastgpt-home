@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的进度记录与统计核对：HTTP �
 slug: /zh/industry/education-d006-c068-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜接口调用·进度核对
-meta_description: 围绕期刊三审三校与编校质量的进度记录与统计核对，说明HTTP 接口与外部系统的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊三审三校与编：HTTP接口集成实操
+meta_description: 基于FastGPT拆解三审单与校样跨系统核对中HTTP节点绑定variables、responseData假成功识别、分页幂等与Bearer鉴权边界，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 进度记录与统计核对, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 期刊三审三校与编校质量的进度记录与统计核对：HTTP 接口

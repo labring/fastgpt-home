@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c058-f005
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Minor Metal
-meta_description: Multi-turn Dialogue and Prompt Engineering for Minor Metal Marketing Content
+meta_title: FastGPT Multi-Turn Context Governance for Minor Metals
+meta_description: Production architecture guide for FastGPT multi-turn context management, covering cross-document schema conflict mitigation, memory truncation boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Minor Metals Marketing Content Generation, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Minor Metal Marketing Content

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c053-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 多元金融融资日报的知识库检索与召回
-meta_description: 多元金融融资日报的知识库检索与召回：多元金融融资日报的知识库检索与召回，涵盖配置与验证建议
-keywords: 多元金融、融资日报、知识库检索与召回
+meta_title: 多元金融融资日报：FastGPT知识库召回
+meta_description: 围绕监管文件、行业报告、内部研报与交易日志的代码错位、时间戳异构和废止条款风险，拆解FastGPT混合检索、重排阈值与引用预算权衡，并给出日志排障回归方法。
+keywords: FastGPT, 多元金融, 融资日报, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

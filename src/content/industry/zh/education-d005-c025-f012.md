@@ -3,10 +3,11 @@ title: 研究生培养过程管理的资料版本与变更维护：文档解析�
 slug: /zh/industry/education-d005-c025-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜文档解析·版本维护
-meta_description: 围绕研究生培养过程管理的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT研究生培养过程管理：资料版本变更文档解析分块
+meta_description: 聚焦培养计划、开题报告等单据的跨页表头与扫描印章解析难题，拆解FastGPTchunkSize与chunkSplitter切分博弈、三态索引流转边界，并给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 研究生培养过程管理的资料版本与变更维护：文档解析与分块

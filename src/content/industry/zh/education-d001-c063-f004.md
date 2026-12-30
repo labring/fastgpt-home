@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的业务依据查询：向量模型与索�
 slug: /zh/industry/education-d001-c063-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜向量索引·依据查询
-meta_description: 围绕学术不端举报调查处理的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术不端举报调查向量索引：FastGPT参数权衡与排障
+meta_description: 学术不端举报调查中，举报材料与调查报告的跨单据核对常因扫描印章、时序差导致向量召回失准。本文剖析FastGPT分块参数与索引状态窗口期盲区，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 业务依据查询, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 学术不端举报调查处理的业务依据查询：向量模型与索引

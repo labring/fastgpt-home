@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Ethics Review: Handle Questions and C
 slug: /en/industry/education-d003-c062-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Workflows | Intake
-meta_description: Research Ethics: review workflows for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Ethics Review Workflow: Intake & Deficiency Handling
+meta_description: Engineering guide for FastGPT DAG workflows in research ethics review: cross-form field conflicts, variables type contracts, deficiency follow-up branches.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review Intake and Deficiency Follow-up, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Ethics Review: Handle Questions and Collect Missing Information

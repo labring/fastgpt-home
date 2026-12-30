@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的授权访问与对外服务：分享�
 slug: /zh/industry/education-d008-c049-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜分享嵌入·授权访问
-meta_description: 围绕国际学生招生与学籍管理的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 国际学生招生学籍管理：FastGPT分享嵌入授权与排障
+meta_description: 聚焦国际学生招生中学籍异动表与签证材料的多源核对痛点，拆解FastGPT分享链接的shareId、customUid与detail暴露边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 授权访问与对外服务, FastGPT分享与嵌入, short-redirect, shareId
 ---
 
 # 国际学生招生与学籍管理的授权访问与对外服务：分享与嵌入

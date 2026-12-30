@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Student Awards, Financial Aid and H
 slug: /en/industry/education-d002-c022-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Citations | Checks
-meta_description: Student Financial Aid: review citations for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Traceability for Student Aid Verification
+meta_description: Engineering guide for FastGPT retrieval nodes in student aid verification: quoteList handling, quoteMaxToken and limit tuning, empty-array branches.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid, Loans, and Hardship Determination, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Student Awards, Financial Aid and Hardship Assessment: Compare Documents and Locate Differences

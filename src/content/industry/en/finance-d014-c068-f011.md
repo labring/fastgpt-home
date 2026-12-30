@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c068-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Investment Platform
-meta_description: Document Parsing and Chunking for Investment Platform Financial Report Analysis
+meta_title: FastGPT Document Chunking for Investment Platform
+meta_description: Production-grade FastGPT guidance for heterogeneous investment research document parsing, chunking parameter tuning, three-state index state machine.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Investment Platform Financial Report Knowledge Bases, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Investment Platform Financial Report Analysis

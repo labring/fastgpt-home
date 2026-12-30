@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Self-Funded Study Abroad Applicat
 slug: /en/industry/education-d009-c046-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Conversation | Multilingual
-meta_description: Study Abroad Services: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue for Study Abroad Services
+meta_description: Covers FastGPT multi-turn prompts for Self-Funded Study Abroad Services, detailing messages constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Funded Study Abroad Services, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Self-Funded Study Abroad Application Services: Handle Multilingual Materials and Terminology

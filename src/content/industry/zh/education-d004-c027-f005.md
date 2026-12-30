@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的材料起草与责任交接：�
 slug: /zh/industry/education-d004-c027-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜多轮对话·起草交接
-meta_description: 围绕高校就业签约与毕业去向统计的材料起草与责任交接，说明多轮对话与提示词的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校就业签约多轮对话：FastGPT记忆轮数与变量固化
+meta_description: 聚焦就业协议书与去向登记表的多轮核对，剖析FastGPT记忆轮数截取与variables固化主键的权衡，给出跨表冲突与日志排障的工程验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 材料起草与责任交接, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 高校就业签约与毕业去向统计的材料起草与责任交接：多轮对话

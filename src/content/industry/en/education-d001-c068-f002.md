@@ -3,10 +3,11 @@ title: Context and Token Budgets for Journal Review, Proofreading and Editorial 
 slug: /en/industry/education-d001-c068-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Context & Tokens | Evidence
-meta_description: Journal Editing: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context and Token Budgeting for Editorial Retrieval
+meta_description: Field-level alignment of review sheets, proofs, and reference standards in FastGPT: maxContext, quoteMaxToken, and maxResponse trade-offs with log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Editorial Compliance Retrieval in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Journal Review, Proofreading and Editorial Quality: Find Supporting Evidence

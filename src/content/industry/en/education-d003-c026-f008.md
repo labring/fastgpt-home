@@ -3,10 +3,11 @@ title: Workflow Orchestration for Degree Awards and Certificate Information Repo
 slug: /en/industry/education-d003-c026-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Workflows | Intake
-meta_description: Degree Certificates: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Degree Conferral
+meta_description: FastGPT field-level contracts, interaction suspension state machines, and deterministic branch routing for degree conferral Q&A intake, with DAG validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral and Certificate Reporting Q&A Intake, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Degree Awards and Certificate Information Reporting: Handle Questions and Collect Missing Information

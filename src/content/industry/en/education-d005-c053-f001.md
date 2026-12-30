@@ -3,10 +3,11 @@ title: HTTP Integrations for College Admissions Health Examination Organization:
 slug: /en/industry/education-d005-c053-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | HTTP | Versions
-meta_description: Admissions Health Exams: review HTTP for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Interfaces for Exam Record Versioning
+meta_description: FastGPT field conflicts and heterogeneous payload parsing across hospital and provincial systems, HTTP node parameter binding, version-chain constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Physical Examination Record Versioning and Change, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for College Admissions Health Examination Organization: Maintain Document Versions and Changes

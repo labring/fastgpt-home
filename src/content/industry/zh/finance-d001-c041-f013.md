@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d001-c041-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 名单筛查KYC 的知识库检索与召回
-meta_description: 名单筛查KYC 的知识库检索与召回：名单筛查KYC 的知识库检索与召回，涵盖配置与验证建议
-keywords: 名单筛查、KYC 与反洗钱资料核验、知识库检索与召回
+meta_title: 名单筛查KYC 反洗钱资料核验：FastGPT知识库召回
+meta_description: 围绕制裁清单全量包、PEP与涉恐名单及内部筛查报告，解析多语言别名、证件格式、版本冲突下的FastGPT检索链路、参数权衡与日志回归核验。
+keywords: FastGPT, 名单筛查, KYC 与反洗钱资料核验, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

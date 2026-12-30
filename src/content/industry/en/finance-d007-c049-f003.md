@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c049-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Infrastructure Construction
-meta_description: Sharing and Embedding for Infrastructure Construction Project Yield Data
+meta_title: FastGPT Cost Report Sharing & Embedding Architecture Guide
+meta_description: Covers FastGPT share & web embed in enterprise workloads, detailing customUid constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Engineering Cost Report Sharing and Embedding, FastGPT Share & Web Embed, customUid, chatId, enterprise RAG
 ---
 
 # Sharing and Embedding for Infrastructure Construction Project Yield Data

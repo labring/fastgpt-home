@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的部署运维与应用交接：部�
 slug: /zh/industry/education-d010-c006-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜部署升级·运维交接
-meta_description: 围绕幼儿园办园行为与质量自评的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园办园行为与：私有部署升级实操
+meta_description: 聚焦自评报告与整改清单跨表冲突，剖析FastGPT私有化集群升级中MONGODB_URI快照、OpenSandbox镜像对齐及训练队列锁排障，附日志核验表。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 幼儿园办园行为与质量自评的部署运维与应用交接：部署与升级

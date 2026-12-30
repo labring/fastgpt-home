@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c044-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业物业融资日报的引用来源与溯源
-meta_description: 商业物业融资日报的引用来源与溯源：商业物业融资日报的引用来源与溯源，涵盖配置与验证建议
-keywords: 商业物业、融资日报、引用来源与溯源
+meta_title: 商业物业融资日报：FastGPT引用溯源
+meta_description: 围绕租赁合同、租金台账、运维日志与商圈调研，解析扫描件、跨页条款、编码错位和时序冲突下的FastGPT引用数组、截断条数权衡及溯源核验。
+keywords: FastGPT, 商业物业, 融资日报, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的授权访问与对外服务：HTTP �
 slug: /zh/industry/education-d008-c054-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜接口调用·授权访问
-meta_description: 围绕自学考试考籍与毕业审核的授权访问与对外服务，说明HTTP 接口与外部系统的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自学考试考籍与毕：HTTP接口集成实操
+meta_description: 聚焦自考考籍档案与毕业审核单据痛点，拆解FastGPT工作流HTTP节点在Bearer鉴权、variables绑定与responseData解析中的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 授权访问与对外服务, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 自学考试考籍与毕业审核的授权访问与对外服务：HTTP 接口

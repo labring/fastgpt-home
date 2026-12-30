@@ -3,10 +3,11 @@ title: Workflow Orchestration for Off-Campus Training Registration and Complianc
 slug: /en/industry/education-d009-c045-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Workflows | Multilingual
-meta_description: Training Compliance: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Compliance Filing
+meta_description: Cross-table field conflicts, multilingual term normalization, and penalty response in FastGPT workflows: node parameter contracts, interaction suspension.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Compliance Filing and Penalty Response, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Off-Campus Training Registration and Compliance: Handle Multilingual Materials and Terminology

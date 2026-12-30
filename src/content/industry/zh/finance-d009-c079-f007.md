@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c079-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 普钢研报检索的工作流编排
-meta_description: 普钢研报检索的工作流编排：普钢研报检索的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 普钢、研报检索与问答、工作流编排
+meta_title: 普钢研报检索问答：FastGPT工作流编排
+meta_description: 面向交易所行情、协会供需报告、钢厂台账与贸易商报价的跨页表头、印章遮挡、时序错位及口径冲突，拆解FastGPT工作流DAG节点、variables契约，给出参数约束与日志排障路径。
+keywords: FastGPT, 普钢, 研报检索与问答, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

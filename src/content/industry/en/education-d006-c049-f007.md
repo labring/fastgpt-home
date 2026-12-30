@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for International Student Admission
 slug: /en/industry/education-d006-c049-f007
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Chat Records | Progress
-meta_description: International Students: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Audit for Admissions Records
+meta_description: Cross-document reconciliation for international admissions: FastGPT chatId pagination, log-store I/O isolation, citation snapshot verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Admissions and Student Records, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for International Student Admissions and Enrollment Records: Track Progress and Check Statistics

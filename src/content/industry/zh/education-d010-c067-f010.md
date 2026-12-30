@@ -3,10 +3,11 @@ title: 同行评议组织的部署运维与应用交接：引用来源与溯源
 slug: /zh/industry/education-d010-c067-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜引用溯源·运维交接
-meta_description: 围绕同行评议组织的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议组织部署运维应用交接：FastGPT引用溯源
+meta_description: 聚焦审稿邀请、意见与修改说明的跨单据核对，剖析FastGPT引用数组输出层与角标映射，权衡quoteMaxToken与limit配比，给出空引用阻断与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 部署运维与应用交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 同行评议组织的部署运维与应用交接：引用来源与溯源

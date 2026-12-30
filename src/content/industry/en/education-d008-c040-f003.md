@@ -3,10 +3,11 @@ title: Sharing and Embedding for New Employee Onboarding and Training: Manage Au
 slug: /en/industry/education-d008-c040-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Sharing & Embeds | Access
-meta_description: Employee Onboarding: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Onboarding Share Links: Auth Boundaries and Quotas
+meta_description: FastGPT field conflicts across onboarding documents, share-link auth blind spots, callback and quota constraints, plus log-based verification of shareId.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Onboarding Training, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for New Employee Onboarding and Training: Manage Authorized Access and External Services

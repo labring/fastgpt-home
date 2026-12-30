@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Peer Review Organization: Coordinat
 slug: /en/industry/education-d010-c067-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Citations | Operations
-meta_description: Peer Review: review citations for operational handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Peer-Review Handover
+meta_description: Covers FastGPT citation traceability for Peer-Review Deployment Handover, detailing quoteList constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer-Review Deployment Handover, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Peer Review Organization: Coordinate Operations and Application Handover

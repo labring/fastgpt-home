@@ -4,11 +4,12 @@ slug: /en/industry/finance-d004-c051-f013
 page_type: Industry scenario page
 article_section: Compliance and Internal Policy Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Penalty Case Compliance Knowledge Base Retrieval and Recall
-meta_description: Penalty Case Compliance Knowledge Base Retrieval and Recall
+meta_title: FastGPT Retrieval Architecture for Penalty Case Compliance
+meta_description: Production FastGPT retrieval design for penalty case compliance: heterogeneous source conflicts, hybrid recall, rerank, quote budget, field evidence.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Penalty Case Compliance Knowledge Bases, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Penalty Case Compliance Knowledge Base Retrieval and Recall

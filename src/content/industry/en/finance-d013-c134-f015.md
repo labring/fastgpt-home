@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c134-f015
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Condiment Financing Daily Report
-meta_description: Deployment and Upgrade for Condiment Financing Daily Report
+meta_title: FastGPT Deployment and Upgrade Guide for Condiment
+meta_description: Production-grade FastGPT deployment guidance for condiment industry financing daily reports, covering multi-source document normalization, private cluster.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Condiment Industry Financing Daily Reports, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Condiment Financing Daily Report

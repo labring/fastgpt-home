@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Corporate Sales and Product Trainin
 slug: /en/industry/education-d005-c042-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Citations | Versions
-meta_description: Sales Training: review citations for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Sales Training Corpora
+meta_description: Field conflicts and version drift across sales documents erode provenance chains. FastGPT retrieval node parameters, quoteList semantics.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sales Training Corpus Versioning and Citation, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Corporate Sales and Product Training: Maintain Document Versions and Changes

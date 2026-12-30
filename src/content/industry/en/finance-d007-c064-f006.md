@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c064-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Dialog Logging and Auditing for Film & Cinema Yield Rates
-meta_description: Dialog Logging and Auditing for Film & Cinema Yield Rates
+meta_title: FastGPT Conversation Audit for Cinema Box Office Reporting
+meta_description: Production-grade FastGPT audit architecture for cinema box office yield workflows, covering heterogeneous field conflicts, paginated conversation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cinema Box Office Yield Reporting, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Dialog Logging and Auditing for Film & Cinema Yield Rates

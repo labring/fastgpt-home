@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c047-f015
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for State-owned Large Bank Yield
-meta_description: Deployment and Upgrade for State-owned Large Bank Yield and Market Daily Reports
+meta_title: FastGPT Deployment and Upgrade Guide for State-Owned Bank
+meta_description: Production-grade FastGPT architecture guidance for state-owned bank yield RAG workloads, covering heterogeneous document alignment, private cluster.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, State-Owned Bank Yield Knowledge Workloads, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for State-owned Large Bank Yield and Market Daily Reports

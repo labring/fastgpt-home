@@ -3,10 +3,11 @@ title: Forms and User Interaction for Academic Misconduct Reports and Investigat
 slug: /en/industry/education-d007-c063-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Forms | Review
-meta_description: Research Misconduct: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Misconduct Intake: formInput State and Validation
+meta_description: FastGPT formInput suspension, formInputResult validation, variables session scoping, and cross-table date and clause checks for academic misconduct case.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Case Intake, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Academic Misconduct Reports and Investigations: Trace Exceptions and Review Results

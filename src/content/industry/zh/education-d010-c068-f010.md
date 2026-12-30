@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的部署运维与应用交接：引用�
 slug: /zh/industry/education-d010-c068-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜引用溯源·运维交接
-meta_description: 围绕期刊三审三校与编校质量的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊三审三校与编校质量：部署运维应用引用溯源
+meta_description: 面向期刊三审三校编校质量场景，剖析FastGPT三审单与校样引用溯源中quoteList空数组、quoteMaxToken截断与limit配比冲突，给出私有化部署下日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 部署运维与应用交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 期刊三审三校与编校质量的部署运维与应用交接：引用来源与溯源

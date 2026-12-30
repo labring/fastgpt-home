@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c007-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 乳制品智能尽调报告的工作流编排
-meta_description: 乳制品智能尽调报告的工作流编排：乳制品智能尽调报告的工作流编排，涵盖配置与验证建议
-keywords: 乳制品、智能尽调报告、工作流编排
+meta_title: 乳制品智能尽调报告的FastGPT工作流编排实践
+meta_description: 聚焦乳企财报、质检报告、现货报价与零售监测的跨表冲突，拆解FastGPTDAG节点契约、人工分支与日志排障的工程权衡，拆解OpenSandbox与fastAgent参数权衡与运实操闭环。
+keywords: FastGPT, 乳制品, 智能尽调报告, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

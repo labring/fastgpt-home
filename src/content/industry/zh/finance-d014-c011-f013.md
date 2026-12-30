@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c011-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 休闲食品财报分析的知识库检索与召回
-meta_description: 休闲食品财报分析的知识库检索与召回：休闲食品财报分析的知识库检索与召回，涵盖配置与验证建议
-keywords: 休闲食品、财报分析与报告生成、知识库检索与召回
+meta_title: 休闲食品财报分析报告生成：FastGPT知识库召回
+meta_description: 围绕产销报告、报价表、电商脱敏数据与财报公告，解析SKU错配、口径冲突、时序错位下的FastGPT检索链路、参数裁剪及日志回归方法。
+keywords: FastGPT, 休闲食品, 财报分析与报告生成, FastGPT知识库召回, usingReRank, searchMode
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

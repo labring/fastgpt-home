@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c151-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 铁路公路收益率的工作流编排
-meta_description: 铁路公路收益率的工作流编排：铁路公路收益率的工作流编排，涵盖配置与验证建议。。。
-keywords: 铁路公路、收益率与行情日报播报、工作流编排
+meta_title: 铁路公路收益率日报的FastGPT工作流编排实战
+meta_description: 围绕年度运营报告、养护台账、招投标公示与政策PDF，拆解FastGPT跨页表头、印章遮挡、口径冲突下的DAG编排、variables契约、交互挂起与日志回归方法。
+keywords: FastGPT, 铁路公路, 收益率与行情日报播报, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

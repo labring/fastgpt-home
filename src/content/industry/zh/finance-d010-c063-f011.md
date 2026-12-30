@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d010-c063-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 废标项竞价的文档解析与分块
-meta_description: 废标项竞价的文档解析与分块：废标项竞价的文档解析与分块，涵盖配置与验证建议。。。
-keywords: 废标项、竞价与投标报告、文档解析与分块
+meta_title: 废标项竞价投标报告：FastGPT文档解析分块
+meta_description: 围绕废标公示、原招标公告与重新招标计划，拆解多轮项目归并、时间错位及事由变体，结合FastGPT解析分块参数权衡与日志核验方法，详解文档解析与分块参数约束与日志核验路径。
+keywords: FastGPT, 废标项, 竞价与投标报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 高校实验室安全分级分类的材料起草与责任交接：模型�
 slug: /zh/industry/education-d004-c064-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 高校实验室安全分级分类｜模型配置·起草交接
-meta_description: 围绕高校实验室安全分级分类的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合实验室分级分类表、危险源清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校实验室安全分：模型接入配置实操
+meta_description: 基于FastGPT高校实验室分级分类表与危险源清单跨表冲突下，语言模型maxContext与quoteMaxToken制约责任书起草，向量索引更换须重建indexed分块。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校实验室安全分级分类, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 高校实验室安全分级分类的材料起草与责任交接：模型接入与配置

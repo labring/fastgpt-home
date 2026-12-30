@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c119-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 综合服务财报分析的向量模型与索引
-meta_description: 综合服务财报分析的向量模型与索引：综合服务财报分析的向量模型与索引，涵盖配置与验证建议
-keywords: 综合服务、财报分析与报告生成、向量模型与索引
+meta_title: 综合服务财报分析报告生成：FastGPT向量索引
+meta_description: 围绕券商研报、定期报告、监管文件与行业导出表，拆解FastGPT跨页表格、版本废止、口径冲突下的分块向量、索引重建盲区及日志核验方法，详解向量模型与索引参数约束与日志核验路径。
+keywords: FastGPT, 综合服务, 财报分析与报告生成, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

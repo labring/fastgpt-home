@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的进度记录与统计核对：HTTP 接口
 slug: /zh/industry/education-d006-c004-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜接口调用·进度核对
-meta_description: 围绕幼儿园家园共育沟通的进度记录与统计核对，说明HTTP 接口与外部系统的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园家园共育沟：HTTP接口集成实操
+meta_description: 聚焦家长会记录与反馈表跨系统核对，剖析FastGPT工作流HTTP节点在分页拉取、假成功识别与幂等防重中的参数权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 进度记录与统计核对, FastGPTHTTP接口集成, responseData, variables
 ---
 
 # 幼儿园家园共育沟通的进度记录与统计核对：HTTP 接口

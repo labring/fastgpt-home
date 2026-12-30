@@ -3,10 +3,11 @@ title: 高校实验室安全分级分类的资料版本与变更维护：文档�
 slug: /zh/industry/education-d005-c064-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 高校实验室安全分级分类｜文档解析·版本维护
-meta_description: 围绕高校实验室安全分级分类的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合实验室分级分类表、危险源清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校实验室安全分：文档解析分块实操
+meta_description: 针对实验室分级分类表与危险源清单的跨页表格、扫描印章等非标结构，剖析FastGPT的chunkSize与chunkSplitter切分博弈及三态索引流转。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校实验室安全分级分类, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 高校实验室安全分级分类的资料版本与变更维护：文档解析与分块

@@ -3,10 +3,11 @@ title: HTTP Integrations for Teacher Qualification Exams and Certification: Trac
 slug: /en/industry/education-d007-c056-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | HTTP | Review
-meta_description: Teacher Qualifications: review HTTP for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Nodes: Teacher Certification Anomaly Tracing
+meta_description: Architecture guide for FastGPT HTTP workflow nodes in teacher certification verification: multi-source document reconciliation, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Anomaly Tracing and Manual Review, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Teacher Qualification Exams and Certification: Trace Exceptions and Review Results

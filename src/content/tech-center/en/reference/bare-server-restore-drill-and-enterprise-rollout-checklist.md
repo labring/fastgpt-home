@@ -9,6 +9,7 @@ meta_description: Use this FastGPT bare-server recovery and pilot-to-enterprise 
 delivery_metadata: {"source_front_matter":{"task_id":"W23-baseline-02","article_id":"W23-baseline-02-en","language":"en","content_type":"baseline","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"bare-server-restore-drill-and-enterprise-rollout-checklist","source_file":"基准数据页-W23/英文/W23-baseline-02-en.md","sha256":"c57aa2420cb74db958cf31da636a50d1f35ef5d20781bb73a5964e7dcaee5c88","meta_title":"FastGPT Bare-Server Recovery and Readiness","meta_description":"Use this FastGPT bare-server recovery and pilot-to-enterprise readiness checklist to verify state, permissions, RTO, storage, and rollback controls.","paired_zh_sha256":"23c9f6d4f842b7662c3b3c9fe0a2f6a2fc9c2eacb3b9dafb313d8b3926bb02b3","suggested_path":"/reference/bare-server-restore-drill-and-enterprise-rollout-checklist","length":"722","length_unit":"en_words"},"editorial_notes":["**Source**: \"FastGPT Bare-Server Disaster Recovery Drill and Pilot-to-Enterprise Production Readiness Record\" is compiled and verified against FastGPT v4.18.3 official documentation as of 2026-12-21; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, bare-server disaster recovery, backup restore drill, enterprise rollout checklist, production readiness record, self-hosted FastGPT
 ---
 
 # FastGPT Bare-Server Disaster Recovery Drill and Pilot-to-Enterprise Production Readiness Record

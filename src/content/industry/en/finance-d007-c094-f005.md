@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c094-f005
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Refinery
-meta_description: Multi-turn Dialogue and Prompt Engineering for Refinery Yield Rates
+meta_title: FastGPT Refining Yield Multi-Turn Prompt Architecture Guide
+meta_description: Production architecture guide for FastGPT covering heterogeneous refining data conflicts, chatId context boundary design, field-level verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Refining Yield Calculations on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Refinery Yield Rates

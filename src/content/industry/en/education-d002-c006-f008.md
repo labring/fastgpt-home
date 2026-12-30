@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten Operations and Quality Self-Asses
 slug: /en/industry/education-d002-c006-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Workflows | Checks
-meta_description: Kindergarten Quality: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Kindergarten
+meta_description: FastGPT DAG orchestration for cross-source self-assessment verification: variables type contracts, interactive branch routing, evidence-chain checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment Material Verification and Discrepancy, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten Operations and Quality Self-Assessment: Compare Documents and Locate Differences

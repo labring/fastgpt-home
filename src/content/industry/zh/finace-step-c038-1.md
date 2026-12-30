@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c038-1
 page_type: 行业作业环节页
 article_section: 银行运营与支付
 is_part_of: FastGPT 技术中心
-meta_title: 消费者权益保护与投诉处理的调取合同、交易、录音和销售记录还原事实：哪一部分能交给系统
-meta_description: 消费者权益保护与投诉处理的调取合同、交易、录音和销售记录还原事实：哪一部分能交给系统
-keywords: 消费者权益保护与投诉处理、银行运营与支付、环节1
+meta_title: 消保投诉多源单据还原事实的FastGPT工作流编排工程边界
+meta_description: 针对投诉工单、销售录音、合同扫描件与监管转办函的字段冲突与版本错位，拆解FastGPT工作流在确定性路由、variables类型契约与交互挂起恢复上的真实约束。
+keywords: FastGPT, 消费者权益保护与投诉处理, 调取合同、交易、录音和销售记录还原事实, FastGPT工作流编排, nodeId, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

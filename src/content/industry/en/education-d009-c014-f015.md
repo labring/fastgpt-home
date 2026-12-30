@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Moral Education and Class Teacher Wor
 slug: /en/industry/education-d009-c014-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Retrieval | Multilingual
-meta_description: Pastoral Education: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Moral Education Records
+meta_description: Engineering guide for FastGPT knowledge base retrieval in moral education: cross-table field conflicts, multilingual term handling, multi-route recall.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Moral Education and Class Advisor Workflows, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Moral Education and Class Teacher Work: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的问答受理与缺项补问：多轮对�
 slug: /zh/industry/education-d003-c051-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜多轮对话·缺项补问
-meta_description: 围绕普通高考报名资格审核的问答受理与缺项补问，说明多轮对话与提示词的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高考报名资格审核：问答受理缺项多轮对话编排
+meta_description: 聚焦高考报名表与户籍学籍证明的跨表冲突，剖析FastGPT记忆轮数截取与variables固化主键的权衡，给出多轮缺项补问的日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 问答受理与缺项补问, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 普通高考报名资格审核的问答受理与缺项补问：多轮对话与提示词

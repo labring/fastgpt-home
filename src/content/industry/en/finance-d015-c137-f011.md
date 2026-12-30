@@ -4,11 +4,12 @@ slug: /en/industry/finance-d015-c137-f011
 page_type: Industry scenario page
 article_section: Risk Control and Credit Document Review
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Loan Ledger Risk Control
-meta_description: Document Parsing and Chunking for Loan Ledger Risk Control
+meta_title: FastGPT Post-Loan Ledger Parsing, Chunking & Indexing Guide
+meta_description: Production FastGPT architecture guide for post-loan risk control ledgers: parsing tradeoffs, three-state indexing, chunk parameter tuning.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Post-Loan Risk Control Ledgers, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Loan Ledger Risk Control

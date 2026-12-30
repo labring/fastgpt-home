@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c024-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Agrochemical Product
-meta_description: Citation Source and Traceability for Agrochemical Product Research Reports
+meta_title: FastGPT Citation Traceability for Agrochemical Research
+meta_description: Production-grade FastGPT architecture guide for agrochemical research retrieval, covering multi-source document pollution, citation array output controls.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Agrochemical Research Retrieval, FastGPT Citation Traceability, detail, responseData, enterprise RAG
 ---
 
 # Citation Source and Traceability for Agrochemical Product Research Reports

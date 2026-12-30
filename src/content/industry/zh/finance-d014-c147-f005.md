@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c147-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 造纸财报分析的多轮对话与提示词
-meta_description: 造纸财报分析的多轮对话与提示词：造纸财报分析的多轮对话与提示词，涵盖配置与验证建议
-keywords: 造纸、财报分析与报告生成、多轮对话与提示词
+meta_title: 造纸财报分析报告生成：FastGPT多轮对话编排
+meta_description: 基于FastGPT解析扫描浆价单、跨页行业表、纸种口径冲突与环保废止条款，说明chatId记忆截取、variables固化主键的权衡及日志回归方法。
+keywords: FastGPT, 造纸, 财报分析与报告生成, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c083-f008
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Water Utility Marketing Content
-meta_description: Tool Calling and Plugins for Water Utility Marketing Content
+meta_title: FastGPT Tool Calling for Water Utility Marketing Content
+meta_description: FastGPT tool calling architecture for water utility marketing content: covers heterogeneous field conflicts, execution tradeoffs, verification matrices.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Water Utility Marketing Content, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Water Utility Marketing Content

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Admissions and Enrollment Organizatio
 slug: /en/industry/education-d006-c008-f015
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Retrieval | Progress
-meta_description: School Admissions: review retrieval for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Enrollment Records: Recall Tuning
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Progress Records and Statistical Reconciliation, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Admissions and Enrollment Organization: Track Progress and Check Statistics

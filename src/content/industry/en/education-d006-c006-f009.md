@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Kindergarten Operations and Quality Self-Asses
 slug: /en/industry/education-d006-c006-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Tool Calls | Progress
-meta_description: Kindergarten Quality: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for Kindergarten Self-Assessment
+meta_description: FastGPT tool invocation and plugin architecture for kindergarten self-assessment: cross-table field conflicts, parameter constraints, private deployment.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment Progress Tracking and Statistical Rec, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Kindergarten Operations and Quality Self-Assessment: Track Progress and Check Statistics

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c153-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 风电智能尽调报告的工作流编排
-meta_description: 风电智能尽调报告的工作流编排：风电智能尽调报告的工作流编排，涵盖配置与验证建议。
-keywords: 风电、智能尽调报告、工作流编排
+meta_title: 风电智能尽调报告：FastGPT工作流编排
+meta_description: 围绕风电白皮书、SCADA日志、气象API、并网指标与行业报告，拆解FastGPT DAG编排、variables契约、交互挂起及脏数据排障验证。
+keywords: FastGPT, 风电, 智能尽调报告, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

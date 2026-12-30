@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Professional Qualification Exam
 slug: /en/industry/education-d007-c036-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Chat Records | Review
-meta_description: Professional Exams: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Exam Audit Logs: Traceability and Review
+meta_description: Cross-document conflicts, chatId pagination limits, detail snapshots, and shared MONGODB_URI I/O contention in FastGPT exam registration audit workflows.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Professional Qualification Exam Applications: Trace Exceptions and Review Results

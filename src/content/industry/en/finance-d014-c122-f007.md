@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c122-f007
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Joint-Stock Bank Financial
-meta_description: Workflow Orchestration for Joint-Stock Bank Financial Report Analysis
+meta_title: FastGPT Workflow Orchestration for Joint-Stock Bank
+meta_description: Production-grade FastGPT workflow design for joint-stock bank financial report analysis, covering data boundary controls, DAG scheduling, field contracts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Joint-Stock Bank Financial Report Analysis, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Joint-Stock Bank Financial Report Analysis

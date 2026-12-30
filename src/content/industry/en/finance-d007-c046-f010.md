@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c046-f010
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Solid Waste Treatment Yield
-meta_description: Database and Operations for Solid Waste Treatment Yield Rates
+meta_title: FastGPT Solid Waste Yield: DB Architecture & Ops Guide
+meta_description: Covers FastGPT database & ops for FastGPT Private Deployments, detailing MONGODB_URI and PG_URL trade-offs, deployment boundaries, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, FastGPT Private Deployments, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for Solid Waste Treatment Yield Rates

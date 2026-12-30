@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c148-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 酒店餐饮投研知识库建设的上下文与 token
-meta_description: 酒店餐饮投研知识库建设的上下文与 token：酒店餐饮投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 酒店餐饮、投研知识库建设与治理、上下文与 token
+meta_title: 酒店餐饮投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕门店台账、客流报表、供应商报价与政策文件，解析FastGPT跨页扫描件、单位混用和时序错位下的maxContext、quoteMaxToken、maxResponse预算权实操闭环。
+keywords: FastGPT, 酒店餐饮, 投研知识库建设与治理, FastGPT上下文与Token, quoteMaxToken, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

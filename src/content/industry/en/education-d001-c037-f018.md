@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Vocational Training Subsidy Applicatio
 slug: /en/industry/education-d001-c037-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Reranking | Evidence
-meta_description: Training Subsidies: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Retrieval and Reranking for Subsidy Queries
+meta_description: FastGPT heterogeneous subsidy documents, OCR header drift, and cross-system field conflicts demand hybrid recall, Cross-Encoder reranking, and strict runtime.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Eligibility Queries, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Vocational Training Subsidy Applications: Find Supporting Evidence

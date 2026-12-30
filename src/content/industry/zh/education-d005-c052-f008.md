@@ -3,10 +3,11 @@ title: 普通高校招生录取投档的资料版本与变更维护：工作流�
 slug: /zh/industry/education-d005-c052-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高校招生录取投档｜工作流·版本维护
-meta_description: 围绕普通高校招生录取投档的资料版本与变更维护，说明工作流编排的配置前提与核对动作，结合招生计划、投档规则确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 招生投档资料版本维护：FastGPT工作流编排与参数契约
+meta_description: 聚焦招生计划、投档规则等单据版本冲突，剖析FastGPT工作流编排中variables类型契约、selectResult分支路由与responseData回传的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高校招生录取投档, 资料版本与变更维护, FastGPT工作流编排, variables, selectResult
 ---
 
 # 普通高校招生录取投档的资料版本与变更维护：工作流编排

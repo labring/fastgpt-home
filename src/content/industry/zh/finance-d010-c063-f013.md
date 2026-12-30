@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d010-c063-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 废标项竞价的知识库检索与召回
-meta_description: 废标项竞价的知识库检索与召回：废标项竞价的知识库检索与召回，涵盖配置与验证建议。
-keywords: 废标项、竞价与投标报告、知识库检索与召回
+meta_title: 废标项竞价投标报告：FastGPT知识库召回
+meta_description: 围绕废标公示、原招标公告与重新招标计划，解析FastGPT编号错配、多轮公告混并、时间戳错位下的检索模式、相似度阈值、引用预算权衡及日志排障验证。
+keywords: FastGPT, 废标项, 竞价与投标报告, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

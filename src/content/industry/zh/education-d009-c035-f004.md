@@ -3,10 +3,11 @@ title: 企业自主技能人才评价的多语资料与术语处理：向量模�
 slug: /zh/industry/education-d009-c035-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 企业自主技能人才评价｜向量索引·多语术语
-meta_description: 围绕企业自主技能人才评价的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合企业评价备案表、评价规范确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业自主技能人才评价多语资料术语处理：FastGPT向量索引
+meta_description: 聚焦企业自主技能人才评价多语资料与术语处理，剖析评价备案表、岗位能力指标与结果公示的跨单据冲突，详解FastGPT分块参数与向量索引重建窗口期盲区，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业自主技能人才评价, 多语资料与术语处理, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 企业自主技能人才评价的多语资料与术语处理：向量模型与索引

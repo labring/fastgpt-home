@@ -3,10 +3,11 @@ title: HTTP Integrations for District Teaching Research and Classroom Reviews: T
 slug: /en/industry/education-d007-c012-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | HTTP | Review
-meta_description: Teaching Reviews: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Request Node for Cross-System Audit Trails
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Cross-System Audit Trails in District Teaching-Research Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for District Teaching Research and Classroom Reviews: Trace Exceptions and Review Results

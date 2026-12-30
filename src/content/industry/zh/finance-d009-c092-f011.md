@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c092-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 消费电子研报检索的文档解析与分块
-meta_description: 消费电子研报检索的文档解析与分块：消费电子研报检索的文档解析与分块，涵盖配置与验证建议
-keywords: 消费电子、研报检索与问答、文档解析与分块
+meta_title: 消费电子研报检索问答：FastGPT文档解析分块
+meta_description: 针对消费电子研报检索场景，剖析供应链报价单、规格书等非标单据的解析分块痛点，详解FastGPT的chunkSize与chunkSplitter权衡、三态索引流转及线上排障验证方法。
+keywords: FastGPT, 消费电子, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c119-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 综合服务智能尽调报告的文档解析与分块
-meta_description: 综合服务智能尽调报告的文档解析与分块：综合服务智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 综合服务、智能尽调报告、文档解析与分块
+meta_title: 综合服务智能尽调报告：FastGPT文档解析分块
+meta_description: 围绕券商研报、监管文件、定期报告与数据库导出表，拆解跨页表格、版本冲突、字段口径差异下的 FastGPT 解析链路，拆解parsed与indexing参数权衡与运行日志排障闭环。
+keywords: FastGPT, 综合服务, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

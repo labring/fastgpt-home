@@ -3,10 +3,11 @@ title: HTTP Integrations for Initial Review of Academic Journal Submissions: Han
 slug: /en/industry/education-d003-c066-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | HTTP | Intake
-meta_description: Journal Submissions: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes: Manuscript Pre-Screening Q&A Intake
+meta_description: Architecture guide for FastGPT HTTP request nodes handling journal pre-screening Q&A intake: multi-source field conflicts, Bearer auth boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Manuscript Pre-Screening Q&A Intake, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Initial Review of Academic Journal Submissions: Handle Questions and Collect Missing Information

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c062-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Advertising
-meta_description: Conversation Logging and Auditing for Advertising and Marketing Research Knowledge Base Construction
+meta_title: FastGPT Chat Log Auditing for Advertising Marketing Research
+meta_description: Production guide for FastGPT conversation audit, multi-source ad data reconciliation, OpenAPI pagination trade-offs, and runtime verification for marketing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Advertising Marketing Research Knowledge Bases, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Advertising and Marketing Research Knowledge Base Construction

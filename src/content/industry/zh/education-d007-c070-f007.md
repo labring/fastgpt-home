@@ -3,10 +3,11 @@ title: 学术期刊经营合作管理的异常追溯与人工复核：对话日�
 slug: /zh/industry/education-d007-c070-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊经营合作管理｜会话记录·异常追溯
-meta_description: 围绕学术期刊经营合作管理的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合经营合作协议、广告审查表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术期刊经营合作管理：异常追溯人工对话日志审计
+meta_description: 针对期刊经营合作中广告审查、发行协议与资质材料的多源冲突，剖析FastGPT对话审计接口的chatId分页、total消息计数与detail溯源明细在私有化部署下的工程边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊经营合作管理, 异常追溯与人工复核, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 学术期刊经营合作管理的异常追溯与人工复核：对话日志与审计

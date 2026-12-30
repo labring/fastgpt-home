@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c126-f007
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Airport Financing Daily Reports
-meta_description: Workflow Orchestration for Airport Financing Daily Reports
+meta_title: FastGPT Workflow Orchestration for Aviation Airport
+meta_description: Production FastGPT architecture guide for aviation airport financing daily reports, covering heterogeneous source conflicts, DAG execution boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Aviation Airport Financing Daily Reports, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Airport Financing Daily Reports

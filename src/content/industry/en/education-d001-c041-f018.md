@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Corporate Compliance and Safety Traini
 slug: /en/industry/education-d001-c041-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Reranking | Evidence
-meta_description: Compliance Training: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Reranking for Compliance and Safety Training
+meta_description: FastGPT field conflicts across scanned training records, hybrid recall merging, Cross-Encoder reranking cost boundaries, and log-driven regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance and Safety Training Evidence Queries, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Corporate Compliance and Safety Training: Find Supporting Evidence

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c136-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 贵金属智能尽调报告的向量模型与索引
-meta_description: 贵金属智能尽调报告的向量模型与索引：贵金属智能尽调报告的向量模型与索引，涵盖配置与验证建议
-keywords: 贵金属、智能尽调报告、向量模型与索引
+meta_title: 贵金属智能尽调报告：FastGPT向量索引
+meta_description: 覆盖行情快照、持仓、供需平衡表、投研报告与交割结算单的非标解析冲突，拆解FastGPT分块粒度、多向量映射及模型切换重建盲区，给出日志核验与回归路径。
+keywords: FastGPT, 贵金属, 智能尽调报告, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

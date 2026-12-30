@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c109-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Electronic Component Yield
-meta_description: Workflow Orchestration for Electronic Component Yield and Daily Market Reports
+meta_title: FastGPT Architecture Guide for Component Yield Workflows
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing nodeId constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Electronic Component Yield Reporting, FastGPT Workflow Orchestration, nodeId, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Electronic Component Yield and Daily Market Reports

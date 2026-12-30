@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c121-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Refractory Material
-meta_description: Conversation Logs and Auditing for Refractory Material Yield Rates
+meta_title: FastGPT Audit Logging and Traceability for Refractory
+meta_description: Production-grade FastGPT architecture guide for refractory material yield reporting, covering cross-document field conflicts, paginated audit retrieval.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Refractory Material Yield Reporting Workflows, FastGPT Chat Log Auditing, offset, chatId, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Refractory Material Yield Rates

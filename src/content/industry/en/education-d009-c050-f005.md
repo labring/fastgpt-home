@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Foreign Teacher Recruitment and C
 slug: /en/industry/education-d009-c050-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Conversation | Multilingual
-meta_description: Foreign Teachers: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT for Foreign Teacher Appointment Documents
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing messages constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Document and Terminology Processing in Foreign, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Foreign Teacher Recruitment and Course Scheduling: Handle Multilingual Materials and Terminology

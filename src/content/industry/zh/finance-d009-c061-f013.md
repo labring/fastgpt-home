@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c061-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工程机械研报检索的知识库检索与召回
-meta_description: 工程机械研报检索的知识库检索与召回：工程机械研报检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 工程机械、研报检索与问答、知识库检索与召回
+meta_title: 工程机械研报检索问答：FastGPT知识库召回
+meta_description: 面向技术规格书、工况日志、招投标公示与故障报告，拆解跨页表头、编号冲突和时序错位下的 FastGPT 检索模式、阈值、引用预算及日志回归方法。
+keywords: FastGPT, 工程机械, 研报检索与问答, FastGPT知识库召回, usingReRank, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

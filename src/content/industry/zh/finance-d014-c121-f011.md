@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c121-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 耐火材料财报分析的文档解析与分块
-meta_description: 耐火材料财报分析的文档解析与分块：耐火材料财报分析的文档解析与分块，涵盖配置与验证建议
-keywords: 耐火材料、财报分析与报告生成、文档解析与分块
+meta_title: 耐火材料财报分析报告生成：FastGPT文档解析分块
+meta_description: 围绕耐火材料质检报告、技术手册、工况数据与标准文件，解析跨页表头、牌号混写、时序错位和版本并存问题，结合 FastGPT 分块参数、索引状态与日志核验建立可回归的财报知识加工链路。
+keywords: FastGPT, 耐火材料, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

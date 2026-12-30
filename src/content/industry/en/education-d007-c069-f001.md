@@ -3,10 +3,11 @@ title: HTTP Integrations for Journal Publication Licensing and Annual Verificati
 slug: /en/industry/education-d007-c069-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | HTTP | Review
-meta_description: Journal Licensing: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: License Verification Anomaly Tracing
+meta_description: Engineering guide for FastGPT HTTP request nodes handling journal license and annual verification: cross-source field conflicts, auth header enforcement.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing License and Annual Verification, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Journal Publication Licensing and Annual Verification: Trace Exceptions and Review Results

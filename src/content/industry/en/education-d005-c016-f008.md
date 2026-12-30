@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Safety Inspections and Incident Reporti
 slug: /en/industry/education-d005-c016-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Workflows | Versions
-meta_description: Campus Safety: review workflows for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for School Safety Records
+meta_description: Field conflicts and non-standard formats constrain FastGPT DAG orchestration for school safety records; covers type contracts, branch routing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Hazard Records and Campus Incident, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Safety Inspections and Incident Reporting: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: 高校实验室安全分级分类的多语资料与术语处理：文档�
 slug: /zh/industry/education-d009-c064-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 高校实验室安全分级分类｜文档解析·多语术语
-meta_description: 围绕高校实验室安全分级分类的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合实验室分级分类表、危险源清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校实验室安全分：文档解析分块实操
+meta_description: 针对实验室分级分类表、危险源清单等非标单据，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的切分博弈，结合三态索引与重建边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校实验室安全分级分类, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 高校实验室安全分级分类的多语资料与术语处理：文档解析与分块

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c076-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 文娱用品智能尽调报告的文档解析与分块
-meta_description: 文娱用品智能尽调报告的文档解析与分块：文娱用品智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 文娱用品、智能尽调报告、文档解析与分块
+meta_title: 文娱用品智能尽调报告：FastGPT文档解析分块
+meta_description: 针对文娱用品尽调中电商商品页混称、跨页表头缺失与版权名称差异，剖析FastGPT分块参数与三态索引流转的权衡，并给出日志级排障与回归验证路径。
+keywords: FastGPT, 文娱用品, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

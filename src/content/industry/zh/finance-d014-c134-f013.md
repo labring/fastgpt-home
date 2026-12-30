@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c134-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 调味品财报分析的知识库检索与召回
-meta_description: 调味品财报分析的知识库检索与召回：调味品财报分析的知识库检索与召回，涵盖配置与验证建议
-keywords: 调味品、财报分析与报告生成、知识库检索与召回
+meta_title: 调味品财报分析报告生成：FastGPT知识库召回
+meta_description: 围绕券商研报、定期报告、协会月报、终端监测与调研纪要，拆解跨页表头、单位口径和商品别名冲突，结合 FastGPT 检索参数权衡、日志报文核验与回归验证。
+keywords: FastGPT, 调味品, 财报分析与报告生成, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

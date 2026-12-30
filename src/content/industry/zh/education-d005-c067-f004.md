@@ -3,10 +3,11 @@ title: 同行评议组织的资料版本与变更维护：向量模型与索引
 slug: /zh/industry/education-d005-c067-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜向量索引·版本维护
-meta_description: 围绕同行评议组织的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议组织资料版本变更维护：FastGPT向量索引
+meta_description: 围绕同行评议组织资料版本与变更维护核心单据与跨表冲突，剖析FastGPT在MONGODB_URI与PG_URL上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 资料版本与变更维护, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 同行评议组织的资料版本与变更维护：向量模型与索引

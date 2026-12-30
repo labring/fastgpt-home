@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c059-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工业金属投研知识库建设的上下文与 token
-meta_description: 工业金属投研知识库建设的上下文与 token：工业金属投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 工业金属、投研知识库建设与治理、上下文与 token
+meta_title: 工业金属投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕期货行情、协会供需报告、矿山公告与现货日报，解析品级口径错位、跨页表格和时间戳冲突下的FastGPT上下文组装、引用预算、回复截断及日志回归方法。
+keywords: FastGPT, 工业金属, 投研知识库建设与治理, FastGPT上下文与Token, messages, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

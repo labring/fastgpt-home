@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c055-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 大气治理营销内容的表单与交互
-meta_description: 大气治理营销内容的表单与交互：大气治理营销内容的表单与交互，涵盖配置与验证建议。
-keywords: 大气治理、营销内容与获客、表单与交互
+meta_title: 大气治理营销内容获客：FastGPT表单交互编排
+meta_description: 面向环境监测、企业排放月报、气象与政策文件的多源冲突，拆解FastGPT表单挂起恢复、结构化结果传递、下游校验及日志排障落地路径。
+keywords: FastGPT, 大气治理, 营销内容与获客, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

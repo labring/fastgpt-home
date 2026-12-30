@@ -3,10 +3,11 @@ title: 成绩录入与学分认定的部署运维与应用交接：对话日志�
 slug: /zh/industry/education-d010-c020-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 成绩录入与学分认定｜会话记录·运维交接
-meta_description: 围绕成绩录入与学分认定的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合成绩单、缓考申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT成绩录入与学分认定：部署运维应用对话日志审计
+meta_description: 聚焦成绩单、缓考申请与学分认定表的异构数据核对，剖析FastGPT对话日志审计接口的chatId分页、detail溯源与MONGODB_URI共库权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成绩录入与学分认定, 部署运维与应用交接, FastGPT对话日志审计, total, chatId
 ---
 
 # 成绩录入与学分认定的部署运维与应用交接：对话日志与审计

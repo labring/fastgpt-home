@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c117-f009
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Citing Sources and Traceability for Textile Manufacturing
-meta_description: Citing Sources and Traceability for Textile Manufacturing Intelligent Due Diligence Reports
+meta_title: FastGPT Citation Traceability for Textile Due Diligence
+meta_description: Production-grade FastGPT architecture guide for textile due diligence citation traceability, covering cross-page document parsing, quoteList execution.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Textile Manufacturing Due Diligence Workflows on FastGPT, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citing Sources and Traceability for Textile Manufacturing Intelligent Due Diligence Reports

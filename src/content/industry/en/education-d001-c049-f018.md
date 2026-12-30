@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for International Student Admissions and E
 slug: /en/industry/education-d001-c049-f018
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Reranking | Evidence
-meta_description: International Students: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Retrieval and Rerank for Student Records
+meta_description: FastGPT hybrid retrieval and Cross-Encoder rerank for admissions and enrollment records: field conflicts, candidate merging, GPU isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Student Admissions and Enrollment Records, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for International Student Admissions and Enrollment Records: Find Supporting Evidence

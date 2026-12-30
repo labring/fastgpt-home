@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c129-f015
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of Financial Leasing Marketing
-meta_description: Deployment and Upgrade of Financial Leasing Marketing Content
+meta_title: FastGPT Deployment and Upgrade Guide for Financial Leasing
+meta_description: Production-grade FastGPT architecture guidance for financial leasing marketing content, covering heterogeneous data field conflicts, private cluster.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Financial Leasing Marketing Content Workflows, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade of Financial Leasing Marketing Content

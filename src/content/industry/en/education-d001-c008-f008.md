@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Admissions and Enrollment Organization:
 slug: /en/industry/education-d001-c008-f008
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Workflows | Evidence
-meta_description: School Admissions: review workflows for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Admission Policy Queries
+meta_description: Engineering guide for FastGPT DAG workflows handling cross-table field conflicts, non-standard OCR payloads, deterministic routing, interactive suspension.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Admission Policy Basis Queries, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Admissions and Enrollment Organization: Find Supporting Evidence

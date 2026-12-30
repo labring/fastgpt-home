@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c148-f015
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of Hotel and Catering Investment
-meta_description: Deployment and Upgrade of Hotel and Catering Investment Research Knowledge Base
+meta_title: FastGPT Deployment and Upgrade Guide for Hotel
+meta_description: Production-grade FastGPT architecture guidance for hotel and catering investment research knowledge bases, covering heterogeneous document field.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Hotel and Catering Investment Research Knowledge Bases, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade of Hotel and Catering Investment Research Knowledge Base

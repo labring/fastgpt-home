@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for International Student Admissions 
 slug: /en/industry/education-d003-c049-f005
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Conversation | Intake
-meta_description: International Students: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Admissions Q&A Architecture
+meta_description: Cross-system document conflicts, memory truncation, variables key pinning, and log-driven regression for FastGPT multi-turn admissions follow-up workflows.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Student Admissions Q&A and Missing-Item Follow-Up, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for International Student Admissions and Enrollment Records: Handle Questions and Collect Missing Information

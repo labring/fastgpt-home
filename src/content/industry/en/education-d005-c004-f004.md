@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Kindergarten and Family Communication: Main
 slug: /en/industry/education-d005-c004-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Vector Indexes | Versions
-meta_description: Family Communication: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Versioned Home-School Records
+meta_description: Field conflicts and OCR noise in home-school documents, FastGPT chunking and rebuild-window constraints, index-state verification, and log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Kindergarten and Family Communication: Maintain Document Versions and Changes

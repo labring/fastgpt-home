@@ -3,10 +3,11 @@ title: Forms and User Interaction for Course Selection, Timetables and Classroom
 slug: /en/industry/education-d003-c019-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Forms | Intake
-meta_description: Course Scheduling: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Intake for Course Scheduling
+meta_description: FastGPT form intake for course scheduling and classroom dispatch: cross-table field conflicts, formInput and userSelect trade-offs, validation constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Enrollment, Scheduling, and Classroom Resource Dispatch, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Course Selection, Timetables and Classroom Allocation: Handle Questions and Collect Missing Information

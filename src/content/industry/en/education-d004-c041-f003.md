@@ -3,10 +3,11 @@ title: Sharing and Embedding for Corporate Compliance and Safety Training: Draft
 slug: /en/industry/education-d004-c041-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Sharing & Embeds | Handover
-meta_description: Compliance Training: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed for Compliance Training
+meta_description: Architecture guide for FastGPT share and embed in compliance training: non-standard field conflicts, shareId and customUid boundaries, QPM isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Training, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Corporate Compliance and Safety Training: Draft Materials and Hand Over Responsibilities

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten and Family Communication: Draft M
 slug: /en/industry/education-d004-c004-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Workflows | Handover
-meta_description: Family Communication: review workflows for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Home-School Handoff
+meta_description: Field contracts, branch exits, and silent no-op diagnosis for FastGPT workflows that draft kindergarten home-school communication records and route.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication, FastGPT Workflow Orchestration, responseData, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten and Family Communication: Draft Materials and Hand Over Responsibilities

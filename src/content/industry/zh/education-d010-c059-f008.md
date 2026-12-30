@@ -3,10 +3,11 @@ title: 科研经费预算调整与报销的部署运维与应用交接：工作�
 slug: /zh/industry/education-d010-c059-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 科研经费预算调整与报销｜工作流·运维交接
-meta_description: 围绕科研经费预算调整与报销的部署运维与应用交接，说明工作流编排的配置前提与核对动作，结合预算调整申请、报销单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研经费预算调整与报销：部署运维应用工作流编排
+meta_description: 科研经费预算调整与报销场景下，跨单据字段冲突与异构系统时序差导致粗放方案失效。FastGPT工作流编排需权衡确定性分支与意图分类路由边界，防御variables类型契约失配。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研经费预算调整与报销, 部署运维与应用交接, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 科研经费预算调整与报销的部署运维与应用交接：工作流编排

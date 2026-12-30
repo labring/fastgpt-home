@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c091-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding of Consumer Building Materials Yield
-meta_description: Sharing and Embedding of Consumer Building Materials Yield Data
+meta_title: FastGPT Sharing and Embedding Architecture for Consumer
+meta_description: Production-grade FastGPT guide covering multi-source building materials data drift, share channel access control, citation granularity.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Consumer Building Materials Yield Reporting, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding of Consumer Building Materials Yield Data

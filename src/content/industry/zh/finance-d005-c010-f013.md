@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d005-c010-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 产品咨询客户服务的知识库检索与召回
-meta_description: 产品咨询客户服务的知识库检索与召回：产品咨询客户服务的知识库检索与召回，涵盖配置与验证建议
-keywords: 产品咨询、客户服务与账户咨询、知识库检索与召回
+meta_title: 产品咨询客户服务账户咨询：FastGPT知识库召回
+meta_description: 围绕产品条款、销售规则、备案文档与咨询记录，解析风险等级、门槛、期限等字段冲突下的FastGPT检索链路、参数权衡、日志排障与回归验证。
+keywords: FastGPT, 产品咨询, 客户服务与账户咨询, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

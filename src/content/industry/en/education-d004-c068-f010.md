@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Journal Review, Proofreading and Ed
 slug: /en/industry/education-d004-c068-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Citations | Handover
-meta_description: Journal Editing: review citations for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Editorial Review Workflows
+meta_description: Field conflicts between review sheets and proofs break citation traceability. FastGPT quoteList, quoteMaxToken, similarity, and detail controls restore.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Citation Provenance and Traceability Across Three-Stage, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for Journal Review, Proofreading and Editorial Quality: Draft Materials and Hand Over Responsibilities

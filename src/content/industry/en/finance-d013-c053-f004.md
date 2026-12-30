@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c053-f004
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Multi-Finance Financing
-meta_description: Vector Models and Indexing for Multi-Finance Financing Daily Reports
+meta_title: FastGPT Vector Indexing for Multi-Source Financial Financing
+meta_description: Production FastGPT architecture guide for multi-source financial financing daily reports, covering heterogeneous document conflicts, dual-store mapping.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Source Financial Financing Daily Reports, FastGPT Vector Indexing, PG_URL, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Multi-Finance Financing Daily Reports

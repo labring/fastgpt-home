@@ -3,10 +3,11 @@ title: Workflow Orchestration for National Key Research and Development Applicat
 slug: /en/industry/education-d002-c057-f008
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Workflows | Checks
-meta_description: National R&D Grants: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Material Verification
+meta_description: FastGPT workflow orchestration for cross-document field conflicts and semantic drift in National Key R&D Program applications. Covers DAG execution.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Material Verification and Discrepancy Localization in National, FastGPT Workflow Orchestration, variables, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for National Key Research and Development Applications: Compare Documents and Locate Differences

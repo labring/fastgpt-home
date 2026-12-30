@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c035-f002
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Context and Token for Medical Aesthetics Investment
-meta_description: Context and Token for Medical Aesthetics Investment Research Knowledge Base Construction
+meta_title: FastGPT Context & Token Budget for Medical Aesthetics
+meta_description: Production FastGPT guidance for medical aesthetics research knowledge bases: cross-source data drift, layered token budget controls, runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Medical Aesthetics Investment Research Knowledge Bases, FastGPT Context & Token Budget, quoteMaxToken, messages, enterprise RAG
 ---
 
 # Context and Token for Medical Aesthetics Investment Research Knowledge Base Construction

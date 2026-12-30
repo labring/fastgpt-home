@@ -3,10 +3,11 @@ title: 学生处分与申诉处理的资料版本与变更维护：对话日志�
 slug: /zh/industry/education-d005-c023-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 学生处分与申诉处理｜会话记录·版本维护
-meta_description: 围绕学生处分与申诉处理的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合违纪事实材料、处分决定书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生处分与申诉处理：资料版本变更对话日志审计
+meta_description: 聚焦违纪事实材料与申诉书跨单据核对，拆解FastGPT对话审计接口的chatId分页、total消息计量与responseChatItemId溯源快照。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生处分与申诉处理, 资料版本与变更维护, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 学生处分与申诉处理的资料版本与变更维护：对话日志与审计

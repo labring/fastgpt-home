@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Sino-Foreign Education Establishment and Annu
 slug: /en/industry/education-d010-c048-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Upgrades | Operations
-meta_description: Joint Education: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment & Upgrade for Cooperative Education
+meta_description: Deployment and upgrade guide for FastGPT in Sino-foreign cooperative education: baseline erosion from cross-form field conflicts, dependency alignment.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Institutions, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Sino-Foreign Education Establishment and Annual Reports: Coordinate Operations and Application Handover

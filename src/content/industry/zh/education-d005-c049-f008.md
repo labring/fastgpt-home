@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的资料版本与变更维护：工作�
 slug: /zh/industry/education-d005-c049-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜工作流·版本维护
-meta_description: 围绕国际学生招生与学籍管理的资料版本与变更维护，说明工作流编排的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国际学生招生与学籍管理：资料版本变更工作流编排
+meta_description: 国际学生招生学籍资料版本维护涉及简章、录取通知书、签证表与异动表跨系统字段冲突。FastGPT工作流编排需处理交互挂起，详解工作流编排参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 资料版本与变更维护, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 国际学生招生与学籍管理的资料版本与变更维护：工作流编排

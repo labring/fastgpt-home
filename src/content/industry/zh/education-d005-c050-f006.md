@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的资料版本与变更维护：定时�
 slug: /zh/industry/education-d005-c050-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜任务触发·版本维护
-meta_description: 围绕外籍教师聘任与课程安排的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT外籍教师聘任与课程安排：资料版本变更定时工作流
+meta_description: 聚焦外籍教师聘任合同、工作许可与课程安排表的版本变更维护，剖析FastGPT定时触发批处理中批次幂等、工具终止直出与模型汇总的取舍，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 外籍教师聘任与课程安排的资料版本与变更维护：定时任务与自动化

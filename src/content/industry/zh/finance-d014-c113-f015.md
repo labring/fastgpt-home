@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c113-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 白酒财报分析的部署与升级
-meta_description: 白酒财报分析的部署与升级：白酒财报分析的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 白酒、财报分析与报告生成、部署与升级
+meta_title: 白酒财报分析报告生成：FastGPT私有部署升级
+meta_description: 聚焦酒企财报、券商研报、经销商库存与品鉴文档的口径冲突，拆解FastGPT私有化镜像编排、数据连接、沙盒参数及v4.18迁移回滚验证。
+keywords: FastGPT, 白酒, 财报分析与报告生成, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

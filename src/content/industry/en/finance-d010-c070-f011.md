@@ -4,11 +4,12 @@ slug: /en/industry/finance-d010-c070-f011
 page_type: Industry scenario page
 article_section: Bidding and Tender Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Tender Announcement
-meta_description: Document Parsing and Chunking for Tender Announcement Bidding
+meta_title: FastGPT Document Chunking for Tender Announcement Workflows
+meta_description: Production-grade FastGPT architecture guidance for tender announcement parsing, heterogeneous document reconciliation, chunk parameter tuning, index state.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Tender Announcement Workflows on FastGPT, FastGPT Document Chunking, chunkSplitter, chunkSize, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Tender Announcement Bidding

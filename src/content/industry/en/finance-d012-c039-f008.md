@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c039-f008
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Kitchen and Bath Appliance
-meta_description: Tool Calling and Plugins for Kitchen and Bath Appliance Marketing Content
+meta_title: FastGPT Tool Calling for Appliance Marketing Workflows
+meta_description: Production-grade FastGPT architecture guide covering field drift across appliance source documents, functionCall trigger boundaries, plugin verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Kitchen and Bathroom Appliance Marketing Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Kitchen and Bath Appliance Marketing Content

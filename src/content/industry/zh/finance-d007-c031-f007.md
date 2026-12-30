@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c031-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化学制药收益率的工作流编排
-meta_description: 化学制药收益率的工作流编排：化学制药收益率的工作流编排，涵盖配置与验证建议。。。
-keywords: 化学制药、收益率与行情日报播报、工作流编排
+meta_title: 化学制药收益率行情日报播报：FastGPT工作流编排
+meta_description: 围绕临床试验报告、药企年报、专利文本与药典各论，拆解跨页表头、权利要求嵌套、版本时序冲突下的FastGPT DAG编排、variables契约与日志排障验证。
+keywords: FastGPT, 化学制药, 收益率与行情日报播报, FastGPT工作流编排, selectResult, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

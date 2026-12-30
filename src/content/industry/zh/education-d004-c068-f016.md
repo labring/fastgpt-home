@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的材料起草与责任交接：表单�
 slug: /zh/industry/education-d004-c068-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜表单交互·起草交接
-meta_description: 围绕期刊三审三校与编校质量的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 期刊三审三校表单交互：FastGPT工作流挂起恢复与单据核验
+meta_description: 针对三审单、校样与付印清样的跨表冲突，剖析FastGPTformInput挂起恢复机制与formInputResult传递边界，给出代码沙盒正则校验及HTTP主数据查验的排障路实操闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 期刊三审三校与编校质量的材料起草与责任交接：表单与交互

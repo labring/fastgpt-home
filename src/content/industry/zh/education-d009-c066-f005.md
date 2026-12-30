@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的多语资料与术语处理：多轮对话与�
 slug: /zh/industry/education-d009-c066-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜多轮对话·多语术语
-meta_description: 围绕学术期刊来稿初审的多语资料与术语处理，说明多轮对话与提示词的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊初审多语术语处理：FastGPT多轮对话与提示词工程
+meta_description: 针对期刊来稿初审中栏目范围判定、作者基金核查与退稿意见生成，剖析FastGPT记忆轮数截取与variables固化主键的权衡，给出多语术语核对与日志排障的工程约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 多语资料与术语处理, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 学术期刊来稿初审的多语资料与术语处理：多轮对话与提示词

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Enterprise Employee Skills Assessment: Handl
 slug: /en/industry/education-d003-c035-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Retrieval | Intake
-meta_description: Employee Skills: review retrieval for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval for skills Evaluation
+meta_description: Covers FastGPT rag retrieval for Enterprise skills Evaluation, detailing searchMode constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise skills Evaluation, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Enterprise Employee Skills Assessment: Handle Questions and Collect Missing Information

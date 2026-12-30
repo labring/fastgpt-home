@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Off-Campus Training Registration 
 slug: /en/industry/education-d007-c045-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Conversation | Review
-meta_description: Training Compliance: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Compliance Traceability Architecture
+meta_description: Engineering guide for compliance traceability in FastGPT multi-turn dialogue: cross-table field conflicts, memory truncation, variables anchoring.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Off-Campus Training Compliance, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Off-Campus Training Registration and Compliance: Trace Exceptions and Review Results

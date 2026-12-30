@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Journal Publication Licensing and
 slug: /en/industry/education-d001-c069-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Model Setup | Evidence
-meta_description: Journal Licensing: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for License Verification
+meta_description: FastGPT model integration for journal license and annual verification queries: cross-source field conflicts, five-model role binding, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing License and Annual Verification Queries, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Journal Publication Licensing and Annual Verification: Find Supporting Evidence

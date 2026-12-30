@@ -3,10 +3,11 @@ title: 职业院校技能竞赛组织的业务依据查询：文档解析与分�
 slug: /zh/industry/education-d001-c033-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校技能竞赛组织｜文档解析·依据查询
-meta_description: 围绕职业院校技能竞赛组织的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合竞赛规程、报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业院校技能竞赛规程解析与分块：FastGPT参数权衡与排障
+meta_description: 聚焦竞赛规程、报名表与成绩确认单的跨页表头与扫描印章解析，剖析FastGPTchunkSize与chunkSplitter切分博弈、三态索引流转及日志排障核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校技能竞赛组织, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 职业院校技能竞赛组织的业务依据查询：文档解析与分块

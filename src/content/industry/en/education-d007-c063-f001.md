@@ -3,10 +3,11 @@ title: HTTP Integrations for Academic Misconduct Reports and Investigations: Tra
 slug: /en/industry/education-d007-c063-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | HTTP | Review
-meta_description: Research Misconduct: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Traceability for Misconduct Case Review
+meta_description: Engineering guide to FastGPT HTTP nodes for misconduct case traceability: cross-system field conflicts, auth migration, pagination idempotency.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigations in FastGPT, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Academic Misconduct Reports and Investigations: Trace Exceptions and Review Results

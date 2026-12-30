@@ -3,10 +3,11 @@ title: Database Connections and Operations for School Timetables and After-Schoo
 slug: /en/industry/education-d010-c010-f011
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Databases | Operations
-meta_description: School Timetables: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Timetable Scheduling: Database and Operations Guide
+meta_description: Cross-database field conflicts in timetable and after-school scheduling documents, FastGPT connection pool and vector index trade-offs, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Timetable and After-School Scheduling, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for School Timetables and After-School Scheduling: Coordinate Operations and Application Handover

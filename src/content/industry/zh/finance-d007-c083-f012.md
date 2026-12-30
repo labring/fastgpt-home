@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c083-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水务收益率的模型接入与配置
-meta_description: 水务收益率的模型接入与配置：水务收益率的模型接入与配置，涵盖配置与验证建议。。。
-keywords: 水务、收益率与行情日报播报、模型接入与配置
+meta_title: 水务收益率行情日报播报：FastGPT模型接入配置
+meta_description: 围绕SCADA调度记录、供水台账、月度报表、可研与招投标文件冲突，剖析FastGPT在maxContext与maxTokens上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 水务, 收益率与行情日报播报, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

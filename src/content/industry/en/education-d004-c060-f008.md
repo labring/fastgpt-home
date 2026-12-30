@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Project Annual Progress and Acceptanc
 slug: /en/industry/education-d004-c060-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Workflows | Handover
-meta_description: Research Progress: review workflows for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Annual Research
+meta_description: Heterogeneous document field conflicts, DAG interaction suspension, variable type contracts, and log-based regression verification for FastGPT annual.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Research Progress Reporting and Responsibility Handover, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Project Annual Progress and Acceptance: Draft Materials and Hand Over Responsibilities

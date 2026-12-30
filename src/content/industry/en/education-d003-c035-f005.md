@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Enterprise Employee Skills Assess
 slug: /en/industry/education-d003-c035-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Conversation | Intake
-meta_description: Employee Skills: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Intake for Enterprise skills Evaluation
+meta_description: Cross-table field conflicts, memory-window truncation, variables key pinning, and runtime verification for FastGPT multi-turn intake and gap-fill.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise skills Evaluation, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Enterprise Employee Skills Assessment: Handle Questions and Collect Missing Information

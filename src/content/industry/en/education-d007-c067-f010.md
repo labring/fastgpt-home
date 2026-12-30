@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Peer Review Organization: Trace Exc
 slug: /en/industry/education-d007-c067-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Citations | Review
-meta_description: Peer Review: review citations for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Peer Review Tracing
+meta_description: Engineering guide to FastGPT retrieval citation provenance in peer review: cross-document field conflicts, quoteList blocking, quoteMaxToken and limit.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Workflows on FastGPT, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for Peer Review Organization: Trace Exceptions and Review Results

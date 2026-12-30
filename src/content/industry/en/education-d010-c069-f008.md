@@ -3,10 +3,11 @@ title: Workflow Orchestration for Journal Publication Licensing and Annual Verif
 slug: /en/industry/education-d010-c069-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Workflows | Operations
-meta_description: Journal Licensing: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT DAG Orchestration for License Verification Handover
+meta_description: Field-level normalization, variables type contracts, and branch routing constraints for FastGPT DAG workflows handling journal publishing license.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing License and Annual Verification Handover, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Journal Publication Licensing and Annual Verification: Coordinate Operations and Application Handover

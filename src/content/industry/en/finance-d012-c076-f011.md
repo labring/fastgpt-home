@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c076-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Marketing Content
-meta_description: Document Parsing and Chunking for Marketing Content in the Cultural and Recreational Goods Industry
+meta_title: FastGPT Document Parsing for Entertainment Merch Marketing
+meta_description: FastGPT covers heterogeneous document parsing, chunking tradeoffs, three-state indexing, and runtime verification for entertainment merchandise marketing knowledge.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Entertainment Merchandise Marketing Content on FastGPT, FastGPT Document Chunking, indexed, indexing, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Marketing Content in the Cultural and Recreational Goods Industry

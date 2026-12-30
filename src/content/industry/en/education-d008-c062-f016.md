@@ -3,10 +3,11 @@ title: Forms and User Interaction for Research Ethics Review: Manage Authorized 
 slug: /en/industry/education-d008-c062-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Forms | Access
-meta_description: Research Ethics: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Ethics Review Intake: Forms and Interaction
+meta_description: FastGPT ethics review intake: cross-document field conflicts, formInput suspension state machine, downstream validation nodes, and log-based regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Ethics Review Intake Workflows on FastGPT, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Research Ethics Review: Manage Authorized Access and External Services

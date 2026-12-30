@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d011-c071-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 指标口径终端内自然语言检索的文档解析与分块
-meta_description: 指标口径终端内自然语言检索的文档解析与分块：指标口径终端内自然语言检索的文档解析与分块，涵盖配置与验证建议
-keywords: 指标口径、终端内自然语言检索、文档解析与分块
+meta_title: 指标口径终端内自然语言检索：FastGPT文档解析分块
+meta_description: 拆解监管统计口径、内部指标登记与交易日志字段说明的跨表冲突，结合FastGPT三态索引、chunkSize与chunkSplitter权衡，给出私有化部署排障与回归核验路径。
+keywords: FastGPT, 指标口径, 终端内自然语言检索, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

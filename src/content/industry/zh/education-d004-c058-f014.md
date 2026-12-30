@@ -3,10 +3,11 @@ title: 科研项目任务书签订的材料起草与责任交接：模型接入�
 slug: /zh/industry/education-d004-c058-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜模型配置·起草交接
-meta_description: 围绕科研项目任务书签订的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目任务书签订：材料起草责任模型接入配置
+meta_description: 聚焦科研项目任务书签订中材料起草与责任交接的模型接入配置，剖析跨表字段冲突、FastGPT五类模型绑定与参数权衡，提供日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 材料起草与责任交接, FastGPT模型接入配置, maxContext, quoteMaxToken
 ---
 
 # 科研项目任务书签订的材料起草与责任交接：模型接入与配置

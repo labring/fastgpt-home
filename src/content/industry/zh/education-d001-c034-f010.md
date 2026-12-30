@@ -3,10 +3,11 @@ title: 职业技能等级认定社会评价的业务依据查询：引用来源�
 slug: /zh/industry/education-d001-c034-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 职业技能等级认定社会评价｜引用溯源·依据查询
-meta_description: 围绕职业技能等级认定社会评价的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合评价实施方案、考生报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业技能等级认定社会评价业务依据查询：FastGPT引用溯源
+meta_description: 针对评价实施方案与证书数据上报表的跨表冲突，剖析FastGPT检索节点quoteList与quoteMaxToken的工程权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业技能等级认定社会评价, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 职业技能等级认定社会评价的业务依据查询：引用来源与溯源

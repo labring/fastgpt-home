@@ -3,10 +3,11 @@ title: 学籍异动与毕业资格审核的进度记录与统计核对：HTTP �
 slug: /zh/industry/education-d006-c021-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 学籍异动与毕业资格审核｜接口调用·进度核对
-meta_description: 围绕学籍异动与毕业资格审核的进度记录与统计核对，说明HTTP 接口与外部系统的配置前提与核对动作，结合休复学申请、转专业申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学籍异动与毕业资：HTTP接口集成实操
+meta_description: 聚焦休复学、转专业与毕业审核清单，剖析FastGPTHTTP节点绑定variables与responseData的假成功识别、分页幂等与超时权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学籍异动与毕业资格审核, 进度记录与统计核对, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 学籍异动与毕业资格审核的进度记录与统计核对：HTTP 接口

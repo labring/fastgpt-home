@@ -3,10 +3,11 @@ title: HTTP Integrations for Grade Entry and Credit Recognition: Manage Authoriz
 slug: /en/industry/education-d008-c020-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | HTTP | Access
-meta_description: Grades and Credits: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP API Integration for Grade Entry and Credit
+meta_description: Field conflicts, non-standard payloads, variable binding, pagination, idempotency, and log-based regression verification for FastGPT HTTP nodes in grade.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Grade Entry and Credit Recognition: Manage Authorized Access and External Services

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c076-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 文娱用品研报检索的引用来源与溯源
-meta_description: 文娱用品研报检索的引用来源与溯源：文娱用品研报检索的引用来源与溯源，涵盖配置与验证建议
-keywords: 文娱用品、研报检索与问答、引用来源与溯源
+meta_title: 文娱用品研报检索问答：FastGPT引用溯源
+meta_description: 围绕协会监测、品牌公告、电商页、调研台账与版权公示，解析跨表口径冲突下的FastGPT引用裁剪、空引用阻断及报文核验路径，详解引用来源与溯源参数约束与日志核验路径。
+keywords: FastGPT, 文娱用品, 研报检索与问答, FastGPT引用溯源, detail, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

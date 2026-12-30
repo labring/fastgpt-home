@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Kindergarten Healthcare and Mea
 slug: /en/industry/education-d010-c003-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Chat Records | Operations
-meta_description: Child Health and Meals: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs: Kindergarten Health Ops Guide
+meta_description: FastGPT conversation log audit for kindergarten health: field conflicts, chatId pagination, detail snapshots, MONGODB_URI split, and pre-launch regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Dietary Management, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Kindergarten Healthcare and Meal Management: Coordinate Operations and Application Handover

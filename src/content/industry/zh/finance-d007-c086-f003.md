@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c086-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 汽车服务收益率的分享与嵌入
-meta_description: 汽车服务收益率的分享与嵌入：汽车服务收益率的分享与嵌入，涵盖配置与验证建议。。。
-keywords: 汽车服务、收益率与行情日报播报、分享与嵌入
+meta_title: 汽车服务收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 围绕主机厂报告、供应链报价、DMS售后日志与协会监测表的口径冲突，拆解FastGPT分享入口、SSO回调、QPM配额及引用下载边界，并给出报文核验与回归路径。
+keywords: FastGPT, 汽车服务, 收益率与行情日报播报, FastGPT分享与嵌入, shareId, customUid
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

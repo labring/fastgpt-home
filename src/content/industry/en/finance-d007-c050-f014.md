@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c050-f014
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Plastics and Rubber Yield Rates
-meta_description: Forms and Interactions for Plastics and Rubber Yield Rates
+meta_title: FastGPT Form State & Yield Rate Data Integrity Guide
+meta_description: Production architecture guidance for FastGPT form interaction nodes, covering cross-system data schema drift, state machine boundaries, field validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Plastic & Rubber Yield Rate Workflows, FastGPT Interactive Form Nodes, formInputResult, userSelect, enterprise RAG
 ---
 
 # Forms and Interactions for Plastics and Rubber Yield Rates

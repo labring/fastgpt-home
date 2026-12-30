@@ -3,10 +3,11 @@ title: 幼儿园游戏活动组织的材料起草与责任交接：多轮对话�
 slug: /zh/industry/education-d004-c002-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园游戏活动组织｜多轮对话·起草交接
-meta_description: 围绕幼儿园游戏活动组织的材料起草与责任交接，说明多轮对话与提示词的配置前提与核对动作，结合游戏观察记录、区域活动计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园游戏活动组织：材料起草责任多轮对话编排
+meta_description: 面向游戏观察记录与区域活动计划的多轮对话装配：拆解FastGPT记忆轮数截取、variables固化单据主键与上下文污染的取舍，给出日志核验与回归排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园游戏活动组织, 材料起草与责任交接, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 幼儿园游戏活动组织的材料起草与责任交接：多轮对话与提示词

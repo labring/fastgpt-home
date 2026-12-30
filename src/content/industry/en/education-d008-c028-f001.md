@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational College Program Registration: Manage Aut
 slug: /en/industry/education-d008-c028-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | HTTP | Access
-meta_description: Vocational Programs: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP API Integration for Vocational College Program
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing responseData constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational College Program Filing, FastGPT HTTP API Integration, responseData, customUid, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational College Program Registration: Manage Authorized Access and External Services

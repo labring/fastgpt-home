@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c053-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 多元金融智能尽调报告的多轮对话与提示词
-meta_description: 多元金融智能尽调报告的多轮对话与提示词：多元金融智能尽调报告的多轮对话与提示词，涵盖配置与验证建议
-keywords: 多元金融、智能尽调报告、多轮对话与提示词
+meta_title: 多元金融智能尽调报告：FastGPT多轮对话编排
+meta_description: 拆解监管文件、研报与交易日志跨源核对中的代码映射、时序错位及废止条款风险，结合FastGPT记忆截取、变量固化与上下文边界给出排障验证路径。
+keywords: FastGPT, 多元金融, 智能尽调报告, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

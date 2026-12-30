@@ -3,10 +3,11 @@ title: HTTP Integrations for Graduate Employment Contracts and Destination Stati
 slug: /en/industry/education-d007-c027-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | HTTP | Review
-meta_description: Graduate Destinations: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes for Employment Data Verification
+meta_description: Architecture guide for FastGPT HTTP request nodes validating graduate employment agreements and destination records: auth headers, pagination limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Employment Signing and Destination Statistics, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Graduate Employment Contracts and Destination Statistics: Trace Exceptions and Review Results

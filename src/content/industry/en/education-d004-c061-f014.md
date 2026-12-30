@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Research Outcome Registration and
 slug: /en/industry/education-d004-c061-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Model Setup | Handover
-meta_description: Research IP: review model setup for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Model Configuration for IP Material Drafting
+meta_description: Covers FastGPT model configuration in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Material Drafting, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Research Outcome Registration and Intellectual Property: Draft Materials and Hand Over Responsibilities

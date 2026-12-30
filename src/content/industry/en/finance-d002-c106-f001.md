@@ -4,11 +4,12 @@ slug: /en/industry/finance-d002-c106-f001
 page_type: Industry scenario page
 article_section: Unified AI Platform and Multi-App Orchestration
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Usage Statistics
-meta_description: HTTP Interfaces and External Systems for Usage Statistics Integrated AI Platform
+meta_title: FastGPT HTTP API Integration for Multi-Source Usage
+meta_description: Production-grade FastGPT integration guide covering HTTP node execution boundaries, OpenAPI gateway auth, multi-source usage document field conflicts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Source Usage Reconciliation Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Usage Statistics Integrated AI Platform

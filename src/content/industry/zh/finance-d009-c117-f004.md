@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c117-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 纺织制造研报检索的向量模型与索引
-meta_description: 纺织制造研报检索的向量模型与索引：纺织制造研报检索的向量模型与索引，涵盖配置与验证建议
-keywords: 纺织制造、研报检索与问答、向量模型与索引
+meta_title: 纺织制造研报检索问答：FastGPT向量索引
+meta_description: 围绕纺织制造非标单据与跨表冲突，拆解FastGPT在向量模型与索引中的MONGODB_URI与PG_URL参数边界、内网权限控制及运行日志回归核验路径。
+keywords: FastGPT, 纺织制造, 研报检索与问答, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

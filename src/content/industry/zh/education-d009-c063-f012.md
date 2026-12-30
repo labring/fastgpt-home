@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的多语资料与术语处理：文档解�
 slug: /zh/industry/education-d009-c063-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜文档解析·多语术语
-meta_description: 围绕学术不端举报调查处理的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术不端举报调查文档解析与分块：FastGPT参数权衡与排障
+meta_description: 针对学术不端举报材料多语异构痛点，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的切分博弈，以及parsed到indexed三态流转的排障验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 学术不端举报调查处理的多语资料与术语处理：文档解析与分块

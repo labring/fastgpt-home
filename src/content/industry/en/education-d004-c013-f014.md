@@ -3,10 +3,11 @@ title: Model Integration and Configuration for School Teacher Training Credits: 
 slug: /en/industry/education-d004-c013-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Model Setup | Handover
-meta_description: Teacher Credits: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Access for Training Credit Management
+meta_description: Heterogeneous credit documents, five model role bindings, channel constraints, and log-driven regression checks for FastGPT deployments in teacher training.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training Credit Management, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for School Teacher Training Credits: Draft Materials and Hand Over Responsibilities

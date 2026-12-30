@@ -3,10 +3,11 @@ title: Forms and User Interaction for Graduate Employment Contracts and Destinat
 slug: /en/industry/education-d007-c027-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Forms | Review
-meta_description: Graduate Destinations: review forms for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Nodes for Employment Contract Anomaly Tracing
+meta_description: Cross-document field conflicts in employment contracts, FastGPT formInput and userSelect trade-offs, downstream validation constraints, and session timeout.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Employment Contract Anomaly Tracing, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Graduate Employment Contracts and Destination Statistics: Trace Exceptions and Review Results

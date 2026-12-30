@@ -4,11 +4,12 @@ slug: /en/industry/finance-d004-c073-f005
 page_type: Industry scenario page
 article_section: Compliance and Internal Policy Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompting for Operational Procedure
-meta_description: Multi-turn Dialogue and Prompting for Operational Procedure Compliance
+meta_title: FastGPT Multi-Turn Prompts for SOP-Compliant Q&A on FastGPT
+meta_description: Production architecture guidance for SOP-compliant Q&A on FastGPT, covering multi-source document version conflicts, memory truncation, prompt assembly.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, SOP-Compliant Q&A on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompting for Operational Procedure Compliance

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Academic Misconduct Reports and Investigatio
 slug: /en/industry/education-d003-c063-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Retrieval | Intake
-meta_description: Research Misconduct: review retrieval for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Academic Misconduct Intake
+meta_description: Field conflicts across misconduct case documents, FastGPT hybrid retrieval parameter constraints, component-level verification, and log-driven regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Case Intake, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Academic Misconduct Reports and Investigations: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: 教师资格考试与认定的材料核对与差异定位：文档解析�
 slug: /zh/industry/education-d002-c056-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜文档解析·材料核对
-meta_description: 围绕教师资格考试与认定的材料核对与差异定位，说明文档解析与分块的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT教师资格考试与认定：材料核对差异文档解析分块
+meta_description: 聚焦教师资格认定多源单据核验，拆解笔试面试成绩、普通话证书与体检表的跨表冲突，剖析FastGPT分块参数与三态索引在私有化部署中的排障路径与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 材料核对与差异定位, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 教师资格考试与认定的材料核对与差异定位：文档解析与分块

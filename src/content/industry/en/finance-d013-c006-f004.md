@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c006-f004
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Traditional Chinese Medicine
-meta_description: Vector Models and Indexing for Traditional Chinese Medicine Financing Daily Reports
+meta_title: FastGPT Vector Indexing for TCM Financing Daily Reports
+meta_description: Covers cross-page PDF extraction conflicts, FastGPT vector index architecture, chunking trade-offs, and runtime verification for TCM financing daily report.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Traditional Chinese Medicine Financing Daily Reports, FastGPT Vector Indexing, PG_URL, MILVUS_ADDRESS, enterprise RAG
 ---
 
 # Vector Models and Indexing for Traditional Chinese Medicine Financing Daily Reports

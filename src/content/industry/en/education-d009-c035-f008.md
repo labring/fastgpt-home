@@ -3,10 +3,11 @@ title: Workflow Orchestration for Enterprise Employee Skills Assessment: Handle 
 slug: /en/industry/education-d009-c035-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Workflows | Multilingual
-meta_description: Employee Skills: review workflows for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Competency Evaluation
+meta_description: FastGPT DAG orchestration for enterprise competency evaluation: variable type contracts, deterministic branch routing, interactive node state persistence.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Competency Evaluation, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Enterprise Employee Skills Assessment: Handle Multilingual Materials and Terminology

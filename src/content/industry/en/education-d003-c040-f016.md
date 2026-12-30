@@ -3,10 +3,11 @@ title: Forms and User Interaction for New Employee Onboarding and Training: Hand
 slug: /en/industry/education-d003-c040-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Forms | Intake
-meta_description: Employee Onboarding: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Onboarding Intake: Form State Machine & Validation
+meta_description: Engineering guide for FastGPT onboarding Q&A: formInput suspension, formInputResult validation, selectResult enums, variables mapping, and session timeout.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Training Q&A Intake and Missing-Item Follow-Up, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for New Employee Onboarding and Training: Handle Questions and Collect Missing Information

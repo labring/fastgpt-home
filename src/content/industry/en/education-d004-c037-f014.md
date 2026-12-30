@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Vocational Training Subsidy Appli
 slug: /en/industry/education-d004-c037-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Model Setup | Handover
-meta_description: Training Subsidies: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Binding for Subsidy Material Drafting
+meta_description: FastGPT field misalignment across enrollment filings and attendance records, five model role bindings, maxContext and maxTokens trade-offs, index rebuilds.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Material Drafting and Responsibility, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Vocational Training Subsidy Applications: Draft Materials and Hand Over Responsibilities

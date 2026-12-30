@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c144-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通信服务投研知识库建设的上下文与 token
-meta_description: 通信服务投研知识库建设的上下文与 token：通信服务投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 通信服务、投研知识库建设与治理、上下文与 token
+meta_title: 通信服务投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕运营商财报、通信标准、基站日志与频谱公告，解析多源口径冲突下FastGPT上下文窗口、引用Token与生成长度的参数权衡及报文级排障验证。
+keywords: FastGPT, 通信服务, 投研知识库建设与治理, FastGPT上下文与Token, messages, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

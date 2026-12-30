@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c042-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 品牌代运营融资日报的HTTP 接口与外部系统
-meta_description: 品牌代运营融资日报的HTTP 接口与外部系统：品牌代运营融资日报的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 品牌代运营、融资日报、HTTP 接口与外部系统
+meta_title: 品牌代运营融资日报：FastGPTHTTP接口集成
+meta_description: 围绕电商交易报表、社媒互动数据、月度PDF报表与平台规则文档，拆解FastGPT工作流HTTP节点鉴权、变量绑定、分页幂等及假成功识别的工程权衡与排障核验。
+keywords: FastGPT, 品牌代运营, 融资日报, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

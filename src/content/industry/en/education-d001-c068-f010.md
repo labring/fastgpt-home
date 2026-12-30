@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Journal Review, Proofreading and Ed
 slug: /en/industry/education-d001-c068-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Citations | Evidence
-meta_description: Journal Editing: review citations for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Editorial Review Workflows
+meta_description: Covers FastGPT citation traceability in enterprise workloads, detailing similarity constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Citation Provenance and Source Traceability Across, FastGPT Citation Traceability, similarity, quoteList, enterprise RAG
 ---
 
 # Citations and Source Traceability for Journal Review, Proofreading and Editorial Quality: Find Supporting Evidence

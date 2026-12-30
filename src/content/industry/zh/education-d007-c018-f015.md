@@ -3,10 +3,11 @@ title: 本科培养方案修订的异常追溯与人工复核：知识库检索�
 slug: /zh/industry/education-d007-c018-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 本科培养方案修订｜知识检索·异常追溯
-meta_description: 围绕本科培养方案修订的异常追溯与人工复核，说明知识库检索与召回的配置前提与核对动作，结合培养方案、课程大纲确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科培养方案修订异常追溯人工复核：FastGPT知识库召回
+meta_description: 围绕本科培养方案修订异常追溯与人工复核核心单据与跨表冲突，剖析FastGPT在searchMode与similarity上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科培养方案修订, 异常追溯与人工复核, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 本科培养方案修订的异常追溯与人工复核：知识库检索与召回

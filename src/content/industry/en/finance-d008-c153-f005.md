@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c153-f005
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Multiturn Dialogue and Prompt Engineering for Wind Power
-meta_description: Multiturn Dialogue and Prompt Engineering for Wind Power Due Diligence Reports
+meta_title: FastGPT Multi-Turn Prompts for Wind Power
+meta_description: Production FastGPT architecture for wind power due diligence: resolve heterogeneous document conflicts, configure context truncation, structured variables.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Wind Power Intelligent Due Diligence Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multiturn Dialogue and Prompt Engineering for Wind Power Due Diligence Reports

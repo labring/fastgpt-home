@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Corporate Sales and Product Training: Maint
 slug: /en/industry/education-d005-c042-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Vector Indexes | Versions
-meta_description: Sales Training: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: Versioned Sales Training Corpora in FastGPT: Vector Model
+meta_description: Field conflicts and temporal skew in sales training documents erode FastGPT index granularity. Covers chunking trade-offs, multi-vector mapping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Versioned Sales Training Corpora in FastGPT, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Corporate Sales and Product Training: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的部署运维与应用交接：�
 slug: /zh/industry/education-d010-c048-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜会话记录·运维交接
-meta_description: 围绕中外合作办学机构设立与年报的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中外合作办学年报审计：FastGPT对话日志分页与溯源核验
+meta_description: 针对设立申请与年报材料核验，剖析FastGPT对话审计接口按chatId分页拉取消息明细的工程权衡，含total计量陷阱，拆解total与chatId参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 部署运维与应用交接, FastGPT对话日志审计, total, chatId
 ---
 
 # 中外合作办学机构设立与年报的部署运维与应用交接：日志审计

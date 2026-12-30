@@ -3,10 +3,11 @@ title: HTTP Integrations for Laboratory Hazardous Chemical Purchasing and Record
 slug: /en/industry/education-d003-c065-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | HTTP | Intake
-meta_description: Lab Chemicals: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node Integration for Hazardous Chemical
+meta_description: FastGPT HTTP node design for hazardous chemical procurement Q&A: cross-document field conflicts, Bearer auth, offset pagination, false-success detection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Hazardous Chemical Procurement Q&A and Ledger Reconciliation, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Laboratory Hazardous Chemical Purchasing and Records: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Training Provider Admissions and Inquiry Follo
 slug: /en/industry/education-d003-c043-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Workflows | Intake
-meta_description: Training Admissions: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Admissions Inquiry Intake
+meta_description: Field-level validation and variable contracts in FastGPT DAG workflows for admissions inquiry intake, with runtime verification and troubleshooting.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Inquiry Intake and Missing-Field Follow-Up, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Training Provider Admissions and Inquiry Follow-Up: Handle Questions and Collect Missing Information

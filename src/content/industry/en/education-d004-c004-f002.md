@@ -3,10 +3,11 @@ title: Context and Token Budgets for Kindergarten and Family Communication: Draf
 slug: /en/industry/education-d004-c004-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Context & Tokens | Handover
-meta_description: Family Communication: review context & tokens for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Budgeting for Home-School Communication
+meta_description: Covers FastGPT context & token budget in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication Drafts, FastGPT Context & Token Budget, maxContext, messages, enterprise RAG
 ---
 
 # Context and Token Budgets for Kindergarten and Family Communication: Draft Materials and Hand Over Responsibilities

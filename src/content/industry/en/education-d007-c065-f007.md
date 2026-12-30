@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Laboratory Hazardous Chemical P
 slug: /en/industry/education-d007-c065-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | Chat Records | Review
-meta_description: Lab Chemicals: review chat records for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Audit Logs for Hazardous Chemical Procurement
+meta_description: Field conflicts across procurement, ledger, and disposal documents, FastGPT conversation log pagination with chatId, detail, total, offset, and MONGODB_URI.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Hazardous Chemical Procurement and Ledgers, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Laboratory Hazardous Chemical Purchasing and Records: Trace Exceptions and Review Results

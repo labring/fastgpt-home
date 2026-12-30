@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Graduate Education Process Management: 
 slug: /en/industry/education-d005-c025-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Parsing | Versions
-meta_description: Graduate Education: review parsing for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Training Records
+meta_description: Covers FastGPT document chunking for Graduate Training Records, detailing indexing and indexed trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Graduate Education Process Management: Maintain Document Versions and Changes

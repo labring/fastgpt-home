@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c021-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for General Investment
-meta_description: Conversation Logs and Auditing for General Investment Research Knowledge Base Construction
+meta_title: FastGPT Chat Log Auditing for Comprehensive Investment
+meta_description: Production-grade FastGPT audit architecture for heterogeneous investment research knowledge bases, covering conversation pagination, citation traceability.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Comprehensive Investment Research Knowledge Bases, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for General Investment Research Knowledge Base Construction

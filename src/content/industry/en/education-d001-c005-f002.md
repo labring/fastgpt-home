@@ -3,10 +3,11 @@ title: Context and Token Budgets for Kindergarten Safety and Emergency Drills: F
 slug: /en/industry/education-d001-c005-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Context & Tokens | Evidence
-meta_description: Kindergarten Safety: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Budgeting for Safety Document Retrieval
+meta_description: Engineering guide for FastGPT context budgeting: maxContext, quoteMaxToken, maxResponse trade-offs, citation truncation, and log-based regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Document Retrieval in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Kindergarten Safety and Emergency Drills: Find Supporting Evidence

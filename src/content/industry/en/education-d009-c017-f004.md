@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Undergraduate Program Establishment and Adj
 slug: /en/industry/education-d009-c017-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Vector Indexes | Multilingual
-meta_description: Undergraduate Programs: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Indexing for Multilingual Program Data
+meta_description: Engineering guide for FastGPT vector indexing of multilingual academic program documents: field conflicts, chunking trade-offs, index sync boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Program Configuration and Dynamic Adjustment, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Undergraduate Program Establishment and Adjustment: Handle Multilingual Materials and Terminology

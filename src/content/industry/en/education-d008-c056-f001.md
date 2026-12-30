@@ -3,10 +3,11 @@ title: HTTP Integrations for Teacher Qualification Exams and Certification: Mana
 slug: /en/industry/education-d008-c056-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | HTTP | Access
-meta_description: Teacher Qualifications: review HTTP for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Interface for Teacher Certification
+meta_description: Engineering guide for FastGPT HTTP nodes in teacher certification: field conflicts, auth boundaries, runtime verification, and regression testing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Teacher Qualification Exams and Certification: Manage Authorized Access and External Services

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Daily Kindergarten Care Management: Maintain
 slug: /en/industry/education-d005-c001-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Retrieval | Versions
-meta_description: Kindergarten Care: review retrieval for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Kindergarten Care Records
+meta_description: Field conflicts and non-standard formats in childcare records degrade retrieval. FastGPT hybrid search, reranking, and token budgets are tuned and verified.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Daily Care Records, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Daily Kindergarten Care Management: Maintain Document Versions and Changes

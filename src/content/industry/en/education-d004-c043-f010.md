@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Training Provider Admissions and In
 slug: /en/industry/education-d004-c043-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Citations | Handover
-meta_description: Training Admissions: review citations for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Enrollment Drafts
+meta_description: FastGPT citation provenance for enrollment drafting: cross-table field conflicts, quoteList and similarity trade-offs, empty-array blocking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Consultation Drafting, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Training Provider Admissions and Inquiry Follow-Up: Draft Materials and Hand Over Responsibilities

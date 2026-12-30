@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c134-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding of Condiment Yield Data
-meta_description: Sharing and Embedding of Condiment Yield Data
+meta_title: FastGPT Sharing & Embedding for Condiment Yield Reports
+meta_description: Production architecture guide for FastGPT share and embed channels, covering source data alignment, parameter trade-offs, runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Condiment Yield Research Workflows, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding of Condiment Yield Data

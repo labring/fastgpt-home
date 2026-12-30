@@ -3,10 +3,11 @@ title: 同行评议组织的进度记录与统计核对：工作流编排
 slug: /zh/industry/education-d006-c067-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜工作流·进度核对
-meta_description: 围绕同行评议组织的进度记录与统计核对，说明工作流编排的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议组织进度记录统计核对：FastGPT工作流编排
+meta_description: 聚焦审稿邀请、专家意见与作者修改说明的跨单据核对，拆解FastGPT工作流编排中variables类型契约、selectResult分支路由与responseData回写约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 进度记录与统计核对, FastGPT工作流编排, nodeId, variables
 ---
 
 # 同行评议组织的进度记录与统计核对：工作流编排

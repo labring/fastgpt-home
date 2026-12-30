@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c044-f004
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Commercial Real Estate
-meta_description: Vector Models and Indexing for Commercial Real Estate Research Report Retrieval
+meta_title: FastGPT Vector Indexing for Commercial Property Research
+meta_description: Covers semantic breakpoints in commercial property research materials, FastGPT storage and indexing trade-offs, and runtime verification for production.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Property Investment Research Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Commercial Real Estate Research Report Retrieval

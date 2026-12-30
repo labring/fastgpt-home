@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c057-f015
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Small Home Appliance Intelligent
-meta_description: Deployment and Upgrade for Small Home Appliance Intelligent Due Diligence Reports
+meta_title: FastGPT Deployment and Upgrade Architecture for Small Home
+meta_description: Production-grade FastGPT architecture guidance covering heterogeneous small appliance due diligence data conflict boundaries, on-premises cluster.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Small Home Appliance Due Diligence Workflows, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Small Home Appliance Intelligent Due Diligence Reports

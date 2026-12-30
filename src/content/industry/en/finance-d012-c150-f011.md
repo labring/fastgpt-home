@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c150-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Iron Ore Marketing Content
-meta_description: Document Parsing and Chunking for Iron Ore Marketing Content
+meta_title: FastGPT Parsing and Chunking for Iron Ore Marketing Content
+meta_description: Production-grade FastGPT architecture guide for iron ore marketing document parsing, chunking trade-offs, three-state index state machine.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Iron Ore Marketing Content, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Iron Ore Marketing Content

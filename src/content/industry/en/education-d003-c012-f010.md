@@ -3,10 +3,11 @@ title: Citations and Source Traceability for District Teaching Research and Clas
 slug: /en/industry/education-d003-c012-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Citations | Intake
-meta_description: Teaching Reviews: review citations for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Teaching-Research
+meta_description: Covers FastGPT citation traceability for District Teaching-Research Q&A, detailing quoteList constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching-Research Q&A, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citations and Source Traceability for District Teaching Research and Classroom Reviews: Handle Questions and Collect Missing Information

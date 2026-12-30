@@ -3,10 +3,11 @@ title: 科研项目任务书签订的问答受理与缺项补问：HTTP 接口
 slug: /zh/industry/education-d003-c058-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜接口调用·缺项补问
-meta_description: 围绕科研项目任务书签订的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目任务书签：HTTP接口集成实操
+meta_description: 聚焦任务书签订中预算书与绩效指标表跨表冲突，剖析FastGPT工作流HTTP节点在variables绑定，拆解responseData与variables参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 问答受理与缺项补问, FastGPTHTTP接口集成, responseData, variables
 ---
 
 # 科研项目任务书签订的问答受理与缺项补问：HTTP 接口

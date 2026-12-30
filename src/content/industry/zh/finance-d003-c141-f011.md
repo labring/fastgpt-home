@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d003-c141-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 身份与时效保险理赔初审的文档解析与分块
-meta_description: 身份与时效保险理赔初审的文档解析与分块：身份与时效保险理赔初审的文档解析与分块，涵盖配置与验证建议
-keywords: 身份与时效、保险理赔初审、文档解析与分块
+meta_title: 身份与时效保险理赔初审：FastGPT文档解析分块
+meta_description: 围绕理赔申请书、身份核验报告、时效台账等单据的印章遮挡、日期错位与金额冲突，拆解FastGPT解析链路、chunkSize与chunkSplitter权衡及三态索引排障验证。
+keywords: FastGPT, 身份与时效, 保险理赔初审, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

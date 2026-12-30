@@ -3,10 +3,11 @@ title: Sharing and Embedding for Research Ethics Review: Draft Materials and Han
 slug: /en/industry/education-d004-c062-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Sharing & Embeds | Handover
-meta_description: Research Ethics: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Sharing and Embedding for Ethics Review Materials
+meta_description: Field-level conflict detection and share-link hardening for ethics review drafting on FastGPT: shareId expiry, customUid callbacks, chatId isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Ethics Review Material Drafting and Responsibility Handover, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Research Ethics Review: Draft Materials and Hand Over Responsibilities

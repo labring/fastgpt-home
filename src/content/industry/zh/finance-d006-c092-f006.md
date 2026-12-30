@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c092-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 消费电子投研知识库建设的对话日志与审计
-meta_description: 消费电子投研知识库建设的对话日志与审计：消费电子投研知识库建设的对话日志与审计，涵盖配置与验证建议
-keywords: 消费电子、投研知识库建设与治理、对话日志与审计
+meta_title: 消费电子投研知识库建设治理：FastGPT对话日志审计
+meta_description: 围绕供应链报价、规格书、电商周报与专利文档的型号口径冲突，拆解FastGPT对话日志分页、引用溯源与MongoDB共库权衡，形成可回归的审计排障路径。
+keywords: FastGPT, 消费电子, 投研知识库建设与治理, FastGPT对话日志审计, chatId, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

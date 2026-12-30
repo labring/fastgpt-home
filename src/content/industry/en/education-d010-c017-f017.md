@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Undergraduate Program Establishment and Adjus
 slug: /en/industry/education-d010-c017-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Upgrades | Operations
-meta_description: Undergraduate Programs: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment and Upgrade Operations for Academic
+meta_description: FastGPT private cluster upgrades: OpenSandbox and fastAgent migration, index namespace isolation for program applications, queue lease contention.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Program Provisioning Workflows, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Undergraduate Program Establishment and Adjustment: Coordinate Operations and Application Handover

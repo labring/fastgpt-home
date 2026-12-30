@@ -4,11 +4,12 @@ slug: /en/industry/finance-d011-c071-f001
 page_type: Industry scenario page
 article_section: In-App Natural Language Search
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for In-App Natural
-meta_description: HTTP Interfaces and External Systems for In-App Natural Language Retrieval of Metric Calibrations
+meta_title: FastGPT HTTP Architecture for Metric Definition Retrieval
+meta_description: Production engineering guide for FastGPT workflow HTTP nodes connecting natural-language metric definition search to external regulatory systems.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Natural-Language Metric Definition Retrieval Across Heterogeneous, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for In-App Natural Language Retrieval of Metric Calibrations

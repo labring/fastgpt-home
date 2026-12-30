@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的业务依据查询：模型接入与配置
 slug: /zh/industry/education-d001-c039-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜模型配置·依据查询
-meta_description: 围绕考务组织与违纪处理的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 考务违纪处理模型接入与配置：FastGPT参数权衡与排障
+meta_description: 聚焦考务手册与违纪记录单的跨表冲突，剖析FastGPT五类模型绑定、maxContext与toolChoice制约，给出私有化部署下日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 考务组织与违纪处理的业务依据查询：模型接入与配置

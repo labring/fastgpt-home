@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c108-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电商服务融资日报的向量模型与索引
-meta_description: 电商服务融资日报的向量模型与索引：电商服务融资日报的向量模型与索引，涵盖配置与验证建议
-keywords: 电商服务、融资日报、向量模型与索引
+meta_title: 电商服务融资日报：FastGPT向量索引
+meta_description: 围绕交易流水、SKU报表、评价文本与竞品周报，拆解FastGPT分块、多向量映射及模型切换重建窗口，给出私有化边界、日志核验与回归方法。
+keywords: FastGPT, 电商服务, 融资日报, FastGPT向量索引, PG_URL, defaultToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

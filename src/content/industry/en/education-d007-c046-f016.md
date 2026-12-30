@@ -3,10 +3,11 @@ title: Forms and User Interaction for Self-Funded Study Abroad Application Servi
 slug: /en/industry/education-d007-c046-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Forms | Review
-meta_description: Study Abroad Services: review forms for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Forms and Interaction for Study Abroad Tracing
+meta_description: FastGPT formInput suspension, formInputResult validation, and selectResult routing for study abroad applications: cross-document conflict tracing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Funded Study Abroad Application Services, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Self-Funded Study Abroad Application Services: Trace Exceptions and Review Results

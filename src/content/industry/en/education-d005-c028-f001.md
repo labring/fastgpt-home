@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational College Program Registration: Maintain D
 slug: /en/industry/education-d005-c028-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | HTTP | Versions
-meta_description: Vocational Programs: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP API Integration for Vocational Program Filing
+meta_description: Engineering guide for FastGPT HTTP nodes handling vocational program filing: cross-source field conflicts, heterogeneous timing gaps, auth constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational College Program Registration: Maintain Document Versions and Changes

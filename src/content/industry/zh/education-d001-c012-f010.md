@@ -3,10 +3,11 @@ title: 区县教研活动与听评课的业务依据查询：引用来源与溯�
 slug: /zh/industry/education-d001-c012-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 区县教研活动与听评课｜引用溯源·依据查询
-meta_description: 围绕区县教研活动与听评课的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合教研活动通知、听课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 区县教研听评课引用溯源：FastGPT参数权衡与排障验证
+meta_description: 针对教研活动通知与评课纪要的跨表冲突，剖析FastGPT检索节点quoteList输出与quoteMaxToken裁剪的工程权衡，给出日志核验与回归闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 区县教研活动与听评课, 业务依据查询, FastGPT引用溯源, quoteList, detail
 ---
 
 # 区县教研活动与听评课的业务依据查询：引用来源与溯源

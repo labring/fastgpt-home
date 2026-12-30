@@ -3,10 +3,11 @@ title: Context and Token Budgets for College Admissions Health Examination Organ
 slug: /en/industry/education-d002-c053-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Context & Tokens | Checks
-meta_description: Admissions Health Exams: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context and Token Budgeting for Field Reconciliation
+meta_description: Token budget allocation across maxContext, quoteMaxToken, and maxResponse for multi-document field reconciliation in FastGPT, with truncation diagnostics.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Document Field Reconciliation in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for College Admissions Health Examination Organization: Compare Documents and Locate Differences

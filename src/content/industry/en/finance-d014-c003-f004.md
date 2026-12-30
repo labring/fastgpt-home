@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c003-f004
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Professional Chain Store
-meta_description: Vector Models and Indexing for Professional Chain Store Financial Report Analysis
+meta_title: FastGPT Vector Indexing for Chain Retail Financial Reports
+meta_description: Production FastGPT architecture for chain retail financial RAG: multi-source field drift, dual-store mapping, token tuning, model migration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chain Retail Financial Report Analysis, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Professional Chain Store Financial Report Analysis

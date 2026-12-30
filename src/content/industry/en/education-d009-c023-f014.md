@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Student Discipline and Appeals: H
 slug: /en/industry/education-d009-c023-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Model Setup | Multilingual
-meta_description: Student Appeals: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Disciplinary Appeals
+meta_description: Model integration constraints for multilingual disciplinary and appeal records in FastGPT: field mapping, token budgets, index rebuilds, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Student Disciplinary and Appeal Records, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Student Discipline and Appeals: Handle Multilingual Materials and Terminology

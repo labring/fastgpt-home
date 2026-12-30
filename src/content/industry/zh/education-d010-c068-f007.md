@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的部署运维与应用交接：对话�
 slug: /zh/industry/education-d010-c068-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜会话记录·运维交接
-meta_description: 围绕期刊三审三校与编校质量的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊三审三校与编：对话日志审计实操
+meta_description: 解析三审单与校样跨系统核对时对话日志审计的工程落地，围绕FastGPTchatId分页拉取、total消息计数与responseChatItemId溯源快照，给出私有化部署与排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 部署运维与应用交接, FastGPT对话日志审计, chatId, responseChatItemId
 ---
 
 # 期刊三审三校与编校质量的部署运维与应用交接：对话日志与审计

@@ -3,10 +3,11 @@ title: 实验室危化品采购与台账的材料核对与差异定位：上下�
 slug: /zh/industry/education-d002-c065-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 实验室危化品采购与台账｜上下文·材料核对
-meta_description: 围绕实验室危化品采购与台账的材料核对与差异定位，说明上下文与 token的配置前提与核对动作，结合危化品采购申请、领用登记确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT实验室危化品采购：上下文与Token实操
+meta_description: 围绕实验室危化品采购与台账材料核对与差异定位核心单据与跨表冲突，剖析FastGPT在quoteMaxToken与messages上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 实验室危化品采购与台账, 材料核对与差异定位, FastGPT上下文与Token, quoteMaxToken, messages
 ---
 
 # 实验室危化品采购与台账的材料核对与差异定位：上下文 toke

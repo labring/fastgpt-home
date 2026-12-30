@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c050-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 塑料橡胶收益率的工作流编排
-meta_description: 塑料橡胶收益率的工作流编排：塑料橡胶收益率的工作流编排，涵盖配置与验证建议。。。
-keywords: 塑料橡胶、收益率与行情日报播报、工作流编排
+meta_title: 塑料橡胶收益率日报的FastGPT工作流编排与多源核对
+meta_description: 围绕交易所交割、现货报价、协会研报、海关统计与企业财报，解析FastGPT跨页表头、商品别名、时间戳错配及DAG分支路由、variables契约与日志回归方法。
+keywords: FastGPT, 塑料橡胶, 收益率与行情日报播报, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

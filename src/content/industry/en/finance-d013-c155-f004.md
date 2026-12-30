@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c155-f004
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Feed Industry Financing
-meta_description: Vector Models and Indexing for Feed Industry Financing Daily Reports
+meta_title: FastGPT Vector Indexing for Feed Financing Daily Reports
+meta_description: Production FastGPT architecture for feed financing daily reports: resolve heterogeneous data conflicts, tune chunking trade-offs, validate dual-store index.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Feed Financing Daily Reports, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Feed Industry Financing Daily Reports

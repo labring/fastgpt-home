@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c103-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 环境监测投研知识库建设的数据库与运维
-meta_description: 环境监测投研知识库建设的数据库与运维：环境监测投研知识库建设的数据库与运维，涵盖配置与验证建议
-keywords: 环境监测、投研知识库建设与治理、数据库与运维
+meta_title: 环境监测投研知识库建设治理：FastGPT数据库运维
+meta_description: 面向传感器记录、遥感影像、环评报告与排放台账，解析跨库字段冲突、FastGPT连接池及向量召回权衡，并给出日志排障与回归核验方法。
+keywords: FastGPT, 环境监测, 投研知识库建设与治理, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

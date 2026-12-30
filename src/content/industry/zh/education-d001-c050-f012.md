@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的业务依据查询：文档解析与�
 slug: /zh/industry/education-d001-c050-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜文档解析·依据查询
-meta_description: 围绕外籍教师聘任与课程安排的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 外籍教师聘任文档解析与分块：FastGPT参数权衡与排障
+meta_description: 聚焦外籍教师聘任合同、工作许可与课程表的多源异构解析，剖析FastGPTchunkSize与chunkSplitter在跨页表格与扫描印章PDF中的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 外籍教师聘任与课程安排的业务依据查询：文档解析与分块

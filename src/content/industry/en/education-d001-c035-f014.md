@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Enterprise Employee Skills Assess
 slug: /en/industry/education-d001-c035-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Model Setup | Evidence
-meta_description: Employee Skills: review model setup for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Model Gateway for skills Evaluation Retrieval
+meta_description: Heterogeneous filing-form conflicts, five model roles, context budget constraints, index rebuild requirements, and log-level verification for FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise skills Evaluation Evidence Retrieval, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Enterprise Employee Skills Assessment: Find Supporting Evidence

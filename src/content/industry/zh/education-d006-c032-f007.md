@@ -3,10 +3,11 @@ title: 技工院校学制教育管理的进度记录与统计核对：对话日�
 slug: /zh/industry/education-d006-c032-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 技工院校学制教育管理｜会话记录·进度核对
-meta_description: 围绕技工院校学制教育管理的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合学籍注册表、教学计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT技工院校学制教育管理：进度记录统计对话日志审计
+meta_description: 针对技工院校学籍注册、技能训练记录与毕业审核的跨单据核对痛点，剖析FastGPT对话日志审计接口的chatId分页、total消息计数与detail溯源明细的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 技工院校学制教育管理, 进度记录与统计核对, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 技工院校学制教育管理的进度记录与统计核对：对话日志与审计

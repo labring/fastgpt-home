@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c080-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 服装家纺营销内容的向量模型与索引
-meta_description: 服装家纺营销内容的向量模型与索引：服装家纺营销内容的向量模型与索引，涵盖配置与验证建议
-keywords: 服装家纺、营销内容与获客、向量模型与索引
+meta_title: 服装家纺营销内容获客：FastGPT向量索引
+meta_description: 解析POS日报、供应链台账、海关报关单等多源单据字段冲突，结合FastGPT分块参数、向量库映射与训练队列机制，给出索引重建盲区与召回异常的排障验证路径。
+keywords: FastGPT, 服装家纺, 营销内容与获客, FastGPT向量索引, MONGODB_URI, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的部署运维与应用交接：检�
 slug: /zh/industry/education-d010-c029-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜知识检索·运维交接
-meta_description: 围绕职业院校人才培养方案制定的部署运维与应用交接，说明知识库检索与召回的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校人才培养：知识库召回实操
+meta_description: 聚焦人才培养方案制定中岗位能力与课程映射的检索召回难题，剖析FastGPT多路召回参数权衡与私有化集成边界，提供日志级排障与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 部署运维与应用交接, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 职业院校人才培养方案制定的部署运维与应用交接：检索召回

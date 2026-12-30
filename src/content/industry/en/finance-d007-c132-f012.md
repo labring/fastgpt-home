@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c132-f012
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Computer Equipment
-meta_description: Model Integration and Configuration for Computer Equipment Yield Rates
+meta_title: FastGPT Model Integration and Configuration for Computer
+meta_description: Production FastGPT architecture for computer equipment yield reporting: resolve multi-source document conflicts, bind model gateway roles, tune context.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Computer Equipment Yield Reporting, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Computer Equipment Yield Rates

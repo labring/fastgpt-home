@@ -3,10 +3,11 @@ title: Sharing and Embedding for New Employee Onboarding and Training: Draft Mat
 slug: /en/industry/education-d004-c040-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Sharing & Embeds | Handover
-meta_description: Employee Onboarding: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed Architecture for Onboarding
+meta_description: Field conflicts across onboarding source documents, FastGPT share and embed parameter constraints, permission boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Material Drafting and Responsibility Handover, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for New Employee Onboarding and Training: Draft Materials and Hand Over Responsibilities

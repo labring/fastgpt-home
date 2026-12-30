@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten and Family Communication: Handle 
 slug: /en/industry/education-d009-c004-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Workflows | Multilingual
-meta_description: Family Communication: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Home-School Communication
+meta_description: FastGPT workflow orchestration for multilingual home-school communication: cross-source field conflicts, deterministic routing, variable contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Home-School Communication, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten and Family Communication: Handle Multilingual Materials and Terminology

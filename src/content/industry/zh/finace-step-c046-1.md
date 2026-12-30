@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c046-1
 page_type: 行业作业环节页
 article_section: 证券交易与服务
 is_part_of: FastGPT 技术中心
-meta_title: 融资融券的评估客户资信和授信额度：哪一部分能交给系统
-meta_description: 融资融券的评估客户资信和授信额度：哪一部分能交给系统：融资融券的评估客户资信和授信额度：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 融资融券、证券交易与服务、环节1
+meta_title: 融资融券授信工作流编排：FastGPT节点契约与单据核验
+meta_description: 拆解担保物清单跨页表头、印章遮挡日期与行情时序错位，用FastGPT的variables类型契约，拆解variables与formInputResult参数权衡与运行日志排障闭环。
+keywords: FastGPT, 融资融券, 评估客户资信和授信额度, FastGPT工作流编排, variables, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

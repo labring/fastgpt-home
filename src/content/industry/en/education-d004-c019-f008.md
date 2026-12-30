@@ -3,10 +3,11 @@ title: Workflow Orchestration for Course Selection, Timetables and Classroom All
 slug: /en/industry/education-d004-c019-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Workflows | Handover
-meta_description: Course Scheduling: review workflows for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Course Scheduling
+meta_description: Field-level constraints for FastGPT DAG workflows in course scheduling: variable type contracts, interactive branch enums, classroom ledger reconciliation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Classroom Resource Handover, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Course Selection, Timetables and Classroom Allocation: Draft Materials and Hand Over Responsibilities

@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Enrollment Records and Status Changes: 
 slug: /en/industry/education-d006-c007-f008
 page_type: 行业问题页
 application_area: education
-meta_title: School Enrollment | Workflows | Progress
-meta_description: School Enrollment: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Student Status Records
+meta_description: Field conflicts and nonstandard OCR payloads across student status documents stress FastGPT DAG routing, variable contracts, and statistical reconciliation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Status Enrollment and Transfer Records, FastGPT Workflow Orchestration, variables, responseData, enterprise RAG
 ---
 
 # Workflow Orchestration for School Enrollment Records and Status Changes: Track Progress and Check Statistics

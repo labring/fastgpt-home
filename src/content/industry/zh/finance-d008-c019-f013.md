@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c019-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 免税智能尽调报告的知识库检索与召回
-meta_description: 免税智能尽调报告的知识库检索与召回：免税智能尽调报告的知识库检索与召回，涵盖配置与验证建议
-keywords: 免税、智能尽调报告、知识库检索与召回
+meta_title: 免税智能尽调报告：FastGPT知识库召回
+meta_description: 解析海关报表、门店台账、政策文件与品牌SKU清单的非标冲突，结合FastGPT检索模式、重排、阈值与引用预算权衡，给出日志核验与回归验证方法。
+keywords: FastGPT, 免税, 智能尽调报告, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

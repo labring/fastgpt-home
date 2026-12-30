@@ -4,11 +4,12 @@ slug: /en/industry/finance-d004-c114-f005
 page_type: Industry scenario page
 article_section: Compliance and Internal Policy Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Regulatory Compliance Multi-turn Dialogue and Prompt
-meta_description: Regulatory Compliance Multi-turn Dialogue and Prompt Engineering
+meta_title: FastGPT Multi-Turn Prompts for Regulated Compliance
+meta_description: Production architecture guide for FastGPT multi-turn regulated compliance Q&A, covering heterogeneous regulatory document data risks, context truncation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Regulated Compliance Q&A on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Regulatory Compliance Multi-turn Dialogue and Prompt Engineering

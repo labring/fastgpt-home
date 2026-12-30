@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Training Provider Admissions and Inquiry Fo
 slug: /en/industry/education-d005-c043-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Vector Indexes | Versions
-meta_description: Training Admissions: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Enrollment Document Versions
+meta_description: FastGPT field conflicts across enrollment brochures and consultation records constrain chunk granularity, vector model switching, and index rebuild verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Consultation Document Versions, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Training Provider Admissions and Inquiry Follow-Up: Maintain Document Versions and Changes

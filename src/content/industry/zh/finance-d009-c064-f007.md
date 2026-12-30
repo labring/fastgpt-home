@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c064-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 影视院线研报检索的工作流编排
-meta_description: 影视院线研报检索的工作流编排：影视院线研报检索的工作流编排，涵盖配置与验证建议。
-keywords: 影视院线、研报检索与问答、工作流编排
+meta_title: 影视院线研报检索的FastGPT工作流编排与多源核对实践
+meta_description: 围绕院线日报、票房导出、排期日志与备案公示，解析跨页表头、印章遮挡、编码错位及时点差异下的FastGPT DAG编排、variables契约、交互挂起与日志回归核验。
+keywords: FastGPT, 影视院线, 研报检索与问答, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

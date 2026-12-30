@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Off-Campus Training Registration and Co
 slug: /en/industry/education-d005-c045-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Parsing | Versions
-meta_description: Training Compliance: review parsing for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Document Chunking for Compliance Filing Documents
+meta_description: FastGPT covers heterogeneous document chunking constraints, parsed-indexing-indexed state tradeoffs, parameter validation, and regression checks for compliance.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Filing Documents in FastGPT, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Off-Campus Training Registration and Compliance: Maintain Document Versions and Changes

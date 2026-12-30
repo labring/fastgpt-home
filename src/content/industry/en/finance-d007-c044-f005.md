@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c044-f005
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Commercial
-meta_description: Multi-turn Dialogue and Prompt Engineering for Commercial Property Yield Rates
+meta_title: FastGPT Multi-Turn Prompts for Commercial Property Yield
+meta_description: Production FastGPT architecture guide for commercial property yield workflows: covers contract OCR conflict resolution, multi-turn context tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Property Yield Calculations, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Commercial Property Yield Rates

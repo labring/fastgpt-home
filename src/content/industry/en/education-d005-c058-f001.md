@@ -3,10 +3,11 @@ title: HTTP Integrations for Research Project Task Agreement Signing: Maintain D
 slug: /en/industry/education-d005-c058-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | HTTP | Versions
-meta_description: Research Agreements: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Task Book Versioning Architecture
+meta_description: Field-level conflict control for multi-source task book documents via FastGPT HTTP nodes: version identity, contract checks, false-success detection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Book Signing, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Research Project Task Agreement Signing: Maintain Document Versions and Changes

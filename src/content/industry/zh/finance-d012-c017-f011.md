@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c017-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光学光电子营销内容的文档解析与分块
-meta_description: 光学光电子营销内容的文档解析与分块：光学光电子营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 光学光电子、营销内容与获客、文档解析与分块
+meta_title: 光学光电子营销内容获客：FastGPT文档解析分块
+meta_description: 聚焦协会报告跨页表头、供应商产能截图、新品参数与专利公报等异构单据，拆解FastGPT三态索引、chunkSize与chunkSplitter权衡，给出日志核验与回归路径。
+keywords: FastGPT, 光学光电子, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

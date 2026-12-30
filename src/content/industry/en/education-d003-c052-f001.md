@@ -3,10 +3,11 @@ title: HTTP Integrations for College Admissions and Application Placement: Handl
 slug: /en/industry/education-d003-c052-f001
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | HTTP | Intake
-meta_description: College Admissions: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node for Admissions Filing Q&A Intake
+meta_description: Field-level HTTP constraints for FastGPT workflow nodes handling admissions plan, filing rule, roster, and withdrawal records, with log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Filing Q&A Intake and Missing-Field Follow-Up, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for College Admissions and Application Placement: Handle Questions and Collect Missing Information

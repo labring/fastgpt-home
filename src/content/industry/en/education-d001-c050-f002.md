@@ -3,10 +3,11 @@ title: Context and Token Budgets for Foreign Teacher Recruitment and Course Sche
 slug: /en/industry/education-d001-c050-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Context & Tokens | Evidence
-meta_description: Foreign Teachers: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Token Budgeting for Faculty Appointment Queries
+meta_description: Heterogeneous appointment documents challenge FastGPT context assembly. Token budgets for maxContext, quoteMaxToken, and maxResponse require field-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Faculty Appointment Queries in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Foreign Teacher Recruitment and Course Scheduling: Find Supporting Evidence

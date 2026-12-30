@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Academic Journal Business Partnersh
 slug: /en/industry/education-d007-c070-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Citations | Review
-meta_description: Journal Partnerships: review citations for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Journal Cooperation Records
+meta_description: Engineering guide to FastGPT retrieval citation provenance for journal cooperation documents: heterogeneous field conflicts, quoteList and detail output.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Cooperation Management, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Academic Journal Business Partnerships: Trace Exceptions and Review Results

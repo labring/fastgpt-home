@@ -3,10 +3,11 @@ title: HTTP Integrations for Student Discipline and Appeals: Manage Authorized A
 slug: /en/industry/education-d008-c023-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | HTTP | Access
-meta_description: Student Appeals: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface: Disciplinary Appeal Processing
+meta_description: Engineering guide for FastGPT HTTP nodes in student disciplinary appeals: cross-source field conflicts, non-standard OCR parsing, parameter trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Processing, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Student Discipline and Appeals: Manage Authorized Access and External Services

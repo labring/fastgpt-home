@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c136-f011
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Precious Metals Research
-meta_description: Document Parsing and Chunking for Precious Metals Research Report Retrieval
+meta_title: FastGPT Precious Metals Doc Parsing & Chunking Guide
+meta_description: Production-grade FastGPT architecture guide for precious metals research retrieval, covering heterogeneous document parsing, chunk parameter tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Precious Metals Research Report Retrieval on FastGPT, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Precious Metals Research Report Retrieval

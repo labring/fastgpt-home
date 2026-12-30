@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c089-f008
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Oil and Gas Extraction
-meta_description: Tool Calling and Plugins for Oil and Gas Extraction Marketing Content
+meta_title: FastGPT Tool Calling for Oil & Gas Marketing Workflows
+meta_description: Production-grade FastGPT architecture guide for oil and gas marketing content: covers heterogeneous well data conflicts, functionCall tool triggering.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Oil & Gas Marketing Content Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Oil and Gas Extraction Marketing Content

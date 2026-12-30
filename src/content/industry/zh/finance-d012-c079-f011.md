@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c079-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 普钢营销内容的文档解析与分块
-meta_description: 普钢营销内容的文档解析与分块：普钢营销内容的文档解析与分块，涵盖配置与验证建议。
-keywords: 普钢、营销内容与获客、文档解析与分块
+meta_title: 普钢营销内容获客：FastGPT文档解析分块
+meta_description: 面向螺纹钢行情日报、供需报告、产销台账与报价单，梳理跨页表头、印章遮挡、条款时效和口径冲突下的 FastGPT 解析、chunkSize 切分、索引状态核验与排障方法。
+keywords: FastGPT, 普钢, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

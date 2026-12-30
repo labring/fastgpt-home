@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c002-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专业服务研报检索的引用来源与溯源
-meta_description: 专业服务研报检索的引用来源与溯源：专业服务研报检索的引用来源与溯源，涵盖配置与验证建议
-keywords: 专业服务、研报检索与问答、引用来源与溯源
+meta_title: 专业服务研报检索问答：FastGPT引用溯源
+meta_description: 围绕研报、监管文件、公告、调研纪要与数据库导出表，拆解FastGPT跨页表头、废止条款及口径错位下的quoteList溯源链路、参数权衡、日志排障与回归核验。
+keywords: FastGPT, 专业服务, 研报检索与问答, FastGPT引用溯源, quoteList, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

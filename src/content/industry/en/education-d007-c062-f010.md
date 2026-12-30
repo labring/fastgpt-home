@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Research Ethics Review: Trace Excep
 slug: /en/industry/education-d007-c062-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Citations | Review
-meta_description: Research Ethics: review citations for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Ethics Audit Trails
+meta_description: Field conflicts and heterogeneous provenance breaks in ethics review documents, FastGPT retrieval node quoteList and clipping parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Audits in FastGPT, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Research Ethics Review: Trace Exceptions and Review Results

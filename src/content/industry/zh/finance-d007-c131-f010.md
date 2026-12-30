@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c131-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 装修装饰收益率的数据库与运维
-meta_description: 装修装饰收益率的数据库与运维：装修装饰收益率的数据库与运维，涵盖配置与验证建议。
-keywords: 装修装饰、收益率与行情日报播报、数据库与运维
+meta_title: 装修装饰收益率行情日报播报：FastGPT数据库运维
+meta_description: 围绕招投标公告、施工日志、报价库与结算台账冲突，拆解FastGPT私有化部署中MongoDB、pgvector、Redis连接池权衡及备份排障验证。
+keywords: FastGPT, 装修装饰, 收益率与行情日报播报, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

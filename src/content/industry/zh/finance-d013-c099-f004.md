@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c099-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 燃气融资日报的向量模型与索引
-meta_description: 燃气融资日报的向量模型与索引：燃气融资日报的向量模型与索引，涵盖配置与验证建议。
-keywords: 燃气、融资日报、向量模型与索引
+meta_title: 燃气融资日报：FastGPT向量索引
+meta_description: 围绕燃气财报、管网台账、气源价格与政策文件，解析跨页表头、口径冲突、缩写混用下的FastGPT分块索引、向量库映射、模型重建盲区及日志核验方法。
+keywords: FastGPT, 燃气, 融资日报, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c018-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光模块智能尽调报告的文档解析与分块
-meta_description: 光模块智能尽调报告的文档解析与分块：光模块智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 光模块、智能尽调报告、文档解析与分块
+meta_title: 光模块智能尽调报告：FastGPT文档解析分块
+meta_description: 围绕规格书跨页表头、集采公示印章遮挡、研报图表与出货时序错位，梳理FastGPT三态索引、chunkSize与chunkSplitter权衡及日志核验路径。
+keywords: FastGPT, 光模块, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

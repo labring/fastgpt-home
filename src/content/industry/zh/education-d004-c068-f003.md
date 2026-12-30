@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的材料起草与责任交接：分享�
 slug: /zh/industry/education-d004-c068-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜分享嵌入·起草交接
-meta_description: 围绕期刊三审三校与编校质量的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊三审三校与编校质量：材料起草责任分享与嵌入
+meta_description: 聚焦三审单与付印清样跨单据核对，剖析FastGPT免登录分享下shareId与customUid的鉴权边界、QPM限流与原文暴露风险，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 期刊三审三校与编校质量的材料起草与责任交接：分享与嵌入

@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Graduate Employment Contracts and D
 slug: /en/industry/education-d003-c027-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Citations | Intake
-meta_description: Graduate Destinations: review citations for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance: Employment Q&A Architecture
+meta_description: Engineering guide for FastGPT retrieval nodes in employment Q&A: quoteList, quoteMaxToken, limit, similarity, detail, responseData, empty-array blocking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Employment Contract and Graduate Destination Q&A, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Graduate Employment Contracts and Destination Statistics: Handle Questions and Collect Missing Information

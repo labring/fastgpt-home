@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d005-c010-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 产品咨询客户服务的工具调用与插件
-meta_description: 产品咨询客户服务的工具调用与插件：产品咨询客户服务的工具调用与插件，涵盖配置与验证建议
-keywords: 产品咨询、客户服务与账户咨询、工具调用与插件
+meta_title: 产品咨询客户服务账户咨询：FastGPT工具调用插件
+meta_description: 围绕产品条款、销售规则、备案文档与咨询记录冲突，拆解FastGPT工具调用必填约束、动态鉴权、沙盒额度及日志排障回归方法，详解工具调用与插件参数约束与日志核验路径。
+keywords: FastGPT, 产品咨询, 客户服务与账户咨询, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

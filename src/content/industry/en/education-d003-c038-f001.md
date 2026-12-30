@@ -3,10 +3,11 @@ title: HTTP Integrations for Continuing Education Training Hour Recognition: Han
 slug: /en/industry/education-d003-c038-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | HTTP | Intake
-meta_description: Continuing Education: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface for Continuing Education Credit
+meta_description: Engineering guide for FastGPT HTTP request nodes in continuing education credit validation: heterogeneous document parsing, Bearer auth, offset pagination.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing Education Credit Validation, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Continuing Education Training Hour Recognition: Handle Questions and Collect Missing Information

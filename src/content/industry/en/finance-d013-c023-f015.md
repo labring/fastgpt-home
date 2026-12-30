@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c023-f015
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Military Electronics Financing
-meta_description: Deployment and Upgrade for Military Electronics Financing Daily Reports
+meta_title: FastGPT Deployment and Upgrade Architecture for Defense
+meta_description: Production FastGPT architecture guidance for defense electronics financing daily reports: covers heterogeneous document field conflicts, air-gapped mirror.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Defense Electronics Financing Daily Reports, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Military Electronics Financing Daily Reports

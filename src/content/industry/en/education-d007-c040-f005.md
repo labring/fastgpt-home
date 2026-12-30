@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for New Employee Onboarding and Train
 slug: /en/industry/education-d007-c040-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Conversation | Review
-meta_description: Employee Onboarding: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Enterprise Onboarding
+meta_description: FastGPT field conflicts across onboarding documents, memory-turn truncation, variables key pinning, maxContext assembly order, and log-level regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Onboarding Training, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for New Employee Onboarding and Training: Trace Exceptions and Review Results

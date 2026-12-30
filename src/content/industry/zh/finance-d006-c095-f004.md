@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c095-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 热力投研知识库建设的向量模型与索引
-meta_description: 热力投研知识库建设的向量模型与索引：热力投研知识库建设的向量模型与索引，涵盖配置与验证建议
-keywords: 热力、投研知识库建设与治理、向量模型与索引
+meta_title: 热力投研知识库建设治理：FastGPT向量索引
+meta_description: 围绕管网监测、能耗结算、监管台账与缴费记录的口径冲突，拆解FastGPT分块参数、双库索引链路及模型切换盲区，给出日志核验与回归排障方法。
+keywords: FastGPT, 热力, 投研知识库建设与治理, FastGPT向量索引, MONGODB_URI, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

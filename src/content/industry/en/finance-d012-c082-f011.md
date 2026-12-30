@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c082-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Aquaculture Marketing
-meta_description: Document Parsing and Chunking for Aquaculture Marketing Content
+meta_title: FastGPT Aquaculture Document Parsing & Chunking Guide
+meta_description: Production FastGPT architecture guide for aquaculture marketing content: multi-source document parsing, three-state indexing, chunk parameter trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Aquaculture Marketing Content on FastGPT, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Aquaculture Marketing Content

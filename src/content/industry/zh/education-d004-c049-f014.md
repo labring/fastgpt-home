@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的材料起草与责任交接：模型�
 slug: /zh/industry/education-d004-c049-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜模型配置·起草交接
-meta_description: 围绕国际学生招生与学籍管理的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国际学生招生与学：模型接入配置实操
+meta_description: 聚焦录取通知书与签证表跨表冲突，拆解FastGPT五类模型绑定、maxContext与toolChoice制约，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 材料起草与责任交接, FastGPT模型接入配置, maxContext, quoteMaxToken
 ---
 
 # 国际学生招生与学籍管理的材料起草与责任交接：模型接入与配置

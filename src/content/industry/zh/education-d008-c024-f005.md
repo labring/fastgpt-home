@@ -3,10 +3,11 @@ title: 研究生招生复试录取的授权访问与对外服务：多轮对话�
 slug: /zh/industry/education-d008-c024-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生招生复试录取｜多轮对话·授权访问
-meta_description: 围绕研究生招生复试录取的授权访问与对外服务，说明多轮对话与提示词的配置前提与核对动作，结合复试方案、考生成绩表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT研究生招生复试录取：授权访问对外多轮对话编排
+meta_description: 聚焦复试方案、成绩表与调剂名单的跨表核验，剖析FastGPT记忆轮数截取与variables固化主键的权衡，给出日志定位与回归验证的工程路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生招生复试录取, 授权访问与对外服务, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 研究生招生复试录取的授权访问与对外服务：多轮对话与提示词

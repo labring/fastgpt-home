@@ -3,10 +3,11 @@ title: Citations and Source Traceability for College Entrance Exam Application E
 slug: /en/industry/education-d007-c051-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Citations | Review
-meta_description: Entrance Exam Eligibility: review citations for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Gaokao Eligibility Audits
+meta_description: Covers FastGPT citation traceability in enterprise workloads, detailing quoteList constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Gaokao Registration Eligibility Audits, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for College Entrance Exam Application Eligibility: Trace Exceptions and Review Results

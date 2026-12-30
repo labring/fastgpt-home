@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c055-f012
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Air Governance
-meta_description: Model Integration and Configuration for Air Governance Revenue Yield
+meta_title: FastGPT Air Governance Yield Model Configuration Guide
+meta_description: Production FastGPT architecture guidance for time-aligned emission data ingestion, role-bound model channel routing, field-level daily report validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Air Governance Yield Calculation Workflows, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Air Governance Revenue Yield

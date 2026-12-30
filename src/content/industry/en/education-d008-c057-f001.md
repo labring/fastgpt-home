@@ -3,10 +3,11 @@ title: HTTP Integrations for National Key Research and Development Applications:
 slug: /en/industry/education-d008-c057-f001
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | HTTP | Access
-meta_description: National R&D Grants: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface Architecture for National Key R&D
+meta_description: Heterogeneous payload parsing, Bearer header binding, offset pagination, customUid idempotency, and false-success log diagnosis for FastGPT workflow HTTP.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National Key R&D Program Grant Submission, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for National Key Research and Development Applications: Manage Authorized Access and External Services

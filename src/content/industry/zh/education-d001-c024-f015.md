@@ -3,10 +3,11 @@ title: 研究生招生复试录取的业务依据查询：知识库检索与召�
 slug: /zh/industry/education-d001-c024-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生招生复试录取｜知识检索·依据查询
-meta_description: 围绕研究生招生复试录取的业务依据查询，说明知识库检索与召回的配置前提与核对动作，结合复试方案、考生成绩表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生招生复试录取业务依据查询：FastGPT知识库召回
+meta_description: 聚焦复试方案、成绩表与调剂名单的跨单据核对，剖析FastGPTsearchMode、similarity、limit与quoteMaxToken在混合检索中的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生招生复试录取, 业务依据查询, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 研究生招生复试录取的业务依据查询：知识库检索与召回

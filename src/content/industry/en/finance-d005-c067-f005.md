@@ -4,11 +4,12 @@ slug: /en/industry/finance-d005-c067-f005
 page_type: Industry scenario page
 article_section: Customer Service and Account Enquiries
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompting for Complaint Ticket
-meta_description: Multi-turn Dialogue and Prompting for Complaint Ticket Customer Service
+meta_title: FastGPT Architecture Guide for Insurance Complaint Ticket
+meta_description: Production FastGPT design for insurance complaint workflows: multi-source field alignment, context truncation, variable binding, OCR handling.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Insurance Complaint Ticket Multi-Turn Dialogue and Prompt, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompting for Complaint Ticket Customer Service

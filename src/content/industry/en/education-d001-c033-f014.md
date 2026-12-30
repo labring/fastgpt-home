@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Vocational College Skills Competi
 slug: /en/industry/education-d001-c033-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Model Setup | Evidence
-meta_description: Skills Competitions: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Competition Evidence Queries
+meta_description: Field conflicts across competition regulations and registration forms, FastGPT model role binding, context and token limits, index rebuilds.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Evidence Queries, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Vocational College Skills Competition Organization: Find Supporting Evidence

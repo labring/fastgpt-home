@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Compulsory Education Dropout Prevention: Mai
 slug: /en/industry/education-d005-c009-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Retrieval | Versions
-meta_description: Dropout Prevention: review retrieval for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Dropout Prevention Knowledge Bases
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout Prevention Records, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Compulsory Education Dropout Prevention: Maintain Document Versions and Changes

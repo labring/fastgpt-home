@@ -3,10 +3,11 @@ title: 科研伦理审查的资料版本与变更维护：知识库检索与召�
 slug: /zh/industry/education-d005-c062-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 科研伦理审查｜知识检索·版本维护
-meta_description: 围绕科研伦理审查的资料版本与变更维护，说明知识库检索与召回的配置前提与核对动作，结合伦理审查申请、知情同意书模板确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研伦理审查资料版本变更维护：FastGPT知识库召回
+meta_description: 针对伦理审查申请、知情同意书与批件变更，剖析FastGPT多路检索中searchMode、similarity与quoteMaxToken的制约关系，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研伦理审查, 资料版本与变更维护, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 科研伦理审查的资料版本与变更维护：知识库检索与召回

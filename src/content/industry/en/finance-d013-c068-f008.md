@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c068-f008
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Investment Platform Financing
-meta_description: Tool Calling and Plugins for Investment Platform Financing Daily Reports
+meta_title: FastGPT Tool Calling for Investment Daily Report Workflows
+meta_description: Production-grade FastGPT architecture guide covering multi-source document alignment, functionCall decision chains, dynamic variable authentication.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Investment Daily Report Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Investment Platform Financing Daily Reports

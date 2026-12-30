@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational Training Subsidy Applications: Track Pro
 slug: /en/industry/education-d006-c037-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | HTTP | Progress
-meta_description: Training Subsidies: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface: Subsidy Progress & Reconciliation
+meta_description: FastGPT HTTP node architecture for vocational subsidy reconciliation: multi-source document conflicts, auth constraints, pagination idempotency.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Progress Recording and Statistical, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational Training Subsidy Applications: Track Progress and Check Statistics

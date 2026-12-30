@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c091-f007
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Consumer Building Materials
-meta_description: Workflow Orchestration for Consumer Building Materials Marketing Content
+meta_title: FastGPT Workflow Orchestration for Consumer Building
+meta_description: Production-grade FastGPT workflow design for consumer building materials marketing: resolve multi-source field ambiguity, enforce DAG contracts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Consumer Building Materials Marketing Content, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Consumer Building Materials Marketing Content

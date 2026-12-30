@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c122-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 股份制银行融资日报的向量模型与索引
-meta_description: 股份制银行融资日报的向量模型与索引：股份制银行融资日报的向量模型与索引，涵盖配置与验证建议
-keywords: 股份制银行、融资日报、向量模型与索引
+meta_title: 股份制银行融资日报：FastGPT向量索引
+meta_description: 解析研报、监管文件、行情表跨页表头与版本冲突，结合FastGPT分块参数、双库映射及重建窗口盲区，给出融资日报向量索引排障核验路径。
+keywords: FastGPT, 股份制银行, 融资日报, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

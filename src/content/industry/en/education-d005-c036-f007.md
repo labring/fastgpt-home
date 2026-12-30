@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Professional Qualification Exam
 slug: /en/industry/education-d005-c036-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Chat Records | Versions
-meta_description: Professional Exams: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Chat Log Auditing for Professional Qualification
+meta_description: FastGPT engineering guide for auditing document versions and change maintenance across registration review pipelines, covering pagination, log storage isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration Review, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Professional Qualification Exam Applications: Maintain Document Versions and Changes

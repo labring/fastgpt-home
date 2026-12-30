@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c117-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 纺织制造融资日报的文档解析与分块
-meta_description: 纺织制造融资日报的文档解析与分块：纺织制造融资日报的文档解析与分块，涵盖配置与验证建议
-keywords: 纺织制造、融资日报、文档解析与分块
+meta_title: 纺织制造融资日报：FastGPT文档解析分块
+meta_description: 面向纺联月报、海关报关单、上市纺企公告与原料报价单，拆解跨页表头、印章遮挡、编码口径冲突下的FastGPT分块参数权衡、三态索引核验与融资日报排障路径。
+keywords: FastGPT, 纺织制造, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

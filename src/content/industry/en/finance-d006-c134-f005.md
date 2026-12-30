@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c134-f005
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Condiment
-meta_description: Multi-turn Dialogue and Prompt Engineering for Condiment Investment Research Knowledge Base Construction
+meta_title: FastGPT Architecture Guide for Condiment Investment
+meta_description: Production-grade FastGPT architecture guidance for condiment investment research knowledge bases, covering cross-page table risks, context boundary design.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Condiment Investment Research Knowledge Base Multi-Turn Dialogue, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Condiment Investment Research Knowledge Base Construction

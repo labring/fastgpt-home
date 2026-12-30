@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c102-f014
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Special Steel Marketing Content
-meta_description: Forms and Interactions for Special Steel Marketing Content
+meta_title: FastGPT Interactive Form Nodes for Specialty Steel Marketing
+meta_description: Production-grade FastGPT architecture guide for specialty steel marketing workflows: covers heterogeneous document field mismatch risks, suspended form.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Specialty Steel Marketing Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and Interactions for Special Steel Marketing Content

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d004-c051-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 处罚案例合规的文档解析与分块
-meta_description: 处罚案例合规的文档解析与分块：处罚案例合规的文档解析与分块，涵盖配置与验证建议。
-keywords: 处罚案例、合规与内部制度问答、文档解析与分块
+meta_title: 处罚案例合规内部制度问答：FastGPT文档解析分块
+meta_description: 面向监管通报、处罚决定书与内部记录的字段冲突、扫描遮挡和条款并存问题，拆解FastGPT解析链路、分块参数权衡、三态索引核验及上线排障方法。
+keywords: FastGPT, 处罚案例, 合规与内部制度问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

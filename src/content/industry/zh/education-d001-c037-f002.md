@@ -3,10 +3,11 @@ title: 职业培训补贴申领的业务依据查询：上下文与 token
 slug: /zh/industry/education-d001-c037-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 职业培训补贴申领｜上下文·依据查询
-meta_description: 围绕职业培训补贴申领的业务依据查询，说明上下文与 token的配置前提与核对动作，结合培训开班备案、签到记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业培训补贴申领：上下文与Token实操
+meta_description: 聚焦开班备案、签到记录与补贴目录的跨表核对，拆解FastGPTmaxContext、quoteMaxToken与maxResponse的预算博弈，给出日志定位与回归验证的工程方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业培训补贴申领, 业务依据查询, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 职业培训补贴申领的业务依据查询：上下文与 token

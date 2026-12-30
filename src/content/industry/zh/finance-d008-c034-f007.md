@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c034-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 医疗器械智能尽调报告的工作流编排
-meta_description: 医疗器械智能尽调报告的工作流编排：医疗器械智能尽调报告的工作流编排，涵盖配置与验证建议
-keywords: 医疗器械、智能尽调报告、工作流编排
+meta_title: 医疗器械智能尽调报告的FastGPT工作流编排实战
+meta_description: 围绕注册证、临床试验报告、医保目录与厂商管线公告，拆解FastGPT DAG编排中的variables契约、交互挂起与确定性路由权衡，并给出日志报文排障与回归核验方法。
+keywords: FastGPT, 医疗器械, 智能尽调报告, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

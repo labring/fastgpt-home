@@ -3,10 +3,11 @@ title: Workflow Orchestration for Graduate Admissions Interviews and Selection: 
 slug: /en/industry/education-d006-c024-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Workflows | Progress
-meta_description: Graduate Admissions: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Admissions Review
+meta_description: Field contracts, DAG branch routing, and pre-release regression checks for FastGPT workflows reconciling graduate admissions scores, adjustment lists.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Review, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Graduate Admissions Interviews and Selection: Track Progress and Check Statistics

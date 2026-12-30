@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c057-f007
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Small Home Appliance Marketing
-meta_description: Workflow Orchestration for Small Home Appliance Marketing Content
+meta_title: FastGPT Workflow Orchestration for Small Home Appliance
+meta_description: Production-grade FastGPT workflow guidance for small home appliance marketing, covering multi-source data mismatch, DAG state handling, launch validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Small Home Appliance Marketing Content, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Small Home Appliance Marketing Content

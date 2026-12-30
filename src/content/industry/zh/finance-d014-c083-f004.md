@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c083-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水务财报分析的向量模型与索引
-meta_description: 水务财报分析的向量模型与索引：水务财报分析的向量模型与索引，涵盖配置与验证建议。
-keywords: 水务、财报分析与报告生成、向量模型与索引
+meta_title: 水务财报分析报告生成：FastGPT向量索引
+meta_description: 围绕SCADA记录、供水台账、月报表与招投标文件，解析单位混用、跨页表头、跨表金额冲突下的FastGPT分块参数、向量索引同步及日志核验方法。
+keywords: FastGPT, 水务, 财报分析与报告生成, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

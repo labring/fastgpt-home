@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Course Selection, Timetables and Classroom 
 slug: /en/industry/education-d005-c019-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Vector Indexes | Versions
-meta_description: Course Scheduling: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Course Scheduling Documents
+meta_description: Heterogeneous scheduling documents, FastGPT index queue constraints, and pgvector mapping trade-offs: field-level verification of parsed and indexed states.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Classroom Resource Allocation, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Course Selection, Timetables and Classroom Allocation: Maintain Document Versions and Changes

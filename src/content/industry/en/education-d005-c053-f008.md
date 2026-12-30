@@ -3,10 +3,11 @@ title: Workflow Orchestration for College Admissions Health Examination Organiza
 slug: /en/industry/education-d005-c053-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Workflows | Versions
-meta_description: Admissions Health Exams: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Version Baselines for Admissions Physicals
+meta_description: Engineering guide to FastGPT DAG workflows for admissions physical examination records: version baselines, deterministic branch routing, enum exits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Admissions Physical Examination Workflows, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for College Admissions Health Examination Organization: Maintain Document Versions and Changes

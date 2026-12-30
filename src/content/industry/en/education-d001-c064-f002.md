@@ -3,10 +3,11 @@ title: Context and Token Budgets for University Laboratory Safety Classification
 slug: /en/industry/education-d001-c064-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Context & Tokens | Evidence
-meta_description: Lab Safety Categories: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context and Token Budgeting for Lab Safety Queries
+meta_description: Field conflicts across classification tables and hazard inventories, FastGPT context and token trade-offs, and log-driven verification of truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Safety Classification Queries in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for University Laboratory Safety Classification: Find Supporting Evidence

@@ -3,10 +3,11 @@ title: Workflow Orchestration for College Entrance Exam Application Eligibility:
 slug: /en/industry/education-d007-c051-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Workflows | Review
-meta_description: Entrance Exam Eligibility: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Eligibility Review Workflow Architecture
+meta_description: FastGPT DAG orchestration for exam eligibility review: cross-source field conflicts, variable contracts, suspended human recheck.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Registration Eligibility Review, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for College Entrance Exam Application Eligibility: Trace Exceptions and Review Results

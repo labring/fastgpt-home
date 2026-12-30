@@ -4,11 +4,12 @@ slug: /en/industry/finance-d011-c027-f011
 page_type: Industry scenario page
 article_section: In-App Natural Language Search
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for In-Client Natural
-meta_description: Document Parsing and Chunking for In-Client Natural Language Retrieval (Feature Entry)
+meta_title: FastGPT Document Chunking for In-Terminal Natural Language
+meta_description: Covers FastGPT document parsing, chunking, three-state indexing, and pre-launch verification for production in-terminal natural language retrieval.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, In-Terminal Natural Language Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for In-Client Natural Language Retrieval (Feature Entry)

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Budget Adjustments and Reimbursement:
 slug: /en/industry/education-d003-c059-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Workflows | Intake
-meta_description: Research Finance: review workflows for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Research Budget
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing formInputResult constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Budget Adjustment and Reimbursement Intake with, FastGPT Workflow Orchestration, formInputResult, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Budget Adjustments and Reimbursement: Handle Questions and Collect Missing Information

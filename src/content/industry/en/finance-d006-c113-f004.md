@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c113-f004
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Baijiu Investment Research
-meta_description: Vector Models and Indexing for Baijiu Investment Research Knowledge Base Construction
+meta_title: FastGPT Vector Indexing for Baijiu Investment Research
+meta_description: Production FastGPT architecture for baijiu research knowledge bases: heterogeneous document parsing, chunking tradeoffs, index sync, field constraints.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Baijiu Investment Research Knowledge Bases, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Baijiu Investment Research Knowledge Base Construction

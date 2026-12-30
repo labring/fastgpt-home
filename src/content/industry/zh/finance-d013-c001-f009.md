@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c001-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: IT 服务融资日报的引用来源与溯源
-meta_description: IT 服务融资日报的引用来源与溯源：IT 服务融资日报的引用来源与溯源，涵盖配置与验证建议
-keywords: IT 服务、融资日报、引用来源与溯源
+meta_title: IT 服务融资日报：FastGPT引用溯源
+meta_description: 面向IT厂商文档、运维日志、财报与评测报告的融资日报溯源，解析FastGPT异构字段冲突、版本时序与引用截断权衡，给出quoteList空数组阻断、角标映射及日志回归方法。
+keywords: FastGPT, IT 服务, 融资日报, FastGPT引用溯源, quoteList, limit
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

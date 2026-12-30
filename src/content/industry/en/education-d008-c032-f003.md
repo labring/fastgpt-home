@@ -3,10 +3,11 @@ title: Sharing and Embedding for Technical College Program Management: Manage Au
 slug: /en/industry/education-d008-c032-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Sharing & Embeds | Access
-meta_description: Technical Colleges: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed Architecture for Academic Records
+meta_description: FastGPT share and embed architecture for technical school academic records: cross-document reconciliation conflicts, shareId and customUid authorization.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Technical School Academic Management, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Technical College Program Management: Manage Authorized Access and External Services

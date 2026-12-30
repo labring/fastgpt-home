@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten Safety and Emergency Drills: Coor
 slug: /en/industry/education-d010-c005-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Workflows | Operations
-meta_description: Kindergarten Safety: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Kindergarten Safety
+meta_description: Deploy FastGPT workflows for kindergarten safety inspections and drills: resolve cross-form field conflicts, enforce DAG parameter contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety and Emergency Drills, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten Safety and Emergency Drills: Coordinate Operations and Application Handover

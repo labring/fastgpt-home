@@ -3,10 +3,11 @@ title: 期刊出版许可与年度核验的材料起草与责任交接：分享�
 slug: /zh/industry/education-d004-c069-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊出版许可与年度核验｜分享嵌入·起草交接
-meta_description: 围绕期刊出版许可与年度核验的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合期刊出版许可证、年度核验表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊出版许可与年度核验：材料起草责任分享与嵌入
+meta_description: 期刊出版许可与年度核验材料起草交接中，免登录分享与嵌入的权限边界、QPM配额与原文暴露风险，结合FastGPTshareId、customUid、detail。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊出版许可与年度核验, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 期刊出版许可与年度核验的材料起草与责任交接：分享与嵌入

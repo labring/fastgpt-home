@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c083-f004
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Water Utility Financial
-meta_description: Vector Models and Indexing for Water Utility Financial Report Analysis
+meta_title: FastGPT Vector Indexing for Water Utility Financial Report
+meta_description: Covers heterogeneous field conflicts, chunking trade-offs, model switch windows, and runtime verification for FastGPT deployments processing water utility.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Water Utility Financial Report Analysis, FastGPT Vector Indexing, indexing, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Water Utility Financial Report Analysis

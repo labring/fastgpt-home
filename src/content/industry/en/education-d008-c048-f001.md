@@ -3,10 +3,11 @@ title: HTTP Integrations for Sino-Foreign Education Establishment and Annual Rep
 slug: /en/industry/education-d008-c048-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | HTTP | Access
-meta_description: Joint Education: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes for Sino-Foreign Education Filing Systems
+meta_description: Field conflicts, auth headers, pagination cursors, false-success detection, and idempotency keys for FastGPT HTTP nodes integrating education regulatory.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Institution Filings and Annual, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Sino-Foreign Education Establishment and Annual Reports: Manage Authorized Access and External Services

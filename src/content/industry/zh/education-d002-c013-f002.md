@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的材料核对与差异定位：上下�
 slug: /zh/industry/education-d002-c013-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜上下文·材料核对
-meta_description: 围绕中小学教师培训学分管理的材料核对与差异定位，说明上下文与 token的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学：上下文与Token实操
+meta_description: 针对培训通知、学分认定表、参训名单与证书的跨表核对，剖析FastGPT的maxContext、quoteMaxToken与maxResponse在长单据注入时的预算博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 材料核对与差异定位, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 中小学教师培训学分管理的材料核对与差异定位：上下文 toke

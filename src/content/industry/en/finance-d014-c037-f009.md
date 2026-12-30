@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c037-f009
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Satellite
-meta_description: Citation Sources and Traceability for Satellite Communications Financial Report Analysis
+meta_title: FastGPT Citation Traceability for Satellite Communication
+meta_description: This guide covers heterogeneous satellite ephemeris and spectrum document risks, FastGPT retrieval node citation array constraints, runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Satellite Communication Financial Report Analysis, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Satellite Communications Financial Report Analysis

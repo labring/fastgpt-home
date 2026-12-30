@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c100-f015
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Property Management Research
-meta_description: Deployment and Upgrade for Property Management Research Report Retrieval
+meta_title: FastGPT Property Research Retrieval Deployment Guide
+meta_description: Heterogeneous inspection, energy, and policy corpora demand strict FastGPT image sequencing, connection isolation, and migration ordering to keep research.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Property Management Research, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Property Management Research Report Retrieval

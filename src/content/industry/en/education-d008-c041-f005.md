@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Corporate Compliance and Safety T
 slug: /en/industry/education-d008-c041-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Conversation | Access
-meta_description: Compliance Training: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Compliance Training Architecture
+meta_description: Field conflicts across compliance training decks and exam records pollute multi-turn verification. FastGPT memory-window truncation, variables key pinning.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Compliance and Security Training, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Corporate Compliance and Safety Training: Manage Authorized Access and External Services

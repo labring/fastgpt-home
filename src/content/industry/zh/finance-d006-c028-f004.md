@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c028-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 动力煤投研知识库建设的向量模型与索引
-meta_description: 动力煤投研知识库建设的向量模型与索引：动力煤投研知识库建设的向量模型与索引，涵盖配置与验证建议
-keywords: 动力煤、投研知识库建设与治理、向量模型与索引
+meta_title: 动力煤投研知识库建设治理：FastGPT向量索引
+meta_description: 围绕秦皇岛现货报价、供需平衡表、港口库存与交割结算单，解析FastGPT跨页表头、口径错位下的分块参数权衡、索引队列状态核验及切换模型窗口期排障。
+keywords: FastGPT, 动力煤, 投研知识库建设与治理, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

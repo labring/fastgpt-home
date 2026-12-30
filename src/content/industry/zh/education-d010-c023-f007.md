@@ -3,10 +3,11 @@ title: 学生处分与申诉处理的部署运维与应用交接：对话日志�
 slug: /zh/industry/education-d010-c023-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 学生处分与申诉处理｜会话记录·运维交接
-meta_description: 围绕学生处分与申诉处理的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合违纪事实材料、处分决定书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生处分与申诉处理：部署运维应用对话日志审计
+meta_description: 聚焦处分申诉单据跨表冲突与程序正当性核验，拆解FastGPT对话审计接口分页参数与日志库拆分决策，给出报文级排障与回归验证路径，拆解chatId与total参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生处分与申诉处理, 部署运维与应用交接, FastGPT对话日志审计, chatId, total
 ---
 
 # 学生处分与申诉处理的部署运维与应用交接：对话日志与审计

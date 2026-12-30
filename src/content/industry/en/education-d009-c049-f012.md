@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for International Student Admissions and En
 slug: /en/industry/education-d009-c049-f012
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Parsing | Multilingual
-meta_description: International Students: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Document Chunking for Multilingual Admissions
+meta_description: Heterogeneous admissions documents, cross-page tables, and clause hierarchies under FastGPT parsing pipelines: chunk parameter constraints, index state.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Admissions and Student Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for International Student Admissions and Enrollment Records: Handle Multilingual Materials and Terminology

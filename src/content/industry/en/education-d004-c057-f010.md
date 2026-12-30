@@ -3,10 +3,11 @@ title: Citations and Source Traceability for National Key Research and Developme
 slug: /en/industry/education-d004-c057-f010
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Citations | Handover
-meta_description: National R&D Grants: review citations for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for R&D Proposal Drafting
+meta_description: Covers FastGPT citation traceability in enterprise workloads, detailing quoteList constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National Key R&D Program Proposal Drafting on, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citations and Source Traceability for National Key Research and Development Applications: Draft Materials and Hand Over Responsibilities

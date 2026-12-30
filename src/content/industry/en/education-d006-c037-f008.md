@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational Training Subsidy Applications: Trac
 slug: /en/industry/education-d006-c037-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Workflows | Progress
-meta_description: Training Subsidies: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Subsidy Reconciliation
+meta_description: FastGPT field conflicts across heterogeneous subsidy documents, DAG branch routing with typed variables, node-level engineering constraints, and log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Progress Records and Statistical, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational Training Subsidy Applications: Track Progress and Check Statistics

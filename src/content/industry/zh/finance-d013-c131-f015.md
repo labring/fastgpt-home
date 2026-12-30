@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c131-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 装修装饰融资日报的部署与升级
-meta_description: 装修装饰融资日报的部署与升级：装修装饰融资日报的部署与升级，涵盖配置与验证建议。
-keywords: 装修装饰、融资日报、部署与升级
+meta_title: 装修装饰融资日报：FastGPT私有部署升级
+meta_description: 围绕招投标公告、施工日志、报价库与结算台账冲突，拆解FastGPT私有化部署、镜像对齐、迁移顺序及日志报文核验路径，拆解MONGODB_URI与PG_URL参数权衡与运行日志排障闭环。
+keywords: FastGPT, 装修装饰, 融资日报, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

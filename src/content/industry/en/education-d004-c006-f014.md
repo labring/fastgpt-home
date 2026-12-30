@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Kindergarten Operations and Quali
 slug: /en/industry/education-d004-c006-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Model Setup | Handover
-meta_description: Kindergarten Quality: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Access for Self-Assessment Drafting
+meta_description: Covers FastGPT model configuration in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment Drafting, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Kindergarten Operations and Quality Self-Assessment: Draft Materials and Hand Over Responsibilities

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Adult College Entrance Applications and Admi
 slug: /en/industry/education-d009-c055-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Retrieval | Multilingual
-meta_description: Adult Admissions: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for Adult Education Exam Registration
+meta_description: Production guide for FastGPT knowledge base retrieval in adult education exam registration: cross-source field conflicts, multi-route recall parameters.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Education Exam Registration and Admission, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Adult College Entrance Applications and Admissions: Handle Multilingual Materials and Terminology

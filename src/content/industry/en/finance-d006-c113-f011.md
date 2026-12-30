@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c113-f011
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Baijiu Investment
-meta_description: Document Parsing and Chunking for Baijiu Investment Research Knowledge Base Construction
+meta_title: FastGPT Document Chunking for Baijiu Investment Research
+meta_description: Covers cross-source field conflicts, FastGPT server-side parsing pipelines, three-state indexing, chunk parameter trade-offs, and runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Baijiu Investment Research Knowledge Bases, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Baijiu Investment Research Knowledge Base Construction

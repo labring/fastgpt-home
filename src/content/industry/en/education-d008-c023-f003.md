@@ -3,10 +3,11 @@ title: Sharing and Embedding for Student Discipline and Appeals: Manage Authoriz
 slug: /en/industry/education-d008-c023-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Sharing & Embeds | Access
-meta_description: Student Appeals: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links for Disciplinary Case Records
+meta_description: FastGPT field conflicts across disciplinary evidence and appeal documents, shareId lifecycle controls, detail exposure limits, and log-based regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Processing, FastGPT Share & Web Embed, shareId, detail, enterprise RAG
 ---
 
 # Sharing and Embedding for Student Discipline and Appeals: Manage Authorized Access and External Services

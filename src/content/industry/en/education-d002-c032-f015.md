@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Technical College Program Management: Compar
 slug: /en/industry/education-d002-c032-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Retrieval | Checks
-meta_description: Technical Colleges: review retrieval for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Academic Records: Conflict Resolution
+meta_description: Engineering guide for FastGPT retrieval pipelines handling heterogeneous academic documents: cross-table field conflicts, multi-route recall merging.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Technical College Academic Records, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Technical College Program Management: Compare Documents and Locate Differences

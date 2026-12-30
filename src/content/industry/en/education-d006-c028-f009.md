@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Vocational College Program Registration: Track
 slug: /en/industry/education-d006-c028-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Tool Calls | Progress
-meta_description: Vocational Programs: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calls for Vocational Program Filing
+meta_description: FastGPT tool-call architecture for vocational program filing: cross-source field conflicts, parameter constraints, sandbox plugin limits, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational College Program Filing, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Vocational College Program Registration: Track Progress and Check Statistics

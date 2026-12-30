@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c100-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 物业管理研报检索的向量模型与索引
-meta_description: 物业管理研报检索的向量模型与索引：物业管理研报检索的向量模型与索引，涵盖配置与验证建议
-keywords: 物业管理、研报检索与问答、向量模型与索引
+meta_title: 物业管理研报检索问答：FastGPT向量索引
+meta_description: 围绕设备巡检、能耗报表、业主反馈、招投标与监管政策，解析字段异构、扫描遮挡、版本并存下的FastGPT分块、向量索引及排障验证，详解向量模型与索引参数约束与日志核验路径。
+keywords: FastGPT, 物业管理, 研报检索与问答, FastGPT向量索引, MONGODB_URI, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

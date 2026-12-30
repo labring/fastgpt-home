@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for International Student Admission
 slug: /en/industry/education-d010-c049-f007
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Chat Records | Operations
-meta_description: International Students: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Log Auditing for Admissions Ops
+meta_description: Audit architecture for FastGPT admissions workflows: paginated conversation log retrieval, detail snapshot tracing, log-database I/O isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Admissions and Student Records, FastGPT Chat Log Auditing, chatId, responseChatItemId, enterprise RAG
 ---
 
 # Conversation Records and Traceability for International Student Admissions and Enrollment Records: Coordinate Operations and Application Handover

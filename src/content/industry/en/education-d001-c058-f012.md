@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Research Project Task Agreement Signing
 slug: /en/industry/education-d001-c058-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Parsing | Evidence
-meta_description: Research Agreements: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Task Book Evidence Queries
+meta_description: Field conflicts and non-standard structures in research task books, FastGPT three-state indexing constraints, chunk parameter matrices per document object.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Book Execution, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Research Project Task Agreement Signing: Find Supporting Evidence

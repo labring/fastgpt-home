@@ -3,10 +3,11 @@ title: 现代学徒制与订单班管理的多语资料与术语处理：工作�
 slug: /zh/industry/education-d009-c031-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 现代学徒制与订单班管理｜工作流·多语术语
-meta_description: 围绕现代学徒制与订单班管理的多语资料与术语处理，说明工作流编排的配置前提与核对动作，结合校企合作协议、订单班培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 现代学徒制订单班多语术语工作流编排与FastGPT参数契约
+meta_description: 聚焦校企合作协议与培养方案的多语术语对齐，剖析FastGPT工作流中variables类型契约与selectResult分支路由的工程权衡，给出节点可达性校验与日志排障的实测路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 现代学徒制与订单班管理, 多语资料与术语处理, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 现代学徒制与订单班管理的多语资料与术语处理：工作流编排

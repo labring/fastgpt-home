@@ -3,10 +3,11 @@ title: Vector Models and Indexes for University Laboratory Safety Classification
 slug: /en/industry/education-d009-c064-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Vector Indexes | Multilingual
-meta_description: Lab Safety Categories: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Lab Safety Classification
+meta_description: Covers FastGPT vector indexing in enterprise workloads, detailing MONGODB_URI constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Laboratory Safety Classification, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for University Laboratory Safety Classification: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: Workflow Orchestration for New Employee Onboarding and Training: Draft Ma
 slug: /en/industry/education-d004-c040-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Workflows | Handover
-meta_description: Employee Onboarding: review workflows for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Onboarding Workflow Orchestration Architecture
+meta_description: FastGPT field conflicts across onboarding documents, DAG suspension and variable type contracts, node parameter constraints, and log-based regression verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Material Drafting and Responsibility Handover, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for New Employee Onboarding and Training: Draft Materials and Hand Over Responsibilities

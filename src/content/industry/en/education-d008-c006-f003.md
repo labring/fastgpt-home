@@ -3,10 +3,11 @@ title: Sharing and Embedding for Kindergarten Operations and Quality Self-Assess
 slug: /en/industry/education-d008-c006-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Sharing & Embeds | Access
-meta_description: Kindergarten Quality: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share & Web Embed for Kindergarten Self-Assessment
+meta_description: Covers FastGPT share & web embed for Kindergarten Self-Assessment, detailing shareId and customUid trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Kindergarten Operations and Quality Self-Assessment: Manage Authorized Access and External Services

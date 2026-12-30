@@ -4,11 +4,12 @@ slug: /en/industry/finance-d002-c106-f008
 page_type: Industry scenario page
 article_section: Unified AI Platform and Multi-App Orchestration
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Usage Statistics Integrated AI
-meta_description: Tool Calling and Plugins for Usage Statistics Integrated AI Platforms
+meta_title: FastGPT Tool Calling for Usage Metering and Reconciliation
+meta_description: Production architecture guide for FastGPT workflow tool nodes, functionCall routing, sandbox execution boundaries, idempotent deduplication.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Unified Usage Metering and Reconciliation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Usage Statistics Integrated AI Platforms

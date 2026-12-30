@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的材料起草与责任交接：模�
 slug: /zh/industry/education-d004-c029-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜模型配置·起草交接
-meta_description: 围绕职业院校人才培养方案制定的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校人才培养：模型接入配置实操
+meta_description: 聚焦人才培养方案制定中岗位能力表与课程模块的跨单据冲突，详解FastGPT五类模型绑定、maxContext与toolChoice权衡，以及索引重建与日志排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 职业院校人才培养方案制定的材料起草与责任交接：模型接入与配置

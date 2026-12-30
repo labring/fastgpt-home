@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c093-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 游戏融资日报的工作流编排
-meta_description: 游戏融资日报的工作流编排：游戏融资日报的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 游戏、融资日报、工作流编排
+meta_title: 游戏融资日报：FastGPT工作流编排
+meta_description: 围绕版号公示、财报、渠道流水、社区舆情与研报的口径冲突，拆解FastGPT DAG编排、交互分支状态持久化、variables类型契约及运行日志排障验证路径。
+keywords: FastGPT, 游戏, 融资日报, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

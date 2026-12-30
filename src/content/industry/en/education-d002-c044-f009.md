@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Training Provider Scheduling and Lesson Record
 slug: /en/industry/education-d002-c044-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Tool Calls | Checks
-meta_description: Training Schedules: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Academic Reconciliation
+meta_description: Engineering guide for FastGPT tool calling and plugins in academic scheduling reconciliation: field conflicts, parameter constraints, sandbox limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling Reconciliation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Training Provider Scheduling and Lesson Records: Compare Documents and Locate Differences

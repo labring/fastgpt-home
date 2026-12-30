@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for College Admissions Health Examina
 slug: /en/industry/education-d008-c053-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Conversation | Access
-meta_description: Admissions Health Exams: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Prompt Assembly for Admissions Medical Records
+meta_description: Field-level authorization for admissions medical records on FastGPT: cross-table conflicts, memory truncation, variables key pinning, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Admissions Medical Examinations, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for College Admissions Health Examination Organization: Manage Authorized Access and External Services

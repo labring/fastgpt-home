@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Kindergarten Safety and Emergency Drills: H
 slug: /en/industry/education-d009-c005-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Vector Indexes | Multilingual
-meta_description: Kindergarten Safety: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Kindergarten Safety Docs
+meta_description: Heterogeneous safety records and multilingual terminology challenge vector recall in FastGPT. Chunking parameters, index queue states.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Protection and Emergency Drills, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Kindergarten Safety and Emergency Drills: Handle Multilingual Materials and Terminology

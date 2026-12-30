@@ -3,10 +3,11 @@ title: HTTP Integrations for Teacher Qualification Exams and Certification: Trac
 slug: /en/industry/education-d006-c056-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | HTTP | Progress
-meta_description: Teacher Qualifications: review HTTP for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Nodes for Teacher Qualification Verification
+meta_description: Field-level reconciliation of teacher qualification records through FastGPT HTTP nodes: heterogeneous payloads, variable binding, timeout trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Qualification Progress Tracking with HTTP, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Teacher Qualification Exams and Certification: Track Progress and Check Statistics

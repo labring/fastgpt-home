@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for College Admissions Health Examination O
 slug: /en/industry/education-d009-c053-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Parsing | Multilingual
-meta_description: Admissions Health Exams: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Document Parsing and Chunking Architecture Guide
+meta_description: Engineering guide to FastGPT parsing pipelines for admissions physical examination records: chunkSize and chunkSplitter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Physical Examination Records on FastGPT, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for College Admissions Health Examination Organization: Handle Multilingual Materials and Terminology

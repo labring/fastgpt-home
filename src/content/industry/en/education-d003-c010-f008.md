@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Timetables and After-School Scheduling:
 slug: /en/industry/education-d003-c010-f008
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Workflows | Intake
-meta_description: School Timetables: review workflows for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Timetable
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Timetable and After-School Service Q&A Intake with, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Timetables and After-School Scheduling: Handle Questions and Collect Missing Information

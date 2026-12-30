@@ -4,11 +4,12 @@ slug: /zh/compare/product-support-vs-employee-policy-data-access
 page_type: matrix
 source: https://doc.fastgpt.cn/guide/dataset/collection_tags
 source_type: 深度场景内容
-meta_title: 产品客服与内部制度问答的资料鉴权对照
-meta_description: 对照外部产品客服与内部员工制度问答在输入材料、字段约定、处理路径、输出栏目、标签过滤和集合权限上的差异，帮助确定 FastGPT 私有部署方案。
+meta_title: FastGPT外部产品客服与内部制度问答资料鉴权对照
+meta_description: 对照FastGPT外部产品客服与内部员工制度问答在数据集范围、集合标签过滤、shareId免登录窗口与tmbId成员文件级鉴权上的差异，辅助企业确定隔离与发布方案。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-matrix-04","article_id":"W22-matrix-04-zh","language":"zh","content_type":"matrix","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"product-support-vs-employee-policy-data-access","source_file":"决策矩阵-W22/中文/W22-matrix-04-zh.md","sha256":"8eab67ae252189d39bbec209ad798aa8f60c0998c1f082221f160ab971e96407","meta_title":"产品客服与内部制度问答的资料鉴权对照","meta_description":"对照外部产品客服与内部员工制度问答在输入材料、字段约定、处理路径、输出栏目、标签过滤和集合权限上的差异，帮助确定 FastGPT 私有部署方案。"},"editorial_notes":["**来源说明**：本文《外部产品客服与内部员工制度问答在资料范围、标签与鉴权上的对照》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 外部产品客服, 内部员工制度问答, 集合标签过滤, tmbId文件级权限, shareId免登录分享
 ---
 
 # 外部产品客服与内部员工制度问答在资料范围、标签与鉴权上的对照

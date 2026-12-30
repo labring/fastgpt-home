@@ -3,10 +3,11 @@ title: Workflow Orchestration for Self-Study Exam Records and Graduation Review:
 slug: /en/industry/education-d009-c054-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Workflows | Multilingual
-meta_description: Self-Study Exams: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Graduation Review
+meta_description: Deterministic DAG routing, typed variables, and responseData contract checks for self-taught examination graduation review on FastGPT, with silent no-op.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Language Records and Terminology in Self-Taught Examination, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Self-Study Exam Records and Graduation Review: Handle Multilingual Materials and Terminology

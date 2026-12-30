@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Undergraduate Curriculum Planning: Track Pro
 slug: /en/industry/education-d006-c018-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Retrieval | Progress
-meta_description: Program Revision: review retrieval for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Knowledge Base Retrieval for Curriculum Revision
+meta_description: FastGPT field conflicts across curriculum documents, multi-path recall tuning with searchMode, similarity, limit, usingReRank, quoteMaxToken, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Records, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Undergraduate Curriculum Planning: Track Progress and Check Statistics

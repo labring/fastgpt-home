@@ -3,10 +3,11 @@ title: 高校招生体检组织的资料版本与变更维护：对话日志与�
 slug: /zh/industry/education-d005-c053-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜会话记录·版本维护
-meta_description: 围绕高校招生体检组织的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校招生体检组织资料版本变更维护：FastGPT对话日志审计
+meta_description: 聚焦体检表、复检申请与受限专业告知的版本变更审计，拆解FastGPT对话日志接口中chatId、responseChatItemId与detail的溯源约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 资料版本与变更维护, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 高校招生体检组织的资料版本与变更维护：对话日志与审计

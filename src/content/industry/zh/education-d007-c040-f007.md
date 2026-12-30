@@ -3,10 +3,11 @@ title: 企业新员工入职培训的异常追溯与人工复核：对话日志�
 slug: /zh/industry/education-d007-c040-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 企业新员工入职培训｜会话记录·异常追溯
-meta_description: 围绕企业新员工入职培训的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合入职培训计划、课程签到表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业新员工入职培训：异常追溯人工对话日志审计
+meta_description: 入职培训多源单据核对易漏合规课程，FastGPT对话审计接口按chatId分页拉取消息明细，需权衡total消息计数与responseChatItemId溯源快照。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业新员工入职培训, 异常追溯与人工复核, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 企业新员工入职培训的异常追溯与人工复核：对话日志与审计

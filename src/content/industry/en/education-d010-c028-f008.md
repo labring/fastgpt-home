@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational College Program Registration: Coord
 slug: /en/industry/education-d010-c028-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Workflows | Operations
-meta_description: Vocational Programs: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Program Filing
+meta_description: Cross-source field conflicts, DAG variables contracts, deterministic routing, and log-based regression checks for FastGPT workflows handling vocational.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing, FastGPT Workflow Orchestration, variables, responseData, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational College Program Registration: Coordinate Operations and Application Handover

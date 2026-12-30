@@ -4,11 +4,12 @@ slug: /en/industry/finance-d002-c054-f001
 page_type: Industry scenario page
 article_section: Unified AI Platform and Multi-App Orchestration
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Multi-App Routing
-meta_description: HTTP Interfaces and External Systems for Multi-App Routing Unified AI Platforms
+meta_title: FastGPT Multi-Application Routing: HTTP Interface
+meta_description: Production guide for FastGPT multi-application routing: resolve field schema conflicts, enforce HTTP node auth boundaries, validate routing rules against.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Application Routing, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Multi-App Routing Unified AI Platforms

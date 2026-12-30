@@ -3,10 +3,11 @@ title: Deployment and Upgrades for School Teacher Training Credits: Coordinate O
 slug: /en/industry/education-d010-c013-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Upgrades | Operations
-meta_description: Teacher Credits: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Upgrade Architecture for Credit Administration
+meta_description: Field-mapping conflicts, OpenSandbox and fastAgent version alignment, migration gating, and log-driven regression paths for FastGPT credit administration.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Credit Administration, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for School Teacher Training Credits: Coordinate Operations and Application Handover

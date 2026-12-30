@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c097-f012
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Coking Coal
-meta_description: Model Integration and Configuration for Coking Coal Investment Research Knowledge Base Construction
+meta_title: FastGPT Coking Coal Knowledge Base Model Integration Guide
+meta_description: Production-grade FastGPT architecture guide for coking coal investment research, covering cross-page report field conflicts, model gateway role binding.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coking Coal Investment Research Knowledge Base, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Coking Coal Investment Research Knowledge Base Construction

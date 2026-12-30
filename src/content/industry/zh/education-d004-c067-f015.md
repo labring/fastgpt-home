@@ -3,10 +3,11 @@ title: 同行评议组织的材料起草与责任交接：知识库检索与召�
 slug: /zh/industry/education-d004-c067-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜知识检索·起草交接
-meta_description: 围绕同行评议组织的材料起草与责任交接，说明知识库检索与召回的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议组织材料起草责任交接：FastGPT知识库召回
+meta_description: 聚焦审稿邀请与意见整合中的多源单据冲突，拆解FastGPT检索链路中searchMode、similarity与quoteMaxToken的权衡，给出日志核验与回归排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 材料起草与责任交接, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 同行评议组织的材料起草与责任交接：知识库检索与召回

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Foreign Teacher Recruitment and Course Schedul
 slug: /en/industry/education-d002-c050-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Tool Calls | Checks
-meta_description: Foreign Teachers: review tool calls for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Invocation for Cross-Source Faculty Data
+meta_description: Engineering guide for FastGPT tool nodes reconciling foreign faculty contracts, work permits, and course schedules: parameter constraints, sandbox limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Faculty Appointments, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Foreign Teacher Recruitment and Course Scheduling: Compare Documents and Locate Differences

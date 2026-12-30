@@ -3,10 +3,11 @@ title: Forms and User Interaction for International Student Admissions and Enrol
 slug: /en/industry/education-d008-c049-f016
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Forms | Access
-meta_description: International Students: review forms for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Forms for Student Admissions Architecture
+meta_description: FastGPT formInput and userSelect nodes for international student admissions: suspension state machines, downstream validation boundaries, field anchors.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Student Admissions and Enrollment, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for International Student Admissions and Enrollment Records: Manage Authorized Access and External Services

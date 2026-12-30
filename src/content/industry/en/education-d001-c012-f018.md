@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for District Teaching Research and Classro
 slug: /en/industry/education-d001-c012-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Reranking | Evidence
-meta_description: Teaching Reviews: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hybrid Retrieval and Re-ranking Architecture
+meta_description: Field conflicts across teaching-research documents, hybrid recall merging, Cross-Encoder re-ranking trade-offs, and log-based verification of FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching-Research Evidence Queries, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for District Teaching Research and Classroom Reviews: Find Supporting Evidence

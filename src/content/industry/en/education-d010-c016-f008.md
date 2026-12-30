@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Safety Inspections and Incident Reporti
 slug: /en/industry/education-d010-c016-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Workflows | Operations
-meta_description: Campus Safety: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow: School Safety Hazard Inspection Deployment
+meta_description: Production guide for FastGPT workflows handling school safety hazard inspection and incident reporting: field normalization, DAG state machine constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Hazard Inspection and Campus Incident, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Safety Inspections and Incident Reporting: Coordinate Operations and Application Handover

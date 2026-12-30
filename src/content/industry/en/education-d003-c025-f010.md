@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Graduate Education Process Manageme
 slug: /en/industry/education-d003-c025-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Citations | Intake
-meta_description: Graduate Education: review citations for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Graduate Program
+meta_description: Covers FastGPT citation traceability for Graduate Program Management Q&A, detailing quoteList constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Program Management Q&A, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Graduate Education Process Management: Handle Questions and Collect Missing Information

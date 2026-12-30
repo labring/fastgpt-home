@@ -3,10 +3,11 @@ title: Vector Models and Indexes for National Key Research and Development Appli
 slug: /en/industry/education-d009-c057-f004
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Vector Indexes | Multilingual
-meta_description: National R&D Grants: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for R&D Grant Submissions
+meta_description: Structural conflicts in grant PDFs, FastGPT chunking and index rebuild trade-offs, and log-based verification of vector identifiers, metadata binding.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National R&D Program Submissions, FastGPT Vector Indexing, defaultToken, maxToken, enterprise RAG
 ---
 
 # Vector Models and Indexes for National Key Research and Development Applications: Handle Multilingual Materials and Terminology

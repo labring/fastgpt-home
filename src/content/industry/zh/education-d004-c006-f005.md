@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的材料起草与责任交接：多�
 slug: /zh/industry/education-d004-c006-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜多轮对话·起草交接
-meta_description: 围绕幼儿园办园行为与质量自评的材料起草与责任交接，说明多轮对话与提示词的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园自评材料多轮对话：FastGPT记忆轮数与变量固化
+meta_description: 针对幼儿园办园行为自评中48个考查要点取证与整改项拆分，剖析FastGPT多轮对话记忆轮数截取与variables固化主键的工程权衡，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 材料起草与责任交接, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 幼儿园办园行为与质量自评的材料起草与责任交接：多轮对话

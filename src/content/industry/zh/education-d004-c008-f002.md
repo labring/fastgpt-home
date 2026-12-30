@@ -3,10 +3,11 @@ title: 中小学招生入学组织的材料起草与责任交接：上下文与 
 slug: /zh/industry/education-d004-c008-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜上下文·起草交接
-meta_description: 围绕中小学招生入学组织的材料起草与责任交接，说明上下文与 token的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学招生入学组：上下文与Token实操
+meta_description: 聚焦招生方案与录取名单跨表冲突，拆解FastGPT的maxContext、quoteMaxToken与maxResponse在长单据注入中的预算博弈，给出日志定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 材料起草与责任交接, FastGPT上下文与Token, maxContext, messages
 ---
 
 # 中小学招生入学组织的材料起草与责任交接：上下文与 token

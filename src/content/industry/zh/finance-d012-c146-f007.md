@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c146-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通用设备营销内容的工作流编排
-meta_description: 通用设备营销内容的工作流编排：通用设备营销内容的工作流编排，涵盖配置与验证建议。
-keywords: 通用设备、营销内容与获客、工作流编排
+meta_title: 通用设备营销内容获客：FastGPT工作流编排
+meta_description: 面向通用设备营销获客，梳理产品文档、运维日志、专利文献、报价单与行业报告的型号单位冲突，结合FastGPT DAG状态持久化、variables契约与交互分支给出排障验证路径。
+keywords: FastGPT, 通用设备, 营销内容与获客, FastGPT工作流编排, selectResult, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

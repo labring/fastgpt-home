@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c151-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 铁路公路投研知识库建设的部署与升级
-meta_description: 铁路公路投研知识库建设的部署与升级：铁路公路投研知识库建设的部署与升级，涵盖配置与验证建议
-keywords: 铁路公路、投研知识库建设与治理、部署与升级
+meta_title: 铁路公路投研知识库建设治理：FastGPT私有部署升级
+meta_description: 基于FastGPT围绕年度运营报告、养护台账、招投标公示与政策文件，治理跨页表头、印章遮挡、口径冲突和废止条款，落实镜像编排、参数边界、手动迁移与日志回归。
+keywords: FastGPT, 铁路公路, 投研知识库建设与治理, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

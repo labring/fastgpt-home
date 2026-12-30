@@ -3,10 +3,11 @@ title: HTTP Integrations for Kindergarten and Family Communication: Maintain Doc
 slug: /en/industry/education-d005-c004-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | HTTP | Versions
-meta_description: Family Communication: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface for Home-School Record Versioning
+meta_description: Field conflicts across kindergarten home-school documents, FastGPT HTTP node parameter binding, pagination and idempotency constraints, plus runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Co-Education Records, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Kindergarten and Family Communication: Maintain Document Versions and Changes

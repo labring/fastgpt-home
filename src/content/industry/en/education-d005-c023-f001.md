@@ -3,10 +3,11 @@ title: HTTP Integrations for Student Discipline and Appeals: Maintain Document V
 slug: /en/industry/education-d005-c023-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | HTTP | Versions
-meta_description: Student Appeals: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interfaces for Disciplinary Appeal Versioning
+meta_description: Field conflicts, non-standard payloads, and version-chain integrity across disciplinary and appeal document sync via FastGPT HTTP request nodes.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Document Versioning, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Student Discipline and Appeals: Maintain Document Versions and Changes

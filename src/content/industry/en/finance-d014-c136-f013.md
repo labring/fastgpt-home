@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c136-f013
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Precious Metals
-meta_description: Knowledge Base Retrieval and Recall for Precious Metals Financial Report Analysis
+meta_title: FastGPT RAG Retrieval for Precious Metals Earnings Report
+meta_description: Production-grade FastGPT retrieval architecture for precious metals earnings analysis, covering heterogeneous document conflicts, parameter trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Precious Metals Earnings Report Analysis, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Precious Metals Financial Report Analysis

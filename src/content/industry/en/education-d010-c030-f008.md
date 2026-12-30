@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational School Student Internships: Coordin
 slug: /en/industry/education-d010-c030-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Workflows | Operations
-meta_description: Student Internships: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Internship Compliance
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing formInputResult constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Management, FastGPT Workflow Orchestration, formInputResult, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational School Student Internships: Coordinate Operations and Application Handover

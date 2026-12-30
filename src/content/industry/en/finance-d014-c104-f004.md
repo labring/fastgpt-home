@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c104-f004
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Glass Industry Financial
-meta_description: Vector Models and Indexing for Glass Industry Financial Report Analysis
+meta_title: FastGPT Vector Indexing for Glass Earnings Report RAG
+meta_description: Production FastGPT architecture for glass earnings RAG: heterogeneous document field handling, vector index parameter boundaries, field-level validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Glass Earnings Report Knowledge Bases, FastGPT Vector Indexing, PG_URL, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Glass Industry Financial Report Analysis

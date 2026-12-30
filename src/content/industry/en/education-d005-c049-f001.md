@@ -3,10 +3,11 @@ title: HTTP Integrations for International Student Admissions and Enrollment Rec
 slug: /en/industry/education-d005-c049-f001
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | HTTP | Versions
-meta_description: International Students: review HTTP for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Interfaces for Admissions Record Versioning
+meta_description: Field conflicts across admissions documents, FastGPT HTTP request node parameter constraints, payload verification matrices, and log-based regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Admissions and Student Status Record Versioning, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for International Student Admissions and Enrollment Records: Maintain Document Versions and Changes

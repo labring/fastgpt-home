@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c131-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 装修装饰投研知识库建设的向量模型与索引
-meta_description: 装修装饰投研知识库建设的向量模型与索引：装修装饰投研知识库建设的向量模型与索引，涵盖配置与验证建议
-keywords: 装修装饰、投研知识库建设与治理、向量模型与索引
+meta_title: 装修装饰投研知识库建设治理：FastGPT向量索引
+meta_description: 围绕招投标公告、施工日志、报价库与结算台账冲突，拆解FastGPT分块、多向量映射及模型切换重建窗口，给出内网部署边界与日志核验路径。
+keywords: FastGPT, 装修装饰, 投研知识库建设与治理, FastGPT向量索引, MILVUS_ADDRESS, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

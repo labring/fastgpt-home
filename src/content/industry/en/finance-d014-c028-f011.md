@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c028-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Thermal Coal Financial
-meta_description: Document Parsing and Chunking for Thermal Coal Financial Report Analysis
+meta_title: FastGPT Document Parsing and Chunking Architecture
+meta_description: Production-grade FastGPT architecture guidance for thermal coal financial analysis, covering heterogeneous document parsing tradeoffs, three-state index.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Thermal Coal Financial Analysis, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Thermal Coal Financial Report Analysis

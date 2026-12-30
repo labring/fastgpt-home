@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c105-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Biologics Yield Data
-meta_description: Sharing and Embedding for Biologics Yield Data
+meta_title: FastGPT Share Links for Biologics Yield Reports
+meta_description: FastGPT share link architecture for biologics yield reporting: cross-source evidence conflicts, shareId and customUid identity callbacks, QPM quotas.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Biologics Yield Intelligence, FastGPT Share & Web Embed, customUid, chatId, enterprise RAG
 ---
 
 # Sharing and Embedding for Biologics Yield Data

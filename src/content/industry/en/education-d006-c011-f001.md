@@ -3,10 +3,11 @@ title: HTTP Integrations for School Exam Question Setting and Grading: Track Pro
 slug: /en/industry/education-d006-c011-f001
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | HTTP | Progress
-meta_description: School Exams: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes for Exam Grading Reconciliation
+meta_description: Field-level fault tolerance for FastGPT HTTP nodes reconciling exam blueprints, grading rubrics, and answer-card pagination, with negative-sample.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Item Authoring and Grading Progress Reconciliation, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for School Exam Question Setting and Grading: Track Progress and Check Statistics

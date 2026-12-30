@@ -3,10 +3,11 @@ title: Workflow Orchestration for Off-Campus Training Registration and Complianc
 slug: /en/industry/education-d008-c045-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Workflows | Access
-meta_description: Training Compliance: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Compliance Filings
+meta_description: Heterogeneous document conflicts, DAG branch routing trade-offs, and runtime verification for FastGPT workflows serving compliance filing and penalty.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Filing and Penalty Response, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Off-Campus Training Registration and Compliance: Manage Authorized Access and External Services

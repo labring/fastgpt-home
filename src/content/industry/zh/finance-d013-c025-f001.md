@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c025-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 农商行融资日报的HTTP 接口与外部系统
-meta_description: 农商行融资日报的HTTP 接口与外部系统：农商行融资日报的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 农商行、融资日报、HTTP 接口与外部系统
+meta_title: 农商行融资日报：FastGPTHTTP接口集成
+meta_description: 围绕监管政策、信贷台账、涉农调研与经济动态四类单据，拆解字段冲突、时效错位、假成功响应及分页幂等处理，结合FastGPT工作流HTTP节点鉴权与变量绑定给出排障验证路径。
+keywords: FastGPT, 农商行, 融资日报, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

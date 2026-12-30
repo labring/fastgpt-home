@@ -3,10 +3,11 @@ title: HTTP Integrations for Research Outcome Registration and Intellectual Prop
 slug: /en/industry/education-d006-c061-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | HTTP | Progress
-meta_description: Research IP: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Research Output and IP Checks
+meta_description: Field conflicts, auth boundaries, pagination cursors, and false-success detection when FastGPT HTTP nodes reconcile research output registries with IP.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Compliance Checking, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Research Outcome Registration and Intellectual Property: Track Progress and Check Statistics

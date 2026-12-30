@@ -3,10 +3,11 @@ title: Forms and User Interaction for Self-Study Exam Records and Graduation Rev
 slug: /en/industry/education-d003-c054-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Forms | Intake
-meta_description: Self-Study Exams: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Intake for Exam Records and Graduation Review
+meta_description: Architecture guide for FastGPT formInput and userSelect intake of self-study exam records: cross-table field conflicts, suspended session recovery.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Study Examination Records and Graduation Review, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Self-Study Exam Records and Graduation Review: Handle Questions and Collect Missing Information

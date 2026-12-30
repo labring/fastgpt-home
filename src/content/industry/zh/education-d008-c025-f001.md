@@ -3,10 +3,11 @@ title: 研究生培养过程管理的授权访问与对外服务：HTTP 接口
 slug: /zh/industry/education-d008-c025-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜接口调用·授权访问
-meta_description: 围绕研究生培养过程管理的授权访问与对外服务，说明HTTP 接口与外部系统的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT研究生培养过程管：HTTP接口集成实操
+meta_description: 聚焦培养计划变更、开题中期节点催办与多源单据核对，拆解FastGPT工作流HTTP节点鉴权、分页幂等与假成功识别，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 授权访问与对外服务, FastGPTHTTP接口集成, responseData, variables
 ---
 
 # 研究生培养过程管理的授权访问与对外服务：HTTP 接口

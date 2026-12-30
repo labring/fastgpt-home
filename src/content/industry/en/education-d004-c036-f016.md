@@ -3,10 +3,11 @@ title: Forms and User Interaction for Professional Qualification Exam Applicatio
 slug: /en/industry/education-d004-c036-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Forms | Handover
-meta_description: Professional Exams: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input Nodes for Exam Registration Review
+meta_description: Architecture guide for FastGPT formInput and userSelect nodes in exam registration review: cross-document field conflicts, suspension-resume state.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration Review, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Professional Qualification Exam Applications: Draft Materials and Hand Over Responsibilities

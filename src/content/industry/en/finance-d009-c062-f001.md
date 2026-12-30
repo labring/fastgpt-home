@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c062-f001
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Advertising
-meta_description: HTTP Interfaces and External Systems for Advertising and Marketing Research Report Retrieval
+meta_title: FastGPT HTTP Node Architecture for Ad Research Retrieval
+meta_description: Production-grade FastGPT architecture guide for ad marketing research retrieval workflows, covering heterogeneous data parsing, HTTP node integration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Advertising Marketing Research Retrieval with FastGPT, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Advertising and Marketing Research Report Retrieval

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c026-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 出版营销内容的工作流编排
-meta_description: 出版营销内容的工作流编排：出版营销内容的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 出版、营销内容与获客、工作流编排
+meta_title: 出版营销内容获客：FastGPT工作流编排
+meta_description: 围绕行业专著、期刊、公开投研物与内部资料库，拆解ISBN错配、跨页表头、结论冲突等问题，说明FastGPT的variables契约、交互挂起、确定性路由与日志回归方法。
+keywords: FastGPT, 出版, 营销内容与获客, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

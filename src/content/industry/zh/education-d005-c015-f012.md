@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的资料版本与变更维护：文�
 slug: /zh/industry/education-d005-c015-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜文档解析·版本维护
-meta_description: 围绕中小学心理健康筛查与转介的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学心理健康筛：文档解析分块实操
+meta_description: 聚焦心理筛查方案、访谈记录与转介单的版本维护，剖析FastGPT扫描印章PDF与跨页表格在chunkSize与chunkSplitter间的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 中小学心理健康筛查与转介的资料版本与变更维护：文档解析与分块

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c042-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 品牌代运营投研知识库建设的向量模型与索引
-meta_description: 品牌代运营投研知识库建设的向量模型与索引：品牌代运营投研知识库建设的向量模型与索引，涵盖配置与验证建议
-keywords: 品牌代运营、投研知识库建设与治理、向量模型与索引
+meta_title: 品牌代运营投研知识库建设治理：FastGPT向量索引
+meta_description: 面向电商交易报表、社媒互动数据与平台规则文档的多源异构入库场景，拆解FastGPT分块参数、向量索引同步边界及跨表字段冲突的日志排障路径。
+keywords: FastGPT, 品牌代运营, 投研知识库建设与治理, FastGPT向量索引, MONGODB_URI, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

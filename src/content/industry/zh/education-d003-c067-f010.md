@@ -3,10 +3,11 @@ title: 同行评议组织的问答受理与缺项补问：引用来源与溯源
 slug: /zh/industry/education-d003-c067-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜引用溯源·缺项补问
-meta_description: 围绕同行评议组织的问答受理与缺项补问，说明引用来源与溯源的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议问答受理与缺项补问的引用溯源与FastGPT参数权衡
+meta_description: 针对同行评议中审稿邀请、专家意见与修改说明的跨单据冲突，剖析FastGPT知识库检索节点quoteList空数组与quoteMaxToken裁剪的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 问答受理与缺项补问, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 同行评议组织的问答受理与缺项补问：引用来源与溯源

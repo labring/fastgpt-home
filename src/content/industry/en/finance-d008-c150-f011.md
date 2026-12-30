@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c150-f011
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Iron Ore Intelligent Due
-meta_description: Document Parsing and Chunking for Iron Ore Intelligent Due Diligence Reports
+meta_title: FastGPT Parsing and Chunking for Iron Ore Due Diligence
+meta_description: FastGPT parsing pipeline, chunk splitter tuning, and three-state index boundaries for iron ore due diligence reports, with field-level checks and regression paths.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Iron Ore Intelligent Due Diligence Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Iron Ore Intelligent Due Diligence Reports

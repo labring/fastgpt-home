@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c068-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 投资平台收益率的模型接入与配置
-meta_description: 投资平台收益率的模型接入与配置：投资平台收益率的模型接入与配置，涵盖配置与验证建议
-keywords: 投资平台、收益率与行情日报播报、模型接入与配置
+meta_title: 投资平台收益率行情日报播报：FastGPT模型接入配置
+meta_description: 围绕研报、定期报告、统计数据集与财经资讯的口径冲突，拆解FastGPT五类模型绑定、上下文与引用参数权衡、私有化部署边界及日志回归验证方法。
+keywords: FastGPT, 投资平台, 收益率与行情日报播报, FastGPT模型接入配置, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Forms and User Interaction for Off-Campus Training Registration and Compl
 slug: /en/industry/education-d003-c045-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Forms | Intake
-meta_description: Training Compliance: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Intake for Compliance Filing Workflows
+meta_description: Heterogeneous compliance documents, FastGPT formInput suspension and resume semantics, field-object validation constraints, and log-driven diagnosis.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Filing and Penalty Response, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Off-Campus Training Registration and Compliance: Handle Questions and Collect Missing Information

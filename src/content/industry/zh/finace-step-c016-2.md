@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c016-2
 page_type: 行业作业环节页
 article_section: 公募基金
 is_part_of: FastGPT 技术中心
-meta_title: 公募 REITs 投资与运营的重建经营收入、成本及可供分配现金流：哪一部分能交给系统
-meta_description: 公募 REITs 投资与运营的重建经营收入、成本及可供分配现金流：哪一部分能交给系统
-keywords: 公募 REITs 投资与运营、公募基金、环节2
+meta_title: FastGPT公募 REITs：工作流编排实操
+meta_description: 拆解招募书跨页表头、评估与运营口径冲突、预测表时间戳错位在FastGPT DAG中的路由与变量契约，给出节点可达性校验与日志定位方法。
+keywords: FastGPT, 公募 REITs 投资与运营, 重建经营收入、成本及可供分配现金流, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

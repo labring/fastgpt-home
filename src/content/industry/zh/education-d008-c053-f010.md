@@ -3,10 +3,11 @@ title: 高校招生体检组织的授权访问与对外服务：引用来源与�
 slug: /zh/industry/education-d008-c053-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜引用溯源·授权访问
-meta_description: 围绕高校招生体检组织的授权访问与对外服务，说明引用来源与溯源的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校招生体检授权访问与溯源：FastGPT引用数组工程实践
+meta_description: 聚焦体检表、复检申请与受限专业告知的跨源核对，拆解FastGPTquoteList空数组阻断、quoteMaxToken裁剪与limit配比，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 授权访问与对外服务, FastGPT引用溯源, quoteList, quoteMaxToken
 ---
 
 # 高校招生体检组织的授权访问与对外服务：引用来源与溯源

@@ -3,10 +3,11 @@ title: Forms and User Interaction for School Enrollment Records and Status Chang
 slug: /en/industry/education-d004-c007-f016
 page_type: 行业问题页
 application_area: education
-meta_title: School Enrollment | Forms | Handover
-meta_description: School Enrollment: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Enrollment Status Change Workflows
+meta_description: FastGPT field conflicts across transfer and suspension documents, formInput suspension state, downstream validation nodes, and log-driven regression paths.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Enrollment Records and Status Changes, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for School Enrollment Records and Status Changes: Draft Materials and Hand Over Responsibilities

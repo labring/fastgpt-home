@@ -3,10 +3,11 @@ title: 职业院校专业设置备案的部署运维与应用交接：对话日�
 slug: /zh/industry/education-d010-c028-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校专业设置备案｜会话记录·运维交接
-meta_description: 围绕职业院校专业设置备案的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合专业设置备案表、人才需求论证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校专业设置备案：部署运维应用对话日志审计
+meta_description: 针对专业设置备案表与省级系统对接中的多源单据冲突，剖析FastGPT对话审计接口的chatId分页、total消息计数与responseChatItemId溯源机制。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校专业设置备案, 部署运维与应用交接, FastGPT对话日志审计, MONGODB_URI, chatId
 ---
 
 # 职业院校专业设置备案的部署运维与应用交接：对话日志与审计

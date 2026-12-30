@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c062-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Advertising &
-meta_description: Conversation Logging and Auditing for Advertising & Marketing Yield Rates
+meta_title: FastGPT Conversation Audit for Ad ROI Workflows
+meta_description: Production-grade guide to FastGPT conversation logging, retrieval traceability, and audit storage boundaries for advertising marketing ROI workflows.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Advertising Marketing ROI Workflows, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Advertising & Marketing Yield Rates

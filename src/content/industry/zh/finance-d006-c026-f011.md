@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c026-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 出版投研知识库建设的文档解析与分块
-meta_description: 出版投研知识库建设的文档解析与分块：出版投研知识库建设的文档解析与分块，涵盖配置与验证建议
-keywords: 出版、投研知识库建设与治理、文档解析与分块
+meta_title: 出版投研知识库建设治理：FastGPT文档解析分块
+meta_description: 聚焦专著期刊与内部研究资料的跨页表格、ISBN错配和结论冲突，拆解FastGPT解析链路、chunkSize与chunkSplitter权衡及三态索引排障。
+keywords: FastGPT, 出版, 投研知识库建设与治理, FastGPT文档解析分块, chunkSize, chunkSplitter
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

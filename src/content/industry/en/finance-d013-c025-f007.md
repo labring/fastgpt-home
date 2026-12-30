@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c025-f007
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Rural Commercial Bank Financing
-meta_description: Workflow Orchestration for Rural Commercial Bank Financing Daily Reports
+meta_title: FastGPT Workflow Orchestration for Agricultural Bank Daily
+meta_description: Covers heterogeneous field conflicts, FastGPT DAG orchestration contracts, node verification, and troubleshooting for agricultural bank daily financing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Agricultural Bank Daily Financing Reports, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Rural Commercial Bank Financing Daily Reports

@@ -3,10 +3,11 @@ title: 学位授予与证书信息报送的异常追溯与人工复核：引用�
 slug: /zh/industry/education-d007-c026-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 学位授予与证书信息报送｜引用溯源·异常追溯
-meta_description: 围绕学位授予与证书信息报送的异常追溯与人工复核，说明引用来源与溯源的配置前提与核对动作，结合学位申请表、论文评阅书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学位授予与证书信息报送：异常追溯人工引用溯源
+meta_description: 围绕学位授予与证书信息报送异常追溯与人工复核核心单据与跨表冲突，剖析FastGPT在quoteList与similarity上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学位授予与证书信息报送, 异常追溯与人工复核, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 学位授予与证书信息报送的异常追溯与人工复核：引用来源与溯源

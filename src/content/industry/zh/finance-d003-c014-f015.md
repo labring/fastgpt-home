@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d003-c014-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 保障责任保险理赔初审的部署与升级
-meta_description: 保障责任保险理赔初审的部署与升级：保障责任保险理赔初审的部署与升级，涵盖配置与验证建议
-keywords: 保障责任、保险理赔初审、部署与升级
+meta_title: 保障责任保险理赔初审：FastGPT私有部署升级
+meta_description: 围绕责任条款、责任条目、定损记录与历史赔付数据，梳理 FastGPT 私有化部署、版本对齐、参数约束、手动迁移及日志核验方法，降低理赔初审口径冲突与升级回退风险。
+keywords: FastGPT, 保障责任, 保险理赔初审, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

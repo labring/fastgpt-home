@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c127-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航空装备投研知识库建设的引用来源与溯源
-meta_description: 航空装备投研知识库建设的引用来源与溯源：航空装备投研知识库建设的引用来源与溯源，涵盖配置与验证建议
-keywords: 航空装备、投研知识库建设与治理、引用来源与溯源
+meta_title: 航空装备投研知识库建设治理：FastGPT引用溯源
+meta_description: 围绕主机厂年报、型号节点公告、军工研报与航材报价单，解析跨页表头、单位混用、条款废止和时间戳错位下的 FastGPT 引用链路、quoteMaxToken 与 limit 权衡。
+keywords: FastGPT, 航空装备, 投研知识库建设与治理, FastGPT引用溯源, quoteList, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

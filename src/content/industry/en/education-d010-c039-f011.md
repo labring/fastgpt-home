@@ -3,10 +3,11 @@ title: Database Connections and Operations for Exam Organization and Misconduct 
 slug: /en/industry/education-d010-c039-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Databases | Operations
-meta_description: Exam Administration: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Exam Ops: Storage, Pools, and Backup Integrity
+meta_description: FastGPT storage architecture for exam administration: cross-source field conflicts, connection pool quotas, audit log isolation, and backup consistency.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Administration, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Exam Organization and Misconduct Handling: Coordinate Operations and Application Handover

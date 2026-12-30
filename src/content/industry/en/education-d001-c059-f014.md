@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Research Budget Adjustments and R
 slug: /en/industry/education-d001-c059-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Model Setup | Evidence
-meta_description: Research Finance: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Evidence Query Architecture for Grant Budgets
+meta_description: Heterogeneous receipts, OCR gaps, and stale clauses break grant evidence queries. FastGPT model bindings, context budgets, index rebuilds, and log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Grant Budget Adjustment and Reimbursement Evidence, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Research Budget Adjustments and Reimbursement: Find Supporting Evidence

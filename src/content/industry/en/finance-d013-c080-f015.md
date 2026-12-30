@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c080-f015
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of Apparel and Home Textiles
-meta_description: Deployment and Upgrade of Apparel and Home Textiles Financing Daily Reports
+meta_title: FastGPT Deployment and Upgrade Guide for Apparel and Home
+meta_description: Production FastGPT architecture guide for apparel and home textile financing daily reports, covering non-standard field conflict resolution, private mirror.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Apparel and Home Textile Financing Daily Reports, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade of Apparel and Home Textiles Financing Daily Reports

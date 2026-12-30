@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Kindergarten and Family Communica
 slug: /en/industry/education-d009-c004-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Model Setup | Multilingual
-meta_description: Family Communication: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Configuration for Multilingual Home-School
+meta_description: Field conflicts across home-school records and parent feedback propagate into model integration. FastGPT binds five model types with parameters like.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Home-School Communication, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Kindergarten and Family Communication: Handle Multilingual Materials and Terminology

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c049-f009
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Infrastructure
-meta_description: Citation Sources and Traceability for Infrastructure Construction Financing Daily Reports
+meta_title: FastGPT Citation Traceability for Infrastructure Financing
+meta_description: Production architecture guide for FastGPT citation handling in infrastructure financing workflows, covering retrieval parameter tradeoffs, source field.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Infrastructure Financing Daily Reports, FastGPT Citation Traceability, detail, responseData, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Infrastructure Construction Financing Daily Reports

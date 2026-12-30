@@ -3,10 +3,11 @@ title: HTTP Integrations for Research Project Task Agreement Signing: Handle Que
 slug: /en/industry/education-d003-c058-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | HTTP | Intake
-meta_description: Research Agreements: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes for Task Agreement Acceptance
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing responseData constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Task Agreement Acceptance and Deficiency Follow-Up, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Research Project Task Agreement Signing: Handle Questions and Collect Missing Information

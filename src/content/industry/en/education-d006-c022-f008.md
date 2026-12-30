@@ -3,10 +3,11 @@ title: Workflow Orchestration for Student Awards, Financial Aid and Hardship Ass
 slug: /en/industry/education-d006-c022-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Workflows | Progress
-meta_description: Student Financial Aid: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Student Aid Records
+meta_description: FastGPT DAG orchestration for student aid and hardship determination: entry field whitelists, suspend/resume routing, parameter contracts, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid, Loan, and Hardship Determination Records, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Student Awards, Financial Aid and Hardship Assessment: Track Progress and Check Statistics

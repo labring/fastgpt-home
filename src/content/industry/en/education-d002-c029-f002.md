@@ -3,10 +3,11 @@ title: Context and Token Budgets for Vocational College Curriculum Planning: Com
 slug: /en/industry/education-d002-c029-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Context & Tokens | Checks
-meta_description: Vocational Curricula: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Tokens for Talent Plan Cross-Checks
+meta_description: Covers FastGPT context & token budget in enterprise workloads, detailing messages constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Talent Development Plans, FastGPT Context & Token Budget, messages, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for Vocational College Curriculum Planning: Compare Documents and Locate Differences

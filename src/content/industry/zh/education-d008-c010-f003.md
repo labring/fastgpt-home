@@ -3,10 +3,11 @@ title: 中小学课程表与课后服务排课的授权访问与对外服务：�
 slug: /zh/industry/education-d008-c010-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学课程表与课后服务排课｜分享嵌入·授权访问
-meta_description: 围绕中小学课程表与课后服务排课的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合总课表、教师任课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学排课授权访问与嵌入分享：FastGPT参数与排障
+meta_description: 聚焦总课表与课后服务项目表跨表冲突，拆解FastGPT分享链接的shareId、customUid与detail暴露权衡，给出QPM限流与SSO回调的日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学课程表与课后服务排课, 授权访问与对外服务, FastGPT分享与嵌入, detail, shareId
 ---
 
 # 中小学课程表与课后服务排课的授权访问与对外服务：分享与嵌入

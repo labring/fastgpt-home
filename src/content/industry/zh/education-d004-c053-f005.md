@@ -3,10 +3,11 @@ title: 高校招生体检组织的材料起草与责任交接：多轮对话与�
 slug: /zh/industry/education-d004-c053-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜多轮对话·起草交接
-meta_description: 围绕高校招生体检组织的材料起草与责任交接，说明多轮对话与提示词的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校招生体检组织材料起草责任交接：FastGPT多轮对话编排
+meta_description: 聚焦体检表、复检申请与受限专业告知的跨表冲突，剖析FastGPT记忆轮数与variables固化主键的权衡，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 材料起草与责任交接, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 高校招生体检组织的材料起草与责任交接：多轮对话与提示词

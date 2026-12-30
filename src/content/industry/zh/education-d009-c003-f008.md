@@ -3,10 +3,11 @@ title: 幼儿园卫生保健与膳食管理的多语资料与术语处理：工�
 slug: /zh/industry/education-d009-c003-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园卫生保健与膳食管理｜工作流·多语术语
-meta_description: 围绕幼儿园卫生保健与膳食管理的多语资料与术语处理，说明工作流编排的配置前提与核对动作，结合膳食食谱、食品留样记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园卫生保健膳食多语术语工作流编排FastGPT落地
+meta_description: 聚焦膳食食谱、留样记录与健康检查表的跨表冲突与脏数据，拆解FastGPT工作流编排中variables类型契约，详解工作流编排参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园卫生保健与膳食管理, 多语资料与术语处理, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 幼儿园卫生保健与膳食管理的多语资料与术语处理：工作流编排

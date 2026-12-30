@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Graduate Employment Contracts and
 slug: /en/industry/education-d009-c027-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Model Setup | Multilingual
-meta_description: Graduate Destinations: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Configuration for University Employment
+meta_description: Field conflicts across employment agreements and destination registries constrain FastGPT model binding: maxContext truncation, vector index rebuilds.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Employment Signing and Destination Statistics, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Graduate Employment Contracts and Destination Statistics: Handle Multilingual Materials and Terminology

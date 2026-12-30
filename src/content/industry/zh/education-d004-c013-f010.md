@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的材料起草与责任交接：引用�
 slug: /zh/industry/education-d004-c013-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜引用溯源·起草交接
-meta_description: 围绕中小学教师培训学分管理的材料起草与责任交接，说明引用来源与溯源的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学分管理：材料起草责任引用溯源
+meta_description: 聚焦培训通知、学分认定表、参训名单与证书的跨表核对，剖析FastGPT检索节点quoteList与quoteMaxToken的裁剪权衡，给出空引用阻断与日志排障的工程验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 材料起草与责任交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 中小学教师培训学分管理的材料起草与责任交接：引用来源与溯源

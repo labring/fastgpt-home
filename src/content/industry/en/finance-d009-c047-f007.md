@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c047-f007
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for State-owned Large Bank Research
-meta_description: Workflow Orchestration for State-owned Large Bank Research Report Retrieval
+meta_title: FastGPT Workflow Orchestration for State-Aware Banking
+meta_description: Production-grade FastGPT architecture guide for state-aware banking research retrieval, covering multi-source data conflict modeling, DAG sandbox.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, State-Aware Banking Research Retrieval, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for State-owned Large Bank Research Report Retrieval

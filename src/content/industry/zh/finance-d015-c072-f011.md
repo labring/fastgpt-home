@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d015-c072-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 授信申请风控的文档解析与分块
-meta_description: 授信申请风控的文档解析与分块：授信申请风控的文档解析与分块，涵盖配置与验证建议。
-keywords: 授信申请、风控与授信材料审核、文档解析与分块
+meta_title: 授信申请风控授信材料审核：FastGPT文档解析分块
+meta_description: 围绕授信申请表、征信报告、银行流水与资产证明，拆解跨页表格、印章遮挡、时间戳错位等解析难题，结合 FastGPT 分块参数与索引三态给出排障验证路径。
+keywords: FastGPT, 授信申请, 风控与授信材料审核, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

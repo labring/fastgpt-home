@@ -9,6 +9,7 @@ meta_description: FastGPT automatically runs order lookup as a read-only action,
 delivery_metadata: {"source_front_matter":{"task_id":"W23-matrix-02","article_id":"W23-matrix-02-en","language":"en","content_type":"matrix","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"tool-confirmation-type-validation-and-disambiguation-matrix","source_file":"决策矩阵-W23/英文/W23-matrix-02-en.md","sha256":"26223c86de17c9f63c63d07799757a30c00a604ca9446cfefc13060b4c07fb09","meta_title":"FastGPT Tool Control: Auto Read, Cancel Confirmation","meta_description":"FastGPT automatically runs order lookup as a read-only action, while cancellation pauses for explicit confirmation before an HTTP write request.","paired_zh_sha256":"5a303436b048759b5be27c69e2ab2ed0d457525d2a09a13785f8d013a2cbe8b3","suggested_path":"/guide/tool-confirmation-type-validation-and-disambiguation-matrix","length":"1222","length_unit":"en_words"},"editorial_notes":["**Source**: \"FastGPT Tool-Calling Control Matrix: Read-Only Auto-Run vs. Cancel Confirmation, Leading-Zero Validation, and Tool Disambiguation\" is compiled and verified against FastGPT v4.18.3 official documentation as of 2026-12-21; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, tool call confirmation, leading-zero validation, tool disambiguation, functionCall control, workflow safety
 ---
 
 # FastGPT Tool-Calling Control Matrix: Read-Only Auto-Run vs. Cancel Confirmation, Leading-Zero Validation, and Tool Disambiguation

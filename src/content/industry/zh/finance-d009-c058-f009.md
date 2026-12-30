@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c058-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小金属研报检索的引用来源与溯源
-meta_description: 小金属研报检索的引用来源与溯源：小金属研报检索的引用来源与溯源，涵盖配置与验证建议
-keywords: 小金属、研报检索与问答、引用来源与溯源
+meta_title: 小金属研报检索问答：FastGPT引用溯源
+meta_description: 聚焦现货价格表、供需报告、政策文件与企业披露PDF的口径冲突，拆解FastGPTquoteList引用链路、token裁剪与条数配比，并给出空引用阻断及日志回归核验方法。
+keywords: FastGPT, 小金属, 研报检索与问答, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

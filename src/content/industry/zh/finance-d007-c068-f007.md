@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c068-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 投资平台收益率的工作流编排
-meta_description: 投资平台收益率的工作流编排：投资平台收益率的工作流编排，涵盖配置与验证建议。。。
-keywords: 投资平台、收益率与行情日报播报、工作流编排
+meta_title: 投资平台收益率日报的FastGPT工作流编排与多源核对
+meta_description: 围绕研报、定期报告、统计数据集与财经点评，解析FastGPT跨页表头、证券简称映射、口径错位等冲突下的DAG分支编排、variables契约与日志回归核验。
+keywords: FastGPT, 投资平台, 收益率与行情日报播报, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

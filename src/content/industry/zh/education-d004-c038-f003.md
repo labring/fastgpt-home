@@ -3,10 +3,11 @@ title: 继续教育学时认定的材料起草与责任交接：分享与嵌入
 slug: /zh/industry/education-d004-c038-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 继续教育学时认定｜分享嵌入·起草交接
-meta_description: 围绕继续教育学时认定的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合课程备案表、学习证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 继续教育学时认定材料起草责任交接：FastGPT分享与嵌入
+meta_description: 聚焦课程备案表与学时认定表跨表冲突，剖析FastGPT分享链接与嵌入回调的权限边界，结合shareId与customUid参数约束，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 继续教育学时认定, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 继续教育学时认定的材料起草与责任交接：分享与嵌入

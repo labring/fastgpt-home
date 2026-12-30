@@ -3,10 +3,11 @@ title: 学位授予与证书信息报送的材料核对与差异定位：权限�
 slug: /zh/industry/education-d002-c026-f013
 page_type: 行业问题页
 application_area: education
-meta_title: 学位授予与证书信息报送｜文件权限·材料核对
-meta_description: 围绕学位授予与证书信息报送的材料核对与差异定位，说明权限与数据隔离的配置前提与核对动作，结合学位申请表、论文评阅书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学位授予与证书信：权限数据隔离实操
+meta_description: 针对学位申请表、论文评阅书、答辩决议与授予信息表的跨源核对，剖析FastGPT按teamId与tmbId隔离、文件级鉴权过滤及pendingLeave交接机制。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学位授予与证书信息报送, 材料核对与差异定位, FastGPT权限数据隔离, teamId, tmbId
 ---
 
 # 学位授予与证书信息报送的材料核对与差异定位：权限与数据隔离

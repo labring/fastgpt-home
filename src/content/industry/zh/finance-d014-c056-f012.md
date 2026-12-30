@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c056-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 家居用品财报分析的模型接入与配置
-meta_description: 家居用品财报分析的模型接入与配置：家居用品财报分析的模型接入与配置，涵盖配置与验证建议
-keywords: 家居用品、财报分析与报告生成、模型接入与配置
+meta_title: 家居用品财报分析报告生成：FastGPT模型接入配置
+meta_description: 围绕家居SKU手册、销售台账、海关单据与行业报告的字段冲突，拆解FastGPT五类模型绑定、上下文与引用参数权衡、私有化部署及日志回归验证。
+keywords: FastGPT, 家居用品, 财报分析与报告生成, FastGPT模型接入配置, quoteMaxToken, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c132-f009
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Computer Equipment
-meta_description: Citation Sources and Traceability for Computer Equipment Financing Daily Reports
+meta_title: FastGPT Citation Traceability for Computer Equipment
+meta_description: Covers multi-source specification document conflicts, FastGPT retrieval citation array boundaries, runtime verification matrices, and regression paths.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Computer Equipment Financing Daily Reports, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Computer Equipment Financing Daily Reports

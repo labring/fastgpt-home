@@ -3,10 +3,11 @@ title: Workflow Orchestration for Academic Misconduct Reports and Investigations
 slug: /en/industry/education-d009-c063-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Workflows | Multilingual
-meta_description: Research Misconduct: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Multilingual Academic
+meta_description: Production FastGPT workflow architecture for multilingual academic misconduct investigations, covering variable contracts, DAG routing, field mapping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Academic Misconduct Investigation Processing, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Academic Misconduct Reports and Investigations: Handle Multilingual Materials and Terminology

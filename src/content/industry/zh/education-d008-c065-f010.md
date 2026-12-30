@@ -3,10 +3,11 @@ title: 实验室危化品采购与台账的授权访问与对外服务：引用�
 slug: /zh/industry/education-d008-c065-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 实验室危化品采购与台账｜引用溯源·授权访问
-meta_description: 围绕实验室危化品采购与台账的授权访问与对外服务，说明引用来源与溯源的配置前提与核对动作，结合危化品采购申请、领用登记确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT实验室危化品采购与台账：授权访问对外引用溯源
+meta_description: 聚焦危化品采购申请、领用登记与库存台账跨表核对，剖析FastGPT检索节点quoteList空数组与quoteMaxToken裁剪的工程边界，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 实验室危化品采购与台账, 授权访问与对外服务, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 实验室危化品采购与台账的授权访问与对外服务：引用来源与溯源

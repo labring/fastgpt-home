@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c112-f002
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Context and Token for White Goods Investment Research
-meta_description: Context and Token for White Goods Investment Research Knowledge Base Construction
+meta_title: FastGPT Context & Token Budget for White Goods Investment
+meta_description: Production-grade FastGPT architecture guidance for white goods investment research knowledge bases, covering heterogeneous source conflicts, token budget.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, White Goods Investment Research Knowledge Bases on, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token for White Goods Investment Research Knowledge Base Construction

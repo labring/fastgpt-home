@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c122-f012
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Joint-Stock Bank
-meta_description: Model Access and Configuration for Joint-Stock Bank Financing Daily Reports
+meta_title: FastGPT Model Configuration for Joint-Stock Bank Daily
+meta_description: Production FastGPT architecture guidance for joint-stock bank daily financing report workflows: multi-source data conflict baselines, model gateway.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Joint-Stock Bank Daily Financing Reports, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Joint-Stock Bank Financing Daily Reports

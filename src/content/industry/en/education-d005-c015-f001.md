@@ -3,10 +3,11 @@ title: HTTP Integrations for School Mental Health Screening and Referrals: Maint
 slug: /en/industry/education-d005-c015-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | HTTP | Versions
-meta_description: Student Mental Health: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface: Screening Referral Versioning
+meta_description: Engineering guide to FastGPT HTTP request nodes for mental health screening and referral: multi-source version drift, Bearer auth, pagination idempotency.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening and Referral, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for School Mental Health Screening and Referrals: Maintain Document Versions and Changes

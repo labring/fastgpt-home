@@ -3,10 +3,11 @@ title: 区县教研活动与听评课的资料版本与变更维护：定时任�
 slug: /zh/industry/education-d005-c012-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 区县教研活动与听评课｜任务触发·版本维护
-meta_description: 围绕区县教研活动与听评课的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合教研活动通知、听课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT区县教研活动与听评课：资料版本变更定时工作流
+meta_description: 聚焦区县教研活动与听评课资料版本维护，剖析FastGPT定时任务触发、批次幂等与工具直出链路，给出跨系统时序差与脏数据排障的工程约束与日志核验方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 区县教研活动与听评课, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 区县教研活动与听评课的资料版本与变更维护：定时任务与自动化

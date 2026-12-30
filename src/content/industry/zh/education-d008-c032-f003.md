@@ -3,10 +3,11 @@ title: 技工院校学制教育管理的授权访问与对外服务：分享与�
 slug: /zh/industry/education-d008-c032-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 技工院校学制教育管理｜分享嵌入·授权访问
-meta_description: 围绕技工院校学制教育管理的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合学籍注册表、教学计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT技工院校学制教育管理：授权访问对外分享与嵌入
+meta_description: 聚焦学籍注册表与技能训练记录在免登录分享中的底稿泄露风险，拆解FastGPTshareId与customUid的鉴权边界，拆解shareId与customUid参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 技工院校学制教育管理, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 技工院校学制教育管理的授权访问与对外服务：分享与嵌入

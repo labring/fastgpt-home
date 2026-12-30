@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c006-2
 page_type: 行业作业环节页
 article_section: 银行信贷
 is_part_of: FastGPT 技术中心
-meta_title: 个人住房贷款的评估收入、负债和持续偿付能力：哪一部分能交给系统
-meta_description: 个人住房贷款的评估收入、负债和持续偿付能力：哪一部分能交给系统：个人住房贷款的评估收入、负债和持续偿付能力：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 个人住房贷款、银行信贷、环节2
+meta_title: FastGPT个人住房贷款：评估收入、负工作流编排
+meta_description: 拆解收入证明与流水冲突、征信跨页错行、合同多级表头等脏数据痛点，剖析FastGPT工作流在确定性路由与交互挂起中的参数契约，给出日志级排障与回归验证路径。
+keywords: FastGPT, 个人住房贷款, 评估收入、负债和持续偿付能力, FastGPT工作流编排, variables, nodeId
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

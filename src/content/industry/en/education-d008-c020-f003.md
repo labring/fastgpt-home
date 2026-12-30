@@ -3,10 +3,11 @@ title: Sharing and Embedding for Grade Entry and Credit Recognition: Manage Auth
 slug: /en/industry/education-d008-c020-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Sharing & Embeds | Access
-meta_description: Grades and Credits: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Sharing and Embedding for Grade and Credit Records
+meta_description: Covers FastGPT share & web embed for Grade Entry and Credit Recognition, detailing shareId constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Grade Entry and Credit Recognition: Manage Authorized Access and External Services

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c132-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 计算机设备智能尽调报告的引用来源与溯源
-meta_description: 计算机设备智能尽调报告的引用来源与溯源：计算机设备智能尽调报告的引用来源与溯源，涵盖配置与验证建议
-keywords: 计算机设备、智能尽调报告、引用来源与溯源
+meta_title: 计算机设备智能尽调报告：FastGPT引用溯源
+meta_description: 围绕原厂规格、第三方测试、固件日志与标准规范四类单据，解析FastGPT型号、制程、版本与功耗冲突下的引用裁剪、空数组阻断及溯源核验路径。
+keywords: FastGPT, 计算机设备, 智能尽调报告, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

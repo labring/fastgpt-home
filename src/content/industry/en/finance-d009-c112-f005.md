@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c112-f005
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompting for White Goods Industry
-meta_description: Multi-turn Dialogue and Prompting for White Goods Industry Research Report Retrieval
+meta_title: FastGPT Multi-Turn Prompts for White Goods Research Report
+meta_description: Production-grade FastGPT architecture for white goods equity research retrieval: resolve cross-page financial table, mixed SKU, scanned distribution.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, White Goods Research Report Retrieval on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompting for White Goods Industry Research Report Retrieval

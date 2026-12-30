@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的资料版本与变更维护：HTTP 接�
 slug: /zh/industry/education-d005-c051-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜接口调用·版本维护
-meta_description: 围绕普通高考报名资格审核的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高考报名资格：HTTP接口集成实操
+meta_description: 聚焦高考报名表与户籍学籍证明跨系统核对，拆解FastGPT工作流HTTP节点在Authorization鉴权、variables绑定与responseData解析中的参数权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 资料版本与变更维护, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 普通高考报名资格审核的资料版本与变更维护：HTTP 接口

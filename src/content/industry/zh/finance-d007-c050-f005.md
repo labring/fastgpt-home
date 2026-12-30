@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c050-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 塑料橡胶收益率的多轮对话与提示词
-meta_description: 塑料橡胶收益率的多轮对话与提示词：塑料橡胶收益率的多轮对话与提示词，涵盖配置与验证建议
-keywords: 塑料橡胶、收益率与行情日报播报、多轮对话与提示词
+meta_title: 塑料橡胶收益率行情日报播报：FastGPT多轮对话编排
+meta_description: 聚焦交易所交割表、现货报价、海关统计与企业财报的跨页表头、别名混用及时序错配，拆解FastGPT记忆截取、变量固化与上下文污染权衡，给出日志排障路径。
+keywords: FastGPT, 塑料橡胶, 收益率与行情日报播报, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

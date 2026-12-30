@@ -3,10 +3,11 @@ title: Workflow Orchestration for Grade Entry and Credit Recognition: Trace Exce
 slug: /en/industry/education-d007-c020-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Workflows | Review
-meta_description: Grades and Credits: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Grade Entry and Credit
+meta_description: FastGPT DAG orchestration for grade entry and credit recognition: handling document conflicts, variable type contracts, and branch routing errors.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Grade Entry and Credit Recognition: Trace Exceptions and Review Results

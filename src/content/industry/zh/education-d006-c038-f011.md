@@ -3,10 +3,11 @@ title: 继续教育学时认定的进度记录与统计核对：数据库与运�
 slug: /zh/industry/education-d006-c038-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 继续教育学时认定｜部署连接·进度核对
-meta_description: 围绕继续教育学时认定的进度记录与统计核对，说明数据库与运维的配置前提与核对动作，结合课程备案表、学习证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 继续教育学时认定进度记录统计核对：FastGPT数据库运维
+meta_description: 聚焦学时认定表与学习证明跨库核对，剖析FastGPTMONGODB_URI与PG_URL连接池耗尽、日志共库膨胀及备份时序脱节，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 继续教育学时认定, 进度记录与统计核对, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 继续教育学时认定的进度记录与统计核对：数据库与运维

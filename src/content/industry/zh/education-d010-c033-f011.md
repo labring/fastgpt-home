@@ -3,10 +3,11 @@ title: 职业院校技能竞赛组织的部署运维与应用交接：数据库�
 slug: /zh/industry/education-d010-c033-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校技能竞赛组织｜部署连接·运维交接
-meta_description: 围绕职业院校技能竞赛组织的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合竞赛规程、报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校技能竞赛组织：部署运维应用数据库运维
+meta_description: 聚焦竞赛规程、报名表与成绩确认单的异构数据核对，剖析FastGPT的MONGODB_URI与PG_URL跨库备份时序、DB_MAX_LINK连接池耗尽风险及日志报文定位方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校技能竞赛组织, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 职业院校技能竞赛组织的部署运维与应用交接：数据库与运维

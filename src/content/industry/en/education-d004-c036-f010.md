@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Professional Qualification Exam App
 slug: /en/industry/education-d004-c036-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Citations | Handover
-meta_description: Professional Exams: review citations for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Exam Registration Review
+meta_description: FastGPT citation provenance for exam registration review: field conflicts, quoteList truncation, similarity filtering, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration Review, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Professional Qualification Exam Applications: Draft Materials and Hand Over Responsibilities

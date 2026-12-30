@@ -3,10 +3,11 @@ title: 幼儿园游戏活动组织的多语资料与术语处理：向量模型�
 slug: /zh/industry/education-d009-c002-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园游戏活动组织｜向量索引·多语术语
-meta_description: 围绕幼儿园游戏活动组织的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合游戏观察记录、区域活动计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园游戏活动多语资料向量索引工程：FastGPT参数与排障
+meta_description: 针对游戏观察记录与区域活动计划的多语术语处理，剖析FastGPT分块参数与索引状态窗口期盲区，给出向量模型切换与脏数据核验的工程排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园游戏活动组织, 多语资料与术语处理, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 幼儿园游戏活动组织的多语资料与术语处理：向量模型与索引

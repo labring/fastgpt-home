@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c032-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化学原料研报检索的向量模型与索引
-meta_description: 化学原料研报检索的向量模型与索引：化学原料研报检索的向量模型与索引，涵盖配置与验证建议
-keywords: 化学原料、研报检索与问答、向量模型与索引
+meta_title: 化学原料研报检索问答：FastGPT向量索引
+meta_description: 聚焦化学原料研报、报关单、MSDS与报价单的非标冲突，拆解FastGPT分块粒度、向量存储映射、模型切换重建窗口及日志核验路径，详解向量模型与索引参数约束与日志核验路径。
+keywords: FastGPT, 化学原料, 研报检索与问答, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

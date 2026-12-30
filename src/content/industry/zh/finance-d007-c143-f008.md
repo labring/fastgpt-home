@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c143-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 软件开发收益率的工具调用与插件
-meta_description: 软件开发收益率的工具调用与插件：软件开发收益率的工具调用与插件，涵盖配置与验证建议
-keywords: 软件开发、收益率与行情日报播报、工具调用与插件
+meta_title: 软件开发收益率行情日报播报：FastGPT工具调用插件
+meta_description: 面向投研行情日报场景，拆解代码提交、架构文档、Issue与依赖日志的命名版本冲突，说明FastGPT工具节点参数权衡、内网边界与排障回归方法。
+keywords: FastGPT, 软件开发, 收益率与行情日报播报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

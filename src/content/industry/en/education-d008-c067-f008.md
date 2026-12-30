@@ -3,10 +3,11 @@ title: Workflow Orchestration for Peer Review Organization: Manage Authorized Ac
 slug: /en/industry/education-d008-c067-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Workflows | Access
-meta_description: Peer Review: review workflows for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Peer Review Access
+meta_description: FastGPT DAG state machine for peer review: expert matching, reminder loops, and opinion integration with strict type contracts, exit conditions.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Authorized Access and External Services in Peer, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Peer Review Organization: Manage Authorized Access and External Services

@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Sino-Foreign Education Establis
 slug: /en/industry/education-d010-c048-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Chat Records | Operations
-meta_description: Joint Education: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Chat Log Auditing for Sino-Foreign Cooperative
+meta_description: FastGPT audit-log design for cross-table verification of institution setup and annual reports: chatId pagination, detail snapshots, MONGODB_URI log-store.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Institution Setup and Annual, FastGPT Chat Log Auditing, total, chatId, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Sino-Foreign Education Establishment and Annual Reports: Coordinate Operations and Application Handover

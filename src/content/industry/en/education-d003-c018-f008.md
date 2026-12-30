@@ -3,10 +3,11 @@ title: Workflow Orchestration for Undergraduate Curriculum Planning: Handle Ques
 slug: /en/industry/education-d003-c018-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Workflows | Intake
-meta_description: Program Revision: review workflows for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Curriculum Revision
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing selectResult constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Intake and Missing-Field Re-Query, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Undergraduate Curriculum Planning: Handle Questions and Collect Missing Information

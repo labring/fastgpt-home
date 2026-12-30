@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c043-f004
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Commercial Real Estate
-meta_description: Vector Models and Indexing for Commercial Real Estate Financial Report Analysis
+meta_title: FastGPT Vector Indexing for Commercial Real Estate
+meta_description: Production-grade FastGPT architecture guide for commercial real estate financial analysis, covering heterogeneous source field conflicts, dual-store index.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Real Estate Financial Report Analysis, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Commercial Real Estate Financial Report Analysis

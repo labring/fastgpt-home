@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的材料核对与差异定位：文档�
 slug: /zh/industry/education-d002-c050-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜文档解析·材料核对
-meta_description: 围绕外籍教师聘任与课程安排的材料核对与差异定位，说明文档解析与分块的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT外籍教师聘任与课：文档解析分块实操
+meta_description: 聚焦外籍教师聘任合同、工作许可与课程安排表的多源异构核对，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的切分博弈、三态索引流转边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 材料核对与差异定位, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 外籍教师聘任与课程安排的材料核对与差异定位：文档解析与分块

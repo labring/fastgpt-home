@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d003-c014-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 保障责任保险理赔初审的文档解析与分块
-meta_description: 保障责任保险理赔初审的文档解析与分块：保障责任保险理赔初审的文档解析与分块，涵盖配置与验证建议
-keywords: 保障责任、保险理赔初审、文档解析与分块
+meta_title: 保障责任保险理赔初审：FastGPT文档解析分块
+meta_description: 围绕责任条款、定损记录与历史赔付数据，解析FastGPT跨页表头、废止版本和编码错位，权衡chunkSize与chunkSplitter并核验三态索引排障。
+keywords: FastGPT, 保障责任, 保险理赔初审, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

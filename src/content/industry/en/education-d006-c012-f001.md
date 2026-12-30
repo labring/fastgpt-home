@@ -3,10 +3,11 @@ title: HTTP Integrations for District Teaching Research and Classroom Reviews: T
 slug: /en/industry/education-d006-c012-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | HTTP | Progress
-meta_description: Teaching Reviews: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Lesson Observation Reconciliation
+meta_description: FastGPT HTTP request node patterns for district lesson observation reconciliation: heterogeneous field conflicts, auth headers, offset pagination.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Cross-School Lesson Observation Reconciliation, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for District Teaching Research and Classroom Reviews: Track Progress and Check Statistics

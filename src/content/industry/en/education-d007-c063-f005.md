@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Academic Misconduct Reports and I
 slug: /en/industry/education-d007-c063-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Conversation | Review
-meta_description: Research Misconduct: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue for Misconduct Case Review
+meta_description: FastGPT field conflicts across complaint and investigation records, memory-window and variables trade-offs, a configuration matrix, and log-based regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigation Traceability, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Academic Misconduct Reports and Investigations: Trace Exceptions and Review Results

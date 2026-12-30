@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c023-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 军工电子投研知识库建设的对话日志与审计
-meta_description: 军工电子投研知识库建设的对话日志与审计：军工电子投研知识库建设的对话日志与审计，涵盖配置与验证建议
-keywords: 军工电子、投研知识库建设与治理、对话日志与审计
+meta_title: 军工电子投研知识库建设治理：FastGPT对话日志审计
+meta_description: 解析公告、财报、参数文档与招投标文件的非标冲突，结合FastGPT分页审计参数、日志库取舍及溯源快照核验，形成可回归的排障验证路径。
+keywords: FastGPT, 军工电子, 投研知识库建设与治理, FastGPT对话日志审计, chatId, pageSize
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

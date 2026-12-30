@@ -3,10 +3,11 @@ title: Forms and User Interaction for School Timetables and After-School Schedul
 slug: /en/industry/education-d003-c010-f016
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Forms | Intake
-meta_description: School Timetables: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Handling for Timetable Scheduling
+meta_description: FastGPT formInput state machine for K-12 timetable scheduling: cross-source field conflicts, validation boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Timetable and After-School Service Scheduling Q&A, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for School Timetables and After-School Scheduling: Handle Questions and Collect Missing Information

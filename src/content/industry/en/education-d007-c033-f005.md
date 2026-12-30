@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Vocational College Skills Competi
 slug: /en/industry/education-d007-c033-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Conversation | Review
-meta_description: Skills Competitions: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Vocational Skills
+meta_description: Field conflicts and non-standard payload parsing in competition exception review: FastGPT multi-turn dialogue, variables injection, message truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competitions, FastGPT Multi-Turn Prompts, variables, messages, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Vocational College Skills Competition Organization: Trace Exceptions and Review Results

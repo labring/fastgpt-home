@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c026-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 出版收益率的表单与交互
-meta_description: 出版收益率的表单与交互：出版收益率的表单与交互，涵盖配置与验证建议。。。。。。。
-keywords: 出版、收益率与行情日报播报、表单与交互
+meta_title: 出版收益率行情日报播报：FastGPT表单交互编排
+meta_description: 围绕专著、期刊、公开投研出版物与内部资料的ISBN错配、跨页表头、结论冲突，拆解FastGPT表单节点挂起恢复、输出对象边界、下游校验与日志排障。
+keywords: FastGPT, 出版, 收益率与行情日报播报, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c043-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业地产研报检索的文档解析与分块
-meta_description: 商业地产研报检索的文档解析与分块：商业地产研报检索的文档解析与分块，涵盖配置与验证建议
-keywords: 商业地产、研报检索与问答、文档解析与分块
+meta_title: 商业地产研报检索问答：FastGPT文档解析分块
+meta_description: 围绕项目备案、商圈监测、物业台账、租约与运维档案，梳理扫描图纸、跨页表格、历史区划及口径冲突下的 FastGPT 解析分块、参数权衡、状态核验与日志排障。
+keywords: FastGPT, 商业地产, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

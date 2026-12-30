@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c093-f007
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Game Industry Intelligent Due
-meta_description: Workflow Orchestration for Game Industry Intelligent Due Diligence Reports
+meta_title: FastGPT Workflow Orchestration for Game Due Diligence
+meta_description: Production-grade FastGPT architecture for game due diligence, covering cross-source data mismatch baselines, DAG node contracts, branch decision rules.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Game Due Diligence, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Game Industry Intelligent Due Diligence Reports

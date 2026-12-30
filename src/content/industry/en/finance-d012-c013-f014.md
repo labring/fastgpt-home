@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c013-f014
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Insurance Marketing Content
-meta_description: Forms and Interactions for Insurance Marketing Content
+meta_title: FastGPT Form State Machine for Insurance Marketing Workflows
+meta_description: Production FastGPT architecture guide covering cross-source insurance data conflicts, form state machine execution boundaries, field constraint.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Insurance Marketing Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and Interactions for Insurance Marketing Content

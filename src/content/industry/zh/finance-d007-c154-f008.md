@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c154-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 饰品收益率的工具调用与插件
-meta_description: 饰品收益率的工具调用与插件：饰品收益率的工具调用与插件，涵盖配置与验证建议。。。
-keywords: 饰品、收益率与行情日报播报、工具调用与插件
+meta_title: 饰品收益率行情日报播报：FastGPT工具调用插件
+meta_description: 围绕供应商报价、新品公告、电商SKU与专利文档，拆解FastGPT工具描述、必填入参、动态鉴权、沙盒额度的权衡及日志回归方法，详解工具调用与插件参数约束与日志核验路径。
+keywords: FastGPT, 饰品, 收益率与行情日报播报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

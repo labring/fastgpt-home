@@ -3,10 +3,11 @@ title: 区县教研活动与听评课的异常追溯与人工复核：HTTP 接�
 slug: /zh/industry/education-d007-c012-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 区县教研活动与听评课｜接口调用·异常追溯
-meta_description: 围绕区县教研活动与听评课的异常追溯与人工复核，说明HTTP 接口与外部系统的配置前提与核对动作，结合教研活动通知、听课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT区县教研活动与听：HTTP接口集成实操
+meta_description: 聚焦听评课记录与教研活动通知的跨系统核对，拆解FastGPT HTTP节点在variables绑定、responseData解析与分页幂等上的参数权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 区县教研活动与听评课, 异常追溯与人工复核, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 区县教研活动与听评课的异常追溯与人工复核：HTTP 接口

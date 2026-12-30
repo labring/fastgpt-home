@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c077-f012
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Smart Due Diligence
-meta_description: Model Access and Configuration for Smart Due Diligence Reports for Tourist Attractions
+meta_title: FastGPT Model Integration for Scenic Area Due Diligence
+meta_description: Production-grade FastGPT architecture guide for scenic area due diligence workflows, covering multi-source data alignment, model gateway parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Scenic Area Intelligent Due Diligence Reports, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Smart Due Diligence Reports for Tourist Attractions

@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c017-2
 page_type: 行业作业环节页
 article_section: 证券投行
 is_part_of: FastGPT 技术中心
-meta_title: 公司债券承销的核验募集资金用途及重大债务事项：哪一部分能交给系统
-meta_description: 公司债券承销的核验募集资金用途及重大债务事项：哪一部分能交给系统：公司债券承销的核验募集资金用途及重大债务事项：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 公司债券承销、证券投行、环节2
+meta_title: 公司债券承销募集资金与债务核验的FastGPT工作流编排边界
+meta_description: 拆解募集说明书跨页表头、评级符号混用与承销费率版本冲突，在FastGPT DAG中通过variables类型契约，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 公司债券承销, 核验募集资金用途及重大债务事项, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Research Budget Adjustments and
 slug: /en/industry/education-d006-c059-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Chat Records | Progress
-meta_description: Research Finance: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Log Auditing for Grant Budgets
+meta_description: Audit FastGPT conversation logs for grant budget adjustments and reimbursements: chatId pagination, total semantics, detail provenance, and MONGODB_URI.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Grant Budget Adjustments and Reimbursement Reconciliation, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Research Budget Adjustments and Reimbursement: Track Progress and Check Statistics

@@ -5,10 +5,11 @@ page_type: matrix
 source: https://doc.fastgpt.io/guide/version/commercial
 source_type: 深度场景内容
 meta_title: FastGPT Community vs Commercial Edition Governance
-meta_description: Compare FastGPT Community and Commercial editions for document permissions, audit logs, vector storage, model governance, and enterprise deployment.
+meta_description: Compare FastGPT Community and Commercial editions across fastgpt-pro licensing, tmbId file-level permissions, SSO, audit logs, and enterprise governance.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-matrix-07","article_id":"W22-matrix-07-en","language":"en","content_type":"matrix","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"community-vs-commercial-document-governance","source_file":"决策矩阵-W22/英文/W22-matrix-07-en.md","sha256":"3f4d98ddea57a194bc21cd27455185345f8ec59d0f16769beb0b36fc60efa7cc","meta_title":"FastGPT Community vs Commercial Edition Governance","meta_description":"Compare FastGPT Community and Commercial editions for document permissions, audit logs, vector storage, model governance, and enterprise deployment.","paired_zh_sha256":"5bd67ec1814fe762dff0be71d6950ad6e950cb9b8f8091beab731070de16856c","title":"FastGPT Community vs. Commercial Edition: Document Permissions, Audit Logs, and Governance Matrix"},"editorial_notes":["**Source**: \"FastGPT Community vs. Commercial Edition: Document Permissions, Audit Logs, and Governance Matrix\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, Community vs Commercial edition, fastgpt-pro, file-level permissions, SSO integration, audit log governance
 ---
 
 # Document Permissions and Audit Logs in FastGPT Community and Commercial Editions

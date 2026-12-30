@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c004-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专用设备营销内容的文档解析与分块
-meta_description: 专用设备营销内容的文档解析与分块：专用设备营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 专用设备、营销内容与获客、文档解析与分块
+meta_title: 专用设备营销内容获客：FastGPT文档解析分块
+meta_description: 聚焦设备白皮书跨页表头、监管印章遮挡、测试报告型号混名与标准版本并存，剖析FastGPT在parsed与indexing上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 专用设备, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

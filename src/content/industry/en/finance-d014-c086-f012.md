@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c086-f012
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Automotive Service
-meta_description: Model Access and Configuration for Automotive Service Financial Report Analysis
+meta_title: FastGPT Model Integration and Configuration for Automotive
+meta_description: Production FastGPT configuration for automotive service financial analysis: multi-source evidence alignment, gateway model binding, launch validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automotive Service Financial Report Analysis, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Automotive Service Financial Report Analysis

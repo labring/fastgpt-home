@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c119-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 综合服务研报检索的知识库检索与召回
-meta_description: 综合服务研报检索的知识库检索与召回：综合服务研报检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 综合服务、研报检索与问答、知识库检索与召回
+meta_title: 综合服务研报检索问答：FastGPT知识库召回
+meta_description: 聚焦券商研报、监管文件、定期报告与行业导出表的跨页表格、版本冲突和评级映射，结合 FastGPT 检索模式、重排、阈值与引用预算给出排障验证方法。
+keywords: FastGPT, 综合服务, 研报检索与问答, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

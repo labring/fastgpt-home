@@ -3,10 +3,11 @@ title: 幼儿园保育一日生活管理的异常追溯与人工复核：表单�
 slug: /zh/industry/education-d007-c001-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园保育一日生活管理｜表单交互·异常追溯
-meta_description: 围绕幼儿园保育一日生活管理的异常追溯与人工复核，说明表单与交互的配置前提与核对动作，结合一日生活安排表、晨午检记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园保育一日生：表单交互编排实操
+meta_description: 聚焦晨午检与交接班记录跨表冲突，剖析FastGPTformInput挂起恢复机制下必填校验局限，给出代码沙盒与主数据查验的排障验证路径，详解表单与交互参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园保育一日生活管理, 异常追溯与人工复核, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 幼儿园保育一日生活管理的异常追溯与人工复核：表单与交互

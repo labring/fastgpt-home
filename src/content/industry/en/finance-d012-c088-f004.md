@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c088-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Oilfield Services
-meta_description: Vector Models and Indexing for Oilfield Services Engineering Marketing Content
+meta_title: FastGPT Vector Indexing for Oilfield Services Marketing
+meta_description: Covers cross-source entity misalignment, FastGPT vector indexing tradeoffs, chunk size tuning, training queue state checks, and troubleshooting diagnostics.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Oilfield Services Marketing Content, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Oilfield Services Engineering Marketing Content

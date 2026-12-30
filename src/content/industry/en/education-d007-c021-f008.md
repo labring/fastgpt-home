@@ -3,10 +3,11 @@ title: Workflow Orchestration for Enrollment Changes and Graduation Eligibility:
 slug: /en/industry/education-d007-c021-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Workflows | Review
-meta_description: Graduation Eligibility: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Student Status
+meta_description: Cross-table field conflicts, DAG suspension and resume, variables type contracts, and log-level verification for FastGPT graduation eligibility review.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Status Exceptions and Graduation Eligibility Review, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Enrollment Changes and Graduation Eligibility: Trace Exceptions and Review Results

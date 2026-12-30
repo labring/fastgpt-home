@@ -4,11 +4,12 @@ slug: /en/industry/finance-d002-c081-f007
 page_type: Industry scenario page
 article_section: Unified AI Platform and Multi-App Orchestration
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Model Allocation Integrated AI
-meta_description: Workflow Orchestration for Model Allocation Integrated AI Platform
+meta_title: FastGPT Workflow Architecture for Model Allocation Platforms
+meta_description: Production FastGPT workflow design for unified model allocation: cross-source field conflict handling, DAG scheduling, on-premises integration boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Unified Model Allocation AI Platforms, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Model Allocation Integrated AI Platform

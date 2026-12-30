@@ -3,10 +3,11 @@ title: Forms and User Interaction for College Admissions Health Examination Orga
 slug: /en/industry/education-d008-c053-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Forms | Access
-meta_description: Admissions Health Exams: review forms for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Forms and Interaction for Admissions Physical Exams
+meta_description: Covers FastGPT interactive form nodes in enterprise workloads, detailing formInput constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Admissions Physical Examination Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for College Admissions Health Examination Organization: Manage Authorized Access and External Services

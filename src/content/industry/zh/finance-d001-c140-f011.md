@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d001-c140-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 资金来源KYC 的文档解析与分块
-meta_description: 资金来源KYC 的文档解析与分块：资金来源KYC 的文档解析与分块，涵盖配置与验证建议
-keywords: 资金来源、KYC 与反洗钱资料核验、文档解析与分块
+meta_title: 资金来源KYC 反洗钱资料核验：FastGPT文档解析分块
+meta_description: 围绕银行流水、纳税证明、资产权属与交易合同，解析扫描遮挡、跨页表格、字段错位及主体冲突，结合FastGPTchunkSize、chunkSplitter权衡与三态索引排障。
+keywords: FastGPT, 资金来源, KYC 与反洗钱资料核验, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

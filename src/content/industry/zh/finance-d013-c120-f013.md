@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c120-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 网络安全融资日报的知识库检索与召回
-meta_description: 网络安全融资日报的知识库检索与召回：网络安全融资日报的知识库检索与召回，涵盖配置与验证建议
-keywords: 网络安全、融资日报、知识库检索与召回
+meta_title: 网络安全融资日报：FastGPT知识库召回
+meta_description: 围绕CVE、威胁情报、流量日志与厂商公告，解析CVSS版本混用、编号错位下的FastGPT混合检索、重排阈值与Token预算权衡及排障验证。
+keywords: FastGPT, 网络安全, 融资日报, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

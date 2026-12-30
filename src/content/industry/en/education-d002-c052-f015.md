@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for College Admissions and Application Placement
 slug: /en/industry/education-d002-c052-f015
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Retrieval | Checks
-meta_description: College Admissions: review retrieval for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for Provincial Admissions Filing
+meta_description: Engineering guide for provincial admissions filing reconciliation using FastGPT retrieval: cross-document conflicts, parameter trade-offs (searchMode.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Provincial Admissions Filing, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for College Admissions and Application Placement: Compare Documents and Locate Differences

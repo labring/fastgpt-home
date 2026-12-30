@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的资料版本与变更维护：定时�
 slug: /zh/industry/education-d005-c017-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜任务触发·版本维护
-meta_description: 围绕本科专业设置与动态调整的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT本科专业设置与动态调整：资料版本变更定时工作流
+meta_description: 围绕本科专业设置与动态调整资料版本与变更维护核心单据与跨表冲突，剖析FastGPT在variables与responseData上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 资料版本与变更维护, FastGPT定时工作流, variables, responseData
 ---
 
 # 本科专业设置与动态调整的资料版本与变更维护：定时任务与自动化

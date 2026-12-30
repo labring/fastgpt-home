@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的多语资料与术语处理：�
 slug: /zh/industry/education-d009-c027-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜多轮对话·多语术语
-meta_description: 围绕高校就业签约与毕业去向统计的多语资料与术语处理，说明多轮对话与提示词的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校就业签约与毕：多轮对话编排实操
+meta_description: 聚焦就业协议书与去向登记表的多语术语核对，拆解FastGPT记忆轮数截取与variables固化主键的权衡，给出日志定位与回归验证动作。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 多语资料与术语处理, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 高校就业签约与毕业去向统计的多语资料与术语处理：多轮对话

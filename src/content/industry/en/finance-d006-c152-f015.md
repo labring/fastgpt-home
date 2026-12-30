@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c152-f015
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Footwear Investment Research
-meta_description: Deployment and Upgrade for Footwear Investment Research Knowledge Base
+meta_title: FastGPT Footwear Knowledge Base Deployment & Upgrade Guide
+meta_description: Production FastGPT architecture guide for footwear research knowledge bases, covering heterogeneous data conflict resolution, private mirror orchestration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Footwear Investment Research Knowledge Bases, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Footwear Investment Research Knowledge Base

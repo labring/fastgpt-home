@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的问答受理与缺项补问：HTTP 接�
 slug: /zh/industry/education-d003-c063-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜接口调用·缺项补问
-meta_description: 围绕学术不端举报调查处理的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术不端举报调查：HTTP接口集成实操
+meta_description: 聚焦举报材料与查重报告等异构单据，剖析FastGPT工作流HTTP节点在Bearer鉴权、分页拉取与假成功识别中的参数权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 问答受理与缺项补问, FastGPTHTTP接口集成, variables, Content-Type
 ---
 
 # 学术不端举报调查处理的问答受理与缺项补问：HTTP 接口

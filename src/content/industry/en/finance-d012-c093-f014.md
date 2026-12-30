@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c093-f014
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Gaming Marketing Content
-meta_description: Forms and Interactions for Gaming Marketing Content
+meta_title: FastGPT Form Workflows for Game Marketing Compliance
+meta_description: Production-grade FastGPT architecture for game marketing workflows, covering form state handling, master data validation, cross-document reconciliation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Game Marketing Content, FastGPT Interactive Form Nodes, formInputResult, selectResult, enterprise RAG
 ---
 
 # Forms and Interactions for Gaming Marketing Content

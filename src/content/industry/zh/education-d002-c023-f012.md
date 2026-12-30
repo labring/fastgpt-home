@@ -3,10 +3,11 @@ title: 学生处分与申诉处理的材料核对与差异定位：文档解析�
 slug: /zh/industry/education-d002-c023-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 学生处分与申诉处理｜文档解析·材料核对
-meta_description: 围绕学生处分与申诉处理的材料核对与差异定位，说明文档解析与分块的配置前提与核对动作，结合违纪事实材料、处分决定书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生处分与申诉处理：材料核对差异文档解析分块
+meta_description: 聚焦违纪事实材料、处分决定书与申诉书的跨页表头与扫描印章解析，剖析FastGPTchunkSize与chunkSplitter在条款编号切分中的博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生处分与申诉处理, 材料核对与差异定位, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 学生处分与申诉处理的材料核对与差异定位：文档解析与分块

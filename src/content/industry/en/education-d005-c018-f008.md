@@ -3,10 +3,11 @@ title: Workflow Orchestration for Undergraduate Curriculum Planning: Maintain Do
 slug: /en/industry/education-d005-c018-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Workflows | Versions
-meta_description: Program Revision: review workflows for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Curriculum Revision
+meta_description: FastGPT workflow orchestration for curriculum revision: DAG state machine routing, variable contracts, deterministic validation nodes, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Undergraduate Curriculum Planning: Maintain Document Versions and Changes

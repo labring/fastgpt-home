@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c068-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 投资平台财报分析的文档解析与分块
-meta_description: 投资平台财报分析的文档解析与分块：投资平台财报分析的文档解析与分块，涵盖配置与验证建议
-keywords: 投资平台、财报分析与报告生成、文档解析与分块
+meta_title: 投资平台财报分析报告生成：FastGPT文档解析分块
+meta_description: 围绕研报、定期报告、统计数据集与即时点评，拆解跨页表格、证券简称错位、口径冲突等解析风险，说明 FastGPT 分块参数、索引状态与日志核验路径。
+keywords: FastGPT, 投资平台, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

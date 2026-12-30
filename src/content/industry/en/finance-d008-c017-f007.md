@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c017-f007
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Optical and Optoelectronics
-meta_description: Workflow Orchestration for Optical and Optoelectronics Intelligent Due Diligence Reports
+meta_title: FastGPT Workflow Orchestration: Enterprise Architecture Guid
+meta_description: Covers FastGPT workflow orchestration for Optoelectronics Due Diligence, detailing variables constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Optoelectronics Due Diligence, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Optical and Optoelectronics Intelligent Due Diligence Reports

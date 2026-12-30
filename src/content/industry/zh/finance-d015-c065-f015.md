@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d015-c065-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 征信报告风控的部署与升级
-meta_description: 征信报告风控的部署与升级：征信报告风控的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 征信报告、风控与授信材料审核、部署与升级
+meta_title: 征信报告风控授信材料审核：FastGPT私有部署升级
+meta_description: 围绕央行与百行征信报告、信贷明细及查询记录的跨页表头、印章遮挡、单位口径冲突，拆解FastGPT私有化部署、版本镜像对齐、参数权衡与日志排障验证。
+keywords: FastGPT, 征信报告, 风控与授信材料审核, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

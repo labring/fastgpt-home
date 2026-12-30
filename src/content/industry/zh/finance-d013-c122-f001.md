@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c122-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 股份制银行融资日报的HTTP 接口与外部系统
-meta_description: 股份制银行融资日报的HTTP 接口与外部系统：股份制银行融资日报的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 股份制银行、融资日报、HTTP 接口与外部系统
+meta_title: 股份制银行融资日报：FastGPTHTTP接口集成
+meta_description: 围绕研报、监管文件、同业动态与行情接口，解析跨页表头、条款版本、时间戳错位等脏数据治理，结合FastGPT工作流HTTP节点鉴权、变量绑定与超时权衡，给出报文核验及排障回归路径。
+keywords: FastGPT, 股份制银行, 融资日报, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

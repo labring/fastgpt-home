@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d002-c106-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 用量统计一体化 AI 平台的分享与嵌入
-meta_description: 用量统计一体化 AI 平台的分享与嵌入：用量统计一体化 AI 平台的分享与嵌入，涵盖配置与验证建议
-keywords: 用量统计、一体化 AI 平台与多应用编排、分享与嵌入
+meta_title: FastGPT用量统计：一体化 AI分享与嵌入
+meta_description: 围绕API调用日志、资源日账单、聚合报表与对外对账单，梳理FastGPT免登录分享、SSO回调、QPM隔离及短链预览边界，给出字段冲突定位与回归核验方法。
+keywords: FastGPT, 用量统计, 一体化 AI 平台与多应用编排, FastGPT分享与嵌入, customUid, chatId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

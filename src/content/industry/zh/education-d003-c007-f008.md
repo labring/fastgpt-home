@@ -3,10 +3,11 @@ title: 中小学学籍建立与异动的问答受理与缺项补问：工作流�
 slug: /zh/industry/education-d003-c007-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学学籍建立与异动｜工作流·缺项补问
-meta_description: 围绕中小学学籍建立与异动的问答受理与缺项补问，说明工作流编排的配置前提与核对动作，结合学籍档案、转学申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学学籍建立与异动：问答受理缺项工作流编排
+meta_description: 聚焦学籍档案、转学申请等单据的跨表冲突与脏数据，剖析FastGPT工作流中variables类型契约、selectResult分支路由与responseData回填的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学学籍建立与异动, 问答受理与缺项补问, FastGPT工作流编排, responseData, selectResult
 ---
 
 # 中小学学籍建立与异动的问答受理与缺项补问：工作流编排

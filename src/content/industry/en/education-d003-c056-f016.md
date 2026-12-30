@@ -3,10 +3,11 @@ title: Forms and User Interaction for Teacher Qualification Exams and Certificat
 slug: /en/industry/education-d003-c056-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Forms | Intake
-meta_description: Teacher Qualifications: review forms for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Intake Architecture for Certification Review
+meta_description: Covers FastGPT interactive form nodes for Teacher Certification Review, detailing formInput constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Review, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Teacher Qualification Exams and Certification: Handle Questions and Collect Missing Information

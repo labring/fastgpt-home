@@ -3,10 +3,11 @@ title: Context and Token Budgets for School Moral Education and Class Teacher Wo
 slug: /en/industry/education-d001-c014-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Context & Tokens | Evidence
-meta_description: Pastoral Education: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context & Token Budget for School Moral Education
+meta_description: Heterogeneous moral education documents stress FastGPT context assembly: maxContext, quoteMaxToken, and maxResponse trade-offs, plus log-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Moral Education Evidence Queries in FastGPT, FastGPT Context & Token Budget, maxContext, messages, enterprise RAG
 ---
 
 # Context and Token Budgets for School Moral Education and Class Teacher Work: Find Supporting Evidence

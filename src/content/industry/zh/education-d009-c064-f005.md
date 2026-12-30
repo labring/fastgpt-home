@@ -3,10 +3,11 @@ title: 高校实验室安全分级分类的多语资料与术语处理：多轮�
 slug: /zh/industry/education-d009-c064-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 高校实验室安全分级分类｜多轮对话·多语术语
-meta_description: 围绕高校实验室安全分级分类的多语资料与术语处理，说明多轮对话与提示词的配置前提与核对动作，结合实验室分级分类表、危险源清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校实验室安全分：多轮对话编排实操
+meta_description: 针对实验室分级分类表、危险源清单与准入记录的多语术语处理，剖析FastGPT多轮对话中记忆轮数截取与variables固化主键的权衡，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校实验室安全分级分类, 多语资料与术语处理, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 高校实验室安全分级分类的多语资料与术语处理：多轮对话与提示词

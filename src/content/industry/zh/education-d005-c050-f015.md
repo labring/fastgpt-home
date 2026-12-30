@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的资料版本与变更维护：知识�
 slug: /zh/industry/education-d005-c050-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜知识检索·版本维护
-meta_description: 围绕外籍教师聘任与课程安排的资料版本与变更维护，说明知识库检索与召回的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT外籍教师聘任与课程安排：资料版本变更知识库召回
+meta_description: 围绕外籍教师聘任与课程安排资料版本与变更维护核心单据与跨表冲突，剖析FastGPT在searchMode与similarity上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 资料版本与变更维护, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 外籍教师聘任与课程安排的资料版本与变更维护：知识库检索与召回

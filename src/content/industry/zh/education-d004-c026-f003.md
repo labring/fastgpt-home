@@ -3,10 +3,11 @@ title: 学位授予与证书信息报送的材料起草与责任交接：分享�
 slug: /zh/industry/education-d004-c026-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 学位授予与证书信息报送｜分享嵌入·起草交接
-meta_description: 围绕学位授予与证书信息报送的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合学位申请表、论文评阅书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学位授予材料报送的分享嵌入：FastGPT参数权衡与排障
+meta_description: 学位申请表与答辩决议跨表核对易错，FastGPT免登录分享需权衡原文暴露与QPM限流，通过shareId与customUid约束及日志核验实现责任交接。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学位授予与证书信息报送, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 学位授予与证书信息报送的材料起草与责任交接：分享与嵌入

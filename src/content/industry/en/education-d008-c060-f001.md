@@ -3,10 +3,11 @@ title: HTTP Integrations for Research Project Annual Progress and Acceptance: Ma
 slug: /en/industry/education-d008-c060-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | HTTP | Access
-meta_description: Research Progress: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Research Acceptance Integration
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Annual Progress and Acceptance, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Research Project Annual Progress and Acceptance: Manage Authorized Access and External Services

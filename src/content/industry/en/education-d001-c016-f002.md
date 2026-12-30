@@ -3,10 +3,11 @@ title: Context and Token Budgets for School Safety Inspections and Incident Repo
 slug: /en/industry/education-d001-c016-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Context & Tokens | Evidence
-meta_description: Campus Safety: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Token Budgeting for School Safety Queries
+meta_description: Covers FastGPT context & token budget in enterprise workloads, detailing messages constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Hazard and Incident Reporting Queries, FastGPT Context & Token Budget, messages, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for School Safety Inspections and Incident Reporting: Find Supporting Evidence

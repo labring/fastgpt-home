@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Compulsory Education Dropout Preventio
 slug: /en/industry/education-d001-c009-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Reranking | Evidence
-meta_description: Dropout Prevention: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Reranking for Compulsory Education
+meta_description: Field conflicts and OCR noise in dropout-risk ledgers, FastGPT hybrid recall with Cross-Encoder reranking, candidate-pool sizing, and log-driven regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout-Risk Evidence Queries, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Compulsory Education Dropout Prevention: Find Supporting Evidence

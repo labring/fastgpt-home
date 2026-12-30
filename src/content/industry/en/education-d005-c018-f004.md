@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Undergraduate Curriculum Planning: Maintain
 slug: /en/industry/education-d005-c018-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Vector Indexes | Versions
-meta_description: Program Revision: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Curriculum Revision Documents
+meta_description: Curriculum revision documents carry cross-page tables, OCR noise, and version drift. FastGPT chunking, pgvector mapping, and index queue state transitions.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Documents, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Undergraduate Curriculum Planning: Maintain Document Versions and Changes

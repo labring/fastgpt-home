@@ -3,10 +3,11 @@ title: 教师资格考试与认定的多语资料与术语处理：模型接入�
 slug: /zh/industry/education-d009-c056-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜模型配置·多语术语
-meta_description: 围绕教师资格考试与认定的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT教师资格考试与认定：多语资料术语模型接入配置
+meta_description: 聚焦教师资格认定多语资料与术语处理，剖析报名表、普通话证书、体检表等单据核验痛点，详解FastGPT模型网关五类绑定、maxContext与toolChoice权衡及日志排障验证。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 多语资料与术语处理, FastGPT模型接入配置, maxContext, quoteMaxToken
 ---
 
 # 教师资格考试与认定的多语资料与术语处理：模型接入与配置

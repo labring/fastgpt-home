@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c113-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 白酒智能尽调报告的向量模型与索引
-meta_description: 白酒智能尽调报告的向量模型与索引：白酒智能尽调报告的向量模型与索引，涵盖配置与验证建议
-keywords: 白酒、智能尽调报告、向量模型与索引
+meta_title: 白酒智能尽调报告：FastGPT向量索引
+meta_description: 聚焦研报、财报、流通监测与品鉴文档的口径冲突、跨页脏数据及时序错位，剖析FastGPT在MILVUS_ADDRESS与PG_URL上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 白酒, 智能尽调报告, FastGPT向量索引, MILVUS_ADDRESS, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Graduate Employment Contracts and Dest
 slug: /en/industry/education-d001-c027-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Reranking | Evidence
-meta_description: Graduate Destinations: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Reranking for University Employment Contract
+meta_description: Field-level conflicts across employment contracts and destination forms degrade hybrid recall. FastGPT reranking, candidate pool sizing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Employment Contract and Graduate Destination Statistics, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Graduate Employment Contracts and Destination Statistics: Find Supporting Evidence

@@ -3,10 +3,11 @@ title: 成绩录入与学分认定的授权访问与对外服务：引用来源�
 slug: /zh/industry/education-d008-c020-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 成绩录入与学分认定｜引用溯源·授权访问
-meta_description: 围绕成绩录入与学分认定的授权访问与对外服务，说明引用来源与溯源的配置前提与核对动作，结合成绩单、缓考申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 成绩录入与学分认定授权访问对外服务：FastGPT引用溯源
+meta_description: 聚焦成绩单、缓考申请与学分认定表的跨表冲突与脏数据，拆解FastGPT引用数组输出、quoteMaxToken裁剪与limit配比，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成绩录入与学分认定, 授权访问与对外服务, FastGPT引用溯源, quoteList, quoteMaxToken
 ---
 
 # 成绩录入与学分认定的授权访问与对外服务：引用来源与溯源

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c089-f005
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Oil and Gas
-meta_description: Multi-turn Dialogue and Prompt Engineering for Oil and Gas Extraction Intelligent Due Diligence Reports
+meta_title: FastGPT Multi-Turn Prompts for Oil & Gas Extraction
+meta_description: Production-grade FastGPT architecture for oil and gas extraction due diligence: resolve heterogeneous data conflicts, configure chatId and variables.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Oil & Gas Extraction Intelligent Due Diligence, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Oil and Gas Extraction Intelligent Due Diligence Reports

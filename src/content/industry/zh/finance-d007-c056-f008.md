@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c056-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 家居用品收益率的工具调用与插件
-meta_description: 家居用品收益率的工具调用与插件：家居用品收益率的工具调用与插件，涵盖配置与验证建议
-keywords: 家居用品、收益率与行情日报播报、工具调用与插件
+meta_title: 家居用品收益率行情日报播报：FastGPT工具调用插件
+meta_description: 围绕SKU映射、材质口径、时序错位与海关分类冲突，拆解FastGPT工作流工具节点的functionCall触发、必填追问、动态鉴权与沙盒边界，并给出日志核验和回归方法。
+keywords: FastGPT, 家居用品, 收益率与行情日报播报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

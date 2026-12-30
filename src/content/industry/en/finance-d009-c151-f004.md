@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c151-f004
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Railway and Highway Research
-meta_description: Vector Models and Indexing for Railway and Highway Research Report Retrieval
+meta_title: FastGPT Vector Indexing for Railway and Highway Research
+meta_description: Production FastGPT architecture for railway and highway research retrieval: cross-page table parsing, vector index trade-offs, state verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Railway and Highway Research Report Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Railway and Highway Research Report Retrieval

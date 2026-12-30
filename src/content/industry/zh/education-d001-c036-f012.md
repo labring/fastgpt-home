@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的业务依据查询：�
 slug: /zh/industry/education-d001-c036-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜文档解析·依据查询
-meta_description: 围绕专业技术人员职业资格考试报名审核的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：文档解析分块实操
+meta_description: 聚焦报名表、学历证明与工作年限证明的跨页表格与印章扫描件，剖析FastGPTchunkSize与chunkSplitter切分博弈、parsed至indexed三态流转及重建覆盖边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 专业技术人员职业资格考试报名审核的业务依据查询：文档分块

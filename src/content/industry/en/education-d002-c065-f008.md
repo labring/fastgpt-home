@@ -3,10 +3,11 @@ title: Workflow Orchestration for Laboratory Hazardous Chemical Purchasing and R
 slug: /en/industry/education-d002-c065-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | Workflows | Checks
-meta_description: Lab Chemicals: review workflows for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Laboratory Hazardous
+meta_description: FastGPT DAG orchestration for hazardous chemical material reconciliation: field conflicts, type contracts, discrepancy localization.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Hazardous Chemical Procurement and Ledgers, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Laboratory Hazardous Chemical Purchasing and Records: Compare Documents and Locate Differences

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d010-c063-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 废标项竞价的HTTP 接口与外部系统
-meta_description: 废标项竞价的HTTP 接口与外部系统：废标项竞价的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 废标项、竞价与投标报告、HTTP 接口与外部系统
+meta_title: 废标项竞价投标报告：FastGPTHTTP接口集成
+meta_description: 围绕废标公示、原招标公告与重新招标计划，解析FastGPT多源字段错配、HTTP节点鉴权、分页幂等及报文日志核验方法，支撑竞价投标报告稳定集成。
+keywords: FastGPT, 废标项, 竞价与投标报告, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Self-Funded Study Abroad Application Service
 slug: /en/industry/education-d008-c046-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Retrieval | Access
-meta_description: Study Abroad Services: review retrieval for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Study Abroad Application Documents
+meta_description: Field conflicts across contracts, forms, statements, and visa checklists; FastGPT searchMode, usingReRank, similarity, limit, and quoteMaxToken trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Study Abroad Application Retrieval, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Self-Funded Study Abroad Application Services: Manage Authorized Access and External Services

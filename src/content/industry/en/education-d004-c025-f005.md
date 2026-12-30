@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Graduate Education Process Manage
 slug: /en/industry/education-d004-c025-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Conversation | Handover
-meta_description: Graduate Education: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Graduate Program Material
+meta_description: Engineering guide for graduate program material auditing with FastGPT: cross-table field conflicts, non-standard document parsing, multi-turn dialogue.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Program Material Drafting and Responsibility Handover, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Graduate Education Process Management: Draft Materials and Hand Over Responsibilities

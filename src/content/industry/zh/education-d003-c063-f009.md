@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的问答受理与缺项补问：工具调�
 slug: /zh/industry/education-d003-c063-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜工具调用·缺项补问
-meta_description: 围绕学术不端举报调查处理的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术不端举报调查处理：问答受理缺项工具调用插件
+meta_description: 聚焦举报材料与调查报告跨表冲突，拆解FastGPT工具调用必填锁与动态鉴权权衡，给出日志定位与回归验证路径，给出functionCall与toolChoice工程约束与报文核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 学术不端举报调查处理的问答受理与缺项补问：工具调用与插件

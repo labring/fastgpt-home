@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c097-f005
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Coking Coal
-meta_description: Multi-turn Dialogue and Prompt Engineering for Coking Coal Marketing Content
+meta_title: FastGPT Architecture Guide for Coking Coal Marketing
+meta_description: Production-grade FastGPT architecture for coking coal marketing workflows, covering cross-document field conflicts, memory truncation, prompt assembly.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coking Coal Marketing Multi-Turn Conversations, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Coking Coal Marketing Content

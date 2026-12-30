@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c026-3
 page_type: 行业作业环节页
 article_section: 信托
 is_part_of: FastGPT 技术中心
-meta_title: 家族信托的将长期分配、教育、养老等条件转成可执行信：哪一部分能交给系统
-meta_description: 家族信托的将长期分配、教育、养老等条件转成可执行信：哪一部分能交给系统：家族信托的将长期分配、教育、养老等条件转成可执行信：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 家族信托、信托、环节3
+meta_title: 家族信托分配条件可执行化：FastGPT工作流编排与单据核对
+meta_description: 家族信托合同多级条款与分配规则冲突如何落地？拆解FastGPT工作流在受益人身份核对、资产时序对齐与废止条款过滤中的参数契约，给出日志排障与回归验证路径。
+keywords: FastGPT, 家族信托, 将长期分配、教育、养老等条件转成可执行信, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

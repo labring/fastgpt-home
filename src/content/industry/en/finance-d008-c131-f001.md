@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c131-f001
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Decoration
-meta_description: HTTP Interfaces and External Systems for Decoration and Renovation Intelligent Due Diligence Reports
+meta_title: FastGPT HTTP API Integration for Renovation Decoration
+meta_description: Production-grade FastGPT architecture guide covering cross-source document conflicts, HTTP node boundary controls, pre-launch verification matrices.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Renovation Decoration Intelligent Due Diligence, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Decoration and Renovation Intelligent Due Diligence Reports

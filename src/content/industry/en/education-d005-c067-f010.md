@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Peer Review Organization: Maintain 
 slug: /en/industry/education-d005-c067-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Citations | Versions
-meta_description: Peer Review: review citations for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Peer Review Records
+meta_description: Engineering guide for versioned peer review provenance in FastGPT: quoteList, similarity, quoteMaxToken, limit, detail, and responseData verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Records, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Peer Review Organization: Maintain Document Versions and Changes

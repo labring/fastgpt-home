@@ -3,10 +3,11 @@ title: HTTP Integrations for Corporate Sales and Product Training: Track Progres
 slug: /en/industry/education-d006-c042-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | HTTP | Progress
-meta_description: Sales Training: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Sales Training Reconciliation
+meta_description: Covers FastGPT http api integration for Sales Training Records, detailing variables constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sales Training Records, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Corporate Sales and Product Training: Track Progress and Check Statistics

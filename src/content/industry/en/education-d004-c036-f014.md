@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Professional Qualification Exam A
 slug: /en/industry/education-d004-c036-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Model Setup | Handover
-meta_description: Professional Exams: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Configuration for Exam Review Pipelines
+meta_description: Cross-form field conflicts, non-standard OCR payloads, and FastGPT model gateway constraints across language, vector, and rerank channels, with runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration Review, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Professional Qualification Exam Applications: Draft Materials and Hand Over Responsibilities

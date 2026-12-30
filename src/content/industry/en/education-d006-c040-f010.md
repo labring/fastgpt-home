@@ -3,10 +3,11 @@ title: Citations and Source Traceability for New Employee Onboarding and Trainin
 slug: /en/industry/education-d006-c040-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Citations | Progress
-meta_description: Employee Onboarding: review citations for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Onboarding Training
+meta_description: FastGPT retrieval nodes for onboarding training: field conflicts across HRIS and training platforms, quoteList and quoteMaxToken trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Onboarding Training, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for New Employee Onboarding and Training: Track Progress and Check Statistics

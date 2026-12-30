@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Sino-Foreign Education Establishment and Annua
 slug: /en/industry/education-d003-c048-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Tool Calls | Intake
-meta_description: Joint Education: review tool calls for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Invocation for Cooperative Education Intake
+meta_description: FastGPT field conflicts across filing applications and annual reports erode tool-call semantics. Required-key locking, description isolation, sandbox budgets.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Filing and Annual Report, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Sino-Foreign Education Establishment and Annual Reports: Handle Questions and Collect Missing Information

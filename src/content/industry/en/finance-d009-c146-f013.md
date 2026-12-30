@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c146-f013
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for General Equipment
-meta_description: Knowledge Base Retrieval and Recall for General Equipment Research Reports
+meta_title: FastGPT RAG Retrieval for General Equipment Research Report
+meta_description: Production FastGPT retrieval design for equipment research reports: multi-source field drift, hybrid recall, rerank thresholds, quote budgets.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, General Equipment Research Report Queries, FastGPT RAG Retrieval, usingReRank, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for General Equipment Research Reports

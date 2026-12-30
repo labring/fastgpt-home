@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Training Provider Admissions and 
 slug: /en/industry/education-d007-c043-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Conversation | Review
-meta_description: Training Admissions: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Enrollment Consultation
+meta_description: Engineering guide for tracing enrollment consultation anomalies in FastGPT multi-turn dialogue: field conflicts, memory truncation, variable pinning.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Consultation Conversion, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Training Provider Admissions and Inquiry Follow-Up: Trace Exceptions and Review Results

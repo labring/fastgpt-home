@@ -3,10 +3,11 @@ title: 科研经费预算调整与报销的进度记录与统计核对：工具�
 slug: /zh/industry/education-d006-c059-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 科研经费预算调整与报销｜工具调用·进度核对
-meta_description: 围绕科研经费预算调整与报销的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合预算调整申请、报销单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研经费预算调整：工具调用插件实操
+meta_description: 基于FastGPT解析预算调整申请与报销单跨表核对中工具调用节点的参数约束与插件沙盒边界，给出必填主键追问策略、多工具误触发抑制及日志报文排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研经费预算调整与报销, 进度记录与统计核对, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 科研经费预算调整与报销的进度记录与统计核对：工具调用与插件

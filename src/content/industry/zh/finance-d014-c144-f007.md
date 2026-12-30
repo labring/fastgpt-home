@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c144-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通信服务财报分析的工作流编排
-meta_description: 通信服务财报分析的工作流编排：通信服务财报分析的工作流编排，涵盖配置与验证建议。
-keywords: 通信服务、财报分析与报告生成、工作流编排
+meta_title: 通信服务财报分析报告生成：FastGPT工作流编排
+meta_description: 围绕运营商财报、频谱公告、运维日志与标准白皮书，拆解跨页表头、口径冲突和单位混用，结合FastGPT DAG状态契约、交互挂起与日志排障建立可回归编排。
+keywords: FastGPT, 通信服务, 财报分析与报告生成, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

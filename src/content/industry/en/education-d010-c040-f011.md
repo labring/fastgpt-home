@@ -3,10 +3,11 @@ title: Database Connections and Operations for New Employee Onboarding and Train
 slug: /en/industry/education-d010-c040-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Databases | Operations
-meta_description: Employee Onboarding: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Onboarding Training: Database and Operations
+meta_description: Field conflicts in multi-source onboarding documents, FastGPT storage connection constraints, parameter verification matrix, and log-driven fault.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Training, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for New Employee Onboarding and Training: Coordinate Operations and Application Handover

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c035-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 医美智能尽调报告的文档解析与分块
-meta_description: 医美智能尽调报告的文档解析与分块：医美智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 医美、智能尽调报告、文档解析与分块
+meta_title: 医美智能尽调报告：FastGPT文档解析分块
+meta_description: 围绕临床日志、备案文件、白皮书、舆情与产品参数，拆解跨页表格、印章遮挡、实体错称下的FastGPT解析分块、索引状态与排障核验，详解文档解析与分块参数约束与日志核验路径。
+keywords: FastGPT, 医美, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

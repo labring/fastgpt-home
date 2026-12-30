@@ -3,10 +3,11 @@ title: Vector Models and Indexes for School Admissions and Enrollment Organizati
 slug: /en/industry/education-d009-c008-f004
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Vector Indexes | Multilingual
-meta_description: School Admissions: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for K-12 Admissions Records
+meta_description: Field conflicts across admissions plans, application checklists, and enrollment rosters erode vector index granularity. FastGPT chunking parameters.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Admissions Documents on FastGPT, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for School Admissions and Enrollment Organization: Handle Multilingual Materials and Terminology

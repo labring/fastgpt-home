@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的多语资料与术语处理：文档�
 slug: /zh/industry/education-d009-c049-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜文档解析·多语术语
-meta_description: 围绕国际学生招生与学籍管理的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国际学生招生与学：文档解析分块实操
+meta_description: 针对招生简章、录取通知书、签证表与学籍异动表的跨页表头与扫描印章，拆解FastGPT分块参数与三态索引机制，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 国际学生招生与学籍管理的多语资料与术语处理：文档解析与分块

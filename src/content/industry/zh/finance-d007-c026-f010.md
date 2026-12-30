@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c026-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 出版收益率的数据库与运维
-meta_description: 出版收益率的数据库与运维：出版收益率的数据库与运维，涵盖配置与验证建议。。。。。
-keywords: 出版、收益率与行情日报播报、数据库与运维
+meta_title: 出版收益率行情日报播报：FastGPT数据库运维
+meta_description: 聚焦专著、期刊、公开投研出版物与内部资料的ISBN错配、跨页表头、引用冲突治理，拆解FastGPTMongoDB、pgvector、Redis连接池及备份一致性运维。
+keywords: FastGPT, 出版, 收益率与行情日报播报, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

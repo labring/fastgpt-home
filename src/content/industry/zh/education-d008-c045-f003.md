@@ -3,10 +3,11 @@ title: 校外培训合规备案与处罚应对的授权访问与对外服务：�
 slug: /zh/industry/education-d008-c045-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 校外培训合规备案与处罚应对｜分享嵌入·授权访问
-meta_description: 围绕校外培训合规备案与处罚应对的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合办学许可证、课程备案材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT校外培训合规备案：分享与嵌入实操
+meta_description: 聚焦办学许可证、收费公示与整改报告在免登录分享与iframe嵌入中的底稿泄露风险，剖析FastGPTshareId、customUid与detail参数对QPM及原文暴露的制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 校外培训合规备案与处罚应对, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 校外培训合规备案与处罚应对的授权访问与对外服务：分享与嵌入

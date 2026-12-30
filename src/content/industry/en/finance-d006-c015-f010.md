@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c015-f010
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Energy Storage Research
-meta_description: Database and Operations for Energy Storage Research and Knowledge Base Construction
+meta_title: FastGPT Architecture for Energy Storage Knowledge Bases
+meta_description: Production-grade FastGPT deployment guide for energy storage research: resolve field conflicts, configure MongoDB/pgvector quotas, run launch checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Energy Storage Investment Research Knowledge Bases, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for Energy Storage Research and Knowledge Base Construction

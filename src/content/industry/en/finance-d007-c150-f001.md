@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c150-f001
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Iron Ore Yield Data
-meta_description: HTTP Interfaces and External Systems for Iron Ore Yield Data
+meta_title: FastGPT HTTP Integration for Iron Ore Yield Reporting
+meta_description: Production-grade FastGPT HTTP node architecture for iron ore yield reporting, covering heterogeneous source data normalization, private deployment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Iron Ore Yield Reporting, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Iron Ore Yield Data

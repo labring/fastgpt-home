@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Admissions and Enrollment Organizatio
 slug: /en/industry/education-d009-c008-f015
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Retrieval | Multilingual
-meta_description: School Admissions: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for K-12 Admissions Knowledge Bases
+meta_description: Field conflicts, multilingual terminology, and temporal drift in admissions corpora; FastGPT searchMode, similarity, limit, and quoteMaxToken trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Admissions Knowledge Bases, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Admissions and Enrollment Organization: Handle Multilingual Materials and Terminology

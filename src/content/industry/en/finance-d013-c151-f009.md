@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c151-f009
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Railway and Highway
-meta_description: Citation Sources and Traceability for Railway and Highway Financing Daily Reports
+meta_title: FastGPT Citation Traceability for Railway and Highway
+meta_description: Production-grade FastGPT architecture guide for railway and highway financing daily reports: covers multi-source field misalignment, citation array output.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Railway and Highway Financing Daily Reports, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Railway and Highway Financing Daily Reports

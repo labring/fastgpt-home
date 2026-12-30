@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c101-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 物流收益率的部署与升级
-meta_description: 物流收益率的部署与升级：物流收益率的部署与升级，涵盖配置与验证建议。。。。。。。
-keywords: 物流、收益率与行情日报播报、部署与升级
+meta_title: 物流收益率日报场景下FastGPT私有化部署与跨版本升级实操
+meta_description: 围绕承运商运单、仓储库存、运输轨迹与合同费率冲突，拆解FastGPT v4.18.0私有化镜像编排、OpenSandbox收敛、手动迁移顺序及回滚验证路径。
+keywords: FastGPT, 物流, 收益率与行情日报播报, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

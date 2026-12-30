@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c016-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光伏融资日报的文档解析与分块
-meta_description: 光伏融资日报的文档解析与分块：光伏融资日报的文档解析与分块，涵盖配置与验证建议。
-keywords: 光伏、融资日报、文档解析与分块
+meta_title: 光伏融资日报：FastGPT文档解析分块
+meta_description: 围绕券商研报、财报、组件规格书、能源政策与电站监测报表，拆解跨页表格、扫描图表、单位口径与时序错位下的FastGPT解析链路、chunkSize与chunkSplitter权衡。
+keywords: FastGPT, 光伏, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

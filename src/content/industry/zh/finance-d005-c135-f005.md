@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d005-c135-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 账户问题客户服务的多轮对话与提示词
-meta_description: 账户问题客户服务的多轮对话与提示词：账户问题客户服务的多轮对话与提示词，涵盖配置与验证建议
-keywords: 账户问题、客户服务与账户咨询、多轮对话与提示词
+meta_title: 账户问题客服多轮对话与FastGPT提示词工程落地指南
+meta_description: 围绕账户工单、挂失解挂申请书、状态流水与异常核查表的字段错位和时序冲突，拆解FastGPT记忆截取、变量固化与提示词装配边界，并给出日志核验路径。
+keywords: FastGPT, 账户问题, 客户服务与账户咨询, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

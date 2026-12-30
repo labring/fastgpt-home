@@ -3,10 +3,11 @@ title: 企业合规与安全培训的问答受理与缺项补问：工具调用�
 slug: /zh/industry/education-d003-c041-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜工具调用·缺项补问
-meta_description: 围绕企业合规与安全培训的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业合规与安全培训：问答受理缺项工具调用插件
+meta_description: 聚焦合规培训课件、考试记录与整改通知的跨表冲突，剖析FastGPT工具调用节点中toolChoice与functionCall的约束权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 企业合规与安全培训的问答受理与缺项补问：工具调用与插件

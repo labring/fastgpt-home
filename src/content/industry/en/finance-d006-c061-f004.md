@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c061-f004
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Construction Machinery
-meta_description: Vector Models and Indexing for Construction Machinery Investment Research Knowledge Base Construction
+meta_title: FastGPT Vector Indexing for Construction Machinery
+meta_description: Production-grade FastGPT architecture guidance for construction machinery research knowledge bases, covering source data fragmentation, two-layer storage.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Construction Machinery Investment Research Knowledge Bases, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Construction Machinery Investment Research Knowledge Base Construction

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for School Mental Health Screening and Referrals: 
 slug: /en/industry/education-d002-c015-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Tool Calls | Checks
-meta_description: Student Mental Health: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calls for Screening Material Reconciliation
+meta_description: Field-level reconciliation of screening, interview, and referral records in FastGPT: functionCall constraints, toolChoice locking, variables-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening and Referral, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for School Mental Health Screening and Referrals: Compare Documents and Locate Differences

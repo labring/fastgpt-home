@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for School Exam Question Setting and Gradi
 slug: /en/industry/education-d005-c011-f006
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Automation | Versions
-meta_description: School Exams: review automation for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Batch Pipelines: Exam Document Version Control
+meta_description: Covers FastGPT scheduled workflows for Exam Item Authoring and Grading, detailing variables constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Item Authoring and Grading, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for School Exam Question Setting and Grading: Maintain Document Versions and Changes

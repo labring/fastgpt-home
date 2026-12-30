@@ -3,10 +3,11 @@ title: Model Integration and Configuration for School Teacher Training Credits: 
 slug: /en/industry/education-d001-c013-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Model Setup | Evidence
-meta_description: Teacher Credits: review model setup for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Model Integration for Credit Management
+meta_description: Engineering guide for FastGPT model integration in teacher training credit management: field conflicts, model role binding, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training Credit Management, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for School Teacher Training Credits: Find Supporting Evidence

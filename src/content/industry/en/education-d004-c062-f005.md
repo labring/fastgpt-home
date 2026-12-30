@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Research Ethics Review: Draft Mat
 slug: /en/industry/education-d004-c062-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Conversation | Handover
-meta_description: Research Ethics: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Ethics Review Drafting
+meta_description: FastGPT cross-form field conflicts and non-standard OCR parsing in ethics review materials demand structured variables, memory window control, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Ethics Review Drafting and Responsibility Handover, FastGPT Multi-Turn Prompts, variables, messages, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Research Ethics Review: Draft Materials and Hand Over Responsibilities

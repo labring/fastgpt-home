@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Foreign Teacher Recruitment and Course 
 slug: /en/industry/education-d005-c050-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Parsing | Versions
-meta_description: Foreign Teachers: review parsing for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Document Parsing and Chunking Architecture
+meta_description: Field drift, cross-page tables, and scanned seals break naive chunking. FastGPT parsed, indexing, and indexed states, chunkSize and chunkSplitter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Expatriate Faculty Contracts and Course Schedules, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Foreign Teacher Recruitment and Course Scheduling: Maintain Document Versions and Changes

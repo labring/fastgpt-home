@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c129-f004
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Financial Leasing Research
-meta_description: Vector Models and Indexing for Financial Leasing Research Knowledge Base Construction
+meta_title: FastGPT Vector Indexing for Financial Leasing Investment
+meta_description: Covers heterogeneous field conflicts, FastGPT two-layer storage, chunking constraints, queue state verification, and troubleshooting for production leasing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Financial Leasing Investment Research Knowledge Bases, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Financial Leasing Research Knowledge Base Construction

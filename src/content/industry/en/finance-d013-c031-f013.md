@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c031-f013
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Chemical
-meta_description: Knowledge Base Retrieval and Recall for Chemical Pharmaceutical Financing Daily Reports
+meta_title: FastGPT RAG Retrieval for Chemical Pharmaceutical Financing
+meta_description: Production-grade FastGPT retrieval architecture for chemical pharmaceutical financing daily reports, covering multi-source document parsing tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chemical Pharmaceutical Financing Daily Reports, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Chemical Pharmaceutical Financing Daily Reports

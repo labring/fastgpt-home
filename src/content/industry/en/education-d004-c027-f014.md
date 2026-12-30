@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Graduate Employment Contracts and
 slug: /en/industry/education-d004-c027-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Model Setup | Handover
-meta_description: Graduate Destinations: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Configuration for Employment Agreement
+meta_description: Model binding, context and billing parameters, and runtime verification for FastGPT pipelines processing employment agreements, destination registrations.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Employment Agreement Verification and Graduate Destination Reporti, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Graduate Employment Contracts and Destination Statistics: Draft Materials and Hand Over Responsibilities

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d004-c073-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 操作规程合规的文档解析与分块
-meta_description: 操作规程合规的文档解析与分块：操作规程合规的文档解析与分块，涵盖配置与验证建议。
-keywords: 操作规程、合规与内部制度问答、文档解析与分块
+meta_title: 操作规程合规内部制度问答：FastGPT文档解析分块
+meta_description: 围绕制度手册、操作规程、违规处置附件与变更通知单，处理跨页条款、扫描遮挡、文号日期冲突，权衡FastGPT分块参数并以三态索引日志完成排障回归。
+keywords: FastGPT, 操作规程, 合规与内部制度问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

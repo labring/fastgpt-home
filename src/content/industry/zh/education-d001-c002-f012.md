@@ -3,10 +3,11 @@ title: 幼儿园游戏活动组织的业务依据查询：文档解析与分块
 slug: /zh/industry/education-d001-c002-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园游戏活动组织｜文档解析·依据查询
-meta_description: 围绕幼儿园游戏活动组织的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合游戏观察记录、区域活动计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园游戏活动组织业务依据查询：FastGPT文档解析分块
+meta_description: 聚焦游戏观察记录与区域活动计划的多源异构痛点，剖析FastGPT文档解析管线中chunkSize与chunkSplitter的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园游戏活动组织, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 幼儿园游戏活动组织的业务依据查询：文档解析与分块

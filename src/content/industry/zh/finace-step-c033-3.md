@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c033-3
 page_type: 行业作业环节页
 article_section: 保险
 is_part_of: FastGPT 技术中心
-meta_title: 意外伤害保险承保与理赔的核对伤残等级、医疗或身故给付条件：哪一部分能交给系统
-meta_description: 意外伤害保险承保与理赔的核对伤残等级、医疗或身故给付条件：哪一部分能交给系统：意外伤害保险承保与理赔的核对伤残等级、医疗或身故给付条件：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 意外伤害保险承保与理赔、保险、环节3
+meta_title: FastGPT意外伤害保险承保与理赔：核对伤残等级工作流编排
+meta_description: 拆解事故证明印章遮挡、急诊病历跨页表头与伤残等级表述混用对工作流编排的冲击，给出FastGPT变量契约、交互分支与日志核验的工程约束及回归排障路径。
+keywords: FastGPT, 意外伤害保险承保与理赔, 核对伤残等级、医疗或身故给付条件, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

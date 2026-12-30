@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的材料起草与责任交接：多轮�
 slug: /zh/industry/education-d004-c054-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜多轮对话·起草交接
-meta_description: 围绕自学考试考籍与毕业审核的材料起草与责任交接，说明多轮对话与提示词的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自学考试考籍与毕：多轮对话编排实操
+meta_description: 聚焦自考考籍与毕业审核材料起草，剖析课程替代规则、跨表字段冲突与脏数据痛点，详解FastGPT记忆轮数截取与variables固化主键的权衡，附日志排障与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 材料起草与责任交接, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 自学考试考籍与毕业审核的材料起草与责任交接：多轮对话与提示词

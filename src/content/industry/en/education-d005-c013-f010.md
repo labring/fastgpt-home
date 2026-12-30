@@ -3,10 +3,11 @@ title: Citations and Source Traceability for School Teacher Training Credits: Ma
 slug: /en/industry/education-d005-c013-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Citations | Versions
-meta_description: Teacher Credits: review citations for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Credit Records
+meta_description: Engineering guide to FastGPT citation provenance for teacher training credit records: cross-table field conflicts, quoteList and quoteMaxToken trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training Credit Records, FastGPT Citation Traceability, quoteMaxToken, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for School Teacher Training Credits: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: Sharing and Embedding for Peer Review Organization: Draft Materials and H
 slug: /en/industry/education-d004-c067-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Sharing & Embeds | Handover
-meta_description: Peer Review: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links for Peer-Review Document Handoff
+meta_description: FastGPT field conflicts and timing skew across submission and reviewer systems, share-link authorization boundaries, quota protection for embedded retrieval.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer-Review Document Workflows, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Peer Review Organization: Draft Materials and Hand Over Responsibilities

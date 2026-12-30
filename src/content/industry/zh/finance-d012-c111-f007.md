@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c111-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 畜禽养殖营销内容的工作流编排
-meta_description: 畜禽养殖营销内容的工作流编排：畜禽养殖营销内容的工作流编排，涵盖配置与验证建议。
-keywords: 畜禽养殖、营销内容与获客、工作流编排
+meta_title: 畜禽养殖营销获客的FastGPT工作流编排与脏数据治理
+meta_description: 面向畜禽养殖投研、保险核保与行业研究，拆解监测报表、台账、疫病日志跨表冲突，说明FastGPT DAG节点契约、交互分支与排障回归方法。
+keywords: FastGPT, 畜禽养殖, 营销内容与获客, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Forms and User Interaction for Research Ethics Review: Trace Exceptions a
 slug: /en/industry/education-d007-c062-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Forms | Review
-meta_description: Research Ethics: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Ethics Review Forms: Traceability and Recheck
+meta_description: Cross-document field conflicts, formInput suspension state machines, sandbox validation, and log-driven regression for ethics review workflows on FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Ethics Review Traceability and Manual Recheck, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Research Ethics Review: Trace Exceptions and Review Results

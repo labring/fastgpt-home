@@ -3,10 +3,11 @@ title: Database Connections and Operations for Kindergarten Healthcare and Meal 
 slug: /en/industry/education-d006-c003-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Databases | Progress
-meta_description: Child Health and Meals: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Storage and Ledger Architecture for Kindergarten Ops
+meta_description: Field normalization for meal sampling and health ledgers, FastGPT connection pool and vector recall limits, plus log-driven diagnosis of pool exhaustion.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Meal Management, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Kindergarten Healthcare and Meal Management: Track Progress and Check Statistics

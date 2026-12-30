@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Vocational School Student Internshi
 slug: /en/industry/education-d010-c030-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Citations | Operations
-meta_description: Student Internships: review citations for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Internship Records
+meta_description: FastGPT cross-source field conflicts in internship agreements, quoteList and quoteMaxToken trade-offs, empty-citation blocking, and regression checks for citation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Management Deployments, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Vocational School Student Internships: Coordinate Operations and Application Handover

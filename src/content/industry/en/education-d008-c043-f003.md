@@ -3,10 +3,11 @@ title: Sharing and Embedding for Training Provider Admissions and Inquiry Follow
 slug: /en/industry/education-d008-c043-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Sharing & Embeds | Access
-meta_description: Training Admissions: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Sharing and Embedding Architecture for Enrollment
+meta_description: FastGPT field conflicts across advisory records, shareId and customUid identity checks, detail citation granularity, short-redirect method allowlists.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Advisory Conversion, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Training Provider Admissions and Inquiry Follow-Up: Manage Authorized Access and External Services

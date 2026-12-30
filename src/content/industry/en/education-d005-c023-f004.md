@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Student Discipline and Appeals: Maintain Do
 slug: /en/industry/education-d005-c023-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Vector Indexes | Versions
-meta_description: Student Appeals: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Indexing for Disciplinary Records and Appeals
+meta_description: Field conflicts, chunk granularity, and index state transitions in FastGPT vector pipelines for disciplinary records, with log verification and regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Records, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Student Discipline and Appeals: Maintain Document Versions and Changes

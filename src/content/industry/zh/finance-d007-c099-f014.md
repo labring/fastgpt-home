@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c099-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 燃气收益率的表单与交互
-meta_description: 燃气收益率的表单与交互：燃气收益率的表单与交互，涵盖配置与验证建议。。。。。。。
-keywords: 燃气、收益率与行情日报播报、表单与交互
+meta_title: 燃气收益率行情日报播报：FastGPT表单交互编排
+meta_description: 围绕燃气财报、管网台账、气源指导价与政策文件，解析跨页表头、区域口径、单位冲突及时序错位，结合 FastGPT 表单挂起、结果对象与下游校验给出排障验证路径。
+keywords: FastGPT, 燃气, 收益率与行情日报播报, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

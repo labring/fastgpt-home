@@ -3,10 +3,11 @@ title: Sharing and Embedding for School Mental Health Screening and Referrals: M
 slug: /en/industry/education-d008-c015-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Sharing & Embeds | Access
-meta_description: Student Mental Health: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed Architecture for Screening Referral
+meta_description: FastGPT heterogeneous screening records, shareId and customUid boundaries, detail exposure limits, QPM quotas, short-redirect probes, and pre-release regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening and Referral, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for School Mental Health Screening and Referrals: Manage Authorized Access and External Services

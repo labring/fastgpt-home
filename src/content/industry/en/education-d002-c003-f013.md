@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Kindergarten Healthcare and Meal Manag
 slug: /en/industry/education-d002-c003-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Permissions | Checks
-meta_description: Child Health and Meals: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT File-Level Authorization for Health Ledgers
+meta_description: Cross-table reconciliation failures in kindergarten health ledgers under coarse permissions, FastGPT file-level authorization filters, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Dietary Ledgers on FastGPT, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Kindergarten Healthcare and Meal Management: Compare Documents and Locate Differences

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c007-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 乳制品融资日报的工作流编排
-meta_description: 乳制品融资日报的工作流编排：乳制品融资日报的工作流编排，涵盖配置与验证建议。。。
-keywords: 乳制品、融资日报、工作流编排
+meta_title: 乳制品融资日报：FastGPT工作流编排
+meta_description: 围绕产销月报、季度财报、质检报告、现货报价与零售监测，拆解单位混用、批次错位和印章遮挡，结合FastGPT状态挂起、variables契约与日志回归给出排障路径。
+keywords: FastGPT, 乳制品, 融资日报, FastGPT工作流编排, selectResult, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

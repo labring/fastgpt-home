@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Academic Misconduct Reports and I
 slug: /en/industry/education-d008-c063-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Conversation | Access
-meta_description: Research Misconduct: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompt Assembly for Investigation Records
+meta_description: Cross-document field conflicts, memory truncation trade-offs, and prompt assembly constraints in FastGPT multi-turn dialogue for academic misconduct.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigation Handling, FastGPT Multi-Turn Prompts, chatId, messages, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Academic Misconduct Reports and Investigations: Manage Authorized Access and External Services

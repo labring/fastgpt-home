@@ -3,10 +3,11 @@ title: 科研项目任务书签订的进度记录与统计核对：引用来源�
 slug: /zh/industry/education-d006-c058-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜引用溯源·进度核对
-meta_description: 围绕科研项目任务书签订的进度记录与统计核对，说明引用来源与溯源的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研任务书签订溯源：FastGPT引用数组与参数裁剪工程
+meta_description: 针对任务书签订中预算书与绩效指标表跨表冲突，剖析FastGPT检索节点quoteList输出、quoteMaxToken裁剪与limit配比，详解引用来源与溯源参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 进度记录与统计核对, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 科研项目任务书签订的进度记录与统计核对：引用来源与溯源

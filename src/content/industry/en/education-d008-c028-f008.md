@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational College Program Registration: Manag
 slug: /en/industry/education-d008-c028-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Workflows | Access
-meta_description: Vocational Programs: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Program Filing
+meta_description: Cross-source field conflicts, DAG parameter contracts, node-level constraints, and silent-run diagnostics for FastGPT workflows serving vocational program.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational College Program Registration: Manage Authorized Access and External Services

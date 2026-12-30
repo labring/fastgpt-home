@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Peer Review Organization: Maintain Document
 slug: /en/industry/education-d005-c067-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Vector Indexes | Versions
-meta_description: Peer Review: review vector indexes for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Vector Indexing for Peer Review Document Versioning
+meta_description: Covers FastGPT vector indexing for Peer Review Organizations, detailing MONGODB_URI and PG_URL trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Organizations, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Peer Review Organization: Maintain Document Versions and Changes

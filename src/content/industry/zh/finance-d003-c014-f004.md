@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d003-c014-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 保障责任保险理赔初审的向量模型与索引
-meta_description: 保障责任保险理赔初审的向量模型与索引：保障责任保险理赔初审的向量模型与索引，涵盖配置与验证建议
-keywords: 保障责任、保险理赔初审、向量模型与索引
+meta_title: 保障责任保险理赔初审：FastGPT向量索引
+meta_description: 聚焦责任条款、定损记录与历史赔付单据的编码错位、金额单位冲突和版本时差，拆解FastGPT分块粒度、多向量映射与索引重建盲区，给出日志核验与回归路径。
+keywords: FastGPT, 保障责任, 保险理赔初审, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 学籍异动与毕业资格审核的问答受理与缺项补问：知识�
 slug: /zh/industry/education-d003-c021-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 学籍异动与毕业资格审核｜知识检索·缺项补问
-meta_description: 围绕学籍异动与毕业资格审核的问答受理与缺项补问，说明知识库检索与召回的配置前提与核对动作，结合休复学申请、转专业申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学籍异动与毕业资格审核：问答受理缺项知识库召回
+meta_description: 直击休复学申请、毕业审核清单等单据的跨表冲突与脏数据，拆解FastGPT多路检索中searchMode、similarity，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学籍异动与毕业资格审核, 问答受理与缺项补问, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 学籍异动与毕业资格审核的问答受理与缺项补问：知识库检索与召回

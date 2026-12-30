@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Modern Apprenticeships and Employer-Sponsored 
 slug: /en/industry/education-d006-c031-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Tool Calls | Progress
-meta_description: Apprenticeships: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling and Plugins for Modern Apprenticeship
+meta_description: Field-level constraints for FastGPT tool calling and plugins reconciling school-enterprise agreements, mentorship logs, and assessment tables, with log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Class Progress Reconciliation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Modern Apprenticeships and Employer-Sponsored Classes: Track Progress and Check Statistics

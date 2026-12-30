@@ -3,10 +3,11 @@ title: 学籍异动与毕业资格审核的业务依据查询：模型接入与�
 slug: /zh/industry/education-d001-c021-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 学籍异动与毕业资格审核｜模型配置·依据查询
-meta_description: 围绕学籍异动与毕业资格审核的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合休复学申请、转专业申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学籍异动与毕业资：模型接入配置实操
+meta_description: 聚焦休复学申请、毕业审核清单等单据的跨表冲突与脏数据，剖析FastGPT五类模型绑定、maxContext与toolChoice权衡及私有化部署边界，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学籍异动与毕业资格审核, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 学籍异动与毕业资格审核的业务依据查询：模型接入与配置

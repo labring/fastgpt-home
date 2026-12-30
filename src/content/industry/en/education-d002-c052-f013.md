@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for College Admissions and Application Pla
 slug: /en/industry/education-d002-c052-f013
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Permissions | Checks
-meta_description: College Admissions: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT File-Level Auth for Admissions Batch Isolation
+meta_description: Engineering guide for FastGPT file-level authorization in admissions enrollment: cross-table field conflicts, team isolation via teamId and tmbId.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Enrollment in FastGPT, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for College Admissions and Application Placement: Compare Documents and Locate Differences

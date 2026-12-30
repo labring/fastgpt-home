@@ -3,10 +3,11 @@ title: 自费出国留学申请服务的进度记录与统计核对：引用来�
 slug: /zh/industry/education-d006-c046-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 自费出国留学申请服务｜引用溯源·进度核对
-meta_description: 围绕自费出国留学申请服务的进度记录与统计核对，说明引用来源与溯源的配置前提与核对动作，结合留学服务合同、学校申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 自费出国留学申请服务进度记录统计核对：FastGPT引用溯源
+meta_description: 拆解留学合同、申请表与签证清单的跨源核对痛点，剖析FastGPT检索节点quoteList输出与quoteMaxToken裁剪的制约关系，给出空引用阻断与日志核验的排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自费出国留学申请服务, 进度记录与统计核对, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 自费出国留学申请服务的进度记录与统计核对：引用来源与溯源

@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的授权访问与对外服务：检�
 slug: /zh/industry/education-d008-c006-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜知识检索·授权访问
-meta_description: 围绕幼儿园办园行为与质量自评的授权访问与对外服务，说明知识库检索与召回的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园办园质量自评检索召回：FastGPT参数权衡与排障
+meta_description: 聚焦自评报告与督导反馈的跨表冲突，拆解FastGPTsearchMode、similarity、limit与quoteMaxToken在48考查要点取证中的制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 授权访问与对外服务, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 幼儿园办园行为与质量自评的授权访问与对外服务：检索召回

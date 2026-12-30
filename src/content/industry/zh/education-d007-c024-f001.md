@@ -3,10 +3,11 @@ title: 研究生招生复试录取的异常追溯与人工复核：HTTP 接口
 slug: /zh/industry/education-d007-c024-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生招生复试录取｜接口调用·异常追溯
-meta_description: 围绕研究生招生复试录取的异常追溯与人工复核，说明HTTP 接口与外部系统的配置前提与核对动作，结合复试方案、考生成绩表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT研究生招生复试录：HTTP接口集成实操
+meta_description: 聚焦复试方案、成绩表与调剂名单的跨系统核对，剖析FastGPT工作流HTTP节点在超时、假成功与分页拉取中的参数权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生招生复试录取, 异常追溯与人工复核, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 研究生招生复试录取的异常追溯与人工复核：HTTP 接口

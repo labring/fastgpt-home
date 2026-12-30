@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d004-c022-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 内部制度合规的多轮对话与提示词
-meta_description: 内部制度合规的多轮对话与提示词：内部制度合规的多轮对话与提示词，涵盖配置与验证建议
-keywords: 内部制度、合规与内部制度问答、多轮对话与提示词
+meta_title: 内部制度合规内部制度问答：FastGPT多轮对话编排
+meta_description: 聚焦制度扫描件、审批单与监管指引的编号日期冲突，拆解FastGPT记忆截取、变量固化与上下文污染权衡，给出日志核验与回归路径，给出chatId与messages工程约束与报文核验路径。
+keywords: FastGPT, 内部制度, 合规与内部制度问答, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

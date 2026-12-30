@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for School Moral Education and Class 
 slug: /en/industry/education-d009-c014-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Conversation | Multilingual
-meta_description: Pastoral Education: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue and Prompt Assembly for School
+meta_description: FastGPT multi-turn dialogue for school moral education records: field drift across heterogeneous documents, variables-based key binding, memory truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Moral Education Records, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for School Moral Education and Class Teacher Work: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: 企业合规与安全培训的资料版本与变更维护：文档解析�
 slug: /zh/industry/education-d005-c041-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜文档解析·版本维护
-meta_description: 围绕企业合规与安全培训的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业合规与安全培训：资料版本变更文档解析分块
+meta_description: 针对合规培训课件与安全操作规程的版本维护，剖析FastGPT扫描印章PDF、跨页表格在chunkSplitter与chunkSize间的切分博弈，结合三态索引流转与日志核验。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 企业合规与安全培训的资料版本与变更维护：文档解析与分块

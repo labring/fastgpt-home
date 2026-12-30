@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Pre-Departure Training and Overse
 slug: /en/industry/education-d009-c047-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Model Setup | Multilingual
-meta_description: Study Abroad Safety: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Configuration for Multilingual Pre-Departure
+meta_description: Field conflicts in pre-departure training documents, FastGPT model role binding, context and token constraints, index rebuild requirements, and gateway log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Pre-Departure Training and Overseas Safety Advisories, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Pre-Departure Training and Overseas Safety: Handle Multilingual Materials and Terminology

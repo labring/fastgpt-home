@@ -3,10 +3,11 @@ title: 职业院校技能竞赛组织的部署运维与应用交接：引用来�
 slug: /zh/industry/education-d010-c033-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校技能竞赛组织｜引用溯源·运维交接
-meta_description: 围绕职业院校技能竞赛组织的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合竞赛规程、报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业院校技能竞赛组织部署运维应用交接：FastGPT引用溯源
+meta_description: 聚焦竞赛规程、报名表与成绩确认单的跨表冲突，剖析FastGPT引用数组输出机制与quoteMaxToken、limit的配比约束，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校技能竞赛组织, 部署运维与应用交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 职业院校技能竞赛组织的部署运维与应用交接：引用来源与溯源

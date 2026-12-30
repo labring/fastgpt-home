@@ -3,10 +3,11 @@ title: 培训机构招生咨询转化的授权访问与对外服务：HTTP 接�
 slug: /zh/industry/education-d008-c043-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构招生咨询转化｜接口调用·授权访问
-meta_description: 围绕培训机构招生咨询转化的授权访问与对外服务，说明HTTP 接口与外部系统的配置前提与核对动作，结合招生简章、咨询记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT培训机构招生咨询：HTTP接口集成实操
+meta_description: 聚焦招生咨询转化中CRM线索与合同单据的HTTP接口集成，剖析FastGPT工作流HTTP节点参数权衡、假成功识别与分页幂等，提供日志级排障与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构招生咨询转化, 授权访问与对外服务, FastGPTHTTP接口集成, responseData, variables
 ---
 
 # 培训机构招生咨询转化的授权访问与对外服务：HTTP 接口

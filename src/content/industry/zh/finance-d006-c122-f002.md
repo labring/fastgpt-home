@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c122-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 股份制银行投研知识库建设的上下文与 token
-meta_description: 股份制银行投研知识库建设的上下文与 token：股份制银行投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 股份制银行、投研知识库建设与治理、上下文与 token
+meta_title: FastGPT股份制银行：投研知识库建上下文与Token
+meta_description: 围绕研报、监管文件、行情表与同业报告，解析FastGPT跨页表头、印章遮挡、条款版本冲突下的maxContext、quoteMaxToken与maxResponse权衡及日志核验路径。
+keywords: FastGPT, 股份制银行, 投研知识库建设与治理, FastGPT上下文与Token, quoteMaxToken, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c059-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工业金属融资日报的引用来源与溯源
-meta_description: 工业金属融资日报的引用来源与溯源：工业金属融资日报的引用来源与溯源，涵盖配置与验证建议
-keywords: 工业金属、融资日报、引用来源与溯源
+meta_title: 工业金属融资日报：FastGPT引用溯源
+meta_description: 围绕期货行情、协会供需、矿山公告与现货日报的品级口径冲突，拆解FastGPT引用数组、截断与条数参数权衡，并给出日志报文排障与回归核验方法。
+keywords: FastGPT, 工业金属, 融资日报, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

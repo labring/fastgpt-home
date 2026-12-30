@@ -4,11 +4,12 @@ slug: /en/industry/finance-d015-c137-f001
 page_type: Industry scenario page
 article_section: Risk Control and Credit Document Review
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Post-Loan Account
-meta_description: HTTP Interfaces and External Systems for Post-Loan Account Risk Control
+meta_title: FastGPT HTTP Node Guide for Post-Loan Ledger Risk Control
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Post-Loan Ledger Risk Control Integrations, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Post-Loan Account Risk Control

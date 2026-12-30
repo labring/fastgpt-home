@@ -3,10 +3,11 @@ title: HTTP Integrations for School Moral Education and Class Teacher Work: Trac
 slug: /en/industry/education-d007-c014-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | HTTP | Review
-meta_description: Pastoral Education: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Moral Education Record Tracing
+meta_description: Field conflicts, auth constraints, pagination idempotency, and negative-sample regression for FastGPT HTTP nodes reconciling moral education records.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Moral Education Records, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for School Moral Education and Class Teacher Work: Trace Exceptions and Review Results

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c049-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Infrastructure
-meta_description: Conversation Logging and Auditing for Infrastructure Engineering Investment Research Knowledge Base Construction
+meta_title: FastGPT Audit Log Architecture for Infrastructure
+meta_description: Production-grade FastGPT audit log design for infrastructure investment research knowledge bases, covering cross-page table parsing, stale quota retrieval.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Infrastructure Investment Research Knowledge Bases, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Infrastructure Engineering Investment Research Knowledge Base Construction

@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Research Project Annual Progress and Acceptan
 slug: /en/industry/education-d010-c060-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Upgrades | Operations
-meta_description: Research Progress: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment and Upgrade Operations for Annual
+meta_description: FastGPT v4.18.0 upgrade guide covering snapshot ordering, Redis queue lock release, OpenSandbox and fastAgent convergence, offline registry sync.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Research Project Progress and Acceptance Handover, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Research Project Annual Progress and Acceptance: Coordinate Operations and Application Handover

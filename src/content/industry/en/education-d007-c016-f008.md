@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Safety Inspections and Incident Reporti
 slug: /en/industry/education-d007-c016-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Workflows | Review
-meta_description: Campus Safety: review workflows for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow: Hazard Traceability & Manual Review
+meta_description: FastGPT workflow orchestration for school hazard traceability: cross-table field conflicts, DAG routing contracts, node verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Hazard Traceability and Manual Review, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Safety Inspections and Incident Reporting: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Undergraduate Program Establishment and
 slug: /en/industry/education-d001-c017-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Parsing | Evidence
-meta_description: Undergraduate Programs: review parsing for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Document Chunking for Academic Program Configuration
+meta_description: Engineering guide for parsing heterogeneous academic program documents with FastGPT: chunking strategies, index state machine, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Program Configuration and Dynamic Adjustment Queries, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Undergraduate Program Establishment and Adjustment: Find Supporting Evidence

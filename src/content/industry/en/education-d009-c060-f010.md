@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Research Project Annual Progress an
 slug: /en/industry/education-d009-c060-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Citations | Multilingual
-meta_description: Research Progress: review citations for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Traceability for Multilingual Annual
+meta_description: Engineering guide to FastGPT retrieval citation arrays for multilingual acceptance review: quoteList provenance, quoteMaxToken truncation, limit coverage.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Annual Progress and Acceptance Review, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Research Project Annual Progress and Acceptance: Handle Multilingual Materials and Terminology

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c102-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 特钢财报分析的HTTP 接口与外部系统
-meta_description: 特钢财报分析的HTTP 接口与外部系统：特钢财报分析的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 特钢、财报分析与报告生成、HTTP 接口与外部系统
+meta_title: 特钢财报分析报告生成：FastGPTHTTP接口集成
+meta_description: 围绕生产报表、质检报告、牌号标准库与现货报价单，拆解FastGPT工作流HTTP节点鉴权、变量绑定、分页幂等及假成功报文排障验证。
+keywords: FastGPT, 特钢, 财报分析与报告生成, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

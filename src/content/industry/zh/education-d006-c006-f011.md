@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的进度记录与统计核对：数�
 slug: /zh/industry/education-d006-c006-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜部署连接·进度核对
-meta_description: 围绕幼儿园办园行为与质量自评的进度记录与统计核对，说明数据库与运维的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园办园行为与：数据库运维实操
+meta_description: 围绕幼儿园办园行为与质量自评进度记录与统计核对核心单据与跨表冲突，剖析FastGPT在MONGODB_URI与PG_URL上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 进度记录与统计核对, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 幼儿园办园行为与质量自评的进度记录与统计核对：数据库与运维

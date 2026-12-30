@@ -3,10 +3,11 @@ title: Database Connections and Operations for Vocational College Curriculum Pla
 slug: /en/industry/education-d006-c029-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Databases | Progress
-meta_description: Vocational Curricula: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Storage Architecture for Training Plan Authoring
+meta_description: Storage-layer design for FastGPT training plan authoring: MongoDB and pgvector split, connection pool limits, recall concurrency, sandbox quotas.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Plan Authoring, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Vocational College Curriculum Planning: Track Progress and Check Statistics

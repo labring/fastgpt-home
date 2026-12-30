@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Undergraduate Curriculum Planning
 slug: /en/industry/education-d003-c018-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Conversation | Intake
-meta_description: Program Revision: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Curriculum Revision Intake: Multi-Turn Gaps
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing messages constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Intake on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Undergraduate Curriculum Planning: Handle Questions and Collect Missing Information

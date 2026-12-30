@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for New Employee Onboarding and Train
 slug: /en/industry/education-d004-c040-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Conversation | Handover
-meta_description: Employee Onboarding: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Onboarding Material Drafting
+meta_description: Field conflicts across onboarding records, memory-window truncation, variables key pinning, and log-level verification for FastGPT multi-turn prompt.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Material Drafting and Responsibility Handover in, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for New Employee Onboarding and Training: Draft Materials and Hand Over Responsibilities

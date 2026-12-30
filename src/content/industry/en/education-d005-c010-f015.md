@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Timetables and After-School Schedulin
 slug: /en/industry/education-d005-c010-f015
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Retrieval | Versions
-meta_description: School Timetables: review retrieval for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for Timetable and After-School Service
+meta_description: Field conflicts and version drift across timetable, teacher assignment, and substitution records; FastGPT hybrid retrieval parameters, private deployment.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Timetable and After-School Service Scheduling Retrieval, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Timetables and After-School Scheduling: Maintain Document Versions and Changes

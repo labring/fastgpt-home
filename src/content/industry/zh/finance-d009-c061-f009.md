@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c061-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工程机械研报检索的引用来源与溯源
-meta_description: 工程机械研报检索的引用来源与溯源：工程机械研报检索的引用来源与溯源，涵盖配置与验证建议
-keywords: 工程机械、研报检索与问答、引用来源与溯源
+meta_title: 工程机械研报检索问答：FastGPT引用溯源
+meta_description: 面向设备审查、对公授信、核保理赔与残值评估，拆解技术规格书、工况日志、招投标公示、故障报告的跨源冲突，说明FastGPT引用裁剪、条数与空结果阻断的工程权衡及报文核验。
+keywords: FastGPT, 工程机械, 研报检索与问答, FastGPT引用溯源, detail, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: HTTP Integrations for Research Outcome Registration and Intellectual Prop
 slug: /en/industry/education-d005-c061-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | HTTP | Versions
-meta_description: Research IP: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes for Research IP Version Control
+meta_description: Field conflict and version drift in research output registration, FastGPT HTTP node auth and pagination boundaries, version consistency checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Version Control, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Research Outcome Registration and Intellectual Property: Maintain Document Versions and Changes

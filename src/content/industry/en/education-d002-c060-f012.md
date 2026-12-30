@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Research Project Annual Progress and Ac
 slug: /en/industry/education-d002-c060-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Parsing | Checks
-meta_description: Research Progress: review parsing for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Grant Material Verification
+meta_description: Engineering guide to FastGPT parsing states, chunkSize and chunkSplitter trade-offs, and log-based verification for annual progress and acceptance material.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Progress and Acceptance Material Verification, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Research Project Annual Progress and Acceptance: Compare Documents and Locate Differences

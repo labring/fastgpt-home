@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c011-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 休闲食品智能尽调报告的向量模型与索引
-meta_description: 休闲食品智能尽调报告的向量模型与索引：休闲食品智能尽调报告的向量模型与索引，涵盖配置与验证建议
-keywords: 休闲食品、智能尽调报告、向量模型与索引
+meta_title: 休闲食品智能尽调报告：FastGPT向量索引
+meta_description: 面向产销监测、报价表、电商脱敏数据与财报公告，拆解SKU错配、口径错位和扫描件污染下的FastGPT分块、向量索引、队列状态与日志核验方法。
+keywords: FastGPT, 休闲食品, 智能尽调报告, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

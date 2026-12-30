@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c049-f005
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Conversation and Prompt Engineering
-meta_description: Multi-turn Conversation and Prompt Engineering for Infrastructure Construction Financing Daily Reports
+meta_title: FastGPT Multi-Turn Prompts for Infrastructure Construction
+meta_description: Production-grade FastGPT architecture guidance for infrastructure financing daily report workflows, covering unstructured engineering document parsing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Infrastructure Construction Financing Daily Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Conversation and Prompt Engineering for Infrastructure Construction Financing Daily Reports

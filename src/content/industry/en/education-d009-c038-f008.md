@@ -3,10 +3,11 @@ title: Workflow Orchestration for Continuing Education Training Hour Recognition
 slug: /en/industry/education-d009-c038-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Workflows | Multilingual
-meta_description: Continuing Education: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT DAG Orchestration for Credit Recognition Workflows
+meta_description: Deterministic DAG branching, variables type contracts, and suspended-state routing for multi-source credit recognition in FastGPT, with log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing-Education Credit Recognition, FastGPT Workflow Orchestration, selectResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Continuing Education Training Hour Recognition: Handle Multilingual Materials and Terminology

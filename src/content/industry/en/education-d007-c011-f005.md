@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for School Exam Question Setting and 
 slug: /en/industry/education-d007-c011-f005
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Conversation | Review
-meta_description: School Exams: review conversation for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Multi-Turn Traceability for Exam Grading Review
+meta_description: Engineering guide for FastGPT multi-turn exam traceability: variables key pinning, memory truncation, maxContext tuning, and log-based verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Exam Authoring and Grading, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for School Exam Question Setting and Grading: Trace Exceptions and Review Results

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c030-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化妆品营销内容的向量模型与索引
-meta_description: 化妆品营销内容的向量模型与索引：化妆品营销内容的向量模型与索引，涵盖配置与验证建议
-keywords: 化妆品、营销内容与获客、向量模型与索引
+meta_title: 化妆品营销内容获客：FastGPT向量索引
+meta_description: 围绕备案文件、检测报告、评论与合规公告，拆解成分单位、功效别名、跨页表头和时序错位对向量召回的影响，说明FastGPT分块、向量库映射、索引队列状态及排障验证。
+keywords: FastGPT, 化妆品, 营销内容与获客, FastGPT向量索引, PG_URL, MONGODB_URI
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

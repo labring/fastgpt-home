@@ -3,10 +3,11 @@ title: HTTP Integrations for Teacher Qualification Exams and Certification: Main
 slug: /en/industry/education-d005-c056-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | HTTP | Versions
-meta_description: Teacher Qualifications: review HTTP for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Workflows for Teacher Certification
+meta_description: Field conflicts, non-standard payloads, and auth boundaries in FastGPT HTTP nodes for teacher certification verification, with pagination idempotency.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Verification, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Teacher Qualification Exams and Certification: Maintain Document Versions and Changes

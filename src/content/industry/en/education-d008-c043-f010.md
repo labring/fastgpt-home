@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Training Provider Admissions and In
 slug: /en/industry/education-d008-c043-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Citations | Access
-meta_description: Training Admissions: review citations for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Enrollment Conversion
+meta_description: Engineering guide for FastGPT citation arrays in training enrollment: field conflicts, quoteList and similarity constraints, provenance verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Training Institution Enrollment Conversion, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Training Provider Admissions and Inquiry Follow-Up: Manage Authorized Access and External Services

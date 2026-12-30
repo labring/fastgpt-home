@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c096-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 焦炭收益率的HTTP 接口与外部系统
-meta_description: 焦炭收益率的HTTP 接口与外部系统：焦炭收益率的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 焦炭、收益率与行情日报播报、HTTP 接口与外部系统
+meta_title: 焦炭收益率行情日报播报：FastGPTHTTP接口集成
+meta_description: 围绕焦炭交割结算单、港口报价与钢厂采购台账，解析多级表头、印章遮挡、口径错位及FastGPT工作流HTTP节点鉴权、超时、分页、假成功识别与排障验证。
+keywords: FastGPT, 焦炭, 收益率与行情日报播报, FastGPTHTTP接口集成, responseData, variables
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

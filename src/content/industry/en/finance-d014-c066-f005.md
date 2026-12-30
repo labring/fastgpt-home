@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c066-f005
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompting for Building Construction
-meta_description: Multi-turn Dialogue and Prompting for Building Construction Financial Report Analysis
+meta_title: FastGPT Multi-Turn Prompts for Construction Financial Report
+meta_description: Production FastGPT architecture for construction financial report analysis: handles cross-page ledgers, sealed scans, obsolete specs, context poisoning.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Construction Financial Report Multi-Turn Analysis, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompting for Building Construction Financial Report Analysis

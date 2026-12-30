@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c124-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 自动化设备营销内容的模型接入与配置
-meta_description: 自动化设备营销内容的模型接入与配置：自动化设备营销内容的模型接入与配置，涵盖配置与验证建议
-keywords: 自动化设备、营销内容与获客、模型接入与配置
+meta_title: 自动化设备营销内容获客：FastGPT模型接入配置
+meta_description: 面向设备投研、专利分析与供应链金融场景，拆解产品手册、专利文献、报价表与研报的异构冲突，说明FastGPT五类模型绑定、上下文与引用参数权衡及日志排障方法。
+keywords: FastGPT, 自动化设备, 营销内容与获客, FastGPT模型接入配置, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

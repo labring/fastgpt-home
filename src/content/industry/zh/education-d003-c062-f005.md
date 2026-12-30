@@ -3,10 +3,11 @@ title: 科研伦理审查的问答受理与缺项补问：多轮对话与提示�
 slug: /zh/industry/education-d003-c062-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 科研伦理审查｜多轮对话·缺项补问
-meta_description: 围绕科研伦理审查的问答受理与缺项补问，说明多轮对话与提示词的配置前提与核对动作，结合伦理审查申请、知情同意书模板确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研伦理审查问答受理缺项补问：FastGPT多轮对话编排
+meta_description: 针对伦理审查申请、知情同意书与风险评估表的跨表冲突，剖析FastGPT记忆轮数截取与variables固化主键的权衡，给出日志定位与回归验证的工程路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研伦理审查, 问答受理与缺项补问, FastGPT多轮对话编排, messages, chatId
 ---
 
 # 科研伦理审查的问答受理与缺项补问：多轮对话与提示词

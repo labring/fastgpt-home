@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for School Admissions and Enrollment Organi
 slug: /en/industry/education-d005-c008-f012
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Parsing | Versions
-meta_description: School Admissions: review parsing for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Document Chunking for K-12 Admissions Records
+meta_description: Parsing and chunking architecture for K-12 admissions records in FastGPT: cross-page table conflicts, scanned-seal PDFs, parsed/indexing/indexed state.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Admissions Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for School Admissions and Enrollment Organization: Maintain Document Versions and Changes

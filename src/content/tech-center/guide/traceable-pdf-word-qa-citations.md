@@ -4,11 +4,12 @@ slug: /zh/guide/traceable-pdf-word-qa-citations
 page_type: deep
 source: https://doc.fastgpt.cn/guide/build/general/fileInput
 source_type: 深度场景内容
-meta_title: PDF与Word企业文档问答溯源规范
-meta_description: 企业文档问答的验收标准是答案能指回具体文件与段落。本文详解PDF与Word解析分片、标签过滤与引用输出规范，明确解析、检索、生成三段的职责边界，确保溯源链条完整可核对。
+meta_title: FastGPT企业PDF与Word文档问答溯源与分片规范
+meta_description: 围绕企业PDF与Word制度手册问答，拆解FastGPT文档解析分片、集合标签前置过滤与quoteList引用数组输出规范，确保每条答案可回查具体文件与原文分块。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-deep-02","article_id":"W22-deep-02-zh","language":"zh","content_type":"deep","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"traceable-pdf-word-qa-citations","source_file":"深度内容-W22/中文/W22-deep-02-zh.md","sha256":"86222d85bfbf37a138e41e058d97cb8ed2e167755e17e24766e46cad9ee9c159","meta_title":"PDF与Word企业文档问答溯源规范","meta_description":"企业文档问答的验收标准是答案能指回具体文件与段落。本文详解PDF与Word解析分片、标签过滤与引用输出规范，明确解析、检索、生成三段的职责边界，确保溯源链条完整可核对。"},"editorial_notes":["**来源说明**：本文《将PDF与Word建成可溯源企业文档问答：解析分片、标签过滤与引用输出规范》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 企业知识库搭建, PDF文档问答, 集合标签过滤, quoteList引用溯源, 文档解析分片
 ---
 
 # 将PDF与Word建成可溯源企业文档问答：解析分片、标签过滤与引用输出规范

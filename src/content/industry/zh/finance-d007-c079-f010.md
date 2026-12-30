@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c079-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 普钢收益率的数据库与运维
-meta_description: 普钢收益率的数据库与运维：普钢收益率的数据库与运维，涵盖配置与验证建议。。。。。
-keywords: 普钢、收益率与行情日报播报、数据库与运维
+meta_title: 普钢收益率行情日报播报：FastGPT数据库运维
+meta_description: 围绕交易所行情、钢厂台账与贸易商报价的跨页表头、规格错配和口径冲突，拆解FastGPT私有化部署中MongoDB、pgvector、Redis连接池权衡及排障核验路径。
+keywords: FastGPT, 普钢, 收益率与行情日报播报, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

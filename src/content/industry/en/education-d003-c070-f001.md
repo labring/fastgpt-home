@@ -3,10 +3,11 @@ title: HTTP Integrations for Academic Journal Business Partnerships: Handle Ques
 slug: /en/industry/education-d003-c070-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | HTTP | Intake
-meta_description: Journal Partnerships: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Journal Q&A Intake Architecture
+meta_description: FastGPT cross-document field conflicts, HTTP node parameter constraints, missing-field trigger matrices, and regression paths for journal cooperation Q&A intake.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Cooperation Q&A Intake and Missing-Field Follow-Up, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Academic Journal Business Partnerships: Handle Questions and Collect Missing Information

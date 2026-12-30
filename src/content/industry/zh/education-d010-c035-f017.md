@@ -3,10 +3,11 @@ title: 企业自主技能人才评价的部署运维与应用交接：部署与�
 slug: /zh/industry/education-d010-c035-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 企业自主技能人才评价｜部署升级·运维交接
-meta_description: 围绕企业自主技能人才评价的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合企业评价备案表、评价规范确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业自主技能人才评价部署升级：FastGPT私有化迁移与排障
+meta_description: 针对企业评价备案表与岗位能力指标转换，剖析FastGPT私有化升级中MONGODB_URI快照回滚、OpenSandbox镜像对齐及训练队列锁抢占风险。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业自主技能人才评价, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 企业自主技能人才评价的部署运维与应用交接：部署与升级

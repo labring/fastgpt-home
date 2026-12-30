@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c043-f008
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Commercial Real Estate
-meta_description: Tool Calling and Plugins for Commercial Real Estate Intelligent Due Diligence Reports
+meta_title: FastGPT Tool Architecture for CRE Due Diligence Workflows
+meta_description: Production-grade FastGPT architecture guidance for commercial real estate due diligence, covering heterogeneous document field conflicts, tool trigger.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Real Estate Due Diligence Reporting, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Commercial Real Estate Intelligent Due Diligence Reports

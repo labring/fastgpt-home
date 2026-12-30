@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c117-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Textile Manufacturing Yield Data
-meta_description: Sharing and Embedding for Textile Manufacturing Yield Data
+meta_title: FastGPT Architecture Guide: Textile Manufacturing Yield
+meta_description: Production-grade FastGPT architecture for textile manufacturing yield reports, covering cross-page document parsing risks, shareId/SSO/chatId runtime.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Architecture Guide, FastGPT Share & Web Embed, shareId, detail, enterprise RAG
 ---
 
 # Sharing and Embedding for Textile Manufacturing Yield Data

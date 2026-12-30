@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c021-2
 page_type: 行业作业环节页
 article_section: 银行信贷
 is_part_of: FastGPT 技术中心
-meta_title: 固定资产贷款的复核投资回报和借款人整体偿债来源：哪一部分能交给系统
-meta_description: 固定资产贷款的复核投资回报和借款人整体偿债来源：哪一部分能交给系统：固定资产贷款的复核投资回报和借款人整体偿债来源：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 固定资产贷款、银行信贷、环节2
+meta_title: FastGPT固定资产贷款：复核投资回报工作流编排
+meta_description: 聚焦可研扫描件、资本金证明单位混用、合同手写修改等非标单据，剖析FastGPT工作流编排中variables类型契约与selectResult分支路由的工程权衡。
+keywords: FastGPT, 固定资产贷款, 复核投资回报和借款人整体偿债来源, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

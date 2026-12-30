@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d002-c106-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 用量统计一体化 AI 平台的对话日志与审计
-meta_description: 用量统计一体化 AI 平台的对话日志与审计：用量统计一体化 AI 平台的对话日志与审计，涵盖配置与验证建议
-keywords: 用量统计、一体化 AI 平台与多应用编排、对话日志与审计
+meta_title: FastGPT用量统计：一体化 AI对话日志审计
+meta_description: 围绕API调用明细、资源日账单、聚合报表与对账单，解析字段错位、重复计数及重试差异，结合FastGPT分页审计、溯源标识与日志库取舍给出核验路径。
+keywords: FastGPT, 用量统计, 一体化 AI 平台与多应用编排, FastGPT对话日志审计, chatId, pageSize
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

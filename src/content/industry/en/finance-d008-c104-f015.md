@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c104-f015
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Glass Intelligent Due Diligence
-meta_description: Deployment and Upgrade for Glass Intelligent Due Diligence Reports
+meta_title: FastGPT Deployment & Upgrades: Enterprise Architecture Guide
+meta_description: Production-grade FastGPT architecture guide for glass due diligence workflows, covering heterogeneous source conflict governance, private deployment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Glass Intelligent Due Diligence Report Workflows, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Glass Intelligent Due Diligence Reports

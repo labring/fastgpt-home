@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c055-f008
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Air Pollution Control
-meta_description: Tool Calling and Plugins for Air Pollution Control Financing Daily Reports
+meta_title: FastGPT Tool Calling & Plugins for Air Governance Financing
+meta_description: Production FastGPT workflow architecture for air governance financing daily reports, covering cross-source field alignment, functionCall trigger rules.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Air Governance Financing Daily Reports, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Air Pollution Control Financing Daily Reports

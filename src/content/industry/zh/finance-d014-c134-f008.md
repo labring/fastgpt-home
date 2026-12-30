@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c134-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 调味品财报分析的工具调用与插件
-meta_description: 调味品财报分析的工具调用与插件：调味品财报分析的工具调用与插件，涵盖配置与验证建议
-keywords: 调味品、财报分析与报告生成、工具调用与插件
+meta_title: 调味品财报分析报告生成：FastGPT工具调用插件
+meta_description: 聚焦调味品研报、定期报告、协会月报、零售监测与调研纪要，拆解FastGPT工具调用参数权衡、沙盒边界、鉴权隔离及多源冲突排障验证。
+keywords: FastGPT, 调味品, 财报分析与报告生成, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c142-f005
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Conversation and Prompt Engineering for ID Card
-meta_description: Multi-turn Conversation and Prompt Engineering for ID Card KYC
+meta_title: FastGPT Multi-Turn Prompts for ID Document KYC in FastGPT
+meta_description: Production-grade FastGPT architecture guide for ID KYC workflows: covers cross-source field conflict resolution, chatId context truncation, variables key.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, ID Document KYC in FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Conversation and Prompt Engineering for ID Card KYC

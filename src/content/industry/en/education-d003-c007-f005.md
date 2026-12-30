@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for School Enrollment Records and Sta
 slug: /en/industry/education-d003-c007-f005
 page_type: 行业问题页
 application_area: education
-meta_title: School Enrollment | Conversation | Intake
-meta_description: School Enrollment: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Enrollment QA Architecture
+meta_description: Covers FastGPT multi-turn prompts for Student Enrollment Records, detailing variables and messages trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Enrollment Records, FastGPT Multi-Turn Prompts, variables, messages, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for School Enrollment Records and Status Changes: Handle Questions and Collect Missing Information

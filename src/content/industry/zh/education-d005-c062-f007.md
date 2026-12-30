@@ -3,10 +3,11 @@ title: 科研伦理审查的资料版本与变更维护：对话日志与审计
 slug: /zh/industry/education-d005-c062-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 科研伦理审查｜会话记录·版本维护
-meta_description: 围绕科研伦理审查的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合伦理审查申请、知情同意书模板确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研伦理审查资料版本变更维护：FastGPT对话日志审计
+meta_description: 针对伦理审查申请、知情同意书等单据的版本变更与审计需求，剖析FastGPT对话日志接口中chatId、responseChatItemId，详解对话日志与审计参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研伦理审查, 资料版本与变更维护, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 科研伦理审查的资料版本与变更维护：对话日志与审计

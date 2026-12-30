@@ -3,10 +3,11 @@ title: Workflow Orchestration for International Student Admissions and Enrollmen
 slug: /en/industry/education-d008-c049-f008
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Workflows | Access
-meta_description: International Students: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Authorized Access
+meta_description: FastGPT deterministic DAG routing, interaction suspension, and variables type contracts for admissions and academic status workflows, with log-based verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Authorized Access and External Services in International, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for International Student Admissions and Enrollment Records: Manage Authorized Access and External Services

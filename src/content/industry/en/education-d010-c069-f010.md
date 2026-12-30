@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Journal Publication Licensing and A
 slug: /en/industry/education-d010-c069-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Citations | Operations
-meta_description: Journal Licensing: review citations for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for License Verification
+meta_description: Engineering guide for FastGPT citation provenance in journal license verification: field conflicts, quoteList and quoteMaxToken trade-offs, detail mapping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing License and Annual Verification Deployments, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for Journal Publication Licensing and Annual Verification: Coordinate Operations and Application Handover

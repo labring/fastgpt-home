@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c075-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 整车营销内容的文档解析与分块
-meta_description: 整车营销内容的文档解析与分块：整车营销内容的文档解析与分块，涵盖配置与验证建议。
-keywords: 整车、营销内容与获客、文档解析与分块
+meta_title: 整车营销内容获客：FastGPT文档解析分块
+meta_description: 面向车企公告、工信部参数表、测试报告与财报，解析跨页表头、印章遮挡、续航口径冲突，权衡FastGPT分块参数并核验三态索引日志，详解文档解析与分块参数约束与日志核验路径。
+keywords: FastGPT, 整车, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

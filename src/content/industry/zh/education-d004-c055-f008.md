@@ -3,10 +3,11 @@ title: 成人高考报名与录取管理的材料起草与责任交接：工作�
 slug: /zh/industry/education-d004-c055-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 成人高考报名与录取管理｜工作流·起草交接
-meta_description: 围绕成人高考报名与录取管理的材料起草与责任交接，说明工作流编排的配置前提与核对动作，结合成人高考报名表、照顾加分材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT成人高考报名与录取管理：材料起草责任工作流编排
+meta_description: 聚焦成人高考报名表、加分材料与录取名册的跨系统核对，剖析FastGPT工作流编排中variables类型契约，详解工作流编排参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成人高考报名与录取管理, 材料起草与责任交接, FastGPT工作流编排, formInputResult, variables
 ---
 
 # 成人高考报名与录取管理的材料起草与责任交接：工作流编排

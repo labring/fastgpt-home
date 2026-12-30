@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for College Admissions and Application Pla
 slug: /en/industry/education-d001-c052-f018
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Reranking | Evidence
-meta_description: College Admissions: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Reranking for Provincial Admissions
+meta_description: Covers FastGPT hybrid reranking in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Provincial Admissions Business-Basis Queries, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for College Admissions and Application Placement: Find Supporting Evidence

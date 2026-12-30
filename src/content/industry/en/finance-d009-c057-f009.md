@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c057-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Small Home Appliance
-meta_description: Citation Source and Traceability for Small Home Appliance Research Reports
+meta_title: FastGPT Citation Traceability for Small Home Appliance
+meta_description: Production-grade FastGPT architecture guidance for citation traceability, retrieval tuning, and runtime validation for small home appliance investment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Small Home Appliance Research Retrieval in FastGPT, FastGPT Citation Traceability, detail, responseData, enterprise RAG
 ---
 
 # Citation Source and Traceability for Small Home Appliance Research Reports

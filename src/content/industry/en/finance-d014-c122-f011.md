@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c122-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Joint-Stock Bank
-meta_description: Document Parsing and Chunking for Joint-Stock Bank Financial Report Analysis
+meta_title: FastGPT Document Parsing for Bank Financial Report RAG
+meta_description: Production FastGPT architecture for joint-stock bank financial report RAG: multi-source document parsing, chunk parameter trade-offs, runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Joint-Stock Bank Financial Report Analysis, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Joint-Stock Bank Financial Report Analysis

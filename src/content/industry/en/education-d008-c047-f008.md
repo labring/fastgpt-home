@@ -3,10 +3,11 @@ title: Workflow Orchestration for Pre-Departure Training and Overseas Safety: Ma
 slug: /en/industry/education-d008-c047-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Workflows | Access
-meta_description: Study Abroad Safety: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Pre-Departure Training
+meta_description: Engineering guide to FastGPT DAG orchestration for pre-departure training: heterogeneous document field conflicts, variable type contracts, node parameter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Authorized Access and External Services in Pre-Departure, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Pre-Departure Training and Overseas Safety: Manage Authorized Access and External Services

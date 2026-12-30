@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Peer Review Organization: Handle 
 slug: /en/industry/education-d009-c067-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Model Setup | Multilingual
-meta_description: Peer Review: review model setup for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Model Integration for Multilingual Peer Review
+meta_description: Field-level conflicts in peer review documents, FastGPT model role binding, context window and function-call trade-offs, and log-based verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Peer Review, FastGPT Model Configuration, maxContext, toolChoice, enterprise RAG
 ---
 
 # Model Integration and Configuration for Peer Review Organization: Handle Multilingual Materials and Terminology

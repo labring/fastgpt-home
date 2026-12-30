@@ -3,10 +3,11 @@ title: Workflow Orchestration for Professional Qualification Exam Applications: 
 slug: /en/industry/education-d010-c036-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Workflows | Operations
-meta_description: Professional Exams: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Exam Registration Review
+meta_description: Deployment and handover guide for FastGPT exam registration review workflows: cross-source field conflicts, DAG parameter contracts, node-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration Review, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Professional Qualification Exam Applications: Coordinate Operations and Application Handover

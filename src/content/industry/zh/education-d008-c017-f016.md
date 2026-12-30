@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的授权访问与对外服务：表单�
 slug: /zh/industry/education-d008-c017-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜表单交互·授权访问
-meta_description: 围绕本科专业设置与动态调整的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科专业设置表单交互：FastGPT授权服务与校验排障
+meta_description: 聚焦专业设置申请表与培养方案跨表冲突，解析FastGPTformInput挂起恢复与formInputResult传递边界，给出代码沙盒正则与HTTP主数据核验的日志定位及回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 本科专业设置与动态调整的授权访问与对外服务：表单与交互

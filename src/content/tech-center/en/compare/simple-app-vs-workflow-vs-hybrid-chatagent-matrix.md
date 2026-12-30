@@ -9,6 +9,7 @@ meta_description: Compare FastGPT simple chat apps, deterministic workflows, Cha
 delivery_metadata: {"source_front_matter":{"task_id":"W23-matrix-01","article_id":"W23-matrix-01-en","language":"en","content_type":"matrix","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"simple-app-vs-workflow-vs-hybrid-chatagent-matrix","source_file":"决策矩阵-W23/英文/W23-matrix-01-en.md","sha256":"8fcfa2624aaa1d509bd478088c297764a4ab887e60d7eb71fdc8bccd0e3b4e33","meta_title":"FastGPT Chat Apps vs Workflows vs ChatAgent Sub-Apps","meta_description":"Compare FastGPT simple chat apps, deterministic workflows, ChatAgent sub-apps, loop_run, and parallel nodes for reuse, permissions, and upgrades.","paired_zh_sha256":"fb0291c6749486cf567bf8f5dfe07d6d1577315706867ce15dd144ed928ab820","suggested_path":"/compare/simple-app-vs-workflow-vs-hybrid-chatagent-matrix","length":"1347","length_unit":"en_words"},"editorial_notes":["**Source**: \"FastGPT Simple Chat Apps vs. Deterministic Workflows vs. Hybrid ChatAgent Sub-Apps: Evolution and Rework Matrix\" is compiled and verified against FastGPT v4.18.3 official documentation as of 2026-12-21; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, simple chat app vs workflow, ChatAgent sub-app, deterministic workflow, agent architecture matrix, visual workflow
 ---
 
 # FastGPT Simple Chat Apps vs. Deterministic Workflows vs. Hybrid ChatAgent Sub-Apps: Evolution and Rework Matrix

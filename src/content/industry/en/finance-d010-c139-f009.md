@@ -4,11 +4,12 @@ slug: /en/industry/finance-d010-c139-f009
 page_type: Industry scenario page
 article_section: Bidding and Tender Reports
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Qualification
-meta_description: Citation Sources and Traceability for Qualification Compliance Bidding
+meta_title: FastGPT Citation Lineage for Qualification Compliance
+meta_description: Production architecture guide for FastGPT citation lineage in qualification compliance bidding, covering cross-source evidence gaps, retrieval parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Qualification Compliance Bidding, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Qualification Compliance Bidding

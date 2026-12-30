@@ -3,10 +3,11 @@ title: Workflow Orchestration for National Key Research and Development Applicat
 slug: /en/industry/education-d004-c057-f008
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Workflows | Handover
-meta_description: National R&D Grants: review workflows for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for R&D Proposal Drafting
+meta_description: FastGPT DAG orchestration for cross-document field alignment, deterministic routing, and runtime verification in National Key R&D Program proposal drafting.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National Key R&D Program Proposal Drafting and, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for National Key Research and Development Applications: Draft Materials and Hand Over Responsibilities

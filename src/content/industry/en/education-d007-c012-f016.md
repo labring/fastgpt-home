@@ -3,10 +3,11 @@ title: Forms and User Interaction for District Teaching Research and Classroom R
 slug: /en/industry/education-d007-c012-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Forms | Review
-meta_description: Teaching Reviews: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Teaching-Research Anomaly Tracing
+meta_description: FastGPT formInput and userSelect state machines for cross-document key conflicts, sandbox validation, master-data checks, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching-Research Activity and Lesson-Observation Anomaly, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for District Teaching Research and Classroom Reviews: Trace Exceptions and Review Results

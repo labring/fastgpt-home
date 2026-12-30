@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c044-f013
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Commercial Property
-meta_description: Knowledge Base Retrieval and Recall for Commercial Property Financial Report Analysis
+meta_title: FastGPT Retrieval Architecture for Commercial Real Estate
+meta_description: Production-grade FastGPT retrieval design for commercial property financial reporting: cross-source field conflict mitigation, multi-path recall parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Real Estate Financial Reporting, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Commercial Property Financial Report Analysis

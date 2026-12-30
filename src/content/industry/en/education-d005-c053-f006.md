@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for College Admissions Health Examination 
 slug: /en/industry/education-d005-c053-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Automation | Versions
-meta_description: Admissions Health Exams: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Workflows for Exam Data Versioning
+meta_description: Architecture guide for FastGPT scheduled workflows that reconcile physical examination records, restricted-major codes, and electronic archives.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Physical Examination Data Versioning and Change, FastGPT Scheduled Workflows, variables, responseData, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for College Admissions Health Examination Organization: Maintain Document Versions and Changes

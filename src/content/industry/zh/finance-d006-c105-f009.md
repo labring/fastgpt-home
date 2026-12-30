@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c105-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 生物制品投研知识库建设的引用来源与溯源
-meta_description: 生物制品投研知识库建设的引用来源与溯源：生物制品投研知识库建设的引用来源与溯源，涵盖配置与验证建议
-keywords: 生物制品、投研知识库建设与治理、引用来源与溯源
+meta_title: 生物制品投研知识库建设治理：FastGPT引用溯源
+meta_description: 围绕药审资料、年报、临床试验、药典及质量监测单据冲突，解析FastGPTquoteList溯源链路、quoteMaxToken与limit权衡、空引用阻断及日志回归验证。
+keywords: FastGPT, 生物制品, 投研知识库建设与治理, FastGPT引用溯源, detail, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

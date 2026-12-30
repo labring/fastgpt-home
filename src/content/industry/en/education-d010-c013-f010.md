@@ -3,10 +3,11 @@ title: Citations and Source Traceability for School Teacher Training Credits: Co
 slug: /en/industry/education-d010-c013-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Citations | Operations
-meta_description: Teacher Credits: review citations for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Credit Traceability: Deployment & Verification
+meta_description: Engineering guide for FastGPT credit recognition traceability: cross-table conflicts, quoteList parameter constraints, component-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training, FastGPT Citation Traceability, similarity, quoteList, enterprise RAG
 ---
 
 # Citations and Source Traceability for School Teacher Training Credits: Coordinate Operations and Application Handover

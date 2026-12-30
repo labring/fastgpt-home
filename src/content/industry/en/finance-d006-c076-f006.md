@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c076-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Cultural
-meta_description: Conversation Logging and Auditing for Cultural and Entertainment Products Investment Research Knowledge Base Construction
+meta_title: Conversation Logging and Audit Architecture for FastGPT
+meta_description: Production-grade FastGPT architecture guide for entertainment goods investment research knowledge bases, covering non-standard source document conflicts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, FastGPT Entertainment & Cultural Goods Investment Research, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Cultural and Entertainment Products Investment Research Knowledge Base Construction

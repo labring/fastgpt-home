@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c156-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 黑色家电智能尽调报告的引用来源与溯源
-meta_description: 黑色家电智能尽调报告的引用来源与溯源：黑色家电智能尽调报告的引用来源与溯源，涵盖配置与验证建议
-keywords: 黑色家电、智能尽调报告、引用来源与溯源
+meta_title: 黑色家电智能尽调报告：FastGPT引用溯源
+meta_description: 聚焦技术白皮书、行情日报、专利文献与电商榜单的跨表冲突，拆解FastGPT引用数组、裁剪与条数权衡，并给出报文核验和回归验证路径。
+keywords: FastGPT, 黑色家电, 智能尽调报告, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

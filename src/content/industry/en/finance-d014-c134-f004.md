@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c134-f004
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Condiment Financial Report
-meta_description: Vector Models and Indexing for Condiment Financial Report Analysis
+meta_title: FastGPT Vector Indexing for Condiment Sector
+meta_description: Production FastGPT architecture guide for condiment financial report RAG: covers heterogeneous source noise, token chunking tradeoffs, queue state.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Condiment Sector Financial Report Analysis, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Condiment Financial Report Analysis

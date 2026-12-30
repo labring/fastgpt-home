@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Technical College Program Management: 
 slug: /en/industry/education-d001-c032-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Reranking | Evidence
-meta_description: Technical Colleges: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Retrieval and Re-ranking for Academic Records
+meta_description: Field drift across enrollment, transfer, and training records breaks keyword and vector recall. FastGPT hybrid retrieval with Cross-Encoder re-ranking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational School Academic Records, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Technical College Program Management: Find Supporting Evidence

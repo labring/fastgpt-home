@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c055-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 大气治理营销内容的向量模型与索引
-meta_description: 大气治理营销内容的向量模型与索引：大气治理营销内容的向量模型与索引，涵盖配置与验证建议
-keywords: 大气治理、营销内容与获客、向量模型与索引
+meta_title: 大气治理营销内容获客：FastGPT向量索引
+meta_description: 面向监测报表、企业排放月报、政策文件与论文库，拆解FastGPT分块参数、双库映射、模型切换盲区及跨源冲突的日志核验与回归方法，详解向量模型与索引参数约束与日志核验路径。
+keywords: FastGPT, 大气治理, 营销内容与获客, FastGPT向量索引, MONGODB_URI, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

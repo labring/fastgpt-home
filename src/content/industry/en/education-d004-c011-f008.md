@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Exam Question Setting and Grading: Draf
 slug: /en/industry/education-d004-c011-f008
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Workflows | Handover
-meta_description: School Exams: review workflows for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Exam Item Drafting
+meta_description: FastGPT DAG workflows enforce deterministic routing and type contracts for exam item drafting and responsibility handover, with runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Item Drafting and Responsibility Handover, FastGPT Workflow Orchestration, variables, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Exam Question Setting and Grading: Draft Materials and Hand Over Responsibilities

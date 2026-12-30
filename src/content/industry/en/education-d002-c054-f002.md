@@ -3,10 +3,11 @@ title: Context and Token Budgets for Self-Study Exam Records and Graduation Revi
 slug: /en/industry/education-d002-c054-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Context & Tokens | Checks
-meta_description: Self-Study Exams: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Budgets for Graduation Audit Reconciliation
+meta_description: Field-level reconciliation of self-taught examination records under FastGPT context limits: quoteMaxToken, maxContext, and maxResponse trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Taught Examination Records and Graduation Audit Reconciliatio, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Self-Study Exam Records and Graduation Review: Compare Documents and Locate Differences

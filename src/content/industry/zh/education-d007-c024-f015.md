@@ -3,10 +3,11 @@ title: 研究生招生复试录取的异常追溯与人工复核：知识库检�
 slug: /zh/industry/education-d007-c024-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生招生复试录取｜知识检索·异常追溯
-meta_description: 围绕研究生招生复试录取的异常追溯与人工复核，说明知识库检索与召回的配置前提与核对动作，结合复试方案、考生成绩表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生招生复试录取异常追溯人工复核：FastGPT知识库召回
+meta_description: 针对复试方案、成绩表、调剂名单与拟录取公示的跨单据冲突，剖析FastGPT多路检索中searchMode、similarity，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生招生复试录取, 异常追溯与人工复核, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 研究生招生复试录取的异常追溯与人工复核：知识库检索与召回

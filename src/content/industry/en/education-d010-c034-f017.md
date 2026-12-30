@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Public Vocational Skills Level Assessment: Co
 slug: /en/industry/education-d010-c034-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Upgrades | Operations
-meta_description: Skills Certification: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment & Upgrades for Social Evaluation
+meta_description: Production guide for FastGPT private cluster upgrades: cross-source field conflicts, image alignment, AGENT_SANDBOX_MAX tuning, migration sequencing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Social Evaluation of Vocational skills Level Certification, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Public Vocational Skills Level Assessment: Coordinate Operations and Application Handover

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c016-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Cited Source and Traceability for Photovoltaic Research
-meta_description: Cited Source and Traceability for Photovoltaic Research Reports
+meta_title: FastGPT Citation Traceability for Photovoltaic Research
+meta_description: Production-grade FastGPT architecture guide for photovoltaic research retrieval, covering heterogeneous document field drift, quoteList token budget.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Photovoltaic Research Retrieval in FastGPT, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Cited Source and Traceability for Photovoltaic Research Reports

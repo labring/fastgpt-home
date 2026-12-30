@@ -3,10 +3,11 @@ title: Workflow Orchestration for College Admissions and Application Placement: 
 slug: /en/industry/education-d008-c052-f008
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Workflows | Access
-meta_description: College Admissions: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Admissions Filing Workflow Architecture Guide
+meta_description: FastGPT DAG orchestration for admissions filing: cross-table field conflicts, deterministic versus model-routed branches, node parameter contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Filing Authorization and External Services, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for College Admissions and Application Placement: Manage Authorized Access and External Services

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Compulsory Education Dropout Prevention: Manag
 slug: /en/industry/education-d008-c009-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Workflows | Access
-meta_description: Dropout Prevention: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT DAG Orchestration for Dropout Prevention Workflows
+meta_description: FastGPT v4.18.0 DAG orchestration for dropout-prevention ledgers: cross-table field conflicts, branch routing, variable contracts, and joint log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout Prevention, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Compulsory Education Dropout Prevention: Manage Authorized Access and External Services

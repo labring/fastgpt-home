@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c134-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 调味品融资日报的引用来源与溯源
-meta_description: 调味品融资日报的引用来源与溯源：调味品融资日报的引用来源与溯源，涵盖配置与验证建议
-keywords: 调味品、融资日报、引用来源与溯源
+meta_title: 调味品融资日报引用来源与溯源机制及FastGPT落地
+meta_description: 聚焦券商研报、定期报告、协会月报、终端监测与调研纪要的跨页表头、口径错位和名称混用，拆解FastGPTquoteList引用链路、token与条数权衡及空引用阻断排障。
+keywords: FastGPT, 调味品, 融资日报, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

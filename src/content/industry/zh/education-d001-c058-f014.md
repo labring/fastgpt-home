@@ -3,10 +3,11 @@ title: 科研项目任务书签订的业务依据查询：模型接入与配置
 slug: /zh/industry/education-d001-c058-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜模型配置·依据查询
-meta_description: 围绕科研项目任务书签订的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研项目任务书签订业务依据查询：FastGPT模型接入配置
+meta_description: 针对任务书签订中申报目标转考核指标、经费分配与签章协调等非标痛点，剖析FastGPT五类模型绑定、上下文窗口与计费参数权衡，给出日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 科研项目任务书签订的业务依据查询：模型接入与配置

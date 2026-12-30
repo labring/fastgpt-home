@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Research Project Annual Progres
 slug: /en/industry/education-d007-c060-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Chat Records | Review
-meta_description: Research Progress: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Research Project Acceptance
+meta_description: FastGPT field conflicts in annual progress and acceptance reporting, non-standard message payloads, chatId-scoped pagination, shared MONGODB_URI I/O contention.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Research Progress and Acceptance, FastGPT Chat Log Auditing, chatId, responseChatItemId, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Research Project Annual Progress and Acceptance: Trace Exceptions and Review Results

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c046-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 固废处理营销内容的文档解析与分块
-meta_description: 固废处理营销内容的文档解析与分块：固废处理营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 固废处理、营销内容与获客、文档解析与分块
+meta_title: 固废处理营销内容获客：FastGPT文档解析分块
+meta_description: 围绕监测报表、运营日志、环评批复与设备参数，解析跨页表格、扫描印章、废止条款和口径冲突，结合FastGPT分块参数、索引状态与日志核验形成落地方案。
+keywords: FastGPT, 固废处理, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

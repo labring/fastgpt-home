@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Public Vocational Skills Level 
 slug: /en/industry/education-d010-c034-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Chat Records | Operations
-meta_description: Skills Certification: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Audit Logging for skills Evaluation
+meta_description: Cross-table conflicts in vocational evaluation records, FastGPT audit pagination via chatId, log store isolation from MONGODB_URI.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Evaluation, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Public Vocational Skills Level Assessment: Coordinate Operations and Application Handover

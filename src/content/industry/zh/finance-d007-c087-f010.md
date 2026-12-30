@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c087-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 汽车零部件收益率的数据库与运维
-meta_description: 汽车零部件收益率的数据库与运维：汽车零部件收益率的数据库与运维，涵盖配置与验证建议
-keywords: 汽车零部件、收益率与行情日报播报、数据库与运维
+meta_title: 汽车零部件收益率行情日报播报：FastGPT数据库运维
+meta_description: 聚焦财报、协会报告、厂商公告、专利与供应链单据的跨页表头、印章遮挡、术语错配和口径冲突，拆解FastGPT连接池、向量召回与备份一致性运维权衡。
+keywords: FastGPT, 汽车零部件, 收益率与行情日报播报, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

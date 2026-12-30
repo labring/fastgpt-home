@@ -4,11 +4,12 @@ slug: /en/industry/finance-d002-c106-f015
 page_type: Industry scenario page
 article_section: Unified AI Platform and Multi-App Orchestration
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Usage Statistics Integrated AI
-meta_description: Deployment and Upgrade for Usage Statistics Integrated AI Platform
+meta_title: FastGPT Metering, Private Deployment, and Upgrade
+meta_description: Production-grade FastGPT operations guidance covering metering schema normalization, private image orchestration, upgrade lock conflict resolution.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Metering Private Deployment and Upgrade Operations, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Usage Statistics Integrated AI Platform

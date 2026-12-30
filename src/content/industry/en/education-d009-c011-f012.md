@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for School Exam Question Setting and Gradin
 slug: /en/industry/education-d009-c011-f012
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Parsing | Multilingual
-meta_description: School Exams: review parsing for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Exam Blueprints and Rubrics
+meta_description: Parsing and chunking design for multi-page exam blueprints and nested grading rubrics in FastGPT: chunkSize and chunkSplitter trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Page Exam Blueprints and Rubric Hierarchies, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for School Exam Question Setting and Grading: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: 职业院校专业设置备案的材料核对与差异定位：文档解�
 slug: /zh/industry/education-d002-c028-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校专业设置备案｜文档解析·材料核对
-meta_description: 围绕职业院校专业设置备案的材料核对与差异定位，说明文档解析与分块的配置前提与核对动作，结合专业设置备案表、人才需求论证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校专业设置备案：材料核对差异文档解析分块
+meta_description: 针对专业设置备案表、人才需求论证与师资清单的跨页表头、扫描印章等非标结构，剖析FastGPT的chunkSize与chunkSplitter切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校专业设置备案, 材料核对与差异定位, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 职业院校专业设置备案的材料核对与差异定位：文档解析与分块

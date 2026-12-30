@@ -3,10 +3,11 @@ title: 成人高考报名与录取管理的问答受理与缺项补问：工作�
 slug: /zh/industry/education-d003-c055-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 成人高考报名与录取管理｜工作流·缺项补问
-meta_description: 围绕成人高考报名与录取管理的问答受理与缺项补问，说明工作流编排的配置前提与核对动作，结合成人高考报名表、照顾加分材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT成人高考报名与录取管理：问答受理缺项工作流编排
+meta_description: 围绕成人高考报名与录取管理非标单据与跨表冲突，拆解FastGPT在工作流编排中的formInputResult与selectResult参数边界、内网权限控制及运行日志回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成人高考报名与录取管理, 问答受理与缺项补问, FastGPT工作流编排, formInputResult, selectResult
 ---
 
 # 成人高考报名与录取管理的问答受理与缺项补问：工作流编排

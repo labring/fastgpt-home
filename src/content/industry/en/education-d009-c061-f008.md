@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Outcome Registration and Intellectual
 slug: /en/industry/education-d009-c061-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Workflows | Multilingual
-meta_description: Research IP: review workflows for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Multilingual Disclosure
+meta_description: Engineering guide for FastGPT workflow orchestration in multilingual IP disclosure processing: DAG state machine, variable contracts, field-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Disclosure and IP Material Processing, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Outcome Registration and Intellectual Property: Handle Multilingual Materials and Terminology

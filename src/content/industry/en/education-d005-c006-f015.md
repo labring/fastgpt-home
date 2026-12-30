@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Kindergarten Operations and Quality Self-Ass
 slug: /en/industry/education-d005-c006-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Retrieval | Versions
-meta_description: Kindergarten Quality: review retrieval for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for Self-Assessment Records
+meta_description: Engineering guide to FastGPT retrieval recall for kindergarten self-assessment records: cross-table field conflicts, searchMode and similarity trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment Records, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Kindergarten Operations and Quality Self-Assessment: Maintain Document Versions and Changes

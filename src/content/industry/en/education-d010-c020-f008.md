@@ -3,10 +3,11 @@ title: Workflow Orchestration for Grade Entry and Credit Recognition: Coordinate
 slug: /en/industry/education-d010-c020-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Workflows | Operations
-meta_description: Grades and Credits: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Grade and Credit Workflow Architecture
+meta_description: Heterogeneous document conflicts, DAG routing trade-offs, node parameter contracts, and log-driven regression verification for FastGPT grade entry.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Grade Entry and Credit Recognition: Coordinate Operations and Application Handover

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c121-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 耐火材料融资日报的文档解析与分块
-meta_description: 耐火材料融资日报的文档解析与分块：耐火材料融资日报的文档解析与分块，涵盖配置与验证建议
-keywords: 耐火材料、融资日报、文档解析与分块
+meta_title: 耐火材料融资日报：FastGPT文档解析分块
+meta_description: 围绕协会报告、质检单据、窑炉工况、报价单与标准条款，梳理跨页表头、印章遮挡、牌号混写和时序错位下的 FastGPT 解析、分块、索引状态核验与故障回归方法。
+keywords: FastGPT, 耐火材料, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Vocational College Curriculum Planning: Track 
 slug: /en/industry/education-d006-c029-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Tool Calls | Progress
-meta_description: Vocational Curricula: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling & Plugins for Vocational Training
+meta_description: Covers FastGPT tool calling & plugins in enterprise workloads, detailing functionCall constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Program Development, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Vocational College Curriculum Planning: Track Progress and Check Statistics

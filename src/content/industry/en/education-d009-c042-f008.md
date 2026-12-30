@@ -3,10 +3,11 @@ title: Workflow Orchestration for Corporate Sales and Product Training: Handle M
 slug: /en/industry/education-d009-c042-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Workflows | Multilingual
-meta_description: Sales Training: review workflows for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Sales Training Data
+meta_description: Engineering guide for FastGPT DAG orchestration in multilingual sales training: field-level normalization, variables type contracts, branch routing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Sales Training, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Corporate Sales and Product Training: Handle Multilingual Materials and Terminology

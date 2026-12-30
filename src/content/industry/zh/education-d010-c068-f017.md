@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的部署运维与应用交接：部署�
 slug: /zh/industry/education-d010-c068-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜部署升级·运维交接
-meta_description: 围绕期刊三审三校与编校质量的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 期刊三审三校私有化部署升级：FastGPT参数对齐与迁移排障
+meta_description: 期刊三审三校场景下，FastGPT私有化集群跨版本升级需对齐主服务、Pro、插件与OpenSandbox镜像，处理MONGODB_URI快照回滚，详解部署与升级参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 期刊三审三校与编校质量的部署运维与应用交接：部署与升级

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c154-f008
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Jewelry Research Report
-meta_description: Tool Calling and Plugins for Jewelry Research Report Retrieval
+meta_title: FastGPT Tool Calling for Jewelry Research Retrieval
+meta_description: Production FastGPT architecture for jewelry research retrieval: heterogeneous data conflict handling, tool execution tradeoffs, parameter validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Jewelry Research Report Retrieval, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Jewelry Research Report Retrieval

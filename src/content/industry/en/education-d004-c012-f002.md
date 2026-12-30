@@ -3,10 +3,11 @@ title: Context and Token Budgets for District Teaching Research and Classroom Re
 slug: /en/industry/education-d004-c012-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Context & Tokens | Handover
-meta_description: Teaching Reviews: review context & tokens for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Tokens for Teaching-Research Dossiers
+meta_description: Token budgeting for FastGPT dossiers: heterogeneous observation records, quoteMaxToken allocation, maxResponse truncation, and log-level regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching-Research Dossiers and Lesson-Observation Handoff, FastGPT Context & Token Budget, messages, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for District Teaching Research and Classroom Reviews: Draft Materials and Hand Over Responsibilities

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c032-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化学原料营销内容的向量模型与索引
-meta_description: 化学原料营销内容的向量模型与索引：化学原料营销内容的向量模型与索引，涵盖配置与验证建议
-keywords: 化学原料、营销内容与获客、向量模型与索引
+meta_title: 化学原料营销内容获客：FastGPT向量索引
+meta_description: 围绕报关单、MSDS、报价单与年报的多对多编码冲突、扫描遮挡和口径错位，拆解FastGPT分块参数、双库映射与模型切换盲区，给出日志核验路径。
+keywords: FastGPT, 化学原料, 营销内容与获客, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c119-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Comprehensive Service Yield Data
-meta_description: Sharing and Embedding for Comprehensive Service Yield Data
+meta_title: FastGPT Publishing and Embedding Architecture
+meta_description: Production FastGPT architecture for financial daily publishing: cross-page table governance, shareId access boundaries, iframe embedding controls.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Financial Daily Workflows, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Comprehensive Service Yield Data

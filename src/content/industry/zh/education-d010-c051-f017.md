@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的部署运维与应用交接：部署与�
 slug: /zh/industry/education-d010-c051-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜部署升级·运维交接
-meta_description: 围绕普通高考报名资格审核的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高考报名资格审核部署升级：FastGPT私有化迁移与排障
+meta_description: 聚焦高考报名资格审核中户籍学籍跨表冲突与特殊考生材料非标痛点，剖析FastGPT私有化集群升级时MONGODB_URI与PG_URL快照回滚，详解部署与升级参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 普通高考报名资格审核的部署运维与应用交接：部署与升级

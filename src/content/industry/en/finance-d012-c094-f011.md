@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c094-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Refining and Marketing
-meta_description: Document Parsing and Chunking for Refining and Marketing Content
+meta_title: FastGPT Document Chunking for Refining Marketing
+meta_description: Production-grade FastGPT architecture guide for refining marketing document parsing, chunking trade-offs, index state management, and runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Refining Marketing and Investment Research Content, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Refining and Marketing Content

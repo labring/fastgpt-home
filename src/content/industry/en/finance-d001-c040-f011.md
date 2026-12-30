@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c040-f011
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Beneficial Owner KYC
-meta_description: Document Parsing and Chunking for Beneficial Owner KYC
+meta_title: FastGPT KYC Document Parsing and Chunking Architecture Guide
+meta_description: Covers FastGPT document chunking for Beneficial Owner KYC Workflows, detailing indexing constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Beneficial Owner KYC Workflows, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Beneficial Owner KYC

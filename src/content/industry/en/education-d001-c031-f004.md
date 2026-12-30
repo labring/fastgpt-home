@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Modern Apprenticeships and Employer-Sponsor
 slug: /en/industry/education-d001-c031-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Vector Indexes | Evidence
-meta_description: Apprenticeships: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Business Basis Queries in Modern
+meta_description: Engineering guide for FastGPT vector indexing in apprenticeship and order class management: cross-table field conflicts, token trade-offs, index state.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Business Basis Queries in Modern Apprenticeship and, FastGPT Vector Indexing, defaultToken, maxToken, enterprise RAG
 ---
 
 # Vector Models and Indexes for Modern Apprenticeships and Employer-Sponsored Classes: Find Supporting Evidence

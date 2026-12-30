@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c122-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 股份制银行财报分析的引用来源与溯源
-meta_description: 股份制银行财报分析的引用来源与溯源：股份制银行财报分析的引用来源与溯源，涵盖配置与验证建议
-keywords: 股份制银行、财报分析与报告生成、引用来源与溯源
+meta_title: 股份制银行财报分析报告生成：FastGPT引用溯源
+meta_description: 围绕银行研报、监管文件、行情表与同业报告，解析跨页表头、废止条款及时间戳冲突下的FastGPT引用链路、参数权衡与日志核验，给出quoteList与detail工程约束与报文核验路径。
+keywords: FastGPT, 股份制银行, 财报分析与报告生成, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

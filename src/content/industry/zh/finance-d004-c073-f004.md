@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d004-c073-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 操作规程合规的向量模型与索引
-meta_description: 操作规程合规的向量模型与索引：操作规程合规的向量模型与索引，涵盖配置与验证建议。
-keywords: 操作规程、合规与内部制度问答、向量模型与索引
+meta_title: 操作规程合规内部制度问答：FastGPT向量索引
+meta_description: 面向制度手册、变更通知单与违规处置附件，解析FastGPT文号、生效日期、条款引用冲突下的分块粒度、多向量映射与模型切换盲区，给出日志定位与回归核验路径。
+keywords: FastGPT, 操作规程, 合规与内部制度问答, FastGPT向量索引, MONGODB_URI, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 中小学课程表与课后服务排课的业务依据查询：重排与�
 slug: /zh/industry/education-d001-c010-f018
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学课程表与课后服务排课｜重排检索·依据查询
-meta_description: 围绕中小学课程表与课后服务排课的业务依据查询，说明重排与混合检索的配置前提与核对动作，结合总课表、教师任课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学课程表与课：混合检索重排实操
+meta_description: 聚焦总课表与课后服务项目表的多源冲突，拆解FastGPT混合检索合并后启用usingReRank的精度与延迟权衡，给出limit与quoteMaxToken的工程边界及日志核验。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学课程表与课后服务排课, 业务依据查询, FastGPT混合检索重排, similarity, searchMode
 ---
 
 # 中小学课程表与课后服务排课的业务依据查询：重排与混合检索

@@ -4,11 +4,12 @@ slug: /en/guide/traceable-pdf-word-qa-citations
 page_type: deep
 source: https://doc.fastgpt.io/guide/build/general/fileInput
 source_type: 深度场景内容
-meta_title: Traceable Enterprise Q&A from PDF and Word Files
-meta_description: Parse PDF and Word files, preserve chunk metadata, filter retrieval by tags, and produce auditable enterprise Q&A citations with clear source passages.
+meta_title: FastGPT Traceable PDF & Word Enterprise Q&A Guide
+meta_description: Build traceable enterprise Q&A from PDF and Word files in FastGPT with chunkSize segmentation, collection tag filtering, and quoteList source citations.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-deep-02","article_id":"W22-deep-02-en","language":"en","content_type":"deep","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"traceable-pdf-word-qa-citations","source_file":"深度内容-W22/英文/W22-deep-02-en.md","sha256":"450ede6146891e43581bf8268237672aa8b9fae56d4bb193f512432535fd9a69","meta_title":"Traceable Enterprise Q&A from PDF and Word Files","meta_description":"Parse PDF and Word files, preserve chunk metadata, filter retrieval by tags, and produce auditable enterprise Q&A citations with clear source passages.","paired_zh_sha256":"86222d85bfbf37a138e41e058d97cb8ed2e167755e17e24766e46cad9ee9c159"},"editorial_notes":["**Source**: \"Building Traceable Enterprise Q&A from PDF and Word Files: Parsing, Tag Filtering, and Citation Outputs\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, enterprise document Q&A, PDF Word parsing, collection tag filtering, quoteList citations, traceable RAG
 ---
 
 # Building Traceable Enterprise Q&A from PDF and Word Files: Parsing, Tag Filtering, and Citation Outputs

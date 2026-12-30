@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c018-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光模块营销内容的表单与交互
-meta_description: 光模块营销内容的表单与交互：光模块营销内容的表单与交互，涵盖配置与验证建议。。。
-keywords: 光模块、营销内容与获客、表单与交互
+meta_title: 光模块营销内容获客：FastGPT表单交互编排
+meta_description: 围绕规格书跨页表头、集采印章遮挡、研报图表与出货时序错位，拆解FastGPT表单节点挂起恢复、必填校验边界及下游主数据查验与日志回归方法。
+keywords: FastGPT, 光模块, 营销内容与获客, FastGPT表单交互编排, formInputResult, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

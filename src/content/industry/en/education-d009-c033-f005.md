@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Vocational College Skills Competi
 slug: /en/industry/education-d009-c033-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Conversation | Multilingual
-meta_description: Skills Competitions: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multilingual Competition Document Architecture Guide
+meta_description: Context pollution from cross-page headers and conflicting score sheets in FastGPT competition workflows: memory truncation, variables key anchoring.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competitions on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Vocational College Skills Competition Organization: Handle Multilingual Materials and Terminology

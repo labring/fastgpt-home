@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的部署运维与应用交接：工作�
 slug: /zh/industry/education-d010-c054-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜工作流·运维交接
-meta_description: 围绕自学考试考籍与毕业审核的部署运维与应用交接，说明工作流编排的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自学考试考籍与毕业审核：部署运维应用工作流编排
+meta_description: 聚焦自考考籍档案、课程合格证与毕业申请表的多源核对痛点，剖析FastGPT工作流编排中变量契约、分支路由与交互挂起机制，给出日志定位与回归验证的工程方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 部署运维与应用交接, FastGPT工作流编排, variables, nodeId
 ---
 
 # 自学考试考籍与毕业审核的部署运维与应用交接：工作流编排

@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c030-3
 page_type: 行业作业环节页
 article_section: 保险
 is_part_of: FastGPT 技术中心
-meta_title: 工程保险承保与理赔的事故后区分原有缺陷、事故损失、修复范围：哪一部分能交给系统
-meta_description: 工程保险承保与理赔的事故后区分原有缺陷、事故损失、修复范围：哪一部分能交给系统：工程保险承保与理赔的事故后区分原有缺陷、事故损失、修复范围：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 工程保险承保与理赔、保险、环节3
+meta_title: FastGPT工程保险承保与理赔：事故后区分原工作流编排
+meta_description: 拆解工程险查勘报告印章遮挡、批单废止条款并存、工程量单位混用等脏数据，用FastGPT的variables类型契约与selectResult分支路由实现确定性判定。
+keywords: FastGPT, 工程保险承保与理赔, 事故后区分原有缺陷、事故损失、修复范围, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

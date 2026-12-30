@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Ethics Review: Draft Materials and Ha
 slug: /en/industry/education-d004-c062-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Workflows | Handover
-meta_description: Research Ethics: review workflows for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Ethics Review Workflow Architecture Guide
+meta_description: FastGPT DAG orchestration for ethics review material drafting: cross-form field conflicts, node type contracts, enum-gated routing, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Ethics Review: Draft Materials and Hand Over Responsibilities

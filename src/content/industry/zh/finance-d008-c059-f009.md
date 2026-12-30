@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c059-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工业金属智能尽调报告的引用来源与溯源
-meta_description: 工业金属智能尽调报告的引用来源与溯源：工业金属智能尽调报告的引用来源与溯源，涵盖配置与验证建议
-keywords: 工业金属、智能尽调报告、引用来源与溯源
+meta_title: 工业金属智能尽调报告：FastGPT引用溯源
+meta_description: 聚焦期货行情、协会供需报告、矿山公告与现货日报的品级口径冲突，拆解FastGPT引用数组、裁剪额度与条数配比，并给出空引用阻断及日志回归核验方法。
+keywords: FastGPT, 工业金属, 智能尽调报告, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

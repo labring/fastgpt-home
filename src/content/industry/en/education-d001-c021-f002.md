@@ -3,10 +3,11 @@ title: Context and Token Budgets for Enrollment Changes and Graduation Eligibili
 slug: /en/industry/education-d001-c021-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Context & Tokens | Evidence
-meta_description: Graduation Eligibility: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context and Token Budgeting for Graduation Audits
+meta_description: FastGPT context and token budgeting for graduation audits: cross-table field conflicts, quoteMaxToken vs maxContext trade-offs, truncation detection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Status Changes and Graduation Eligibility Audits, FastGPT Context & Token Budget, messages, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for Enrollment Changes and Graduation Eligibility: Find Supporting Evidence

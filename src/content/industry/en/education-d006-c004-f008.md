@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten and Family Communication: Track P
 slug: /en/industry/education-d006-c004-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Workflows | Progress
-meta_description: Family Communication: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Home-School Records
+meta_description: FastGPT cross-source field conflicts, DAG suspension and branch routing, statistical reconciliation constraints, and pre-release negative-sample regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication, FastGPT Workflow Orchestration, selectResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten and Family Communication: Track Progress and Check Statistics

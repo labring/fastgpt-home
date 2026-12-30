@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c003-f011
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Specialized Chain
-meta_description: Document Parsing and Chunking for Specialized Chain Industry Research Report Retrieval
+meta_title: FastGPT Document Parsing & Chunking for Chain Retail RAG
+meta_description: Production guide for FastGPT document parsing, chunk parameter tuning, and three-state index validation for multi-source chain retail research retrieval.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chain Retail Research Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Specialized Chain Industry Research Report Retrieval

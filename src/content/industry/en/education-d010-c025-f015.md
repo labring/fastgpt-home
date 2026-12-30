@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Graduate Education Process Management: Coord
 slug: /en/industry/education-d010-c025-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Retrieval | Operations
-meta_description: Graduate Education: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Knowledge Base Retrieval and Recall for Graduate
+meta_description: Field conflicts across training plan change forms and proposal materials degrade FastGPT retrieval. Covers searchMode routing, similarity and limit.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Process Management, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Graduate Education Process Management: Coordinate Operations and Application Handover

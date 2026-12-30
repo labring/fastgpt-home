@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c032-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化学原料财报分析的知识库检索与召回
-meta_description: 化学原料财报分析的知识库检索与召回：化学原料财报分析的知识库检索与召回，涵盖配置与验证建议
-keywords: 化学原料、财报分析与报告生成、知识库检索与召回
+meta_title: 化学原料财报分析报告生成：FastGPT知识库召回
+meta_description: 围绕报关单、MSDS、供应商报价、年报附注与专利文献，拆解HS编码、CAS号、单价单位冲突下的FastGPT检索链路参数权衡、日志定位与回归验证。
+keywords: FastGPT, 化学原料, 财报分析与报告生成, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

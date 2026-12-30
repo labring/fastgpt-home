@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c006-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Traditional Chinese Medicine
-meta_description: Workflow Orchestration for Traditional Chinese Medicine (TCM) Yield Rates
+meta_title: FastGPT Workflow Orchestration for TCM Yield Reporting
+meta_description: Production FastGPT architecture for TCM yield reporting: evidence chain risks, DAG scheduling, pre-release verification, and regression paths for silent.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, TCM Yield Reporting, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Traditional Chinese Medicine (TCM) Yield Rates

@@ -3,10 +3,11 @@ title: 中小学招生入学组织的资料版本与变更维护：定时任务�
 slug: /zh/industry/education-d005-c008-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜任务触发·版本维护
-meta_description: 围绕中小学招生入学组织的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学招生入学组织资料版本变更维护：FastGPT定时工作流
+meta_description: 聚焦招生方案与录取名单的版本变更维护，剖析FastGPT定时触发与工具终止链路的参数权衡，给出批次幂等与日志排障的工程验证方法，给出variables与toolChoice工程实操闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 中小学招生入学组织的资料版本与变更维护：定时任务与自动化

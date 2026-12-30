@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for College Admissions Health Exami
 slug: /en/industry/education-d005-c053-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Chat Records | Versions
-meta_description: Admissions Health Exams: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Admissions Medical Exam Records
+meta_description: Version chains across hospital, school, and provincial systems, plus FastGPT conversation audit pagination, shared MongoDB I/O contention.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Admissions Medical Examinations on FastGPT, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for College Admissions Health Examination Organization: Maintain Document Versions and Changes

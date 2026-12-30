@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Graduate Employment Contracts and Destination 
 slug: /en/industry/education-d002-c027-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Tool Calls | Checks
-meta_description: Graduate Destinations: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Employment Contract Reconciliation
+meta_description: Message-level reconciliation of employment contracts and destination forms in FastGPT: required-key locking, tool disambiguation, sandbox OCR limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Employment Contracts via FastGPT Tool Calling, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Graduate Employment Contracts and Destination Statistics: Compare Documents and Locate Differences

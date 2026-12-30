@@ -4,11 +4,12 @@ slug: /en/industry/finance-d015-c069-f004
 page_type: Industry scenario page
 article_section: Risk Control and Credit Document Review
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Collateral Risk Control
-meta_description: Vector Models and Indexing for Collateral Risk Control
+meta_title: FastGPT Vector Indexing for Collateral Document Risk Control
+meta_description: Covers FastGPT vector indexing in enterprise workloads, detailing MONGODB_URI constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Collateral Document Risk Control Workflows, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Collateral Risk Control

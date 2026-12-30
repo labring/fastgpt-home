@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Admissions and Enrollment Organization:
 slug: /en/industry/education-d005-c008-f008
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Workflows | Versions
-meta_description: School Admissions: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Enrollment Document
+meta_description: Field conflicts, DAG branch routing, enum normalization, and runtime verification for FastGPT-orchestrated enrollment document versioning in on-premises checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Document Versioning and Change Maintenance, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Admissions and Enrollment Organization: Maintain Document Versions and Changes

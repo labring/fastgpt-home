@@ -3,10 +3,11 @@ title: 幼儿园卫生保健与膳食管理的业务依据查询：工作流编�
 slug: /zh/industry/education-d001-c003-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园卫生保健与膳食管理｜工作流·依据查询
-meta_description: 围绕幼儿园卫生保健与膳食管理的业务依据查询，说明工作流编排的配置前提与核对动作，结合膳食食谱、食品留样记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园卫生保健与：工作流编排实操
+meta_description: 聚焦幼儿园卫生保健与膳食管理业务依据查询，拆解FastGPT工作流编排中变量契约、分支路由与状态机挂起机制，结合留样、消毒、健康检查台账的跨单据核对冲突。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园卫生保健与膳食管理, 业务依据查询, FastGPT工作流编排, formInputResult, selectResult
 ---
 
 # 幼儿园卫生保健与膳食管理的业务依据查询：工作流编排

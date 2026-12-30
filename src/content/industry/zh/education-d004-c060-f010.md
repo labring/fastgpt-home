@@ -3,10 +3,11 @@ title: 科研项目年度进展与验收的材料起草与责任交接：引用�
 slug: /zh/industry/education-d004-c060-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目年度进展与验收｜引用溯源·起草交接
-meta_description: 围绕科研项目年度进展与验收的材料起草与责任交接，说明引用来源与溯源的配置前提与核对动作，结合年度进展报告、中期检查材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目年度进展与验收：材料起草责任引用溯源
+meta_description: 针对年度进展报告与验收材料起草，剖析多源异构单据的引用溯源痛点，详解FastGPT检索节点quoteList与quoteMaxToken的工程权衡，并给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目年度进展与验收, 材料起草与责任交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 科研项目年度进展与验收的材料起草与责任交接：引用来源与溯源

@@ -3,10 +3,11 @@ title: Citations and Source Traceability for National Key Research and Developme
 slug: /en/industry/education-d005-c057-f010
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Citations | Versions
-meta_description: National R&D Grants: review citations for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for R&D Proposals
+meta_description: Engineering guide for citation provenance in FastGPT: handling cross-document conflicts, non-standard attachments, and parameter trade-offs to ensure.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National Key R&D Program Proposal Submissions, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for National Key Research and Development Applications: Maintain Document Versions and Changes

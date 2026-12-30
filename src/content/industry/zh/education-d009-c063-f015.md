@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的多语资料与术语处理：知识库�
 slug: /zh/industry/education-d009-c063-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜知识检索·多语术语
-meta_description: 围绕学术不端举报调查处理的多语资料与术语处理，说明知识库检索与召回的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术不端举报调查处理：多语资料术语知识库召回
+meta_description: 聚焦举报材料与调查报告跨单据核对，剖析FastGPT多路检索中searchMode、similarity、limit与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 多语资料与术语处理, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 学术不端举报调查处理的多语资料与术语处理：知识库检索与召回

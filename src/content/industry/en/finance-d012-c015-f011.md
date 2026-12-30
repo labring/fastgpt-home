@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c015-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Energy Storage Marketing
-meta_description: Document Parsing and Chunking for Energy Storage Marketing Content
+meta_title: FastGPT Document Chunking for Energy Storage Marketing
+meta_description: Production-grade FastGPT architecture guidance for parsing mixed battery test reports, O&M logs, and policy documents, covering state machine indexing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Energy Storage Marketing Knowledge Bases, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Energy Storage Marketing Content

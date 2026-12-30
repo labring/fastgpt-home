@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Outcome Registration and Intellectual
 slug: /en/industry/education-d003-c061-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Workflows | Intake
-meta_description: Research IP: review workflows for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Q&A Intake
+meta_description: FastGPT DAG orchestration for cross-form field conflicts in research output registration and patent disclosure: type contracts, interactive suspension.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Q&A Intake and Missing-Item Follow-Up in Research, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Outcome Registration and Intellectual Property: Handle Questions and Collect Missing Information

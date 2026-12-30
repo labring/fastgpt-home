@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c057-f014
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Form and Interaction for Small Home Appliance Yield Rates
-meta_description: Form and Interaction for Small Home Appliance Yield Rates
+meta_title: FastGPT Form Interaction Architecture for Small Appliance
+meta_description: Production-grade FastGPT architecture guide for small appliance yield daily report workflows, covering heterogeneous data conflict zones, form suspension.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Small Appliance Yield Daily Reports, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Form and Interaction for Small Home Appliance Yield Rates

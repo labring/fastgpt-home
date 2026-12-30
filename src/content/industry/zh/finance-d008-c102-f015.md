@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c102-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 特钢智能尽调报告的部署与升级
-meta_description: 特钢智能尽调报告的部署与升级：特钢智能尽调报告的部署与升级，涵盖配置与验证建议。
-keywords: 特钢、智能尽调报告、部署与升级
+meta_title: 特钢智能尽调报告：FastGPT私有部署升级
+meta_description: 围绕生产报表、质检报告、牌号标准库与现货报价单的字段冲突，拆解FastGPT私有化镜像编排、数据存储连接、沙盒资源约束及历史迁移顺序，给出日志核验与回滚验证方法。
+keywords: FastGPT, 特钢, 智能尽调报告, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

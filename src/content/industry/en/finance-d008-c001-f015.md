@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c001-f015
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of IT Service Intelligent Due
-meta_description: Deployment and Upgrade of IT Service Intelligent Due Diligence Reports
+meta_title: FastGPT Deployment & Upgrades for IT Service
+meta_description: Production-grade FastGPT architecture guidance for IT service due diligence workloads, covering heterogeneous document field conflicts, air-gapped upgrade.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, IT Service Intelligent Due Diligence Reports, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade of IT Service Intelligent Due Diligence Reports

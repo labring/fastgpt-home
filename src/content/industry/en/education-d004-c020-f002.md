@@ -3,10 +3,11 @@ title: Context and Token Budgets for Grade Entry and Credit Recognition: Draft M
 slug: /en/industry/education-d004-c020-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Context & Tokens | Handover
-meta_description: Grades and Credits: review context & tokens for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Budgeting for Grade and Credit Documents
+meta_description: Field conflicts across transcripts, deferral scans, and credit tables erode context assembly. FastGPT maxContext, quoteMaxToken, and maxResponse trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition Workflows in, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Grade Entry and Credit Recognition: Draft Materials and Hand Over Responsibilities

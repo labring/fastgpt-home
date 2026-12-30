@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c122-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 股份制银行收益率的表单与交互
-meta_description: 股份制银行收益率的表单与交互：股份制银行收益率的表单与交互，涵盖配置与验证建议。
-keywords: 股份制银行、收益率与行情日报播报、表单与交互
+meta_title: 股份制银行收益率行情日报播报：FastGPT表单交互编排
+meta_description: 围绕研报、监管文件、同业动态与行情表，拆解跨页表头、印章遮挡、版本冲突和时序错位，说明FastGPT表单节点、状态恢复与下游校验的边界及排障方法。
+keywords: FastGPT, 股份制银行, 收益率与行情日报播报, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

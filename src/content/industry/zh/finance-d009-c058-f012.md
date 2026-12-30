@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c058-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小金属研报检索的模型接入与配置
-meta_description: 小金属研报检索的模型接入与配置：小金属研报检索的模型接入与配置，涵盖配置与验证建议
-keywords: 小金属、研报检索与问答、模型接入与配置
+meta_title: 小金属研报检索问答：FastGPT模型接入配置
+meta_description: 聚焦现货价格表、供需报告、政策文件与企业披露PDF的跨页表头、印章遮挡和口径错位，拆解FastGPT五类模型绑定、上下文预算、函数调用兼容与向量重建排障。
+keywords: FastGPT, 小金属, 研报检索与问答, FastGPT模型接入配置, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

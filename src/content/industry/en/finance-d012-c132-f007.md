@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c132-f007
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Computer Equipment Marketing
-meta_description: Workflow Orchestration for Computer Equipment Marketing Content
+meta_title: FastGPT Workflow Orchestration for Computer Hardware
+meta_description: Production-grade FastGPT architecture for computer hardware marketing content: resolve spec conflicts, enforce deterministic DAG routing, validate variable.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Computer Hardware Marketing Content Production, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Computer Equipment Marketing Content

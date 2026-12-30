@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c035-f007
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Medical Beauty Financial Report
-meta_description: Workflow Orchestration for Medical Beauty Financial Report Analysis
+meta_title: FastGPT Workflow Orchestration for Medical Aesthetics
+meta_description: Production-grade FastGPT DAG design for medical aesthetics financial analysis, covering clinical log data boundaries, node contracts, sandbox integration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Medical Aesthetics Financial Report Analysis, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Medical Beauty Financial Report Analysis

@@ -3,10 +3,11 @@ title: HTTP Integrations for University Laboratory Safety Classification: Trace 
 slug: /en/industry/education-d007-c064-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | HTTP | Review
-meta_description: Lab Safety Categories: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes: Lab Safety Traceability Architecture
+meta_description: Architecture guide for FastGPT HTTP workflow nodes tracing laboratory safety classification exceptions: cross-source field conflicts, bearer auth.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Safety Classification, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for University Laboratory Safety Classification: Trace Exceptions and Review Results

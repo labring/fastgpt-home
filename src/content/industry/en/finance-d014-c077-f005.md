@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c077-f005
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Tourist
-meta_description: Multi-turn Dialogue and Prompt Engineering for Tourist Attraction Financial Report Analysis
+meta_title: FastGPT Architecture Guide for Multi-Turn Scenic Area
+meta_description: Production-grade FastGPT architecture guidance for scenic area financial report analysis, covering multi-source data definition drift, context window.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Turn Scenic Area Financial Report Analysis, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Tourist Attraction Financial Report Analysis

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c154-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 饰品融资日报的部署与升级
-meta_description: 饰品融资日报的部署与升级：饰品融资日报的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 饰品、融资日报、部署与升级
+meta_title: 饰品融资日报：FastGPT私有部署升级
+meta_description: 覆盖贵金属报价、新品公告、电商SKU与专利PDF的非标字段冲突，说明FastGPT镜像编排、数据存储参数权衡、手动迁移顺序及日志报文排障验证方法。
+keywords: FastGPT, 饰品, 融资日报, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

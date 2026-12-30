@@ -3,10 +3,11 @@ title: Forms and User Interaction for Research Project Annual Progress and Accep
 slug: /en/industry/education-d007-c060-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Forms | Review
-meta_description: Research Progress: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input and Human Review for Annual Research
+meta_description: Engineering guide to FastGPT formInput suspension and resume, cross-document field conflict tracing, downstream validation constraints, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Research Project Progress and Acceptance Exception, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Research Project Annual Progress and Acceptance: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: 留学行前培训与境外安全提醒的资料版本与变更维护：�
 slug: /zh/industry/education-d005-c047-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 留学行前培训与境外安全提醒｜任务触发·版本维护
-meta_description: 围绕留学行前培训与境外安全提醒的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合行前培训课件、安全提示清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT留学行前培训与境：定时工作流实操
+meta_description: 针对行前课件与安全清单的多源更新，剖析FastGPT定时触发链路中variables批次游标与toolChoice直出取舍，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 留学行前培训与境外安全提醒, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 留学行前培训与境外安全提醒的资料版本与变更维护：定时任务

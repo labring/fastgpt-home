@@ -3,10 +3,11 @@ title: 技工院校学制教育管理的问答受理与缺项补问：工作流�
 slug: /zh/industry/education-d003-c032-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 技工院校学制教育管理｜工作流·缺项补问
-meta_description: 围绕技工院校学制教育管理的问答受理与缺项补问，说明工作流编排的配置前提与核对动作，结合学籍注册表、教学计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT技工院校学制教育管理：问答受理缺项工作流编排
+meta_description: 聚焦学籍注册表与技能训练记录跨表冲突，剖析FastGPT工作流中variables类型契约与selectResult分支路由的工程权衡，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 技工院校学制教育管理, 问答受理与缺项补问, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 技工院校学制教育管理的问答受理与缺项补问：工作流编排

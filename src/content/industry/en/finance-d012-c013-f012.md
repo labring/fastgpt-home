@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c013-f012
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Insurance Marketing
-meta_description: Model Integration and Configuration for Insurance Marketing Content
+meta_title: FastGPT Model Gateway Configuration for Insurance
+meta_description: Production FastGPT architecture for insurance marketing content: resolve heterogeneous document conflicts, bind model gateway channels, enforce index.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Insurance Marketing Content Workflows, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Insurance Marketing Content

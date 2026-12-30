@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c095-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 热力营销内容的表单与交互
-meta_description: 热力营销内容的表单与交互：热力营销内容的表单与交互，涵盖配置与验证建议。。。。。
-keywords: 热力、营销内容与获客、表单与交互
+meta_title: 热力营销内容获客：FastGPT表单交互编排
+meta_description: 围绕管网SCADA、能耗结算、监管台账与缴费记录，解析FastGPTformInput挂起恢复、主键校验边界及跨表编码、时间窗冲突的日志排障路径。
+keywords: FastGPT, 热力, 营销内容与获客, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

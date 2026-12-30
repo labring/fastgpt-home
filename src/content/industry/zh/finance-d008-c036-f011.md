@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c036-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 半导体智能尽调报告的文档解析与分块
-meta_description: 半导体智能尽调报告的文档解析与分块：半导体智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 半导体、智能尽调报告、文档解析与分块
+meta_title: 半导体智能尽调报告：FastGPT文档解析分块
+meta_description: 聚焦晶圆厂工艺规范、EDA网表、协会供需报告与券商研报，拆解跨页表头、口径冲突及FastGPT分块参数权衡，结合三态索引日志给出排障验证路径。
+keywords: FastGPT, 半导体, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Vocational College Program Regist
 slug: /en/industry/education-d001-c028-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Model Setup | Evidence
-meta_description: Vocational Programs: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Program Filing Verification
+meta_description: Field normalization, five model roles, and parameter constraints for FastGPT-based vocational program filing verification, with log-driven regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing Verification, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Vocational College Program Registration: Find Supporting Evidence

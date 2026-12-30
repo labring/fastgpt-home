@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c068-f012
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Investment Platform
-meta_description: Model Access and Configuration for Investment Platform Yield Data
+meta_title: FastGPT Investment Yield Reporting Architecture Guide
+meta_description: Covers FastGPT model configuration in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Investment Platform Yield Reporting Workflows, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Investment Platform Yield Data

@@ -3,10 +3,11 @@ title: HTTP Integrations for Grade Entry and Credit Recognition: Maintain Docume
 slug: /en/industry/education-d005-c020-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | HTTP | Versions
-meta_description: Grades and Credits: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Grade Versioning and Credit Recognition
+meta_description: FastGPT HTTP request node architecture for grade entry and credit recognition: cross-table field conflicts, pagination and idempotency trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition Data Versioning, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Grade Entry and Credit Recognition: Maintain Document Versions and Changes

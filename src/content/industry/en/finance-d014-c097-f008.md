@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c097-f008
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Metallurgical Coal Financial
-meta_description: Tool Calling and Plugins for Metallurgical Coal Financial Report Analysis: covering configuration and validation guidance.
+meta_title: FastGPT Tool Calling & Plugins for Coking Coal
+meta_description: Production-grade FastGPT architecture guide for coking coal financial report analysis, covering cross-document field conflict resolution, model tool call.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coking Coal Financial Report Analysis, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Metallurgical Coal Financial Report Analysis

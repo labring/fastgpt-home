@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c105-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Biologic Product
-meta_description: Document Parsing and Chunking for Biologic Product Marketing Content
+meta_title: FastGPT Document Chunking for Biopharma Marketing Knowledge
+meta_description: Covers heterogeneous field conflicts across CDE scans, clinical trial records, pharmacopoeia clauses, and batch release reports, plus FastGPT pipeline.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Biopharma Marketing Knowledge Bases on FastGPT, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Biologic Product Marketing Content

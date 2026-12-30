@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c080-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 服装家纺智能尽调报告的部署与升级
-meta_description: 服装家纺智能尽调报告的部署与升级：服装家纺智能尽调报告的部署与升级，涵盖配置与验证建议
-keywords: 服装家纺、智能尽调报告、部署与升级
+meta_title: 服装家纺智能尽调报告：FastGPT私有部署升级
+meta_description: 围绕POS日报、供应链台账、报关单与行业报告的字段错位冲突，拆解FastGPT私有化镜像编排、数据存储连接、沙盒与队列锁权衡及迁移排障验证。
+keywords: FastGPT, 服装家纺, 智能尽调报告, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

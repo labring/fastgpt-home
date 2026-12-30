@@ -3,10 +3,11 @@ title: Database Connections and Operations for Research Project Task Agreement S
 slug: /en/industry/education-d010-c058-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Databases | Operations
-meta_description: Research Agreements: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Task Agreement Deployment: Database and Ops Handover
+meta_description: Cross-table field conflicts in research task agreements, FastGPT connection pool and vector recall trade-offs, and log-level verification for on-premises checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Agreements, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Research Project Task Agreement Signing: Coordinate Operations and Application Handover

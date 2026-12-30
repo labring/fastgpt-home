@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c002-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专业服务智能尽调报告的引用来源与溯源
-meta_description: 专业服务智能尽调报告的引用来源与溯源：专业服务智能尽调报告的引用来源与溯源，涵盖配置与验证建议
-keywords: 专业服务、智能尽调报告、引用来源与溯源
+meta_title: 专业服务智能尽调报告：FastGPT引用溯源
+meta_description: 围绕研报、监管文件、公告、调研纪要与数据库导出表的跨源冲突，拆解FastGPT引用数组、角标渲染、参数配比、空引用阻断及日志回归核验方法。
+keywords: FastGPT, 专业服务, 智能尽调报告, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Ethics Review: Find Supporting Evid
 slug: /en/industry/education-d001-c062-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Retrieval | Evidence
-meta_description: Research Ethics: review retrieval for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Ethics Review Retrieval Architecture Guide
+meta_description: Engineering guide to FastGPT retrieval for ethics review evidence: cross-source field drift, multi-route recall tuning, quote integrity.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Ethics Review Evidence Retrieval on FastGPT, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Ethics Review: Find Supporting Evidence

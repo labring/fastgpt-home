@@ -3,10 +3,11 @@ title: 科研项目年度进展与验收的材料起草与责任交接：分享�
 slug: /zh/industry/education-d004-c060-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目年度进展与验收｜分享嵌入·起草交接
-meta_description: 围绕科研项目年度进展与验收的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合年度进展报告、中期检查材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研验收材料分享嵌入：FastGPT发布渠道参数与鉴权边界
+meta_description: 科研年度进展与验收材料起草交接中，FastGPT分享嵌入需权衡免登录便利与底稿防泄密，通过shareId、customUid、detail等参数控制引用暴露与QPM配额。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目年度进展与验收, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 科研项目年度进展与验收的材料起草与责任交接：分享与嵌入

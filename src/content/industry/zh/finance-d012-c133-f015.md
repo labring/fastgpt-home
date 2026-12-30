@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c133-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 证券营销内容的部署与升级
-meta_description: 证券营销内容的部署与升级：证券营销内容的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 证券、营销内容与获客、部署与升级
+meta_title: 证券营销内容获客：FastGPT私有部署升级
+meta_description: 基于FastGPT覆盖定期报告、临时公告、券商研报、监管文件与实时行情，治理代码、评级、目标价、时间戳冲突，并说明私有化镜像、数据连接、沙盒迁移与日志回归。
+keywords: FastGPT, 证券, 营销内容与获客, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c013-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Insurance Marketing Content
-meta_description: Vector Models and Indexing for Insurance Marketing Content
+meta_title: FastGPT Vector Index Guide for Insurance Marketing Content
+meta_description: Production FastGPT architecture guide for insurance marketing retrieval: covers heterogeneous document conflicts, chunking pipelines, index verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Insurance Marketing Content Retrieval, FastGPT Vector Indexing, PG_URL, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Insurance Marketing Content

@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Student Discipline and Appeals: Coordinate Op
 slug: /en/industry/education-d010-c023-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Upgrades | Operations
-meta_description: Student Appeals: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Private Cluster Upgrades for Disciplinary
+meta_description: FastGPT field-level version anchoring for disciplinary records, OpenSandbox and fastAgent alignment, migration ordering, and post-upgrade regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Disciplinary and Appeal Case Processing, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Student Discipline and Appeals: Coordinate Operations and Application Handover

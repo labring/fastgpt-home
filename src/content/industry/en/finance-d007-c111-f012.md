@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c111-f012
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Livestock and Poultry
-meta_description: Model Access and Configuration for Livestock and Poultry Farming Profitability
+meta_title: FastGPT Livestock Yield Model Integration & Validation Guide
+meta_description: Production-grade FastGPT architecture guide for livestock yield modeling: resolve multi-source document schema conflicts, bind model gateway channels.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Livestock Yield Model Integration, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Livestock and Poultry Farming Profitability

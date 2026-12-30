@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Compulsory Education Dropout Preven
 slug: /en/industry/education-d010-c009-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Citations | Operations
-meta_description: Dropout Prevention: review citations for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Dropout Prevention Systems
+meta_description: Deploying FastGPT retrieval for county education ledgers: quoteList provenance, quoteMaxToken and limit trade-offs, empty-array gating, and log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout Prevention Deployments on FastGPT, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Compulsory Education Dropout Prevention: Coordinate Operations and Application Handover

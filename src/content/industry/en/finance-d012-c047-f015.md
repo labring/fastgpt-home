@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c047-f015
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of Marketing Content for Large
-meta_description: Deployment and Upgrade of Marketing Content for Large State-Owned Commercial Banks: covering configuration and validation guidance.
+meta_title: FastGPT Deployment and Upgrade Guide for State-Owned Bank
+meta_description: Production FastGPT architecture for state-owned bank marketing content: mixed regulatory document parsing, private mirror orchestration, component version.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, State-Owned Bank Marketing Content Workflows, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade of Marketing Content for Large State-Owned Commercial Banks

@@ -3,10 +3,11 @@ title: HTTP Integrations for Exam Organization and Misconduct Handling: Handle Q
 slug: /en/industry/education-d003-c039-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | HTTP | Intake
-meta_description: Exam Administration: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Exam Q&A Intake Architecture
+meta_description: FastGPT field conflicts across exam records, HTTP node timeout and idempotency trade-offs, and log-based detection of false-success empty arrays and pagination.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Operations Q&A Intake and Missing-Field Follow-Up, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Exam Organization and Misconduct Handling: Handle Questions and Collect Missing Information

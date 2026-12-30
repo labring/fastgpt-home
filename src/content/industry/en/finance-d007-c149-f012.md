@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c149-f012
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Steel Trade Yield
-meta_description: Model Integration and Configuration for Steel Trade Yield Rates
+meta_title: FastGPT Steel Trading Yield Rate Model Integration Guide
+meta_description: Production-grade FastGPT architecture guide for steel trading yield rate reporting, covering multi-ledger data reconciliation, model gateway routing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Steel Trading Yield Rate Model Integration, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Steel Trade Yield Rates

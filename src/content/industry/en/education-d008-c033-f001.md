@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational College Skills Competition Organization:
 slug: /en/industry/education-d008-c033-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | HTTP | Access
-meta_description: Skills Competitions: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Competition Auth and Pagination
+meta_description: FastGPT HTTP request node patterns for competition registration: Bearer auth, offset pagination, responseData business codes, customUid idempotency.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Workflows, FastGPT HTTP API Integration, customUid, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational College Skills Competition Organization: Manage Authorized Access and External Services

@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的问答受理与缺项补问：引�
 slug: /zh/industry/education-d003-c015-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜引用溯源·缺项补问
-meta_description: 围绕中小学心理健康筛查与转介的问答受理与缺项补问，说明引用来源与溯源的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学心理健康筛查与转介：问答受理缺项引用溯源
+meta_description: 聚焦心理筛查方案、访谈记录与转介单的跨表冲突，拆解FastGPT引用数组输出与quoteMaxToken裁剪的权衡，给出空引用阻断与日志核验的落地路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 问答受理与缺项补问, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 中小学心理健康筛查与转介的问答受理与缺项补问：引用来源与溯源

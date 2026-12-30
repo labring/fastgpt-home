@@ -3,10 +3,11 @@ title: Forms and User Interaction for Daily Kindergarten Care Management: Manage
 slug: /en/industry/education-d008-c001-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Forms | Access
-meta_description: Kindergarten Care: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms for Kindergarten Care Records
+meta_description: Field conflicts and non-standard formats in kindergarten care records, FastGPT formInput suspension semantics, downstream validation matrices.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Daily Care Management, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Daily Kindergarten Care Management: Manage Authorized Access and External Services

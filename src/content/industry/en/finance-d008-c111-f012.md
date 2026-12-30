@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c111-f012
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Livestock
-meta_description: Model Integration and Configuration for Livestock and Poultry Farming Intelligent Due Diligence Reports
+meta_title: FastGPT Livestock Due Diligence Model Architecture Guide
+meta_description: Production-grade FastGPT architecture guide for livestock due diligence: covers multi-source document parsing risks, 5-class model gateway binding.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Smart Livestock Farming Due Diligence Reporting, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Livestock and Poultry Farming Intelligent Due Diligence Reports

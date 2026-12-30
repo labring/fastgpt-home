@@ -3,10 +3,11 @@ title: 中小学招生入学组织的部署运维与应用交接：工作流编�
 slug: /zh/industry/education-d010-c008-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜工作流·运维交接
-meta_description: 围绕中小学招生入学组织的部署运维与应用交接，说明工作流编排的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学招生入学组织部署运维应用交接：FastGPT工作流编排
+meta_description: 聚焦招生方案、录取名单与学位计划的多源核对，剖析FastGPT工作流编排中variables契约、交互节点挂起与分支路由的工程权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 部署运维与应用交接, FastGPT工作流编排, variables, responseData
 ---
 
 # 中小学招生入学组织的部署运维与应用交接：工作流编排

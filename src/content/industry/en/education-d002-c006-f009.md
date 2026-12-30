@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Kindergarten Operations and Quality Self-Asses
 slug: /en/industry/education-d002-c006-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Tool Calls | Checks
-meta_description: Kindergarten Quality: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling & Plugins: Enterprise Architecture Guid
+meta_description: FastGPT workflow design for kindergarten self-assessment reconciliation: required primary keys, follow-up prompting, sandboxed plugins, and log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment Material Reconciliation and Discrepancy Localization, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Kindergarten Operations and Quality Self-Assessment: Compare Documents and Locate Differences

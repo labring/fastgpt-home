@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的问答受理与缺项补问：检�
 slug: /zh/industry/education-d003-c006-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜知识检索·缺项补问
-meta_description: 围绕幼儿园办园行为与质量自评的问答受理与缺项补问，说明知识库检索与召回的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园自评问答检索召回：FastGPT参数权衡与排障
+meta_description: 针对幼儿园办园行为自评中48个考查要点取证与外部反馈拆解，剖析FastGPT多路检索中searchMode、similarity，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 问答受理与缺项补问, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 幼儿园办园行为与质量自评的问答受理与缺项补问：检索召回

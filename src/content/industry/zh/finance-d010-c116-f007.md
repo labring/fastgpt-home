@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d010-c116-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 竞对报价竞价的工作流编排
-meta_description: 竞对报价竞价的工作流编排：竞对报价竞价的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 竞对报价、竞价与投标报告、工作流编排
+meta_title: 竞对报价竞价投标报告：FastGPT工作流编排
+meta_description: 围绕招标公告PDF、竞对分项报价、第三方接口与内部报价系统，拆解跨页表头、主体别名、税口径冲突下的FastGPT DAG编排、variables契约与日志回归方法。
+keywords: FastGPT, 竞对报价, 竞价与投标报告, FastGPT工作流编排, selectResult, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

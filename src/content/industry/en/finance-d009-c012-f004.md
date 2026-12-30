@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c012-f004
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Residential Development
-meta_description: Vector Models and Indexing for Residential Development Research Report Retrieval
+meta_title: FastGPT Vector Indexing for Real Estate Research Retrieval
+meta_description: Production-grade FastGPT architecture guide for residential development research retrieval, covering heterogeneous document conflicts, chunking tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Residential Development Research Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Residential Development Research Report Retrieval

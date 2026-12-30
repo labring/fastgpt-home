@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c011-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Snack Food Financial
-meta_description: Document Parsing and Chunking for Snack Food Financial Report Analysis
+meta_title: FastGPT Document Chunking for Snack Food Financial Report
+meta_description: Production guide for FastGPT document parsing, chunk sizing, index state management, and field-level verification for snack food financial report knowledge.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Snack Food Financial Report Analysis on FastGPT, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Snack Food Financial Report Analysis

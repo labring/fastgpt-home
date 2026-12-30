@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c086-f008
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Automotive Service Financial
-meta_description: Tool Calling and Plugins for Automotive Service Financial Report Analysis
+meta_title: FastGPT Tool Call and Plugin Architecture for Automotive
+meta_description: Production-grade FastGPT architecture guide for automotive service financial analysis, covering multi-source document parsing risks, tool call boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automotive Service Financial Report Analysis, FastGPT Tool Calling & Plugins, toolChoice, functionCall, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Automotive Service Financial Report Analysis

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c039-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Kitchen & Bath Appliance Yield
-meta_description: Sharing and Embedding for Kitchen & Bath Appliance Yield Rates
+meta_title: FastGPT Architecture Guide: Revenue Rate Sharing
+meta_description: Covers FastGPT share & web embed in enterprise workloads, detailing shareId constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Kitchen and Bathroom Appliance Workflows, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Kitchen & Bath Appliance Yield Rates

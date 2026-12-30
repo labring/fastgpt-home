@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Academic Journal Business Partnerships:
 slug: /en/industry/education-d009-c070-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Parsing | Multilingual
-meta_description: Journal Partnerships: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Journal Cooperation Docs
+meta_description: Engineering guide for parsing and chunking heterogeneous academic journal cooperation documents in FastGPT, covering chunkSize and chunkSplitter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Business Cooperation Management, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Academic Journal Business Partnerships: Handle Multilingual Materials and Terminology

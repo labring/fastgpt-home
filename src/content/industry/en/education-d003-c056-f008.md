@@ -3,10 +3,11 @@ title: Workflow Orchestration for Teacher Qualification Exams and Certification:
 slug: /en/industry/education-d003-c056-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Workflows | Intake
-meta_description: Teacher Qualifications: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Certification Intake
+meta_description: Field conflicts, suspended-state contracts, and silent no-op diagnosis in a FastGPT DAG for teacher certification intake, with node constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Intake, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Teacher Qualification Exams and Certification: Handle Questions and Collect Missing Information

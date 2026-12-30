@@ -3,10 +3,11 @@ title: 科研项目任务书签订的材料核对与差异定位：权限与数�
 slug: /zh/industry/education-d002-c058-f013
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜文件权限·材料核对
-meta_description: 围绕科研项目任务书签订的材料核对与差异定位，说明权限与数据隔离的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目任务书签订：材料核对差异权限数据隔离
+meta_description: 针对科研任务书签订中预算书与绩效指标表跨表冲突，剖析FastGPT基于teamId与tmbId的文件级鉴权过滤机制，给出多部门共建知识库的权限继承权衡与线上排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 材料核对与差异定位, FastGPT权限数据隔离, teamId, tmbId
 ---
 
 # 科研项目任务书签订的材料核对与差异定位：权限与数据隔离

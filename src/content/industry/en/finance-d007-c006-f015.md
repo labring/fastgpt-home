@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c006-f015
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Traditional Chinese Medicine
-meta_description: Deployment and Upgrade for Traditional Chinese Medicine Yield Rates
+meta_title: FastGPT Deployment and Upgrade Architecture for TCM Yield
+meta_description: Production-grade FastGPT architecture for TCM yield rate daily reports: covers heterogeneous document conflicts, private cluster mirror orchestration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, TCM Yield Rate Daily Reporting Workflows, FastGPT Deployment & Upgrades, PG_URL, MONGODB_URI, enterprise RAG
 ---
 
 # Deployment and Upgrade for Traditional Chinese Medicine Yield Rates

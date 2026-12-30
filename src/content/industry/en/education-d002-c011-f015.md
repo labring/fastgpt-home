@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Exam Question Setting and Grading: Co
 slug: /en/industry/education-d002-c011-f015
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Retrieval | Checks
-meta_description: School Exams: review retrieval for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval for Exam Authoring and Scoring Workflows
+meta_description: Cross-document field conflicts in exam blueprints and scoring rubrics erode FastGPT recall granularity. Covers multi-channel retrieval parameters.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Item Authoring and Scoring, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Exam Question Setting and Grading: Compare Documents and Locate Differences

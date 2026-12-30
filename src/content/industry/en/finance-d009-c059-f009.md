@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c059-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Attribution for Industrial Metals
-meta_description: Citation Sources and Attribution for Industrial Metals Research Reports
+meta_title: FastGPT Citation Traceability for Industrial Metals Research
+meta_description: Production guide for FastGPT industrial metals retrieval: multi-source schema alignment, quoteMaxToken/limit trade-offs, citation output verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Metals Research Retrieval, FastGPT Citation Traceability, detail, responseData, enterprise RAG
 ---
 
 # Citation Sources and Attribution for Industrial Metals Research Reports

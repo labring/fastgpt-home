@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c023-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Defense Electronics
-meta_description: Vector Models and Indexing for Defense Electronics Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Military Electronics
+meta_description: Production FastGPT architecture for military electronics due diligence: heterogeneous document conflict handling, chunking parameter tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Military Electronics Due Diligence Workflows, FastGPT Vector Indexing, PG_URL, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Defense Electronics Intelligent Due Diligence Reports

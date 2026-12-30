@@ -3,10 +3,11 @@ title: Workflow Orchestration for Journal Publication Licensing and Annual Verif
 slug: /en/industry/education-d007-c069-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Workflows | Review
-meta_description: Journal Licensing: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for License Verification
+meta_description: FastGPT DAG orchestration for journal license verification: cross-source field conflicts, variables type contracts, branch routing constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing Licenses and Annual Verification, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Journal Publication Licensing and Annual Verification: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Self-Funded Study Abroad Application Se
 slug: /en/industry/education-d002-c046-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Parsing | Checks
-meta_description: Study Abroad Services: review parsing for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Document Chunking for Self-Funded Study Abroad
+meta_description: Engineering guide for FastGPT document parsing and chunking in study abroad material verification: state machine, chunkSplitter, chunkSize trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Funded Study Abroad Services, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Self-Funded Study Abroad Application Services: Compare Documents and Locate Differences

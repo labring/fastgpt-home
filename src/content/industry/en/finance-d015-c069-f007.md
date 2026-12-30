@@ -4,11 +4,12 @@ slug: /en/industry/finance-d015-c069-f007
 page_type: Industry scenario page
 article_section: Risk Control and Credit Document Review
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Collateral Material Risk Control
-meta_description: Workflow Orchestration for Collateral Material Risk Control
+meta_title: FastGPT Collateral Risk Control Workflow Architecture Guide
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Collateral Document Risk Control, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Collateral Material Risk Control

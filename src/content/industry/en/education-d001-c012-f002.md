@@ -3,10 +3,11 @@ title: Context and Token Budgets for District Teaching Research and Classroom Re
 slug: /en/industry/education-d001-c012-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Context & Tokens | Evidence
-meta_description: Teaching Reviews: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context and Token Budgeting for Lesson Observation
+meta_description: Heterogeneous lesson observation records stress FastGPT context assembly. Token budgets for maxContext, quoteMaxToken, and maxResponse are mapped.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Cross-School Lesson Observation Queries in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for District Teaching Research and Classroom Reviews: Find Supporting Evidence

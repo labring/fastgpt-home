@@ -3,10 +3,11 @@ title: 学籍异动与毕业资格审核的业务依据查询：知识库检索�
 slug: /zh/industry/education-d001-c021-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 学籍异动与毕业资格审核｜知识检索·依据查询
-meta_description: 围绕学籍异动与毕业资格审核的业务依据查询，说明知识库检索与召回的配置前提与核对动作，结合休复学申请、转专业申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学籍异动与毕业资格审核业务依据查询：FastGPT知识库召回
+meta_description: 针对休复学、转专业与毕业审核单据，剖析FastGPT多路召回中searchMode、similarity、limit与quoteMaxToken的工程制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学籍异动与毕业资格审核, 业务依据查询, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 学籍异动与毕业资格审核的业务依据查询：知识库检索与召回

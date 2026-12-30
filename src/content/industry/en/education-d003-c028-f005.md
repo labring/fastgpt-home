@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Vocational College Program Regist
 slug: /en/industry/education-d003-c028-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Conversation | Intake
-meta_description: Vocational Programs: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Filing Intake Architecture
+meta_description: Covers FastGPT multi-turn prompts for Vocational Program Filing, detailing messages and chatId trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Vocational College Program Registration: Handle Questions and Collect Missing Information

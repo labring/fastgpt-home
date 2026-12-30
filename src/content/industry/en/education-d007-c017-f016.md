@@ -3,10 +3,11 @@ title: Forms and User Interaction for Undergraduate Program Establishment and Ad
 slug: /en/industry/education-d007-c017-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Forms | Review
-meta_description: Undergraduate Programs: review forms for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Intake Architecture for Program Setup Review
+meta_description: FastGPT form intake architecture for undergraduate program setup: formInput and formInputResult trade-offs, cross-form field conflicts, HTTP master-data.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Setup and Dynamic Adjustment, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Undergraduate Program Establishment and Adjustment: Trace Exceptions and Review Results

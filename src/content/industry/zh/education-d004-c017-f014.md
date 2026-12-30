@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的材料起草与责任交接：模型�
 slug: /zh/industry/education-d004-c017-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜模型配置·起草交接
-meta_description: 围绕本科专业设置与动态调整的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT本科专业设置与动：模型接入配置实操
+meta_description: 聚焦专业设置申请表与论证意见的跨表冲突，拆解FastGPT五类模型绑定、maxContext与toolChoice权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 材料起草与责任交接, FastGPT模型接入配置, maxContext, quoteMaxToken
 ---
 
 # 本科专业设置与动态调整的材料起草与责任交接：模型接入与配置

@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for School Exam Question Setting an
 slug: /en/industry/education-d005-c011-f007
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Chat Records | Versions
-meta_description: School Exams: review chat records for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Audit Logs for Exam Document Versioning
+meta_description: Examination authoring and grading require stable audit trails. This guide covers FastGPT conversation log pagination, citation snapshots, log database.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Examination Authoring and Grading, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for School Exam Question Setting and Grading: Maintain Document Versions and Changes

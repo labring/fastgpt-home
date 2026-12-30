@@ -3,10 +3,11 @@ title: 校外培训合规备案与处罚应对的部署运维与应用交接：�
 slug: /zh/industry/education-d010-c045-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 校外培训合规备案与处罚应对｜知识检索·运维交接
-meta_description: 围绕校外培训合规备案与处罚应对的部署运维与应用交接，说明知识库检索与召回的配置前提与核对动作，结合办学许可证、课程备案材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT校外培训合规备案：知识库召回实操
+meta_description: 聚焦办学许可证、课程备案与收费公示的跨单据核对，剖析FastGPT多路召回中searchMode、similarity与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 校外培训合规备案与处罚应对, 部署运维与应用交接, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 校外培训合规备案与处罚应对的部署运维与应用交接：检索召回

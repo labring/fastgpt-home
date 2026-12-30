@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Exam Organization and Misconduct Handling: M
 slug: /en/industry/education-d008-c039-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Retrieval | Access
-meta_description: Exam Administration: review retrieval for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Exam Administration Records
+meta_description: FastGPT field conflicts across exam documents, multi-path recall tuning with searchMode, similarity, limit, and quoteMaxToken, plus log-driven regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Authorized Access and External Services in Exam, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Exam Organization and Misconduct Handling: Manage Authorized Access and External Services

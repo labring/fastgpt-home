@@ -3,10 +3,11 @@ title: 同行评议组织的异常追溯与人工复核：表单与交互
 slug: /zh/industry/education-d007-c067-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜表单交互·异常追溯
-meta_description: 围绕同行评议组织的异常追溯与人工复核，说明表单与交互的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议异常追溯表单交互：FastGPT工作流挂起恢复与校验
+meta_description: 针对审稿邀请、专家意见与修改说明的跨表冲突，解析FastGPTformInput挂起恢复、formInputResult传递与下游正则校验的工程权衡，并给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 异常追溯与人工复核, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 同行评议组织的异常追溯与人工复核：表单与交互

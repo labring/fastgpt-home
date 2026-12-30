@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d010-c139-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 资质符合性竞价的文档解析与分块
-meta_description: 资质符合性竞价的文档解析与分块：资质符合性竞价的文档解析与分块，涵盖配置与验证建议
-keywords: 资质符合性、竞价与投标报告、文档解析与分块
+meta_title: 资质符合性竞价投标报告：FastGPT文档解析分块
+meta_description: 围绕招标公告、资质证书扫描件与竞价报告，拆解跨页表头、印章遮挡、有效期冲突等解析难题，结合FastGPT分块参数、索引三态与日志核验给出落地路径。
+keywords: FastGPT, 资质符合性, 竞价与投标报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

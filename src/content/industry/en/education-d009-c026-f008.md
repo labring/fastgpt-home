@@ -3,10 +3,11 @@ title: Workflow Orchestration for Degree Awards and Certificate Information Repo
 slug: /en/industry/education-d009-c026-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Workflows | Multilingual
-meta_description: Degree Certificates: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT DAG Orchestration for Degree Certificate Reporting
+meta_description: Field conflicts, variables type contracts, and branch routing in FastGPT DAGs for degree conferral reporting, with log-based verification and pre-release.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Degree Conferral and Certificate Reporting, FastGPT Workflow Orchestration, selectResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Degree Awards and Certificate Information Reporting: Handle Multilingual Materials and Terminology

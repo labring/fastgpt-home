@@ -3,10 +3,11 @@ title: HTTP Integrations for Foreign Teacher Recruitment and Course Scheduling: 
 slug: /en/industry/education-d007-c050-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | HTTP | Review
-meta_description: Foreign Teachers: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Contract and Scheduling Traceability
+meta_description: Field conflicts, non-standard payloads, and false-success responses across contract and scheduling systems; FastGPT HTTP node parameter trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Teacher Contracts and Course Scheduling, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Foreign Teacher Recruitment and Course Scheduling: Trace Exceptions and Review Results

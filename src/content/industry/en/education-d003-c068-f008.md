@@ -3,10 +3,11 @@ title: Workflow Orchestration for Journal Review, Proofreading and Editorial Qua
 slug: /en/industry/education-d003-c068-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Workflows | Intake
-meta_description: Journal Editing: review workflows for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Journal Review QA Intake
+meta_description: FastGPT DAG orchestration for journal review QA intake: version-bound checklist fields, variables type contracts, controlled reflow exits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Three-Stage Review and Proofreading QA Intake, FastGPT Workflow Orchestration, selectResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Journal Review, Proofreading and Editorial Quality: Handle Questions and Collect Missing Information

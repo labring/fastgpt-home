@@ -3,10 +3,11 @@ title: Workflow Orchestration for Initial Review of Academic Journal Submissions
 slug: /en/industry/education-d003-c066-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Workflows | Intake
-meta_description: Journal Submissions: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Journal Triage Workflow Architecture Guide
+meta_description: FastGPT workflow design for journal submission triage: multi-source field conflicts, deterministic routing contracts, suspended-state persistence.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Submission Triage, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Initial Review of Academic Journal Submissions: Handle Questions and Collect Missing Information

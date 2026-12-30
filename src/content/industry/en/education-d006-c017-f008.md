@@ -3,10 +3,11 @@ title: Workflow Orchestration for Undergraduate Program Establishment and Adjust
 slug: /en/industry/education-d006-c017-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Workflows | Progress
-meta_description: Undergraduate Programs: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Program Approval
+meta_description: Field-level conflict causes, DAG state machine variable contracts, node constraints, and log-based diagnosis for FastGPT workflows governing academic.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Program Approval and Dynamic Adjustment, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Undergraduate Program Establishment and Adjustment: Track Progress and Check Statistics

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c041-f011
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Sanctions List Screening
-meta_description: Document Parsing and Chunking for Sanctions List Screening KYC
+meta_title: FastGPT Document Chunking for KYC Sanctions List Screening
+meta_description: Production FastGPT architecture guide for KYC sanctions screening: covers heterogeneous source field conflicts, server-side parsing pipeline boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, KYC Sanctions List Screening Workflows, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Sanctions List Screening KYC

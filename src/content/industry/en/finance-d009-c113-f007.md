@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c113-f007
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Baijiu Research Report Retrieval
-meta_description: Workflow Orchestration for Baijiu Research Report Retrieval and Q&A
+meta_title: FastGPT Workflow Orchestration for Baijiu Investment
+meta_description: Production-grade FastGPT workflow architecture for baijiu investment research retrieval, covering heterogeneous field conflict resolution, DAG node.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Baijiu Investment Research Retrieval, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Baijiu Research Report Retrieval and Q&A

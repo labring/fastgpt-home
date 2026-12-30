@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Initial Review of Academic Jour
 slug: /en/industry/education-d005-c066-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Chat Records | Versions
-meta_description: Journal Submissions: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Audit for Manuscript Screening
+meta_description: Field conflicts across manuscript, author, and plagiarism records; FastGPT conversation log pagination, shared MONGODB_URI I/O contention.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Manuscript Desk Screening, FastGPT Chat Log Auditing, chatId, total, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Initial Review of Academic Journal Submissions: Maintain Document Versions and Changes

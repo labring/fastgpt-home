@@ -3,10 +3,11 @@ title: 中小学课程表与课后服务排课的部署运维与应用交接：�
 slug: /zh/industry/education-d010-c010-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学课程表与课后服务排课｜会话记录·运维交接
-meta_description: 围绕中小学课程表与课后服务排课的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合总课表、教师任课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学排课系统对话日志审计：FastGPT部署运维与应用交接
+meta_description: 针对中小学课程表与课后服务排课中多源单据冲突与脏数据，剖析FastGPT对话日志审计接口的chatId分页、total消息计数与MONGODB_URI共库权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学课程表与课后服务排课, 部署运维与应用交接, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 中小学课程表与课后服务排课的部署运维与应用交接：日志审计

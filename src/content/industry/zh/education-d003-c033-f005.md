@@ -3,10 +3,11 @@ title: 职业院校技能竞赛组织的问答受理与缺项补问：多轮对�
 slug: /zh/industry/education-d003-c033-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校技能竞赛组织｜多轮对话·缺项补问
-meta_description: 围绕职业院校技能竞赛组织的问答受理与缺项补问，说明多轮对话与提示词的配置前提与核对动作，结合竞赛规程、报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校技能竞赛组织：问答受理缺项多轮对话编排
+meta_description: 聚焦竞赛规程与报名表跨表冲突、扫描印章与废止条款非标格式，剖析FastGPT记忆轮数与variables主键固化权衡，给出日志报文定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校技能竞赛组织, 问答受理与缺项补问, FastGPT多轮对话编排, messages, chatId
 ---
 
 # 职业院校技能竞赛组织的问答受理与缺项补问：多轮对话与提示词

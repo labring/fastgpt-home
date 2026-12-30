@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Research Outcome Registration a
 slug: /en/industry/education-d005-c061-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Chat Records | Versions
-meta_description: Research IP: review chat records for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Audit Logs for IP Records and Version Control
+meta_description: FastGPT audit granularity for research output registration: chatId pagination, detail citation snapshots, responseChatItemId traceability, MONGODB_URI log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Records, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Research Outcome Registration and Intellectual Property: Maintain Document Versions and Changes

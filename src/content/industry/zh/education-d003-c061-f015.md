@@ -3,10 +3,11 @@ title: 科研成果登记与知识产权管理的问答受理与缺项补问：�
 slug: /zh/industry/education-d003-c061-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 科研成果登记与知识产权管理｜知识检索·缺项补问
-meta_description: 围绕科研成果登记与知识产权管理的问答受理与缺项补问，说明知识库检索与召回的配置前提与核对动作，结合成果登记表、专利交底书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研成果登记与知：知识库召回实操
+meta_description: 聚焦成果登记表与专利交底书跨表冲突，剖析FastGPT多路召回中searchMode、similarity与quoteMaxToken的权衡，给出日志核验与回归闭环方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研成果登记与知识产权管理, 问答受理与缺项补问, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 科研成果登记与知识产权管理的问答受理与缺项补问：检索召回

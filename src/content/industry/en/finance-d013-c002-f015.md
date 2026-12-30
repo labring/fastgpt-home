@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c002-f015
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Professional Services Financing
-meta_description: Deployment and Upgrade for Professional Services Financing Daily Reports
+meta_title: FastGPT Deployment and Upgrade Guide for Professional
+meta_description: Production-grade FastGPT architecture guide for financing daily report workflows, covering heterogeneous document parsing, private cluster stateful.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Professional Services Financing Daily Reports, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Professional Services Financing Daily Reports

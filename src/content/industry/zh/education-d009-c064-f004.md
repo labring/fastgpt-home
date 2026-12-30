@@ -3,10 +3,11 @@ title: 高校实验室安全分级分类的多语资料与术语处理：向量�
 slug: /zh/industry/education-d009-c064-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 高校实验室安全分级分类｜向量索引·多语术语
-meta_description: 围绕高校实验室安全分级分类的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合实验室分级分类表、危险源清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校实验室安全分级分类：多语资料术语向量索引
+meta_description: 针对实验室分级分类表与危险源清单的多语术语处理，剖析FastGPT分块粒度与多向量映射权衡，给出索引重建窗口期盲区与语义坍缩的排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校实验室安全分级分类, 多语资料与术语处理, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 高校实验室安全分级分类的多语资料与术语处理：向量模型与索引

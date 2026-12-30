@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c125-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航天装备财报分析的向量模型与索引
-meta_description: 航天装备财报分析的向量模型与索引：航天装备财报分析的向量模型与索引，涵盖配置与验证建议
-keywords: 航天装备、财报分析与报告生成、向量模型与索引
+meta_title: 航天装备财报分析报告生成：FastGPT向量索引
+meta_description: 聚焦航天院所披露、发射通报、军工研报与标准规范的跨页表头、印章遮挡、缩写冲突及版本时序错位，拆解FastGPT分块、向量库映射、训练队列窗口与排障核验。
+keywords: FastGPT, 航天装备, 财报分析与报告生成, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

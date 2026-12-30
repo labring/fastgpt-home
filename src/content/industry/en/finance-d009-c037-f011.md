@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c037-f011
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Satellite Communication
-meta_description: Document Parsing and Chunking for Satellite Communication Research Report Retrieval
+meta_title: FastGPT Document Parsing for Satellite Research Retrieval
+meta_description: Engineering guide for FastGPT document parsing, chunking, and index state management for satellite communications research retrieval, covering schema.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Satellite Communications Research Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Satellite Communication Research Report Retrieval

@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for School Enrollment Records and Status Ch
 slug: /en/industry/education-d005-c007-f012
 page_type: 行业问题页
 application_area: education
-meta_title: School Enrollment | Parsing | Versions
-meta_description: School Enrollment: review parsing for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Chunking and Index States for Student Status Records
+meta_description: Cross-page student status documents demand precise chunking and index-state control in FastGPT to avoid recall gaps and table fragmentation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Status Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for School Enrollment Records and Status Changes: Maintain Document Versions and Changes

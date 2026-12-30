@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c129-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 融资租赁财报分析的模型接入与配置
-meta_description: 融资租赁财报分析的模型接入与配置：融资租赁财报分析的模型接入与配置，涵盖配置与验证建议
-keywords: 融资租赁、财报分析与报告生成、模型接入与配置
+meta_title: 融资租赁财报分析报告生成：FastGPT模型接入配置
+meta_description: 聚焦租金现金流表、估值报告与监管文件的跨表错列、印章遮挡及条款冲突，拆解FastGPT五类模型绑定、上下文参数权衡、向量重建与日志排障验证。
+keywords: FastGPT, 融资租赁, 财报分析与报告生成, FastGPT模型接入配置, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

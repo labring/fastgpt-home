@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c089-f001
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Oil and Gas
-meta_description: HTTP Interfaces and External Systems for Oil and Gas Extraction Research Report Retrieval
+meta_title: FastGPT HTTP Integration for Oil & Gas Research Retrieval
+meta_description: Production-grade FastGPT architecture guide for oil & gas research retrieval: field alignment, HTTP node boundaries, engineering constraints.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Oil & Gas Research Retrieval, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Oil and Gas Extraction Research Report Retrieval

@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的异常追溯与人工复核：知识库检�
 slug: /zh/industry/education-d007-c039-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜知识检索·异常追溯
-meta_description: 围绕考务组织与违纪处理的异常追溯与人工复核，说明知识库检索与召回的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 考务组织与违纪处理异常追溯人工复核：FastGPT知识库召回
+meta_description: 针对考务手册、考场记录单与违纪事实记录的多源冲突，剖析FastGPT混合检索中searchMode、similarity与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 异常追溯与人工复核, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 考务组织与违纪处理的异常追溯与人工复核：知识库检索与召回

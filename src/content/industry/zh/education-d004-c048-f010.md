@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的材料起草与责任交接：�
 slug: /zh/industry/education-d004-c048-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜引用溯源·起草交接
-meta_description: 围绕中外合作办学机构设立与年报的材料起草与责任交接，说明引用来源与溯源的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中外合作办学材料溯源：FastGPT引用数组与长条款裁剪工程
+meta_description: 聚焦设立申请书与年报的跨单据引用溯源，剖析FastGPTquoteList空数组阻断、quoteMaxToken与limit配比及私有化集成边界，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 材料起草与责任交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 中外合作办学机构设立与年报的材料起草与责任交接：引用溯源

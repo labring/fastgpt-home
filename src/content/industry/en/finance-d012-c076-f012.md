@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c076-f012
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Cultural
-meta_description: Model Access and Configuration for Cultural and Entertainment Products Marketing Content
+meta_title: FastGPT Architecture Guide for Entertainment & Cultural
+meta_description: Production FastGPT deployment guide covering multi-source cultural goods data standardization, model gateway parameter constraints, launch validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Entertainment & Cultural Goods Marketing Content Model, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Cultural and Entertainment Products Marketing Content

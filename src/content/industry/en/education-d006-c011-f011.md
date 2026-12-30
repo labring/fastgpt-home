@@ -3,10 +3,11 @@ title: Database Connections and Operations for School Exam Question Setting and 
 slug: /en/industry/education-d006-c011-f011
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Databases | Progress
-meta_description: School Exams: review databases for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: Exam Authoring and Grading Pipelines on FastGPT
+meta_description: Production guide for FastGPT exam authoring and grading: cross-table field drift, DB_MAX_LINK and vectorRecallConcurrency sizing, AGENT_SANDBOX_MAX quotas.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Authoring and Grading Pipelines on FastGPT, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for School Exam Question Setting and Grading: Track Progress and Check Statistics

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c062-f004
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Advertising and Marketing
-meta_description: Vector Models and Indexing for Advertising and Marketing Research Knowledge Base Construction
+meta_title: FastGPT Vector Index Guide for Ad Marketing Knowledge Bases
+meta_description: Production architecture guidance for FastGPT ad knowledge bases, covering cross-platform data heterogeneity, dual-store index mapping, chunking tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Ad Marketing Research Knowledge Bases, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Advertising and Marketing Research Knowledge Base Construction

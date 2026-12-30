@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的材料起草与责任交接：分享与嵌�
 slug: /zh/industry/education-d004-c039-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜分享嵌入·起草交接
-meta_description: 围绕考务组织与违纪处理的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 考务组织与违纪处理材料起草责任交接：FastGPT分享与嵌入
+meta_description: 聚焦考务手册、考场记录单与处理决定书的跨表冲突，剖析FastGPT免登录分享中shareId、customUid与detail暴露边界，给出QPM限流与身份回调的日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 考务组织与违纪处理的材料起草与责任交接：分享与嵌入

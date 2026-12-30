@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c097-f007
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Coking Coal Marketing Content
-meta_description: Workflow Orchestration for Coking Coal Marketing Content
+meta_title: FastGPT Coking Coal Marketing Workflow Architecture Guide
+meta_description: Production-grade FastGPT workflow architecture for coking coal marketing content: heterogeneous document governance, DAG orchestration, field validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coking Coal Marketing Content Workflow Orchestration, FastGPT Workflow Orchestration, variables, responseData, enterprise RAG
 ---
 
 # Workflow Orchestration for Coking Coal Marketing Content

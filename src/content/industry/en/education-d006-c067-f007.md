@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Peer Review Organization: Track
 slug: /en/industry/education-d006-c067-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Chat Records | Progress
-meta_description: Peer Review: review chat records for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Conversation Audit for Peer Review Reconciliation
+meta_description: Field-level reconciliation of review documents against FastGPT conversation logs: chatId pagination, total semantics, detail traceability, and MONGODB_URI.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Progress Records and Statistical Reconciliation, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Peer Review Organization: Track Progress and Check Statistics

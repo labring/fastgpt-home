@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Research Outcome Registration and Inte
 slug: /en/industry/education-d002-c061-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Permissions | Checks
-meta_description: Research IP: review permissions for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RBAC Data Isolation for FastGPT Knowledge Bases
+meta_description: Engineering guide to reconciling research output registrations, patent disclosures, and transfer contracts inside FastGPT knowledge bases.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, FastGPT Knowledge Bases, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Research Outcome Registration and Intellectual Property: Compare Documents and Locate Differences

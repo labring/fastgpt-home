@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c025-f013
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Rural Commercial
-meta_description: Knowledge Base Retrieval and Recall for Rural Commercial Bank Marketing Content
+meta_title: FastGPT Knowledge Base Retrieval and Recall Architecture
+meta_description: Production-grade FastGPT retrieval design for rural commercial bank marketing: heterogeneous source characteristics, multi-path recall tuning, field-level checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Rural Commercial Bank Marketing, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Rural Commercial Bank Marketing Content

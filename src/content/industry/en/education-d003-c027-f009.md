@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Graduate Employment Contracts and Destination 
 slug: /en/industry/education-d003-c027-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Tool Calls | Intake
-meta_description: Graduate Destinations: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for Employment Contract
+meta_description: FastGPT cross-document field conflicts in graduate employment contracts, mandatory primary-key constraints, toolChoice locking, OpenSandbox limits, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Employment Contract Q&A with Missing-Field Follow-Up, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Graduate Employment Contracts and Destination Statistics: Handle Questions and Collect Missing Information

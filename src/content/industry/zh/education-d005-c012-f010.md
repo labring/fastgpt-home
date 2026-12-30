@@ -3,10 +3,11 @@ title: 区县教研活动与听评课的资料版本与变更维护：引用来�
 slug: /zh/industry/education-d005-c012-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 区县教研活动与听评课｜引用溯源·版本维护
-meta_description: 围绕区县教研活动与听评课的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合教研活动通知、听课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 区县教研听评课资料版本溯源与FastGPT引用机制工程实践
+meta_description: 聚焦教研活动通知、听课记录与评课纪要的跨校版本冲突，剖析FastGPT检索节点quoteList引用数组与quoteMaxToken裁剪的权衡，给出空引用阻断与日志核验的落地方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 区县教研活动与听评课, 资料版本与变更维护, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 区县教研活动与听评课的资料版本与变更维护：引用来源与溯源

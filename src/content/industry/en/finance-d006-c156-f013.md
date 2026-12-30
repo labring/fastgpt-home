@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c156-f013
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Black Home
-meta_description: Knowledge Base Retrieval and Recall for Black Home Appliance Investment Research Knowledge Base Construction
+meta_title: FastGPT Retrieval and Recall Tuning for Black Appliance
+meta_description: Production guide to FastGPT retrieval distortion sources, parameter boundaries, field verification, and incident troubleshooting for black appliance.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Black Appliance Investment Research Knowledge Bases, FastGPT RAG Retrieval, usingReRank, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Black Home Appliance Investment Research Knowledge Base Construction

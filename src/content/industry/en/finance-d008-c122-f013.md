@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c122-f013
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Joint-Stock Bank
-meta_description: Knowledge Base Retrieval and Recall for Joint-Stock Bank Intelligent Due Diligence Reports
+meta_title: FastGPT Knowledge Base Retrieval for Smart Due Diligence
+meta_description: Production-grade FastGPT retrieval design for joint-stock bank due diligence: non-standard document parsing, multi-route parameter trade-offs, field-level checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Smart Due Diligence Reports in Joint-Stock Commercial, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Joint-Stock Bank Intelligent Due Diligence Reports

@@ -3,10 +3,11 @@ title: HTTP Integrations for Undergraduate Curriculum Planning: Manage Authorize
 slug: /en/industry/education-d008-c018-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | HTTP | Access
-meta_description: Program Revision: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface for Curriculum Revision
+meta_description: Engineering guide for FastGPT HTTP nodes in curriculum revision: field conflicts, auth boundaries, payload constraints, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Undergraduate Curriculum Planning: Manage Authorized Access and External Services

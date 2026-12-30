@@ -3,10 +3,11 @@ title: HTTP Integrations for Compulsory Education Dropout Prevention: Trace Exce
 slug: /en/industry/education-d007-c009-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | HTTP | Review
-meta_description: Dropout Prevention: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface for Dropout Risk Tracing
+meta_description: Cross-source dropout risk tracing with FastGPT HTTP nodes: bearer auth, offset pagination, business-status validation, idempotent write-back.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout Prevention, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Compulsory Education Dropout Prevention: Trace Exceptions and Review Results

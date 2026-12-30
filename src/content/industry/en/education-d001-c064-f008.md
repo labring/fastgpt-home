@@ -3,10 +3,11 @@ title: Workflow Orchestration for University Laboratory Safety Classification: F
 slug: /en/industry/education-d001-c064-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Workflows | Evidence
-meta_description: Lab Safety Categories: review workflows for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Laboratory Safety
+meta_description: FastGPT field-level provenance across classification tables and hazardous chemical ledgers, DAG branch determinism, variable contracts, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Safety Classification Evidence Queries, FastGPT Workflow Orchestration, responseData, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for University Laboratory Safety Classification: Find Supporting Evidence

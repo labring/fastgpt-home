@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Corporate Sales and Product Training: 
 slug: /en/industry/education-d005-c042-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Automation | Versions
-meta_description: Sales Training: review automation for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Scheduled Triggers for Sales Training Versioning
+meta_description: Cross-table field conflicts and heterogeneous timing erode batch pipelines. FastGPT scheduled triggers, tool termination nodes, and cursor idempotency.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Versioned Sales Training Artifacts, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Corporate Sales and Product Training: Maintain Document Versions and Changes

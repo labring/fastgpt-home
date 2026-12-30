@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c082-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水产养殖财报分析的向量模型与索引
-meta_description: 水产养殖财报分析的向量模型与索引：水产养殖财报分析的向量模型与索引，涵盖配置与验证建议
-keywords: 水产养殖、财报分析与报告生成、向量模型与索引
+meta_title: 水产养殖财报分析报告生成：FastGPT向量索引
+meta_description: 围绕监测记录、投喂日志、病害档案与繁育台账，拆解溶氧单位、术语别名、时序错位和废止条款在分块召回中的失真路径，给出FastGPT索引队列、向量库映射及切换模型窗口期的核验方法。
+keywords: FastGPT, 水产养殖, 财报分析与报告生成, FastGPT向量索引, PG_URL, MONGODB_URI
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c155-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 饲料投研知识库建设的向量模型与索引
-meta_description: 饲料投研知识库建设的向量模型与索引：饲料投研知识库建设的向量模型与索引，涵盖配置与验证建议
-keywords: 饲料、投研知识库建设与治理、向量模型与索引
+meta_title: 饲料投研知识库建设治理：FastGPT向量索引
+meta_description: 围绕饲料投研的期货行情、协会月报、上市公司财报与养殖监测数据，拆解FastGPT跨页表头、口径混用、时间戳错位下的分块粒度、向量索引同步与日志排障验证。
+keywords: FastGPT, 饲料, 投研知识库建设与治理, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

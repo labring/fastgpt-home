@@ -4,11 +4,12 @@ slug: /en/industry/finance-d011-c027-f008
 page_type: Industry scenario page
 article_section: In-App Natural Language Search
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for In-Terminal Natural Language
-meta_description: Tool Calling and Plugins for In-Terminal Natural Language Search via Feature Entry
+meta_title: FastGPT Tool Calling & Plugins for Terminal Function Entry
+meta_description: Production-grade FastGPT architecture guide covering heterogeneous field conflicts, workflow tool node constraints, runtime verification baselines.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Terminal Function Entry Points, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for In-Terminal Natural Language Search via Feature Entry

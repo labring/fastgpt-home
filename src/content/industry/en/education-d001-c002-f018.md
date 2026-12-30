@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Kindergarten Play Activity Organizatio
 slug: /en/industry/education-d001-c002-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Reranking | Evidence
-meta_description: Kindergarten Play: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT ReRank and Hybrid Retrieval Architecture Guide
+meta_description: Covers FastGPT hybrid reranking in enterprise workloads, detailing similarity constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game Activity Compliance Queries, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Kindergarten Play Activity Organization: Find Supporting Evidence

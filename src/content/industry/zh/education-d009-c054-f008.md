@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的多语资料与术语处理：工作�
 slug: /zh/industry/education-d009-c054-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜工作流·多语术语
-meta_description: 围绕自学考试考籍与毕业审核的多语资料与术语处理，说明工作流编排的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 自学考试考籍毕业审核多语资料工作流编排FastGPT落地
+meta_description: 自考毕业审核按课程合格累计，多源单据字段冲突与脏数据易致证书办理失败。FastGPT工作流以确定性分支路由与variables类型契约防御静默空跑。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 多语资料与术语处理, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 自学考试考籍与毕业审核的多语资料与术语处理：工作流编排

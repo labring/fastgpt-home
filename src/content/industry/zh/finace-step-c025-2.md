@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c025-2
 page_type: 行业作业环节页
 article_section: 财富管理
 is_part_of: FastGPT 技术中心
-meta_title: 基金及金融产品代销的核对客户情况、风险承受能力和产品风险匹配：哪一部分能交给系统
-meta_description: 基金及金融产品代销的核对客户情况、风险承受能力和产品风险匹配：哪一部分能交给系统
-keywords: 基金及金融产品代销、财富管理、环节2
+meta_title: 基金代销适当性核对工作流：FastGPT编排与参数契约
+meta_description: 拆解风险测评、产品评级与适当性匹配单据的字段冲突与脏数据，剖析FastGPT工作流中variables类型契约，给出variables与selectResult工程约束与报文核验路径。
+keywords: FastGPT, 基金及金融产品代销, 核对客户情况、风险承受能力和产品风险匹配, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

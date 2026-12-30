@@ -3,10 +3,11 @@ title: 研究生培养过程管理的多语资料与术语处理：工作流编�
 slug: /zh/industry/education-d009-c025-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜工作流·多语术语
-meta_description: 围绕研究生培养过程管理的多语资料与术语处理，说明工作流编排的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生培养多语术语工作流编排：FastGPT工程实践
+meta_description: 聚焦培养计划变更、开题中期节点催办与多语术语核对，剖析FastGPT工作流在确定性路由与交互挂起中的参数契约，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 多语资料与术语处理, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 研究生培养过程管理的多语资料与术语处理：工作流编排

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c025-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 农商行融资日报的部署与升级
-meta_description: 农商行融资日报的部署与升级：农商行融资日报的部署与升级，涵盖配置与验证建议。。。
-keywords: 农商行、融资日报、部署与升级
+meta_title: 农商行融资日报：FastGPT私有部署升级
+meta_description: 聚焦监管政策、信贷台账、涉农调研与经济动态四类单据，梳理字段冲突治理、FastGPT私有化参数权衡、镜像迁移及日志报文核验路径，详解部署与升级参数约束与日志核验路径。
+keywords: FastGPT, 农商行, 融资日报, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

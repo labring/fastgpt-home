@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Research Ethics Review: Handle Ques
 slug: /en/industry/education-d003-c062-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Citations | Intake
-meta_description: Research Ethics: review citations for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Ethics Review Intake
+meta_description: FastGPT retrieval architecture for ethics review intake: quoteList provenance, quoteMaxToken and similarity trade-offs, empty-array blocking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Ethics Review Q&A Intake and Deficiency Follow-Up, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Research Ethics Review: Handle Questions and Collect Missing Information

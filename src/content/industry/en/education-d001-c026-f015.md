@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Degree Awards and Certificate Information Re
 slug: /en/industry/education-d001-c026-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Retrieval | Evidence
-meta_description: Degree Certificates: review retrieval for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Degree Conferral Evidence Retrieval Architecture
+meta_description: FastGPT field-level conflicts across degree conferral documents, multi-path recall parameter constraints, permission isolation in private deployments.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral Evidence Retrieval, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Degree Awards and Certificate Information Reporting: Find Supporting Evidence

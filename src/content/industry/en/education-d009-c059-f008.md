@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Budget Adjustments and Reimbursement:
 slug: /en/industry/education-d009-c059-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Workflows | Multilingual
-meta_description: Research Finance: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Multilingual Grant
+meta_description: Field conflicts across budget adjustment, reimbursement, invoice, and bank payment records constrain FastGPT DAG routing, type contracts, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Grant Budget Adjustment and Reimbursement Processing, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Budget Adjustments and Reimbursement: Handle Multilingual Materials and Terminology

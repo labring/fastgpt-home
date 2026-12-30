@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的业务依据查询：知识库检索与召�
 slug: /zh/industry/education-d001-c004-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜知识检索·依据查询
-meta_description: 围绕幼儿园家园共育沟通的业务依据查询，说明知识库检索与召回的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园家园共育沟通业务依据查询：FastGPT知识库召回
+meta_description: 聚焦家长会记录、家园联系册等单据的检索召回难题，剖析FastGPTsearchMode、similarity、limit与quoteMaxToken的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 业务依据查询, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 幼儿园家园共育沟通的业务依据查询：知识库检索与召回

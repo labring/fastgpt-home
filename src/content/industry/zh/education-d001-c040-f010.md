@@ -3,10 +3,11 @@ title: 企业新员工入职培训的业务依据查询：引用来源与溯源
 slug: /zh/industry/education-d001-c040-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 企业新员工入职培训｜引用溯源·依据查询
-meta_description: 围绕企业新员工入职培训的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合入职培训计划、课程签到表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业入职培训依据查询：FastGPT引用溯源与参数调优
+meta_description: 围绕企业新员工入职培训业务依据查询核心单据与跨表冲突，剖析FastGPT在quoteList与similarity上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业新员工入职培训, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 企业新员工入职培训的业务依据查询：引用来源与溯源

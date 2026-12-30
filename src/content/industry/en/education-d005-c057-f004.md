@@ -3,10 +3,11 @@ title: Vector Models and Indexes for National Key Research and Development Appli
 slug: /en/industry/education-d005-c057-f004
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Vector Indexes | Versions
-meta_description: National R&D Grants: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Indexing for Grant Proposals: Vector Model & Index
+meta_description: FastGPT indexing for grant proposals: cross-table field conflicts, chunking trade-offs, index state machine, and log-based verification for versioned.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grant Proposal Submissions, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for National Key Research and Development Applications: Maintain Document Versions and Changes

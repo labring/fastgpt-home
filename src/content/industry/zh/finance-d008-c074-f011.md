@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c074-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 教育服务智能尽调报告的文档解析与分块
-meta_description: 教育服务智能尽调报告的文档解析与分块：教育服务智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 教育服务、智能尽调报告、文档解析与分块
+meta_title: 教育服务智能尽调报告：FastGPT文档解析分块
+meta_description: 覆盖政策版本、跨页研报表、课程代码与师资扫描件，说明FastGPT三态索引、chunkSize与chunkSplitter权衡，并给出日志核验和回归方法。
+keywords: FastGPT, 教育服务, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

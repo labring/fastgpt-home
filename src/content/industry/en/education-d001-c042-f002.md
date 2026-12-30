@@ -3,10 +3,11 @@ title: Context and Token Budgets for Corporate Sales and Product Training: Find 
 slug: /en/industry/education-d001-c042-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Context & Tokens | Evidence
-meta_description: Sales Training: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Token Budgeting for Sales Training Retrieval
+meta_description: Covers FastGPT context & token budget in enterprise workloads, detailing quoteMaxToken constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training Evidence Retrieval, FastGPT Context & Token Budget, quoteMaxToken, messages, enterprise RAG
 ---
 
 # Context and Token Budgets for Corporate Sales and Product Training: Find Supporting Evidence

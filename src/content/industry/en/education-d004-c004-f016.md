@@ -3,10 +3,11 @@ title: Forms and User Interaction for Kindergarten and Family Communication: Dra
 slug: /en/industry/education-d004-c004-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Forms | Handover
-meta_description: Family Communication: review forms for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Forms for Home-School Communication Workflows
+meta_description: Covers FastGPT interactive form nodes in enterprise workloads, detailing formInput constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Kindergarten and Family Communication: Draft Materials and Hand Over Responsibilities

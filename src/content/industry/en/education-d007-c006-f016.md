@@ -3,10 +3,11 @@ title: Forms and User Interaction for Kindergarten Operations and Quality Self-A
 slug: /en/industry/education-d007-c006-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Forms | Review
-meta_description: Kindergarten Quality: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Kindergarten Self-Assessment Tracing
+meta_description: FastGPT cross-table field conflicts, non-standard report parsing, formInput suspend/resume semantics, and log-based regression verification for kindergarten.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment Anomaly Tracing, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Kindergarten Operations and Quality Self-Assessment: Trace Exceptions and Review Results

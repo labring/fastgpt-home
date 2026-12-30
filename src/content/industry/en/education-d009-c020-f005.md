@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Grade Entry and Credit Recognitio
 slug: /en/industry/education-d009-c020-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Conversation | Multilingual
-meta_description: Grades and Credits: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Multi-Lingual Transcript
+meta_description: Heterogeneous transcript and credit-recognition documents pollute multi-turn FastGPT inference. Covers variables pinning, memory-window truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Lingual Transcript and Credit-Recognition Pipelines, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Grade Entry and Credit Recognition: Handle Multilingual Materials and Terminology

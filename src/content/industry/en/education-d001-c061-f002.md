@@ -3,10 +3,11 @@ title: Context and Token Budgets for Research Outcome Registration and Intellect
 slug: /en/industry/education-d001-c061-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Context & Tokens | Evidence
-meta_description: Research IP: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Token Budgeting for IP Query Pipelines
+meta_description: Field conflicts and silent truncation in multi-source IP documents, FastGPT context window allocation across maxContext, quoteMaxToken and maxResponse.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Management Queries, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Research Outcome Registration and Intellectual Property: Find Supporting Evidence

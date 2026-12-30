@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Graduate Employment Contracts and Destination 
 slug: /en/industry/education-d006-c027-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Tool Calls | Progress
-meta_description: Graduate Destinations: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calls for Employment Statistics Verification
+meta_description: Field conflicts across employment agreements and destination registries, plus FastGPT functionCall, toolChoice, variables, and OpenSandbox constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Employment Signing and Destination Statistics, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Graduate Employment Contracts and Destination Statistics: Track Progress and Check Statistics

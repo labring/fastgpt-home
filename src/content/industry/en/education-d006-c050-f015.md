@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Foreign Teacher Recruitment and Course Sched
 slug: /en/industry/education-d006-c050-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Retrieval | Progress
-meta_description: Foreign Teachers: review retrieval for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Knowledge Retrieval for Foreign Teacher
+meta_description: Engineering guide for FastGPT knowledge retrieval in foreign teacher appointment workflows: heterogeneous document conflicts, searchMode and similarity.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Teacher Appointments, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Foreign Teacher Recruitment and Course Scheduling: Track Progress and Check Statistics

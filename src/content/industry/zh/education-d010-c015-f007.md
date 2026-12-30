@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的部署运维与应用交接：对�
 slug: /zh/industry/education-d010-c015-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜会话记录·运维交接
-meta_description: 围绕中小学心理健康筛查与转介的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学心理健康筛：对话日志审计实操
+meta_description: 基于FastGPT心理筛查转介涉及测评、访谈与家校沟通多源单据，对话日志审计需厘清chatId分页与total消息计数的边界，并处理MONGODB_URI共库的I/O争抢与合规抽检还原。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 部署运维与应用交接, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 中小学心理健康筛查与转介的部署运维与应用交接：对话日志与审计

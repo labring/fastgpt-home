@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c150-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 铁矿石融资日报的向量模型与索引
-meta_description: 铁矿石融资日报的向量模型与索引：铁矿石融资日报的向量模型与索引，涵盖配置与验证建议
-keywords: 铁矿石、融资日报、向量模型与索引
+meta_title: 铁矿石融资日报：FastGPT向量索引
+meta_description: 聚焦铁矿石现货日报、航运日志与持仓报告的脏数据冲突，拆解FastGPT分块参数、双库映射及模型切换重建盲区，给出日志排障与回归核验路径。
+keywords: FastGPT, 铁矿石, 融资日报, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

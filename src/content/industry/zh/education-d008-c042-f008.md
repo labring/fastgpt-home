@@ -3,10 +3,11 @@ title: 企业销售产品培训的授权访问与对外服务：工作流编排
 slug: /zh/industry/education-d008-c042-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 企业销售产品培训｜工作流·授权访问
-meta_description: 围绕企业销售产品培训的授权访问与对外服务，说明工作流编排的配置前提与核对动作，结合产品手册、销售话术确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业销售产品培训授权访问对外服务：FastGPT工作流编排
+meta_description: 聚焦产品手册、销售话术与渠道课表的多源冲突，拆解FastGPT工作流编排中variables类型契约、selectResult分支路由与responseData回传的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业销售产品培训, 授权访问与对外服务, FastGPT工作流编排, variables, selectResult
 ---
 
 # 企业销售产品培训的授权访问与对外服务：工作流编排

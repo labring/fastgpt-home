@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Research Budget Adjustments and R
 slug: /en/industry/education-d004-c059-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Model Setup | Handover
-meta_description: Research Finance: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Grant Budget and Reimbursement
+meta_description: Engineering constraints for integrating FastGPT models with research grant budget adjustments and reimbursements: field conflicts, context trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Grant Budget Adjustment and Reimbursement Document, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Research Budget Adjustments and Reimbursement: Draft Materials and Hand Over Responsibilities

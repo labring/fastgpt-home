@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c102-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Dialogue Logging and Auditing for Special Steel Investment
-meta_description: Dialogue Logging and Auditing for Special Steel Investment Research Knowledge Base Construction
+meta_title: FastGPT Chat Log Auditing for Special Steel Investment
+meta_description: Production-grade FastGPT audit architecture for special steel investment research, covering cross-document field conflicts, paginated chat forensics.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Special Steel Investment Research Knowledge Bases on, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Dialogue Logging and Auditing for Special Steel Investment Research Knowledge Base Construction

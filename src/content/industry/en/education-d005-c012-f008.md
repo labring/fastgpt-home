@@ -3,10 +3,11 @@ title: Workflow Orchestration for District Teaching Research and Classroom Revie
 slug: /en/industry/education-d005-c012-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Workflows | Versions
-meta_description: Teaching Reviews: review workflows for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration: Enterprise Architecture Guid
+meta_description: Deterministic version anchors, variables type contracts, and interactive branch exits for teaching-research record workflows in FastGPT, with runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching-Research Workflows in FastGPT, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for District Teaching Research and Classroom Reviews: Maintain Document Versions and Changes

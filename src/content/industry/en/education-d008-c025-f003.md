@@ -3,10 +3,11 @@ title: Sharing and Embedding for Graduate Education Process Management: Manage A
 slug: /en/industry/education-d008-c025-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Sharing & Embeds | Access
-meta_description: Graduate Education: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share & Web Embed for Graduate Training Process
+meta_description: Covers FastGPT share & web embed for Graduate Training Process Management, detailing detail constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Process Management, FastGPT Share & Web Embed, detail, shareId, enterprise RAG
 ---
 
 # Sharing and Embedding for Graduate Education Process Management: Manage Authorized Access and External Services

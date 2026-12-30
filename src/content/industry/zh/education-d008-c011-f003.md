@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的授权访问与对外服务：分享与嵌�
 slug: /zh/industry/education-d008-c011-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜分享嵌入·授权访问
-meta_description: 围绕中小学考试命题阅卷的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学命题阅卷分享嵌入：FastGPT授权访问与报文排障
+meta_description: 聚焦双向细目表与评分细则的免登录分享风险，拆解FastGPTshareId、customUid、chatId与short-redirect的工程制约，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 授权访问与对外服务, FastGPT分享与嵌入, chatId, shareId
 ---
 
 # 中小学考试命题阅卷的授权访问与对外服务：分享与嵌入

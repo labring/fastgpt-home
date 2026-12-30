@@ -3,10 +3,11 @@ title: 职业技能等级认定社会评价的授权访问与对外服务：分�
 slug: /zh/industry/education-d008-c034-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 职业技能等级认定社会评价｜分享嵌入·授权访问
-meta_description: 围绕职业技能等级认定社会评价的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合评价实施方案、考生报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业技能等级认定：分享与嵌入实操
+meta_description: 聚焦评价实施方案与证书数据上报表跨表冲突，剖析FastGPT分享嵌入中shareId与customUid的鉴权边界，结合日志报文定位免登录分享泄露与QPM限流故障的工程验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业技能等级认定社会评价, 授权访问与对外服务, FastGPT分享与嵌入, detail, shareId
 ---
 
 # 职业技能等级认定社会评价的授权访问与对外服务：分享与嵌入

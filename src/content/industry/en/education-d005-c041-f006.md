@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Corporate Compliance and Safety Traini
 slug: /en/industry/education-d005-c041-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Automation | Versions
-meta_description: Compliance Training: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Batch Pipelines: Compliance Training Versioning
+meta_description: FastGPT field conflicts across compliance training sources, scheduled trigger and tool-termination constraints, idempotent batch cursors, and log-driven regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Training Document Versioning, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Corporate Compliance and Safety Training: Maintain Document Versions and Changes

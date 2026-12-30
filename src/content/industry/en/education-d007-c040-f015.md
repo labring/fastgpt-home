@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for New Employee Onboarding and Training: Trace 
 slug: /en/industry/education-d007-c040-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Retrieval | Review
-meta_description: Employee Onboarding: review retrieval for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for Enterprise Onboarding Training
+meta_description: Engineering guide for onboarding training exception traceability using FastGPT: cross-document field conflicts, multi-route recall parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Onboarding Training, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for New Employee Onboarding and Training: Trace Exceptions and Review Results

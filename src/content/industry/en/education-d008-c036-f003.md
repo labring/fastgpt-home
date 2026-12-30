@@ -3,10 +3,11 @@ title: Sharing and Embedding for Professional Qualification Exam Applications: M
 slug: /en/industry/education-d008-c036-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Sharing & Embeds | Access
-meta_description: Professional Exams: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links for Exam Registration Review
+meta_description: Field conflicts and dirty-data propagation across registration forms and credential proofs, FastGPT share-link parameter trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration Review, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Professional Qualification Exam Applications: Manage Authorized Access and External Services

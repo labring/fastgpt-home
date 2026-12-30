@@ -3,10 +3,11 @@ title: Forms and User Interaction for Research Outcome Registration and Intellec
 slug: /en/industry/education-d003-c061-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Forms | Intake
-meta_description: Research IP: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input for Research Output Intake
+meta_description: FastGPT formInput suspension and resume patterns for research output registration: field conflict handling, downstream validation boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Compliance Intake, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Research Outcome Registration and Intellectual Property: Handle Questions and Collect Missing Information

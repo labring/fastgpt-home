@@ -3,10 +3,11 @@ title: 学术期刊经营合作管理的授权访问与对外服务：表单与�
 slug: /zh/industry/education-d008-c070-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊经营合作管理｜表单交互·授权访问
-meta_description: 围绕学术期刊经营合作管理的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合经营合作协议、广告审查表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术期刊经营合作管理：授权访问对外表单交互编排
+meta_description: 针对期刊经营合作协议、广告审查表等单据的跨表冲突与脏数据，剖析FastGPT工作流表单节点formInput与formInputResult的挂起恢复机制。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊经营合作管理, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 学术期刊经营合作管理的授权访问与对外服务：表单与交互

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c080-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 服装家纺投研知识库建设的部署与升级
-meta_description: 服装家纺投研知识库建设的部署与升级：服装家纺投研知识库建设的部署与升级，涵盖配置与验证建议
-keywords: 服装家纺、投研知识库建设与治理、部署与升级
+meta_title: 服装家纺投研知识库建设治理：FastGPT私有部署升级
+meta_description: 面向服装家纺投研知识库，梳理POS日报、供应链台账、报关单等异构单据冲突，结合FastGPT私有化部署、版本对齐、参数约束与日志排障验证。
+keywords: FastGPT, 服装家纺, 投研知识库建设与治理, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

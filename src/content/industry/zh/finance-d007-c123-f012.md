@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c123-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 能源金属收益率的模型接入与配置
-meta_description: 能源金属收益率的模型接入与配置：能源金属收益率的模型接入与配置，涵盖配置与验证建议
-keywords: 能源金属、收益率与行情日报播报、模型接入与配置
+meta_title: 能源金属收益率行情日报播报：FastGPT模型接入配置
+meta_description: 面向碳酸锂等能源金属现货报价、期货行情、矿业财报与协会报告，拆解跨页表头、印章遮挡、口径冲突下的FastGPT五类模型绑定、参数权衡与日志排障。
+keywords: FastGPT, 能源金属, 收益率与行情日报播报, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

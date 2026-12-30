@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c092-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 消费电子智能尽调报告的引用来源与溯源
-meta_description: 消费电子智能尽调报告的引用来源与溯源：消费电子智能尽调报告的引用来源与溯源，涵盖配置与验证建议
-keywords: 消费电子、智能尽调报告、引用来源与溯源
+meta_title: 消费电子智能尽调报告：FastGPT引用溯源
+meta_description: 围绕供应链报价单、规格手册、电商周报、专利文档的型号错配与口径冲突，拆解FastGPT引用数组、裁剪参数权衡及空引用阻断的排障验证路径。
+keywords: FastGPT, 消费电子, 智能尽调报告, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

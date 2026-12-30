@@ -3,10 +3,11 @@ title: Database Connections and Operations for Graduate Employment Contracts and
 slug: /en/industry/education-d010-c027-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Databases | Operations
-meta_description: Graduate Destinations: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Employment Data Deployment: Databases and Ops
+meta_description: FastGPT deployment guide for campus employment documents: cross-store field conflicts, MongoDB and pgvector trade-offs, connection pool limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Campus Employment Agreements and Destination Statistics, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Graduate Employment Contracts and Destination Statistics: Coordinate Operations and Application Handover

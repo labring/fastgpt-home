@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c030-f015
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Cosmetics Profit Margin Reporting
-meta_description: Deployment and Upgrade for Cosmetics Profit Margin Reporting
+meta_title: FastGPT Deployment & Upgrade for Cosmetics Yield Workloads
+meta_description: Production-grade FastGPT architecture guide covering heterogeneous cosmetic document parsing, private mirror version alignment, stateful migration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cosmetics Yield Workloads, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Cosmetics Profit Margin Reporting

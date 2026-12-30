@@ -3,10 +3,11 @@ title: Context and Token Budgets for College Entrance Exam Application Eligibili
 slug: /en/industry/education-d001-c051-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Context & Tokens | Evidence
-meta_description: Entrance Exam Eligibility: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context and Token Budgeting for Eligibility Audits
+meta_description: Token budgeting for FastGPT eligibility audits: maxContext, quoteMaxToken, and maxResponse trade-offs across OCR conflicts, citation truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Registration Eligibility Queries in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for College Entrance Exam Application Eligibility: Find Supporting Evidence

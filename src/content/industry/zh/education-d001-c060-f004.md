@@ -3,10 +3,11 @@ title: 科研项目年度进展与验收的业务依据查询：向量模型与�
 slug: /zh/industry/education-d001-c060-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目年度进展与验收｜向量索引·依据查询
-meta_description: 围绕科研项目年度进展与验收的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合年度进展报告、中期检查材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研项目年度进展与验收业务依据查询：FastGPT向量索引
+meta_description: 面向年度进展报告与验收材料，拆解多源单据字段冲突与脏数据，剖析FastGPT分块粒度、多向量映射及索引重建窗口期盲区，给出日志级排障与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目年度进展与验收, 业务依据查询, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 科研项目年度进展与验收的业务依据查询：向量模型与索引

@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的授权访问与对外服�
 slug: /zh/industry/education-d008-c016-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜表单交互·授权访问
-meta_description: 围绕学校安全隐患排查与校园事件上报的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校安全隐患排查：表单交互编排实操
+meta_description: 聚焦安全检查表与隐患整改台账的跨表冲突，拆解FastGPT表单节点formInput挂起恢复机制与formInputResult传递约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 学校安全隐患排查与校园事件上报的授权访问与对外服务：表单交互

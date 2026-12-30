@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c121-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 耐火材料收益率的对话日志与审计
-meta_description: 耐火材料收益率的对话日志与审计：耐火材料收益率的对话日志与审计，涵盖配置与验证建议
-keywords: 耐火材料、收益率与行情日报播报、对话日志与审计
+meta_title: 耐火材料收益率行情日报播报：FastGPT对话日志审计
+meta_description: 围绕质检报告、窑炉工况、大宗报价与标准条款冲突，拆解FastGPT对话记录分页、溯源快照及MongoDB共库取舍，给出日志排障与回归核验方法。
+keywords: FastGPT, 耐火材料, 收益率与行情日报播报, FastGPT对话日志审计, chatId, pageSize
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

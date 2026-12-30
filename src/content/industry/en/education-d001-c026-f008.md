@@ -3,10 +3,11 @@ title: Workflow Orchestration for Degree Awards and Certificate Information Repo
 slug: /en/industry/education-d001-c026-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Workflows | Evidence
-meta_description: Degree Certificates: review workflows for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Degree Conferral
+meta_description: Field conflicts across degree documents, input contract mismatches, interactive node suspension, and runtime log verification for FastGPT workflow.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral and Certificate Data Reporting, FastGPT Workflow Orchestration, variables, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Degree Awards and Certificate Information Reporting: Find Supporting Evidence

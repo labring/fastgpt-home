@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for University Laboratory Safety Classification:
 slug: /en/industry/education-d003-c064-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Retrieval | Intake
-meta_description: Lab Safety Categories: review retrieval for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Lab Safety Classification
+meta_description: Covers FastGPT rag retrieval for Laboratory Safety Classification Q&A, detailing usingReRank constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Safety Classification Q&A, FastGPT RAG Retrieval, usingReRank, quoteMaxToken, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for University Laboratory Safety Classification: Handle Questions and Collect Missing Information

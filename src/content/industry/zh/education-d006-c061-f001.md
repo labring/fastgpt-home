@@ -3,10 +3,11 @@ title: 科研成果登记与知识产权管理的进度记录与统计核对：H
 slug: /zh/industry/education-d006-c061-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 科研成果登记与知识产权管理｜接口调用·进度核对
-meta_description: 围绕科研成果登记与知识产权管理的进度记录与统计核对，说明HTTP 接口与外部系统的配置前提与核对动作，结合成果登记表、专利交底书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研成果登记与知：HTTP接口集成实操
+meta_description: 面向高校成果科与技转中心，拆解专利交底书、软著材料与转化合同在多源异构系统间的字段冲突，给出FastGPT工作流HTTP节点的鉴权、分页与假成功识别约束及日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研成果登记与知识产权管理, 进度记录与统计核对, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 科研成果登记与知识产权管理的进度记录与统计核对：HTTP 接

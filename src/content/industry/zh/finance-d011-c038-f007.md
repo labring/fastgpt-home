@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d011-c038-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 历史查询记录终端内自然语言检索的工作流编排
-meta_description: 历史查询记录终端内自然语言检索的工作流编排：历史查询记录终端内自然语言检索的工作流编排，涵盖配置与验证建议
-keywords: 历史查询记录、终端内自然语言检索、工作流编排
+meta_title: 历史查询记录终端内自然语言检索：FastGPT工作流编排
+meta_description: 围绕会话检索日志、查看内容记录与操作流水，解析session_id冲突、时间戳错位等痛点，结合FastGPT DAG编排、variables契约与交互挂起机制给出排障验证路径。
+keywords: FastGPT, 历史查询记录, 终端内自然语言检索, FastGPT工作流编排, selectResult, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

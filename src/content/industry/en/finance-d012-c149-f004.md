@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c149-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Steel Trade Marketing Content
-meta_description: Vector Models and Indexing for Steel Trade Marketing Content
+meta_title: FastGPT Steel Marketing Vector Indexing Guide
+meta_description: Production FastGPT architecture for steel trade marketing content: resolve cross-document metric conflicts, tune chunking for dual-store mapping.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Steel Trade Marketing Content, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Steel Trade Marketing Content

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Student Discipline and Appeals: Find Support
 slug: /en/industry/education-d001-c023-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Retrieval | Evidence
-meta_description: Student Appeals: review retrieval for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for Student Disciplinary and Appeal
+meta_description: Engineering guide for FastGPT retrieval over heterogeneous disciplinary documents: field conflicts, parameter constraints, private deployment boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Case Knowledge Bases, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Student Discipline and Appeals: Find Supporting Evidence

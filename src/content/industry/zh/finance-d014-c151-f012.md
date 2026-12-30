@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c151-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 铁路公路财报分析的模型接入与配置
-meta_description: 铁路公路财报分析的模型接入与配置：铁路公路财报分析的模型接入与配置，涵盖配置与验证建议
-keywords: 铁路公路、财报分析与报告生成、模型接入与配置
+meta_title: 铁路公路财报分析报告生成：FastGPT模型接入配置
+meta_description: 面向年度运营报告、养护台账、招投标公示与政策文件，解析跨页表头、印章遮挡、口径冲突下的FastGPT五类模型绑定、参数权衡、向量重建及日志排障验证。
+keywords: FastGPT, 铁路公路, 财报分析与报告生成, FastGPT模型接入配置, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

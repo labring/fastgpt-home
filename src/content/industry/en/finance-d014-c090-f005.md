@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c090-f005
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompting for Paint and Ink
-meta_description: Multi-turn Dialogue and Prompting for Paint and Ink Financial Report Analysis
+meta_title: FastGPT Multi-Turn Prompts for Coatings & Ink
+meta_description: Production architecture guide for FastGPT multi-turn workflows processing unstructured coatings and ink financial documents, covering context boundary.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coatings & Ink Financial Report Analysis on, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompting for Paint and Ink Financial Report Analysis

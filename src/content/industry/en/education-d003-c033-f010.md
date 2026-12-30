@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Vocational College Skills Competiti
 slug: /en/industry/education-d003-c033-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Citations | Intake
-meta_description: Skills Competitions: review citations for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Competition
+meta_description: Engineering guide for FastGPT citation provenance in vocational skills competitions: cross-document field conflicts, quoteList and similarity trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Q&A, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Vocational College Skills Competition Organization: Handle Questions and Collect Missing Information

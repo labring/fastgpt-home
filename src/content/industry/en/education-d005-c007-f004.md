@@ -3,10 +3,11 @@ title: Vector Models and Indexes for School Enrollment Records and Status Change
 slug: /en/industry/education-d005-c007-f004
 page_type: 行业问题页
 application_area: education
-meta_title: School Enrollment | Vector Indexes | Versions
-meta_description: School Enrollment: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Student Record Versions
+meta_description: Covers FastGPT vector indexing in enterprise workloads, detailing defaultToken constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Record Versioning and Change Maintenance, FastGPT Vector Indexing, defaultToken, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for School Enrollment Records and Status Changes: Maintain Document Versions and Changes

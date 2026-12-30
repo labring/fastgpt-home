@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c021-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 其他综合研报检索的部署与升级
-meta_description: 其他综合研报检索的部署与升级：其他综合研报检索的部署与升级，涵盖配置与验证建议。
-keywords: 其他综合、研报检索与问答、部署与升级
+meta_title: 其他综合研报检索问答：FastGPT私有部署升级
+meta_description: 面向跨品类研报、地方监管文件与调研笔记的混合格式治理，拆解FastGPT私有化部署、镜像对齐、历史分块迁移及日志报文核验路径，详解部署与升级参数约束与日志核验路径。
+keywords: FastGPT, 其他综合, 研报检索与问答, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

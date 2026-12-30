@@ -3,10 +3,11 @@ title: 自费出国留学申请服务的材料起草与责任交接：工作流�
 slug: /zh/industry/education-d004-c046-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 自费出国留学申请服务｜工作流·起草交接
-meta_description: 围绕自费出国留学申请服务的材料起草与责任交接，说明工作流编排的配置前提与核对动作，结合留学服务合同、学校申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自费出国留学申请服务：材料起草责任工作流编排
+meta_description: 聚焦留学服务合同、个人陈述与签证清单的跨单据冲突，剖析FastGPT工作流中variables类型契约与交互节点挂起机制，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自费出国留学申请服务, 材料起草与责任交接, FastGPT工作流编排, variables, selectResult
 ---
 
 # 自费出国留学申请服务的材料起草与责任交接：工作流编排

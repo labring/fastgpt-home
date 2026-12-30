@@ -3,10 +3,11 @@ title: Database Connections and Operations for Undergraduate Program Establishme
 slug: /en/industry/education-d006-c017-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Databases | Progress
-meta_description: Undergraduate Programs: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Architecture for Program Review Pipelines
+meta_description: FastGPT deployment guide for academic program review: cross-table field conflicts, MongoDB and pgvector pool allocation, sandbox quotas, backup skew.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Program Review, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Undergraduate Program Establishment and Adjustment: Track Progress and Check Statistics

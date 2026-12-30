@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c021-f005
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Other
-meta_description: Multi-turn Dialogue and Prompt Engineering for Other Comprehensive Yield Rates
+meta_title: FastGPT Multi-Turn Prompts for Composite Yield Rate
+meta_description: Production-grade FastGPT architecture guide for multi-turn composite yield rate workflows, covering cross-page field conflicts, prompt assembly trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Composite Yield Rate Workflows, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Other Comprehensive Yield Rates

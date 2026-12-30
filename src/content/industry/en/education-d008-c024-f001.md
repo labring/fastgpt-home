@@ -3,10 +3,11 @@ title: HTTP Integrations for Graduate Admissions Interviews and Selection: Manag
 slug: /en/industry/education-d008-c024-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | HTTP | Access
-meta_description: Graduate Admissions: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP API Integration for Graduate Admissions
+meta_description: Heterogeneous payload reconciliation, Bearer authorization boundaries, offset pagination limits, and runtime log verification for FastGPT HTTP request.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Re-Examination, FastGPT HTTP API Integration, variables, chatId, enterprise RAG
 ---
 
 # HTTP Integrations for Graduate Admissions Interviews and Selection: Manage Authorized Access and External Services

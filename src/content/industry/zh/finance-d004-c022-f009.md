@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d004-c022-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 内部制度合规的引用来源与溯源
-meta_description: 内部制度合规的引用来源与溯源：内部制度合规的引用来源与溯源，涵盖配置与验证建议。
-keywords: 内部制度、合规与内部制度问答、引用来源与溯源
+meta_title: 内部制度合规内部制度问答：FastGPT引用溯源
+meta_description: 聚焦制度正文、审批单、扫描档案与监管指引的编号日期冲突，解析FastGPTquoteList溯源、quoteMaxToken与limit配比及空引用阻断排障。
+keywords: FastGPT, 内部制度, 合规与内部制度问答, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Off-Campus Training Registration 
 slug: /en/industry/education-d004-c045-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Model Setup | Handover
-meta_description: Training Compliance: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Configuration for Compliance Filing Workflows
+meta_description: Heterogeneous document fields, five model roles, gateway parameter constraints, and log-based regression checks for FastGPT compliance drafting pipelines.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Filing Drafting and Enforcement Response, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Off-Campus Training Registration and Compliance: Draft Materials and Hand Over Responsibilities

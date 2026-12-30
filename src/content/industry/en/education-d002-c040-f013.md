@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for New Employee Onboarding and Training: 
 slug: /en/industry/education-d002-c040-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Permissions | Checks
-meta_description: Employee Onboarding: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Onboarding Reconciliation: RBAC and File Isolation
+meta_description: Field-level reconciliation of onboarding training documents in FastGPT: multi-tenant RBAC, file-level retrieval filtering, pendingLeave handover.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Training Document Reconciliation and Discrepancy Localization, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for New Employee Onboarding and Training: Compare Documents and Locate Differences

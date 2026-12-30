@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c009-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 产业园区投研知识库建设的数据库与运维
-meta_description: 产业园区投研知识库建设的数据库与运维：产业园区投研知识库建设的数据库与运维，涵盖配置与验证建议
-keywords: 产业园区、投研知识库建设与治理、数据库与运维
+meta_title: 产业园区投研知识库建设治理：FastGPT数据库运维
+meta_description: 围绕招商台账、入驻企业清单、政策文件、运营月报与土地出让公示，拆解FastGPT多源口径冲突下的MongoDB、pgvector与缓存队列协同，明确连接池、并发额度权衡及日志排障回归方法。
+keywords: FastGPT, 产业园区, 投研知识库建设与治理, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

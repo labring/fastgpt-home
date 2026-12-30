@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c107-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电力营销内容的知识库检索与召回
-meta_description: 电力营销内容的知识库检索与召回：电力营销内容的知识库检索与召回，涵盖配置与验证建议
-keywords: 电力、营销内容与获客、知识库检索与召回
+meta_title: 电力营销内容获客：FastGPT知识库召回
+meta_description: 聚焦调度日志、交易成交单、运维台账与政策研报的非标结构冲突，拆解FastGPT混合检索、重排阈值与引用预算权衡，给出报文级排障路径。
+keywords: FastGPT, 电力, 营销内容与获客, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的多语资料与术语处理：引用�
 slug: /zh/industry/education-d009-c017-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜引用溯源·多语术语
-meta_description: 围绕本科专业设置与动态调整的多语资料与术语处理，说明引用来源与溯源的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科专业设置多语溯源：FastGPT引用数组与参数配比工程
+meta_description: 针对专业设置申请表与培养方案跨单据核对，剖析FastGPTquoteList空数组阻断、quoteMaxToken与limit配比及detail溯源角标映射，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 多语资料与术语处理, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 本科专业设置与动态调整的多语资料与术语处理：引用来源与溯源

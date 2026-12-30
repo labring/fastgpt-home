@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Enterprise Employee Skills Assessment: Main
 slug: /en/industry/education-d005-c035-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Vector Indexes | Versions
-meta_description: Employee Skills: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for skills-Talent Evaluation Records
+meta_description: Cross-source field conflicts, chunk granularity, multi-vector mapping, index state machines, and regression verification for FastGPT evaluation-record.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise skills-Talent Evaluation, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Enterprise Employee Skills Assessment: Maintain Document Versions and Changes

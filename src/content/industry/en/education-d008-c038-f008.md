@@ -3,10 +3,11 @@ title: Workflow Orchestration for Continuing Education Training Hour Recognition
 slug: /en/industry/education-d008-c038-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Workflows | Access
-meta_description: Continuing Education: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Credit Determination
+meta_description: FastGPT cross-source field conflicts, DAG suspension and controlled reflow, node-level credential injection, and runtime type assertions for continuing-education.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing-Education Credit Determination, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Continuing Education Training Hour Recognition: Manage Authorized Access and External Services

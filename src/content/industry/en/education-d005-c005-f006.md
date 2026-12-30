@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Kindergarten Safety and Emergency Dril
 slug: /en/industry/education-d005-c005-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Automation | Versions
-meta_description: Kindergarten Safety: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Tasks for Kindergarten Safety Docs
+meta_description: FastGPT scheduled tasks for kindergarten safety docs: field conflicts, heterogeneous timing, tool termination nodes, and runtime verification for reliable.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Documentation Versioning and Change Maintenanc, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Kindergarten Safety and Emergency Drills: Maintain Document Versions and Changes

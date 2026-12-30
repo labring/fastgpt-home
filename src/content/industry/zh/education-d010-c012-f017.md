@@ -3,10 +3,11 @@ title: 区县教研活动与听评课的部署运维与应用交接：部署与�
 slug: /zh/industry/education-d010-c012-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 区县教研活动与听评课｜部署升级·运维交接
-meta_description: 围绕区县教研活动与听评课的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合教研活动通知、听课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT区县教研活动与听评课：部署运维应用私有部署升级
+meta_description: 围绕区县教研活动与听评课部署运维与应用交接核心单据与跨表冲突，剖析FastGPT在OpenSandbox与fastAgent上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 区县教研活动与听评课, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 区县教研活动与听评课的部署运维与应用交接：部署与升级

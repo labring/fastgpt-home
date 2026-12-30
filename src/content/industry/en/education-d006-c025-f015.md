@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Graduate Education Process Management: Track
 slug: /en/industry/education-d006-c025-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Retrieval | Progress
-meta_description: Graduate Education: review retrieval for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Graduate Training Records
+meta_description: Covers FastGPT rag retrieval for Graduate Training Process Management, detailing searchMode constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Process Management, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Graduate Education Process Management: Track Progress and Check Statistics

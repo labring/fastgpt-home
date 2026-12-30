@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c001-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: IT 服务投研知识库建设的多轮对话与提示词
-meta_description: IT 服务投研知识库建设的多轮对话与提示词：IT 服务投研知识库建设的多轮对话与提示词，涵盖配置与验证建议
-keywords: IT 服务、投研知识库建设与治理、多轮对话与提示词
+meta_title: IT 服务投研知识库建设治理：FastGPT多轮对话编排
+meta_description: 面向厂商文档、运维日志、财报与评测报告的异构核对场景，拆解FastGPT记忆截取、变量固化与提示词装配边界，给出上下文污染排障与回归核验方法。
+keywords: FastGPT, IT 服务, 投研知识库建设与治理, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

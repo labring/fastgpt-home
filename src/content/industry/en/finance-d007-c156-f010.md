@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c156-f010
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Black Home Appliance Profit
-meta_description: Database and Operations for Black Home Appliance Profit Margins
+meta_title: FastGPT Database & Ops for Black Appliance Yield Database
+meta_description: Production architecture guide for black appliance yield workflows: heterogeneous document ingestion, FastGPT storage tier trade-offs, field consistency.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Black Appliance Yield Database and Operations, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for Black Home Appliance Profit Margins

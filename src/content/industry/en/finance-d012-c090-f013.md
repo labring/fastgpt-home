@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c090-f013
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Coatings and Inks
-meta_description: Knowledge Base Retrieval and Recall for Coatings and Inks Marketing Content
+meta_title: FastGPT Knowledge Retrieval for Coatings & Inks Marketing
+meta_description: Production-grade FastGPT architecture guide for coatings and inks marketing knowledge retrieval, covering non-standard field conflicts, hybrid recall.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coatings and Inks Marketing Content, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Coatings and Inks Marketing Content

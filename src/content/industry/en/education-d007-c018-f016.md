@@ -3,10 +3,11 @@ title: Forms and User Interaction for Undergraduate Curriculum Planning: Trace E
 slug: /en/industry/education-d007-c018-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Forms | Review
-meta_description: Program Revision: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Curriculum Revision Traceability
+meta_description: Cross-document field conflicts in curriculum revision records, FastGPT formInput state-machine constraints, field-level validation rules, and runtime fault.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Undergraduate Curriculum Planning: Trace Exceptions and Review Results

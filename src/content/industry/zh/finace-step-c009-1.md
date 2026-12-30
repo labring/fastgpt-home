@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c009-1
 page_type: 行业作业环节页
 article_section: 保险
 is_part_of: FastGPT 技术中心
-meta_title: 企业财产保险承保与理赔的核对厂房、设备、存货等保险标的和价值：哪一部分能交给系统
-meta_description: 企业财产保险承保与理赔的核对厂房、设备、存货等保险标的和价值：哪一部分能交给系统
-keywords: 企业财产保险承保与理赔、保险、环节1
+meta_title: 企业财产险承保理赔核对与FastGPT工作流编排落地
+meta_description: 拆解投保资产清单跨页表头、财务凭证模糊、查勘与合同冲突等脏数据，剖析FastGPT工作流中variables类型契约与selectResult分支路由的工程权衡。
+keywords: FastGPT, 企业财产保险承保与理赔, 核对厂房、设备、存货等保险标的和价值, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

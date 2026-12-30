@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c142-f001
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interface and External Systems for ID Card KYC
-meta_description: HTTP Interface and External Systems for ID Card KYC
+meta_title: FastGPT Identity KYC HTTP Integration Architecture Guide
+meta_description: Production-grade FastGPT architecture guide for identity KYC workflows, covering multi-source field conflict resolution, outbound HTTP node boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Public Security and Internal Systems, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interface and External Systems for ID Card KYC

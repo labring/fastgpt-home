@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c041-f001
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Sanctions List
-meta_description: HTTP Interfaces and External Systems for Sanctions List Screening KYC
+meta_title: FastGPT HTTP Node Architecture for KYC Sanctions Screening
+meta_description: Production-grade FastGPT HTTP node design for KYC sanctions screening: heterogeneous list data conflicts, private network boundaries, field verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, KYC Sanctions List Screening Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Sanctions List Screening KYC

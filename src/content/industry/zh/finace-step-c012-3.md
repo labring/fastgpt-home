@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c012-3
 page_type: 行业作业环节页
 article_section: 信托
 is_part_of: FastGPT 技术中心
-meta_title: 保险金信托的保险金触发后核对入账、投资和后续分配条件：哪一部分能交给系统
-meta_description: 保险金信托的保险金触发后核对入账、投资和后续分配条件：哪一部分能交给系统：保险金信托的保险金触发后核对入账、投资和后续分配条件：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 保险金信托、信托、环节3
+meta_title: FastGPT保险金信托：保险金触发后工作流编排
+meta_description: 拆解保险金信托触发后核对入账、投资与分配条件中的跨单据冲突与脏数据，剖析FastGPT工作流DAG编排、交互节点挂起与variables类型契约的工程权衡。
+keywords: FastGPT, 保险金信托, 保险金触发后核对入账、投资和后续分配条件, FastGPT工作流编排, responseData, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的资料版本与变更维护：�
 slug: /zh/industry/education-d005-c027-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜会话记录·版本维护
-meta_description: 围绕高校就业签约与毕业去向统计的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校就业签约与毕：对话日志审计实操
+meta_description: 聚焦就业协议书、去向登记表与用人单位证明的版本变更审计，拆解FastGPT对话日志接口中chatId、responseChatItemId与detail的溯源约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 资料版本与变更维护, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 高校就业签约与毕业去向统计的资料版本与变更维护：日志审计

@@ -3,10 +3,11 @@ title: 科研伦理审查的资料版本与变更维护：引用来源与溯源
 slug: /zh/industry/education-d005-c062-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 科研伦理审查｜引用溯源·版本维护
-meta_description: 围绕科研伦理审查的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合伦理审查申请、知情同意书模板确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研伦理审查资料版本变更维护：FastGPT引用溯源
+meta_description: 针对伦理审查申请、知情同意书模板等单据的版本变更与溯源需求，剖析FastGPT引用数组输出机制与参数权衡，提供私有化部署下的排障与验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研伦理审查, 资料版本与变更维护, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 科研伦理审查的资料版本与变更维护：引用来源与溯源

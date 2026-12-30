@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c151-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Railway and Highway
-meta_description: Conversation Logging and Auditing for Railway and Highway Investment Research Knowledge Base Construction
+meta_title: FastGPT Audit Architecture for Railway & Highway
+meta_description: Production FastGPT audit design for railway/highway investment research knowledge bases, covering multi-source document drift, paginated conversation audit.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Railway & Highway Investment Research Knowledge Bases, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Railway and Highway Investment Research Knowledge Base Construction

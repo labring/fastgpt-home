@@ -3,10 +3,11 @@ title: 校外培训合规备案与处罚应对的业务依据查询：模型接�
 slug: /zh/industry/education-d001-c045-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 校外培训合规备案与处罚应对｜模型配置·依据查询
-meta_description: 围绕校外培训合规备案与处罚应对的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合办学许可证、课程备案材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT校外培训合规备案：模型接入配置实操
+meta_description: 围绕校外培训合规备案与处罚应对业务依据查询核心单据与跨表冲突，剖析FastGPT在maxContext与maxTokens上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 校外培训合规备案与处罚应对, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 校外培训合规备案与处罚应对的业务依据查询：模型接入与配置

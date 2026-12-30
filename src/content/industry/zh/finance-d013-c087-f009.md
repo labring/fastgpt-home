@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c087-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 汽车零部件融资日报的引用来源与溯源
-meta_description: 汽车零部件融资日报的引用来源与溯源：汽车零部件融资日报的引用来源与溯源，涵盖配置与验证建议
-keywords: 汽车零部件、融资日报、引用来源与溯源
+meta_title: 汽车零部件融资日报：FastGPT引用溯源
+meta_description: 围绕汽车零部件非标单据与跨表冲突，拆解FastGPT在引用来源与溯源中的quoteList与responseData参数边界、内网权限控制及运行日志回归核验路径。
+keywords: FastGPT, 汽车零部件, 融资日报, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

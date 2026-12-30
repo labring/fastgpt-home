@@ -3,10 +3,11 @@ title: 学生处分与申诉处理的授权访问与对外服务：分享与嵌�
 slug: /zh/industry/education-d008-c023-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 学生处分与申诉处理｜分享嵌入·授权访问
-meta_description: 围绕学生处分与申诉处理的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合违纪事实材料、处分决定书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生处分申诉单据分享嵌入的授权访问与FastGPT参数边界
+meta_description: 聚焦违纪事实材料与申诉书跨表冲突，剖析FastGPT分享链接的shareId、customUid与detail暴露权衡，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生处分与申诉处理, 授权访问与对外服务, FastGPT分享与嵌入, shareId, detail
 ---
 
 # 学生处分与申诉处理的授权访问与对外服务：分享与嵌入

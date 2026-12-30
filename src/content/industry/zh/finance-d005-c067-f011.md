@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d005-c067-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 投诉工单客户服务的文档解析与分块
-meta_description: 投诉工单客户服务的文档解析与分块：投诉工单客户服务的文档解析与分块，涵盖配置与验证建议
-keywords: 投诉工单、客户服务与账户咨询、文档解析与分块
+meta_title: 投诉工单客户服务账户咨询：FastGPT文档解析分块
+meta_description: 围绕客服工单、监管转办单、网点反馈与理赔记录的混排脏数据，拆解FastGPT解析链路、chunkSize与chunkSplitter权衡、三态索引及排障核验方法。
+keywords: FastGPT, 投诉工单, 客户服务与账户咨询, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

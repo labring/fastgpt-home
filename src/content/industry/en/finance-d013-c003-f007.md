@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c003-f007
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Professional Chain Financing
-meta_description: Workflow Orchestration for Professional Chain Financing Daily Reports
+meta_title: FastGPT Workflow Orchestration for Multi-Site Retail
+meta_description: Production FastGPT architecture guide for multi-source retail financing daily reports, covering DAG routing, state persistence, field validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Site Retail Financing Daily Reports, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Professional Chain Financing Daily Reports

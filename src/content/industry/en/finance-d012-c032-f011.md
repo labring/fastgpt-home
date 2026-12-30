@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c032-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Chemical Raw Material
-meta_description: Document Parsing and Chunking for Chemical Raw Material Marketing Content
+meta_title: FastGPT Document Chunking for Chemical Raw Material
+meta_description: Production-grade FastGPT architecture for chemical raw material marketing content: multi-source document parsing, chunking trade-offs, index state flows.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chemical Raw Material Marketing Content, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Chemical Raw Material Marketing Content

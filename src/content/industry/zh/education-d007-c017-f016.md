@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的异常追溯与人工复核：表单�
 slug: /zh/industry/education-d007-c017-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜表单交互·异常追溯
-meta_description: 围绕本科专业设置与动态调整的异常追溯与人工复核，说明表单与交互的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科专业设置表单交互异常追溯与人工复核FastGPT落地
+meta_description: 针对专业设置申请表与培养方案跨表冲突，解析FastGPTformInput挂起恢复与formInputResult传递机制，给出正则校验与主数据查验的工程约束及日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 异常追溯与人工复核, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 本科专业设置与动态调整的异常追溯与人工复核：表单与交互

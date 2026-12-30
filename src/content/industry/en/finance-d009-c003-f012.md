@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c003-f012
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Professional Chain
-meta_description: Model Access and Configuration for Professional Chain Research Report Retrieval
+meta_title: FastGPT Architecture Guide for Chain Retail Research
+meta_description: Production FastGPT architecture guide for chain retail research report retrieval, covering heterogeneous document field drift, model gateway routing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chain Retail Research Report Retrieval, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Professional Chain Research Report Retrieval

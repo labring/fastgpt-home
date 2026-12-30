@@ -4,11 +4,12 @@ slug: /en/industry/finance-d002-c106-f012
 page_type: Industry scenario page
 article_section: Unified AI Platform and Multi-App Orchestration
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Usage Statistics
-meta_description: Model Integration and Configuration for Usage Statistics All-in-One AI Platform
+meta_title: FastGPT Model Configuration for Model Onboarding
+meta_description: Production-grade FastGPT architecture guide covering multi-source metering field drift, model role binding, parameter constraints, billing reconciliation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Model Onboarding and Configuration for a, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Usage Statistics All-in-One AI Platform

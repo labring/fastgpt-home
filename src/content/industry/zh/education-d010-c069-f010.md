@@ -3,10 +3,11 @@ title: 期刊出版许可与年度核验的部署运维与应用交接：引用�
 slug: /zh/industry/education-d010-c069-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊出版许可与年度核验｜引用溯源·运维交接
-meta_description: 围绕期刊出版许可与年度核验的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合期刊出版许可证、年度核验表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 期刊出版许可核验溯源部署：FastGPT引用数组与参数边界
+meta_description: 针对期刊出版许可证与年度核验表跨源核对，剖析FastGPT检索节点quoteList输出机制、quoteMaxToken与limit配比权衡，以及空引用阻断与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊出版许可与年度核验, 部署运维与应用交接, FastGPT引用溯源, quoteList, quoteMaxToken
 ---
 
 # 期刊出版许可与年度核验的部署运维与应用交接：引用来源与溯源

@@ -3,10 +3,11 @@ title: 企业合规与安全培训的资料版本与变更维护：引用来源�
 slug: /zh/industry/education-d005-c041-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜引用溯源·版本维护
-meta_description: 围绕企业合规与安全培训的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业合规与安全培训资料版本变更维护：FastGPT引用溯源
+meta_description: 聚焦合规培训课件与法规清单版本对齐，剖析FastGPT检索节点quoteList空数组与quoteMaxToken裁剪权衡，给出跨系统单据核验与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 资料版本与变更维护, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 企业合规与安全培训的资料版本与变更维护：引用来源与溯源

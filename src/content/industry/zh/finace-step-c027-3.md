@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c027-3
 page_type: 行业作业环节页
 article_section: 保险
 is_part_of: FastGPT 技术中心
-meta_title: 寿险保全与受益人管理的复核批单、通知和核心系统状态的一致性：哪一部分能交给系统
-meta_description: 寿险保全与受益人管理的复核批单、通知和核心系统状态的一致性：哪一部分能交给系统：寿险保全与受益人管理的复核批单、通知和核心系统状态的一致性：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 寿险保全与受益人管理、保险、环节3
+meta_title: FastGPT寿险保全与受益人管理：复核批单、通工作流编排
+meta_description: 聚焦寿险保全批单、通知与核心系统状态一致性，拆解手写印章单据、跨页表头与异构时序冲突，详述FastGPT工作流变量契约、分支路由与日志排障验证方法。
+keywords: FastGPT, 寿险保全与受益人管理, 复核批单、通知和核心系统状态的一致性, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 校外培训合规备案与处罚应对的资料版本与变更维护：�
 slug: /zh/industry/education-d005-c045-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 校外培训合规备案与处罚应对｜引用溯源·版本维护
-meta_description: 围绕校外培训合规备案与处罚应对的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合办学许可证、课程备案材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT校外培训合规备案：引用溯源实操
+meta_description: 针对办学许可证、课程备案、收费公示与整改报告的多源异构核对，剖析FastGPT引用数组输出机制中quoteMaxToken与limit的配比权衡，以及空引用阻断与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 校外培训合规备案与处罚应对, 资料版本与变更维护, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 校外培训合规备案与处罚应对的资料版本与变更维护：引用溯源

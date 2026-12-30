@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Public Vocational Skills Level Assessment: H
 slug: /en/industry/education-d003-c034-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Retrieval | Intake
-meta_description: Skills Certification: review retrieval for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for Vocational Accreditation
+meta_description: Cross-document field conflicts and non-standard OCR payloads degrade FastGPT retrieval recall in vocational accreditation Q&A; covers searchMode.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills-Level Accreditation Q&A Intake and Missing-Field, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Public Vocational Skills Level Assessment: Handle Questions and Collect Missing Information

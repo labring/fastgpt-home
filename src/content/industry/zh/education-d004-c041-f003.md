@@ -3,10 +3,11 @@ title: 企业合规与安全培训的材料起草与责任交接：分享与嵌�
 slug: /zh/industry/education-d004-c041-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜分享嵌入·起草交接
-meta_description: 围绕企业合规与安全培训的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业合规与安全培训材料起草责任交接：FastGPT分享与嵌入
+meta_description: 聚焦合规培训课件与考试记录在免登录分享、iframe嵌入下的权限暴露与QPM限流冲突，拆解FastGPTshareId、customUid、detail参数制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 企业合规与安全培训的材料起草与责任交接：分享与嵌入

@@ -3,10 +3,11 @@ title: 企业自主技能人才评价的材料起草与责任交接：工作流�
 slug: /zh/industry/education-d004-c035-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 企业自主技能人才评价｜工作流·起草交接
-meta_description: 围绕企业自主技能人才评价的材料起草与责任交接，说明工作流编排的配置前提与核对动作，结合企业评价备案表、评价规范确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业自主技能人才评价：材料起草责任工作流编排
+meta_description: 围绕企业自主技能人才评价非标单据与跨表冲突，拆解FastGPT在工作流编排中的selectResult与formInputResult参数边界、内网权限控制及运行日志回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业自主技能人才评价, 材料起草与责任交接, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 企业自主技能人才评价的材料起草与责任交接：工作流编排

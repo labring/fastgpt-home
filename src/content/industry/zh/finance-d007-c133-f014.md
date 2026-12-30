@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c133-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 证券收益率的表单与交互
-meta_description: 证券收益率的表单与交互：证券收益率的表单与交互，涵盖配置与验证建议。。。。。。。
-keywords: 证券、收益率与行情日报播报、表单与交互
+meta_title: 证券收益率行情日报播报：FastGPT表单交互编排
+meta_description: 解析定期报告、临时公告、研报、监管文件与行情快照的字段错位问题，说明FastGPT表单节点挂起恢复、结果对象传递、下游校验及日志排障方法。
+keywords: FastGPT, 证券, 收益率与行情日报播报, FastGPT表单交互编排, formInputResult, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

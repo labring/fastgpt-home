@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c012-f015
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Residential Development Yield
-meta_description: Deployment and Upgrade for Residential Development Yield Reporting
+meta_title: FastGPT Production Deployment for Residential Development
+meta_description: Production-grade FastGPT architecture guide for residential development yield reporting, covering cross-document metric drift, private mirror.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Residential Development Yield Reporting Pipelines, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Residential Development Yield Reporting

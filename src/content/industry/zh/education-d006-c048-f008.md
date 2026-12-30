@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的进度记录与统计核对：�
 slug: /zh/industry/education-d006-c048-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜工作流·进度核对
-meta_description: 围绕中外合作办学机构设立与年报的进度记录与统计核对，说明工作流编排的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中外合作办学机构：工作流编排实操
+meta_description: 围绕中外合作办学机构设立与年报非标单据与跨表冲突，拆解FastGPT在工作流编排中的variables与formInputResult参数边界、内网权限控制及运行日志回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 进度记录与统计核对, FastGPT工作流编排, variables, formInputResult
 ---
 
 # 中外合作办学机构设立与年报的进度记录与统计核对：工作流编排

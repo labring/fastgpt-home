@@ -3,10 +3,11 @@ title: Workflow Orchestration for Pre-Departure Training and Overseas Safety: Co
 slug: /en/industry/education-d002-c047-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Workflows | Checks
-meta_description: Study Abroad Safety: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Pre-Departure Training
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training Material Verification and Overseas Safety, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Pre-Departure Training and Overseas Safety: Compare Documents and Locate Differences

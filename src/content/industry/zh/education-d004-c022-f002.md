@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的材料起草与责任交接：上下文 
 slug: /zh/industry/education-d004-c022-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜上下文·起草交接
-meta_description: 围绕学生奖助贷与困难认定的材料起草与责任交接，说明上下文与 token的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生奖助贷与困难：上下文与Token实操
+meta_description: 聚焦困难认定表与贷款回执跨表冲突，拆解FastGPTmaxContext与quoteMaxToken在长单据注入中的预算博弈，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 材料起草与责任交接, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 学生奖助贷与困难认定的材料起草与责任交接：上下文 token

@@ -3,10 +3,11 @@ title: Context and Token Budgets for Degree Awards and Certificate Information R
 slug: /en/industry/education-d001-c026-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Context & Tokens | Evidence
-meta_description: Degree Certificates: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context & Token Budget for Degree Conferral Evidence
+meta_description: FastGPT token budget partitioning across maxContext, quoteMaxToken, and maxResponse for degree conferral evidence retrieval, with truncation diagnostics.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral Evidence Retrieval, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Degree Awards and Certificate Information Reporting: Find Supporting Evidence

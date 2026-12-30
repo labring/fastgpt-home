@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Self-Funded Study Abroad Applicat
 slug: /en/industry/education-d009-c046-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Model Setup | Multilingual
-meta_description: Study Abroad Services: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Routing for Study-Abroad Document Pipelines
+meta_description: Field-level alignment for contracts, forms, and scanned visa files; FastGPT channel binding, context and billing constraints, and pre-release regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Study-Abroad Application Services, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Self-Funded Study Abroad Application Services: Handle Multilingual Materials and Terminology

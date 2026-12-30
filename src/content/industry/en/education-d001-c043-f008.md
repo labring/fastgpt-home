@@ -3,10 +3,11 @@ title: Workflow Orchestration for Training Provider Admissions and Inquiry Follo
 slug: /en/industry/education-d001-c043-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Workflows | Evidence
-meta_description: Training Admissions: review workflows for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Enrollment Evidence Workflow Architecture
+meta_description: Field conflicts across enrollment documents, FastGPT DAG variable contracts, interaction branch state machines, and log-driven regression verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Consultation Evidence Queries, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Training Provider Admissions and Inquiry Follow-Up: Find Supporting Evidence

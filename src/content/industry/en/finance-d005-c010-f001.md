@@ -4,11 +4,12 @@ slug: /en/industry/finance-d005-c010-f001
 page_type: Industry scenario page
 article_section: Customer Service and Account Enquiries
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Product
-meta_description: HTTP Interfaces and External Systems for Product Consultation Customer Service
+meta_title: FastGPT HTTP API Integration for Product Advisory Customer
+meta_description: Production FastGPT HTTP node integration guide for product advisory customer service, covering cross-source field conflict mitigation, external system call.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Product Advisory Customer Service, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Product Consultation Customer Service

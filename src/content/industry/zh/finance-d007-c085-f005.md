@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c085-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水泥收益率的多轮对话与提示词
-meta_description: 水泥收益率的多轮对话与提示词：水泥收益率的多轮对话与提示词，涵盖配置与验证建议。
-keywords: 水泥、收益率与行情日报播报、多轮对话与提示词
+meta_title: 水泥收益率行情日报播报：FastGPT多轮对话编排
+meta_description: 解析水泥行业跨页表头、财报断表、价格口径冲突与政策版本噪声，拆解FastGPT记忆截取、变量固化与上下文边界，给出日志核验与回归验证方法。
+keywords: FastGPT, 水泥, 收益率与行情日报播报, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

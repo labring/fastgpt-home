@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c016-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光伏投研知识库建设的数据库与运维
-meta_description: 光伏投研知识库建设的数据库与运维：光伏投研知识库建设的数据库与运维，涵盖配置与验证建议
-keywords: 光伏、投研知识库建设与治理、数据库与运维
+meta_title: 光伏投研知识库建设治理：FastGPT数据库运维
+meta_description: 围绕光伏研报图表、财报跨页表、规格书单位、政策版本与电站时序数据，拆解FastGPTMongoDB、pgvector、Redis连接池权衡及备份排障验证。
+keywords: FastGPT, 光伏, 投研知识库建设与治理, FastGPT数据库运维, DB_MAX_LINK, vectorRecallConcurrency
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

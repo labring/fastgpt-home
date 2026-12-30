@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Sino-Foreign Education Establishmen
 slug: /en/industry/education-d001-c048-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Citations | Evidence
-meta_description: Joint Education: review citations for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Traceability for Sino-Foreign Cooperative
+meta_description: Engineering guide for citation traceability in FastGPT: handling heterogeneous documents, quoteList blocking, quoteMaxToken tuning.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Institution Setup and Annual, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Sino-Foreign Education Establishment and Annual Reports: Find Supporting Evidence

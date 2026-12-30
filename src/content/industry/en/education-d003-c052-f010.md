@@ -3,10 +3,11 @@ title: Citations and Source Traceability for College Admissions and Application 
 slug: /en/industry/education-d003-c052-f010
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Citations | Intake
-meta_description: College Admissions: review citations for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Admissions Filing
+meta_description: Covers FastGPT citation traceability for Admissions Filing Q&A, detailing quoteList and similarity trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Filing Q&A, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for College Admissions and Application Placement: Handle Questions and Collect Missing Information

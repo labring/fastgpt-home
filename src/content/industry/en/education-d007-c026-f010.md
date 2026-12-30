@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Degree Awards and Certificate Infor
 slug: /en/industry/education-d007-c026-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Citations | Review
-meta_description: Degree Certificates: review citations for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Degree Conferral Reporting
+meta_description: Covers FastGPT citation traceability in enterprise workloads, detailing quoteList constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral and Certificate Reporting, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Degree Awards and Certificate Information Reporting: Trace Exceptions and Review Results

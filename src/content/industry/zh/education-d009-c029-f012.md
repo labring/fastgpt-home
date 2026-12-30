@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的多语资料与术语处理：文�
 slug: /zh/industry/education-d009-c029-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜文档解析·多语术语
-meta_description: 围绕职业院校人才培养方案制定的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校人才培养：文档解析分块实操
+meta_description: 针对人才培养方案、课程标准与岗位能力分析表的跨页表格、扫描印章等非标结构，剖析FastGPT分块参数chunkSize与chunkSplitter的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 多语资料与术语处理, FastGPT文档解析分块, chunkSplitter, indexing
 ---
 
 # 职业院校人才培养方案制定的多语资料与术语处理：文档解析与分块

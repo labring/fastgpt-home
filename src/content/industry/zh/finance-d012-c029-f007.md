@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c029-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 包装印刷营销内容的工作流编排
-meta_description: 包装印刷营销内容的工作流编排：包装印刷营销内容的工作流编排，涵盖配置与验证建议。
-keywords: 包装印刷、营销内容与获客、工作流编排
+meta_title: 包装印刷营销内容获客：FastGPT工作流编排
+meta_description: 面向包装印刷营销获客，梳理生产工单、采购台账、订单明细、工艺标准与合规文件冲突，结合FastGPT DAG状态、variables契约、交互分支及日志回归验证。
+keywords: FastGPT, 包装印刷, 营销内容与获客, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

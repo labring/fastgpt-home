@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for University Laboratory Safety Cl
 slug: /en/industry/education-d010-c064-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Chat Records | Operations
-meta_description: Lab Safety Categories: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Lab Safety Classification
+meta_description: Cross-source reconciliation of lab safety classification tables and hazardous chemical ledgers, with FastGPT chatId pagination, log store isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Safety Classification Deployment, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for University Laboratory Safety Classification: Coordinate Operations and Application Handover

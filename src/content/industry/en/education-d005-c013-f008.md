@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Teacher Training Credits: Maintain Docu
 slug: /en/industry/education-d005-c013-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Workflows | Versions
-meta_description: Teacher Credits: review workflows for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Credit Record Versioning
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing selectResult constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training Credit Record Versioning and Change, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Teacher Training Credits: Maintain Document Versions and Changes

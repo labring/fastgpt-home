@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c100-f001
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Property
-meta_description: HTTP Interfaces and External Systems for Property Management Marketing Content
+meta_title: FastGPT HTTP Node Guide: Property Marketing Data Integration
+meta_description: Production architecture guide for FastGPT HTTP nodes covering heterogeneous property marketing data sources, authentication boundaries, pagination rules.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Property Marketing Content Ingest, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Property Management Marketing Content

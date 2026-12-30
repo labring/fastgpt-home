@@ -3,10 +3,11 @@ title: 继续教育学时认定的材料起草与责任交接：模型接入与�
 slug: /zh/industry/education-d004-c038-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 继续教育学时认定｜模型配置·起草交接
-meta_description: 围绕继续教育学时认定的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合课程备案表、学习证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 继续教育学时认定材料起草责任交接：FastGPT模型接入配置
+meta_description: 针对继续教育学时认定材料起草与责任交接，剖析课程备案表、学习证明与学时认定表的字段冲突与脏数据，详解FastGPT模型网关五类绑定，详解模型接入与配置参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 继续教育学时认定, 材料起草与责任交接, FastGPT模型接入配置, maxContext, quoteMaxToken
 ---
 
 # 继续教育学时认定的材料起草与责任交接：模型接入与配置

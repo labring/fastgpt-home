@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的进度记录与统计核对：对�
 slug: /zh/industry/education-d006-c015-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜会话记录·进度核对
-meta_description: 围绕中小学心理健康筛查与转介的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学心理健康筛：对话日志审计实操
+meta_description: 心理筛查转介单与对话日志核对时，多源单据字段冲突与非标扫描件易致统计失真。FastGPT审计接口的total为消息条目数，pageSize上限500，offset优先。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 进度记录与统计核对, FastGPT对话日志审计, MONGODB_URI, total
 ---
 
 # 中小学心理健康筛查与转介的进度记录与统计核对：对话日志与审计

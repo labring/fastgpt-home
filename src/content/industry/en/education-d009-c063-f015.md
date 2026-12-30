@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Academic Misconduct Reports and Investigatio
 slug: /en/industry/education-d009-c063-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Retrieval | Multilingual
-meta_description: Research Misconduct: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Multilingual Misconduct Evidence
+meta_description: Heterogeneous multilingual misconduct records stress FastGPT retrieval: OCR noise, cross-page headers, repealed clauses, and synonym gaps shape searchMode.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigations, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Academic Misconduct Reports and Investigations: Handle Multilingual Materials and Terminology

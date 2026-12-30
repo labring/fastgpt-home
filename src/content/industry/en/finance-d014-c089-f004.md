@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c089-f004
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Oil and Gas Extraction
-meta_description: Vector Models and Indexing for Oil and Gas Extraction Financial Report Analysis
+meta_title: FastGPT Vector Indexing for Oil and Gas Earnings Report
+meta_description: Production FastGPT architecture for oil and gas earnings analysis: resolve semantic conflicts across drilling logs, geological reports, sensor streams.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Oil and Gas Earnings Report Analysis, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Oil and Gas Extraction Financial Report Analysis

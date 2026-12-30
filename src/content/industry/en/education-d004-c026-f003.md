@@ -3,10 +3,11 @@ title: Sharing and Embedding for Degree Awards and Certificate Information Repor
 slug: /en/industry/education-d004-c026-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Sharing & Embeds | Handover
-meta_description: Degree Certificates: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed Architecture for Degree Reporting
+meta_description: Field conflicts and timing skew across degree documents, shareId auth boundaries under QPM quotas, and log-based verification for FastGPT share and embed.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Award and Certificate Reporting, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Degree Awards and Certificate Information Reporting: Draft Materials and Hand Over Responsibilities

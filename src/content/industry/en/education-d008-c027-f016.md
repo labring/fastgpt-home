@@ -3,10 +3,11 @@ title: Forms and User Interaction for Graduate Employment Contracts and Destinat
 slug: /en/industry/education-d008-c027-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Forms | Access
-meta_description: Graduate Destinations: review forms for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Forms for Employment Contracting Workflows
+meta_description: Field conflicts across employment agreements and destination registries, FastGPT formInput suspension semantics, downstream validation constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Employment Contracting and Destination Statistics, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Graduate Employment Contracts and Destination Statistics: Manage Authorized Access and External Services

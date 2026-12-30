@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c021-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for General Comprehensive
-meta_description: Document Parsing and Chunking for General Comprehensive Financial Report Analysis
+meta_title: FastGPT Document Chunking for Non-Standard Financial Report
+meta_description: Production architecture guide for FastGPT document parsing, chunking, and three-state indexing for non-standard financial reports, regulatory filings.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Non-Standard Financial Report Analysis Workloads, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for General Comprehensive Financial Report Analysis

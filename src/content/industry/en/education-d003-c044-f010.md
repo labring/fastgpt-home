@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Training Provider Scheduling and Le
 slug: /en/industry/education-d003-c044-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Citations | Intake
-meta_description: Training Schedules: review citations for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Scheduling
+meta_description: Covers FastGPT citation traceability for Scheduling and Attendance Q&A, detailing quoteList constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Scheduling and Attendance Q&A, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Training Provider Scheduling and Lesson Records: Handle Questions and Collect Missing Information

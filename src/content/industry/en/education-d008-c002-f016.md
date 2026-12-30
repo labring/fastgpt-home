@@ -3,10 +3,11 @@ title: Forms and User Interaction for Kindergarten Play Activity Organization: M
 slug: /en/industry/education-d008-c002-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Forms | Access
-meta_description: Kindergarten Play: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Interactive Form Nodes for Kindergarten Play
+meta_description: FastGPT formInput and userSelect intake for kindergarten play records: suspension state machines, cross-table key validation, tenant-isolated variables.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Play Activity Orchestration, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Kindergarten Play Activity Organization: Manage Authorized Access and External Services

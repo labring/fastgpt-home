@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c013-f008
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Insurance Marketing Content
-meta_description: Tool Calling and Plugins for Insurance Marketing Content
+meta_title: FastGPT Tool Call and Plugin Architecture for Insurance
+meta_description: Covers FastGPT tool calling & plugins in enterprise workloads, detailing toolChoice constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Insurance Marketing Content Production, FastGPT Tool Calling & Plugins, toolChoice, Authorization, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Insurance Marketing Content

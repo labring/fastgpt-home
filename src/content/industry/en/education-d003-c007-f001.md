@@ -3,10 +3,11 @@ title: HTTP Integrations for School Enrollment Records and Status Changes: Handl
 slug: /en/industry/education-d003-c007-f001
 page_type: 行业问题页
 application_area: education
-meta_title: School Enrollment | HTTP | Intake
-meta_description: School Enrollment: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes: Student Status Q&A Intake Architecture
+meta_description: Field conflicts, auth binding, and payload parsing for FastGPT HTTP nodes handling student status transfer intake, with runtime verification and regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Status Enrollment and Transfer Q&A Intake, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for School Enrollment Records and Status Changes: Handle Questions and Collect Missing Information

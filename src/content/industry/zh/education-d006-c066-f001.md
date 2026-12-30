@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的进度记录与统计核对：HTTP 接口
 slug: /zh/industry/education-d006-c066-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜接口调用·进度核对
-meta_description: 围绕学术期刊来稿初审的进度记录与统计核对，说明HTTP 接口与外部系统的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术期刊来稿初审：进度记录统计HTTP接口集成
+meta_description: 聚焦投稿稿件与查重报告跨系统核对，拆解FastGPT工作流HTTP节点在Authorization鉴权、variables绑定与responseData解析中的权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 进度记录与统计核对, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 学术期刊来稿初审的进度记录与统计核对：HTTP 接口

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c120-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 网络安全收益率的工作流编排
-meta_description: 网络安全收益率的工作流编排：网络安全收益率的工作流编排，涵盖配置与验证建议。。。
-keywords: 网络安全、收益率与行情日报播报、工作流编排
+meta_title: 网络安全收益率行情日报播报：FastGPT工作流编排
+meta_description: 围绕CVE、威胁情报、流量日志与主机配置冲突，拆解FastGPT DAG编排、variables契约、交互分支状态机及发布校验与排障回归。
+keywords: FastGPT, 网络安全, 收益率与行情日报播报, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

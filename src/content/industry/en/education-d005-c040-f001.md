@@ -3,10 +3,11 @@ title: HTTP Integrations for New Employee Onboarding and Training: Maintain Docu
 slug: /en/industry/education-d005-c040-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | HTTP | Versions
-meta_description: Employee Onboarding: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes for Onboarding Document Version Control
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Training Document Versioning and Change Maintenance, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for New Employee Onboarding and Training: Maintain Document Versions and Changes

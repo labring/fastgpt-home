@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的多语资料与术语处理：工作�
 slug: /zh/industry/education-d009-c017-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜工作流·多语术语
-meta_description: 围绕本科专业设置与动态调整的多语资料与术语处理，说明工作流编排的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科专业设置多语术语工作流编排与FastGPT参数契约
+meta_description: 聚焦专业设置申请表与培养方案跨单据冲突，剖析FastGPT工作流中variables类型契约、selectResult分支路由与responseData回传的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 多语资料与术语处理, FastGPT工作流编排, variables, selectResult
 ---
 
 # 本科专业设置与动态调整的多语资料与术语处理：工作流编排

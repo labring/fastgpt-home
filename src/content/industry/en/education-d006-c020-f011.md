@@ -3,10 +3,11 @@ title: Database Connections and Operations for Grade Entry and Credit Recognitio
 slug: /en/industry/education-d006-c020-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Databases | Progress
-meta_description: Grades and Credits: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Grade and Credit Reconciliation Architecture
+meta_description: Cross-document field conflicts in grade and credit recognition, FastGPT storage topology trade-offs across MONGODB_URI, PG_URL, REDIS_URL, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Grade Entry and Credit Recognition: Track Progress and Check Statistics

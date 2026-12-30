@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c102-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 特钢融资日报的知识库检索与召回
-meta_description: 特钢融资日报的知识库检索与召回：特钢融资日报的知识库检索与召回，涵盖配置与验证建议
-keywords: 特钢、融资日报、知识库检索与召回
+meta_title: 特钢融资日报：FastGPT知识库召回
+meta_description: 面向特钢融资日报，贯通生产报表、质检报告、牌号标准与现货报价，解析跨页表头、废止牌号及单位冲突，结合 FastGPT 检索参数权衡与日志核验方法。
+keywords: FastGPT, 特钢, 融资日报, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

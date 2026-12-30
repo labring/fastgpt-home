@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Kindergarten and Family Communica
 slug: /en/industry/education-d004-c004-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Model Setup | Handover
-meta_description: Family Communication: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Home-School Communication
+meta_description: Field-conflict constraints, five model roles, parameter bounds, and log-based verification for FastGPT drafting and handover in kindergarten home-school.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication Drafting and Handover, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Kindergarten and Family Communication: Draft Materials and Hand Over Responsibilities

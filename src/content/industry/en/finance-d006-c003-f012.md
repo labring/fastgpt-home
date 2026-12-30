@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c003-f012
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Professional Chain
-meta_description: Model Access and Configuration for Professional Chain Investment Research Knowledge Base Construction
+meta_title: FastGPT Model Configuration for Chain Retail Investment
+meta_description: Production-grade FastGPT architecture guide for chain retail investment research knowledge bases, covering multi-source document parsing, model gateway.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chain Retail Investment Research Knowledge Base Deployment, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Professional Chain Investment Research Knowledge Base Construction

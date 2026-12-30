@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c089-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 油气开采营销内容的文档解析与分块
-meta_description: 油气开采营销内容的文档解析与分块：油气开采营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 油气开采、营销内容与获客、文档解析与分块
+meta_title: 油气开采营销内容获客：FastGPT文档解析分块
+meta_description: 围绕钻井日志、地质报告、传感器监测与生产台账，拆解跨页表头、印章遮挡、时序错位及储量冲突的解析分块策略，结合FastGPT参数权衡与三态索引核验给出排障路径。
+keywords: FastGPT, 油气开采, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

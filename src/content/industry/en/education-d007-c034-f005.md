@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Public Vocational Skills Level As
 slug: /en/industry/education-d007-c034-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Conversation | Review
-meta_description: Skills Certification: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Anomaly Traceability Architecture
+meta_description: Engineering guide for FastGPT multi-turn anomaly traceability in vocational certification: field conflicts, variables anchoring, memory truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Certification, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Public Vocational Skills Level Assessment: Trace Exceptions and Review Results

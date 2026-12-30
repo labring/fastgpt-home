@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c102-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 特钢研报检索的文档解析与分块
-meta_description: 特钢研报检索的文档解析与分块：特钢研报检索的文档解析与分块，涵盖配置与验证建议。
-keywords: 特钢、研报检索与问答、文档解析与分块
+meta_title: 特钢研报检索问答：FastGPT文档解析分块
+meta_description: 围绕生产报表、质检报告、牌号标准与报价单，梳理跨页表头、扫描遮挡、牌号别名和字段冲突下的 FastGPT 解析、分块、索引状态核验及排障方法。
+keywords: FastGPT, 特钢, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

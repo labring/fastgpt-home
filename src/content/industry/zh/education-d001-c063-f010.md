@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的业务依据查询：引用来源与溯�
 slug: /zh/industry/education-d001-c063-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜引用溯源·依据查询
-meta_description: 围绕学术不端举报调查处理的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术不端举报调查引用溯源：FastGPT参数权衡与排障
+meta_description: 聚焦举报材料与调查报告的跨单据核对，剖析FastGPTquoteList空数组阻断、quoteMaxToken裁剪与limit配比，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 学术不端举报调查处理的业务依据查询：引用来源与溯源

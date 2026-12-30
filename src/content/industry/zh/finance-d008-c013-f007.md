@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c013-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 保险智能尽调报告的工作流编排
-meta_description: 保险智能尽调报告的工作流编排：保险智能尽调报告的工作流编排，涵盖配置与验证建议。
-keywords: 保险、智能尽调报告、工作流编排
+meta_title: 保险智能尽调报告：FastGPT工作流编排
+meta_description: 围绕产品条款、精算报告、监管公告与行业统计的跨页表格、印章遮挡和编码错位，说明FastGPT DAG编排、variables契约、交互挂起及日志回归方法。
+keywords: FastGPT, 保险, 智能尽调报告, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

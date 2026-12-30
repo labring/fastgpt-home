@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的多语资料与术语处理：文�
 slug: /zh/industry/education-d009-c006-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜文档解析·多语术语
-meta_description: 围绕幼儿园办园行为与质量自评的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园办园行为与：文档解析分块实操
+meta_description: 聚焦幼儿园自评报告与整改计划多语术语处理，剖析FastGPT扫描印章PDF跨页表头在chunkSize与chunkSplitter间的切分博弈，结合三态索引流转与日志报文定位隐蔽故障。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 幼儿园办园行为与质量自评的多语资料与术语处理：文档解析与分块

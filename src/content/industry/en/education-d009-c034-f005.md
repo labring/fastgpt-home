@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Public Vocational Skills Level As
 slug: /en/industry/education-d009-c034-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Conversation | Multilingual
-meta_description: Skills Certification: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue for Certification Data
+meta_description: Cross-table field conflicts and asynchronous heterogeneous payloads pollute multi-turn verification chains. FastGPT memory windows, variables anchoring.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Materials and Terminology in Vocational skills, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Public Vocational Skills Level Assessment: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: 学术期刊经营合作管理的多语资料与术语处理：模型接�
 slug: /zh/industry/education-d009-c070-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊经营合作管理｜模型配置·多语术语
-meta_description: 围绕学术期刊经营合作管理的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合经营合作协议、广告审查表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术期刊经营合作管理：多语资料术语模型接入配置
+meta_description: 聚焦期刊经营合作协议、广告审查表与发行材料的多语术语处理，剖析FastGPT五类模型绑定、上下文窗口与计费核算的工程权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊经营合作管理, 多语资料与术语处理, FastGPT模型接入配置, maxContext, quoteMaxToken
 ---
 
 # 学术期刊经营合作管理的多语资料与术语处理：模型接入与配置

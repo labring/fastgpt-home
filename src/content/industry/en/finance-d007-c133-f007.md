@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c133-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Securities Yield Daily Reporting
-meta_description: Workflow Orchestration for Securities Yield Daily Reporting
+meta_title: FastGPT Workflow Orchestration for Securities Return Rate
+meta_description: Production-grade FastGPT architecture for securities return rate reporting: resolve heterogeneous document conflicts, define DAG orchestration boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Securities Return Rate Reporting, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Securities Yield Daily Reporting

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c147-f001
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Papermaking
-meta_description: HTTP Interfaces and External Systems for Papermaking Intelligent Due Diligence Reports
+meta_title: FastGPT Pulp & Paper Due Diligence HTTP Architecture Guide
+meta_description: Production-grade FastGPT architecture for pulp and paper due diligence workflows: resolve cross-source field conflicts, enforce HTTP node auth and variable.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Pulp and Paper Due Diligence Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Papermaking Intelligent Due Diligence Reports

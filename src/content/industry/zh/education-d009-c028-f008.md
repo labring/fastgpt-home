@@ -3,10 +3,11 @@ title: 职业院校专业设置备案的多语资料与术语处理：工作流�
 slug: /zh/industry/education-d009-c028-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校专业设置备案｜工作流·多语术语
-meta_description: 围绕职业院校专业设置备案的多语资料与术语处理，说明工作流编排的配置前提与核对动作，结合专业设置备案表、人才需求论证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业院校专业备案多语术语工作流编排与FastGPT参数边界
+meta_description: 聚焦专业设置备案表与人才需求论证的跨表冲突，剖析FastGPT工作流编排中variables类型契约与selectResult分支路由的工程权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校专业设置备案, 多语资料与术语处理, FastGPT工作流编排, variables, selectResult
 ---
 
 # 职业院校专业设置备案的多语资料与术语处理：工作流编排

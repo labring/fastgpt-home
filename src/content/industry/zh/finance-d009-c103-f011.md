@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c103-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 环境监测研报检索的文档解析与分块
-meta_description: 环境监测研报检索的文档解析与分块：环境监测研报检索的文档解析与分块，涵盖配置与验证建议
-keywords: 环境监测、研报检索与问答、文档解析与分块
+meta_title: 环境监测研报检索问答：FastGPT文档解析分块
+meta_description: 针对传感器时间戳错位、遥感元数据缺失、环评扫描件跨页表头等非标单据，剖析FastGPT解析管线中chunkSize与chunkSplitter的切分博弈。
+keywords: FastGPT, 环境监测, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Self-Study Exam Records and Graduat
 slug: /en/industry/education-d006-c054-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Citations | Progress
-meta_description: Self-Study Exams: review citations for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Graduation Audit
+meta_description: Engineering guide for FastGPT retrieval nodes in graduation audit: cross-table field conflicts, quoteList parameter constraints, field-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Taught Examination Records and Graduation Audit, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Self-Study Exam Records and Graduation Review: Track Progress and Check Statistics

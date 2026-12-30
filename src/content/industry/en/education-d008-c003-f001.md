@@ -3,10 +3,11 @@ title: HTTP Integrations for Kindergarten Healthcare and Meal Management: Manage
 slug: /en/industry/education-d008-c003-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | HTTP | Access
-meta_description: Child Health and Meals: review HTTP for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Interface for Kindergarten Health Care
+meta_description: Field conflicts in meal retention and health records erode HTTP contracts. FastGPT workflow HTTP node handles auth, pagination, and false-success detection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health Care and Meal Management, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Kindergarten Healthcare and Meal Management: Manage Authorized Access and External Services

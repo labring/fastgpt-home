@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的业务依据查询：模型接�
 slug: /zh/industry/education-d001-c048-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜模型配置·依据查询
-meta_description: 围绕中外合作办学机构设立与年报的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中外合作办学年报模型接入：FastGPT参数配置与排障
+meta_description: 聚焦设立申请书与年报跨单据核验，拆解FastGPT语言、向量、重排模型绑定与maxContext、toolChoice参数制约，给出私有化部署下日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 中外合作办学机构设立与年报的业务依据查询：模型接入与配置

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c023-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 军工电子营销内容的向量模型与索引
-meta_description: 军工电子营销内容的向量模型与索引：军工电子营销内容的向量模型与索引，涵盖配置与验证建议
-keywords: 军工电子、营销内容与获客、向量模型与索引
+meta_title: 军工电子营销内容获客：FastGPT向量索引
+meta_description: 解析军工公告、财报、元器件参数与招投标文件的脏数据冲突，结合FastGPT分块、多向量映射与训练队列机制，给出私有化部署边界及日志排障回归方法。
+keywords: FastGPT, 军工电子, 营销内容与获客, FastGPT向量索引, MILVUS_ADDRESS, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

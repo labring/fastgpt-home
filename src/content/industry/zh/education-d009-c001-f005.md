@@ -3,10 +3,11 @@ title: 幼儿园保育一日生活管理的多语资料与术语处理：多轮�
 slug: /zh/industry/education-d009-c001-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园保育一日生活管理｜多轮对话·多语术语
-meta_description: 围绕幼儿园保育一日生活管理的多语资料与术语处理，说明多轮对话与提示词的配置前提与核对动作，结合一日生活安排表、晨午检记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园保育一日生：多轮对话编排实操
+meta_description: 围绕幼儿园保育一日生活管理多语资料与术语处理核心单据与跨表冲突，剖析FastGPT在chatId与messages上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园保育一日生活管理, 多语资料与术语处理, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 幼儿园保育一日生活管理的多语资料与术语处理：多轮对话与提示词

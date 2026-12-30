@@ -3,10 +3,11 @@ title: Forms and User Interaction for Vocational School Student Internships: Tra
 slug: /en/industry/education-d007-c030-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Forms | Review
-meta_description: Student Internships: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input and Human Review for Vocational
+meta_description: FastGPT formInput suspension and resume design for internship exception tracing: cross-document key conflicts, validation node boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Exception Tracing, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Vocational School Student Internships: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: 科研项目年度进展与验收的资料版本与变更维护：向量�
 slug: /zh/industry/education-d005-c060-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目年度进展与验收｜向量索引·版本维护
-meta_description: 围绕科研项目年度进展与验收的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合年度进展报告、中期检查材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目年度进展与验收：资料版本变更向量索引
+meta_description: 针对年度进展报告与验收材料的多源异构冲突，剖析FastGPT分块粒度与多向量映射权衡，给出索引重建窗口期盲区与专业缩写语义坍缩的日志排障与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目年度进展与验收, 资料版本与变更维护, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 科研项目年度进展与验收的资料版本与变更维护：向量模型与索引

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Student Awards, Financial Aid and Hardship Ass
 slug: /en/industry/education-d009-c022-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Workflows | Multilingual
-meta_description: Student Financial Aid: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Student Aid Documents
+meta_description: Engineering guide to FastGPT DAG orchestration for hardship determination forms, loan receipts, and multilingual aid records, covering input contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Student Aid, Loan, and Hardship Determination, FastGPT Workflow Orchestration, variables, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Student Awards, Financial Aid and Hardship Assessment: Handle Multilingual Materials and Terminology

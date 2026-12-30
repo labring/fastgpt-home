@@ -3,10 +3,11 @@ title: Workflow Orchestration for Exam Organization and Misconduct Handling: Han
 slug: /en/industry/education-d009-c039-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Workflows | Multilingual
-meta_description: Exam Administration: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Exam Workflow Orchestration Architecture
+meta_description: Field contracts, DAG routing, and interactive suspension for exam operations workflows in FastGPT v4.18.0, with parameter constraints and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Exam Operations and Violation Handling, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Exam Organization and Misconduct Handling: Handle Multilingual Materials and Terminology

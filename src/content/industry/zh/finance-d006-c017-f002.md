@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c017-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光学光电子投研知识库建设的上下文与 token
-meta_description: 光学光电子投研知识库建设的上下文与 token：光学光电子投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 光学光电子、投研知识库建设与治理、上下文与 token
+meta_title: FastGPT光学光电子：投研知识库建上下文与Token
+meta_description: 围绕协会跨页表头、供应商产能截图、季度简报与专利公报，拆解FastGPTmaxContext、quoteMaxToken、maxResponse的预算博弈，并给出日志报文核验与回归方法。
+keywords: FastGPT, 光学光电子, 投研知识库建设与治理, FastGPT上下文与Token, messages, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

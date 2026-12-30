@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Pre-Departure Training and Overseas Safety: Tr
 slug: /en/industry/education-d006-c047-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Tool Calls | Progress
-meta_description: Study Abroad Safety: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation: Pre-Departure Record Verification
+meta_description: Engineering guide to FastGPT tool-call nodes for pre-departure training records: heterogeneous document conflicts, functionCall gating, sandbox limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training Records and Overseas Safety Verification, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Pre-Departure Training and Overseas Safety: Track Progress and Check Statistics

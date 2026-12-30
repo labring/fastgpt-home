@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的资料版本与变更维护：对话日志�
 slug: /zh/industry/education-d005-c039-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜会话记录·版本维护
-meta_description: 围绕考务组织与违纪处理的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT考务组织与违纪处理：资料版本变更对话日志审计
+meta_description: 围绕考务组织与违纪处理资料版本与变更维护核心单据与跨表冲突，剖析FastGPT在chatId与total上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 资料版本与变更维护, FastGPT对话日志审计, chatId, total
 ---
 
 # 考务组织与违纪处理的资料版本与变更维护：对话日志与审计

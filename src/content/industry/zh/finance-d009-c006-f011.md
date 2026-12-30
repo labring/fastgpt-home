@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c006-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 中药研报检索的文档解析与分块
-meta_description: 中药研报检索的文档解析与分块：中药研报检索的文档解析与分块，涵盖配置与验证建议。
-keywords: 中药、研报检索与问答、文档解析与分块
+meta_title: 中药研报检索问答：FastGPT文档解析分块
+meta_description: 围绕药典标准、炮制规范、临床指南、检测报告与溯源档案，解析跨页表头、废止条款、别名剂量冲突，结合FastGPT分块参数、索引三态与日志核验给出落地方案。
+keywords: FastGPT, 中药, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

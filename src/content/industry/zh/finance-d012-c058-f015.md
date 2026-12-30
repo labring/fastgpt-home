@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c058-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小金属营销内容的部署与升级
-meta_description: 小金属营销内容的部署与升级：小金属营销内容的部署与升级，涵盖配置与验证建议。。。
-keywords: 小金属、营销内容与获客、部署与升级
+meta_title: 小金属营销内容获客：FastGPT私有部署升级
+meta_description: 围绕现货价格表、供需报告、政策文件与企业披露PDF的口径冲突，拆解FastGPT私有化镜像编排、数据存储依赖、沙盒收敛及历史迁移的排障验证路径。
+keywords: FastGPT, 小金属, 营销内容与获客, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

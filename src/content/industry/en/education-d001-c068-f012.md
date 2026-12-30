@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Journal Review, Proofreading and Editor
 slug: /en/industry/education-d001-c068-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Parsing | Evidence
-meta_description: Journal Editing: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Journal Review Records
+meta_description: Field conflicts across review forms and print proofs, FastGPT parsing pipeline states, chunkSplitter and chunkSize trade-offs, and log-driven verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Three-Stage Review and Proofreading Quality Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Journal Review, Proofreading and Editorial Quality: Find Supporting Evidence

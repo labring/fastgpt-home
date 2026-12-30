@@ -3,10 +3,11 @@ title: 幼儿园保育一日生活管理的异常追溯与人工复核：引用�
 slug: /zh/industry/education-d007-c001-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园保育一日生活管理｜引用溯源·异常追溯
-meta_description: 围绕幼儿园保育一日生活管理的异常追溯与人工复核，说明引用来源与溯源的配置前提与核对动作，结合一日生活安排表、晨午检记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园保育异常追溯与人工复核：FastGPT引用溯源参数调优
+meta_description: 针对保育一日生活管理中的晨午检异常汇总与交接班记录追溯，剖析FastGPT检索节点quoteList输出机制与quoteMaxToken、limit的配比权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园保育一日生活管理, 异常追溯与人工复核, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 幼儿园保育一日生活管理的异常追溯与人工复核：引用来源与溯源

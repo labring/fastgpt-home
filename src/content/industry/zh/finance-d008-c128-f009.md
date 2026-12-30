@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c128-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航运港口智能尽调报告的引用来源与溯源
-meta_description: 航运港口智能尽调报告的引用来源与溯源：航运港口智能尽调报告的引用来源与溯源，涵盖配置与验证建议
-keywords: 航运港口、智能尽调报告、引用来源与溯源
+meta_title: 航运港口智能尽调报告：FastGPT引用溯源
+meta_description: 围绕港口台账、船期、舱单、水文与政策公告的异构冲突，拆解FastGPT引用数组、裁剪参数、空结果阻断及接口溯源核验方法，拆解quoteList与detail参数权衡与运行日志排障闭环。
+keywords: FastGPT, 航运港口, 智能尽调报告, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

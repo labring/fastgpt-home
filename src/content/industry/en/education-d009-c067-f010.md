@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Peer Review Organization: Handle Mu
 slug: /en/industry/education-d009-c067-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Citations | Multilingual
-meta_description: Peer Review: review citations for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Multilingual Peer Review
+meta_description: Engineering guide for FastGPT retrieval nodes in peer review: quoteList, similarity, quoteMaxToken, limit, detail, responseData; empty-array blocking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Peer Review Organization: Handle Multilingual Materials and Terminology

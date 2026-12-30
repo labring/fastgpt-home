@@ -3,10 +3,11 @@ title: 教师资格考试与认定的资料版本与变更维护：对话日志�
 slug: /zh/industry/education-d005-c056-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜会话记录·版本维护
-meta_description: 围绕教师资格考试与认定的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT教师资格考试与认定：资料版本变更对话日志审计
+meta_description: 教师资格认定涉及笔试面试成绩、普通话证书与体检表多源核验，FastGPT对话审计接口按chatId分页拉取消息明细，需权衡total消息条目与独立会话数，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 资料版本与变更维护, FastGPT对话日志审计, MONGODB_URI, responseChatItemId
 ---
 
 # 教师资格考试与认定的资料版本与变更维护：对话日志与审计

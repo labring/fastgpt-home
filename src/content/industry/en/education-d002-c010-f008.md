@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Timetables and After-School Scheduling:
 slug: /en/industry/education-d002-c010-f008
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Workflows | Checks
-meta_description: School Timetables: review workflows for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT DAG Orchestration for Timetable Reconciliation
+meta_description: Engineering guide to FastGPT DAG workflows for timetable reconciliation: multi-source field conflicts, typed variable contracts, deterministic branch.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Timetable and After-School Service Schedule Reconciliation, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Timetables and After-School Scheduling: Compare Documents and Locate Differences

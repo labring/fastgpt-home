@@ -3,10 +3,11 @@ title: 成绩录入与学分认定的多语资料与术语处理：模型接入�
 slug: /zh/industry/education-d009-c020-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 成绩录入与学分认定｜模型配置·多语术语
-meta_description: 围绕成绩录入与学分认定的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合成绩单、缓考申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT成绩录入与学分认定：多语资料术语模型接入配置
+meta_description: 聚焦成绩单、缓考申请与学分认定表的跨表字段冲突，拆解FastGPT五类模型绑定、maxContext与toolChoice权衡，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成绩录入与学分认定, 多语资料与术语处理, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 成绩录入与学分认定的多语资料与术语处理：模型接入与配置

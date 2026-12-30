@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c034-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 医疗器械融资日报的文档解析与分块
-meta_description: 医疗器械融资日报的文档解析与分块：医疗器械融资日报的文档解析与分块，涵盖配置与验证建议
-keywords: 医疗器械、融资日报、文档解析与分块
+meta_title: 医疗器械融资日报：FastGPT文档解析分块
+meta_description: 围绕注册证、临床试验报告、医保目录与厂商公告，拆解扫描遮挡、跨页表头、条款并存及编号冲突下的FastGPT解析链路、chunkSize权衡与日志核验方法。
+keywords: FastGPT, 医疗器械, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

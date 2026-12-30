@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Grade Entry and Credit Recognit
 slug: /en/industry/education-d006-c020-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Chat Records | Progress
-meta_description: Grades and Credits: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Grade and Credit Verification
+meta_description: Engineering guide to FastGPT conversation audit APIs for grade entry and credit recognition: chatId pagination, detail traceability, MONGODB_URI isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition Workflows, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Grade Entry and Credit Recognition: Track Progress and Check Statistics

@@ -3,10 +3,11 @@ title: 研究生招生复试录取的异常追溯与人工复核：表单与交�
 slug: /zh/industry/education-d007-c024-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生招生复试录取｜表单交互·异常追溯
-meta_description: 围绕研究生招生复试录取的异常追溯与人工复核，说明表单与交互的配置前提与核对动作，结合复试方案、考生成绩表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生复试录取异常追溯：FastGPT表单交互与人工复核工程
+meta_description: 研招复试录取中，考生资格核验与调剂名单跨表冲突频发。基于FastGPT工作流表单节点formInput与formInputResult机制，结合代码沙盒与HTTP查验。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生招生复试录取, 异常追溯与人工复核, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 研究生招生复试录取的异常追溯与人工复核：表单与交互

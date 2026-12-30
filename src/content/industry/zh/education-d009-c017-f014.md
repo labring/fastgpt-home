@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的多语资料与术语处理：模型�
 slug: /zh/industry/education-d009-c017-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜模型配置·多语术语
-meta_description: 围绕本科专业设置与动态调整的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT本科专业设置与动：模型接入配置实操
+meta_description: 聚焦专业设置申请表与培养方案跨单据核对，剖析FastGPT语言、向量、重排模型职责绑定与maxContext、toolChoice参数制约，给出私有化部署下日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 多语资料与术语处理, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 本科专业设置与动态调整的多语资料与术语处理：模型接入与配置

@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的多语资料与术语处�
 slug: /zh/industry/education-d009-c016-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜工作流·多语术语
-meta_description: 围绕学校安全隐患排查与校园事件上报的多语资料与术语处理，说明工作流编排的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校安全隐患排查：工作流编排实操
+meta_description: 针对学校安全排查与事件上报中多语资料与术语处理，剖析FastGPT工作流编排在DAG路由、变量契约与交互节点上的工程权衡，并给出日志排障与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 多语资料与术语处理, FastGPT工作流编排, variables, selectResult
 ---
 
 # 学校安全隐患排查与校园事件上报的多语资料与术语处理：工作流编

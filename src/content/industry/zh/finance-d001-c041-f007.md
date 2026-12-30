@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d001-c041-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 名单筛查KYC 的工作流编排
-meta_description: 名单筛查KYC 的工作流编排：名单筛查KYC 的工作流编排，涵盖配置与验证建议。
-keywords: 名单筛查、KYC 与反洗钱资料核验、工作流编排
+meta_title: 名单筛查KYC 反洗钱资料核验：FastGPT工作流编排
+meta_description: 围绕制裁全量包、PEP清单、涉恐实体及内部筛查报告，解析音译别名、国籍代码、证件格式与版本冲突，结合FastGPT状态挂起、variables契约与确定性路由权衡。
+keywords: FastGPT, 名单筛查, KYC 与反洗钱资料核验, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

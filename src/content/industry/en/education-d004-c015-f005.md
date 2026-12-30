@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for School Mental Health Screening an
 slug: /en/industry/education-d004-c015-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Conversation | Handover
-meta_description: Student Mental Health: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue: Screening Referral Architecture
+meta_description: FastGPT multi-turn dialogue for psychological screening referral: field conflicts, memory truncation, variable pinning, prompt assembly, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Psychological Screening Referral, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for School Mental Health Screening and Referrals: Draft Materials and Hand Over Responsibilities

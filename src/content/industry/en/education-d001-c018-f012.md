@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Undergraduate Curriculum Planning: Find
 slug: /en/industry/education-d001-c018-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Parsing | Evidence
-meta_description: Program Revision: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Curriculum Evidence Queries
+meta_description: Engineering guide to FastGPT document parsing, chunkSize and chunkSplitter tuning, indexing state transitions, and regression checks for heterogeneous checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Evidence Queries, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Undergraduate Curriculum Planning: Find Supporting Evidence

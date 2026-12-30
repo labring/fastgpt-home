@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c003-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专业连锁智能尽调报告的模型接入与配置
-meta_description: 专业连锁智能尽调报告的模型接入与配置：专业连锁智能尽调报告的模型接入与配置，涵盖配置与验证建议
-keywords: 专业连锁、智能尽调报告、模型接入与配置
+meta_title: 专业连锁智能尽调报告：FastGPT模型接入配置
+meta_description: 面向门店报表、补货单、会员流水与商圈调研的字段错位、时序冲突治理，剖析FastGPT在maxContext与quoteMaxToken上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 专业连锁, 智能尽调报告, FastGPT模型接入配置, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

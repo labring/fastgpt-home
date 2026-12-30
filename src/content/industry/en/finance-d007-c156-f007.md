@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c156-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Black Appliance Profit Margins
-meta_description: Workflow Orchestration for Black Appliance Profit Margins
+meta_title: FastGPT Black Appliance Yield Workflow Architecture Guide
+meta_description: Production FastGPT workflow architecture for black appliance yield reporting: covers multi-source field conflict mitigation, DAG scheduling, variable type.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Black Appliance Yield Reporting, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Black Appliance Profit Margins

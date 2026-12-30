@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c044-f005
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Conversation and Prompting for Commercial
-meta_description: Multi-turn Conversation and Prompting for Commercial Property Financial Report Analysis
+meta_title: FastGPT Multi-Turn Prompts for Commercial Property
+meta_description: Production FastGPT architecture for commercial property financial analysis: multi-turn context control, variable binding, and field-level validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Property Financial Report Analysis, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Conversation and Prompting for Commercial Property Financial Report Analysis

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Exam Question Setting and Grading: Tr
 slug: /en/industry/education-d006-c011-f015
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Retrieval | Progress
-meta_description: School Exams: review retrieval for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for Exam Question Setting and Grading
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Question Setting and Grading Progress Records, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Exam Question Setting and Grading: Track Progress and Check Statistics

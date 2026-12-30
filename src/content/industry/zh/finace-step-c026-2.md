@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c026-2
 page_type: 行业作业环节页
 article_section: 信托
 is_part_of: FastGPT 技术中心
-meta_title: 家族信托的确认现金、金融资产、股权等财产的装入路径：哪一部分能交给系统
-meta_description: 家族信托的确认现金、金融资产、股权等财产的装入路径：哪一部分能交给系统：家族信托的确认现金、金融资产、股权等财产的装入路径：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 家族信托、信托、环节2
+meta_title: 家族信托财产装入路径的工作流编排与FastGPT参数边界
+meta_description: 围绕家族信托确认现金、金融资产、股权等财产的装入路径核心单据与跨表冲突，拆解FastGPTselectResult与formInputResult参数权衡与运行日志排障闭环。
+keywords: FastGPT, 家族信托, 确认现金、金融资产、股权等财产的装入路径, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

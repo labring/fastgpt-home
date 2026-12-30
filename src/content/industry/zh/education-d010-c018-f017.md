@@ -3,10 +3,11 @@ title: 本科培养方案修订的部署运维与应用交接：部署与升级
 slug: /zh/industry/education-d010-c018-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 本科培养方案修订｜部署升级·运维交接
-meta_description: 围绕本科培养方案修订的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合培养方案、课程大纲确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科培养方案修订部署升级：FastGPT私有化集群迁移与排障
+meta_description: 聚焦培养方案修订中课程矩阵与学分结构跨表冲突，剖析FastGPT私有化集群跨版本升级时主服务、插件与OpenSandbox镜像对齐，详解部署与升级参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科培养方案修订, 部署运维与应用交接, FastGPT私有部署升级, fastAgent, OpenSandbox
 ---
 
 # 本科培养方案修订的部署运维与应用交接：部署与升级

@@ -3,10 +3,11 @@ title: 国家重点研发计划项目申报的问答受理与缺项补问：HTTP
 slug: /zh/industry/education-d003-c057-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 国家重点研发计划项目申报｜接口调用·缺项补问
-meta_description: 围绕国家重点研发计划项目申报的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合项目申报书、预算申报书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国家重点研发计划：HTTP接口集成实操
+meta_description: 围绕国家重点研发计划项目申报问答受理与缺项补问业务单据与跨表冲突，剖析FastGPT在variables与responseData上的参数权衡，给出运行日志定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国家重点研发计划项目申报, 问答受理与缺项补问, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 国家重点研发计划项目申报的问答受理与缺项补问：HTTP 接口

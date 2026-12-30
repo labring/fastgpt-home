@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Public Vocational Skills Level Assessment: Han
 slug: /en/industry/education-d003-c034-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Tool Calls | Intake
-meta_description: Skills Certification: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for Vocational Q&A Intake
+meta_description: FastGPT field drift, non-standard OCR payloads, and async snapshot gaps erode Q&A intake. Covers required-parameter locks, dynamic Authorization variables.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Q&A Intake and Missing-Field Follow-Up in Vocational, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Public Vocational Skills Level Assessment: Handle Questions and Collect Missing Information

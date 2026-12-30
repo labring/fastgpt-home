@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c095-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 热力投研知识库建设的文档解析与分块
-meta_description: 热力投研知识库建设的文档解析与分块：热力投研知识库建设的文档解析与分块，涵盖配置与验证建议
-keywords: 热力、投研知识库建设与治理、文档解析与分块
+meta_title: 热力投研知识库建设治理：FastGPT文档解析分块
+meta_description: 面向管网监测、能耗结算、监管台账与缴费记录，拆解跨页表头、印章遮挡、口径冲突及编码错位下的FastGPT分块参数权衡、三态索引链路与日志排障验证。
+keywords: FastGPT, 热力, 投研知识库建设与治理, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

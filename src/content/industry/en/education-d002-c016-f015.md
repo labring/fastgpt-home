@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Safety Inspections and Incident Repor
 slug: /en/industry/education-d002-c016-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Retrieval | Checks
-meta_description: Campus Safety: review retrieval for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for School Safety Inspection
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing similarity constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Inspection Reconciliation and Campus Incident, FastGPT RAG Retrieval, similarity, searchMode, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Safety Inspections and Incident Reporting: Compare Documents and Locate Differences

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c018-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding of Optical Module Yield Rates
-meta_description: Sharing and Embedding of Optical Module Yield Rates
+meta_title: FastGPT Optical Module Report Sharing & Embedding Guide
+meta_description: Production architecture guide for FastGPT optical module yield report sharing, covering multi-source data conflict risks, unauthenticated share boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Optical Module Yield Report Sharing and, FastGPT Share & Web Embed, customUid, chatId, enterprise RAG
 ---
 
 # Sharing and Embedding of Optical Module Yield Rates

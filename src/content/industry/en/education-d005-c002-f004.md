@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Kindergarten Play Activity Organization: Ma
 slug: /en/industry/education-d005-c002-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Vector Indexes | Versions
-meta_description: Kindergarten Play: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Versioned Activity Records
+meta_description: Cross-table field conflicts in game observation records and area plans constrain chunk granularity, FastGPT training queues, and pgvector mapping diagnostics.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game Activity Records, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Kindergarten Play Activity Organization: Maintain Document Versions and Changes

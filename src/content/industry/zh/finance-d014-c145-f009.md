@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c145-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通信设备财报分析的引用来源与溯源
-meta_description: 通信设备财报分析的引用来源与溯源：通信设备财报分析的引用来源与溯源，涵盖配置与验证建议
-keywords: 通信设备、财报分析与报告生成、引用来源与溯源
+meta_title: 通信设备财报分析报告生成：FastGPT引用溯源
+meta_description: 面向集采公告、白皮书、3GPP标准与运维日志的扫描件、跨页表头及版本冲突，剖析FastGPT在quoteList与detail上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 通信设备, 财报分析与报告生成, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

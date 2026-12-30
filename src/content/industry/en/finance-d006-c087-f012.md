@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c087-f012
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Auto Parts Investment
-meta_description: Model Access and Configuration for Auto Parts Investment Research Knowledge Base Construction
+meta_title: FastGPT Architecture Guide for Automotive Parts Investment
+meta_description: Production-grade FastGPT architecture guide for automotive parts investment research knowledge bases, covering heterogeneous document conflict boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automotive Parts Investment Research Knowledge Bases, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Auto Parts Investment Research Knowledge Base Construction

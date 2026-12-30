@@ -3,10 +3,11 @@ title: 幼儿园卫生保健与膳食管理的资料版本与变更维护：引�
 slug: /zh/industry/education-d005-c003-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园卫生保健与膳食管理｜引用溯源·版本维护
-meta_description: 围绕幼儿园卫生保健与膳食管理的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合膳食食谱、食品留样记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园卫生保健膳食资料溯源：FastGPT引用数组与参数调优
+meta_description: 针对膳食食谱、留样记录与健康检查表的跨单据核对痛点，剖析FastGPT检索节点quoteList输出机制与quoteMaxToken、limit，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园卫生保健与膳食管理, 资料版本与变更维护, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 幼儿园卫生保健与膳食管理的资料版本与变更维护：引用来源与溯源

@@ -3,10 +3,11 @@ title: HTTP Integrations for Student Discipline and Appeals: Track Progress and 
 slug: /en/industry/education-d006-c023-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | HTTP | Progress
-meta_description: Student Appeals: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Disciplinary Appeal Reconciliation
+meta_description: Field conflicts and non-standard payloads across disciplinary decisions and appeal reviews, FastGPT HTTP node auth and payload constraints checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Processing, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Student Discipline and Appeals: Track Progress and Check Statistics

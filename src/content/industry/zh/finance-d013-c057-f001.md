@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c057-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小家电融资日报的HTTP 接口与外部系统
-meta_description: 小家电融资日报的HTTP 接口与外部系统：小家电融资日报的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 小家电、融资日报、HTTP 接口与外部系统
+meta_title: 小家电融资日报：FastGPTHTTP接口集成
+meta_description: 聚焦小家电产品参数、电商销售、检测认证、协会监测与投研报告，梳理FastGPT工作流HTTP节点鉴权、变量绑定、分页幂等及假成功识别的排障验证方法。
+keywords: FastGPT, 小家电, 融资日报, FastGPTHTTP接口集成, responseData, variables
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

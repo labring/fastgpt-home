@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Enterprise Employee Skills Assessment: Find 
 slug: /en/industry/education-d001-c035-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Retrieval | Evidence
-meta_description: Employee Skills: review retrieval for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for Enterprise skills Evaluation
+meta_description: Cross-table field conflicts, multi-path retrieval parameters, and runtime verification for enterprise skills evaluation evidence queries on FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise skills Evaluation Evidence Retrieval, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Enterprise Employee Skills Assessment: Find Supporting Evidence

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c023-f005
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Military
-meta_description: Multi-turn Dialogue and Prompt Engineering for Military Electronic Financing Daily Reports
+meta_title: FastGPT Multi-Turn Prompts for Defense Electronics Financing
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing messages constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Defense Electronics Financing Daily Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Military Electronic Financing Daily Reports

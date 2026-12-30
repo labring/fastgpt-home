@@ -3,10 +3,11 @@ title: Forms and User Interaction for College Entrance Exam Application Eligibil
 slug: /en/industry/education-d008-c051-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Forms | Access
-meta_description: Entrance Exam Eligibility: review forms for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Interactive Form Nodes for General College Entrance
+meta_description: Engineering guide for FastGPT form nodes in exam registration: cross-table field conflicts, formInput state machine, validation constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, General College Entrance Examination Registration Qualification Re, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for College Entrance Exam Application Eligibility: Manage Authorized Access and External Services

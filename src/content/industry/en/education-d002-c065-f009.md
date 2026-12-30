@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Laboratory Hazardous Chemical Purchasing and R
 slug: /en/industry/education-d002-c065-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | Tool Calls | Checks
-meta_description: Lab Chemicals: review tool calls for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Calling for Lab Reagent Reconciliation
+meta_description: Covers FastGPT tool calling & plugins in enterprise workloads, detailing functionCall constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Hazardous Chemical Procurement Reconciliation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Laboratory Hazardous Chemical Purchasing and Records: Compare Documents and Locate Differences

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c021-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for General Comprehensive
-meta_description: Vector Models and Indexing for General Comprehensive Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Multi-Source Due Diligence
+meta_description: Covers unstructured due diligence document fragmentation risks, FastGPT dual-store indexing architecture, field-level validation checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Source Due Diligence Knowledge Bases on FastGPT, FastGPT Vector Indexing, PG_URL, defaultToken, enterprise RAG
 ---
 
 # Vector Models and Indexing for General Comprehensive Intelligent Due Diligence Reports

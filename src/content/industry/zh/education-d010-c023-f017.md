@@ -3,10 +3,11 @@ title: 学生处分与申诉处理的部署运维与应用交接：部署与升�
 slug: /zh/industry/education-d010-c023-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 学生处分与申诉处理｜部署升级·运维交接
-meta_description: 围绕学生处分与申诉处理的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合违纪事实材料、处分决定书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生处分申诉系统部署升级：FastGPT私有化迁移与排障
+meta_description: 聚焦处分决定书与申诉书跨单据核对，剖析FastGPT私有化升级中MONGODB_URI快照、OpenSandbox镜像对齐与迁移脚本手动触发顺序，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生处分与申诉处理, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 学生处分与申诉处理的部署运维与应用交接：部署与升级

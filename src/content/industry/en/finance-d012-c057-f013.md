@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c057-f013
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Small Home
-meta_description: Knowledge Base Retrieval and Recall for Small Home Appliance Marketing Content
+meta_title: FastGPT RAG Retrieval for Small Home Appliance Marketing
+meta_description: Production guide for FastGPT retrieval in small home appliance marketing: resolve model identifier conflicts, tune multi-route recall, manage citation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Small Home Appliance Marketing Content, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Small Home Appliance Marketing Content

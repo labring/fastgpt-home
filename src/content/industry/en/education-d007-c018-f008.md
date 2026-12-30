@@ -3,10 +3,11 @@ title: Workflow Orchestration for Undergraduate Curriculum Planning: Trace Excep
 slug: /en/industry/education-d007-c018-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Workflows | Review
-meta_description: Program Revision: review workflows for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Curriculum Revision
+meta_description: Field conflicts across curriculum documents, FastGPT DAG routing trade-offs, node contracts, and log-level regression checks for anomaly tracing and manual.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Anomaly Tracing and Manual Review, FastGPT Workflow Orchestration, variables, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Undergraduate Curriculum Planning: Trace Exceptions and Review Results

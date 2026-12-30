@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c121-f015
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Refractory Materials Marketing
-meta_description: Deployment and Upgrade for Refractory Materials Marketing Content and Customer Acquisition
+meta_title: FastGPT Deployment and Upgrade Architecture for Refractory
+meta_description: Production-grade FastGPT architecture for refractory marketing: unify heterogeneous document parsing, isolate state storage, align sandbox versions.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Refractory Marketing Content Workflows, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Refractory Materials Marketing Content and Customer Acquisition

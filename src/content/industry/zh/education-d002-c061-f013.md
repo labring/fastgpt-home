@@ -3,10 +3,11 @@ title: 科研成果登记与知识产权管理的材料核对与差异定位：�
 slug: /zh/industry/education-d002-c061-f013
 page_type: 行业问题页
 application_area: education
-meta_title: 科研成果登记与知识产权管理｜文件权限·材料核对
-meta_description: 围绕科研成果登记与知识产权管理的材料核对与差异定位，说明权限与数据隔离的配置前提与核对动作，结合成果登记表、专利交底书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研成果登记与知：权限数据隔离实操
+meta_description: 高校技术转移场景下，成果登记表与专利交底书跨源核对常因权属字段冲突、扫描件非标格式而错判。FastGPT以teamId与tmbId隔离工作空间，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研成果登记与知识产权管理, 材料核对与差异定位, FastGPT权限数据隔离, teamId, tmbId
 ---
 
 # 科研成果登记与知识产权管理的材料核对与差异定位：权限隔离

@@ -3,10 +3,11 @@ title: 职业院校专业设置备案的授权访问与对外服务：多轮对�
 slug: /zh/industry/education-d008-c028-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校专业设置备案｜多轮对话·授权访问
-meta_description: 围绕职业院校专业设置备案的授权访问与对外服务，说明多轮对话与提示词的配置前提与核对动作，结合专业设置备案表、人才需求论证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校专业设置备案：授权访问对外多轮对话编排
+meta_description: 聚焦专业设置备案表与师资设备清单跨表冲突，拆解FastGPT记忆轮数截取与variables固化主键的权衡，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校专业设置备案, 授权访问与对外服务, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 职业院校专业设置备案的授权访问与对外服务：多轮对话与提示词

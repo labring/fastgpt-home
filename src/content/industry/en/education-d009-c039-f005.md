@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Exam Organization and Misconduct 
 slug: /en/industry/education-d009-c039-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Conversation | Multilingual
-meta_description: Exam Administration: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Exam Violation Handling Architecture
+meta_description: Architecture guide for FastGPT multi-turn exam violation handling: cross-document field conflicts, memory window and variable anchoring trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Operations and Violation Handling, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Exam Organization and Misconduct Handling: Handle Multilingual Materials and Terminology

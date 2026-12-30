@@ -3,10 +3,11 @@ title: Deployment and Upgrades for School Timetables and After-School Scheduling
 slug: /en/industry/education-d010-c010-f017
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Upgrades | Operations
-meta_description: School Timetables: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Timetabling Deployment and Upgrade Guide
+meta_description: FastGPT cross-source field conflicts pollute scheduling engine inputs. Private cluster image alignment, OpenSandbox and fastAgent migration ordering.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Timetabling and After-School Scheduling Handover, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for School Timetables and After-School Scheduling: Coordinate Operations and Application Handover

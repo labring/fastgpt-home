@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Sino-Foreign Education Establishment and An
 slug: /en/industry/education-d001-c048-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Vector Indexes | Evidence
-meta_description: Joint Education: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Cooperative Education Filings
+meta_description: Chunking, multi-vector mapping, and index state transitions in FastGPT for OCR-degraded filing documents, with log-level verification and recall drift.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Filings, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for Sino-Foreign Education Establishment and Annual Reports: Find Supporting Evidence

@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的问答受理与缺项补问：工具调�
 slug: /zh/industry/education-d003-c014-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜工具调用·缺项补问
-meta_description: 围绕学校德育与班主任工作的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校德育与班主任工作：问答受理缺项工具调用插件
+meta_description: 聚焦德育与班主任单据中主题班会方案、家访记录等跨表冲突与脏数据，拆解FastGPT工具调用节点必填约束、toolChoice与OpenSandbox边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 学校德育与班主任工作的问答受理与缺项补问：工具调用与插件

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c007-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 乳制品营销内容的多轮对话与提示词
-meta_description: 乳制品营销内容的多轮对话与提示词：乳制品营销内容的多轮对话与提示词，涵盖配置与验证建议
-keywords: 乳制品、营销内容与获客、多轮对话与提示词
+meta_title: 乳制品营销内容获客：FastGPT多轮对话编排
+meta_description: 围绕产销月报、季度财报、质检报告与零售监测的字段冲突，拆解FastGPT记忆截取、变量固化与上下文污染权衡，给出日志核验与回归路径。
+keywords: FastGPT, 乳制品, 营销内容与获客, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

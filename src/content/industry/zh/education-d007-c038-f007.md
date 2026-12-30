@@ -3,10 +3,11 @@ title: 继续教育学时认定的异常追溯与人工复核：对话日志与�
 slug: /zh/industry/education-d007-c038-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 继续教育学时认定｜会话记录·异常追溯
-meta_description: 围绕继续教育学时认定的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合课程备案表、学习证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 继续教育学时认定异常追溯人工复核：FastGPT对话日志审计
+meta_description: 针对学时认定中课程科目归属、学习证据核验与档案同步的脏数据痛点，拆解FastGPT对话审计接口的chatId、responseChatItemId，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 继续教育学时认定, 异常追溯与人工复核, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 继续教育学时认定的异常追溯与人工复核：对话日志与审计

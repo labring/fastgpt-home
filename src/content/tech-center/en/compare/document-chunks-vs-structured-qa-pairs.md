@@ -4,11 +4,12 @@ slug: /en/compare/document-chunks-vs-structured-qa-pairs
 page_type: matrix
 source: https://doc.fastgpt.io/guide/build/workflow/nodes/dataset_search
 source_type: 深度场景内容
-meta_title: Chunked Documents vs QA Pairs for Knowledge
-meta_description: Compare FastGPT chunked source documents with structured QA pairs, covering fields, workflows, traceability, review, and maintenance boundaries.
+meta_title: FastGPT Chunked Documents vs Structured QA Pairs
+meta_description: Compare FastGPT chunkSize source document ingestion with structured QA pairs across citation traceability, review workflows, and knowledge maintenance.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-matrix-03","article_id":"W22-matrix-03-en","language":"en","content_type":"matrix","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"document-chunks-vs-structured-qa-pairs","source_file":"决策矩阵-W22/英文/W22-matrix-03-en.md","sha256":"d6eeff14e03ed320f1d7e0cae654b83a009b4f670d06442e2d476c78052c8ac4","meta_title":"Chunked Documents vs QA Pairs for Knowledge","meta_description":"Compare FastGPT chunked source documents with structured QA pairs, covering fields, workflows, traceability, review, and maintenance boundaries.","paired_zh_sha256":"f1878648885225d6b34f9d7c93ce8d6e3ee5bf95a14eda9d133f12aaa34b5cc8"},"editorial_notes":["**Source**: \"Chunked Source Documents vs. Structured QA Pairs in Enterprise Knowledge Organization Matrix\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, chunked source documents, structured QA pairs, chunkSize, knowledge base organization, RAG data prep
 ---
 
 # Chunked Source Documents vs. Structured QA Pairs in Enterprise Knowledge Organization Matrix

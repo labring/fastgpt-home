@@ -9,6 +9,7 @@ meta_description: FastGPT以content_extract节点读取含噪声留言，输出�
 delivery_metadata: {"source_front_matter":{"task_id":"W23-matrix-06","article_id":"W23-matrix-06-zh","language":"zh","content_type":"matrix","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"multi-issue-ticket-split-dedup-and-live-agent-handover-matrix","source_file":"决策矩阵-W23/中文/W23-matrix-06-zh.md","sha256":"c5fb886816e1a50bc5c5ee72e9133f6dac93480bb8734395ee4c867d3cb484bb","meta_title":"FastGPT政务工单拆单查重与转人工交接","meta_description":"FastGPT以content_extract节点读取含噪声留言，输出独立诉求文本，并据此划定一信多诉拆单、同地点重复投诉查重及转人工已核验字段交接三类路径的选型边界与维护责任。","suggested_path":"/customers/multi-issue-ticket-split-dedup-and-live-agent-handover-matrix","length":"1695","length_unit":"叙述汉字"},"editorial_notes":["**来源说明**：本文《FastGPT政务工单与在线客服流转矩阵：一信多诉拆单、同地点重复投诉查重及转人工已核验字段交接》依据 FastGPT v4.18.3 对应官方文档及官方发布资料于 2026-12-21 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, 政务工单拆单, 一信多诉拆分, 重复投诉查重, 在线客服转人工交接, 自动化工作流
 ---
 
 # FastGPT政务工单与在线客服流转矩阵：一信多诉拆单、同地点重复投诉查重及转人工已核验字段交接

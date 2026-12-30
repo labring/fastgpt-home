@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d004-c051-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 处罚案例合规的引用来源与溯源
-meta_description: 处罚案例合规的引用来源与溯源：处罚案例合规的引用来源与溯源，涵盖配置与验证建议。
-keywords: 处罚案例、合规与内部制度问答、引用来源与溯源
+meta_title: 处罚案例合规内部制度问答：FastGPT引用溯源
+meta_description: 围绕处罚决定书、监管通报与内部记录的文号冲突、条款废止及主体别名问题，拆解FastGPT引用数组、裁剪阈值与条数配比的权衡，并给出日志核验与回归方法。
+keywords: FastGPT, 处罚案例, 合规与内部制度问答, FastGPT引用溯源, detail, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

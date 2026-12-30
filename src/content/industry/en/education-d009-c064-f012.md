@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for University Laboratory Safety Classifica
 slug: /en/industry/education-d009-c064-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Parsing | Multilingual
-meta_description: Lab Safety Categories: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Lab Safety Documents
+meta_description: FastGPT parsing and chunking for laboratory safety classification: cross-page header binding, seal-region suppression, chunkSize and chunkSplitter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Lingual Laboratory Safety Classification Corpora, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for University Laboratory Safety Classification: Handle Multilingual Materials and Terminology

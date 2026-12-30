@@ -3,10 +3,11 @@ title: HTTP Integrations for Technical College Program Management: Maintain Docu
 slug: /en/industry/education-d005-c032-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | HTTP | Versions
-meta_description: Technical Colleges: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes: Student Record Versioning Architecture
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational School Record Versioning and Change Maintenance, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Technical College Program Management: Maintain Document Versions and Changes

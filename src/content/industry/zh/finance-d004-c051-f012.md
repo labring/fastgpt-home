@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d004-c051-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 处罚案例合规的模型接入与配置
-meta_description: 处罚案例合规的模型接入与配置：处罚案例合规的模型接入与配置，涵盖配置与验证建议。
-keywords: 处罚案例、合规与内部制度问答、模型接入与配置
+meta_title: 处罚案例合规内部制度问答：FastGPT模型接入配置
+meta_description: 围绕监管处罚通报、决定书扫描件、内部记录与制度条款冲突，拆解FastGPT五类模型绑定、上下文参数、私有部署兼容性及日志回归核验方法。
+keywords: FastGPT, 处罚案例, 合规与内部制度问答, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

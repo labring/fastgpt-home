@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c024-f015
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Agrochemical Product Yield Rates
-meta_description: Deployment and Upgrade for Agrochemical Product Yield Rates
+meta_title: FastGPT Deployment and Upgrade Guide for Agrochemical
+meta_description: Production-grade FastGPT architecture guidance for agrochemical yield reporting, covering multi-source document parsing, private deployment orchestration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Agrochemical Yield Reporting Workflows, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Agrochemical Product Yield Rates

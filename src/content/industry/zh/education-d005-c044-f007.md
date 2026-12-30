@@ -3,10 +3,11 @@ title: 培训机构教务排课与消课的资料版本与变更维护：对话�
 slug: /zh/industry/education-d005-c044-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构教务排课与消课｜会话记录·版本维护
-meta_description: 围绕培训机构教务排课与消课的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合课表、消课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT培训机构教务排课：对话日志审计实操
+meta_description: 聚焦课表、消课记录与调课申请的多源冲突，拆解FastGPT对话审计接口的chatId分页、total消息计数与detail引用快照机制，给出共库I/O争抢与合规抽检的排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构教务排课与消课, 资料版本与变更维护, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 培训机构教务排课与消课的资料版本与变更维护：对话日志与审计

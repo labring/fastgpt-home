@@ -3,10 +3,11 @@ title: Context and Token Budgets for Compulsory Education Dropout Prevention: Co
 slug: /en/industry/education-d002-c009-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Context & Tokens | Checks
-meta_description: Dropout Prevention: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Budgets for Dropout-Risk Reconciliation
+meta_description: Field conflicts and heterogeneous records erode context assembly in FastGPT. Token budgets, truncation limits, and log-driven regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Dropout-Risk Material Reconciliation in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Compulsory Education Dropout Prevention: Compare Documents and Locate Differences

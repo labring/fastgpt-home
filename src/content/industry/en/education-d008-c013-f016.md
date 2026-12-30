@@ -3,10 +3,11 @@ title: Forms and User Interaction for School Teacher Training Credits: Manage Au
 slug: /en/industry/education-d008-c013-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Forms | Access
-meta_description: Teacher Credits: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms and Interaction for Teacher Credit Management
+meta_description: FastGPT formInput and userSelect nodes for teacher training credit intake: cross-document field conflicts, sandbox validation, session recovery.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Teacher Training Credit Management, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for School Teacher Training Credits: Manage Authorized Access and External Services

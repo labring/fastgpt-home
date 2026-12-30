@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Peer Review Organization: Find Supporting Ev
 slug: /en/industry/education-d001-c067-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Retrieval | Evidence
-meta_description: Peer Review: review retrieval for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval Architecture for Peer Review Evidence
+meta_description: Cross-table field conflicts, OCR noise, and multi-path recall trade-offs in FastGPT knowledge base retrieval for journal peer review, with parameter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Evidence Queries, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Peer Review Organization: Find Supporting Evidence

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c084-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水处理财报分析的文档解析与分块
-meta_description: 水处理财报分析的文档解析与分块：水处理财报分析的文档解析与分块，涵盖配置与验证建议
-keywords: 水处理、财报分析与报告生成、文档解析与分块
+meta_title: 水处理财报分析报告生成：FastGPT文档解析分块
+meta_description: 围绕水质监测日报、运营台账、可研报告与标准文本，梳理跨页表格、印章扫描件、版本错位及实体对齐问题，结合 FastGPT 分块参数、索引状态与日志核验给出实施方法。
+keywords: FastGPT, 水处理, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

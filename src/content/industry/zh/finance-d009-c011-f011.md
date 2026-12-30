@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c011-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 休闲食品研报检索的文档解析与分块
-meta_description: 休闲食品研报检索的文档解析与分块：休闲食品研报检索的文档解析与分块，涵盖配置与验证建议
-keywords: 休闲食品、研报检索与问答、文档解析与分块
+meta_title: 休闲食品研报检索问答：FastGPT文档解析分块
+meta_description: 聚焦产销监测、报价表、电商脱敏数据与上市公司公告，拆解跨页表头、SKU映射、口径错位下的FastGPT解析分块、索引状态核验与排障回归。
+keywords: FastGPT, 休闲食品, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

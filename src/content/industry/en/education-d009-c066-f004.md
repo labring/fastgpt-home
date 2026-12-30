@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Initial Review of Academic Journal Submissi
 slug: /en/industry/education-d009-c066-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Vector Indexes | Multilingual
-meta_description: Journal Submissions: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Manuscript Intake Pipelines
+meta_description: Field conflicts and terminology collapse in journal intake: FastGPT chunking, index state transitions, multi-vector mapping, and log-driven verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Manuscript Intake and Terminology Handling in, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Initial Review of Academic Journal Submissions: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的资料版本与变更维护：定时任务�
 slug: /zh/industry/education-d005-c039-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜任务触发·版本维护
-meta_description: 围绕考务组织与违纪处理的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 考务组织与违纪处理资料版本变更维护：FastGPT定时工作流
+meta_description: 聚焦考务手册与违纪记录单的版本维护，剖析FastGPT定时触发与工具终止链路的参数权衡，给出批次幂等与日志排障的实测核验路径，拆解variables与toolChoice参数权实操闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 考务组织与违纪处理的资料版本与变更维护：定时任务与自动化

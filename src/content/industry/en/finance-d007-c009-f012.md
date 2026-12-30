@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c009-f012
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Industrial Park Yield
-meta_description: Model Access and Configuration for Industrial Park Yield Rates
+meta_title: FastGPT Model Integration and Configuration for Industrial
+meta_description: Production FastGPT architecture for industrial park yield reporting: heterogeneous data conflict boundaries, model gateway binding, parameter constraints.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Park Yield Calculation Workflows, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Industrial Park Yield Rates

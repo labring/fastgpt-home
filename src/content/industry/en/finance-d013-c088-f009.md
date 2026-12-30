@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c088-f009
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Oilfield Services
-meta_description: Citation Sources and Traceability for Oilfield Services Engineering Financing Daily Reports
+meta_title: FastGPT Citation Traceability for Oilfield Services
+meta_description: Production-grade FastGPT citation architecture for oilfield services financing daily reports: covers cross-source field misalignment, quote output.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Oilfield Services Financing Daily Reports, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Oilfield Services Engineering Financing Daily Reports

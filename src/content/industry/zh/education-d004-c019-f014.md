@@ -3,10 +3,11 @@ title: 选课排课与教室资源调度的材料起草与责任交接：模型�
 slug: /zh/industry/education-d004-c019-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 选课排课与教室资源调度｜模型配置·起草交接
-meta_description: 围绕选课排课与教室资源调度的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合开课计划、排课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT选课排课与教室资：模型接入配置实操
+meta_description: 聚焦开课计划与教室借用单的跨表冲突，拆解FastGPT五类模型绑定与maxContext、toolChoice参数权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 选课排课与教室资源调度, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 选课排课与教室资源调度的材料起草与责任交接：模型接入与配置

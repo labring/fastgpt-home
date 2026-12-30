@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c043-f007
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Commercial Real Estate Financing
-meta_description: Workflow Orchestration for Commercial Real Estate Financing Daily Reports
+meta_title: FastGPT Workflow Orchestration for Commercial Real Estate
+meta_description: Production-grade FastGPT architecture guide for commercial real estate financing daily reports, covering heterogeneous input boundaries, private deployment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Real Estate Financing Daily Report, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Commercial Real Estate Financing Daily Reports

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c124-f009
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Automated Equipment
-meta_description: Citation Sources and Traceability for Automated Equipment Intelligent Due Diligence Reports
+meta_title: FastGPT Citation Traceability for Automated Equipment
+meta_description: Production-grade FastGPT architecture guidance for citation traceability in automated equipment due diligence, covering cross-document conflict baselines.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automated Equipment Intelligent Due Diligence Reports, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Automated Equipment Intelligent Due Diligence Reports

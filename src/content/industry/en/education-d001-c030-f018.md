@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Vocational School Student Internships:
 slug: /en/industry/education-d001-c030-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Reranking | Evidence
-meta_description: Student Internships: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Reranking for Vocational Internship
+meta_description: Field conflicts across internship agreements, enterprise postings, and patrol logs degrade recall. FastGPT hybrid retrieval with Cross-Encoder reranking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Compliance Queries, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Vocational School Student Internships: Find Supporting Evidence

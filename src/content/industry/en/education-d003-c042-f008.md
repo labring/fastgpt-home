@@ -3,10 +3,11 @@ title: Workflow Orchestration for Corporate Sales and Product Training: Handle Q
 slug: /en/industry/education-d003-c042-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Workflows | Intake
-meta_description: Sales Training: review workflows for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Q&A Intake
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing selectResult constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Q&A Intake and Missing-Field Follow-Up in Enterprise, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Corporate Sales and Product Training: Handle Questions and Collect Missing Information

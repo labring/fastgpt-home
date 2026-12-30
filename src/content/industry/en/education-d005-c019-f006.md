@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Course Selection, Timetables and Class
 slug: /en/industry/education-d005-c019-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Automation | Versions
-meta_description: Course Scheduling: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Batches for Course Scheduling
+meta_description: Architecture guide for FastGPT scheduled workflows that reconcile cross-department course conflicts, heterogeneous classroom ledgers, batch cursors.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Classroom Resource Ledgers, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Course Selection, Timetables and Classroom Allocation: Maintain Document Versions and Changes

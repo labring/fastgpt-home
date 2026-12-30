@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c108-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电商服务收益率的分享与嵌入
-meta_description: 电商服务收益率的分享与嵌入：电商服务收益率的分享与嵌入，涵盖配置与验证建议。。。
-keywords: 电商服务、收益率与行情日报播报、分享与嵌入
+meta_title: 电商服务收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 围绕交易流水、SKU报表、评价文本与竞品周报，梳理跨表口径冲突、FastGPT分享链路QPM与原文暴露权衡，以及SSO回调、短链HEAD和日志回归核验方法。
+keywords: FastGPT, 电商服务, 收益率与行情日报播报, FastGPT分享与嵌入, shareId, customUid
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

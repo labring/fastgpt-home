@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Training Provider Admissions and 
 slug: /en/industry/education-d003-c043-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Conversation | Intake
-meta_description: Training Admissions: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Enrollment Inquiry Architecture
+meta_description: Field conflicts across enrollment documents, memory-window truncation, and structured variables in FastGPT multi-turn clarification, with log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Inquiry Qualification and Missing-Field Clarification, FastGPT Multi-Turn Prompts, variables, messages, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Training Provider Admissions and Inquiry Follow-Up: Handle Questions and Collect Missing Information

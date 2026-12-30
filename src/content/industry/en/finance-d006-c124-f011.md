@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c124-f011
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Automated Equipment
-meta_description: Document Parsing and Chunking for Automated Equipment Investment Research Knowledge Base Construction
+meta_title: FastGPT Parsing & Chunking for Industrial Equipment Research
+meta_description: Covers cross-page tables, versioned clauses, and timestamp conflicts in equipment research knowledge bases, with FastGPT pipeline trade-offs and runtime.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Equipment Investment Research Knowledge Bases on, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Automated Equipment Investment Research Knowledge Base Construction

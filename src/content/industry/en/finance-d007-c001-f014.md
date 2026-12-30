@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c001-f014
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: IT Service Profit Margin Form and Interaction
-meta_description: IT Service Profit Margin Form and Interaction
+meta_title: FastGPT Form & Interaction Architecture for IT Service
+meta_description: Production FastGPT architecture guide for IT service yield reporting: form state handling, cross-table master data validation, runtime message.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, IT Service Yield Reporting, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # IT Service Profit Margin Form and Interaction

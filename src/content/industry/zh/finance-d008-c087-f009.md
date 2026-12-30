@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c087-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 汽车零部件智能尽调报告的引用来源与溯源
-meta_description: 汽车零部件智能尽调报告的引用来源与溯源：汽车零部件智能尽调报告的引用来源与溯源，涵盖配置与验证建议
-keywords: 汽车零部件、智能尽调报告、引用来源与溯源
+meta_title: 汽车零部件智能尽调报告：FastGPT引用溯源
+meta_description: 面向财报、协会报告、厂商公告、专利与供应链单据，解析跨页表格、术语错配和口径冲突下的FastGPT引用数组、裁剪参数权衡及日志排障验证。
+keywords: FastGPT, 汽车零部件, 智能尽调报告, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

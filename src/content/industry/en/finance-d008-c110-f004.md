@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c110-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Grid Equipment Intelligent
-meta_description: Vector Models and Indexing for Grid Equipment Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Index Design for Power Grid Due Diligence
+meta_description: Production FastGPT architecture guidance for power grid equipment due diligence RAG, covering cross-page parameter table conflicts, vector index.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Power Grid Equipment Due Diligence RAG Workflows, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Grid Equipment Intelligent Due Diligence Reports

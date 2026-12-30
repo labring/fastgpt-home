@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Degree Awards and Certificate Information Rep
 slug: /en/industry/education-d010-c026-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Upgrades | Operations
-meta_description: Degree Certificates: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Degree Reporting Deployment and Upgrade Guide
+meta_description: Deployment and upgrade guide for FastGPT degree conferral reporting: cross-document parsing conflicts, private cluster image alignment, migration trigger.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral Reporting Deployment, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Degree Awards and Certificate Information Reporting: Coordinate Operations and Application Handover

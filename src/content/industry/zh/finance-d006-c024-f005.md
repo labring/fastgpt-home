@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c024-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 农化制品投研知识库建设的多轮对话与提示词
-meta_description: 农化制品投研知识库建设的多轮对话与提示词：农化制品投研知识库建设的多轮对话与提示词，涵盖配置与验证建议
-keywords: 农化制品、投研知识库建设与治理、多轮对话与提示词
+meta_title: 农化制品投研知识库建设治理：FastGPT多轮对话编排
+meta_description: 基于FastGPT解析协会月报、财报、专利与田间试验跨表冲突，说明chatId记忆截取、variables主键固化及maxContext权衡，给出日志报文排障与回归核验路径。
+keywords: FastGPT, 农化制品, 投研知识库建设与治理, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

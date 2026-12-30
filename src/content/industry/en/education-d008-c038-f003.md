@@ -3,10 +3,11 @@ title: Sharing and Embedding for Continuing Education Training Hour Recognition:
 slug: /en/industry/education-d008-c038-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Sharing & Embeds | Access
-meta_description: Continuing Education: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed Architecture for Credit Recognition
+meta_description: Field conflicts across credit-recognition documents, FastGPT share and embed authorization boundaries, QPM quotas, parameter constraints, and log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing Education Credit Recognition, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Continuing Education Training Hour Recognition: Manage Authorized Access and External Services

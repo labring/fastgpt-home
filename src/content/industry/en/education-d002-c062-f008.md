@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Ethics Review: Compare Documents and 
 slug: /en/industry/education-d002-c062-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Workflows | Checks
-meta_description: Research Ethics: review workflows for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Ethics Review Material
+meta_description: Field conflicts across ethics documents, DAG branch determinism, variable contracts, and runtime verification paths for FastGPT-based material.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Ethics Review Material Reconciliation and Discrepancy Localization, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Ethics Review: Compare Documents and Locate Differences

@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for University Laboratory Safety Clas
 slug: /en/industry/education-d008-c064-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Conversation | Access
-meta_description: Lab Safety Categories: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Lab Safety Classification Architecture
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing customUid constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Laboratory Safety Classification, FastGPT Multi-Turn Prompts, customUid, messages, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for University Laboratory Safety Classification: Manage Authorized Access and External Services

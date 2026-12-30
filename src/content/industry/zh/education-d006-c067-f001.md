@@ -3,10 +3,11 @@ title: 同行评议组织的进度记录与统计核对：HTTP 接口与外部�
 slug: /zh/industry/education-d006-c067-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜接口调用·进度核对
-meta_description: 围绕同行评议组织的进度记录与统计核对，说明HTTP 接口与外部系统的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议组织进度记录统计核对：FastGPTHTTP接口集成
+meta_description: 学术期刊同行评议进度记录与统计核对面临审稿邀请、意见整合等单据冲突，FastGPT工作流HTTP节点通过Authorization鉴权，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 进度记录与统计核对, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 同行评议组织的进度记录与统计核对：HTTP 接口与外部系统

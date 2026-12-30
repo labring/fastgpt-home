@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c153-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 风电营销内容的工具调用与插件
-meta_description: 风电营销内容的工具调用与插件：风电营销内容的工具调用与插件，涵盖配置与验证建议。
-keywords: 风电、营销内容与获客、工具调用与插件
+meta_title: 风电营销内容获客：FastGPT工具调用插件
+meta_description: 围绕风电白皮书、SCADA日志、气象API与并网指标，拆解FastGPT工具描述、必填参数、动态鉴权、沙盒插件的权衡及排障回归方法。
+keywords: FastGPT, 风电, 营销内容与获客, FastGPT工具调用插件, functionCall, variables
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

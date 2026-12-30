@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Undergraduate Program Establishment and Adj
 slug: /en/industry/education-d005-c017-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Vector Indexes | Versions
-meta_description: Undergraduate Programs: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Program Records Versioning
+meta_description: Covers FastGPT vector indexing for Academic Program Records, detailing MONGODB_URI and PG_URL trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Program Records, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Undergraduate Program Establishment and Adjustment: Maintain Document Versions and Changes

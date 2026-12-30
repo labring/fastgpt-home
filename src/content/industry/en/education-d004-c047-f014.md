@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Pre-Departure Training and Overse
 slug: /en/industry/education-d004-c047-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Model Setup | Handover
-meta_description: Study Abroad Safety: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Configuration for Pre-Departure Training
+meta_description: FastGPT model gateway configuration for pre-departure training documents: five model roles, context budgeting, index rebuilds, tool-call fallbacks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training Materials and Overseas Safety Handover, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Pre-Departure Training and Overseas Safety: Draft Materials and Hand Over Responsibilities

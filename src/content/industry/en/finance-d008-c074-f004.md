@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c074-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Education Service
-meta_description: Vector Models and Indexing for Education Service Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing Guide for Education Due Diligence
+meta_description: Covers heterogeneous document field drift, semantic collapse risks, FastGPT index queue execution boundaries, runtime verification checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Education Service Due Diligence Reports, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Education Service Intelligent Due Diligence Reports

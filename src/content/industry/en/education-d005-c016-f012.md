@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for School Safety Inspections and Incident 
 slug: /en/industry/education-d005-c016-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Parsing | Versions
-meta_description: Campus Safety: review parsing for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Chunking for School Safety Records
+meta_description: Chunking and index-state constraints for cross-page safety tables, scanned stamp ledgers, and multi-level incident clauses in FastGPT, with log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Hazard Records and Campus Incident, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for School Safety Inspections and Incident Reporting: Maintain Document Versions and Changes

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c013-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 保险收益率的分享与嵌入
-meta_description: 保险收益率的分享与嵌入：保险收益率的分享与嵌入，涵盖配置与验证建议。。。。。。。
-keywords: 保险、收益率与行情日报播报、分享与嵌入
+meta_title: 保险收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 围绕保险条款、精算报告、监管公告与行业统计的跨表冲突，解析 FastGPT 免登录分享、iframe 嵌入、SSO 回调、引用粒度控制及日志排障验证。
+keywords: FastGPT, 保险, 收益率与行情日报播报, FastGPT分享与嵌入, shareId, customUid
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

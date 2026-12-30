@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Kindergarten and Family Communication: Hand
 slug: /en/industry/education-d009-c004-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Vector Indexes | Multilingual
-meta_description: Family Communication: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Multilingual School Records
+meta_description: Chunking constraints, vector model trade-offs, and index state transitions for FastGPT retrieval over scanned home-school records, with log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Home-School Communication Corpora in FastGPT, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Kindergarten and Family Communication: Handle Multilingual Materials and Terminology

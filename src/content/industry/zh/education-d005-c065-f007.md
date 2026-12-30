@@ -3,10 +3,11 @@ title: 实验室危化品采购与台账的资料版本与变更维护：对话�
 slug: /zh/industry/education-d005-c065-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 实验室危化品采购与台账｜会话记录·版本维护
-meta_description: 围绕实验室危化品采购与台账的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合危化品采购申请、领用登记确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 实验室危化品台账对话审计：FastGPT日志参数与排障
+meta_description: 针对危化品采购申请、领用登记与库存台账的跨单据核对，剖析FastGPT对话审计接口中chatId、responseChatItemId与detail的溯源机制。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 实验室危化品采购与台账, 资料版本与变更维护, FastGPT对话日志审计, responseChatItemId, detail
 ---
 
 # 实验室危化品采购与台账的资料版本与变更维护：对话日志与审计

@@ -3,10 +3,11 @@ title: Citations and Source Traceability for District Teaching Research and Clas
 slug: /en/industry/education-d002-c012-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Citations | Checks
-meta_description: Teaching Reviews: review citations for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Material Reconciliation
+meta_description: Field conflicts and non-standard formats across teaching-research documents, FastGPT quoteList and quoteMaxToken constraints, empty-citation blocking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching-Research Material Reconciliation, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for District Teaching Research and Classroom Reviews: Compare Documents and Locate Differences

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c127-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Dialogue Logging and Auditing for Aerospace Equipment
-meta_description: Dialogue Logging and Auditing for Aerospace Equipment Investment Research Knowledge Base Construction
+meta_title: FastGPT Chat Log Auditing for Aviation Equipment Investment
+meta_description: Field misalignment, pagination, log co-location, and runtime verification for FastGPT aviation research audit workflows. Covers non-standard data schemas.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Aviation Equipment Investment Research Knowledge Bases, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Dialogue Logging and Auditing for Aerospace Equipment Investment Research Knowledge Base Construction

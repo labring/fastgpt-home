@@ -3,10 +3,11 @@ title: Workflow Orchestration for Exam Organization and Misconduct Handling: Dra
 slug: /en/industry/education-d004-c039-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Workflows | Handover
-meta_description: Exam Administration: review workflows for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflows for Exam Violation Adjudication
+meta_description: FastGPT field conflicts across exam records and violation logs, DAG suspension and variables type contracts, node-level verification, and regression testing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Administration and Violation Adjudication, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Exam Organization and Misconduct Handling: Draft Materials and Hand Over Responsibilities

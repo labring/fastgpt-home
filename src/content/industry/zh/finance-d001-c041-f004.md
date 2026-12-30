@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d001-c041-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 名单筛查KYC 的向量模型与索引
-meta_description: 名单筛查KYC 的向量模型与索引：名单筛查KYC 的向量模型与索引，涵盖配置与验证建议
-keywords: 名单筛查、KYC 与反洗钱资料核验、向量模型与索引
+meta_title: 名单筛查KYC 反洗钱资料核验：FastGPT向量索引
+meta_description: 聚焦制裁清单、PEP与涉恐名单的多语言别名、证件格式及版本冲突，拆解FastGPT分块参数、向量库映射、模型重建盲区与日志核验路径。
+keywords: FastGPT, 名单筛查, KYC 与反洗钱资料核验, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

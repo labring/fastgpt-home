@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c150-f005
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Iron Ore
-meta_description: Multi-turn Dialogue and Prompt Engineering for Iron Ore Financial Report Analysis
+meta_title: FastGPT Multi-Turn Prompts for Iron Ore Financial Report
+meta_description: Covers FastGPT multi-turn prompts for Iron Ore Financial Report Analysis, detailing messages constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Iron Ore Financial Report Analysis, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Iron Ore Financial Report Analysis

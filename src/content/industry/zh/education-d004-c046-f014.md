@@ -3,10 +3,11 @@ title: 自费出国留学申请服务的材料起草与责任交接：模型接�
 slug: /zh/industry/education-d004-c046-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 自费出国留学申请服务｜模型配置·起草交接
-meta_description: 围绕自费出国留学申请服务的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合留学服务合同、学校申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自费出国留学申请服务：材料起草责任模型接入配置
+meta_description: 聚焦留学服务合同与个人陈述等单据的模型接入配置，剖析多源异构材料核对痛点，详解FastGPT五类模型职责绑定与参数权衡，提供日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自费出国留学申请服务, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 自费出国留学申请服务的材料起草与责任交接：模型接入与配置

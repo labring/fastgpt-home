@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c025-1
 page_type: 行业作业环节页
 article_section: 财富管理
 is_part_of: FastGPT 技术中心
-meta_title: 基金及金融产品代销的阅读产品合同、说明书：哪一部分能交给系统
-meta_description: 基金及金融产品代销的阅读产品合同、说明书：哪一部分能交给系统：基金及金融产品代销的阅读产品合同、说明书：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 基金及金融产品代销、财富管理、环节1
+meta_title: 基金代销合同说明书阅读：工作流编排与FastGPT参数边界
+meta_description: 拆解基金代销合同说明书阅读中的跨表字段冲突与脏数据，给出FastGPT工作流编排的确定性路由、variables契约与selectResult分支约束，并附日志排障与回归验证路径。
+keywords: FastGPT, 基金及金融产品代销, 阅读产品合同、说明书, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

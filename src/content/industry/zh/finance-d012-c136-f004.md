@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c136-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 贵金属营销内容的向量模型与索引
-meta_description: 贵金属营销内容的向量模型与索引：贵金属营销内容的向量模型与索引，涵盖配置与验证建议
-keywords: 贵金属、营销内容与获客、向量模型与索引
+meta_title: 贵金属营销内容获客：FastGPT向量索引
+meta_description: 面向贵金属行情、持仓、研报与交割单据，解析合约代码错位、扫描遮挡及口径冲突下的FastGPT分块、向量索引权衡与排障核验方法，详解向量模型与索引参数约束与日志核验路径。
+keywords: FastGPT, 贵金属, 营销内容与获客, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

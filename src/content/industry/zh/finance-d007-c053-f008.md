@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c053-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 多元金融收益率的工具调用与插件
-meta_description: 多元金融收益率的工具调用与插件：多元金融收益率的工具调用与插件，涵盖配置与验证建议
-keywords: 多元金融、收益率与行情日报播报、工具调用与插件
+meta_title: 多元金融收益率行情日报播报：FastGPT工具调用插件
+meta_description: 围绕监管文件、研报、交易日志的代码映射与时序冲突，拆解FastGPT工具调用链路、必填参数与鉴权沙盒权衡，并给出报文核验和线上排障方法。
+keywords: FastGPT, 多元金融, 收益率与行情日报播报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

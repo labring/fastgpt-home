@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c080-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 服装家纺财报分析的工具调用与插件
-meta_description: 服装家纺财报分析的工具调用与插件：服装家纺财报分析的工具调用与插件，涵盖配置与验证建议
-keywords: 服装家纺、财报分析与报告生成、工具调用与插件
+meta_title: 服装家纺财报分析报告生成：FastGPT工具调用插件
+meta_description: 围绕POS日报、供应链台账、报关单与行业报告的字段错位和口径冲突，拆解FastGPT工作流工具节点、functionCall触发、动态鉴权与沙盒插件的参数权衡及日志排障验证。
+keywords: FastGPT, 服装家纺, 财报分析与报告生成, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

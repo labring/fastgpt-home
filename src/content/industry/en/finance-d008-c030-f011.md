@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c030-f011
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Cosmetics Intelligent Due
-meta_description: Document Parsing and Chunking for Cosmetics Intelligent Due Diligence Reports
+meta_title: FastGPT Cosmetic Due Diligence Doc Parsing & Chunking Guide
+meta_description: Production FastGPT architecture guide for cosmetic due diligence document parsing, chunk parameter tuning, three-state index state machine operations.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cosmetic Intelligent Due Diligence Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Cosmetics Intelligent Due Diligence Reports

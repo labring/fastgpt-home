@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c004-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专用设备智能尽调报告的文档解析与分块
-meta_description: 专用设备智能尽调报告的文档解析与分块：专用设备智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 专用设备、智能尽调报告、文档解析与分块
+meta_title: 专用设备智能尽调报告：FastGPT文档解析分块
+meta_description: 聚焦设备白皮书、监管检测报告、第三方测试报告与协会标准，拆解跨页表头、印章遮挡、型号别名与废止条款冲突，结合FastGPT分块参数权衡及三态索引日志核验。
+keywords: FastGPT, 专用设备, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

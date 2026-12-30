@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c039-f011
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Kitchen and Bath
-meta_description: Document Parsing and Chunking for Kitchen and Bath Appliance Research Reports
+meta_title: FastGPT Document Chunking for Kitchen and Bathroom Appliance
+meta_description: Production guide to FastGPT document parsing, chunking, and three-state indexing for kitchen and bathroom appliance research retrieval, covering field.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Kitchen and Bathroom Appliance Research Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Kitchen and Bath Appliance Research Reports

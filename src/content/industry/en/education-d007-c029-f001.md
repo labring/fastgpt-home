@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational College Curriculum Planning: Trace Excep
 slug: /en/industry/education-d007-c029-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | HTTP | Review
-meta_description: Vocational Curricula: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface for Cultivation Plan Traceability
+meta_description: Architecture guide for FastGPT HTTP nodes in cultivation plan review: multi-source document conflicts, parameter constraints, component-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational College Talent Cultivation Plans, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational College Curriculum Planning: Trace Exceptions and Review Results

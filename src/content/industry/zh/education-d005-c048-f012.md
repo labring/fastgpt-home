@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的资料版本与变更维护：�
 slug: /zh/industry/education-d005-c048-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜文档解析·版本维护
-meta_description: 围绕中外合作办学机构设立与年报的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中外合作办学年报文档分块：FastGPT参数调优与排障
+meta_description: 聚焦设立申请书、合作协议、章程与年报的跨页表格与扫描印章解析，剖析FastGPTchunkSize与chunkSplitter切分博弈及三态索引流转，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 中外合作办学机构设立与年报的资料版本与变更维护：文档分块

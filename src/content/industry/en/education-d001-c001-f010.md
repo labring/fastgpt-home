@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Daily Kindergarten Care Management:
 slug: /en/industry/education-d001-c001-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Citations | Evidence
-meta_description: Kindergarten Care: review citations for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Childcare Records
+meta_description: Engineering guide to FastGPT retrieval provenance for childcare records: cross-table field conflicts, quoteList and quoteMaxToken trade-offs, detail-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, FastGPT Retrieval for Childcare Daily-Life Management, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for Daily Kindergarten Care Management: Find Supporting Evidence

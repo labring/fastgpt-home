@@ -3,10 +3,11 @@ title: HTTP Integrations for Daily Kindergarten Care Management: Track Progress 
 slug: /en/industry/education-d006-c001-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | HTTP | Progress
-meta_description: Kindergarten Care: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interfaces for Kindergarten Care Reconciliation
+meta_description: Field conflicts, pagination and auth constraints for FastGPT HTTP nodes pulling kindergarten care records, with component checks, false-success diagnosis.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Daily Care Progress Records and Statistical, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Daily Kindergarten Care Management: Track Progress and Check Statistics

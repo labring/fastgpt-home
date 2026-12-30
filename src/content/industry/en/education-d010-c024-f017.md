@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Graduate Admissions Interviews and Selection:
 slug: /en/industry/education-d010-c024-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Upgrades | Operations
-meta_description: Graduate Admissions: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment and Upgrade Operations for Graduate
+meta_description: FastGPT upgrade operations for graduate admissions: heterogeneous document verification, OpenSandbox image alignment, migration ordering, Redis lease.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Re-Examination and Enrollment, FastGPT Deployment & Upgrades, MONGODB_URI, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Graduate Admissions Interviews and Selection: Coordinate Operations and Application Handover

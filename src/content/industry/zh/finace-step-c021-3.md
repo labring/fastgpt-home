@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c021-3
 page_type: 行业作业环节页
 article_section: 银行信贷
 is_part_of: FastGPT 技术中心
-meta_title: 固定资产贷款的按工程/采购进度核验提款及支付对象：哪一部分能交给系统
-meta_description: 固定资产贷款的按工程/采购进度核验提款及支付对象：哪一部分能交给系统：固定资产贷款的按工程/采购进度核验提款及支付对象：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 固定资产贷款、银行信贷、环节3
+meta_title: FastGPT固定资产贷款：按工程/采购工作流编排
+meta_description: 聚焦可研扫描件跨页表头、资本金单位混用与审批文号废止条款，剖析FastGPT工作流在确定性路由与变量契约上的工程权衡，给出日志定位与回归验证路径。
+keywords: FastGPT, 固定资产贷款, 按工程/采购进度核验提款及支付对象, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

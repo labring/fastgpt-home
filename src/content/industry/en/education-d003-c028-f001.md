@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational College Program Registration: Handle Que
 slug: /en/industry/education-d003-c028-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | HTTP | Intake
-meta_description: Vocational Programs: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Program Filing Q&A Architecture
+meta_description: Architecture guide for FastGPT HTTP nodes handling vocational program filing: cross-source field conflicts, variable binding, missing-item follow-up.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing Q&A and Missing-Item Follow-Up, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational College Program Registration: Handle Questions and Collect Missing Information

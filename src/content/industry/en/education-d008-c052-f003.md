@@ -3,10 +3,11 @@ title: Sharing and Embedding for College Admissions and Application Placement: M
 slug: /en/industry/education-d008-c052-f003
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Sharing & Embeds | Access
-meta_description: College Admissions: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Admissions Filing: Secure Sharing and Embedding
+meta_description: Engineering guide for FastGPT share links in admissions filing: parameter constraints, authentication callbacks, exposure controls, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Filing, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for College Admissions and Application Placement: Manage Authorized Access and External Services

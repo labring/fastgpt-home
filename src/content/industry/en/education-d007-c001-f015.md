@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Daily Kindergarten Care Management: Trace Ex
 slug: /en/industry/education-d007-c001-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Retrieval | Review
-meta_description: Kindergarten Care: review retrieval for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Childcare Anomaly Tracing
+meta_description: Engineering guide to FastGPT knowledge base recall for childcare anomaly tracing: cross-form field conflicts, searchMode and similarity trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Childcare Daily-Life Anomaly Tracing, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Daily Kindergarten Care Management: Trace Exceptions and Review Results

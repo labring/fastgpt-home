@@ -3,10 +3,11 @@ title: HTTP Integrations for Research Project Task Agreement Signing: Manage Aut
 slug: /en/industry/education-d008-c058-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | HTTP | Access
-meta_description: Research Agreements: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP API Integration for Research Project Task Book
+meta_description: Engineering guide for FastGPT HTTP request nodes in research task book signing: cross-system field conflicts, parameter constraints, verification matrix.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Book Signing, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Research Project Task Agreement Signing: Manage Authorized Access and External Services

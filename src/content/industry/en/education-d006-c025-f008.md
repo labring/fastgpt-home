@@ -3,10 +3,11 @@ title: Workflow Orchestration for Graduate Education Process Management: Track P
 slug: /en/industry/education-d006-c025-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Workflows | Progress
-meta_description: Graduate Education: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Graduate Progress Records
+meta_description: FastGPT DAG orchestration for graduate progress reconciliation: cross-source field normalization, suspended interaction nodes, type contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Program Progress Records and Statistical Reconciliation, FastGPT Workflow Orchestration, selectResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Graduate Education Process Management: Track Progress and Check Statistics

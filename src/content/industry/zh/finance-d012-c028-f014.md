@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c028-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 动力煤营销内容的表单与交互
-meta_description: 动力煤营销内容的表单与交互：动力煤营销内容的表单与交互，涵盖配置与验证建议。。。
-keywords: 动力煤、营销内容与获客、表单与交互
+meta_title: 动力煤营销内容获客：FastGPT表单交互编排
+meta_description: 围绕秦皇岛现货报价、港口库存、供需平衡及交割结算单的跨页表头、口径冲突与时间戳错位，拆解FastGPT表单节点状态机、结果对象约束、下游校验及日志回归方法。
+keywords: FastGPT, 动力煤, 营销内容与获客, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

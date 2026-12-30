@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c059-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工业金属收益率的部署与升级
-meta_description: 工业金属收益率的部署与升级：工业金属收益率的部署与升级，涵盖配置与验证建议。。。
-keywords: 工业金属、收益率与行情日报播报、部署与升级
+meta_title: 工业金属收益率行情日报播报：FastGPT私有部署升级
+meta_description: 围绕期货行情、现货日报、协会供需报告与企业公告的品级口径冲突，拆解FastGPT私有化部署参数权衡、v4.18.0迁移顺序及日志排障回归方法。
+keywords: FastGPT, 工业金属, 收益率与行情日报播报, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

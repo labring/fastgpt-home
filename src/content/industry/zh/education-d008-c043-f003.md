@@ -3,10 +3,11 @@ title: 培训机构招生咨询转化的授权访问与对外服务：分享与�
 slug: /zh/industry/education-d008-c043-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构招生咨询转化｜分享嵌入·授权访问
-meta_description: 围绕培训机构招生咨询转化的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合招生简章、咨询记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT培训机构招生咨询转化：授权访问对外分享与嵌入
+meta_description: 围绕培训机构招生咨询转化授权访问与对外服务核心单据与跨表冲突，剖析FastGPT在shareId与customUid上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构招生咨询转化, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 培训机构招生咨询转化的授权访问与对外服务：分享与嵌入

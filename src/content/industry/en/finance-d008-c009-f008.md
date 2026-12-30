@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c009-f008
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Industrial Park Intelligent
-meta_description: Tool Calling and Plugins for Industrial Park Intelligent Due Diligence Reports
+meta_title: FastGPT Tool Calling for Industrial Park Due Diligence
+meta_description: Production-grade FastGPT architecture for cross-source industrial park due diligence, covering field conflict resolution, tool routing, dynamic auth.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Park Due Diligence Reporting, FastGPT Tool Calling & Plugins, toolChoice, Authorization, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Industrial Park Intelligent Due Diligence Reports

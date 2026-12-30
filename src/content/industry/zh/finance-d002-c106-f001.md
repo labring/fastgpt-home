@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d002-c106-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 用量统计一体化 AI 平台的HTTP 接口与外部系统
-meta_description: 用量统计一体化 AI 平台的HTTP 接口与外部系统：用量统计一体化 AI 平台的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 用量统计、一体化 AI 平台与多应用编排、HTTP 接口与外部系统
+meta_title: FastGPT用量统计：一体化 AIHTTP接口集成
+meta_description: 围绕API调用日志、资源日账单、聚合报表与对外对账单，拆解字段错位、窗口重复、重试差异等痛点，说明FastGPT HTTP节点鉴权、变量绑定、分页幂等权衡及报文级核验方法。
+keywords: FastGPT, 用量统计, 一体化 AI 平台与多应用编排, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

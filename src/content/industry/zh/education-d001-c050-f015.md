@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的业务依据查询：知识库检索�
 slug: /zh/industry/education-d001-c050-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜知识检索·依据查询
-meta_description: 围绕外籍教师聘任与课程安排的业务依据查询，说明知识库检索与召回的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 外籍教师聘任与课程安排业务依据查询：FastGPT知识库召回
+meta_description: 聚焦外籍教师聘任与课程安排中聘任合同、工作许可、课程表与评教数据的跨单据核对，剖析FastGPT检索链中searchMode、similarity，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 业务依据查询, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 外籍教师聘任与课程安排的业务依据查询：知识库检索与召回

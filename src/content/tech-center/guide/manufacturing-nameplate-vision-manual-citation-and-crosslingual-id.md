@@ -9,6 +9,7 @@ meta_description: 面向制造与汽修售后，FastGPT 以 fastAgent 视觉识�
 delivery_metadata: {"source_front_matter":{"task_id":"W23-hub-04","article_id":"W23-hub-04-zh","language":"zh","content_type":"hub","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"manufacturing-nameplate-vision-manual-citation-and-crosslingual-id","source_file":"聚合导航-W23/中文/W23-hub-04-zh.md","sha256":"a3eb543a23f075548cc4f4b30ef13723f9c43a64e35df113da8a3c42a8e6a1a1","meta_title":"FastGPT汽修多模态售后问答与手册溯源入口","meta_description":"面向制造与汽修售后，FastGPT 以 fastAgent 视觉识图、集合标签过滤、quoteList 原文回查与跨语种提示词，完成铭牌查保修、页码定位与中英记录溯源。","suggested_path":"/customers/manufacturing-nameplate-vision-manual-citation-and-crosslingual-id","length":"1186","length_unit":"叙述汉字"},"editorial_notes":["**来源说明**：本文《FastGPT制造与汽修多模态售后问答入口：铭牌识图查保修手册、原文图文页码定位与中英跨语种记录溯源》依据 FastGPT v4.18.3 对应官方文档及官方发布资料于 2026-12-21 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, 制造业多模态问答, 设备铭牌识图, 保修手册图文引用, quoteList页码溯源, 跨语种维修单号
 ---
 
 # FastGPT制造与汽修多模态售后问答入口：铭牌识图查保修手册、原文图文页码定位与中英跨语种记录溯源

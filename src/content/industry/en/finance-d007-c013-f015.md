@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c013-f015
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Insurance Yield Rate Data
-meta_description: Deployment and Upgrade for Insurance Yield Rate Data
+meta_title: FastGPT Deployment and Upgrade Guide for Insurance Yield
+meta_description: Production-grade FastGPT architecture guidance for insurance yield reporting: heterogeneous document field conflict resolution, private cluster stateful.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Insurance Yield Reporting Workloads, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Insurance Yield Rate Data

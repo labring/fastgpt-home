@@ -3,10 +3,11 @@ title: Forms and User Interaction for Self-Funded Study Abroad Application Servi
 slug: /en/industry/education-d004-c046-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Forms | Handover
-meta_description: Study Abroad Services: review forms for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Nodes for Study Abroad Application Workflows
+meta_description: FastGPT formInput and userSelect nodes for study abroad applications: cross-table field conflicts, non-standard formats, validation constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Funded Study Abroad Application Services, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Self-Funded Study Abroad Application Services: Draft Materials and Hand Over Responsibilities

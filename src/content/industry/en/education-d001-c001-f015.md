@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Daily Kindergarten Care Management: Find Sup
 slug: /en/industry/education-d001-c001-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Retrieval | Evidence
-meta_description: Kindergarten Care: review retrieval for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Knowledge Base Retrieval and Recall for Daily
+meta_description: Heterogeneous childcare records, multi-route recall trade-offs, and runtime verification for FastGPT knowledge base retrieval in on-premises deployments.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Daily Childcare Management Compliance Queries, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Daily Kindergarten Care Management: Find Supporting Evidence

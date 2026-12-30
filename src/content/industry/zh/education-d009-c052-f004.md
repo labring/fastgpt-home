@@ -3,10 +3,11 @@ title: 普通高校招生录取投档的多语资料与术语处理：向量模�
 slug: /zh/industry/education-d009-c052-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高校招生录取投档｜向量索引·多语术语
-meta_description: 围绕普通高校招生录取投档的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合招生计划、投档规则确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 普通高校招生录取投档多语资料术语处理：FastGPT向量索引
+meta_description: 围绕普通高校招生录取投档多语资料与术语处理核心单据与跨表冲突，剖析FastGPT在MONGODB_URI与PG_URL上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高校招生录取投档, 多语资料与术语处理, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 普通高校招生录取投档的多语资料与术语处理：向量模型与索引

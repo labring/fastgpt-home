@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c048-f011
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Investment Research
-meta_description: Document Parsing and Chunking for Investment Research Knowledge Base Construction for Urban Commercial Banks
+meta_title: FastGPT Document Chunking for City Commercial Bank
+meta_description: Production FastGPT chunking, state machine, and verification guidance for unstructured bank research document pipelines. Covers non-standard data schemas.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, City Commercial Bank Investment Research Knowledge Bases, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Investment Research Knowledge Base Construction for Urban Commercial Banks

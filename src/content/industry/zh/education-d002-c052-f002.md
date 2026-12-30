@@ -3,10 +3,11 @@ title: 普通高校招生录取投档的材料核对与差异定位：上下文 
 slug: /zh/industry/education-d002-c052-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高校招生录取投档｜上下文·材料核对
-meta_description: 围绕普通高校招生录取投档的材料核对与差异定位，说明上下文与 token的配置前提与核对动作，结合招生计划、投档规则确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高校招生录取：上下文与Token实操
+meta_description: 聚焦招生计划、投档规则与录取名册的跨表冲突，拆解FastGPT中maxContext、quoteMaxToken与maxResponse的预算博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高校招生录取投档, 材料核对与差异定位, FastGPT上下文与Token, messages, maxContext
 ---
 
 # 普通高校招生录取投档的材料核对与差异定位：上下文 token

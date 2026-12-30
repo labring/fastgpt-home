@@ -3,10 +3,11 @@ title: Workflow Orchestration for College Admissions and Application Placement: 
 slug: /en/industry/education-d004-c052-f008
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Workflows | Handover
-meta_description: College Admissions: review workflows for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Admissions Filing Workflow Architecture Guide
+meta_description: Engineering guide for FastGPT admissions filing workflows: cross-table reconciliation of plan and rule data, deterministic DAG routing with suspended.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Filing Workflow Orchestration, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for College Admissions and Application Placement: Draft Materials and Hand Over Responsibilities

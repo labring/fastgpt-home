@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for School Enrollment Records and Status C
 slug: /en/industry/education-d002-c007-f013
 page_type: 行业问题页
 application_area: education
-meta_title: School Enrollment | Permissions | Checks
-meta_description: School Enrollment: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RBAC Data Isolation for Student Record Transfer
+meta_description: FastGPT cross-table field conflicts in transfer documents, team-scoped file authorization via teamId and tmbId, pendingLeave handover effects, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Record Transfer Verification, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for School Enrollment Records and Status Changes: Compare Documents and Locate Differences

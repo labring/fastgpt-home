@@ -3,10 +3,11 @@ title: HTTP Integrations for School Safety Inspections and Incident Reporting: T
 slug: /en/industry/education-d006-c016-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | HTTP | Progress
-meta_description: Campus Safety: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Safety Hazard Reconciliation
+meta_description: Field conflicts across school safety documents, FastGPT HTTP node auth and pagination constraints, component-level verification, and log-driven regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Hazard Tracking and Campus Incident, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for School Safety Inspections and Incident Reporting: Track Progress and Check Statistics

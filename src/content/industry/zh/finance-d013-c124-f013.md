@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c124-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 自动化设备融资日报的知识库检索与召回
-meta_description: 自动化设备融资日报的知识库检索与召回：自动化设备融资日报的知识库检索与召回，涵盖配置与验证建议
-keywords: 自动化设备、融资日报、知识库检索与召回
+meta_title: 自动化设备融资日报：FastGPT知识库召回
+meta_description: 围绕产品手册、专利文献、供应链报价与行业标准，解析跨页表头、印章遮挡、术语别名和版本冲突下的 FastGPT 检索链路、参数裁剪及日志排障验证。
+keywords: FastGPT, 自动化设备, 融资日报, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 本科培养方案修订的材料起草与责任交接：多轮对话与�
 slug: /zh/industry/education-d004-c018-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 本科培养方案修订｜多轮对话·起草交接
-meta_description: 围绕本科培养方案修订的材料起草与责任交接，说明多轮对话与提示词的配置前提与核对动作，结合培养方案、课程大纲确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科培养方案修订材料起草责任交接：FastGPT多轮对话编排
+meta_description: 聚焦培养方案修订中课程矩阵对齐与学分结构冲突，剖析FastGPT记忆轮数截取与variables固化主键的权衡，给出跨单据核对与日志排障的工程判定条件。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科培养方案修订, 材料起草与责任交接, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 本科培养方案修订的材料起草与责任交接：多轮对话与提示词

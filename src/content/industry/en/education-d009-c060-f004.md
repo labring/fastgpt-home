@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Research Project Annual Progress and Accept
 slug: /en/industry/education-d009-c060-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Vector Indexes | Multilingual
-meta_description: Research Progress: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Research Acceptance Reviews
+meta_description: Index granularity, multi-vector mapping, and queue-state verification for multilingual research acceptance materials on FastGPT with pgvector or Milvus.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Research Progress and Acceptance Reviews, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Research Project Annual Progress and Acceptance: Handle Multilingual Materials and Terminology

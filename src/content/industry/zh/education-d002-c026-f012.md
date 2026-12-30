@@ -3,10 +3,11 @@ title: 学位授予与证书信息报送的材料核对与差异定位：文档�
 slug: /zh/industry/education-d002-c026-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 学位授予与证书信息报送｜文档解析·材料核对
-meta_description: 围绕学位授予与证书信息报送的材料核对与差异定位，说明文档解析与分块的配置前提与核对动作，结合学位申请表、论文评阅书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学位授予与证书信：文档解析分块实操
+meta_description: 针对学位申请表、论文评阅书、答辩决议等单据的跨表冲突与扫描印章非标结构，剖析FastGPT分块参数chunkSize与chunkSplitter的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学位授予与证书信息报送, 材料核对与差异定位, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 学位授予与证书信息报送的材料核对与差异定位：文档解析与分块

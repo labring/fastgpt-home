@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Kindergarten Play Activity Organi
 slug: /en/industry/education-d004-c002-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Conversation | Handover
-meta_description: Kindergarten Play: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue: Document Field Reconciliation
+meta_description: FastGPT multi-turn dialogue architecture for kindergarten game activity records: memory truncation, variables primary keys, context pollution.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game Activity Documentation, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Kindergarten Play Activity Organization: Draft Materials and Hand Over Responsibilities

@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Degree Awards and Certificate Inf
 slug: /en/industry/education-d008-c026-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Conversation | Access
-meta_description: Degree Certificates: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue for Degree Data Reporting
+meta_description: Engineering guide for FastGPT multi-turn dialogue in degree conferral reporting: cross-document field conflicts, memory window and variables constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral and Certificate Data Reporting, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Degree Awards and Certificate Information Reporting: Manage Authorized Access and External Services

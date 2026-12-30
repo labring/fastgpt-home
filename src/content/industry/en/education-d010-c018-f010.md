@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Undergraduate Curriculum Planning: 
 slug: /en/industry/education-d010-c018-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Citations | Operations
-meta_description: Program Revision: review citations for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Curriculum Revision
+meta_description: FastGPT field conflicts across scanned curriculum documents, quoteList traceability under quoteMaxToken and limit constraints, empty-citation blocking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Workflows on FastGPT, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for Undergraduate Curriculum Planning: Coordinate Operations and Application Handover

@@ -3,10 +3,11 @@ title: Model Integration and Configuration for School Admissions and Enrollment 
 slug: /en/industry/education-d009-c008-f014
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Model Setup | Multilingual
-meta_description: School Admissions: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Enrollment Verification
+meta_description: Model binding, context and billing parameters, index rebuilds, and quote truncation controls for multilingual enrollment verification pipelines on FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Enrollment Records and Terminology Processing, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for School Admissions and Enrollment Organization: Handle Multilingual Materials and Terminology

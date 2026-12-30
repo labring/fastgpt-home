@@ -3,10 +3,11 @@ title: Forms and User Interaction for Vocational Training Subsidy Applications: 
 slug: /en/industry/education-d004-c037-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Forms | Handover
-meta_description: Training Subsidies: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes: Subsidy Claim Field Contracts
+meta_description: Covers FastGPT interactive form nodes in enterprise workloads, detailing formInput constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Claims, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Vocational Training Subsidy Applications: Draft Materials and Hand Over Responsibilities

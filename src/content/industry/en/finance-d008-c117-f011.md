@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c117-f011
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Textile Manufacturing
-meta_description: Document Parsing and Chunking for Textile Manufacturing Intelligent Due Diligence Reports
+meta_title: FastGPT Parsing and Chunking for Textile Due Diligence
+meta_description: Scanned customs declarations, split monthly tables, and superseded price clauses break naive chunking; FastGPT three-state indexing and chunk parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Textile Manufacturing Due Diligence Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Textile Manufacturing Intelligent Due Diligence Reports

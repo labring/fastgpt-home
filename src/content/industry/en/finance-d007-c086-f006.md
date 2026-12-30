@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c086-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Auto Service Revenue
-meta_description: Conversation Logging and Auditing for Auto Service Revenue Yield
+meta_title: FastGPT Chat Log Auditing for Automotive Service Margin
+meta_description: Production-grade FastGPT architecture guide for automotive service margin reporting, covering cross-document metric conflicts, chatId-based audit.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automotive Service Margin Reporting, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Auto Service Revenue Yield

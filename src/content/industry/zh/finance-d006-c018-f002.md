@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c018-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光模块投研知识库建设的上下文与 token
-meta_description: 光模块投研知识库建设的上下文与 token：光模块投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 光模块、投研知识库建设与治理、上下文与 token
+meta_title: 光模块投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕规格书跨页表头、集采扫描件、研报图表与出货时序错位，拆解FastGPT的maxContext、quoteMaxToken与maxResponse预算博弈。
+keywords: FastGPT, 光模块, 投研知识库建设与治理, FastGPT上下文与Token, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

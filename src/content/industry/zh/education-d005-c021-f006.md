@@ -3,10 +3,11 @@ title: 学籍异动与毕业资格审核的资料版本与变更维护：定时�
 slug: /zh/industry/education-d005-c021-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 学籍异动与毕业资格审核｜任务触发·版本维护
-meta_description: 围绕学籍异动与毕业资格审核的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合休复学申请、转专业申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学籍异动与毕业资格审核：资料版本变更定时工作流
+meta_description: 聚焦休复学与毕业审核单据的跨表冲突与脏数据，拆解FastGPT定时触发链路的variables批次幂等与toolChoice直出取舍，并给出日志排查与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学籍异动与毕业资格审核, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 学籍异动与毕业资格审核的资料版本与变更维护：定时任务与自动化

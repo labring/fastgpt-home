@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational College Program Registration: Fin
 slug: /en/industry/education-d001-c028-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Retrieval | Evidence
-meta_description: Vocational Programs: review retrieval for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Knowledge Retrieval for Vocational Program Filing
+meta_description: FastGPT cross-table code conflicts, multi-path recall with searchMode, similarity, limit, usingReRank, quoteMaxToken budgets, and log-driven regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing Verification, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational College Program Registration: Find Supporting Evidence

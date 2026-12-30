@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c079-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 普钢研报检索的知识库检索与召回
-meta_description: 普钢研报检索的知识库检索与召回：普钢研报检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 普钢、研报检索与问答、知识库检索与召回
+meta_title: 普钢研报检索问答：FastGPT知识库召回
+meta_description: 围绕普钢行情日报、供需报告、钢厂台账与现货报价单，解析跨页表头、规格别名、政策时效和时序错位下的FastGPT检索召回参数权衡及日志核验。
+keywords: FastGPT, 普钢, 研报检索与问答, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

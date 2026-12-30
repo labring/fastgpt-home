@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c121-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 耐火材料财报分析的模型接入与配置
-meta_description: 耐火材料财报分析的模型接入与配置：耐火材料财报分析的模型接入与配置，涵盖配置与验证建议
-keywords: 耐火材料、财报分析与报告生成、模型接入与配置
+meta_title: 耐火材料财报分析报告生成：FastGPT模型接入配置
+meta_description: 围绕耐火材料质检报告、技术手册、窑炉工况、大宗报价与标准条款冲突，拆解FastGPT五类模型绑定、上下文与引用参数权衡、私有化部署边界及日志排障回归方法。
+keywords: FastGPT, 耐火材料, 财报分析与报告生成, FastGPT模型接入配置, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

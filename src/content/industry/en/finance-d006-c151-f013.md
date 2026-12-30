@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c151-f013
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Railway and Highway
-meta_description: Knowledge Base Retrieval and Recall for Railway and Highway Investment Research Knowledge Base Construction
+meta_title: FastGPT Retrieval Architecture for Railway & Highway
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Railway & Highway Investment Research Knowledge Bases, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Railway and Highway Investment Research Knowledge Base Construction

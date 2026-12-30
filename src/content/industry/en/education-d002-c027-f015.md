@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Graduate Employment Contracts and Destinatio
 slug: /en/industry/education-d002-c027-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Retrieval | Checks
-meta_description: Graduate Destinations: review retrieval for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for University Employment Contracts
+meta_description: Field conflicts across employment contracts, destination forms, employer certificates, and quality reports; FastGPT recall parameters, private deployment.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Employment Contracts and Graduate Destination Statistic, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Graduate Employment Contracts and Destination Statistics: Compare Documents and Locate Differences

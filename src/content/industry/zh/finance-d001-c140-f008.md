@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d001-c140-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 资金来源KYC 的工具调用与插件
-meta_description: 资金来源KYC 的工具调用与插件：资金来源KYC 的工具调用与插件，涵盖配置与验证建议
-keywords: 资金来源、KYC 与反洗钱资料核验、工具调用与插件
+meta_title: 资金来源KYC 反洗钱资料核验：FastGPT工具调用插件
+meta_description: 围绕银行流水、纳税证明、资产权属与合同扫描件，拆解FastGPT工具调用参数约束、插件沙盒边界、鉴权集成及日志排障回归方法，详解工具调用与插件参数约束与日志核验路径。
+keywords: FastGPT, 资金来源, KYC 与反洗钱资料核验, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

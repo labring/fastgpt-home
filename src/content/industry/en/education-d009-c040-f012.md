@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for New Employee Onboarding and Training: H
 slug: /en/industry/education-d009-c040-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Parsing | Multilingual
-meta_description: Employee Onboarding: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Document Chunking for FastGPT Knowledge Bases
+meta_description: Scanned-seal PDFs, cross-page tables, and multilingual onboarding plans stress FastGPT parsing, chunk parameters, and the parsed-to-indexed state machine.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, FastGPT Knowledge Bases, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for New Employee Onboarding and Training: Handle Multilingual Materials and Terminology

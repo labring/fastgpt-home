@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c046-f011
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Solid Waste Management
-meta_description: Document Parsing and Chunking for Solid Waste Management Investment Research Knowledge Base Construction
+meta_title: FastGPT Document Chunking for Solid Waste Investment
+meta_description: Production-grade FastGPT architecture guide for solid waste research knowledge bases: covers parsing conflicts, chunking trade-offs, runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Solid Waste Investment Research Knowledge Bases, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Solid Waste Management Investment Research Knowledge Base Construction

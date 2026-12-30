@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c017-f005
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering
-meta_description: Multi-turn Dialogue and Prompt Engineering for Optoelectronics Industry Due Diligence Reports
+meta_title: FastGPT Multi-Turn Prompts for Optical Optoelectronics
+meta_description: Production FastGPT architecture guidance for optical optoelectronics due diligence, covering heterogeneous document parsing, runtime context assembly.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Optical Optoelectronics Due Diligence Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Optoelectronics Industry Due Diligence Reports

@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Off-Campus Training Registration 
 slug: /en/industry/education-d003-c045-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Conversation | Intake
-meta_description: Training Compliance: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Compliance Intake Architecture
+meta_description: Cross-document field conflicts, heterogeneous payloads, memory-window truncation, and variable pinning in FastGPT multi-turn compliance intake.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Filing and Penalty Response, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Off-Campus Training Registration and Compliance: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: HTTP Integrations for Degree Awards and Certificate Information Reporting
 slug: /en/industry/education-d003-c026-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | HTTP | Intake
-meta_description: Degree Certificates: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node for Degree Conferral Reporting
+meta_description: FastGPT cross-form field conflicts, Bearer auth boundaries, offset pagination idempotency, and false-success detection for degree conferral and certificate.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral and Certificate Reporting, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Degree Awards and Certificate Information Reporting: Handle Questions and Collect Missing Information

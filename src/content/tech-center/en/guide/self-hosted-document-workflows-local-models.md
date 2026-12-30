@@ -4,11 +4,12 @@ slug: /en/guide/self-hosted-document-workflows-local-models
 page_type: hub
 source: https://doc.fastgpt.io/guide/build/workflow/intro
 source_type: 深度场景内容
-meta_title: Self-Hosted Document Workflows and Local Models Guide
-meta_description: Learn how to configure private document workflows, knowledge-base retrieval, HTTP integrations, local model providers, and deployment acceptance checks.
+meta_title: FastGPT Self-Hosted Workflows & Local Models Hub
+meta_description: Configure self-hosted FastGPT document workflows, PG_URL or MILVUS_ADDRESS vector stores, internal HTTP nodes, and local model provider channels.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-hub-05","article_id":"W22-hub-05-en","language":"en","content_type":"hub","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"self-hosted-document-workflows-local-models","source_file":"聚合导航-W22/英文/W22-hub-05-en.md","sha256":"c561950c3c04ae777885ef8eb6dbb6e13ccca70112f71227b2b3ce0d897d6a87","meta_title":"Self-Hosted Document Workflows and Local Models Guide","meta_description":"Learn how to configure private document workflows, knowledge-base retrieval, HTTP integrations, local model providers, and deployment acceptance checks.","paired_zh_sha256":"9777a34aae9c46f43c6e5b005fd7ae50c033fa1fbf579042a082175d7ad7a293"},"editorial_notes":["**Source**: \"Configuration Hub for Self-Hosted Document Workflows and Local Model Provider Integration\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, self-hosted workflows, local model provider, PG_URL, MILVUS_ADDRESS, on-premises RAG
 ---
 
 # Configuration Hub for Self-Hosted Document Workflows and Local Model Provider Integration

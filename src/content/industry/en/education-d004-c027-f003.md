@@ -3,10 +3,11 @@ title: Sharing and Embedding for Graduate Employment Contracts and Destination S
 slug: /en/industry/education-d004-c027-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Sharing & Embeds | Handover
-meta_description: Graduate Destinations: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share & Embed: Employment Data Architecture
+meta_description: Covers FastGPT share & web embed in enterprise workloads, detailing shareId constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Employment Contract and Destination Statistics, FastGPT Share & Web Embed, shareId, detail, enterprise RAG
 ---
 
 # Sharing and Embedding for Graduate Employment Contracts and Destination Statistics: Draft Materials and Hand Over Responsibilities

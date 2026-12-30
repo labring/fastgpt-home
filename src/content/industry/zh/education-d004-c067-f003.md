@@ -3,10 +3,11 @@ title: 同行评议组织的材料起草与责任交接：分享与嵌入
 slug: /zh/industry/education-d004-c067-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜分享嵌入·起草交接
-meta_description: 围绕同行评议组织的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议组织材料起草责任交接：FastGPT分享与嵌入
+meta_description: 聚焦审稿邀请与意见整合的跨单据冲突，剖析FastGPT分享链接的shareId鉴权边界与QPM限流，给出日志核验与回归验证路径，详解分享与嵌入参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 同行评议组织的材料起草与责任交接：分享与嵌入

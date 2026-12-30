@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c129-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 融资租赁财报分析的文档解析与分块
-meta_description: 融资租赁财报分析的文档解析与分块：融资租赁财报分析的文档解析与分块，涵盖配置与验证建议
-keywords: 融资租赁、财报分析与报告生成、文档解析与分块
+meta_title: 融资租赁财报分析报告生成：FastGPT文档解析分块
+meta_description: 围绕租金现金流表、估值报告、监管公示与协会报表，解析跨页表头、印章遮挡、条款并存及实体别名冲突，结合 FastGPT 分块参数权衡与索引状态核验给出排障路径。
+keywords: FastGPT, 融资租赁, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

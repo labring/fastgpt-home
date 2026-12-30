@@ -3,10 +3,11 @@ title: Workflow Orchestration for National Key Research and Development Applicat
 slug: /en/industry/education-d008-c057-f008
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Workflows | Access
-meta_description: National R&D Grants: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT DAG Workflows for R&D Submission Authorization
+meta_description: Field conflict and dirty-data propagation across R&D submission documents, FastGPT DAG state-machine constraints, variable type contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National Key R&D Program Submissions, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for National Key Research and Development Applications: Manage Authorized Access and External Services

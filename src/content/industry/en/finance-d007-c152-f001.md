@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c152-f001
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Footwear Yield
-meta_description: HTTP Interfaces and External Systems for Footwear Yield Reporting
+meta_title: FastGPT HTTP Node Guide: Footwear Margin Report Integration
+meta_description: Production FastGPT architecture for footwear margin reporting: HTTP node boundaries, Bearer auth, cross-source field alignment, pagination controls.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Footwear Margin Reporting, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Footwear Yield Reporting

@@ -3,10 +3,11 @@ title: Context and Token Budgets for Training Provider Admissions and Inquiry Fo
 slug: /en/industry/education-d002-c043-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Context & Tokens | Checks
-meta_description: Training Admissions: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Token Budgeting for Enrollment
+meta_description: Heterogeneous enrollment documents, quote budget and response truncation trade-offs in FastGPT, plus component constraints, log triage.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Consultation Reconciliation, FastGPT Context & Token Budget, maxContext, messages, enterprise RAG
 ---
 
 # Context and Token Budgets for Training Provider Admissions and Inquiry Follow-Up: Compare Documents and Locate Differences

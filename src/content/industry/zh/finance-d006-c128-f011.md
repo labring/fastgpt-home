@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c128-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航运港口投研知识库建设的文档解析与分块
-meta_description: 航运港口投研知识库建设的文档解析与分块：航运港口投研知识库建设的文档解析与分块，涵盖配置与验证建议
-keywords: 航运港口、投研知识库建设与治理、文档解析与分块
+meta_title: 航运港口投研知识库建设治理：FastGPT文档解析分块
+meta_description: 围绕港口台账、船期、舱单、水文与政策公告，拆解跨页表头、时序错位及印章遮挡下的FastGPT分块参数权衡、索引状态核验与排障路径。
+keywords: FastGPT, 航运港口, 投研知识库建设与治理, FastGPT文档解析分块, chunkSplitter, chunkSize
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

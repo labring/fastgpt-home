@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c001-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: IT 服务收益率的对话日志与审计
-meta_description: IT 服务收益率的对话日志与审计：IT 服务收益率的对话日志与审计，涵盖配置与验证建议
-keywords: IT 服务、收益率与行情日报播报、对话日志与审计
+meta_title: IT 服务收益率行情日报播报：FastGPT对话日志审计
+meta_description: 面向金融保险财富管理IT服务收益率播报，拆解FastGPT多源异构文档字段冲突、版本条款比对与日志共库I/O风险，结合chatId分页。
+keywords: FastGPT, IT 服务, 收益率与行情日报播报, FastGPT对话日志审计, chatId, pageSize
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

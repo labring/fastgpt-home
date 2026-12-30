@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c053-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Diversified Financial
-meta_description: Vector Models and Indexing for Diversified Financial Marketing Content
+meta_title: FastGPT Vector Index Guide for Financial Marketing Retrieval
+meta_description: Production architecture guide for FastGPT vector retrieval over regulatory filings, research reports, and trading logs, covering dual-store mapping.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Heterogeneous Financial Marketing Content Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Diversified Financial Marketing Content

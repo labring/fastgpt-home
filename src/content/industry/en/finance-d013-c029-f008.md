@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c029-f008
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calls and Plugins for Packaging and Printing Financing
-meta_description: Tool Calls and Plugins for Packaging and Printing Financing Daily Reports
+meta_title: FastGPT Tool Calling and Plugin Architecture for Packaging
+meta_description: Resolve multi-source field conflicts, enforce tool execution boundaries, and validate runtime behavior for FastGPT-powered packaging and printing financing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Packaging and Printing Financing Daily Reports, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Packaging and Printing Financing Daily Reports

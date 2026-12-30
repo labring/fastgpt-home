@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Teacher Training Credits: Handle Ques
 slug: /en/industry/education-d003-c013-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Retrieval | Intake
-meta_description: Teacher Credits: review retrieval for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval Architecture for Credit Q&A Pipelines
+meta_description: Field-level anchoring, searchMode and similarity trade-offs, quoteMaxToken truncation, and permission-scoped recall verification for FastGPT credit inquiry.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training Credit Administration, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Teacher Training Credits: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: 研究生培养过程管理的授权访问与对外服务：分享与嵌�
 slug: /zh/industry/education-d008-c025-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜分享嵌入·授权访问
-meta_description: 围绕研究生培养过程管理的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生培养过程管理分享嵌入：FastGPT授权访问与参数排障
+meta_description: 研究生培养计划、开题报告等单据跨系统核对易出错。FastGPT分享嵌入需权衡免登录便利与底稿防泄密，通过shareId、customUid、detail等参数约束与日志核验定位。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 授权访问与对外服务, FastGPT分享与嵌入, detail, shareId
 ---
 
 # 研究生培养过程管理的授权访问与对外服务：分享与嵌入

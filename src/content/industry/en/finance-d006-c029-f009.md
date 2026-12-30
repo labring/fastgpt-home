@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c029-f009
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Packaging and Printing
-meta_description: Citation Source and Traceability for Packaging and Printing Investment Research Knowledge Base Construction
+meta_title: FastGPT Citation Traceability for Packaging and Printing
+meta_description: Production-grade FastGPT architecture guide for packaging and printing research knowledge bases, covering multi-source field conflict resolution.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Packaging and Printing Investment Research Knowledge Bases, FastGPT Citation Traceability, detail, responseData, enterprise RAG
 ---
 
 # Citation Source and Traceability for Packaging and Printing Investment Research Knowledge Base Construction

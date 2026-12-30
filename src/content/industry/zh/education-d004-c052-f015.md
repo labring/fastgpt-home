@@ -3,10 +3,11 @@ title: 普通高校招生录取投档的材料起草与责任交接：知识库�
 slug: /zh/industry/education-d004-c052-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高校招生录取投档｜知识检索·起草交接
-meta_description: 围绕普通高校招生录取投档的材料起草与责任交接，说明知识库检索与召回的配置前提与核对动作，结合招生计划、投档规则确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高校招生录取投档：材料起草责任知识库召回
+meta_description: 聚焦招生计划、投档规则与录取名册的跨单据核对，拆解FastGPT知识库检索中searchMode、similarity与quoteMaxToken的制约关系，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高校招生录取投档, 材料起草与责任交接, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 普通高校招生录取投档的材料起草与责任交接：知识库检索与召回

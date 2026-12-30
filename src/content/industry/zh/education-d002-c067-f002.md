@@ -3,10 +3,11 @@ title: 同行评议组织的材料核对与差异定位：上下文与 token
 slug: /zh/industry/education-d002-c067-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜上下文·材料核对
-meta_description: 围绕同行评议组织的材料核对与差异定位，说明上下文与 token的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT同行评议组织：材料核对差异上下文与Token
+meta_description: 聚焦审稿邀请、专家意见与修改说明的跨单据核对，剖析FastGPTmaxContext、quoteMaxToken与maxResponse的预算博弈，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 材料核对与差异定位, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 同行评议组织的材料核对与差异定位：上下文与 token

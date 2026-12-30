@@ -3,10 +3,11 @@ title: Database Connections and Operations for Graduate Education Process Manage
 slug: /en/industry/education-d010-c025-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Databases | Operations
-meta_description: Graduate Education: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Storage Architecture for Graduate Training Documents
+meta_description: FastGPT storage architecture for graduate training documents: MongoDB, pgvector, Redis pool limits, vector recall concurrency, sandbox quotas.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Document Workflows, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Graduate Education Process Management: Coordinate Operations and Application Handover

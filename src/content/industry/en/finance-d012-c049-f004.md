@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c049-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Infrastructure Construction
-meta_description: Vector Models and Indexing for Infrastructure Construction Marketing Content
+meta_title: FastGPT Vector Indexing for Infrastructure Engineering
+meta_description: Production FastGPT architecture guide covering dirty multi-source engineering document structures, vector indexing queue workflows, field-level index.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Infrastructure Engineering Marketing Content, FastGPT Vector Indexing, indexing, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Infrastructure Construction Marketing Content

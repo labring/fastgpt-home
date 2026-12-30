@@ -3,10 +3,11 @@ title: 学生处分与申诉处理的授权访问与对外服务：多轮对话�
 slug: /zh/industry/education-d008-c023-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 学生处分与申诉处理｜多轮对话·授权访问
-meta_description: 围绕学生处分与申诉处理的授权访问与对外服务，说明多轮对话与提示词的配置前提与核对动作，结合违纪事实材料、处分决定书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生处分与申诉处理：授权访问对外多轮对话编排
+meta_description: 针对处分决定书、申诉书等异构单据，剖析FastGPT记忆轮数与variables固化主键的权衡，给出日志核验与回归验证方法，避免程序正当性争议。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生处分与申诉处理, 授权访问与对外服务, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 学生处分与申诉处理的授权访问与对外服务：多轮对话与提示词

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Continuing Education Training Hour Recognition
 slug: /en/industry/education-d003-c038-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Workflows | Intake
-meta_description: Continuing Education: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Continuing Education
+meta_description: Heterogeneous document conflicts, DAG suspend/resume, and variables type contracts in FastGPT workflows for continuing education credit intake.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing Education Credit Q&A Intake and Missing-Item, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Continuing Education Training Hour Recognition: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: 中小学课程表与课后服务排课的材料起草与责任交接：�
 slug: /zh/industry/education-d004-c010-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学课程表与课后服务排课｜表单交互·起草交接
-meta_description: 围绕中小学课程表与课后服务排课的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合总课表、教师任课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学排课表单交互：FastGPT表单节点与责任交接工程
+meta_description: 聚焦总课表与课后服务项目表跨表冲突，拆解FastGPTformInput暂停恢复与formInputResult传递机制，给出正则校验与主数据查验的排障路径及回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学课程表与课后服务排课, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 中小学课程表与课后服务排课的材料起草与责任交接：表单与交互

@@ -3,10 +3,11 @@ title: Citations and Source Traceability for School Safety Inspections and Incid
 slug: /en/industry/education-d009-c016-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Citations | Multilingual
-meta_description: Campus Safety: review citations for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for School Safety Records
+meta_description: Field conflicts and heterogeneous timestamps in multilingual safety documents, FastGPT quoteList and similarity trade-offs, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual School Safety Records in FastGPT, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for School Safety Inspections and Incident Reporting: Handle Multilingual Materials and Terminology

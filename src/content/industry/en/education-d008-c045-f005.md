@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Off-Campus Training Registration 
 slug: /en/industry/education-d008-c045-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Conversation | Access
-meta_description: Training Compliance: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Compliance Dialogue Architecture
+meta_description: Field conflicts across license, fee disclosure, and remediation records; FastGPT memory-window and variables trade-offs; runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Off-Campus Training Filings, FastGPT Multi-Turn Prompts, variables, messages, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Off-Campus Training Registration and Compliance: Manage Authorized Access and External Services

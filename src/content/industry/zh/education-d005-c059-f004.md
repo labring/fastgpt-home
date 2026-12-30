@@ -3,10 +3,11 @@ title: 科研经费预算调整与报销的资料版本与变更维护：向量�
 slug: /zh/industry/education-d005-c059-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 科研经费预算调整与报销｜向量索引·版本维护
-meta_description: 围绕科研经费预算调整与报销的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合预算调整申请、报销单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研经费预算调整与报销：资料版本变更向量索引
+meta_description: 拆解预算调整申请与报销单跨表核对中，FastGPT分块粒度、向量模型切换窗口期与专业缩写语义坍缩的工程权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研经费预算调整与报销, 资料版本与变更维护, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 科研经费预算调整与报销的资料版本与变更维护：向量模型与索引

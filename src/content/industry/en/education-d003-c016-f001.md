@@ -3,10 +3,11 @@ title: HTTP Integrations for School Safety Inspections and Incident Reporting: H
 slug: /en/industry/education-d003-c016-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | HTTP | Intake
-meta_description: Campus Safety: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes for School Safety Hazard Triage
+meta_description: Field conflicts, nonstandard payloads, and timeout trade-offs when FastGPT HTTP request nodes bridge school safety checklists, hazard ledgers.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Hazard Triage and Campus Incident, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for School Safety Inspections and Incident Reporting: Handle Questions and Collect Missing Information

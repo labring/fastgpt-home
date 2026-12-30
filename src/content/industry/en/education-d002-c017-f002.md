@@ -3,10 +3,11 @@ title: Context and Token Budgets for Undergraduate Program Establishment and Adj
 slug: /en/industry/education-d002-c017-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Context & Tokens | Checks
-meta_description: Undergraduate Programs: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Budgets for Program Filing Review
+meta_description: Field-level anchoring for cross-document program filing review in FastGPT: quoteMaxToken, maxContext, and maxResponse budgets, truncation forensics.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Program Filing Review in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Undergraduate Program Establishment and Adjustment: Compare Documents and Locate Differences

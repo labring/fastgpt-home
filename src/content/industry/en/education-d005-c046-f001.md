@@ -3,10 +3,11 @@ title: HTTP Integrations for Self-Funded Study Abroad Application Services: Main
 slug: /en/industry/education-d005-c046-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | HTTP | Versions
-meta_description: Study Abroad Services: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Document Version Control Architecture
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Study-Abroad Application Document Versioning, FastGPT HTTP API Integration, variables, customUid, enterprise RAG
 ---
 
 # HTTP Integrations for Self-Funded Study Abroad Application Services: Maintain Document Versions and Changes

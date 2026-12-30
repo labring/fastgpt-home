@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c046-f004
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Solid Waste Treatment
-meta_description: Vector Models and Indexing for Solid Waste Treatment Investment Research Knowledge Base Construction
+meta_title: FastGPT Vector Indexing for Solid Waste Disposal Investment
+meta_description: Production-grade FastGPT architecture for solid waste disposal research knowledge bases, covering semantic fragmentation risks, MongoDB-pgvector mapping.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Solid Waste Disposal Investment Research Knowledge Bases, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Solid Waste Treatment Investment Research Knowledge Base Construction

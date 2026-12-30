@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for School Moral Education and Class Teache
 slug: /en/industry/education-d009-c014-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Parsing | Multilingual
-meta_description: Pastoral Education: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Document Chunking for Multi-Source School Moral
+meta_description: Production FastGPT architecture guide covering parsing state transitions, chunk parameter tradeoffs, metadata validation, and runtime recall.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Source School Moral Education Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for School Moral Education and Class Teacher Work: Handle Multilingual Materials and Terminology

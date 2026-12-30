@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的进度记录与统计核对：�
 slug: /zh/industry/education-d006-c048-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜工具调用·进度核对
-meta_description: 围绕中外合作办学机构设立与年报的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中外合作办学年报核对：FastGPT工具调用参数与排障
+meta_description: 针对设立申请书与年报的跨单据冲突，拆解FastGPT工具调用节点中toolChoice与functionCall的约束逻辑，给出必填主键追问策略与OpenSandbox超时核验。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 进度记录与统计核对, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 中外合作办学机构设立与年报的进度记录与统计核对：工具调用

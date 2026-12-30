@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的进度记录与统计核对：工�
 slug: /zh/industry/education-d006-c015-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜工作流·进度核对
-meta_description: 围绕中小学心理健康筛查与转介的进度记录与统计核对，说明工作流编排的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学心理健康筛：工作流编排实操
+meta_description: 围绕中小学心理健康筛查与转介非标单据与跨表冲突，拆解FastGPT在工作流编排中的formInputResult与selectResult参数边界、内网权限控制及运行日志回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 进度记录与统计核对, FastGPT工作流编排, formInputResult, selectResult
 ---
 
 # 中小学心理健康筛查与转介的进度记录与统计核对：工作流编排

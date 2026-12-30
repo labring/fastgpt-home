@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c149-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 钢铁贸易研报检索的工具调用与插件
-meta_description: 钢铁贸易研报检索的工具调用与插件：钢铁贸易研报检索的工具调用与插件，涵盖配置与验证建议
-keywords: 钢铁贸易、研报检索与问答、工具调用与插件
+meta_title: 钢铁贸易研报检索问答：FastGPT工具调用插件
+meta_description: 围绕钢厂价、港口现货、协会PDF、海运运价与ERP成交单，拆解FastGPT工具描述、必填入参、动态鉴权、沙盒额度的权衡及日志排障回归方法。
+keywords: FastGPT, 钢铁贸易, 研报检索与问答, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

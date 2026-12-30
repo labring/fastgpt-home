@@ -3,10 +3,11 @@ title: Forms and User Interaction for Vocational College Skills Competition Orga
 slug: /en/industry/education-d007-c033-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Forms | Review
-meta_description: Skills Competitions: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes: Competition Anomaly Traceability
+meta_description: Cross-table field conflicts, formInput suspension state machines, tenant variable isolation, and runtime log verification for FastGPT-based competition.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Anomaly Traceability and Manual, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Vocational College Skills Competition Organization: Trace Exceptions and Review Results

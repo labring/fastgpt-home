@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c003-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专业连锁投研知识库建设的多轮对话与提示词
-meta_description: 专业连锁投研知识库建设的多轮对话与提示词：专业连锁投研知识库建设的多轮对话与提示词，涵盖配置与验证建议
-keywords: 专业连锁、投研知识库建设与治理、多轮对话与提示词
+meta_title: 专业连锁投研知识库建设治理：FastGPT多轮对话编排
+meta_description: 围绕门店报表、补货单、会员流水与商圈调研的字段错位和时序冲突，说明FastGPT记忆截取、变量固化及日志排障验证方法，拆解chatId与messages参数权衡与运行日志排障闭环。
+keywords: FastGPT, 专业连锁, 投研知识库建设与治理, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

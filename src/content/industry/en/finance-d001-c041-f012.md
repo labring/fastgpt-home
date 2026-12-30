@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c041-f012
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for List Screening KYC
-meta_description: Model Access and Configuration for List Screening KYC
+meta_title: FastGPT KYC Sanctions Screening Model Architecture Guide
+meta_description: Production-grade FastGPT architecture guide for sanctions list screening KYC, covering multi-source data field conflicts, model gateway parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Sanctions List Screening KYC Workflows, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for List Screening KYC

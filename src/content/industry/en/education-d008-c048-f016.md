@@ -3,10 +3,11 @@ title: Forms and User Interaction for Sino-Foreign Education Establishment and A
 slug: /en/industry/education-d008-c048-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Forms | Access
-meta_description: Joint Education: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms for Institution Filing and Annual Reports
+meta_description: Covers FastGPT interactive form nodes in enterprise workloads, detailing formInput constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Institutions, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Sino-Foreign Education Establishment and Annual Reports: Manage Authorized Access and External Services

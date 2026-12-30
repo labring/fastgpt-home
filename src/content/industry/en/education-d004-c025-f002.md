@@ -3,10 +3,11 @@ title: Context and Token Budgets for Graduate Education Process Management: Draf
 slug: /en/industry/education-d004-c025-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Context & Tokens | Handover
-meta_description: Graduate Education: review context & tokens for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context and Token Budgets for Document Workflows
+meta_description: FastGPT token budget partitioning across maxContext, quoteMaxToken, and maxResponse for graduate program documents, with field-level verification and regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Program Document Workflows in FastGPT, FastGPT Context & Token Budget, messages, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for Graduate Education Process Management: Draft Materials and Hand Over Responsibilities

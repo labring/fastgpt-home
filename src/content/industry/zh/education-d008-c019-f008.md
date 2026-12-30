@@ -3,10 +3,11 @@ title: 选课排课与教室资源调度的授权访问与对外服务：工作�
 slug: /zh/industry/education-d008-c019-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 选课排课与教室资源调度｜工作流·授权访问
-meta_description: 围绕选课排课与教室资源调度的授权访问与对外服务，说明工作流编排的配置前提与核对动作，结合开课计划、排课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT选课排课与教室资源调度：授权访问对外工作流编排
+meta_description: 聚焦开课计划与教室借用单跨表冲突，拆解FastGPT工作流编排中variables类型契约与selectResult分支路由的工程边界，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 选课排课与教室资源调度, 授权访问与对外服务, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 选课排课与教室资源调度的授权访问与对外服务：工作流编排

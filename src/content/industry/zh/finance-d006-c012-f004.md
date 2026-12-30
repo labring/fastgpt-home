@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c012-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 住宅开发投研知识库建设的向量模型与索引
-meta_description: 住宅开发投研知识库建设的向量模型与索引：住宅开发投研知识库建设的向量模型与索引，涵盖配置与验证建议
-keywords: 住宅开发、投研知识库建设与治理、向量模型与索引
+meta_title: 住宅开发投研知识库建设治理：FastGPT向量索引
+meta_description: 围绕土地公告、规划文件、施工日志与备案数据的脏表冲突，拆解FastGPT分块、向量库映射、模型切换重建盲区及日志核验路径，详解向量模型与索引参数约束与日志核验路径。
+keywords: FastGPT, 住宅开发, 投研知识库建设与治理, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

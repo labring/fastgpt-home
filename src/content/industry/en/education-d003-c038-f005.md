@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Continuing Education Training Hou
 slug: /en/industry/education-d003-c038-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Conversation | Intake
-meta_description: Continuing Education: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Intake for Hour Accreditation
+meta_description: Cross-table verification of course filings and study certificates in FastGPT: variables key pinning, memory-turn truncation, maxContext trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing Education Hour Accreditation, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Continuing Education Training Hour Recognition: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Training Provider Admissions and Inquiry Follo
 slug: /en/industry/education-d003-c043-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Tool Calls | Intake
-meta_description: Training Admissions: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for Admissions Inquiry Intake
+meta_description: FastGPT workflow design for admissions inquiry intake: mandatory tool parameters, clarifying-question policy, toolChoice gating, variables-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Inquiry Intake, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Training Provider Admissions and Inquiry Follow-Up: Handle Questions and Collect Missing Information

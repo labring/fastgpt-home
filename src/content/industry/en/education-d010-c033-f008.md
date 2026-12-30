@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational College Skills Competition Organiza
 slug: /en/industry/education-d010-c033-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Workflows | Operations
-meta_description: Skills Competitions: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Skills Competitions
+meta_description: FastGPT workflow orchestration for vocational skills competitions: field contract conflicts, DAG state machine trade-offs, node constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Deployment and Handover, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational College Skills Competition Organization: Coordinate Operations and Application Handover

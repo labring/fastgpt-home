@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c023-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 军工电子智能尽调报告的多轮对话与提示词
-meta_description: 军工电子智能尽调报告的多轮对话与提示词：军工电子智能尽调报告的多轮对话与提示词，涵盖配置与验证建议
-keywords: 军工电子、智能尽调报告、多轮对话与提示词
+meta_title: 军工电子智能尽调报告：FastGPT多轮对话编排
+meta_description: 解析军工公告、财报、元器件参数与招投标文件的扫描遮挡、跨页表头及口径冲突，结合FastGPTchatId、variables与maxContext权衡，给出日志定位与回归核验方法。
+keywords: FastGPT, 军工电子, 智能尽调报告, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

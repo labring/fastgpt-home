@@ -3,10 +3,11 @@ title: 培训机构教务排课与消课的材料核对与差异定位：知识�
 slug: /zh/industry/education-d002-c044-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构教务排课与消课｜知识检索·材料核对
-meta_description: 围绕培训机构教务排课与消课的材料核对与差异定位，说明知识库检索与召回的配置前提与核对动作，结合课表、消课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT培训机构教务排课与消课：材料核对差异知识库召回
+meta_description: 围绕培训机构教务排课与消课材料核对与差异定位核心单据与跨表冲突，剖析FastGPT在searchMode与usingReRank上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构教务排课与消课, 材料核对与差异定位, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 培训机构教务排课与消课的材料核对与差异定位：知识库检索与召回

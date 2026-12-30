@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Enrollment Changes and Graduation
 slug: /en/industry/education-d009-c021-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Model Setup | Multilingual
-meta_description: Graduation Eligibility: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Configuration for Multilingual Records
+meta_description: FastGPT model gateway configuration for enrollment changes and graduation review: field conflicts, model role binding, context and billing parameters.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Records and Terminology in Enrollment Changes, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Enrollment Changes and Graduation Eligibility: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Professional Qualification Exam Applic
 slug: /en/industry/education-d005-c036-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Automation | Versions
-meta_description: Professional Exams: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Batch Review Pipelines for Exam Registration
+meta_description: Field normalization, scheduler timing, tool termination, and idempotent write-back for FastGPT batch review of exam registration documents, with log triage.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration Review, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Professional Qualification Exam Applications: Maintain Document Versions and Changes

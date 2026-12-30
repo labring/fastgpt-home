@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Project Task Agreement Signing: Man
 slug: /en/industry/education-d008-c058-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Retrieval | Access
-meta_description: Research Agreements: review retrieval for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Task Book Authorization
+meta_description: Field conflicts and recall noise in multi-source task book documents, FastGPT retrieval chain parameter trade-offs, engineering verification of key.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Book Authorization and External, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Project Task Agreement Signing: Manage Authorized Access and External Services

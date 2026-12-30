@@ -3,10 +3,11 @@ title: HTTP Integrations for Corporate Compliance and Safety Training: Track Pro
 slug: /en/industry/education-d006-c041-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | HTTP | Progress
-meta_description: Compliance Training: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes for Compliance Training Reconciliation
+meta_description: Cross-system compliance training reconciliation on FastGPT: heterogeneous record parsing, HTTP node transaction boundaries, idempotent dispatch keys.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Training Progress Reconciliation over HTTP, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Corporate Compliance and Safety Training: Track Progress and Check Statistics

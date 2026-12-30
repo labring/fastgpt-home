@@ -3,10 +3,11 @@ title: 选课排课与教室资源调度的多语资料与术语处理：工作�
 slug: /zh/industry/education-d009-c019-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 选课排课与教室资源调度｜工作流·多语术语
-meta_description: 围绕选课排课与教室资源调度的多语资料与术语处理，说明工作流编排的配置前提与核对动作，结合开课计划、排课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 选课排课多语术语工作流编排：FastGPT参数契约与排障
+meta_description: 聚焦开课计划与排课表跨学院冲突、教室容量匹配及候补名单处理，拆解FastGPT工作流中variables类型契约，详解工作流编排参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 选课排课与教室资源调度, 多语资料与术语处理, FastGPT工作流编排, selectResult, variables
 ---
 
 # 选课排课与教室资源调度的多语资料与术语处理：工作流编排

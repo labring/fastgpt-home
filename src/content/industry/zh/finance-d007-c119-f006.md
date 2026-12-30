@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c119-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 综合服务收益率的对话日志与审计
-meta_description: 综合服务收益率的对话日志与审计：综合服务收益率的对话日志与审计，涵盖配置与验证建议
-keywords: 综合服务、收益率与行情日报播报、对话日志与审计
+meta_title: 综合服务收益率行情日报播报：FastGPT对话日志审计
+meta_description: 围绕券商研报、监管文件、定期报告与行业导出表的字段冲突，解析 FastGPT 对话审计分页、知识分块溯源及日志库拆分权衡，沉淀报文排障与回归方法。
+keywords: FastGPT, 综合服务, 收益率与行情日报播报, FastGPT对话日志审计, chatId, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

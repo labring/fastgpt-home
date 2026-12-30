@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c091-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 消费建材收益率的分享与嵌入
-meta_description: 消费建材收益率的分享与嵌入：消费建材收益率的分享与嵌入，涵盖配置与验证建议。。。
-keywords: 消费建材、收益率与行情日报播报、分享与嵌入
+meta_title: 消费建材收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 基于FastGPT围绕产能价格周报、经销商台账与年报季报，梳理免登录分享、iframe嵌入、SSO回调、引用粒度及QPM配额的工程权衡，并给出日志报文核验路径。
+keywords: FastGPT, 消费建材, 收益率与行情日报播报, FastGPT分享与嵌入, shareId, customUid
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c119-f007
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Comprehensive Service
-meta_description: Workflow Orchestration for Comprehensive Service Intelligent Due Diligence Reports
+meta_title: FastGPT Due Diligence Workflow Orchestration Guide
+meta_description: Production-grade FastGPT architecture guide for multi-source due diligence report orchestration, covering non-standard document structure, DAG scheduling.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Integrated Service Intelligent Due Diligence Reports, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Comprehensive Service Intelligent Due Diligence Reports

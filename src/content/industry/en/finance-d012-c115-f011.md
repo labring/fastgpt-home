@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c115-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Crop Farming Industry
-meta_description: Document Parsing and Chunking for Crop Farming Industry Marketing Content
+meta_title: FastGPT Parsing & Chunking for Crop Marketing Data
+meta_description: Production guide for FastGPT document parsing, chunking, and index state management for crop cultivation marketing content, covering schema conflicts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Crop Cultivation Marketing Content, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Crop Farming Industry Marketing Content

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c058-f009
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Minor Metal Financing
-meta_description: Citation Sources and Traceability for Minor Metal Financing Daily Reports
+meta_title: FastGPT Citation Traceability for Minor Metals Financing
+meta_description: Production-grade FastGPT architecture guide for resolving heterogeneous source conflicts, configuring quoteList citation rendering, validating runtime.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Minor Metals Financing Daily Reports, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Minor Metal Financing Daily Reports

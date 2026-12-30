@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Kindergarten Safety and Emergency Drills: Ha
 slug: /en/industry/education-d003-c005-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Retrieval | Intake
-meta_description: Kindergarten Safety: review retrieval for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Kindergarten Safety
+meta_description: Field-level conflicts across safety records, searchMode and budget trade-offs in FastGPT retrieval, and log-driven regression verification for kindergarten.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Q&A, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Kindergarten Safety and Emergency Drills: Handle Questions and Collect Missing Information

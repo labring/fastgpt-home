@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的问答受理与缺项补问：多轮�
 slug: /zh/industry/education-d003-c017-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜多轮对话·缺项补问
-meta_description: 围绕本科专业设置与动态调整的问答受理与缺项补问，说明多轮对话与提示词的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT本科专业设置与动：多轮对话编排实操
+meta_description: 聚焦专业设置申请表与培养方案修订的跨单据冲突，剖析FastGPT记忆轮数截取与variables固化主键的权衡，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 问答受理与缺项补问, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 本科专业设置与动态调整的问答受理与缺项补问：多轮对话与提示词

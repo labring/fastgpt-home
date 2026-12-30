@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Degree Awards and Certificate Information Repo
 slug: /en/industry/education-d006-c026-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Tool Calls | Progress
-meta_description: Degree Certificates: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Degree Reporting Pipelines
+meta_description: Covers FastGPT tool calling & plugins in enterprise workloads, detailing functionCall constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral and Certificate Reporting, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Degree Awards and Certificate Information Reporting: Track Progress and Check Statistics

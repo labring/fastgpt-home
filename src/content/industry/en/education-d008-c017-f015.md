@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Undergraduate Program Establishment and Adju
 slug: /en/industry/education-d008-c017-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Retrieval | Access
-meta_description: Undergraduate Programs: review retrieval for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Program Authorization
+meta_description: Field-level recall constraints for program authorization records: FastGPT searchMode, similarity, limit, usingReRank, and quoteMaxToken trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Authorization and External Services, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Undergraduate Program Establishment and Adjustment: Manage Authorized Access and External Services

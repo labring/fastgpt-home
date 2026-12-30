@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c144-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Telecommunications Service
-meta_description: Vector Models and Indexing for Telecommunications Service Marketing Content
+meta_title: FastGPT Vector Indexing Guide for Telecom Marketing Content
+meta_description: Covers cross-source field pollution, FastGPT index separation, chunking trade-offs, runtime verification, and failure diagnosis for telecom marketing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Telecom Service Marketing Content, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Telecommunications Service Marketing Content

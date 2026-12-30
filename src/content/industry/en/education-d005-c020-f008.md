@@ -3,10 +3,11 @@ title: Workflow Orchestration for Grade Entry and Credit Recognition: Maintain D
 slug: /en/industry/education-d005-c020-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Workflows | Versions
-meta_description: Grades and Credits: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Grade Entry Workflows: Versioning and Change Control
+meta_description: FastGPT DAG workflows for grade entry and credit recognition: cross-source field conflicts, deterministic routing, variables contracts, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Grade Entry and Credit Recognition: Maintain Document Versions and Changes

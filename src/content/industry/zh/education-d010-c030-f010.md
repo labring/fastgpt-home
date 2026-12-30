@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的部署运维与应用交接：引用来�
 slug: /zh/industry/education-d010-c030-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜引用溯源·运维交接
-meta_description: 围绕职业学校学生实习管理的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业学校学生实习管理部署运维应用交接：FastGPT引用溯源
+meta_description: 聚焦实习协议、日志与考核表的多源单据冲突，拆解FastGPT检索节点quoteList与quoteMaxToken的裁剪权衡，给出空引用阻断与日志报文定位的工程验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 部署运维与应用交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 职业学校学生实习管理的部署运维与应用交接：引用来源与溯源

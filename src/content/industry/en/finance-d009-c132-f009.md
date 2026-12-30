@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c132-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Computer Equipment
-meta_description: Citation Sources and Traceability for Computer Equipment Research Reports
+meta_title: FastGPT Citation Provenance for Hardware Research Retrieval
+meta_description: Engineering guide for FastGPT citation traceability in hardware research retrieval, covering schema conflicts, quoteList boundaries, runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Computer Hardware Research Retrieval, FastGPT Citation Traceability, detail, responseData, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Computer Equipment Research Reports

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for National Key Research and Development Applic
 slug: /en/industry/education-d005-c057-f015
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Retrieval | Versions
-meta_description: National R&D Grants: review retrieval for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for Grant Application Versioning
+meta_description: Retrieval recall architecture for grant application versioning on FastGPT: multi-channel search, rerank filtering, quote budget truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National Key R&D Program Grant Application Document, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for National Key Research and Development Applications: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的部署运维与应用交接：�
 slug: /zh/industry/education-d010-c048-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜部署连接·运维交接
-meta_description: 围绕中外合作办学机构设立与年报的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中外合作办学机构：数据库运维实操
+meta_description: 聚焦设立申请书与年报单据的跨库一致性痛点，拆解FastGPTMONGODB_URI与PG_URL连接池配额、日志共库膨胀与备份时间点对齐的工程权衡，给出日志报文定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 中外合作办学机构设立与年报的部署运维与应用交接：数据库与运维

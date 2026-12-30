@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Compulsory Education Dropout Prev
 slug: /en/industry/education-d009-c009-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Model Setup | Multilingual
-meta_description: Dropout Prevention: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Configuration for Compulsory Education Dropout
+meta_description: FastGPT architecture for multilingual dropout prevention: cross-table field conflicts, model role binding, parameter constraints, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout Prevention, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Compulsory Education Dropout Prevention: Handle Multilingual Materials and Terminology

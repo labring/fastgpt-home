@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Student Awards, Financial Aid and Hardship Ass
 slug: /en/industry/education-d002-c022-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Tool Calls | Checks
-meta_description: Student Financial Aid: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for Aid Document Reconciliation
+meta_description: Engineering guide for FastGPT tool invocation in student aid workflows: required-key constraints, dynamic authorization, sandboxed OCR plugins.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid, Loan, and Hardship Verification, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Student Awards, Financial Aid and Hardship Assessment: Compare Documents and Locate Differences

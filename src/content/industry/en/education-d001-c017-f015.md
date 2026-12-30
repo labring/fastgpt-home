@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Undergraduate Program Establishment and Adju
 slug: /en/industry/education-d001-c017-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Retrieval | Evidence
-meta_description: Undergraduate Programs: review retrieval for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Program Setup Basis Queries
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Setup and Dynamic Adjustment Business, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Undergraduate Program Establishment and Adjustment: Find Supporting Evidence

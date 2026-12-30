@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的部署运维与应用交接：部署与�
 slug: /zh/industry/education-d010-c022-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜部署升级·运维交接
-meta_description: 围绕学生奖助贷与困难认定的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生奖助贷困难认定部署升级：FastGPT私有化迁移与排障
+meta_description: 聚焦家庭经济困难认定表与贷款回执的多源核验，剖析FastGPT私有化升级中MONGODB_URI快照、OpenSandbox收敛与训练队列锁风险，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 学生奖助贷与困难认定的部署运维与应用交接：部署与升级

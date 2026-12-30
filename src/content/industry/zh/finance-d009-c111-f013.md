@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c111-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 畜禽养殖研报检索的知识库检索与召回
-meta_description: 畜禽养殖研报检索的知识库检索与召回：畜禽养殖研报检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 畜禽养殖、研报检索与问答、知识库检索与召回
+meta_title: 畜禽养殖研报检索问答：FastGPT知识库召回
+meta_description: 聚焦协会监测、畜牧统计、饲料出货、养殖台账与疫病日志，拆解单位口径、批次错配及术语别名对召回的影响，结合FastGPT检索模式、相关度阈值与引用预算给出排障验证路径。
+keywords: FastGPT, 畜禽养殖, 研报检索与问答, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

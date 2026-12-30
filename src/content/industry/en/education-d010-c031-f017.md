@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Modern Apprenticeships and Employer-Sponsored
 slug: /en/industry/education-d010-c031-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Upgrades | Operations
-meta_description: Apprenticeships: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Upgrade Architecture for Apprenticeship Records
+meta_description: FastGPT heterogeneous school-enterprise document fields, cross-version component alignment, migration trigger boundaries, and log-driven diagnosis of retrieval.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Class Management, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Modern Apprenticeships and Employer-Sponsored Classes: Coordinate Operations and Application Handover

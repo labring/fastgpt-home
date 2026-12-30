@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Enrollment Changes and Graduation E
 slug: /en/industry/education-d003-c021-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Citations | Intake
-meta_description: Graduation Eligibility: review citations for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Academic Review
+meta_description: Covers FastGPT citation traceability in enterprise workloads, detailing quoteList constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Status Change and Graduation Eligibility Review, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Enrollment Changes and Graduation Eligibility: Handle Questions and Collect Missing Information

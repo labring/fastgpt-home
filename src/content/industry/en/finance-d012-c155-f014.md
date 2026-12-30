@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c155-f014
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Feed Marketing Content Forms and Interactions
-meta_description: Feed Marketing Content Forms and Interactions
+meta_title: FastGPT Interactive Form Nodes for Feed Marketing Lead
+meta_description: Production FastGPT architecture guide for feed marketing lead capture, covering multi-source document definition conflicts, form state machine boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Feed Marketing Lead Capture Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Feed Marketing Content Forms and Interactions

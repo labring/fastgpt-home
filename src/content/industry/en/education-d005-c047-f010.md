@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Pre-Departure Training and Overseas
 slug: /en/industry/education-d005-c047-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Citations | Versions
-meta_description: Study Abroad Safety: review citations for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Safety Advisories
+meta_description: FastGPT field conflicts across heterogeneous pre-departure documents, quoteList and quoteMaxToken trade-offs, permission-scoped retrieval, and log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training and Overseas Safety Advisories, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for Pre-Departure Training and Overseas Safety: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: Forms and User Interaction for International Student Admissions and Enrol
 slug: /en/industry/education-d007-c049-f016
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Forms | Review
-meta_description: International Students: review forms for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Forms for Admissions Exception Tracing
+meta_description: Field conflicts across admissions, visa, and enrollment systems; FastGPT formInput suspension semantics, downstream validation constraints, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Student Admissions and Enrollment Records, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for International Student Admissions and Enrollment Records: Trace Exceptions and Review Results

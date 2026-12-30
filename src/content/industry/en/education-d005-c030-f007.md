@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Vocational School Student Inter
 slug: /en/industry/education-d005-c030-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Chat Records | Versions
-meta_description: Student Internships: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Internship Document Versions
+meta_description: FastGPT audit-grade conversation logging for internship agreements: chatId mapping, responseChatItemId snapshots, pagination limits, and MONGODB_URI isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Management, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Vocational School Student Internships: Maintain Document Versions and Changes

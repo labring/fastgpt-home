@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的问答受理与缺项补问：多轮�
 slug: /zh/industry/education-d003-c068-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜多轮对话·缺项补问
-meta_description: 围绕期刊三审三校与编校质量的问答受理与缺项补问，说明多轮对话与提示词的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 期刊三审三校问答受理的FastGPT多轮对话与提示词工程
+meta_description: 针对三审单、校样与付印清样跨单据字段冲突，剖析FastGPT记忆轮数截取与variables固化主键的权衡，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 问答受理与缺项补问, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 期刊三审三校与编校质量的问答受理与缺项补问：多轮对话与提示词

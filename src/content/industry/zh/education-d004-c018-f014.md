@@ -3,10 +3,11 @@ title: 本科培养方案修订的材料起草与责任交接：模型接入与�
 slug: /zh/industry/education-d004-c018-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 本科培养方案修订｜模型配置·起草交接
-meta_description: 围绕本科培养方案修订的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合培养方案、课程大纲确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科培养方案修订材料起草责任交接：FastGPT模型接入配置
+meta_description: 聚焦培养方案修订中课程矩阵对齐与学分结构核对的模型接入难题，剖析FastGPT五类模型绑定、上下文窗口与计费参数权衡，给出日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科培养方案修订, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 本科培养方案修订的材料起草与责任交接：模型接入与配置

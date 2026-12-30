@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c088-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 油服工程财报分析的引用来源与溯源
-meta_description: 油服工程财报分析的引用来源与溯源：油服工程财报分析的引用来源与溯源，涵盖配置与验证建议
-keywords: 油服工程、财报分析与报告生成、引用来源与溯源
+meta_title: 油服工程财报分析报告生成：FastGPT引用溯源
+meta_description: 围绕施工文档、油气藏评估报告与行业标准的跨源冲突，拆解FastGPT引用数组、溯源角标与参数权衡，覆盖空引用阻断、日志排障及上线回归核验。
+keywords: FastGPT, 油服工程, 财报分析与报告生成, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

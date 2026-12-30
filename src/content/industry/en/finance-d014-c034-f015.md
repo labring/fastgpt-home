@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c034-f015
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Medical Device Financial Report
-meta_description: Deployment and Upgrade for Medical Device Financial Report Analysis
+meta_title: FastGPT Medical Device Financial Report Deployment Guide
+meta_description: Production FastGPT architecture for medical device financial analysis: dirty data boundaries, private mirror orchestration, version alignment checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Medical Device Financial Report Analysis, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Medical Device Financial Report Analysis

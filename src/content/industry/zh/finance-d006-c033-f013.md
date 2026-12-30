@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c033-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化纤投研知识库建设的知识库检索与召回
-meta_description: 化纤投研知识库建设的知识库检索与召回：化纤投研知识库建设的知识库检索与召回，涵盖配置与验证建议
-keywords: 化纤、投研知识库建设与治理、知识库检索与召回
+meta_title: 化纤投研知识库建设治理：FastGPT知识库召回
+meta_description: 围绕协会产能、现货报价、研报长表与ERP库存CSV，拆解FastGPT规格混排、税口径与时区错位下的检索链路、参数权衡及日志排障验证，详解知识库检索与召回参数约束与日志核验路径。
+keywords: FastGPT, 化纤, 投研知识库建设与治理, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

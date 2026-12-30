@@ -4,11 +4,12 @@ slug: /en/industry/finance-d011-c071-f015
 page_type: Industry scenario page
 article_section: In-App Natural Language Search
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for In-App Natural Language
-meta_description: Deployment and Upgrade for In-App Natural Language Retrieval of Indicator Calibers
+meta_title: FastGPT Deployment & Upgrades for Terminal Natural Language
+meta_description: Production-grade FastGPT architecture guide for regulated metric definition retrieval, covering cross-source field conflict resolution, air-gapped cluster.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Terminal Natural Language Retrieval of Metric Definition, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for In-App Natural Language Retrieval of Indicator Calibers

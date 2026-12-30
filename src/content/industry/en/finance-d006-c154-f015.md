@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c154-f015
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of Jewelry Investment Research
-meta_description: Deployment and Upgrade of Jewelry Investment Research Knowledge Base
+meta_title: FastGPT Jewelry Research Knowledge Base Deployment & Upgrade
+meta_description: Production-grade FastGPT architecture guide for jewelry investment research knowledge bases, covering heterogeneous data ingestion risks, private cluster.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Jewelry Investment Research Knowledge Base, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade of Jewelry Investment Research Knowledge Base

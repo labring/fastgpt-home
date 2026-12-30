@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c001-f013
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for IT Services
-meta_description: Knowledge Base Retrieval and Recall for IT Services Financing Daily Reports
+meta_title: FastGPT Retrieval Architecture for IT Funding Daily Reports
+meta_description: Production guide to FastGPT knowledge base retrieval for IT services funding daily reports: resolve multi-source version drift, tune hybrid recall.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, IT Services Funding Daily Reports, FastGPT RAG Retrieval, usingReRank, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for IT Services Financing Daily Reports

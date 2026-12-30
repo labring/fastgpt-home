@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c062-f007
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Advertising and Marketing
-meta_description: Workflow Orchestration for Advertising and Marketing Financing Daily Reports
+meta_title: FastGPT Architecture Guide for Ad Marketing Financing
+meta_description: Production-grade FastGPT architecture guide for ad marketing financing daily reports: resolve cross-platform metric conflicts, enforce DAG scheduling.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Ad Marketing Financing Daily Report Workflow Orchestration, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Advertising and Marketing Financing Daily Reports

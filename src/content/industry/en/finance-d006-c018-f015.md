@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c018-f015
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of Optical Module Investment
-meta_description: Deployment and Upgrade of Optical Module Investment Research Knowledge Base
+meta_title: FastGPT v4.18 Upgrade Guide for Optical Module Research
+meta_description: Production FastGPT architecture guide for optical module investment research knowledge bases, covering field conflict governance, v4.18 migration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Optical Module Investment Research Knowledge Bases, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade of Optical Module Investment Research Knowledge Base

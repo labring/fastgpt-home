@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c145-f009
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Telecom Equipment
-meta_description: Citation Source and Traceability for Telecom Equipment Investment Research Knowledge Base Construction
+meta_title: FastGPT Citation Traceability for Telecom Equipment
+meta_description: Covers citation distortion across mixed scanned procurement and standard documents, FastGPT quoteList traceability architecture, parameter trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Telecom Equipment Investment Research Knowledge Bases, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Telecom Equipment Investment Research Knowledge Base Construction

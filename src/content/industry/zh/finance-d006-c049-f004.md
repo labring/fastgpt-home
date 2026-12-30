@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c049-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 基建工程投研知识库建设的向量模型与索引
-meta_description: 基建工程投研知识库建设的向量模型与索引：基建工程投研知识库建设的向量模型与索引，涵盖配置与验证建议
-keywords: 基建工程、投研知识库建设与治理、向量模型与索引
+meta_title: 基建工程投研知识库建设治理：FastGPT向量索引
+meta_description: 围绕定额标准、施工图、招投标与造价台账，解析跨页清单、印章遮挡、材料别名和时序冲突下的FastGPT分块、向量索引重建及日志核验方法。
+keywords: FastGPT, 基建工程, 投研知识库建设与治理, FastGPT向量索引, PG_URL, MONGODB_URI
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Grade Entry and Credit Recognition: Maintain
 slug: /en/industry/education-d005-c020-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Retrieval | Versions
-meta_description: Grades and Credits: review retrieval for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Credit Recognition Records
+meta_description: Engineering guide to FastGPT knowledge base retrieval for grade transcripts and credit recognition: cross-source field conflicts, multi-route recall.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition, FastGPT RAG Retrieval, similarity, searchMode, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Grade Entry and Credit Recognition: Maintain Document Versions and Changes

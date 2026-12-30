@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c155-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 饲料营销内容的文档解析与分块
-meta_description: 饲料营销内容的文档解析与分块：饲料营销内容的文档解析与分块，涵盖配置与验证建议。
-keywords: 饲料、营销内容与获客、文档解析与分块
+meta_title: 饲料营销内容文档解析与分块：FastGPT参数权衡与排障
+meta_description: 针对饲料行业多源单据的跨页表头、印章遮挡与时间戳错位，剖析FastGPT分块参数与三态索引的工程制约，给出日志核验与回归验证路径。
+keywords: FastGPT, 饲料, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

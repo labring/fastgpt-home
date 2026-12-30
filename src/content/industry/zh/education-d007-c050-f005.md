@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的异常追溯与人工复核：多轮�
 slug: /zh/industry/education-d007-c050-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜多轮对话·异常追溯
-meta_description: 围绕外籍教师聘任与课程安排的异常追溯与人工复核，说明多轮对话与提示词的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT外籍教师聘任与课：多轮对话编排实操
+meta_description: 聚焦外籍教师聘任与课程安排中的资质核验、许可延误与合同争议，剖析FastGPT多轮对话记忆轮数与variables主键固化机制，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 异常追溯与人工复核, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 外籍教师聘任与课程安排的异常追溯与人工复核：多轮对话与提示词

@@ -3,10 +3,11 @@ title: Workflow Orchestration for College Admissions Health Examination Organiza
 slug: /en/industry/education-d009-c053-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Workflows | Multilingual
-meta_description: Admissions Health Exams: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Admissions Physical Exams
+meta_description: Engineering guide for FastGPT DAG orchestration in admissions physical exams: cross-system field conflicts, parameter contracts, verification matrix.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Documents and Terminology in University Admissions, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for College Admissions Health Examination Organization: Handle Multilingual Materials and Terminology

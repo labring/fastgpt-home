@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for School Teacher Training Credits: Handle
 slug: /en/industry/education-d009-c013-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Parsing | Multilingual
-meta_description: Teacher Credits: review parsing for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Document Parsing for Teacher Credit Records
+meta_description: FastGPT parsing pipeline for cross-page tables, scanned seals, and multilingual terms in teacher credit documents, with three-state indexing and chunking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Teacher Training, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for School Teacher Training Credits: Handle Multilingual Materials and Terminology

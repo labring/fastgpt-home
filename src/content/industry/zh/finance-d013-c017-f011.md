@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c017-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光学光电子融资日报的文档解析与分块
-meta_description: 光学光电子融资日报的文档解析与分块：光学光电子融资日报的文档解析与分块，涵盖配置与验证建议
-keywords: 光学光电子、融资日报、文档解析与分块
+meta_title: 光学光电子融资日报：FastGPT文档解析分块
+meta_description: 拆解协会跨页表头、企业简报、产能公示与专利公报的非标解析冲突，说明FastGPT三态索引、chunkSize与chunkSplitter权衡，并给出日志核验与回归方法。
+keywords: FastGPT, 光学光电子, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

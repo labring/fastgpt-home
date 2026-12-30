@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for National Key Research and Development Applic
 slug: /en/industry/education-d003-c057-f015
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Retrieval | Intake
-meta_description: National R&D Grants: review retrieval for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for Grant Submission
+meta_description: Cross-source field conflicts, multi-path recall, rerank budgets, and log-driven regression verification for FastGPT retrieval in grant submission Q&A intake.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Q&A Intake and Missing-Item Follow-Up in National, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for National Key Research and Development Applications: Handle Questions and Collect Missing Information

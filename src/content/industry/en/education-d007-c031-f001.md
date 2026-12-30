@@ -3,10 +3,11 @@ title: HTTP Integrations for Modern Apprenticeships and Employer-Sponsored Class
 slug: /en/industry/education-d007-c031-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | HTTP | Review
-meta_description: Apprenticeships: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interfaces for Apprenticeship Exception Tracing
+meta_description: Cross-source reconciliation of school-enterprise agreements and mentorship records over FastGPT HTTP nodes: auth, pagination, false-success detection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Class Programs, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Modern Apprenticeships and Employer-Sponsored Classes: Trace Exceptions and Review Results

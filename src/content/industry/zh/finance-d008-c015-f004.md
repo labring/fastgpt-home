@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c015-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 储能智能尽调报告的向量模型与索引
-meta_description: 储能智能尽调报告的向量模型与索引：储能智能尽调报告的向量模型与索引，涵盖配置与验证建议
-keywords: 储能、智能尽调报告、向量模型与索引
+meta_title: 储能智能尽调报告：FastGPT向量索引
+meta_description: 围绕电芯测试报告、运维日志与政策文件的扫描错行、单位混用、时序错位和版本冲突，拆解FastGPT分块粒度、多向量映射、索引重建窗口及私有化部署边界，并给出日志核验与回归方法。
+keywords: FastGPT, 储能, 智能尽调报告, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

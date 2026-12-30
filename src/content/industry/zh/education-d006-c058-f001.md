@@ -3,10 +3,11 @@ title: 科研项目任务书签订的进度记录与统计核对：HTTP 接口
 slug: /zh/industry/education-d006-c058-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜接口调用·进度核对
-meta_description: 围绕科研项目任务书签订的进度记录与统计核对，说明HTTP 接口与外部系统的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研任务书签订进度核对：HTTP接口与FastGPT工程实践
+meta_description: 聚焦科研项目任务书签订中多源异构单据核对与进度统计，剖析FastGPT HTTP节点在Authorization鉴权，详解HTTP 接口与外部系统参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 进度记录与统计核对, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 科研项目任务书签订的进度记录与统计核对：HTTP 接口

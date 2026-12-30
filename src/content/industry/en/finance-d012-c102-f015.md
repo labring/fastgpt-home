@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c102-f015
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of Special Steel Marketing Content
-meta_description: Deployment and Upgrade of Special Steel Marketing Content
+meta_title: FastGPT Deployment & Upgrade for Specialty Steel Marketing
+meta_description: Production architecture guide for FastGPT on specialty steel marketing workloads: multi-source document conflict resolution, private mirror orchestration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Specialty Steel Marketing Content, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade of Special Steel Marketing Content

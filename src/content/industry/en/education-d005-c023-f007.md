@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Student Discipline and Appeals:
 slug: /en/industry/education-d005-c023-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Chat Records | Versions
-meta_description: Student Appeals: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Chains for Disciplinary Appeal Records
+meta_description: Covers FastGPT chat log auditing in enterprise workloads, detailing chatId constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Records, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Student Discipline and Appeals: Maintain Document Versions and Changes

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c030-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化妆品研报检索的工作流编排
-meta_description: 化妆品研报检索的工作流编排：化妆品研报检索的工作流编排，涵盖配置与验证建议。。。
-keywords: 化妆品、研报检索与问答、工作流编排
+meta_title: 化妆品研报检索问答：FastGPT工作流编排
+meta_description: 围绕备案文件、检测报告、电商评论、合规公告与新品稿，拆解FastGPT DAG编排、交互状态持久化、variables类型契约及冲突路由的日志核验与回归方法。
+keywords: FastGPT, 化妆品, 研报检索与问答, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

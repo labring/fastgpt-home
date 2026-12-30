@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Research Ethics Review: Draft Mat
 slug: /en/industry/education-d004-c062-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Model Setup | Handover
-meta_description: Research Ethics: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Ethics Review Document Architecture Guide
+meta_description: FastGPT field conflict resolution across ethics applications and consent templates, five-class model binding, private deployment parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Ethics Review Document Drafting and Responsibility Handover, FastGPT Model Configuration, maxContext, toolChoice, enterprise RAG
 ---
 
 # Model Integration and Configuration for Research Ethics Review: Draft Materials and Hand Over Responsibilities

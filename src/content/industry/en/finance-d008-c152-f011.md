@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c152-f011
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Footwear Smart Due
-meta_description: Document Parsing and Chunking for Footwear Smart Due Diligence Reports
+meta_title: FastGPT Document Chunking: Enterprise Architecture Guide
+meta_description: Production architecture guide for FastGPT document parsing, chunking, and state management for multi-source footwear due diligence data.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Footwear Intelligent Due Diligence Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Footwear Smart Due Diligence Reports

@@ -3,10 +3,11 @@ title: 中小学课程表与课后服务排课的进度记录与统计核对：�
 slug: /zh/industry/education-d006-c010-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学课程表与课后服务排课｜会话记录·进度核对
-meta_description: 围绕中小学课程表与课后服务排课的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合总课表、教师任课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学课程表与课：对话日志审计实操
+meta_description: 聚焦总课表与课后服务项目表跨单据冲突，拆解FastGPT对话审计接口的chatId分页、total消息计数与detail溯源明细，给出日志库共库I/O争抢的拆分决策与排障核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学课程表与课后服务排课, 进度记录与统计核对, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 中小学课程表与课后服务排课的进度记录与统计核对：日志审计

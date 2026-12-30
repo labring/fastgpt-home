@@ -3,10 +3,11 @@ title: Workflow Orchestration for Public Vocational Skills Level Assessment: Dra
 slug: /en/industry/education-d004-c034-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Workflows | Handover
-meta_description: Skills Certification: review workflows for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Certification Handover
+meta_description: Field conflicts, DAG state-machine boundaries, node constraints, and log-driven regression for FastGPT workflows that draft vocational certification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Certification, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Public Vocational Skills Level Assessment: Draft Materials and Hand Over Responsibilities

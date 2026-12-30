@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c044-f007
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Commercial Property Marketing
-meta_description: Workflow Orchestration for Commercial Property Marketing Content
+meta_title: FastGPT Workflow Orchestration for Commercial Property
+meta_description: Production-grade FastGPT architecture guide for commercial property marketing workflows, covering cross-document field conflicts, DAG node contracts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Property Marketing Content, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Commercial Property Marketing Content

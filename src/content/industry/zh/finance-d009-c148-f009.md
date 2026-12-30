@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c148-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 酒店餐饮研报检索的引用来源与溯源
-meta_description: 酒店餐饮研报检索的引用来源与溯源：酒店餐饮研报检索的引用来源与溯源，涵盖配置与验证建议
-keywords: 酒店餐饮、研报检索与问答、引用来源与溯源
+meta_title: 酒店餐饮研报检索问答：FastGPT引用溯源
+meta_description: 围绕门店台账、客流报表、供应商报价单与政策文件，解析字段冲突、扫描件脏数据、FastGPT引用参数权衡及空引用阻断排障验证，详解引用来源与溯源参数约束与日志核验路径。
+keywords: FastGPT, 酒店餐饮, 研报检索与问答, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

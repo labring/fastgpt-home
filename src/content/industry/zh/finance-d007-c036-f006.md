@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c036-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 半导体收益率的对话日志与审计
-meta_description: 半导体收益率的对话日志与审计：半导体收益率的对话日志与审计，涵盖配置与验证建议。
-keywords: 半导体、收益率与行情日报播报、对话日志与审计
+meta_title: 半导体收益率行情日报播报：FastGPT对话日志审计
+meta_description: 围绕工艺规范、EDA网表、供需报告与券商研报的口径冲突，拆解FastGPT对话日志按chatId分页、detail溯源、total计量及MongoDB共库取舍。
+keywords: FastGPT, 半导体, 收益率与行情日报播报, FastGPT对话日志审计, chatId, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

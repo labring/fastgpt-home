@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的部署运维与应用交接：工作流编�
 slug: /zh/industry/education-d010-c011-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜工作流·运维交接
-meta_description: 围绕中小学考试命题阅卷的部署运维与应用交接，说明工作流编排的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学命题阅卷工作流编排：FastGPT部署运维与交接实战
+meta_description: 聚焦双向细目表与评分细则的异构单据冲突，拆解FastGPT工作流编排中variables类型契约、selectResult分支路由与responseData回传的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 部署运维与应用交接, FastGPT工作流编排, variables, selectResult
 ---
 
 # 中小学考试命题阅卷的部署运维与应用交接：工作流编排

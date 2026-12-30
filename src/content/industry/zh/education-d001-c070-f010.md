@@ -3,10 +3,11 @@ title: 学术期刊经营合作管理的业务依据查询：引用来源与溯�
 slug: /zh/industry/education-d001-c070-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊经营合作管理｜引用溯源·依据查询
-meta_description: 围绕学术期刊经营合作管理的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合经营合作协议、广告审查表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊经营合作管理引用溯源：FastGPT参数权衡与排障
+meta_description: 针对期刊经营合作协议、广告审查表等单据的引用溯源难题，剖析FastGPT中quoteMaxToken与limit的配比约束、quoteList空数组的阻断策略。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊经营合作管理, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 学术期刊经营合作管理的业务依据查询：引用来源与溯源

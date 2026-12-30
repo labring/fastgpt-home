@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c047-1
 page_type: 行业作业环节页
 article_section: 证券交易与服务
 is_part_of: FastGPT 技术中心
-meta_title: 证券投资顾问的从公告财报和市场数据形成有证据的投资判断：哪一部分能交给系统
-meta_description: 证券投资顾问的从公告财报和市场数据形成有证据的投资判断：哪一部分能交给系统：证券投资顾问的从公告财报和市场数据形成有证据的投资判断：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 证券投资顾问、证券交易与服务、环节1
+meta_title: 证券投顾证据链工作流编排：FastGPT参数契约与排障
+meta_description: 拆解投顾单据跨表冲突与脏数据，用FastGPT的variables类型契约、selectResult分支与responseData回传实现确定性路由，给出参数约束与日志排障路径。
+keywords: FastGPT, 证券投资顾问, 从公告财报和市场数据形成有证据的投资判断, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

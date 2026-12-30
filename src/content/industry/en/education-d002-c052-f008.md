@@ -3,10 +3,11 @@ title: Workflow Orchestration for College Admissions and Application Placement: 
 slug: /en/industry/education-d002-c052-f008
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Workflows | Checks
-meta_description: College Admissions: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Admission Reconciliation
+meta_description: FastGPT DAG state machine for admission file reconciliation: cross-table field conflicts, parameter contracts, discrepancy localization.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Admission File Reconciliation and Discrepancy Localizat, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for College Admissions and Application Placement: Compare Documents and Locate Differences

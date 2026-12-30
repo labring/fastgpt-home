@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Self-Study Exam Records and Gradu
 slug: /en/industry/education-d009-c054-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Conversation | Multilingual
-meta_description: Self-Study Exams: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Graduation Review Architecture
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing messages constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Taught Examination Records and Graduation Review, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Self-Study Exam Records and Graduation Review: Handle Multilingual Materials and Terminology

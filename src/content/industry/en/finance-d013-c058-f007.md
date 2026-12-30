@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c058-f007
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Minor Metals Financing Daily
-meta_description: Workflow Orchestration for Minor Metals Financing Daily Report
+meta_title: FastGPT Workflow Orchestration for Minor Metals Financing
+meta_description: Production-grade FastGPT workflow design for minor metals financing daily reports, covering heterogeneous document conflict resolution, DAG node boundary.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Minor Metals Financing Daily Reports, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Minor Metals Financing Daily Report

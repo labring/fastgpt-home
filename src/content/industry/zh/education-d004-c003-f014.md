@@ -3,10 +3,11 @@ title: 幼儿园卫生保健与膳食管理的材料起草与责任交接：模�
 slug: /zh/industry/education-d004-c003-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园卫生保健与膳食管理｜模型配置·起草交接
-meta_description: 围绕幼儿园卫生保健与膳食管理的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合膳食食谱、食品留样记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园卫生保健与：模型接入配置实操
+meta_description: 聚焦膳食食谱、留样与消毒台账的跨表冲突，拆解FastGPT五类模型绑定、上下文与计费参数权衡，给出私有化部署下的日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园卫生保健与膳食管理, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 幼儿园卫生保健与膳食管理的材料起草与责任交接：模型接入与配置

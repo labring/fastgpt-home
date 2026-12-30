@@ -3,10 +3,11 @@ title: 职业技能等级认定社会评价的问答受理与缺项补问：HTTP
 slug: /zh/industry/education-d003-c034-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 职业技能等级认定社会评价｜接口调用·缺项补问
-meta_description: 围绕职业技能等级认定社会评价的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合评价实施方案、考生报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业技能等级认定：HTTP接口集成实操
+meta_description: 聚焦评价实施方案与报名表跨表核对、证书数据上报假成功识别，剖析FastGPT工作流HTTP节点鉴权与分页幂等约束，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业技能等级认定社会评价, 问答受理与缺项补问, FastGPTHTTP接口集成, variables, Content-Type
 ---
 
 # 职业技能等级认定社会评价的问答受理与缺项补问：HTTP 接口

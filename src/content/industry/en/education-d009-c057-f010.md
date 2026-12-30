@@ -3,10 +3,11 @@ title: Citations and Source Traceability for National Key Research and Developme
 slug: /en/industry/education-d009-c057-f010
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Citations | Multilingual
-meta_description: National R&D Grants: review citations for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Traceability for National Key R&D Program
+meta_description: Engineering guide for FastGPT retrieval nodes handling multilingual grant documents: quoteList provenance, quoteMaxToken truncation, similarity thresholds.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National Key R&D Program Submissions on FastGPT, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for National Key Research and Development Applications: Handle Multilingual Materials and Terminology

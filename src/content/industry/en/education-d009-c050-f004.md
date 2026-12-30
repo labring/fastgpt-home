@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Foreign Teacher Recruitment and Course Sche
 slug: /en/industry/education-d009-c050-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Vector Indexes | Multilingual
-meta_description: Foreign Teachers: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Foreign Teacher Contracts
+meta_description: Cross-source field conflicts in foreign teacher contracts and course schedules pollute vector indexes; FastGPT chunking, queue, and state verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Teacher Contracts and Course Schedules, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Foreign Teacher Recruitment and Course Scheduling: Handle Multilingual Materials and Terminology

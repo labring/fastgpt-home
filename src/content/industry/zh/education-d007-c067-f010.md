@@ -3,10 +3,11 @@ title: 同行评议组织的异常追溯与人工复核：引用来源与溯源
 slug: /zh/industry/education-d007-c067-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜引用溯源·异常追溯
-meta_description: 围绕同行评议组织的异常追溯与人工复核，说明引用来源与溯源的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议异常追溯：FastGPT引用溯源与人工复核参数权衡
+meta_description: 针对审稿邀请、专家意见与修改说明的跨单据冲突，剖析FastGPT检索节点quoteList空数组阻断、quoteMaxToken与limit配比及detail参数排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 异常追溯与人工复核, FastGPT引用溯源, quoteList, quoteMaxToken
 ---
 
 # 同行评议组织的异常追溯与人工复核：引用来源与溯源

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c043-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业地产收益率的HTTP 接口与外部系统
-meta_description: 商业地产收益率的HTTP 接口与外部系统：商业地产收益率的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 商业地产、收益率与行情日报播报、HTTP 接口与外部系统
+meta_title: 商业地产收益率行情日报播报：FastGPTHTTP接口集成
+meta_description: 围绕项目备案、商圈监测、物业台账、租约与运维档案，梳理FastGPT工作流HTTP节点鉴权、变量绑定、分页幂等及假成功识别的排障验证路径。
+keywords: FastGPT, 商业地产, 收益率与行情日报播报, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

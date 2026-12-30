@@ -3,10 +3,11 @@ title: 留学行前培训与境外安全提醒的部署运维与应用交接：�
 slug: /zh/industry/education-d010-c047-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 留学行前培训与境外安全提醒｜工作流·运维交接
-meta_description: 围绕留学行前培训与境外安全提醒的部署运维与应用交接，说明工作流编排的配置前提与核对动作，结合行前培训课件、安全提示清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT留学行前培训与境：工作流编排实操
+meta_description: 聚焦行前培训多源单据核对与安全提醒推送，剖析FastGPT工作流编排中variables类型契约、交互节点挂起恢复与DAG校验的工程权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 留学行前培训与境外安全提醒, 部署运维与应用交接, FastGPT工作流编排, variables, formInputResult
 ---
 
 # 留学行前培训与境外安全提醒的部署运维与应用交接：工作流编排

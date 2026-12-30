@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Technical College Program Managemen
 slug: /en/industry/education-d005-c032-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Citations | Versions
-meta_description: Technical Colleges: review citations for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Academic Records
+meta_description: FastGPT retrieval nodes must handle cross-table field conflicts, quoteList trimming, and empty citations in on-premises deployments for technical school.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Technical School Academic Records in FastGPT, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for Technical College Program Management: Maintain Document Versions and Changes

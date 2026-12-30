@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Training Provider Scheduling and Lesson Reco
 slug: /en/industry/education-d002-c044-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Retrieval | Checks
-meta_description: Training Schedules: review retrieval for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Knowledge Base Retrieval for Academic Scheduling
+meta_description: Field conflicts across schedules, attendance records, and payroll tables; FastGPT searchMode, similarity, and quoteMaxToken trade-offs; log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling and Attendance Reconciliation, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Training Provider Scheduling and Lesson Records: Compare Documents and Locate Differences

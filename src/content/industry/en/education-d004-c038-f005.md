@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Continuing Education Training Hou
 slug: /en/industry/education-d004-c038-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Conversation | Handover
-meta_description: Continuing Education: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Credit Determination: Dialogue Memory and Variables
+meta_description: Field conflicts and non-standard seal payloads in credit determination drafting, with FastGPT memory truncation, variables key pinning, and log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing Education Credit Determination, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Continuing Education Training Hour Recognition: Draft Materials and Hand Over Responsibilities

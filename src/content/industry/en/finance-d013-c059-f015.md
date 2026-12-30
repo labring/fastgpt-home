@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c059-f015
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Industrial Metal Financing Daily
-meta_description: Deployment and Upgrade for Industrial Metal Financing Daily Reports
+meta_title: FastGPT Industrial Metals Financing Daily Deployment Guide
+meta_description: Production FastGPT architecture for industrial metals financing daily reports, covering multi-source data parsing boundaries, private mirror orchestration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Metals Financing Daily Reports, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Industrial Metal Financing Daily Reports

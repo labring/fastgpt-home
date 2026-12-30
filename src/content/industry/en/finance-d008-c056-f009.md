@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c056-f009
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Home Goods
-meta_description: Citation Sources and Traceability for Home Goods Intelligent Due Diligence Reports
+meta_title: FastGPT Citation Traceability for Home Goods Due Diligence
+meta_description: Engineering guide for FastGPT citation provenance in home goods due diligence: heterogeneous document field breakage, quoteList output boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Home Goods Intelligent Due Diligence Reports, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Home Goods Intelligent Due Diligence Reports

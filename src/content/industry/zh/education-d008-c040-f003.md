@@ -3,10 +3,11 @@ title: 企业新员工入职培训的授权访问与对外服务：分享与嵌�
 slug: /zh/industry/education-d008-c040-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 企业新员工入职培训｜分享嵌入·授权访问
-meta_description: 围绕企业新员工入职培训的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合入职培训计划、课程签到表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业新员工入职培训授权访问对外服务：FastGPT分享与嵌入
+meta_description: 剖析入职培训计划、签到表与试用期评估表跨表冲突，详解FastGPT分享链接的shareId、customUid与QPM配额权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业新员工入职培训, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 企业新员工入职培训的授权访问与对外服务：分享与嵌入

@@ -3,10 +3,11 @@ title: Model Integration and Configuration for School Exam Question Setting and 
 slug: /en/industry/education-d004-c011-f014
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Model Setup | Handover
-meta_description: School Exams: review model setup for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Model Integration for Exam Authoring Pipelines
+meta_description: Model gateway binding, context budgeting, and index rebuild rules for FastGPT deployments serving exam item authoring, rubric drafting, and grading record.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Authoring and Grading Pipelines, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for School Exam Question Setting and Grading: Draft Materials and Hand Over Responsibilities

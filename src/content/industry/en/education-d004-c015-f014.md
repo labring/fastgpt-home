@@ -3,10 +3,11 @@ title: Model Integration and Configuration for School Mental Health Screening an
 slug: /en/industry/education-d004-c015-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Model Setup | Handover
-meta_description: Student Mental Health: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for School Mental Health
+meta_description: Covers FastGPT model configuration in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening and Referral Handoffs, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for School Mental Health Screening and Referrals: Draft Materials and Hand Over Responsibilities

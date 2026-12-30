@@ -3,10 +3,11 @@ title: Sharing and Embedding for Sino-Foreign Education Establishment and Annual
 slug: /en/industry/education-d004-c048-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Sharing & Embeds | Handover
-meta_description: Joint Education: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed for Cooperative Education Filing
+meta_description: FastGPT field conflict and heterogeneous payload parsing across application and annual report chains, shareId and customUid constraints, detail exposure control.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Filing, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Sino-Foreign Education Establishment and Annual Reports: Draft Materials and Hand Over Responsibilities

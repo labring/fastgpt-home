@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c013-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 保险财报分析的HTTP 接口与外部系统
-meta_description: 保险财报分析的HTTP 接口与外部系统：保险财报分析的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 保险、财报分析与报告生成、HTTP 接口与外部系统
+meta_title: 保险财报分析报告生成：FastGPTHTTP接口集成
+meta_description: 围绕保险产品条款、精算报告、监管公告与行业统计，拆解FastGPT工作流HTTP节点鉴权、变量绑定、分页幂等及假成功识别的工程权衡与报文排障方法。
+keywords: FastGPT, 保险, 财报分析与报告生成, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

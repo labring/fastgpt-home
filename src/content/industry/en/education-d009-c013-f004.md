@@ -3,10 +3,11 @@ title: Vector Models and Indexes for School Teacher Training Credits: Handle Mul
 slug: /en/industry/education-d009-c013-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Vector Indexes | Multilingual
-meta_description: Teacher Credits: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Teacher Training Credit Records
+meta_description: Field conflicts and multilingual abbreviations in teacher training credit documents constrain FastGPT chunk granularity, vector mapping, and index rebuild.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training Credit Records in FastGPT, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for School Teacher Training Credits: Handle Multilingual Materials and Terminology

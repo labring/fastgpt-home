@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Training Provider Scheduling and Le
 slug: /en/industry/education-d001-c044-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Citations | Evidence
-meta_description: Training Schedules: review citations for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Traceability for Academic Scheduling
+meta_description: Cross-table field conflicts in scheduling, attendance, and payroll records, plus FastGPT quoteList, quoteMaxToken, similarity, and detail controls.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling and Lesson-Usage Queries in FastGPT, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Training Provider Scheduling and Lesson Records: Find Supporting Evidence

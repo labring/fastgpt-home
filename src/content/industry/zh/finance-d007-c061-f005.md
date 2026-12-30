@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c061-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工程机械收益率的多轮对话与提示词
-meta_description: 工程机械收益率的多轮对话与提示词：工程机械收益率的多轮对话与提示词，涵盖配置与验证建议
-keywords: 工程机械、收益率与行情日报播报、多轮对话与提示词
+meta_title: 工程机械收益率行情日报播报：FastGPT多轮对话编排
+meta_description: 面向设备规格书、工况日志、招投标公示与故障工单的字段冲突，拆解FastGPT记忆截取、变量固化与上下文污染权衡，给出报文核验及回归排障路径。
+keywords: FastGPT, 工程机械, 收益率与行情日报播报, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

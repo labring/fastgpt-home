@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Peer Review Organization: Handle 
 slug: /en/industry/education-d003-c067-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Conversation | Intake
-meta_description: Peer Review: review conversation for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Multi-Turn Peer Review Intake Architecture
+meta_description: FastGPT field conflicts across review invitations and expert opinions, memory-window and prompt-assembly constraints, component-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Organizations, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Peer Review Organization: Handle Questions and Collect Missing Information

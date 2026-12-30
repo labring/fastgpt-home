@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c129-f012
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Financial Leasing
-meta_description: Model Integration and Configuration for Financial Leasing Marketing Content
+meta_title: FastGPT Model Integration for Financial Leasing Marketing
+meta_description: Production FastGPT architecture for financial leasing marketing: model gateway binding, retrieval budgets, index rebuild checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Financial Leasing Marketing Content, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Financial Leasing Marketing Content

@@ -3,10 +3,11 @@ title: Database Connections and Operations for Graduate Admissions Interviews an
 slug: /en/industry/education-d006-c024-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Databases | Progress
-meta_description: Graduate Admissions: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT for Admissions: Cross-DB Conflicts and Pool Limits
+meta_description: Covers FastGPT database & ops in enterprise workloads, detailing MONGODB_URI constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Re-Examination Records, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Graduate Admissions Interviews and Selection: Track Progress and Check Statistics

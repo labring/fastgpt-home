@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c002-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专业服务财报分析的部署与升级
-meta_description: 专业服务财报分析的部署与升级：专业服务财报分析的部署与升级，涵盖配置与验证建议。
-keywords: 专业服务、财报分析与报告生成、部署与升级
+meta_title: 专业服务财报分析报告生成：FastGPT私有部署升级
+meta_description: 覆盖研报PDF、监管披露、定期公告、调研纪要与数据库导出表的口径冲突治理，拆解FastGPT镜像对齐、队列锁、迁移顺序与回滚验证。
+keywords: FastGPT, 专业服务, 财报分析与报告生成, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

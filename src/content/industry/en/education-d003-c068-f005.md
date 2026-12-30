@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Journal Review, Proofreading and 
 slug: /en/industry/education-d003-c068-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Conversation | Intake
-meta_description: Journal Editing: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Q&A for Journal Review: Field Conflicts and Memory
+meta_description: Architecture guide for FastGPT multi-turn Q&A in journal three-review proofreading: cross-document field conflicts, memory truncation, variables key.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Three-Review and Proofreading, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Journal Review, Proofreading and Editorial Quality: Handle Questions and Collect Missing Information

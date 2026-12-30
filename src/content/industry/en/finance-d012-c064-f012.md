@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c064-f012
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Film Theater
-meta_description: Model Integration and Configuration for Film Theater Marketing Content
+meta_title: FastGPT Model Config for Film Exhibition Marketing Pipelines
+meta_description: Production-grade FastGPT architecture guide for film exhibition marketing workflows, covering input data risks, model gateway parameter boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Film Exhibition Marketing Content Pipelines, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Film Theater Marketing Content

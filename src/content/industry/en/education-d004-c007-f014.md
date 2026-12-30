@@ -3,10 +3,11 @@ title: Model Integration and Configuration for School Enrollment Records and Sta
 slug: /en/industry/education-d004-c007-f014
 page_type: 行业问题页
 application_area: education
-meta_title: School Enrollment | Model Setup | Handover
-meta_description: School Enrollment: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Student Status Records
+meta_description: FastGPT model integration for student status records: cross-table field conflicts, five model roles, private deployment trade-offs, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Status Record Drafting and Responsibility Handover, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for School Enrollment Records and Status Changes: Draft Materials and Hand Over Responsibilities

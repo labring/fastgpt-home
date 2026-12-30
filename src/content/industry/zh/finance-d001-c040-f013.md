@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d001-c040-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 受益所有人KYC 的知识库检索与召回
-meta_description: 受益所有人KYC 的知识库检索与召回：受益所有人KYC 的知识库检索与召回，涵盖配置与验证建议
-keywords: 受益所有人、KYC 与反洗钱资料核验、知识库检索与召回
+meta_title: 受益所有人KYC 反洗钱资料核验：FastGPT知识库召回
+meta_description: 围绕工商档案、股权说明、受益所有人声明及第三方核验报告，解析扫描脏数据、口径冲突下的FastGPT检索链路、参数裁剪与日志排障验证。
+keywords: FastGPT, 受益所有人, KYC 与反洗钱资料核验, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

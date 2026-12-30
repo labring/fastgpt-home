@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的异常追溯与人工复核：对话日志�
 slug: /zh/industry/education-d007-c039-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜会话记录·异常追溯
-meta_description: 围绕考务组织与违纪处理的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT考务组织与违纪处理：异常追溯人工对话日志审计
+meta_description: 聚焦考务违纪处理中多源单据冲突与脏数据，拆解FastGPT对话审计接口的chatId分页、total计量与detail溯源机制，给出日志库拆分决策与线上故障定位的工程验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 异常追溯与人工复核, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 考务组织与违纪处理的异常追溯与人工复核：对话日志与审计

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Project Annual Progress and Acceptanc
 slug: /en/industry/education-d002-c060-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Workflows | Checks
-meta_description: Research Progress: review workflows for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Annual Research Project
+meta_description: FastGPT DAG orchestration for cross-document field conflicts, deterministic routing, and runtime verification in annual research project progress.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Research Project Progress and Acceptance Material, FastGPT Workflow Orchestration, variables, responseData, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Project Annual Progress and Acceptance: Compare Documents and Locate Differences

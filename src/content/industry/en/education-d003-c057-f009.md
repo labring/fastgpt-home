@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for National Key Research and Development Applicat
 slug: /en/industry/education-d003-c057-f009
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Tool Calls | Intake
-meta_description: National R&D Grants: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for R&D Submission Intake
+meta_description: Field-level conflicts and snapshot skew across submission forms, FastGPT tool invocation and plugin sandbox trade-offs, component constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Q&A Intake and Missing-Field Follow-Up in National, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for National Key Research and Development Applications: Handle Questions and Collect Missing Information

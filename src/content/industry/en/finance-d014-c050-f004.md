@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c050-f004
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Plastics and Rubber
-meta_description: Vector Models and Indexing for Plastics and Rubber Financial Report Analysis
+meta_title: FastGPT Vector Indexing for Plastics & Rubber Research
+meta_description: Covers multi-source document conflicts, FastGPT chunking tradeoffs, index state machine rules, and runtime verification for plastics and rubber research.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Plastics & Rubber Financial Research Pipelines, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Plastics and Rubber Financial Report Analysis

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational College Curriculum Planning: Handle
 slug: /en/industry/education-d003-c029-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Workflows | Intake
-meta_description: Vocational Curricula: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Talent Development Plan
+meta_description: Field conflicts across heterogeneous documents, DAG suspension and variable contracts, node-level constraints, and log-driven regression for FastGPT intake.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Talent Development Plan Intake and Gap Remediation, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational College Curriculum Planning: Handle Questions and Collect Missing Information

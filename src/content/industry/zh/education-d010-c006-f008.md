@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的部署运维与应用交接：工�
 slug: /zh/industry/education-d010-c006-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜工作流·运维交接
-meta_description: 围绕幼儿园办园行为与质量自评的部署运维与应用交接，说明工作流编排的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园办园行为与：工作流编排实操
+meta_description: 针对幼儿园办园行为与质量自评的部署运维与应用交接，剖析48个考查要点取证、班级观察与督导反馈拆解中的非标数据痛点，详解FastGPT工作流编排的变量契约，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 部署运维与应用交接, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 幼儿园办园行为与质量自评的部署运维与应用交接：工作流编排

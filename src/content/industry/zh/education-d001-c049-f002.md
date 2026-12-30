@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的业务依据查询：上下文与 tok
 slug: /zh/industry/education-d001-c049-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜上下文·依据查询
-meta_description: 围绕国际学生招生与学籍管理的业务依据查询，说明上下文与 token的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国际学生招生与学：上下文与Token实操
+meta_description: 国际学生招生与学籍管理业务依据查询涉及招生简章、录取通知书、签证申请表与学籍异动表的多源核验。本文剖析FastGPT上下文组装层中maxContext，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 业务依据查询, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 国际学生招生与学籍管理的业务依据查询：上下文与 token

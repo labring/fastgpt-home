@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for University Laboratory Safety Clas
 slug: /en/industry/education-d004-c064-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Conversation | Handover
-meta_description: Lab Safety Categories: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT for Laboratory Safety Classification
+meta_description: FastGPT dialogue architecture for lab safety classification and responsibility handover: memory-window truncation, variables primary-key anchoring.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Safety Classification and Responsibility Handover, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for University Laboratory Safety Classification: Draft Materials and Hand Over Responsibilities

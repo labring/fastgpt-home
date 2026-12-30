@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Student Discipline and Appeals: Trace Except
 slug: /en/industry/education-d007-c023-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Retrieval | Review
-meta_description: Student Appeals: review retrieval for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval for Disciplinary Appeals: Traceability
+meta_description: Field conflicts and retrieval noise across disciplinary documents, FastGPT searchMode and similarity trade-offs, quoteList verification, and log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Records, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Student Discipline and Appeals: Trace Exceptions and Review Results

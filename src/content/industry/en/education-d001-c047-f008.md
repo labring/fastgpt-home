@@ -3,10 +3,11 @@ title: Workflow Orchestration for Pre-Departure Training and Overseas Safety: Fi
 slug: /en/industry/education-d001-c047-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Workflows | Evidence
-meta_description: Study Abroad Safety: review workflows for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Pre-Departure Training
+meta_description: Field conflicts across heterogeneous advisory documents, DAG branch routing and variables contracts in FastGPT, plus log-based fault isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training and Overseas Safety Advisory Evidence, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Pre-Departure Training and Overseas Safety: Find Supporting Evidence

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c023-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 军工电子研报检索的多轮对话与提示词
-meta_description: 军工电子研报检索的多轮对话与提示词：军工电子研报检索的多轮对话与提示词，涵盖配置与验证建议
-keywords: 军工电子、研报检索与问答、多轮对话与提示词
+meta_title: 军工电子研报检索问答：FastGPT多轮对话编排
+meta_description: 围绕军工公告、集团财报、元器件参数与招投标文件，解析FastGPT跨表口径冲突、扫描脏数据下的记忆轮数取舍、variables固化主键及日志排障验证路径。
+keywords: FastGPT, 军工电子, 研报检索与问答, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

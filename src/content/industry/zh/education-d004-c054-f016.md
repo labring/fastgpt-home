@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的材料起草与责任交接：表单�
 slug: /zh/industry/education-d004-c054-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜表单交互·起草交接
-meta_description: 围绕自学考试考籍与毕业审核的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自学考试考籍与毕：表单交互编排实操
+meta_description: 自考毕业审核材料起草面临课程替代核对、跨表成绩汇总与历史条款冲突，FastGPT工作流表单节点通过formInput挂起会话并回传formInputResult。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 自学考试考籍与毕业审核的材料起草与责任交接：表单与交互

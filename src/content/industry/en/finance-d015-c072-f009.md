@@ -4,11 +4,12 @@ slug: /en/industry/finance-d015-c072-f009
 page_type: Industry scenario page
 article_section: Risk Control and Credit Document Review
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Credit Application
-meta_description: Citation Source and Traceability for Credit Application Risk Control
+meta_title: FastGPT Citation Traceability for Credit Application Risk
+meta_description: Production architecture guidance for FastGPT citation handling in credit risk control, covering heterogeneous document field conflicts, quoteList token.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Credit Application Risk Control Workflows, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Credit Application Risk Control

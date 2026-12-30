@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Public Vocational Skills Level Assessment: 
 slug: /en/industry/education-d001-c034-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Vector Indexes | Evidence
-meta_description: Skills Certification: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Vocational Evidence Retrieval
+meta_description: FastGPT vector indexing for vocational evidence retrieval: chunking constraints, index rebuild blind spots, and runtime verification for cross-table field.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Evaluation Evidence Retrieval, FastGPT Vector Indexing, defaultToken, maxToken, enterprise RAG
 ---
 
 # Vector Models and Indexes for Public Vocational Skills Level Assessment: Find Supporting Evidence

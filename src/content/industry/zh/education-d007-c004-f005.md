@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的异常追溯与人工复核：多轮对话�
 slug: /zh/industry/education-d007-c004-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜多轮对话·异常追溯
-meta_description: 围绕幼儿园家园共育沟通的异常追溯与人工复核，说明多轮对话与提示词的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园家园共育沟通：异常追溯人工多轮对话编排
+meta_description: 聚焦家园联系册与家长反馈表跨单据冲突，剖析FastGPT记忆轮数截取与variables固化主键的权衡，给出日志报文定位与回归验证的工程路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 异常追溯与人工复核, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 幼儿园家园共育沟通的异常追溯与人工复核：多轮对话与提示词

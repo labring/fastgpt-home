@@ -3,10 +3,11 @@ title: 学位授予与证书信息报送的多语资料与术语处理：模型�
 slug: /zh/industry/education-d009-c026-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 学位授予与证书信息报送｜模型配置·多语术语
-meta_description: 围绕学位授予与证书信息报送的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合学位申请表、论文评阅书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学位授予与证书信：模型接入配置实操
+meta_description: 学位授予单据跨系统核对常因扫描印章、跨页表头与异构时序差出错。FastGPT模型网关五类职责绑定下，需权衡maxContext，详解模型接入与配置参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学位授予与证书信息报送, 多语资料与术语处理, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 学位授予与证书信息报送的多语资料与术语处理：模型接入与配置

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Teacher Qualification Exams and Certificatio
 slug: /en/industry/education-d003-c056-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Retrieval | Intake
-meta_description: Teacher Qualifications: review retrieval for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Teacher Certification
+meta_description: Heterogeneous document conflicts, hybrid retrieval parameters, and on-premises isolation for FastGPT-based teacher certification intake, with log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Q&A and Missing-Item Follow-Up, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Teacher Qualification Exams and Certification: Handle Questions and Collect Missing Information

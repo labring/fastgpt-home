@@ -3,10 +3,11 @@ title: 高校招生体检组织的授权访问与对外服务：HTTP 接口
 slug: /zh/industry/education-d008-c053-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜接口调用·授权访问
-meta_description: 围绕高校招生体检组织的授权访问与对外服务，说明HTTP 接口与外部系统的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校招生体检组织：授权访问对外HTTP接口集成
+meta_description: 聚焦体检表、复检申请与电子档案的跨系统HTTP接口，剖析FastGPT工作流节点参数绑定、假成功识别与分页幂等，提供日志级排障与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 授权访问与对外服务, FastGPTHTTP接口集成, variables, Authorization
 ---
 
 # 高校招生体检组织的授权访问与对外服务：HTTP 接口

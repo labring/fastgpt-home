@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的多语资料与术语处�
 slug: /zh/industry/education-d009-c016-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜引用溯源·多语术语
-meta_description: 围绕学校安全隐患排查与校园事件上报的多语资料与术语处理，说明引用来源与溯源的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 校园安全排查多语溯源：FastGPT引用数组与参数权衡
+meta_description: 针对安全检查表与隐患台账多语种、跨系统时序冲突，剖析FastGPT引用数组输出、quoteMaxToken裁剪与limit配比，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 多语资料与术语处理, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 学校安全隐患排查与校园事件上报的多语资料与术语处理：引用溯源

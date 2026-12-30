@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c079-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 普钢投研知识库建设的上下文与 token
-meta_description: 普钢投研知识库建设的上下文与 token：普钢投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 普钢、投研知识库建设与治理、上下文与 token
+meta_title: 普钢投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕行情日报、供需报告、钢厂台账与现货报价单的跨页表头、口径冲突和时序错位，拆解FastGPT中maxContext、quoteMaxToken与回复长度参数的预算博弈。
+keywords: FastGPT, 普钢, 投研知识库建设与治理, FastGPT上下文与Token, messages, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

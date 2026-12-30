@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Teacher Qualification Exams and Certification:
 slug: /en/industry/education-d006-c056-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Tool Calls | Progress
-meta_description: Teacher Qualifications: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calls for Certification Record Reconciliation
+meta_description: Field-level constraints, toolChoice and variables isolation, OpenSandbox plugin limits, and log-based verification for FastGPT workflows reconciling.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Progress Records and Statistical Reconciliat, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Teacher Qualification Exams and Certification: Track Progress and Check Statistics

@@ -3,10 +3,11 @@ title: Forms and User Interaction for Public Vocational Skills Level Assessment:
 slug: /en/industry/education-d003-c034-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Forms | Intake
-meta_description: Skills Certification: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input State Machine for Evaluation Intake
+meta_description: Cross-document field conflicts in vocational evaluation intake, FastGPT formInput suspension and resume semantics, downstream validation boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Evaluation Intake, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Public Vocational Skills Level Assessment: Handle Questions and Collect Missing Information

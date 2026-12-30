@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c122-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 股份制银行智能尽调报告的HTTP 接口与外部系统
-meta_description: 股份制银行智能尽调报告的HTTP 接口与外部系统：股份制银行智能尽调报告的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 股份制银行、智能尽调报告、HTTP 接口与外部系统
+meta_title: 股份制银行智能尽调报告：FastGPTHTTP接口集成
+meta_description: 围绕研报、监管文件、行情与同业报告的跨页表头、印章遮挡、版本冲突和时间戳错位，拆解FastGPT HTTP节点鉴权、变量绑定、分页幂等及日志回归方法。
+keywords: FastGPT, 股份制银行, 智能尽调报告, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

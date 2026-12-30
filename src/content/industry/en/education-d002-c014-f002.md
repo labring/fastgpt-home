@@ -3,10 +3,11 @@ title: Context and Token Budgets for School Moral Education and Class Teacher Wo
 slug: /en/industry/education-d002-c014-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Context & Tokens | Checks
-meta_description: Pastoral Education: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context & Token Budget for Multi-Source Student
+meta_description: Heterogeneous student record reconciliation in FastGPT: how maxContext, quoteMaxToken, maxResponse, and messages interact, plus log-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Source Student Records Reconciliation in FastGPT, FastGPT Context & Token Budget, maxContext, messages, enterprise RAG
 ---
 
 # Context and Token Budgets for School Moral Education and Class Teacher Work: Compare Documents and Locate Differences

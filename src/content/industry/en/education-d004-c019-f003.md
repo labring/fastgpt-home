@@ -3,10 +3,11 @@ title: Sharing and Embedding for Course Selection, Timetables and Classroom Allo
 slug: /en/industry/education-d004-c019-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Sharing & Embeds | Handover
-meta_description: Course Scheduling: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed: Course Scheduling Handover
+meta_description: FastGPT share and embed architecture for course scheduling: cross-table field conflicts, shareId and customUid trade-offs, QPM limits, detail exposure.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Classroom Resource Handover, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Course Selection, Timetables and Classroom Allocation: Draft Materials and Hand Over Responsibilities

@@ -3,10 +3,11 @@ title: 高校实验室安全分级分类的部署运维与应用交接：工作�
 slug: /zh/industry/education-d010-c064-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 高校实验室安全分级分类｜工作流·运维交接
-meta_description: 围绕高校实验室安全分级分类的部署运维与应用交接，说明工作流编排的配置前提与核对动作，结合实验室分级分类表、危险源清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校实验室安全分级分类：部署运维应用工作流编排
+meta_description: 聚焦实验室分级分类表与危险源清单跨表冲突，拆解FastGPT工作流编排中variables类型契约、selectResult分支路由与responseData回写校验。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校实验室安全分级分类, 部署运维与应用交接, FastGPT工作流编排, formInputResult, selectResult
 ---
 
 # 高校实验室安全分级分类的部署运维与应用交接：工作流编排

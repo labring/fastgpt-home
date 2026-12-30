@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Adult College Entrance Applications an
 slug: /en/industry/education-d002-c055-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Permissions | Checks
-meta_description: Adult Admissions: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT File-Level Isolation for Enrollment Records
+meta_description: Cross-source enrollment records in FastGPT require file-level filtering by teamId and tmbId, separation of anonymous windows, and pendingLeave handover.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Education Enrollment and Admission Records in, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Adult College Entrance Applications and Admissions: Compare Documents and Locate Differences

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c132-f001
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Computer Equipment
-meta_description: HTTP Interfaces and External Systems for Computer Equipment Intelligent Due Diligence Reports
+meta_title: FastGPT HTTP API Integration for Computer Equipment
+meta_description: Production guide for FastGPT HTTP request nodes, covering heterogeneous source alignment, auth boundaries, contract validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Computer Equipment Due Diligence Workflows, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Computer Equipment Intelligent Due Diligence Reports

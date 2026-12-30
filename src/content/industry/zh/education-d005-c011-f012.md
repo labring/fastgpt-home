@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的资料版本与变更维护：文档解析�
 slug: /zh/industry/education-d005-c011-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜文档解析·版本维护
-meta_description: 围绕中小学考试命题阅卷的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学考试命题阅卷：资料版本变更文档解析分块
+meta_description: 聚焦双向细目表与评分细则的非标解析，剖析FastGPT分块参数与三态索引机制，提供跨页表格与扫描印章的排障核验路径，拆解parsed与indexing参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 中小学考试命题阅卷的资料版本与变更维护：文档解析与分块

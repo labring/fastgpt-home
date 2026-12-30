@@ -3,10 +3,11 @@ title: Citations and Source Traceability for School Mental Health Screening and 
 slug: /en/industry/education-d007-c015-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Citations | Review
-meta_description: Student Mental Health: review citations for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Screening Referral Audits
+meta_description: Engineering guide to FastGPT quoteList, quoteMaxToken, limit, similarity, and detail for verifiable citation provenance in school mental health screening.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening and Referral Workflows, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for School Mental Health Screening and Referrals: Trace Exceptions and Review Results

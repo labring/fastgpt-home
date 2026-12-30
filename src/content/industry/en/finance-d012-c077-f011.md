@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c077-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Tourist Attraction
-meta_description: Document Parsing and Chunking for Tourist Attraction Marketing Content
+meta_title: FastGPT Document Parsing for Tourism Marketing Content
+meta_description: Covers unstructured scenic area document parsing, FastGPT chunking trade-offs, three-state indexing, field-level validation, and production troubleshooting.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Tourism Scenic Area Marketing Content, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Tourist Attraction Marketing Content

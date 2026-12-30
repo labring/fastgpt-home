@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c025-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 农商行财报分析的模型接入与配置
-meta_description: 农商行财报分析的模型接入与配置：农商行财报分析的模型接入与配置，涵盖配置与验证建议
-keywords: 农商行、财报分析与报告生成、模型接入与配置
+meta_title: 农商行财报分析报告生成：FastGPT模型接入配置
+meta_description: 面向监管政策、信贷台账、涉农调研与地方经济报告，解析FastGPT五类模型绑定、上下文与引用参数权衡、向量重建及日志排障验证路径，给出maxContext与maxTokens工实操闭环。
+keywords: FastGPT, 农商行, 财报分析与报告生成, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

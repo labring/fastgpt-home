@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for School Timetables and After-Schoo
 slug: /en/industry/education-d007-c010-f005
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Conversation | Review
-meta_description: School Timetables: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Timetable Conflict Tracing Architecture
+meta_description: Cross-table field conflicts in timetable and teacher assignment data, FastGPT memory-window and variables trade-offs, component-level constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Timetable and After-School Service Scheduling Conflict, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for School Timetables and After-School Scheduling: Trace Exceptions and Review Results

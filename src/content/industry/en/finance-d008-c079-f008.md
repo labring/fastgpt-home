@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c079-f008
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Carbon Steel Intelligent Due
-meta_description: Tool Calling and Plugins for Carbon Steel Intelligent Due Diligence Reports
+meta_title: FastGPT Tool Calling & Plugins for General Steel
+meta_description: Production-grade FastGPT architecture guide for general steel due diligence workflows, covering multi-source document parsing, tool node constraints.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, General Steel Due Diligence Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Carbon Steel Intelligent Due Diligence Reports

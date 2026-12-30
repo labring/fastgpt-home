@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c111-f011
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Livestock and Poultry
-meta_description: Document Parsing and Chunking for Livestock and Poultry Farming Financing Daily Reports
+meta_title: FastGPT Parsing & Chunking for Livestock Financing Reports
+meta_description: Engineering guide for FastGPT document parsing, three-state indexing, chunk parameter tuning, and cross-document verification for livestock financing daily.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Livestock Financing Daily Reports on FastGPT, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Livestock and Poultry Farming Financing Daily Reports

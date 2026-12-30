@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c007-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Dairy Industry Marketing
-meta_description: Vector Models and Indexing for Dairy Industry Marketing Content
+meta_title: FastGPT Vector Indexing for Dairy Marketing Content
+meta_description: Production FastGPT architecture guide covering heterogeneous dairy document conflicts, pgvector/MongoDB mapping, chunk tuning, queue state validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Dairy Marketing Content, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Dairy Industry Marketing Content

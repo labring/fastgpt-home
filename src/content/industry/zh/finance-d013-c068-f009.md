@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c068-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 投资平台融资日报的引用来源与溯源
-meta_description: 投资平台融资日报的引用来源与溯源：投资平台融资日报的引用来源与溯源，涵盖配置与验证建议
-keywords: 投资平台、融资日报、引用来源与溯源
+meta_title: 投资平台融资日报：FastGPT引用溯源
+meta_description: 围绕研报、定期报告、统计数据集与即时点评的跨源口径冲突，拆解FastGPT引用裁剪、条数与空结果阻断权衡，并给出报文核验与回归路径。
+keywords: FastGPT, 投资平台, 融资日报, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

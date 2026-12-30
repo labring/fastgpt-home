@@ -3,10 +3,11 @@ title: Workflow Orchestration for Journal Review, Proofreading and Editorial Qua
 slug: /en/industry/education-d009-c068-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Workflows | Multilingual
-meta_description: Journal Editing: review workflows for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Journal Review Quality
+meta_description: Field conflicts across review forms, proof records, and print proofs pollute orchestration inputs. FastGPT DAG contracts, variables typing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Journal Review and Proofreading Quality Control, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Journal Review, Proofreading and Editorial Quality: Handle Multilingual Materials and Terminology

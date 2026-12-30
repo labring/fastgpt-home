@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c083-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水务融资日报的向量模型与索引
-meta_description: 水务融资日报的向量模型与索引：水务融资日报的向量模型与索引，涵盖配置与验证建议。
-keywords: 水务、融资日报、向量模型与索引
+meta_title: 水务融资日报：FastGPT向量索引
+meta_description: 围绕SCADA调度表、供水台账、可研与招投标文件，解析单位混用、跨页错列、印章遮挡下的FastGPT分块参数权衡、索引重建盲区及日志回归核验路径。
+keywords: FastGPT, 水务, 融资日报, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

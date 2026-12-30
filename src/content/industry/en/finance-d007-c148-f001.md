@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c148-f001
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Hotel and Catering
-meta_description: HTTP Interfaces and External Systems for Hotel and Catering Revenue Yield
+meta_title: FastGPT HTTP Interfaces for Hotel F&B Revenue Yield
+meta_description: Architecture guide for FastGPT HTTP nodes ingesting hotel F&B revenue yield data: field conflicts, auth boundaries, pagination, and runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Hotel F&B Revenue Yield, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Hotel and Catering Revenue Yield

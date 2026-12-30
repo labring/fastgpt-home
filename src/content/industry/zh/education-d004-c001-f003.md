@@ -3,10 +3,11 @@ title: 幼儿园保育一日生活管理的材料起草与责任交接：分享�
 slug: /zh/industry/education-d004-c001-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园保育一日生活管理｜分享嵌入·起草交接
-meta_description: 围绕幼儿园保育一日生活管理的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合一日生活安排表、晨午检记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园保育一日生活管理：材料起草责任分享与嵌入
+meta_description: 聚焦一日生活安排表、晨午检记录等单据的跨表冲突与脏数据，剖析FastGPT分享嵌入中shareId、customUid、detail参数对免登录便利与底稿防泄密的权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园保育一日生活管理, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 幼儿园保育一日生活管理的材料起草与责任交接：分享与嵌入

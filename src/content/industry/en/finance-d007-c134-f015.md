@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c134-f015
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Condiment Yield Rate
-meta_description: Deployment and Upgrade for Condiment Yield Rate
+meta_title: FastGPT Deployment Guide for Condiment Yield Analytics
+meta_description: Production FastGPT deployment guidance for condiment yield analytics, covering heterogeneous data conflict resolution, private cluster orchestration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Condiment Yield Analytics Workflows, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Condiment Yield Rate

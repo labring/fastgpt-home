@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c055-f001
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Air Governance
-meta_description: HTTP Interfaces and External Systems for Air Governance Intelligent Due Diligence Reports
+meta_title: FastGPT HTTP API Integration for Atmospheric Governance
+meta_description: Production-grade FastGPT HTTP node architecture for atmospheric governance due diligence, covering heterogeneous data alignment, auth boundary design.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Atmospheric Governance Intelligent Due Diligence Reports, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Air Governance Intelligent Due Diligence Reports

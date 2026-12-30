@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Corporate Compliance and Safety Tra
 slug: /en/industry/education-d009-c041-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Citations | Multilingual
-meta_description: Compliance Training: review citations for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Traceability for Compliance Training
+meta_description: Engineering guide for FastGPT retrieval nodes: quoteList output, quoteMaxToken and limit constraints, similarity filtering, detail mapping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Compliance and Safety Training Materials, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for Corporate Compliance and Safety Training: Handle Multilingual Materials and Terminology

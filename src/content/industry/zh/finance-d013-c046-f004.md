@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c046-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 固废处理融资日报的向量模型与索引
-meta_description: 固废处理融资日报的向量模型与索引：固废处理融资日报的向量模型与索引，涵盖配置与验证建议
-keywords: 固废处理、融资日报、向量模型与索引
+meta_title: 固废处理融资日报：FastGPT向量索引
+meta_description: 聚焦固废融资日报中监测报表、运营日志、环评批复等异构单据的脏数据冲突，拆解FastGPT分块参数权衡、向量库映射机制与索引重建盲区，给出日志级排障验证路径。
+keywords: FastGPT, 固废处理, 融资日报, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

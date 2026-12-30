@@ -3,10 +3,11 @@ title: 同行评议组织的材料核对与差异定位：引用来源与溯源
 slug: /zh/industry/education-d002-c067-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜引用溯源·材料核对
-meta_description: 围绕同行评议组织的材料核对与差异定位，说明引用来源与溯源的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议材料核对与引用溯源：FastGPT参数权衡与排障
+meta_description: 面向期刊编辑部的审稿意见与修改说明核对场景，拆解FastGPT引用数组输出、分块裁剪与相似度过滤的制约关系，给出空引用阻断与日志定位的工程化验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 材料核对与差异定位, FastGPT引用溯源, quoteList, detail
 ---
 
 # 同行评议组织的材料核对与差异定位：引用来源与溯源

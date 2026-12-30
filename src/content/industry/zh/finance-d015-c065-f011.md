@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d015-c065-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 征信报告风控的文档解析与分块
-meta_description: 征信报告风控的文档解析与分块：征信报告风控的文档解析与分块，涵盖配置与验证建议。
-keywords: 征信报告、风控与授信材料审核、文档解析与分块
+meta_title: 征信报告风控授信材料审核：FastGPT文档解析分块
+meta_description: 围绕央行个人信用报告、百行征信与信贷明细，拆解跨页表头、印章遮挡、单位口径冲突下的FastGPT解析链路、chunkSize与chunkSplitter权衡及三态索引排障验证。
+keywords: FastGPT, 征信报告, 风控与授信材料审核, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c045-3
 page_type: 行业作业环节页
 article_section: 保险
 is_part_of: FastGPT 技术中心
-meta_title: 种植业农业保险的把损失测定结果与农户清单：哪一部分能交给系统
-meta_description: 种植业农业保险的把损失测定结果与农户清单：哪一部分能交给系统：种植业农业保险的把损失测定结果与农户清单：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 种植业农业保险、保险、环节3
+meta_title: FastGPT种植业农业保险：把损失测定结工作流编排
+meta_description: 针对投保清单与定损表跨表字段冲突、扫描件印章遮挡等非标痛点，剖析FastGPT工作流编排中variables类型契约与selectResult分支路由的工程权衡。
+keywords: FastGPT, 种植业农业保险, 把损失测定结果与农户清单, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

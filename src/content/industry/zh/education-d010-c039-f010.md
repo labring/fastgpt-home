@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的部署运维与应用交接：引用来源�
 slug: /zh/industry/education-d010-c039-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜引用溯源·运维交接
-meta_description: 围绕考务组织与违纪处理的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 考务违纪处理部署运维：引用溯源与FastGPT参数权衡
+meta_description: 聚焦考务手册与违纪记录单的跨表冲突，剖析FastGPT检索节点quoteList空数组、quoteMaxToken裁剪与limit配比，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 部署运维与应用交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 考务组织与违纪处理的部署运维与应用交接：引用来源与溯源

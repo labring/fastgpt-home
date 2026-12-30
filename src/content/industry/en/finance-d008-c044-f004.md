@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c044-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Commercial Property
-meta_description: Vector Models and Indexing for Commercial Property Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Commercial Property
+meta_description: Covers scanned contract field drift, FastGPT dual-store indexing, chunking trade-offs, and runtime verification for commercial property due diligence.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Property Due Diligence Reports, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Commercial Property Intelligent Due Diligence Reports

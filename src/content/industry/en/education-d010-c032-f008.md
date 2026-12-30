@@ -3,10 +3,11 @@ title: Workflow Orchestration for Technical College Program Management: Coordina
 slug: /en/industry/education-d010-c032-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Workflows | Operations
-meta_description: Technical Colleges: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Academic Management
+meta_description: FastGPT workflow orchestration for technical college academic management: DAG state machine, parameter contracts, private deployment.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Technical College Academic Management, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Technical College Program Management: Coordinate Operations and Application Handover

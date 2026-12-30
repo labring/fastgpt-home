@@ -3,10 +3,11 @@ title: 高校招生体检组织的问答受理与缺项补问：知识库检索�
 slug: /zh/industry/education-d003-c053-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜知识检索·缺项补问
-meta_description: 围绕高校招生体检组织的问答受理与缺项补问，说明知识库检索与召回的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校招生体检组织问答受理缺项补问：FastGPT知识库召回
+meta_description: 聚焦体检表、复检申请与受限专业告知的跨源冲突，拆解FastGPTsearchMode、similarity、limit与quoteMaxToken在混合检索链中的制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 问答受理与缺项补问, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 高校招生体检组织的问答受理与缺项补问：知识库检索与召回

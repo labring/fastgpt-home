@@ -3,10 +3,11 @@ title: 继续教育学时认定的授权访问与对外服务：表单与交互
 slug: /zh/industry/education-d008-c038-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 继续教育学时认定｜表单交互·授权访问
-meta_description: 围绕继续教育学时认定的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合课程备案表、学习证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 继续教育学时认定表单交互：FastGPT工作流挂起与校验边界
+meta_description: 聚焦课程备案表与学时认定表的跨表冲突，剖析FastGPTformInput挂起恢复机制与formInputResult传递约束，给出正则校验与主数据查验的排障路径及回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 继续教育学时认定, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 继续教育学时认定的授权访问与对外服务：表单与交互

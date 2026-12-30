@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c103-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 环境监测融资日报的文档解析与分块
-meta_description: 环境监测融资日报的文档解析与分块：环境监测融资日报的文档解析与分块，涵盖配置与验证建议
-keywords: 环境监测、融资日报、文档解析与分块
+meta_title: 环境监测融资日报：FastGPT文档解析分块
+meta_description: 针对传感器时序错位、遥感元数据缺失、扫描环评报告跨页表头等非标单据，剖析FastGPT分块参数与三态索引机制，给出日志级排障与回归验证路径。
+keywords: FastGPT, 环境监测, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

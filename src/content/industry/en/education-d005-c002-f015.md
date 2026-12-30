@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Kindergarten Play Activity Organization: Mai
 slug: /en/industry/education-d005-c002-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Retrieval | Versions
-meta_description: Kindergarten Play: review retrieval for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for Kindergarten Game-Activity Corpora
+meta_description: Covers FastGPT rag retrieval for Kindergarten Game-Activity Corpora, detailing searchMode constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game-Activity Corpora, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Kindergarten Play Activity Organization: Maintain Document Versions and Changes

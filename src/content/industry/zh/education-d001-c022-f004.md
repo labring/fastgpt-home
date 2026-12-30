@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的业务依据查询：向量模型与索�
 slug: /zh/industry/education-d001-c022-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜向量索引·依据查询
-meta_description: 围绕学生奖助贷与困难认定的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生奖助贷与困难认定业务依据查询：FastGPT向量索引
+meta_description: 聚焦家庭经济困难认定表与贷款回执的跨系统字段冲突，剖析FastGPT分块参数与索引重建窗口期盲区，给出日志定位与回归验证的架构师级排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 业务依据查询, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 学生奖助贷与困难认定的业务依据查询：向量模型与索引

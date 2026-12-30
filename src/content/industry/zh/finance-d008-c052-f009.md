@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c052-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 多元控股智能尽调报告的引用来源与溯源
-meta_description: 多元控股智能尽调报告的引用来源与溯源：多元控股智能尽调报告的引用来源与溯源，涵盖配置与验证建议
-keywords: 多元控股、智能尽调报告、引用来源与溯源
+meta_title: 多元控股智能尽调报告：FastGPT引用溯源
+meta_description: 面向子公司财报、合并报表、监管文件与跨板块研报，解析FastGPT实体错位、版本失效及印章遮挡下的引用裁剪、空数组阻断与日志回归验证方法。
+keywords: FastGPT, 多元控股, 智能尽调报告, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

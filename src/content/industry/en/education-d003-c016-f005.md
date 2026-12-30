@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for School Safety Inspections and Inc
 slug: /en/industry/education-d003-c016-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Conversation | Intake
-meta_description: Campus Safety: review conversation for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Multi-Turn Hazard Intake Architecture
+meta_description: FastGPT field conflicts across safety checklists and rectification ledgers, memory-window trade-offs, variables key pinning, and log-verified regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Hazard Triage and Campus Incident Reporting, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for School Safety Inspections and Incident Reporting: Handle Questions and Collect Missing Information

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c092-f005
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogues and Prompt Engineering for Consumer
-meta_description: Multi-turn Dialogues and Prompt Engineering for Consumer Electronics Financial Report Analysis
+meta_title: FastGPT Multi-Turn Architecture for Earnings Analysis
+meta_description: Context pollution risks, execution boundaries, launch validation, and regression paths for FastGPT-powered consumer electronics earnings analysis workflows.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Consumer Electronics Earnings Analysis, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogues and Prompt Engineering for Consumer Electronics Financial Report Analysis

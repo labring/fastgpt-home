@@ -3,10 +3,11 @@ title: Sharing and Embedding for Enterprise Employee Skills Assessment: Draft Ma
 slug: /en/industry/education-d004-c035-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Sharing & Embeds | Handover
-meta_description: Employee Skills: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links and Embedding for Evaluation Handoffs
+meta_description: FastGPT field conflicts across enterprise evaluation forms, shareId and customUid authorization boundaries, QPM quota limits, detail exposure tiers.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise skills Evaluation Handoffs, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Enterprise Employee Skills Assessment: Draft Materials and Hand Over Responsibilities

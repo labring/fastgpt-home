@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的进度记录与统计核对：工具调用�
 slug: /zh/industry/education-d006-c004-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜工具调用·进度核对
-meta_description: 围绕幼儿园家园共育沟通的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园家园共育沟通：进度记录统计工具调用插件
+meta_description: 聚焦家园联系册与家长反馈表的异构字段冲突，拆解FastGPT工具调用节点中functionCall必填锁与toolChoice抑制策略，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 进度记录与统计核对, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 幼儿园家园共育沟通的进度记录与统计核对：工具调用与插件

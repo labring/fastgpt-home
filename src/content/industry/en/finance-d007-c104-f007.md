@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c104-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Glass Yield Rates
-meta_description: Workflow Orchestration for Glass Yield Rates
+meta_title: Glass Yield Workflow Orchestration on FastGPT
+meta_description: Production-grade FastGPT architecture for glass yield daily reports: resolve heterogeneous data conflicts, enforce DAG node contracts, validate checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Glass Yield Workflow Orchestration, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Glass Yield Rates

@@ -3,10 +3,11 @@ title: 高校招生体检组织的异常追溯与人工复核：HTTP 接口
 slug: /zh/industry/education-d007-c053-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜接口调用·异常追溯
-meta_description: 围绕高校招生体检组织的异常追溯与人工复核，说明HTTP 接口与外部系统的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校招生体检组织：异常追溯人工HTTP接口集成
+meta_description: 聚焦体检表与复检申请跨系统核对，剖析FastGPT工作流HTTP节点在variables绑定、Authorization鉴权与responseData解析中的权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 异常追溯与人工复核, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 高校招生体检组织的异常追溯与人工复核：HTTP 接口

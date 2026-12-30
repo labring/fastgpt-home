@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Sino-Foreign Education Establishment and Ann
 slug: /en/industry/education-d009-c048-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Retrieval | Multilingual
-meta_description: Joint Education: review retrieval for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for Sino-Foreign Cooperative Education
+meta_description: Field conflicts and retrieval noise across multilingual filing documents, with FastGPT searchMode, similarity, limit, and quoteMaxToken trade-offs plus.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Filings and Annual Reports, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Sino-Foreign Education Establishment and Annual Reports: Handle Multilingual Materials and Terminology

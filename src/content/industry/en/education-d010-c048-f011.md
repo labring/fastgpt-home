@@ -3,10 +3,11 @@ title: Database Connections and Operations for Sino-Foreign Education Establishm
 slug: /en/industry/education-d010-c048-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Databases | Operations
-meta_description: Joint Education: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Storage Ops for Filing and Annual Reports
+meta_description: Storage-layer design for FastGPT deployments handling filing applications and annual reports: cross-database field conflicts, connection pool quotas.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Filing and Annual Reporting, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Sino-Foreign Education Establishment and Annual Reports: Coordinate Operations and Application Handover

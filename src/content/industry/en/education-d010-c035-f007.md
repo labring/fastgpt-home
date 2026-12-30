@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Enterprise Employee Skills Asse
 slug: /en/industry/education-d010-c035-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Chat Records | Operations
-meta_description: Employee Skills: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Logging and Audit Architecture
+meta_description: Field conflicts across evaluation filings and rosters, FastGPT log-store split trade-offs, pagination and citation snapshot verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Autonomous skills Evaluation, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Enterprise Employee Skills Assessment: Coordinate Operations and Application Handover

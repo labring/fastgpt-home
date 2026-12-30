@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c060-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工程咨询投研知识库建设的引用来源与溯源
-meta_description: 工程咨询投研知识库建设的引用来源与溯源：工程咨询投研知识库建设的引用来源与溯源，涵盖配置与验证建议
-keywords: 工程咨询、投研知识库建设与治理、引用来源与溯源
+meta_title: 工程咨询投研知识库建设治理：FastGPT引用溯源
+meta_description: 围绕可研报告、概预算、规范图集、招投标台账与施工日志，解析FastGPT多源版本冲突、quoteList溯源链路、quoteMaxToken与limit配比及空引用阻断排障。
+keywords: FastGPT, 工程咨询, 投研知识库建设与治理, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

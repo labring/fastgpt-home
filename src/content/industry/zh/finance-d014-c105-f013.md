@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c105-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 生物制品财报分析的知识库检索与召回
-meta_description: 生物制品财报分析的知识库检索与召回：生物制品财报分析的知识库检索与召回，涵盖配置与验证建议
-keywords: 生物制品、财报分析与报告生成、知识库检索与召回
+meta_title: 生物制品财报分析报告生成：FastGPT知识库召回
+meta_description: 围绕药审扫描件、年报、临床试验库、药典与质量监测报告的字段冲突，拆解FastGPT混合检索、重排、阈值与引用预算权衡，并给出日志排障与回归核验方法。
+keywords: FastGPT, 生物制品, 财报分析与报告生成, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

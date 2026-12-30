@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for District Teaching Research and Classro
 slug: /en/industry/education-d002-c012-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Permissions | Checks
-meta_description: Teaching Reviews: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT File-Level Permissions for Cross-School Records
+meta_description: FastGPT heterogeneous lesson observation documents, teamId and tmbId file-level filtering, pendingLeave handover gaps, and pre-release regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Cross-School Lesson Observation Records, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for District Teaching Research and Classroom Reviews: Compare Documents and Locate Differences

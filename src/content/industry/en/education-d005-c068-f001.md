@@ -3,10 +3,11 @@ title: HTTP Integrations for Journal Review, Proofreading and Editorial Quality:
 slug: /en/industry/education-d005-c068-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | HTTP | Versions
-meta_description: Journal Editing: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Journal Version Sync Architecture
+meta_description: Field conflicts and dirty data across review sheets, proofs, and reference databases; FastGPT HTTP node auth, pagination, false-success detection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Review and Proof Version Synchronization, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Journal Review, Proofreading and Editorial Quality: Maintain Document Versions and Changes

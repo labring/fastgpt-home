@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的材料核对与差异定位：引�
 slug: /zh/industry/education-d002-c015-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜引用溯源·材料核对
-meta_description: 围绕中小学心理健康筛查与转介的材料核对与差异定位，说明引用来源与溯源的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学心理健康筛查与转介：材料核对差异引用溯源
+meta_description: 心理筛查方案、访谈记录与转介单跨源核对时，FastGPT检索节点输出quoteList引用数组，需协调quoteMaxToken与limit防止长条款截断。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 材料核对与差异定位, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 中小学心理健康筛查与转介的材料核对与差异定位：引用来源与溯源

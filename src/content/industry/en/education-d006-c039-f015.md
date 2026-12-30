@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Exam Organization and Misconduct Handling: T
 slug: /en/industry/education-d006-c039-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Retrieval | Progress
-meta_description: Exam Administration: review retrieval for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Exam Operations
+meta_description: Field conflicts and non-standard formats across exam documents degrade recall granularity. FastGPT multi-route retrieval parameters, partition isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Operations and Violation Adjudication Records, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Exam Organization and Misconduct Handling: Track Progress and Check Statistics

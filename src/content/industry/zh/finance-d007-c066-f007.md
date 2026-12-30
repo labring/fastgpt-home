@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c066-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 房建工程收益率的工作流编排
-meta_description: 房建工程收益率的工作流编排：房建工程收益率的工作流编排，涵盖配置与验证建议。。。
-keywords: 房建工程、收益率与行情日报播报、工作流编排
+meta_title: 房建工程收益率日报的FastGPT工作流编排实战
+meta_description: 围绕施工图、清单、招投标、签证与结算单据冲突，解析FastGPTDAG编排、variables契约、交互挂起及日志报文排障回归方法，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 房建工程, 收益率与行情日报播报, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

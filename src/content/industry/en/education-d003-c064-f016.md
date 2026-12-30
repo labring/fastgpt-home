@@ -3,10 +3,11 @@ title: Forms and User Interaction for University Laboratory Safety Classificatio
 slug: /en/industry/education-d003-c064-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Forms | Intake
-meta_description: Lab Safety Categories: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Intake for Lab Safety Classification
+meta_description: FastGPT formInput intake for laboratory safety classification: cross-table field conflicts, non-standard report parsing, formInputResult validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Safety Classification, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for University Laboratory Safety Classification: Handle Questions and Collect Missing Information

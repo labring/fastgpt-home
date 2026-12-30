@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational School Student Internships: Trace E
 slug: /en/industry/education-d007-c030-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Workflows | Review
-meta_description: Student Internships: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Vocational School
+meta_description: FastGPT DAG workflow for internship exception traceback: cross-source field conflicts, state machine trade-offs, node constraints, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational School Internship Management, FastGPT Workflow Orchestration, responseData, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational School Student Internships: Trace Exceptions and Review Results

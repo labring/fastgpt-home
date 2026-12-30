@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c059-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工业金属财报分析的HTTP 接口与外部系统
-meta_description: 工业金属财报分析的HTTP 接口与外部系统：工业金属财报分析的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 工业金属、财报分析与报告生成、HTTP 接口与外部系统
+meta_title: 工业金属财报分析报告生成：FastGPTHTTP接口集成
+meta_description: 面向期货行情、协会供需、矿山公告与现货日报，拆解品级口径错位、PDF脏数据、超时与假成功处理，结合FastGPT工作流鉴权、变量绑定及日志回归。
+keywords: FastGPT, 工业金属, 财报分析与报告生成, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

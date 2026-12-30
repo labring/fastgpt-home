@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c087-f005
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Auto Parts
-meta_description: Multi-turn Dialogue and Prompt Engineering for Auto Parts Research Report Retrieval
+meta_title: FastGPT Automotive Research Retrieval Architecture Guide
+meta_description: Covers FastGPT multi-turn prompts for Automotive Parts Research Retrieval, detailing messages constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automotive Parts Research Retrieval, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Auto Parts Research Report Retrieval

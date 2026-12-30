@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c042-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Brand Agency Operation
-meta_description: Vector Models and Indexing for Brand Agency Operation Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Brand Agency Operations
+meta_description: Production-grade FastGPT vector index design for brand agency due diligence, covering cross-source field conflict mitigation, chunking parameter tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Brand Agency Operations Due Diligence Reports, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Brand Agency Operation Intelligent Due Diligence Reports

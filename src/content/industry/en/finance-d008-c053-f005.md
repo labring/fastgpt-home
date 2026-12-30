@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c053-f005
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Multi-round Dialogue and Prompt Engineering for Diversified
-meta_description: Multi-round Dialogue and Prompt Engineering for Diversified Financial Intelligent Due Diligence Reports
+meta_title: FastGPT Multi-Turn Prompts: Enterprise Architecture Guide
+meta_description: Production-grade FastGPT architecture guide for multi-source financial due diligence workflows, covering context trade-offs, runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Source Financial Due Diligence Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-round Dialogue and Prompt Engineering for Diversified Financial Intelligent Due Diligence Reports

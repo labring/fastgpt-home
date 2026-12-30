@@ -3,10 +3,11 @@ title: HTTP Integrations for Student Awards, Financial Aid and Hardship Assessme
 slug: /en/industry/education-d005-c022-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | HTTP | Versions
-meta_description: Student Financial Aid: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Aid Document Versioning Architecture
+meta_description: Field-level version conflicts across aid determination forms and loan receipts, FastGPT HTTP node execution trade-offs, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid Document Versioning and Change Maintenance, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Student Awards, Financial Aid and Hardship Assessment: Maintain Document Versions and Changes

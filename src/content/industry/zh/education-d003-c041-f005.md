@@ -3,10 +3,11 @@ title: 企业合规与安全培训的问答受理与缺项补问：多轮对话�
 slug: /zh/industry/education-d003-c041-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜多轮对话·缺项补问
-meta_description: 围绕企业合规与安全培训的问答受理与缺项补问，说明多轮对话与提示词的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业合规与安全培训：问答受理缺项多轮对话编排
+meta_description: 针对合规培训课件、考试记录与整改通知的跨表冲突，拆解FastGPT记忆轮数截取与variables主键固化在缺项补问中的参数制约，并给出日志报文级排障与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 问答受理与缺项补问, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 企业合规与安全培训的问答受理与缺项补问：多轮对话与提示词

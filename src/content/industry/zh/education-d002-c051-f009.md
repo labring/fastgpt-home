@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的材料核对与差异定位：工具调�
 slug: /zh/industry/education-d002-c051-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜工具调用·材料核对
-meta_description: 围绕普通高考报名资格审核的材料核对与差异定位，说明工具调用与插件的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高考报名资格审核：材料核对差异工具调用插件
+meta_description: 聚焦高考报名表与户籍学籍证明跨表冲突，拆解FastGPT工具调用节点必填参数与追问策略，给出插件沙盒超时边界及日志排障验证路径，详解工具调用与插件参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 材料核对与差异定位, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 普通高考报名资格审核的材料核对与差异定位：工具调用与插件

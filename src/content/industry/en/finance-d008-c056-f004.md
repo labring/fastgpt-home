@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c056-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Home Goods Intelligent Due
-meta_description: Vector Models and Indexing for Home Goods Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Index Design for Home Goods Due Diligence
+meta_description: Covers multi-source document field conflicts, FastGPT dual-store mapping, chunking constraints, queue state boundaries, and runtime verification for home.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Home Goods Due Diligence Report Pipelines, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Home Goods Intelligent Due Diligence Reports

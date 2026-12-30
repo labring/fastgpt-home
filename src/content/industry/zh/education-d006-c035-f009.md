@@ -3,10 +3,11 @@ title: 企业自主技能人才评价的进度记录与统计核对：工具调�
 slug: /zh/industry/education-d006-c035-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 企业自主技能人才评价｜工具调用·进度核对
-meta_description: 围绕企业自主技能人才评价的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合企业评价备案表、评价规范确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业自主技能人才评价：进度记录统计工具调用插件
+meta_description: 针对企业自主技能人才评价中备案表、花名册与公示结果跨表核对难题，剖析FastGPT工具调用节点参数约束与插件沙盒边界，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业自主技能人才评价, 进度记录与统计核对, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 企业自主技能人才评价的进度记录与统计核对：工具调用与插件

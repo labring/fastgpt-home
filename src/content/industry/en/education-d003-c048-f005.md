@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Sino-Foreign Education Establishm
 slug: /en/industry/education-d003-c048-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Conversation | Intake
-meta_description: Joint Education: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Sino-Foreign Cooperative
+meta_description: Engineering guide for FastGPT-based multi-turn Q&A acceptance in Sino-foreign cooperative education: cross-document field conflicts, variables keying.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Institutions, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Sino-Foreign Education Establishment and Annual Reports: Handle Questions and Collect Missing Information

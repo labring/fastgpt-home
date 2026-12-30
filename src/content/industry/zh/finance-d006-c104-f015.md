@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c104-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 玻璃投研知识库建设的部署与升级
-meta_description: 玻璃投研知识库建设的部署与升级：玻璃投研知识库建设的部署与升级，涵盖配置与验证建议
-keywords: 玻璃、投研知识库建设与治理、部署与升级
+meta_title: 玻璃投研知识库建设治理：FastGPT私有部署升级
+meta_description: 覆盖浮法产能、价格日报、光伏研报与下游订单的跨页表头、单位口径冲突治理，剖析FastGPT在MONGODB_URI与PG_URL上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 玻璃, 投研知识库建设与治理, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

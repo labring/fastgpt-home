@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c115-f007
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Intelligent Due Diligence
-meta_description: Workflow Orchestration for Intelligent Due Diligence Reports in Crop Farming
+meta_title: FastGPT Crop Due Diligence Workflow Orchestration Guide
+meta_description: Production-grade FastGPT architecture for crop due diligence workflows: resolves heterogeneous agricultural data schema conflicts, defines DAG node.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Intelligent Crop Cultivation Due Diligence Reporting, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Intelligent Due Diligence Reports in Crop Farming

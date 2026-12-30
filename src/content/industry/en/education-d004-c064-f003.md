@@ -3,10 +3,11 @@ title: Sharing and Embedding for University Laboratory Safety Classification: Dr
 slug: /en/industry/education-d004-c064-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Sharing & Embeds | Handover
-meta_description: Lab Safety Categories: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed for Lab Safety Drafts
+meta_description: FastGPT cross-source field conflicts, shareId and customUid callback constraints, detail fragment scoping, and short-redirect HEAD preflight for laboratory safety.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Safety Classification Drafts, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for University Laboratory Safety Classification: Draft Materials and Hand Over Responsibilities

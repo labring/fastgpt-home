@@ -4,11 +4,12 @@ slug: /en/industry/finance-d015-c137-f013
 page_type: Industry scenario page
 article_section: Risk Control and Credit Document Review
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Loan Backlog Risk
-meta_description: Knowledge Base Retrieval and Recall for Loan Backlog Risk Control
+meta_title: FastGPT Post-Ledger Retrieval Architecture for Risk Control
+meta_description: Covers FastGPT rag retrieval for Post-Ledger Loan Risk Control, detailing searchMode constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Post-Ledger Loan Risk Control, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Loan Backlog Risk Control

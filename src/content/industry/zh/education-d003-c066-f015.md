@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的问答受理与缺项补问：知识库检索�
 slug: /zh/industry/education-d003-c066-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜知识检索·缺项补问
-meta_description: 围绕学术期刊来稿初审的问答受理与缺项补问，说明知识库检索与召回的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊来稿初审问答受理缺项补问：FastGPT知识库召回
+meta_description: 针对期刊来稿初审中栏目范围判断与基金信息核查，剖析FastGPT多路检索中searchMode、similarity与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 问答受理与缺项补问, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 学术期刊来稿初审的问答受理与缺项补问：知识库检索与召回

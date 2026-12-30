@@ -3,10 +3,11 @@ title: Context and Token Budgets for Self-Funded Study Abroad Application Servic
 slug: /en/industry/education-d002-c046-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Context & Tokens | Checks
-meta_description: Study Abroad Services: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Tokens for Study-Abroad Document Checks
+meta_description: Token budgeting for FastGPT study-abroad material checks: quoteMaxToken, maxContext, maxResponse trade-offs, citation truncation, and log-based regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Source Document Reconciliation in FastGPT Study-Abroad Workf, FastGPT Context & Token Budget, messages, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Self-Funded Study Abroad Application Services: Compare Documents and Locate Differences

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Course Selection, Timetables and Classroom All
 slug: /en/industry/education-d003-c019-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Tool Calls | Intake
-meta_description: Course Scheduling: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for Course Scheduling
+meta_description: Tool parameter semantics, required-field locks, follow-up questioning, QPM trade-offs, and runtime log verification for FastGPT scheduling and classroom.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Classroom Resource Q&A, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Course Selection, Timetables and Classroom Allocation: Handle Questions and Collect Missing Information

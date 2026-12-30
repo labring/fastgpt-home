@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c099-f012
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Gas Marketing Content
-meta_description: Model Access and Configuration for Gas Marketing Content
+meta_title: FastGPT Model Access and Configuration for Gas Marketing
+meta_description: Production FastGPT architecture guidance for gas marketing RAG: resolve heterogeneous financial, pipeline, and pricing data conflicts, bind model gateway.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Gas Marketing Content Workflows, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Gas Marketing Content

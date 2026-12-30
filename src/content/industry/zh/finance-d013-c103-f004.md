@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c103-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 环境监测融资日报的向量模型与索引
-meta_description: 环境监测融资日报的向量模型与索引：环境监测融资日报的向量模型与索引，涵盖配置与验证建议
-keywords: 环境监测、融资日报、向量模型与索引
+meta_title: 环境监测融资日报：FastGPT向量索引
+meta_description: 面向环评报告、传感器流与排放台账的编码冲突、扫描脏表与版本并存问题，剖析FastGPT在PG_URL与MILVUS_ADDRESS上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 环境监测, 融资日报, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

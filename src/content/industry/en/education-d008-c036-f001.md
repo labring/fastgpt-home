@@ -3,10 +3,11 @@ title: HTTP Integrations for Professional Qualification Exam Applications: Manag
 slug: /en/industry/education-d008-c036-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | HTTP | Access
-meta_description: Professional Exams: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node Architecture for Exam Registration Audits
+meta_description: FastGPT cross-source field conflicts, HTTP node parameter binding, Bearer authorization, responseData validation, pagination idempotency, and timeout retry.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration Audits on FastGPT, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Professional Qualification Exam Applications: Manage Authorized Access and External Services

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Public Vocational Skills Level Assessment: H
 slug: /en/industry/education-d009-c034-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Retrieval | Multilingual
-meta_description: Skills Certification: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for Vocational skills Level
+meta_description: Engineering guide for FastGPT retrieval recall in vocational certification: cross-table field conflicts, non-standard reports, searchMode and similarity.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Level Certification, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Public Vocational Skills Level Assessment: Handle Multilingual Materials and Terminology

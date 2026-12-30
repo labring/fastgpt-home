@@ -3,10 +3,11 @@ title: Workflow Orchestration for New Employee Onboarding and Training: Find Sup
 slug: /en/industry/education-d001-c040-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Workflows | Evidence
-meta_description: Employee Onboarding: review workflows for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Onboarding Training
+meta_description: FastGPT DAG orchestration for onboarding training queries: heterogeneous document field conflicts, variables type contracts, interactive branch routing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Training Compliance Queries, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for New Employee Onboarding and Training: Find Supporting Evidence

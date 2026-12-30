@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c103-f012
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Environmental
-meta_description: Model Integration and Configuration for Environmental Monitoring Marketing Content
+meta_title: FastGPT Model Configuration for Environmental
+meta_description: Production-grade FastGPT architecture guidance for environmental monitoring marketing workflows, covering field conflict resolution, model gateway role.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Environmental Monitoring Marketing Content, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Environmental Monitoring Marketing Content

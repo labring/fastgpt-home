@@ -3,10 +3,11 @@ title: 高校实验室安全分级分类的异常追溯与人工复核：表单�
 slug: /zh/industry/education-d007-c064-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 高校实验室安全分级分类｜表单交互·异常追溯
-meta_description: 围绕高校实验室安全分级分类的异常追溯与人工复核，说明表单与交互的配置前提与核对动作，结合实验室分级分类表、危险源清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校实验室安全分：表单交互编排实操
+meta_description: 聚焦实验室分级分类表与危险源清单跨表冲突，拆解FastGPT表单节点挂起恢复机制与formInputResult校验边界，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校实验室安全分级分类, 异常追溯与人工复核, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 高校实验室安全分级分类的异常追溯与人工复核：表单与交互

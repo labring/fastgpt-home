@@ -4,11 +4,12 @@ slug: /en/industry/finance-d011-c130-f015
 page_type: Industry scenario page
 article_section: In-App Natural Language Search
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Natural Language Retrieval
-meta_description: Deployment and Upgrade for Natural Language Retrieval Within Market Data Terminals
+meta_title: FastGPT Market Data Terminal Retrieval Deployment Guide
+meta_description: Production-grade FastGPT architecture guide for market data terminal natural-language retrieval, covering multi-source field conflicts, private cluster.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Natural-Language Retrieval in Market Data Terminals, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Natural Language Retrieval Within Market Data Terminals

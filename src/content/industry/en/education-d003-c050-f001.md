@@ -3,10 +3,11 @@ title: HTTP Integrations for Foreign Teacher Recruitment and Course Scheduling: 
 slug: /en/industry/education-d003-c050-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | HTTP | Intake
-meta_description: Foreign Teachers: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Intake for Faculty Appointment
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Faculty Appointment and Course Scheduling Q&A, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Foreign Teacher Recruitment and Course Scheduling: Handle Questions and Collect Missing Information

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c016-f013
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Photovoltaic
-meta_description: Knowledge Base Retrieval and Recall for Photovoltaic Intelligent Due Diligence Reports
+meta_title: FastGPT Retrieval Architecture for Solar PV Due Diligence
+meta_description: Covers unstructured multi-source document challenges, FastGPT multi-path retrieval parameter trade-offs, on-premises deployment boundaries, field-level checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Solar PV Intelligent Due Diligence Reporting, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Photovoltaic Intelligent Due Diligence Reports

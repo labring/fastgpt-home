@@ -3,10 +3,11 @@ title: Workflow Orchestration for Daily Kindergarten Care Management: Coordinate
 slug: /en/industry/education-d010-c001-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Workflows | Operations
-meta_description: Kindergarten Care: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Daily Care Records
+meta_description: Field contracts, DAG branch determinism, and runtime verification for FastGPT workflows orchestrating kindergarten daily care records across heterogeneous checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Daily Care Management, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Daily Kindergarten Care Management: Coordinate Operations and Application Handover

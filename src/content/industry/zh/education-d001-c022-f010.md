@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的业务依据查询：引用来源与溯�
 slug: /zh/industry/education-d001-c022-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜引用溯源·依据查询
-meta_description: 围绕学生奖助贷与困难认定的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生奖助贷困难认定溯源：FastGPT引用数组与参数权衡
+meta_description: 拆解家庭经济困难认定表与贷款回执的跨表冲突，剖析FastGPT检索节点quoteList空数组阻断、quoteMaxToken与limit配比及detail溯源核验。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 学生奖助贷与困难认定的业务依据查询：引用来源与溯源

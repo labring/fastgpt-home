@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c133-f011
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Securities Research
-meta_description: Document Parsing and Chunking for Securities Research Report Retrieval
+meta_title: FastGPT Document Chunking for Securities Research Retrieval
+meta_description: Production guide for FastGPT securities knowledge base parsing, chunking, three-state indexing, cross-source field conflict handling, and runtime retrieval.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Securities Research Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Securities Research Report Retrieval

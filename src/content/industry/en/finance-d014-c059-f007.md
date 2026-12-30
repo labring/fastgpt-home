@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c059-f007
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Industrial Metals Financial
-meta_description: Workflow Orchestration for Industrial Metals Financial Report Analysis
+meta_title: FastGPT Workflow Orchestration for Industrial Metals
+meta_description: Production-grade FastGPT architecture guide for industrial metals earnings analysis: multi-source document alignment, DAG scheduling, field-level checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Metals Earnings Analysis, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Industrial Metals Financial Report Analysis

@@ -3,10 +3,11 @@ title: 本科培养方案修订的业务依据查询：向量模型与索引
 slug: /zh/industry/education-d001-c018-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 本科培养方案修订｜向量索引·依据查询
-meta_description: 围绕本科培养方案修订的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合培养方案、课程大纲确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科培养方案修订业务依据查询：FastGPT向量索引
+meta_description: 针对培养方案修订中课程矩阵对齐、学分冲突与新旧方案适用范围痛点，剖析FastGPT分块粒度与多向量映射权衡，给出索引重建窗口期与语义坍缩的日志排障验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科培养方案修订, 业务依据查询, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 本科培养方案修订的业务依据查询：向量模型与索引

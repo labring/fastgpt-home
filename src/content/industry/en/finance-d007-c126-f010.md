@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c126-f010
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Airport Aviation Revenue Yield
-meta_description: Database and Operations for Airport Aviation Revenue Yield
+meta_title: FastGPT Architecture Guide for Aviation Airport Yield Data
+meta_description: Covers FastGPT database & ops in enterprise workloads, detailing DB_MAX_LINK constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Aviation Airport Yield Data Workloads, FastGPT Database & Ops, DB_MAX_LINK, vectorRecallConcurrency, enterprise RAG
 ---
 
 # Database and Operations for Airport Aviation Revenue Yield

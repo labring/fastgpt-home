@@ -3,10 +3,11 @@ title: 技工院校学制教育管理的材料起草与责任交接：模型接�
 slug: /zh/industry/education-d004-c032-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 技工院校学制教育管理｜模型配置·起草交接
-meta_description: 围绕技工院校学制教育管理的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合学籍注册表、教学计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT技工院校学制教育管理：材料起草责任模型接入配置
+meta_description: 针对技工院校学籍注册、教学计划与技能认定材料起草，剖析多源异构单据核对痛点，详解FastGPT五类模型绑定、maxContext与toolChoice参数权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 技工院校学制教育管理, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 技工院校学制教育管理的材料起草与责任交接：模型接入与配置

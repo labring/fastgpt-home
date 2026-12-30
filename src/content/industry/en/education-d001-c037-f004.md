@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Vocational Training Subsidy Applications: F
 slug: /en/industry/education-d001-c037-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Vector Indexes | Evidence
-meta_description: Training Subsidies: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Subsidy Eligibility Queries
+meta_description: Field-level conflicts in training records erode vector recall granularity. FastGPT chunking, multi-vector mapping, and index state transitions require.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Eligibility Queries, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for Vocational Training Subsidy Applications: Find Supporting Evidence

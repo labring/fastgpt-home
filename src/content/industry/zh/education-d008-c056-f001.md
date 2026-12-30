@@ -3,10 +3,11 @@ title: 教师资格考试与认定的授权访问与对外服务：HTTP 接口
 slug: /zh/industry/education-d008-c056-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜接口调用·授权访问
-meta_description: 围绕教师资格考试与认定的授权访问与对外服务，说明HTTP 接口与外部系统的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT教师资格考试与认：HTTP接口集成实操
+meta_description: 教师资格认定涉及笔试面试成绩、普通话证书、体检表与无犯罪记录的多源核验。FastGPT工作流HTTP节点需处理内网高延迟、HTTP 200假成功与分页幂等，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 授权访问与对外服务, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 教师资格考试与认定的授权访问与对外服务：HTTP 接口

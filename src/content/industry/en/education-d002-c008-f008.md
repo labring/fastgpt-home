@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Admissions and Enrollment Organization:
 slug: /en/industry/education-d002-c008-f008
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Workflows | Checks
-meta_description: School Admissions: review workflows for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Enrollment Material
+meta_description: Cross-table field conflicts, non-standard OCR payloads, and DAG type contracts in FastGPT enrollment workflows, with component-level checks and pre-release.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Material Reconciliation and Discrepancy Localization, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Admissions and Enrollment Organization: Compare Documents and Locate Differences

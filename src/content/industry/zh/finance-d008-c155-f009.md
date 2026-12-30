@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c155-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 饲料智能尽调报告的引用来源与溯源
-meta_description: 饲料智能尽调报告的引用来源与溯源：饲料智能尽调报告的引用来源与溯源，涵盖配置与验证建议
-keywords: 饲料、智能尽调报告、引用来源与溯源
+meta_title: 饲料智能尽调报告：FastGPT引用溯源
+meta_description: 解析饲料期货行情、协会月报、上市公司财报与养殖监测数据的口径冲突，结合FastGPT引用数组、裁剪令牌与相似度阈值的工程权衡，给出空引用阻断及日志回归核验路径。
+keywords: FastGPT, 饲料, 智能尽调报告, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

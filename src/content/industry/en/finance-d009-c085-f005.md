@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c085-f005
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Cement
-meta_description: Multi-turn Dialogue and Prompt Engineering for Cement Research Report Retrieval
+meta_title: FastGPT Multi-Turn Prompts for Cement Research Report
+meta_description: Production FastGPT architecture guide for cement research retrieval: cross-page table field conflicts, context assembly boundaries, runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cement Research Report Retrieval on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Cement Research Report Retrieval

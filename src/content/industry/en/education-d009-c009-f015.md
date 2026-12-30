@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Compulsory Education Dropout Prevention: Han
 slug: /en/industry/education-d009-c009-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Retrieval | Multilingual
-meta_description: Dropout Prevention: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for Dropout Prevention
+meta_description: Heterogeneous dropout-prevention ledgers meet FastGPT retrieval: searchMode routing, similarity and quoteMaxToken trade-offs, tenant isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Dropout Prevention, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Compulsory Education Dropout Prevention: Handle Multilingual Materials and Terminology

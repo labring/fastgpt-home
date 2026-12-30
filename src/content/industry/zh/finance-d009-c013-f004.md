@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c013-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 保险研报检索的向量模型与索引
-meta_description: 保险研报检索的向量模型与索引：保险研报检索的向量模型与索引，涵盖配置与验证建议。
-keywords: 保险、研报检索与问答、向量模型与索引
+meta_title: 保险研报检索问答：FastGPT向量索引
+meta_description: 聚焦保险研报、精算报告、监管公告与产品条款的跨页表格、印章遮挡、条款并存及编码错位问题，拆解FastGPT分块参数、双库映射与索引重建权衡，给出日志核验与回归路径。
+keywords: FastGPT, 保险, 研报检索与问答, FastGPT向量索引, MONGODB_URI, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

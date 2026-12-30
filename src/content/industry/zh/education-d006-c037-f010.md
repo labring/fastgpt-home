@@ -3,10 +3,11 @@ title: 职业培训补贴申领的进度记录与统计核对：引用来源与�
 slug: /zh/industry/education-d006-c037-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 职业培训补贴申领｜引用溯源·进度核对
-meta_description: 围绕职业培训补贴申领的进度记录与统计核对，说明引用来源与溯源的配置前提与核对动作，结合培训开班备案、签到记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业培训补贴申领溯源：FastGPT引用数组与参数权衡
+meta_description: 聚焦开班备案、签到记录与补贴申请表跨表核对，剖析FastGPTquoteList空数组阻断、quoteMaxToken截断与limit配比，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业培训补贴申领, 进度记录与统计核对, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 职业培训补贴申领的进度记录与统计核对：引用来源与溯源

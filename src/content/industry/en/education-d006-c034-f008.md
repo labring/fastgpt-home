@@ -3,10 +3,11 @@ title: Workflow Orchestration for Public Vocational Skills Level Assessment: Tra
 slug: /en/industry/education-d006-c034-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Workflows | Progress
-meta_description: Skills Certification: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Vocational Evaluation
+meta_description: FastGPT DAG orchestration for vocational evaluation progress recording: cross-table field conflicts, type contracts, silent no-op runs, batch misalignment.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Level Evaluation, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Public Vocational Skills Level Assessment: Track Progress and Check Statistics

@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Exam Organization and Misconduct Handl
 slug: /en/industry/education-d001-c039-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Reranking | Evidence
-meta_description: Exam Administration: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Retrieval and Reranking for Exam Adjudication
+meta_description: Field conflicts across exam manuals and violation records degrade coarse retrieval. FastGPT hybrid recall, Cross-Encoder reranking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Operations and Violation Adjudication, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Exam Organization and Misconduct Handling: Find Supporting Evidence

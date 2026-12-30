@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Vocational College Curriculum P
 slug: /en/industry/education-d006-c029-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Chat Records | Progress
-meta_description: Vocational Curricula: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Audit Logs for Curriculum Verification
+meta_description: Engineering guide to FastGPT conversation audit logs: chatId pagination, detail knowledge-snapshot tracing, total semantics, MONGODB_URI log isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Talent-Training Plan Verification, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Vocational College Curriculum Planning: Track Progress and Check Statistics

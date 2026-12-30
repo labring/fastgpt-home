@@ -4,11 +4,12 @@ slug: /en/industry/finance-d003-c014-f008
 page_type: Industry scenario page
 article_section: Insurance Claim First-Level Review
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Insurance Coverage Liability
-meta_description: Tool Calling and Plugins for Insurance Coverage Liability Claim Initial Review
+meta_title: FastGPT Tool Call Architecture for Liability Insurance
+meta_description: Covers FastGPT tool calling & plugins in enterprise workloads, detailing functionCall constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Liability Insurance Claims Initial Review, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Insurance Coverage Liability Claim Initial Review

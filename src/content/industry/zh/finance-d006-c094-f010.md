@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c094-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 炼化投研知识库建设的数据库与运维
-meta_description: 炼化投研知识库建设的数据库与运维：炼化投研知识库建设的数据库与运维，涵盖配置与验证建议
-keywords: 炼化、投研知识库建设与治理、数据库与运维
+meta_title: 炼化投研知识库建设治理：FastGPT数据库运维
+meta_description: 面向装置日志、质检报告、工艺规程与海关数据的跨表冲突治理，拆解FastGPTMongoDB、pgvector与Redis连接池权衡、容器持久化备份及故障回归核验路径。
+keywords: FastGPT, 炼化, 投研知识库建设与治理, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

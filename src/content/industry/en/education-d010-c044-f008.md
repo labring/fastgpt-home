@@ -3,10 +3,11 @@ title: Workflow Orchestration for Training Provider Scheduling and Lesson Record
 slug: /en/industry/education-d010-c044-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Workflows | Operations
-meta_description: Training Schedules: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Scheduling and Deduction
+meta_description: Field normalization, DAG suspension contracts, node-level constraints, and log-driven regression for FastGPT scheduling and attendance-deduction workflows.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling and Attendance Deduction, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Training Provider Scheduling and Lesson Records: Coordinate Operations and Application Handover

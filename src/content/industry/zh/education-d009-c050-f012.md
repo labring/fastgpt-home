@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的多语资料与术语处理：文档�
 slug: /zh/industry/education-d009-c050-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜文档解析·多语术语
-meta_description: 围绕外籍教师聘任与课程安排的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 外籍教师聘任多语资料解析与分块：FastGPT工程实践
+meta_description: 聚焦外籍教师聘任合同、课程安排表等异构单据，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 外籍教师聘任与课程安排的多语资料与术语处理：文档解析与分块

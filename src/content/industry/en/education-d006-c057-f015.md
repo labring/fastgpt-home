@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for National Key Research and Development Applic
 slug: /en/industry/education-d006-c057-f015
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Retrieval | Progress
-meta_description: National R&D Grants: review retrieval for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for R&D Filing Reconciliation
+meta_description: Field conflicts and retrieval noise across heterogeneous filing documents, FastGPT hybrid search parameter constraints, per-document verification matrix.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National Key R&D Program Filing, FastGPT RAG Retrieval, quoteList, searchMode, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for National Key Research and Development Applications: Track Progress and Check Statistics

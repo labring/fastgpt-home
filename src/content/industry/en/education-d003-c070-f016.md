@@ -3,10 +3,11 @@ title: Forms and User Interaction for Academic Journal Business Partnerships: Ha
 slug: /en/industry/education-d003-c070-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Forms | Intake
-meta_description: Journal Partnerships: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Interactive Form Nodes for Academic Journal
+meta_description: FastGPT form intake for journal cooperation: cross-table field conflicts, formInput state machine, validation node boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Cooperation Management, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Academic Journal Business Partnerships: Handle Questions and Collect Missing Information

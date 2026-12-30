@@ -3,10 +3,11 @@ title: 成人高考报名与录取管理的部署运维与应用交接：对话�
 slug: /zh/industry/education-d010-c055-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 成人高考报名与录取管理｜会话记录·运维交接
-meta_description: 围绕成人高考报名与录取管理的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合成人高考报名表、照顾加分材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT成人高考报名与录：对话日志审计实操
+meta_description: 聚焦成人高考报名表与录取名册跨系统核对，剖析FastGPT对话审计接口按chatId分页拉取、total消息计数与detail溯源明细的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成人高考报名与录取管理, 部署运维与应用交接, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 成人高考报名与录取管理的部署运维与应用交接：对话日志与审计

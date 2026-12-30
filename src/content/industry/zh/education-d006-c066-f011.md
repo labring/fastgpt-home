@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的进度记录与统计核对：数据库与运�
 slug: /zh/industry/education-d006-c066-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜部署连接·进度核对
-meta_description: 围绕学术期刊来稿初审的进度记录与统计核对，说明数据库与运维的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊来稿初审进度记录统计核对：FastGPT数据库运维
+meta_description: 围绕学术期刊来稿初审进度记录与统计核对业务单据与跨表冲突，剖析FastGPT在MONGODB_URI与PG_URL上的参数权衡，给出运行日志定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 进度记录与统计核对, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 学术期刊来稿初审的进度记录与统计核对：数据库与运维

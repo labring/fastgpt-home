@@ -3,10 +3,11 @@ title: 科研项目任务书签订的业务依据查询：引用来源与溯源
 slug: /zh/industry/education-d001-c058-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜引用溯源·依据查询
-meta_description: 围绕科研项目任务书签订的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研项目任务书签订业务依据查询：FastGPT引用溯源
+meta_description: 拆解任务书签订中预算书与绩效指标表跨表冲突，剖析FastGPT引用数组输出与quoteMaxToken裁剪权衡，给出日志定位与回归验证的工程路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 科研项目任务书签订的业务依据查询：引用来源与溯源

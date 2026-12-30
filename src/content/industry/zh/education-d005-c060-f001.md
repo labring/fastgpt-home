@@ -3,10 +3,11 @@ title: 科研项目年度进展与验收的资料版本与变更维护：HTTP �
 slug: /zh/industry/education-d005-c060-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目年度进展与验收｜接口调用·版本维护
-meta_description: 围绕科研项目年度进展与验收的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合年度进展报告、中期检查材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目年度进展：HTTP接口集成实操
+meta_description: 聚焦年度进展报告与验收材料的多源异构核对，剖析FastGPT HTTP节点在Authorization鉴权、variables绑定与responseData解析中的参数权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目年度进展与验收, 资料版本与变更维护, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 科研项目年度进展与验收的资料版本与变更维护：HTTP 接口

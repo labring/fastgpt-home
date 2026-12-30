@@ -3,10 +3,11 @@ title: 高校实验室安全分级分类的资料版本与变更维护：定时�
 slug: /zh/industry/education-d005-c064-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 高校实验室安全分级分类｜任务触发·版本维护
-meta_description: 围绕高校实验室安全分级分类的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合实验室分级分类表、危险源清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校实验室安全分级分类：资料版本变更定时工作流
+meta_description: 聚焦实验室分级分类表与危险源清单版本维护，剖析FastGPT定时触发与工具终止链路中variables批次幂等、toolChoice直出取舍，给出跨系统时序错位与日志排障的工程验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校实验室安全分级分类, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 高校实验室安全分级分类的资料版本与变更维护：定时任务与自动化

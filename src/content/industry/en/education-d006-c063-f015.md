@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Academic Misconduct Reports and Investigatio
 slug: /en/industry/education-d006-c063-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Retrieval | Progress
-meta_description: Research Misconduct: review retrieval for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Misconduct Case Records
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigation Records, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Academic Misconduct Reports and Investigations: Track Progress and Check Statistics

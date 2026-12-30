@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c028-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 动力煤研报检索的HTTP 接口与外部系统
-meta_description: 动力煤研报检索的HTTP 接口与外部系统：动力煤研报检索的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 动力煤、研报检索与问答、HTTP 接口与外部系统
+meta_title: 动力煤研报检索问答：FastGPTHTTP接口集成
+meta_description: 围绕秦皇岛现货报价、港口库存、供需平衡表与交割结算单，拆解跨页表头、口径冲突及假成功识别，结合FastGPT HTTP节点鉴权、变量绑定与日志回归给出落地方案。
+keywords: FastGPT, 动力煤, 研报检索与问答, FastGPTHTTP接口集成, variables, chatId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

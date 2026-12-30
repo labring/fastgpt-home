@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c083-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Water Utility Yield Rates
-meta_description: Sharing and Embedding for Water Utility Yield Rates
+meta_title: FastGPT Sharing and Embedding Architecture for Water
+meta_description: Production-grade FastGPT architecture guide for water utility yield reporting, covering cross-source data conflicts, channel execution boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Water Utility Yield Reporting, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Water Utility Yield Rates

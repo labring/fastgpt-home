@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d015-c069-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 担保材料风控的工作流编排
-meta_description: 担保材料风控的工作流编排：担保材料风控的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 担保材料、风控与授信材料审核、工作流编排
+meta_title: 担保材料风控审核的FastGPT工作流编排实战
+meta_description: 围绕担保函、不动产权证与政务权属核验数据，解析FastGPT扫描脏数据、跨单据字段冲突下的DAG路由、variables契约及交互挂起机制与日志排障验证。
+keywords: FastGPT, 担保材料, 风控与授信材料审核, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Peer Review Organization: Find Supporti
 slug: /en/industry/education-d001-c067-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Parsing | Evidence
-meta_description: Peer Review: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Peer Review Retrieval
+meta_description: Field-level anchoring for peer review PDFs in FastGPT: chunkSplitter and chunkSize trade-offs, the parsed to indexing to indexed state machine.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Evidence Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Peer Review Organization: Find Supporting Evidence

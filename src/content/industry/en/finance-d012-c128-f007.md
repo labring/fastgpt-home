@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c128-f007
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Shipping Port Marketing Content
-meta_description: Workflow Orchestration for Shipping Port Marketing Content: covering configuration and validation guidance.
+meta_title: FastGPT Workflow Orchestration for Port Marketing Content
+meta_description: Covers FastGPT workflow orchestration for Port Marketing Content, detailing variables constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Port Marketing Content, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Shipping Port Marketing Content

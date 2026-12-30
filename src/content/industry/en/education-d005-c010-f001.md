@@ -3,10 +3,11 @@ title: HTTP Integrations for School Timetables and After-School Scheduling: Main
 slug: /en/industry/education-d005-c010-f001
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | HTTP | Versions
-meta_description: School Timetables: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP API Integration for K-12 Timetables
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Timetables and After-School Programs, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for School Timetables and After-School Scheduling: Maintain Document Versions and Changes

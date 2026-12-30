@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Journal Publication Licensing and Annual Verif
 slug: /en/industry/education-d006-c069-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Tool Calls | Progress
-meta_description: Journal Licensing: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for License Verification Workflows
+meta_description: Field conflicts across license and verification records erode tool input semantics. FastGPT tool nodes, toolChoice routing, variables injection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing License and Annual Verification Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Journal Publication Licensing and Annual Verification: Track Progress and Check Statistics

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c091-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Consumer Construction
-meta_description: Vector Models and Indexing for Consumer Construction Materials Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Consumer Building Materials
+meta_description: Production FastGPT architecture guidance for consumer building materials due diligence, covering multi-source document alignment, dual-store indexing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Consumer Building Materials Due Diligence Workflows, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Consumer Construction Materials Intelligent Due Diligence Reports

@@ -3,10 +3,11 @@ title: 中小学招生入学组织的业务依据查询：模型接入与配置
 slug: /zh/industry/education-d001-c008-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜模型配置·依据查询
-meta_description: 围绕中小学招生入学组织的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学招生入学组织业务依据查询：FastGPT模型接入配置
+meta_description: 聚焦招生方案与录取名单核验，剖析多源异构单据冲突与脏数据痛点，详解FastGPT五类模型绑定、参数制约与私有化部署边界，提供日志级排障与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 业务依据查询, FastGPT模型接入配置, maxContext, quoteMaxToken
 ---
 
 # 中小学招生入学组织的业务依据查询：模型接入与配置

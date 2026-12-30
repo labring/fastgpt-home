@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Corporate Sales and Product Training: Track Pr
 slug: /en/industry/education-d006-c042-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Tool Calls | Progress
-meta_description: Sales Training: review tool calls for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Invocation for Sales Training Reconciliation
+meta_description: FastGPT workflow tool nodes for sales training progress: primary-key locking, toolChoice suppression, variables passthrough, OpenSandbox aggregation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sales Training Progress Tracking and Statistical Reconciliation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Corporate Sales and Product Training: Track Progress and Check Statistics

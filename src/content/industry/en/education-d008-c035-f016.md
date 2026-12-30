@@ -3,10 +3,11 @@ title: Forms and User Interaction for Enterprise Employee Skills Assessment: Man
 slug: /en/industry/education-d008-c035-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Forms | Access
-meta_description: Employee Skills: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Interaction for Enterprise skills Evaluation
+meta_description: FastGPT form nodes handle enterprise evaluation filings and rosters: cross-table field conflicts, parameter trade-offs, validation constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise skills Talent Evaluation, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Enterprise Employee Skills Assessment: Manage Authorized Access and External Services

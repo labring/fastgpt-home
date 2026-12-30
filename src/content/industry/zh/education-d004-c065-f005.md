@@ -3,10 +3,11 @@ title: 实验室危化品采购与台账的材料起草与责任交接：多轮�
 slug: /zh/industry/education-d004-c065-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 实验室危化品采购与台账｜多轮对话·起草交接
-meta_description: 围绕实验室危化品采购与台账的材料起草与责任交接，说明多轮对话与提示词的配置前提与核对动作，结合危化品采购申请、领用登记确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT实验室危化品采购：多轮对话编排实操
+meta_description: 针对危化品采购申请、领用登记与库存台账的跨表字段冲突，剖析FastGPT记忆轮数截取与variables主键固化在指代消解与上下文污染间的权衡，给出日志定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 实验室危化品采购与台账, 材料起草与责任交接, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 实验室危化品采购与台账的材料起草与责任交接：多轮对话与提示词

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c068-f009
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Investment Platform
-meta_description: Citation Sources and Traceability for Investment Platform Intelligent Due Diligence Reports
+meta_title: FastGPT Citation Traceability for AI-Powered Due Diligence
+meta_description: Engineering guide for FastGPT citation traceability in investment due diligence: covers multi-source document alignment, quoteList output boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, AI-Powered Due Diligence Reports on Investment Platforms, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Investment Platform Intelligent Due Diligence Reports

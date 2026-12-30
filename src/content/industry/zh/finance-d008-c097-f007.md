@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c097-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 焦煤智能尽调报告的工作流编排
-meta_description: 焦煤智能尽调报告的工作流编排：焦煤智能尽调报告的工作流编排，涵盖配置与验证建议。
-keywords: 焦煤、智能尽调报告、工作流编排
+meta_title: 焦煤智能尽调报告：FastGPT工作流编排
+meta_description: 围绕协会供需报告、期货行情、港口库存、质检与政策文件，拆解FastGPT DAG编排、variables契约、交互分支及日志排障，控制焦煤尽调口径与时序风险。
+keywords: FastGPT, 焦煤, 智能尽调报告, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

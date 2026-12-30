@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的材料起草与责任交接：引�
 slug: /zh/industry/education-d004-c006-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜引用溯源·起草交接
-meta_description: 围绕幼儿园办园行为与质量自评的材料起草与责任交接，说明引用来源与溯源的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园办园质量自评材料溯源：FastGPT引用数组与参数权衡
+meta_description: 针对自评报告与整改计划起草中的多源取证痛点，剖析FastGPT检索节点quoteList输出机制与quoteMaxToken、limit、similarity的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 材料起草与责任交接, FastGPT引用溯源, quoteList, detail
 ---
 
 # 幼儿园办园行为与质量自评的材料起草与责任交接：引用来源与溯源

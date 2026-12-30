@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的问答受理与缺项补问：表单�
 slug: /zh/industry/education-d003-c017-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜表单交互·缺项补问
-meta_description: 围绕本科专业设置与动态调整的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT本科专业设置与动：表单交互编排实操
+meta_description: 聚焦专业设置申请表与培养方案跨表冲突，剖析FastGPT表单节点formInput挂起恢复机制与formInputResult下游校验边界，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 问答受理与缺项补问, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 本科专业设置与动态调整的问答受理与缺项补问：表单与交互

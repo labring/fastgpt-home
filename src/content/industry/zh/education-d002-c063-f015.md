@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的材料核对与差异定位：知识库�
 slug: /zh/industry/education-d002-c063-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜知识检索·材料核对
-meta_description: 围绕学术不端举报调查处理的材料核对与差异定位，说明知识库检索与召回的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术不端举报调查处理：材料核对差异知识库召回
+meta_description: 针对学术不端调查中举报材料、调查报告、专家意见与处理决定的多源异构核对，剖析FastGPT知识库检索链路的searchMode、similarity，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 材料核对与差异定位, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 学术不端举报调查处理的材料核对与差异定位：知识库检索与召回

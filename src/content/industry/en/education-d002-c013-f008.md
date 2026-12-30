@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Teacher Training Credits: Compare Docum
 slug: /en/industry/education-d002-c013-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Workflows | Checks
-meta_description: Teacher Credits: review workflows for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Credit Verification
+meta_description: FastGPT DAG orchestration for teacher training credit reconciliation: cross-document field conflicts, type contracts, interaction suspension.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training Credit Verification, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Teacher Training Credits: Compare Documents and Locate Differences

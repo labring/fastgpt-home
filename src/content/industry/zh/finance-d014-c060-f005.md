@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c060-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工程咨询财报分析的多轮对话与提示词
-meta_description: 工程咨询财报分析的多轮对话与提示词：工程咨询财报分析的多轮对话与提示词，涵盖配置与验证建议
-keywords: 工程咨询、财报分析与报告生成、多轮对话与提示词
+meta_title: 工程咨询财报分析报告生成：FastGPT多轮对话编排
+meta_description: 围绕可研估算、概预算、招投标台账与施工日志的跨单冲突，拆解FastGPT记忆截取、变量固化与提示词装配边界，并给出日志报文核验路径。
+keywords: FastGPT, 工程咨询, 财报分析与报告生成, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

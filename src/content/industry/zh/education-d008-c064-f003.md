@@ -3,10 +3,11 @@ title: 高校实验室安全分级分类的授权访问与对外服务：分享�
 slug: /zh/industry/education-d008-c064-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 高校实验室安全分级分类｜分享嵌入·授权访问
-meta_description: 围绕高校实验室安全分级分类的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合实验室分级分类表、危险源清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校实验室分级分类分享嵌入：FastGPT授权访问与排障
+meta_description: 聚焦实验室分级分类表与危险源清单的跨表冲突，拆解FastGPT分享链接的shareId、customUid与detail暴露边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校实验室安全分级分类, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 高校实验室安全分级分类的授权访问与对外服务：分享与嵌入

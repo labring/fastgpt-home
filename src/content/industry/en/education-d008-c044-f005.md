@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Training Provider Scheduling and 
 slug: /en/industry/education-d008-c044-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Conversation | Access
-meta_description: Training Schedules: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue for Scheduling Reconciliation
+meta_description: Heterogeneous scheduling and attendance records pollute multi-turn reconciliation. FastGPT dialogue engine memory, variables, and maxContext trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Authorized Access and External Services in Training, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Training Provider Scheduling and Lesson Records: Manage Authorized Access and External Services

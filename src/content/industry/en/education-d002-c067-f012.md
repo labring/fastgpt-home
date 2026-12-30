@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Peer Review Organization: Compare Docum
 slug: /en/industry/education-d002-c067-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Parsing | Checks
-meta_description: Peer Review: review parsing for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Document Chunking for Peer Review Material
+meta_description: Covers FastGPT document chunking for Peer Review Material Reconciliation, detailing indexing constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Material Reconciliation and Discrepancy Localization, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Peer Review Organization: Compare Documents and Locate Differences

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c093-f009
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Game Industry
-meta_description: Citation Sources and Traceability for Game Industry Investment Research Knowledge Base Construction
+meta_title: FastGPT Citation Traceability for Game Investment Research
+meta_description: Production architecture guidance for FastGPT-powered game investment research knowledge bases, covering cross-source field conflicts, retrieval citation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Game Investment Research Knowledge Bases, FastGPT Citation Traceability, detail, responseData, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Game Industry Investment Research Knowledge Base Construction

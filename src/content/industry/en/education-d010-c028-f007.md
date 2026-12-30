@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Vocational College Program Regi
 slug: /en/industry/education-d010-c028-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Chat Records | Operations
-meta_description: Vocational Programs: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Program Filing Deployments
+meta_description: Operational guide to FastGPT conversation audit for vocational program filing: chatId pagination, detail citation tracing, MONGODB_URI log-store isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing Deployments, FastGPT Chat Log Auditing, MONGODB_URI, detail, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Vocational College Program Registration: Coordinate Operations and Application Handover

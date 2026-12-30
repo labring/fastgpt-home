@@ -3,10 +3,11 @@ title: 留学行前培训与境外安全提醒的多语资料与术语处理：�
 slug: /zh/industry/education-d009-c047-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 留学行前培训与境外安全提醒｜引用溯源·多语术语
-meta_description: 围绕留学行前培训与境外安全提醒的多语资料与术语处理，说明引用来源与溯源的配置前提与核对动作，结合行前培训课件、安全提示清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 留学行前培训多语资料溯源：FastGPT引用数组与参数权衡
+meta_description: 针对行前培训课件与安全清单的多源异构痛点，剖析FastGPT检索节点quoteList输出机制、quoteMaxToken与limit配比约束，以及空引用阻断与日志排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 留学行前培训与境外安全提醒, 多语资料与术语处理, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 留学行前培训与境外安全提醒的多语资料与术语处理：引用溯源

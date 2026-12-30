@@ -4,11 +4,12 @@ slug: /en/industry/finance-d005-c010-f012
 page_type: Industry scenario page
 article_section: Customer Service and Account Enquiries
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Product Consultation
-meta_description: Model Access and Configuration for Product Consultation Customer Service
+meta_title: FastGPT Model Configuration for Financial Product Advisory
+meta_description: Production-grade FastGPT architecture guidance for financial product customer service, covering heterogeneous document conflict resolution, model gateway.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Financial Product Advisory Customer Service, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Product Consultation Customer Service

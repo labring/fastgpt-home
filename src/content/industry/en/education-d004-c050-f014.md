@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Foreign Teacher Recruitment and C
 slug: /en/industry/education-d004-c050-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Model Setup | Handover
-meta_description: Foreign Teachers: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Access for Appointment Document Handover
+meta_description: FastGPT heterogeneous appointment, permit, and scheduling records demand per-document context isolation, five model roles, tiered billing, and gateway log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Teacher Appointment and Course Scheduling Document, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Foreign Teacher Recruitment and Course Scheduling: Draft Materials and Hand Over Responsibilities

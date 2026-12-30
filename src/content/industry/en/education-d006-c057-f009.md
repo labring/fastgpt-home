@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for National Key Research and Development Applicat
 slug: /en/industry/education-d006-c057-f009
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Tool Calls | Progress
-meta_description: National R&D Grants: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Grant Application Reconciliation
+meta_description: Cross-document field conflicts, non-standard OCR and XML payloads, FastGPT functionCall parameter constraints, variables-based auth, OpenSandbox quota.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grant Application Progress Tracking and Statistical Reconciliation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for National Key Research and Development Applications: Track Progress and Check Statistics

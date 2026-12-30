@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Foreign Teacher Recruitment and Course 
 slug: /en/industry/education-d009-c050-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Parsing | Multilingual
-meta_description: Foreign Teachers: review parsing for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Chunking for Faculty Contracts and Course Tables
+meta_description: FastGPT parsing pipeline for foreign faculty contracts and course schedules: chunkSize and chunkSplitter trade-offs, three-state indexing, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Faculty Contracts and Course Scheduling, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Foreign Teacher Recruitment and Course Scheduling: Handle Multilingual Materials and Terminology

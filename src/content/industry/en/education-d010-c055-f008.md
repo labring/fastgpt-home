@@ -3,10 +3,11 @@ title: Workflow Orchestration for Adult College Entrance Applications and Admiss
 slug: /en/industry/education-d010-c055-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Workflows | Operations
-meta_description: Adult Admissions: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Exam Registration
+meta_description: FastGPT DAG orchestration for adult education exam registration: cross-table field conflicts, deterministic branch routing, node constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Education Exam Registration and Admission Management, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Adult College Entrance Applications and Admissions: Coordinate Operations and Application Handover

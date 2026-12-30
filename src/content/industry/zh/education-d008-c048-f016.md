@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的授权访问与对外服务：�
 slug: /zh/industry/education-d008-c048-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜表单交互·授权访问
-meta_description: 围绕中外合作办学机构设立与年报的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中外合作办学表单交互：FastGPT授权访问与年报核验工程
+meta_description: 聚焦设立申请书与年报单据的表单交互链路，拆解FastGPTformInput挂起恢复与formInputResult传递的工程约束，给出跨表字段冲突的日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 中外合作办学机构设立与年报的授权访问与对外服务：表单与交互

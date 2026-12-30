@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c111-f001
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Livestock
-meta_description: HTTP Interfaces and External Systems for Livestock and Poultry Farming Marketing Content
+meta_title: FastGPT Livestock Marketing HTTP Integration Guide
+meta_description: Production-grade FastGPT architecture guide for livestock marketing data pipelines, covering multi-source data reconciliation, HTTP node boundary controls.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Livestock Marketing Data Integration, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Livestock and Poultry Farming Marketing Content

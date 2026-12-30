@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Public Vocational Skills Level As
 slug: /en/industry/education-d001-c034-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Model Setup | Evidence
-meta_description: Skills Certification: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Access for skills Evaluation Queries
+meta_description: Field conflicts and non-standard payloads in vocational evaluation queries, FastGPT model role binding, context and function-call trade-offs, gateway log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills-Level Evaluation Evidence Queries, FastGPT Model Configuration, quoteMaxToken, maxContext, enterprise RAG
 ---
 
 # Model Integration and Configuration for Public Vocational Skills Level Assessment: Find Supporting Evidence

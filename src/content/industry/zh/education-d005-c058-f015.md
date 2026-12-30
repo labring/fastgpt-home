@@ -3,10 +3,11 @@ title: 科研项目任务书签订的资料版本与变更维护：知识库检�
 slug: /zh/industry/education-d005-c058-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜知识检索·版本维护
-meta_description: 围绕科研项目任务书签订的资料版本与变更维护，说明知识库检索与召回的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研项目任务书签订资料版本变更维护：FastGPT知识库召回
+meta_description: 针对任务书签订中预算书与绩效指标表跨表冲突、签章扫描件非标结构，剖析FastGPT多路检索中searchMode、similarity，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 资料版本与变更维护, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 科研项目任务书签订的资料版本与变更维护：知识库检索与召回

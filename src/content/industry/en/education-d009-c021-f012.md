@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Enrollment Changes and Graduation Eligi
 slug: /en/industry/education-d009-c021-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Parsing | Multilingual
-meta_description: Graduation Eligibility: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing & Chunking for Student Status Records
+meta_description: FastGPT architecture guide for parsing multi-source student status and graduation records, covering chunking parameters, index state flows.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Source Student Status and Graduation Eligibility Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Enrollment Changes and Graduation Eligibility: Handle Multilingual Materials and Terminology

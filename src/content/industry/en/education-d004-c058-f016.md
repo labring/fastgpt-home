@@ -3,10 +3,11 @@ title: Forms and User Interaction for Research Project Task Agreement Signing: D
 slug: /en/industry/education-d004-c058-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Forms | Handover
-meta_description: Research Agreements: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Task Agreement Signing
+meta_description: Engineering guide to FastGPT formInput and userSelect nodes for research task agreement signing: cross-table field conflicts, heterogeneous payload.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Task Agreement Signing, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Research Project Task Agreement Signing: Draft Materials and Hand Over Responsibilities

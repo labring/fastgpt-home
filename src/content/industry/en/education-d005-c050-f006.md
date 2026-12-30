@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Foreign Teacher Recruitment and Course
 slug: /en/industry/education-d005-c050-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Automation | Versions
-meta_description: Foreign Teachers: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Batch Pipelines for Appointment Record Versioning
+meta_description: Engineering guide to FastGPT scheduled workflows for appointment contracts, work permits, and course schedules: batch cursors, forced tool calls.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Teacher Appointment and Course Scheduling Record, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Foreign Teacher Recruitment and Course Scheduling: Maintain Document Versions and Changes

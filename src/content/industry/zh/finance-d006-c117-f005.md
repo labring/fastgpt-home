@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c117-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 纺织制造投研知识库建设的多轮对话与提示词
-meta_description: 纺织制造投研知识库建设的多轮对话与提示词：纺织制造投研知识库建设的多轮对话与提示词，涵盖配置与验证建议
-keywords: 纺织制造、投研知识库建设与治理、多轮对话与提示词
+meta_title: 纺织制造投研知识库建设治理：FastGPT多轮对话编排
+meta_description: 围绕纺织行业运行报告、报关单、企业公告与现货报价，解析跨页表头、编码口径冲突及时间戳错位下的 FastGPT 记忆截取、变量固化与日志排障方法。
+keywords: FastGPT, 纺织制造, 投研知识库建设与治理, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

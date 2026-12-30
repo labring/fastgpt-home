@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c044-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Commercial Real Estate
-meta_description: Citation Source and Traceability for Commercial Real Estate Research Reports
+meta_title: FastGPT Citation Traceability for Commercial Property
+meta_description: Covers field conflicts across commercial property document sources, FastGPT retrieval evidence return trade-offs, runtime verification checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Property Research Retrieval, FastGPT Citation Traceability, quoteList, limit, enterprise RAG
 ---
 
 # Citation Source and Traceability for Commercial Real Estate Research Reports

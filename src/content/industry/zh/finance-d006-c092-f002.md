@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c092-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 消费电子投研知识库建设的上下文与 token
-meta_description: 消费电子投研知识库建设的上下文与 token：消费电子投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 消费电子、投研知识库建设与治理、上下文与 token
+meta_title: 消费电子投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕供应链报价、规格书、电商周报、专利与行业报告的型号口径冲突，拆解FastGPT引用预算、历史消息与回复长度的截断博弈，并给出日志核验与回归方法。
+keywords: FastGPT, 消费电子, 投研知识库建设与治理, FastGPT上下文与Token, messages, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

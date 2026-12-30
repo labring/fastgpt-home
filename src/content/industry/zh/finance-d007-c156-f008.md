@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c156-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 黑色家电收益率的工具调用与插件
-meta_description: 黑色家电收益率的工具调用与插件：黑色家电收益率的工具调用与插件，涵盖配置与验证建议
-keywords: 黑色家电、收益率与行情日报播报、工具调用与插件
+meta_title: 黑色家电收益率行情日报播报：FastGPT工具调用插件
+meta_description: 围绕技术白皮书、原材料行情、专利与电商榜单，拆解跨页表头、型号映射、时序错位下的FastGPT工具调用参数权衡、鉴权边界与日志排障验证。
+keywords: FastGPT, 黑色家电, 收益率与行情日报播报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

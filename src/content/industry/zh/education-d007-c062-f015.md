@@ -3,10 +3,11 @@ title: 科研伦理审查的异常追溯与人工复核：知识库检索与召�
 slug: /zh/industry/education-d007-c062-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 科研伦理审查｜知识检索·异常追溯
-meta_description: 围绕科研伦理审查的异常追溯与人工复核，说明知识库检索与召回的配置前提与核对动作，结合伦理审查申请、知情同意书模板确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研伦理审查异常追溯人工复核：FastGPT知识库召回
+meta_description: 针对伦理审查申请、知情同意书与批件跟踪中的多源异构单据，剖析FastGPT混合检索中searchMode、similarity与quoteMaxToken的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研伦理审查, 异常追溯与人工复核, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 科研伦理审查的异常追溯与人工复核：知识库检索与召回

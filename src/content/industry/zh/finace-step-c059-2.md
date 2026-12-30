@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c059-2
 page_type: 行业作业环节页
 article_section: 银行信贷
 is_part_of: FastGPT 技术中心
-meta_title: 项目融资的核对项目合同、资本金、建设和提款前提：哪一部分能交给系统
-meta_description: 项目融资的核对项目合同、资本金、建设和提款前提：哪一部分能交给系统：项目融资的核对项目合同、资本金、建设和提款前提：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 项目融资、银行信贷、环节2
+meta_title: 项目融资提款前提核对工作流：FastGPT编排与单据冲突治理
+meta_description: 拆解项目融资中合同、资本金、提款条件清单与现金流模型的跨表冲突，给出FastGPT工作流在变量契约、分支路由与交互挂起上的工程边界，附日志定位与回归核验方法。
+keywords: FastGPT, 项目融资, 核对项目合同、资本金、建设和提款前提, FastGPT工作流编排, variables, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

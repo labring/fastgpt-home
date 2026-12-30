@@ -3,10 +3,11 @@ title: Forms and User Interaction for Foreign Teacher Recruitment and Course Sch
 slug: /en/industry/education-d007-c050-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Forms | Review
-meta_description: Foreign Teachers: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms for Foreign Teacher Appointment Audit
+meta_description: FastGPT formInput and userSelect patterns for foreign teacher appointment audit: field conflicts, state machine suspension, cross-table verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Teacher Appointment and Course Scheduling, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Foreign Teacher Recruitment and Course Scheduling: Trace Exceptions and Review Results

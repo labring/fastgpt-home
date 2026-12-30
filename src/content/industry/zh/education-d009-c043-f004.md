@@ -3,10 +3,11 @@ title: 培训机构招生咨询转化的多语资料与术语处理：向量模�
 slug: /zh/industry/education-d009-c043-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构招生咨询转化｜向量索引·多语术语
-meta_description: 围绕培训机构招生咨询转化的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合招生简章、咨询记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 培训机构招生咨询转化多语资料术语处理：FastGPT向量索引
+meta_description: 聚焦招生简章、咨询记录与合同退费条款的多语术语处理，剖析FastGPT分块粒度与多向量映射权衡，给出索引重建窗口期盲区与语义坍缩的排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构招生咨询转化, 多语资料与术语处理, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 培训机构招生咨询转化的多语资料与术语处理：向量模型与索引

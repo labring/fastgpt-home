@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c150-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 铁矿石投研知识库建设的部署与升级
-meta_description: 铁矿石投研知识库建设的部署与升级：铁矿石投研知识库建设的部署与升级，涵盖配置与验证建议
-keywords: 铁矿石、投研知识库建设与治理、部署与升级
+meta_title: 铁矿石投研知识库建设治理：FastGPT私有部署升级
+meta_description: 围绕现货日报、供需周报、航运日志与持仓报告，解析铁矿石知识库私有化部署、版本镜像对齐、迁移顺序控制及日志排障验证，拆解FastGPTMONGODB_URI与PG_URL参数权衡实操闭环。
+keywords: FastGPT, 铁矿石, 投研知识库建设与治理, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

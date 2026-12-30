@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c095-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 热力收益率的表单与交互
-meta_description: 热力收益率的表单与交互：热力收益率的表单与交互，涵盖配置与验证建议。。。。。。。
-keywords: 热力、收益率与行情日报播报、表单与交互
+meta_title: 热力收益率行情日报播报：FastGPT表单交互编排
+meta_description: 围绕SCADA、能耗结算、监管台账与缴费记录的口径冲突，解析FastGPTformInput挂起恢复、必填校验边界、主数据查验及日志排障验证方法。
+keywords: FastGPT, 热力, 收益率与行情日报播报, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

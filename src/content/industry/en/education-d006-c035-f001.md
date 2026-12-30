@@ -3,10 +3,11 @@ title: HTTP Integrations for Enterprise Employee Skills Assessment: Track Progre
 slug: /en/industry/education-d006-c035-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | HTTP | Progress
-meta_description: Employee Skills: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Skills Evaluation Reconciliation
+meta_description: Field-level reconciliation of enterprise skills evaluation records through FastGPT HTTP nodes: auth headers, offset pagination, false-success detection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Self-Assessed Skills Evaluation, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Enterprise Employee Skills Assessment: Track Progress and Check Statistics

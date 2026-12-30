@@ -4,11 +4,12 @@ slug: /en/reference/api-report-fields-and-approval-receipt-record
 page_type: baseline
 source: https://doc.fastgpt.io/guide/build/workflow/nodes/http
 source_type: 深度场景内容
-meta_title: API Report and Approval Workflow Fields Guide
-meta_description: Explore FastGPT workflow inputs, field conventions, HTTP integration paths, structured report outputs, approval receipts, and verification record tables.
+meta_title: FastGPT API Report & Approval Workflow Field Record
+meta_description: Document FastGPT workflow formInputResult fields, HTTP request variables, structured report sections, and approval API responseData receipts in one table.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-baseline-03","article_id":"W22-baseline-03-en","language":"en","content_type":"baseline","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"api-report-fields-and-approval-receipt-record","source_file":"基准数据页-W22/英文/W22-baseline-03-en.md","sha256":"966d9348406b0babffc04ea41fc75eeec32ca2c3292b618324d64faeefeca346","meta_title":"API Report and Approval Workflow Fields Guide","meta_description":"Explore FastGPT workflow inputs, field conventions, HTTP integration paths, structured report outputs, approval receipts, and verification record tables.","paired_zh_sha256":"20a5a002e2ebfb13622250f5ce0aff637f22763801205cd4f5eb567d920746b3"},"editorial_notes":["**Source**: \"Business API Report and Approval Workflow Input Fields, Output Sections, and Receipt Record\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, approval workflow record, API integration checklist, formInputResult, HTTP responseData receipt, workflow QA
 ---
 
 # Business API Report and Approval Workflow Input Fields, Output Sections, and Receipt Record

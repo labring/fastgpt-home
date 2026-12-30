@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c044-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业物业智能尽调报告的部署与升级
-meta_description: 商业物业智能尽调报告的部署与升级：商业物业智能尽调报告的部署与升级，涵盖配置与验证建议
-keywords: 商业物业、智能尽调报告、部署与升级
+meta_title: 商业物业智能尽调报告：FastGPT私有部署升级
+meta_description: 聚焦租赁合同扫描件、租金台账、运维日志与商圈调研的跨表冲突，拆解FastGPT私有化镜像编排、存储连接与沙盒参数权衡，给出迁移顺序、日志排障和回归核验路径。
+keywords: FastGPT, 商业物业, 智能尽调报告, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

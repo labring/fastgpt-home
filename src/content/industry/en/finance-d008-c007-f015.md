@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c007-f015
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Dairy Product Intelligent Due
-meta_description: Deployment and Upgrade for Dairy Product Intelligent Due Diligence Reports
+meta_title: FastGPT Deployment & Upgrades: Enterprise Architecture Guide
+meta_description: Production-grade FastGPT architecture guide for dairy due diligence report workflows, covering multi-source field conflict mitigation, private deployment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Dairy Intelligent Due Diligence Reports, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Dairy Product Intelligent Due Diligence Reports

@@ -3,10 +3,11 @@ title: 科研项目任务书签订的进度记录与统计核对：工具调用�
 slug: /zh/industry/education-d006-c058-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜工具调用·进度核对
-meta_description: 围绕科研项目任务书签订的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目任务书签订：进度记录统计工具调用插件
+meta_description: 拆解任务书签订中课题分解表、预算书与绩效指标表的跨表冲突，剖析FastGPT工具调用节点必填主键锁死、toolChoice抑制误触发与OpenSandbox沙盒边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 进度记录与统计核对, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 科研项目任务书签订的进度记录与统计核对：工具调用与插件

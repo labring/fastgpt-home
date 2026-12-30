@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Corporate Compliance and Safety Traini
 slug: /en/industry/education-d002-c041-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Permissions | Checks
-meta_description: Compliance Training: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Compliance Reconciliation: Permissions and Isolation
+meta_description: FastGPT field conflicts, dirty-data propagation, team-space isolation, file-level authorization boundaries, and log-driven regression verification for compliance.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Training Material Reconciliation, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Corporate Compliance and Safety Training: Compare Documents and Locate Differences

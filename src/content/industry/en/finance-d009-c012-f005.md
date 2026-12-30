@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c012-f005
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Multiturn Conversation and Prompting for Residential
-meta_description: Multiturn Conversation and Prompting for Residential Development Research Report Retrieval
+meta_title: FastGPT Multi-Turn Prompts for Residential Development
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing messages constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Residential Development Research Report Retrieval, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multiturn Conversation and Prompting for Residential Development Research Report Retrieval

@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的业务依据查询：引用来源与溯�
 slug: /zh/industry/education-d001-c030-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜引用溯源·依据查询
-meta_description: 围绕职业学校学生实习管理的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业学校实习管理依据溯源：FastGPT引用数组与参数权衡
+meta_description: 聚焦实习协议、日志与考核表的多源核对，剖析FastGPT检索节点quoteList输出机制与quoteMaxToken、limit的工程配比，给出空引用阻断与日志排障的验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 职业学校学生实习管理的业务依据查询：引用来源与溯源

@@ -3,10 +3,11 @@ title: 企业销售产品培训的材料核对与差异定位：知识库检索�
 slug: /zh/industry/education-d002-c042-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 企业销售产品培训｜知识检索·材料核对
-meta_description: 围绕企业销售产品培训的材料核对与差异定位，说明知识库检索与召回的配置前提与核对动作，结合产品手册、销售话术确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业销售产品培训材料核对差异定位：FastGPT知识库召回
+meta_description: 针对产品手册、销售话术、渠道课表与考核题库的跨单据冲突，剖析FastGPT检索链路中searchMode、similarity、limit与quoteMaxToken的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业销售产品培训, 材料核对与差异定位, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 企业销售产品培训的材料核对与差异定位：知识库检索与召回

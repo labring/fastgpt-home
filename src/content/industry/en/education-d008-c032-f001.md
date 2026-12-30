@@ -3,10 +3,11 @@ title: HTTP Integrations for Technical College Program Management: Manage Author
 slug: /en/industry/education-d008-c032-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | HTTP | Access
-meta_description: Technical Colleges: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Academic Management Integration
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing responseData constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Technical College Academic Management, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Technical College Program Management: Manage Authorized Access and External Services

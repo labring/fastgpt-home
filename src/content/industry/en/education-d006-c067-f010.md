@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Peer Review Organization: Track Pro
 slug: /en/industry/education-d006-c067-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Citations | Progress
-meta_description: Peer Review: review citations for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Peer Review Records
+meta_description: Engineering guide for FastGPT citation arrays in peer review: field conflicts, quoteMaxToken and limit trade-offs, detail and responseData verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Progress Records, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for Peer Review Organization: Track Progress and Check Statistics

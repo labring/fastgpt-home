@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c108-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电商服务投研知识库建设的文档解析与分块
-meta_description: 电商服务投研知识库建设的文档解析与分块：电商服务投研知识库建设的文档解析与分块，涵盖配置与验证建议
-keywords: 电商服务、投研知识库建设与治理、文档解析与分块
+meta_title: 电商服务投研知识库建设治理：FastGPT文档解析分块
+meta_description: 围绕交易流水、SKU报表、评价文本与竞品周报，解析跨页表头、编码错位和口径冲突，结合FastGPT分块参数、索引三态与日志排障建立投研知识库治理路径。
+keywords: FastGPT, 电商服务, 投研知识库建设与治理, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

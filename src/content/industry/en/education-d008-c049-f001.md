@@ -3,10 +3,11 @@ title: HTTP Integrations for International Student Admissions and Enrollment Rec
 slug: /en/industry/education-d008-c049-f001
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | HTTP | Access
-meta_description: International Students: review HTTP for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Interfaces for Student Admissions Systems
+meta_description: Field conflicts across admissions documents, FastGPT HTTP request node authentication and pagination idempotency, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Student Admissions and Enrollment Records, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for International Student Admissions and Enrollment Records: Manage Authorized Access and External Services

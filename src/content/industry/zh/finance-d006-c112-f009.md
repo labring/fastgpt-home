@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c112-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 白色家电投研知识库建设的引用来源与溯源
-meta_description: 白色家电投研知识库建设的引用来源与溯源：白色家电投研知识库建设的引用来源与溯源，涵盖配置与验证建议
-keywords: 白色家电、投研知识库建设与治理、引用来源与溯源
+meta_title: 白色家电投研知识库建设治理：FastGPT引用溯源
+meta_description: 围绕财报跨页表、电商SKU、扫描铺货单与专利权利要求，解析FastGPTquoteList溯源链路、quoteMaxToken与limit配比、空引用阻断及日志回归方法。
+keywords: FastGPT, 白色家电, 投研知识库建设与治理, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

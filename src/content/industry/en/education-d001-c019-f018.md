@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Course Selection, Timetables and Class
 slug: /en/industry/education-d001-c019-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Reranking | Evidence
-meta_description: Course Scheduling: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hybrid Retrieval and Reranking for Course Scheduling
+meta_description: Heterogeneous document fields in course scheduling break single-vector retrieval. FastGPT hybrid search, Cross-Encoder reranking, and log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Classroom Resource Queries, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Course Selection, Timetables and Classroom Allocation: Find Supporting Evidence

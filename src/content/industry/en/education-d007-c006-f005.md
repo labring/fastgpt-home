@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Kindergarten Operations and Quali
 slug: /en/industry/education-d007-c006-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Conversation | Review
-meta_description: Kindergarten Quality: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Anomaly Tracing and Manual
+meta_description: Field-conflict contamination, memory-window truncation, and variables key pinning in FastGPT multi-turn review chains, with message-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Anomaly Tracing and Manual Review in Kindergarten, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Kindergarten Operations and Quality Self-Assessment: Trace Exceptions and Review Results

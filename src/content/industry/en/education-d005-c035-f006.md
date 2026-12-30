@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Enterprise Employee Skills Assessment:
 slug: /en/industry/education-d005-c035-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Automation | Versions
-meta_description: Employee Skills: review automation for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: Scheduled Batch Evaluation Pipelines in FastGPT: Version
+meta_description: Architecture guide for FastGPT scheduled evaluation batches: cross-table field conflicts, variables cursor alignment, toolChoice direct output.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Scheduled Batch Evaluation Pipelines in FastGPT, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Enterprise Employee Skills Assessment: Maintain Document Versions and Changes

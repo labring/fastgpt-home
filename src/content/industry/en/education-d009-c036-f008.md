@@ -3,10 +3,11 @@ title: Workflow Orchestration for Professional Qualification Exam Applications: 
 slug: /en/industry/education-d009-c036-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Workflows | Multilingual
-meta_description: Professional Exams: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Architecture for Exam Registration Review
+meta_description: Engineering guide for FastGPT workflows handling cross-form field conflicts, non-standard documents, DAG state machines, variable contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration Review Workflows, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Professional Qualification Exam Applications: Handle Multilingual Materials and Terminology

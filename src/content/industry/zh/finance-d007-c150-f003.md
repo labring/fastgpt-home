@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c150-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 铁矿石收益率的分享与嵌入
-meta_description: 铁矿石收益率的分享与嵌入：铁矿石收益率的分享与嵌入，涵盖配置与验证建议。。。。。
-keywords: 铁矿石、收益率与行情日报播报、分享与嵌入
+meta_title: 铁矿石收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 围绕铁矿石现货日报、供需周报、航运日志与持仓报告的跨表口径冲突，拆解FastGPT免登录分享、iframe嵌入、QPM限流与原文暴露边界，给出日志报文核验和回归路径。
+keywords: FastGPT, 铁矿石, 收益率与行情日报播报, FastGPT分享与嵌入, shareId, customUid
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

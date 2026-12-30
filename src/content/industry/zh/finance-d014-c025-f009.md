@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c025-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 农商行财报分析的引用来源与溯源
-meta_description: 农商行财报分析的引用来源与溯源：农商行财报分析的引用来源与溯源，涵盖配置与验证建议
-keywords: 农商行、财报分析与报告生成、引用来源与溯源
+meta_title: 农商行财报分析报告生成：FastGPT引用溯源
+meta_description: 围绕监管政策、信贷台账、涉农调研与地方经济报告，解析FastGPT文号时效、主数据冲突、金额单位混用及quoteMaxToken与limit配比下的quoteList空数组阻断与日志核验。
+keywords: FastGPT, 农商行, 财报分析与报告生成, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

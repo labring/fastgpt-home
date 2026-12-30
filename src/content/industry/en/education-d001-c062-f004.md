@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Research Ethics Review: Find Supporting Evi
 slug: /en/industry/education-d001-c062-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Vector Indexes | Evidence
-meta_description: Research Ethics: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Ethics Review Retrieval
+meta_description: Clause-level chunking, multi-vector mapping, and index state machines for ethics review documents in FastGPT, with runtime log verification and regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review Evidence Retrieval, FastGPT Vector Indexing, defaultToken, maxToken, enterprise RAG
 ---
 
 # Vector Models and Indexes for Research Ethics Review: Find Supporting Evidence

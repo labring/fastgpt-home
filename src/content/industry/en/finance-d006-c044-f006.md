@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c044-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Commercial Real Estate
-meta_description: Conversation Logs and Auditing for Commercial Real Estate Investment Research Knowledge Base Construction
+meta_title: FastGPT Audit Architecture for Commercial Real Estate
+meta_description: Production-grade FastGPT audit architecture for commercial property research knowledge bases, covering cross-table dirty data conflicts, paginated chat log.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Real Estate Research Knowledge Bases, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Commercial Real Estate Investment Research Knowledge Base Construction

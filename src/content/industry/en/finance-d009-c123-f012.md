@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c123-f012
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Energy and Metal
-meta_description: Model Access and Configuration for Energy and Metal Research Report Retrieval
+meta_title: FastGPT Architecture Guide: Energy Metals RAG Retrieval
+meta_description: Production-grade FastGPT architecture for energy metals research retrieval: resolve heterogeneous data conflicts, bind model gateway roles, tune context.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Energy Metals Research Report Retrieval, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Energy and Metal Research Report Retrieval

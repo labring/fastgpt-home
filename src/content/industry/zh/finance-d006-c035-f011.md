@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c035-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 医美投研知识库建设的文档解析与分块
-meta_description: 医美投研知识库建设的文档解析与分块：医美投研知识库建设的文档解析与分块，涵盖配置与验证建议
-keywords: 医美、投研知识库建设与治理、文档解析与分块
+meta_title: 医美投研知识库建设治理：FastGPT文档解析分块
+meta_description: 围绕临床日志、备案文件、白皮书、舆情与产品参数，拆解跨页表格、印章遮挡、实体错称及单位冲突，结合FastGPT分块参数、索引三态与日志排障建立可回归的知识库治理链路。
+keywords: FastGPT, 医美, 投研知识库建设与治理, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

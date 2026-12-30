@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c079-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 普钢融资日报的工作流编排
-meta_description: 普钢融资日报的工作流编排：普钢融资日报的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 普钢、融资日报、工作流编排
+meta_title: 普钢融资日报：FastGPT工作流编排
+meta_description: 围绕交易所行情、钢厂台账、贸易商报价和协会报告，解析跨页表头、规格口径、时间错位与废止政策，说明FastGPT变量契约、交互挂起、分支路由及日志回归方法。
+keywords: FastGPT, 普钢, 融资日报, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

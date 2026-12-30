@@ -3,10 +3,11 @@ title: HTTP Integrations for Academic Misconduct Reports and Investigations: Man
 slug: /en/industry/education-d008-c063-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | HTTP | Access
-meta_description: Research Misconduct: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node for Misconduct Investigation APIs
+meta_description: Field conflicts and non-standard payload parsing across misconduct investigation systems, FastGPT HTTP node parameter constraints, per-object verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigation Workflows, FastGPT HTTP API Integration, variables, Authorization, enterprise RAG
 ---
 
 # HTTP Integrations for Academic Misconduct Reports and Investigations: Manage Authorized Access and External Services

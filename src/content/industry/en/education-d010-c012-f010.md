@@ -3,10 +3,11 @@ title: Citations and Source Traceability for District Teaching Research and Clas
 slug: /en/industry/education-d010-c012-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Citations | Operations
-meta_description: Teaching Reviews: review citations for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Lesson-Observation Workflows
+meta_description: Engineering guide to FastGPT citation provenance for cross-school lesson-observation records: heterogeneous field conflicts, quoteList and quoteMaxToken.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching-Research and Lesson-Observation Deployments, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citations and Source Traceability for District Teaching Research and Classroom Reviews: Coordinate Operations and Application Handover

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational College Curriculum Planning: Handle
 slug: /en/industry/education-d009-c029-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Workflows | Multilingual
-meta_description: Vocational Curricula: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: Multilingual Curriculum Document Orchestration in FastGPT
+meta_description: Field-level contracts, DAG suspension and resume semantics, and terminology mapping nodes for multilingual curriculum workflows in FastGPT, with log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Curriculum Document Orchestration in FastGPT, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational College Curriculum Planning: Handle Multilingual Materials and Terminology

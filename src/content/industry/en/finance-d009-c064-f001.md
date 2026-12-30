@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c064-f001
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Film Theater
-meta_description: HTTP Interfaces and External Systems for Film Theater Research Report Retrieval
+meta_title: FastGPT HTTP API Integration for Film Exhibition Circuit
+meta_description: Production-grade FastGPT architecture guide covering HTTP node integration, authentication, data consistency checks, and troubleshooting for film.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Film Exhibition Circuit Research Report Retrieval, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Film Theater Research Report Retrieval

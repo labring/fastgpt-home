@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Vocational College Curriculum Planning
 slug: /en/industry/education-d001-c029-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Reranking | Evidence
-meta_description: Vocational Curricula: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Retrieval and Reranking for Plan Queries
+meta_description: Field conflicts across post-competency tables and curriculum standards erode recall precision. FastGPT hybrid retrieval, Cross-Encoder reranking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Talent-Training Plan Queries, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Vocational College Curriculum Planning: Find Supporting Evidence

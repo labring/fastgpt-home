@@ -3,10 +3,11 @@ title: Workflow Orchestration for Modern Apprenticeships and Employer-Sponsored 
 slug: /en/industry/education-d001-c031-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Workflows | Evidence
-meta_description: Apprenticeships: review workflows for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Apprenticeship Queries
+meta_description: Field-mapping contracts, DAG branch determinism, and runtime verification for FastGPT workflows that resolve apprenticeship and order-class business-basis.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Business-Basis Queries in Modern Apprenticeship and Order-Class, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Modern Apprenticeships and Employer-Sponsored Classes: Find Supporting Evidence

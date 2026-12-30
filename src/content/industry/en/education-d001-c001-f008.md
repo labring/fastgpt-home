@@ -3,10 +3,11 @@ title: Workflow Orchestration for Daily Kindergarten Care Management: Find Suppo
 slug: /en/industry/education-d001-c001-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Workflows | Evidence
-meta_description: Kindergarten Care: review workflows for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Childcare Records
+meta_description: Field-level conflicts across childcare records constrain FastGPT DAG orchestration: typed variables, controlled loops, interaction suspension recovery.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Childcare Daily-Life Management Verification, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Daily Kindergarten Care Management: Find Supporting Evidence

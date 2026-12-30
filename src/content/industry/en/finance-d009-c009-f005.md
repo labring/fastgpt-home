@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c009-f005
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Industrial
-meta_description: Multi-turn Dialogue and Prompt Engineering for Industrial Park Research Report Retrieval
+meta_title: FastGPT Multi-Turn Retrieval for Industrial Park Research
+meta_description: Production-grade FastGPT architecture guide for industrial park research retrieval, covering heterogeneous field conflicts, chatId context assembly.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Park Research Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Industrial Park Research Report Retrieval

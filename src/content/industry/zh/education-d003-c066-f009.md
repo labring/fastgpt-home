@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的问答受理与缺项补问：工具调用与�
 slug: /zh/industry/education-d003-c066-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜工具调用·缺项补问
-meta_description: 围绕学术期刊来稿初审的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊来稿初审问答受理缺项补问：FastGPT工具调用插件
+meta_description: 拆解期刊初审中投稿单、作者信息表与查重报告的字段冲突，剖析FastGPT工具调用节点必填锁与追问策略，给出插件沙盒边界及日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 学术期刊来稿初审的问答受理与缺项补问：工具调用与插件

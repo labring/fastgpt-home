@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c127-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航空装备财报分析的模型接入与配置
-meta_description: 航空装备财报分析的模型接入与配置：航空装备财报分析的模型接入与配置，涵盖配置与验证建议
-keywords: 航空装备、财报分析与报告生成、模型接入与配置
+meta_title: 航空装备财报分析报告生成：FastGPT模型接入配置
+meta_description: 聚焦主机厂年报、型号节点公告与航材报价单的跨表错位难题，拆解FastGPT五类模型绑定、上下文与函数调用权衡，并给出日志排障及回归核验路径。
+keywords: FastGPT, 航空装备, 财报分析与报告生成, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

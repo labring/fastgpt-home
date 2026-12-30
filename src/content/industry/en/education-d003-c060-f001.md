@@ -3,10 +3,11 @@ title: HTTP Integrations for Research Project Annual Progress and Acceptance: Ha
 slug: /en/industry/education-d003-c060-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | HTTP | Intake
-meta_description: Research Progress: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Intake for Research Project Acceptance
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Research Project Progress and Acceptance Q&A, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Research Project Annual Progress and Acceptance: Handle Questions and Collect Missing Information

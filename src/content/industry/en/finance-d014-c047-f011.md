@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c047-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Financial Report Analysis
-meta_description: Document Parsing and Chunking for Financial Report Analysis
+meta_title: FastGPT Document Chunking for State-Owned Bank
+meta_description: Production FastGPT architecture guide for bank financial report RAG: covers layout pollution, cross-table conflicts, three-state indexing, chunk parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, State-Owned Bank Financial Report Analysis, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Financial Report Analysis

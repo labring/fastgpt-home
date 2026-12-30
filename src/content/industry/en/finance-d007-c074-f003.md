@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c074-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Education Service Yield Reporting
-meta_description: Sharing and Embedding for Education Service Yield Reporting
+meta_title: FastGPT Education Share & Embedding Architecture Guide
+meta_description: Production architecture guidance for FastGPT education revenue share and embedding, covering knowledge base conflict resolution, shareId/customUid access.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Education Revenue Share & Embedding Architecture, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Education Service Yield Reporting

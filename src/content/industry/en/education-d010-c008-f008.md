@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Admissions and Enrollment Organization:
 slug: /en/industry/education-d010-c008-f008
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Workflows | Operations
-meta_description: School Admissions: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Admissions Workflow Orchestration Architecture
+meta_description: Production guide to FastGPT DAG orchestration for school admissions: variables type contracts, interaction suspension, branch routing, controlled reflow.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Admissions, FastGPT Workflow Orchestration, variables, responseData, enterprise RAG
 ---
 
 # Workflow Orchestration for School Admissions and Enrollment Organization: Coordinate Operations and Application Handover

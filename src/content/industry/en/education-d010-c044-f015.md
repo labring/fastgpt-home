@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Training Provider Scheduling and Lesson Reco
 slug: /en/industry/education-d010-c044-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Retrieval | Operations
-meta_description: Training Schedules: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Knowledge Base Retrieval and Recall for Academic
+meta_description: Deployment guide for FastGPT knowledge base retrieval in academic scheduling: cross-table field conflicts, searchMode and similarity trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling and Attendance Reconciliation, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Training Provider Scheduling and Lesson Records: Coordinate Operations and Application Handover

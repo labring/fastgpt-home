@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c011-2
 page_type: 行业作业环节页
 article_section: 保险
 is_part_of: FastGPT 技术中心
-meta_title: 保险资产管理的对信用及非标资产完成穿透研究和投决：哪一部分能交给系统
-meta_description: 保险资产管理的对信用及非标资产完成穿透研究和投决：哪一部分能交给系统：保险资产管理的对信用及非标资产完成穿透研究和投决：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 保险资产管理、保险、环节2
+meta_title: FastGPT保险资产管理：对信用非标资工作流编排
+meta_description: 拆解委托合同跨页表头、尽调印章遮挡与估值时序错位下，FastGPT工作流以variables类型契约，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 保险资产管理, 对信用及非标资产完成穿透研究和投决, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

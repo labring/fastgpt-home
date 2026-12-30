@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c092-f004
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Consumer Electronics
-meta_description: Vector Models and Indexing for Consumer Electronics Financing Daily Reports
+meta_title: FastGPT Vector Indexing for Consumer Electronics Funding
+meta_description: Production FastGPT architecture guidance for consumer electronics funding daily reports: heterogeneous source data risks, chunking trade-offs, model switch.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Consumer Electronics Funding Daily Reports, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Consumer Electronics Financing Daily Reports

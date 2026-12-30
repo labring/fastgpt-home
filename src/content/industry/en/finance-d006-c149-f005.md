@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c149-f005
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Steel Trade
-meta_description: Multi-turn Dialogue and Prompt Engineering for Steel Trade Investment Research Knowledge Base Construction
+meta_title: FastGPT Multi-Turn Prompts for Steel Trade Research
+meta_description: Production-grade FastGPT architecture guide for steel trade research knowledge bases, covering multi-source data conflict mitigation, multi-turn context.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Steel Trade Research Knowledge Bases on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Steel Trade Investment Research Knowledge Base Construction

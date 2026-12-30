@@ -3,10 +3,11 @@ title: Forms and User Interaction for Journal Review, Proofreading and Editorial
 slug: /en/industry/education-d003-c068-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Forms | Intake
-meta_description: Journal Editing: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Intake for Journal Review Workflows
+meta_description: Heterogeneous review forms, proof batches, and reference data break one-shot intake. FastGPT formInput suspension, validation nodes, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Three-Stage Review and Proofreading Quality, FastGPT Interactive Form Nodes, formInputResult, formInput, enterprise RAG
 ---
 
 # Forms and User Interaction for Journal Review, Proofreading and Editorial Quality: Handle Questions and Collect Missing Information

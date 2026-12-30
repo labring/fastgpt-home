@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c031-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化学制药智能尽调报告的部署与升级
-meta_description: 化学制药智能尽调报告的部署与升级：化学制药智能尽调报告的部署与升级，涵盖配置与验证建议
-keywords: 化学制药、智能尽调报告、部署与升级
+meta_title: 化学制药智能尽调报告：FastGPT私有部署升级
+meta_description: 围绕临床试验报告、专利文本、药典各论与药企年报的跨页表头、结构式图片、废止条款及状态冲突，说明FastGPT私有化部署、镜像对齐、参数权衡、手动迁移与日志排障验证。
+keywords: FastGPT, 化学制药, 智能尽调报告, FastGPT私有部署升级, fastAgent, OpenSandbox
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

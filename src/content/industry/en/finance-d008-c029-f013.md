@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c029-f013
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Packaging
-meta_description: Knowledge Base Retrieval and Recall for Packaging and Printing Intelligent Due Diligence Reports
+meta_title: FastGPT Knowledge Base Retrieval Architecture
+meta_description: Production FastGPT retrieval architecture for packaging-printing due diligence: multi-source field conflicts, hybrid recall tuning, quote budget control.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Packaging & Printing Due Diligence Workflows, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Packaging and Printing Intelligent Due Diligence Reports

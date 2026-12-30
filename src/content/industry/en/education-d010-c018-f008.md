@@ -3,10 +3,11 @@ title: Workflow Orchestration for Undergraduate Curriculum Planning: Coordinate 
 slug: /en/industry/education-d010-c018-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Workflows | Operations
-meta_description: Program Revision: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Curriculum Revision Ops
+meta_description: Field-level type contracts, DAG suspension semantics, and log-driven regression paths for FastGPT workflows orchestrating multi-source curriculum revision.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision, FastGPT Workflow Orchestration, selectResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Undergraduate Curriculum Planning: Coordinate Operations and Application Handover

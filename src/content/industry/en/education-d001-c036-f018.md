@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Professional Qualification Exam Applic
 slug: /en/industry/education-d001-c036-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Reranking | Evidence
-meta_description: Professional Exams: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Reranked Retrieval for Exam Audit Evidence
+meta_description: FastGPT field conflicts across registration audit documents, hybrid recall merge behavior, Cross-Encoder reranking trade-offs, and log-driven regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration Audit Evidence, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Professional Qualification Exam Applications: Find Supporting Evidence

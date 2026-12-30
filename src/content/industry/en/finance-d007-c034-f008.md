@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c034-f008
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Medical Device Yield Rates
-meta_description: Tool Calling and Plugins for Medical Device Yield Rates
+meta_title: Medical Device Yield Reporting: FastGPT Tool Call
+meta_description: Production-grade FastGPT architecture for medical device yield reporting: cross-source field conflict mitigation, functionCall routing, dynamic auth.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Medical Device Yield Reporting, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Medical Device Yield Rates

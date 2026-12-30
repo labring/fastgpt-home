@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c018-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光模块财报分析的文档解析与分块
-meta_description: 光模块财报分析的文档解析与分块：光模块财报分析的文档解析与分块，涵盖配置与验证建议
-keywords: 光模块、财报分析与报告生成、文档解析与分块
+meta_title: 光模块财报分析报告生成：FastGPT文档解析分块
+meta_description: 聚焦规格书跨页表头、集采扫描件印章遮挡、研报图表嵌入与出货时序错位，拆解FastGPT三态索引、chunkSize与chunkSplitter权衡及日志回归核验路径。
+keywords: FastGPT, 光模块, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

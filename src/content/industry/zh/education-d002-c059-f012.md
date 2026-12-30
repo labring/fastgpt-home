@@ -3,10 +3,11 @@ title: 科研经费预算调整与报销的材料核对与差异定位：文档�
 slug: /zh/industry/education-d002-c059-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 科研经费预算调整与报销｜文档解析·材料核对
-meta_description: 围绕科研经费预算调整与报销的材料核对与差异定位，说明文档解析与分块的配置前提与核对动作，结合预算调整申请、报销单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研经费报销材料核对：FastGPT文档解析与分块参数权衡
+meta_description: 针对预算调整申请、报销单与合同发票的跨表核对，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研经费预算调整与报销, 材料核对与差异定位, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 科研经费预算调整与报销的材料核对与差异定位：文档解析与分块

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c042-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Brand Agency Marketing
-meta_description: Vector Models and Indexing for Brand Agency Marketing Content
+meta_title: FastGPT Vector Indexing for Brand Agency Marketing Content
+meta_description: Covers unstructured marketing document challenges, FastGPT storage and indexing pipeline trade-offs, parameter constraints, runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Brand Agency Marketing Content, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Brand Agency Marketing Content

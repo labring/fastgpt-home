@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c107-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Power Industry
-meta_description: Citation Source and Traceability for Power Industry Research Reports
+meta_title: FastGPT Citation Traceability for Power Industry Research
+meta_description: Production architecture guide for FastGPT citation handling in power research retrieval, covering heterogeneous evidence conflicts, parameter tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Power Industry Research Report Retrieval, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Power Industry Research Reports

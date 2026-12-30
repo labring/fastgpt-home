@@ -3,10 +3,11 @@ title: Forms and User Interaction for Teacher Qualification Exams and Certificat
 slug: /en/industry/education-d008-c056-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Forms | Access
-meta_description: Teacher Qualifications: review forms for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Interactive Form Nodes for Teacher Certification
+meta_description: FastGPT formInput state machine for teacher certification: field conflict propagation, downstream validation split, engineering checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Teacher Qualification Exams and Certification: Manage Authorized Access and External Services

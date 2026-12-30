@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c156-f011
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Black Home Appliance
-meta_description: Document Parsing and Chunking for Black Home Appliance Research Report Retrieval
+meta_title: FastGPT Parsing & Chunking for Black Appliance Research RAG
+meta_description: Covers cross-page table, seal page, and time-series conflicts in black appliance research, FastGPT server-side parsing pipeline trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Black Appliance Research Report Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Black Home Appliance Research Report Retrieval

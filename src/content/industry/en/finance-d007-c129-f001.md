@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c129-f001
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Financial Lease
-meta_description: HTTP Interfaces and External Systems for Financial Lease Yield Rates
+meta_title: FastGPT HTTP API Integration for Financial Leasing Yield
+meta_description: Production-grade FastGPT architecture guide for financial leasing yield reporting, covering cross-source data conflicts, HTTP node boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Financial Leasing Yield Reporting, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Financial Lease Yield Rates

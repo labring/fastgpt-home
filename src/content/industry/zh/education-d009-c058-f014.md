@@ -3,10 +3,11 @@ title: 科研项目任务书签订的多语资料与术语处理：模型接入�
 slug: /zh/industry/education-d009-c058-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜模型配置·多语术语
-meta_description: 围绕科研项目任务书签订的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目任务书签订：多语资料术语模型接入配置
+meta_description: 聚焦任务书签订中多语资料与术语处理，剖析FastGPT五类模型绑定、上下文窗口与计费核算的制约，给出私有化部署下参数配置与日志排障的工程判定路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 多语资料与术语处理, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 科研项目任务书签订的多语资料与术语处理：模型接入与配置

@@ -3,10 +3,11 @@ title: HTTP Integrations for School Moral Education and Class Teacher Work: Trac
 slug: /en/industry/education-d006-c014-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | HTTP | Progress
-meta_description: Pastoral Education: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface: Moral Education Data Reconciliation
+meta_description: Covers FastGPT http api integration for Moral Education Records, detailing variables constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Moral Education Records, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for School Moral Education and Class Teacher Work: Track Progress and Check Statistics

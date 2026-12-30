@@ -3,10 +3,11 @@ title: 企业新员工入职培训的业务依据查询：向量模型与索引
 slug: /zh/industry/education-d001-c040-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 企业新员工入职培训｜向量索引·依据查询
-meta_description: 围绕企业新员工入职培训的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合入职培训计划、课程签到表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业新员工入职培训业务依据查询：FastGPT向量索引
+meta_description: 聚焦入职培训计划、签到表与岗位说明书的跨表冲突，剖析FastGPT分块参数与多向量映射权衡，给出索引状态窗口期盲区与日志排障的实测核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业新员工入职培训, 业务依据查询, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 企业新员工入职培训的业务依据查询：向量模型与索引

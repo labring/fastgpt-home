@@ -3,10 +3,11 @@ title: Forms and User Interaction for Teacher Qualification Exams and Certificat
 slug: /en/industry/education-d007-c056-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Forms | Review
-meta_description: Teacher Qualifications: review forms for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Forms for Teacher Certification Review
+meta_description: Heterogeneous score, Mandarin, and medical report conflicts in teacher certification workflows, with FastGPT formInput suspension, sandbox validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Anomaly Tracing and Manual Review, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Teacher Qualification Exams and Certification: Trace Exceptions and Review Results

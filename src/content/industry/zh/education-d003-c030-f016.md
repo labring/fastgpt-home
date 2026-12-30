@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的问答受理与缺项补问：表单与�
 slug: /zh/industry/education-d003-c030-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜表单交互·缺项补问
-meta_description: 围绕职业学校学生实习管理的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业学校学生实习管理：问答受理缺项表单交互编排
+meta_description: 聚焦实习协议、日志与考核表跨表冲突，拆解FastGPT表单节点挂起恢复机制与formInputResult传递边界，给出正则校验、主数据查验及日志排障的工程化落地路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 问答受理与缺项补问, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 职业学校学生实习管理的问答受理与缺项补问：表单与交互

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c018-f012
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Optical Module
-meta_description: Model Integration and Configuration for Optical Module Marketing Content
+meta_title: FastGPT Model Access and Configuration for Optical Module
+meta_description: Production-grade FastGPT configuration for optical module marketing content: resolve cross-document field misalignment, bind model gateway channels.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Optical Module Marketing Content, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Optical Module Marketing Content

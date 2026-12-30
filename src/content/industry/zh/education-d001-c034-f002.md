@@ -3,10 +3,11 @@ title: 职业技能等级认定社会评价的业务依据查询：上下文与 
 slug: /zh/industry/education-d001-c034-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 职业技能等级认定社会评价｜上下文·依据查询
-meta_description: 围绕职业技能等级认定社会评价的业务依据查询，说明上下文与 token的配置前提与核对动作，结合评价实施方案、考生报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业技能等级认定：上下文与Token实操
+meta_description: 聚焦评价实施方案、报名表与证书数据上报的跨表核对，剖析FastGPT中maxContext、quoteMaxToken与maxResponse的预算博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业技能等级认定社会评价, 业务依据查询, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 职业技能等级认定社会评价的业务依据查询：上下文与 token

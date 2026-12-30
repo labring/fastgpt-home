@@ -3,10 +3,11 @@ title: Workflow Orchestration for Journal Review, Proofreading and Editorial Qua
 slug: /en/industry/education-d007-c068-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Workflows | Review
-meta_description: Journal Editing: review workflows for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Editorial Traceability
+meta_description: FastGPT field-contract conflicts across review sheets and proofs, DAG suspension and controlled reflow constraints, component-level parameter checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Editorial Anomaly Traceability and Manual Review, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Journal Review, Proofreading and Editorial Quality: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: Workflow Orchestration for International Student Admissions and Enrollmen
 slug: /en/industry/education-d001-c049-f008
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Workflows | Evidence
-meta_description: International Students: review workflows for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for International Student
+meta_description: Field conflicts and timing skew across admissions, passport OCR, and scholarship systems; FastGPT DAG routing, variable contracts, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Student Admissions and Enrollment Evidence Queries, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for International Student Admissions and Enrollment Records: Find Supporting Evidence

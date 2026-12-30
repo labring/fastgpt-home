@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的业务依据查询：�
 slug: /zh/industry/education-d001-c036-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜模型配置·依据查询
-meta_description: 围绕专业技术人员职业资格考试报名审核的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：模型接入配置实操
+meta_description: 聚焦报名表、学历证明与工作年限证明的跨表冲突，剖析FastGPT五类模型职责绑定与maxContext、toolChoice等参数权衡，给出私有化部署下的日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 专业技术人员职业资格考试报名审核的业务依据查询：模型配置

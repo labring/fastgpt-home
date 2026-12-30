@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c043-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业地产营销内容的文档解析与分块
-meta_description: 商业地产营销内容的文档解析与分块：商业地产营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 商业地产、营销内容与获客、文档解析与分块
+meta_title: 商业地产营销内容获客：FastGPT文档解析分块
+meta_description: 围绕项目备案、商圈监测、租约与物业运维档案，解析扫描图纸、跨页表格及口径冲突，结合FastGPT分块参数权衡与三态索引日志核验，降低投研估值与招商纠纷风险。
+keywords: FastGPT, 商业地产, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

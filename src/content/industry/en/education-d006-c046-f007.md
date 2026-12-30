@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Self-Funded Study Abroad Applic
 slug: /en/industry/education-d006-c046-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Chat Records | Progress
-meta_description: Study Abroad Services: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Log Auditing for Application Cases
+meta_description: Field conflicts across study-abroad application documents, FastGPT conversation log pagination via chatId and offset, detail citation snapshots.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Study-Abroad Application Services on FastGPT, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Self-Funded Study Abroad Application Services: Track Progress and Check Statistics

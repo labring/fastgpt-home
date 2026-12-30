@@ -3,10 +3,11 @@ title: 中小学招生入学组织的授权访问与对外服务：表单与交�
 slug: /zh/industry/education-d008-c008-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜表单交互·授权访问
-meta_description: 围绕中小学招生入学组织的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学招生表单交互：FastGPT授权访问与核验排障指南
+meta_description: 聚焦招生方案与录取名单跨表冲突，拆解FastGPTformInput挂起恢复、formInputResult传递与代码沙盒校验的工程边界，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 中小学招生入学组织的授权访问与对外服务：表单与交互

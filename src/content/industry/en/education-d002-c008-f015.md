@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Admissions and Enrollment Organizatio
 slug: /en/industry/education-d002-c008-f015
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Retrieval | Checks
-meta_description: School Admissions: review retrieval for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval for Admissions Document Reconciliation
+meta_description: Field conflicts and non-standard records in school admissions: FastGPT hybrid retrieval, rerank thresholds, quote budgets, tenant isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Admissions Document Reconciliation, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Admissions and Enrollment Organization: Compare Documents and Locate Differences

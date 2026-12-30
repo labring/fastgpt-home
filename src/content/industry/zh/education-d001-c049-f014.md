@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的业务依据查询：模型接入与�
 slug: /zh/industry/education-d001-c049-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜模型配置·依据查询
-meta_description: 围绕国际学生招生与学籍管理的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国际学生招生与学：模型接入配置实操
+meta_description: 聚焦招生简章、录取通知书与学籍异动表的跨单据核验，拆解FastGPT语言、向量、重排模型绑定与上下文窗口、函数调用兼容性权衡，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 国际学生招生与学籍管理的业务依据查询：模型接入与配置

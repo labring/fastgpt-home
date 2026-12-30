@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for District Teaching Research and Cl
 slug: /en/industry/education-d009-c012-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Conversation | Multilingual
-meta_description: Teaching Reviews: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue for Lesson Observation Records
+meta_description: Heterogeneous document conflicts in cross-school lesson observation, FastGPT memory-window and variable trade-offs, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Terminological Processing in District-Level Teaching, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for District Teaching Research and Classroom Reviews: Handle Multilingual Materials and Terminology

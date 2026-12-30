@@ -3,10 +3,11 @@ title: 研究生培养过程管理的问答受理与缺项补问：引用来源�
 slug: /zh/industry/education-d003-c025-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜引用溯源·缺项补问
-meta_description: 围绕研究生培养过程管理的问答受理与缺项补问，说明引用来源与溯源的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生培养问答溯源：FastGPT引用数组与缺项补问工程实践
+meta_description: 针对培养计划、开题报告等单据的跨表冲突与脏数据，剖析FastGPT检索节点quoteList输出机制、quoteMaxToken与limit配比权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 问答受理与缺项补问, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 研究生培养过程管理的问答受理与缺项补问：引用来源与溯源

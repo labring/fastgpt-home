@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Vocational School Student Interns
 slug: /en/industry/education-d001-c030-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Model Setup | Evidence
-meta_description: Student Internships: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Binding for Internship Compliance Retrieval
+meta_description: Field conflicts across internship agreements, logs, and inspections constrain FastGPT model binding, context sizing, index rebuilds.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Compliance Retrieval, FastGPT Model Configuration, maxContext, toolChoice, enterprise RAG
 ---
 
 # Model Integration and Configuration for Vocational School Student Internships: Find Supporting Evidence

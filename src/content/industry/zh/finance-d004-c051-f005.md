@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d004-c051-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 处罚案例合规的多轮对话与提示词
-meta_description: 处罚案例合规的多轮对话与提示词：处罚案例合规的多轮对话与提示词，涵盖配置与验证建议
-keywords: 处罚案例、合规与内部制度问答、多轮对话与提示词
+meta_title: 处罚案例合规内部制度问答：FastGPT多轮对话编排
+meta_description: 围绕监管通报、处罚决定书与内部记录的文号冲突、印章遮挡及条款废止问题，剖析FastGPT在chatId与messages上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 处罚案例, 合规与内部制度问答, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

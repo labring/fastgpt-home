@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d005-c010-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 产品咨询客户服务的多轮对话与提示词
-meta_description: 产品咨询客户服务的多轮对话与提示词：产品咨询客户服务的多轮对话与提示词，涵盖配置与验证建议
-keywords: 产品咨询、客户服务与账户咨询、多轮对话与提示词
+meta_title: 产品咨询客户服务账户咨询：FastGPT多轮对话编排
+meta_description: 围绕产品条款、销售规则、备案文档与咨询记录的字段冲突，拆解FastGPT记忆截取、变量固化及上下文污染权衡，给出日志核验与回归验证方法。
+keywords: FastGPT, 产品咨询, 客户服务与账户咨询, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

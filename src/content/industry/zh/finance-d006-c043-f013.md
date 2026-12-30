@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c043-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业地产投研知识库建设的知识库检索与召回
-meta_description: 商业地产投研知识库建设的知识库检索与召回：商业地产投研知识库建设的知识库检索与召回，涵盖配置与验证建议
-keywords: 商业地产、投研知识库建设与治理、知识库检索与召回
+meta_title: 商业地产投研知识库建设治理：FastGPT知识库召回
+meta_description: 围绕项目备案、商圈监测、租赁台账与运维档案，解析地址别名、面积口径、租户简称及扫描图纸导致的召回偏差，结合FastGPT检索参数权衡与日志核验方法。
+keywords: FastGPT, 商业地产, 投研知识库建设与治理, FastGPT知识库召回, quoteMaxToken, quoteList
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Context and Token Budgets for Continuing Education Training Hour Recognit
 slug: /en/industry/education-d002-c038-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Context & Tokens | Checks
-meta_description: Continuing Education: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Budgeting for Credit Verification
+meta_description: Engineering guide for FastGPT context window budgeting in continuing education credit verification: parameter constraints, field-level anchoring.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing Education Credit Verification, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Continuing Education Training Hour Recognition: Compare Documents and Locate Differences

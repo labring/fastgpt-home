@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c150-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 铁矿石营销内容的表单与交互
-meta_description: 铁矿石营销内容的表单与交互：铁矿石营销内容的表单与交互，涵盖配置与验证建议。。。
-keywords: 铁矿石、营销内容与获客、表单与交互
+meta_title: 铁矿石营销内容获客：FastGPT表单交互编排
+meta_description: 围绕现货日报、供需周报、航运日志与持仓报告的口径冲突，拆解FastGPT表单节点挂起恢复、结果对象传递及下游正则与主数据查验的工程权衡。
+keywords: FastGPT, 铁矿石, 营销内容与获客, FastGPT表单交互编排, formInputResult, userSelect
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

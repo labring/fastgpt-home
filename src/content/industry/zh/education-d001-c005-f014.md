@@ -3,10 +3,11 @@ title: 幼儿园安全防护与应急演练的业务依据查询：模型接入�
 slug: /zh/industry/education-d001-c005-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园安全防护与应急演练｜模型配置·依据查询
-meta_description: 围绕幼儿园安全防护与应急演练的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合安全隐患排查表、应急预案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园安全防护与：模型接入配置实操
+meta_description: 针对幼儿园安全隐患排查表、应急预案与演练记录的多源异构核对，剖析FastGPT五类模型职责绑定、私有化部署上下文与工具调用兼容性权衡，并给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园安全防护与应急演练, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 幼儿园安全防护与应急演练的业务依据查询：模型接入与配置

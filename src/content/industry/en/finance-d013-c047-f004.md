@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c047-f004
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for State-owned Large Bank
-meta_description: Vector Models and Indexing for State-owned Large Bank Financing Daily Reports
+meta_title: FastGPT Vector Index Architecture for Bank Financing Reports
+meta_description: Covers heterogeneous document conflicts, FastGPT private deployment indexing tradeoffs, and runtime verification for compliant financing daily report.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, State-Owned Bank Financing Daily Reports, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for State-owned Large Bank Financing Daily Reports

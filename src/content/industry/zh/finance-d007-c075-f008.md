@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c075-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 整车收益率的工具调用与插件
-meta_description: 整车收益率的工具调用与插件：整车收益率的工具调用与插件，涵盖配置与验证建议。。。
-keywords: 整车、收益率与行情日报播报、工具调用与插件
+meta_title: 整车收益率行情日报播报：FastGPT工具调用插件
+meta_description: 聚焦整车行业车企公告、工信部参数表、测试报告与财报的跨页表头、印章遮挡、口径冲突等痛点，拆解FastGPT工具调用节点的functionCall触发、必填主键追问、沙盒额度权衡。
+keywords: FastGPT, 整车, 收益率与行情日报播报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

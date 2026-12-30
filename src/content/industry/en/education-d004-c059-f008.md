@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Budget Adjustments and Reimbursement:
 slug: /en/industry/education-d004-c059-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Workflows | Handover
-meta_description: Research Finance: review workflows for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT DAG Orchestration for Grant Budget and Reimbursement
+meta_description: FastGPT DAG orchestration for research grant budget adjustments and reimbursement: cross-table field conflicts, variables type contracts, node-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Grant Budget Adjustments and Reimbursement Handoffs, FastGPT Workflow Orchestration, responseData, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Budget Adjustments and Reimbursement: Draft Materials and Hand Over Responsibilities

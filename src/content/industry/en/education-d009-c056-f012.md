@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Teacher Qualification Exams and Certifi
 slug: /en/industry/education-d009-c056-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Parsing | Multilingual
-meta_description: Teacher Qualifications: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Certification Records
+meta_description: Document parsing and chunking architecture for heterogeneous certification records in FastGPT: chunkSize and chunkSplitter trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Source Teacher Certification Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Teacher Qualification Exams and Certification: Handle Multilingual Materials and Terminology

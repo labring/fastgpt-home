@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c096-f002
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Context and Token Management for Coke Investment Research
-meta_description: Context and Token Management for Coke Investment Research Knowledge Base Construction
+meta_title: FastGPT Context & Token Budget for Context and Token Budget
+meta_description: Production-grade FastGPT architecture guidance for coke investment research knowledge bases: heterogeneous document field conflicts, context assembly.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Context and Token Budget Architecture for, FastGPT Context & Token Budget, messages, maxContext, enterprise RAG
 ---
 
 # Context and Token Management for Coke Investment Research Knowledge Base Construction

@@ -3,10 +3,11 @@ title: Forms and User Interaction for Peer Review Organization: Handle Questions
 slug: /en/industry/education-d003-c067-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Forms | Intake
-meta_description: Peer Review: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Peer Review Intake: Form Nodes and State Machines
+meta_description: FastGPT formInput state machine and validation constraints for peer review intake: field normalization, HTTP master-data checks, timeout handling.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Intake and Missing-Item Follow-Up, FastGPT Interactive Form Nodes, variables, formInput, enterprise RAG
 ---
 
 # Forms and User Interaction for Peer Review Organization: Handle Questions and Collect Missing Information

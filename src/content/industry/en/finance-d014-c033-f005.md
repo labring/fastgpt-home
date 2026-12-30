@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c033-f005
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Conversation and Prompting for Chemical Fiber
-meta_description: Multi-turn Conversation and Prompting for Chemical Fiber Financial Report Analysis
+meta_title: FastGPT Architecture Guide for Heterogeneous Chemical
+meta_description: Production-grade FastGPT architecture guidance for chemical fiber financial report analysis, covering heterogeneous data field conflicts, chatId session.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Heterogeneous Chemical Fiber Financial Report Analysis Workflows, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Conversation and Prompting for Chemical Fiber Financial Report Analysis

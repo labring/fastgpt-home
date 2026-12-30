@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c101-f010
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Logistics Revenue Yield
-meta_description: Database and Operations for Logistics Revenue Yield
+meta_title: FastGPT Logistics Yield Reporting: Data Contracts
+meta_description: Production-grade FastGPT architecture guide for logistics yield reporting, covering heterogeneous data conflicts, containerized connection boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Logistics Yield Reporting, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for Logistics Revenue Yield

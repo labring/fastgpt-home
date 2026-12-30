@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c133-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 证券收益率的工作流编排
-meta_description: 证券收益率的工作流编排：证券收益率的工作流编排，涵盖配置与验证建议。。。。。。。
-keywords: 证券、收益率与行情日报播报、工作流编排
+meta_title: 证券收益率日报的FastGPT工作流编排与多源核对实践
+meta_description: 围绕定期报告、临时公告、券商研报、监管文件与实时行情，拆解FastGPT跨页表头、评级口径和时间戳冲突下的DAG编排、variables契约、人工分支及日志回归方法。
+keywords: FastGPT, 证券, 收益率与行情日报播报, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

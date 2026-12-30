@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c002-f007
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Professional Services Financing
-meta_description: Workflow Orchestration for Professional Services Financing Daily Reports
+meta_title: FastGPT Workflow Orchestration for Professional Services
+meta_description: Production-grade FastGPT architecture guide for financing daily report workflows, covering unstructured cross-source document conflicts, DAG scheduling.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Professional Services Financing Daily Reports, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Professional Services Financing Daily Reports

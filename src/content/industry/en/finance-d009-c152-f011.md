@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c152-f011
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Footwear Industry
-meta_description: Document Parsing and Chunking for Footwear Industry Research Report Retrieval
+meta_title: FastGPT Document Parsing and Chunking for Footwear Research
+meta_description: Production guide for FastGPT footwear research retrieval: multi-source document parsing risks, server-side pipeline boundaries, chunk parameter trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Footwear Research Retrieval Workflows, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Footwear Industry Research Report Retrieval

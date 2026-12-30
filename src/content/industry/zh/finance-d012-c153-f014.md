@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c153-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 风电营销内容的表单与交互
-meta_description: 风电营销内容的表单与交互：风电营销内容的表单与交互，涵盖配置与验证建议。。。。。
-keywords: 风电、营销内容与获客、表单与交互
+meta_title: 风电营销内容获客：FastGPT表单交互编排
+meta_description: 解析风电白皮书、运行日志、气象与调度数据的时序口径冲突，说明FastGPT表单节点挂起恢复、结果对象传递及下游校验集成的工程边界。
+keywords: FastGPT, 风电, 营销内容与获客, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

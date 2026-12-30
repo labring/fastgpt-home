@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Kindergarten Play Activity Organization: Fi
 slug: /en/industry/education-d001-c002-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Vector Indexes | Evidence
-meta_description: Kindergarten Play: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Preschool Evidence Retrieval
+meta_description: This guide covers FastGPT v4.17.3/v4.18.0 vector indexing constraints, cross-source field conflict handling, and runtime verification for preschool play.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Preschool Play Activity Evidence Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Kindergarten Play Activity Organization: Find Supporting Evidence

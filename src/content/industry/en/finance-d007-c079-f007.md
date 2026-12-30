@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c079-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Carbon Steel Yield Rates
-meta_description: Workflow Orchestration for Carbon Steel Yield Rates
+meta_title: FastGPT Workflow Orchestration for Steel Yield Calculation
+meta_description: Production architecture guide for FastGPT steel yield workflows, covering cross-page header parsing, seal occlusion handling, DAG node scheduling.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Steel Yield Calculation on FastGPT, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Carbon Steel Yield Rates

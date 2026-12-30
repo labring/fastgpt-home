@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d005-c067-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 投诉工单客户服务的模型接入与配置
-meta_description: 投诉工单客户服务的模型接入与配置：投诉工单客户服务的模型接入与配置，涵盖配置与验证建议
-keywords: 投诉工单、客户服务与账户咨询、模型接入与配置
+meta_title: 投诉工单客户服务账户咨询：FastGPT模型接入配置
+meta_description: 围绕保险投诉工单、监管转办单与理赔记录的字段错位和扫描件噪声，拆解FastGPT五类模型绑定、上下文与引用参数权衡、向量重建及日志排障验证。
+keywords: FastGPT, 投诉工单, 客户服务与账户咨询, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

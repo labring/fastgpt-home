@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c105-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 生物制品财报分析的引用来源与溯源
-meta_description: 生物制品财报分析的引用来源与溯源：生物制品财报分析的引用来源与溯源，涵盖配置与验证建议
-keywords: 生物制品、财报分析与报告生成、引用来源与溯源
+meta_title: 生物制品财报分析报告生成：FastGPT引用溯源
+meta_description: 围绕药审资料、年报、临床试验、药典与质量监测单据，解析扫描件、版本错位和字段冲突下的FastGPT引用链路、参数权衡及报文核验，详解引用来源与溯源参数约束与日志核验路径。
+keywords: FastGPT, 生物制品, 财报分析与报告生成, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

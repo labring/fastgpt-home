@@ -3,10 +3,11 @@ title: Context and Token Budgets for Course Selection, Timetables and Classroom 
 slug: /en/industry/education-d004-c019-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Context & Tokens | Handover
-meta_description: Course Scheduling: review context & tokens for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Token Budgeting for Scheduling Drafts
+meta_description: Cross-table field conflicts in course plans and room ledgers erode prompt assembly. FastGPT context parameters, deployment boundaries, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling Drafts and Handover Records, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Course Selection, Timetables and Classroom Allocation: Draft Materials and Hand Over Responsibilities

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c009-f001
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Industrial Park
-meta_description: HTTP Interfaces and External Systems for Industrial Park Intelligent Due Diligence Reports
+meta_title: FastGPT HTTP API Integration for Industrial Park
+meta_description: Production-grade guide to FastGPT HTTP node integration for industrial park due diligence, covering cross-system data semantic drift, private deployment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Park Due Diligence Reporting with FastGPT, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Industrial Park Intelligent Due Diligence Reports

@@ -3,10 +3,11 @@ title: 幼儿园安全防护与应急演练的异常追溯与人工复核：对�
 slug: /zh/industry/education-d007-c005-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园安全防护与应急演练｜会话记录·异常追溯
-meta_description: 围绕幼儿园安全防护与应急演练的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合安全隐患排查表、应急预案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园安全防护与：对话日志审计实操
+meta_description: 针对幼儿园安全防护与应急演练的异常追溯，剖析FastGPT对话日志审计接口的chatId分页、total消息计数与detail引用溯源在私有化部署中的工程约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园安全防护与应急演练, 异常追溯与人工复核, FastGPT对话日志审计, detail, chatId
 ---
 
 # 幼儿园安全防护与应急演练的异常追溯与人工复核：对话日志与审计

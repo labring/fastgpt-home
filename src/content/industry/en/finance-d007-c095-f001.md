@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c095-f001
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Heating Supply
-meta_description: HTTP Interfaces and External Systems for Heating Supply Yield Rate
+meta_title: FastGPT HTTP Node Guide for District Heating Yield Workflows
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, District Heating Yield Calculations, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Heating Supply Yield Rate

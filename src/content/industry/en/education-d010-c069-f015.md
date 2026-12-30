@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Journal Publication Licensing and Annual Ver
 slug: /en/industry/education-d010-c069-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Retrieval | Operations
-meta_description: Journal Licensing: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for License and Annual Verification
+meta_description: Cross-source field conflicts between publishing licenses and annual verification tables, FastGPT multi-route retrieval constraints, private deployment.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing License and Annual Verification Handover, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Journal Publication Licensing and Annual Verification: Coordinate Operations and Application Handover

@@ -3,10 +3,11 @@ title: 研究生培养过程管理的异常追溯与人工复核：对话日志�
 slug: /zh/industry/education-d007-c025-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜会话记录·异常追溯
-meta_description: 围绕研究生培养过程管理的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生培养异常追溯：对话日志审计与FastGPT参数权衡
+meta_description: 围绕研究生培养过程管理异常追溯与人工复核核心单据与跨表冲突，剖析FastGPT在chatId与pageSize上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 异常追溯与人工复核, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 研究生培养过程管理的异常追溯与人工复核：对话日志与审计

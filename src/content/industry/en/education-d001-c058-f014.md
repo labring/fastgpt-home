@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Research Project Task Agreement S
 slug: /en/industry/education-d001-c058-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Model Setup | Evidence
-meta_description: Research Agreements: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Grant Task-Book Basis Queries
+meta_description: Field conflicts across grant task-book documents, FastGPT model channel binding, context and quote limits, index rebuild rules, and log-driven regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grant Task-Book Basis Queries, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Research Project Task Agreement Signing: Find Supporting Evidence

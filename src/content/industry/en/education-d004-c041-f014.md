@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Corporate Compliance and Safety T
 slug: /en/industry/education-d004-c041-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Model Setup | Handover
-meta_description: Compliance Training: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Compliance Training Model Integration Architecture
+meta_description: FastGPT model gateway binding for compliance training: five model classes, parameter constraints, document field mapping, index rebuild rules.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Compliance Training, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Corporate Compliance and Safety Training: Draft Materials and Hand Over Responsibilities

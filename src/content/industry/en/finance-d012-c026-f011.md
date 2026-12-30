@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c026-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Publishing Marketing
-meta_description: Document Parsing and Chunking for Publishing Marketing Content
+meta_title: FastGPT Document Parsing & Chunking for Publishing Marketing
+meta_description: Covers FastGPT document chunking for Publishing Marketing Content, detailing indexing and indexed trade-offs, deployment boundaries, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Publishing Marketing Content, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Publishing Marketing Content

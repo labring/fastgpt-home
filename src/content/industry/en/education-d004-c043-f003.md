@@ -3,10 +3,11 @@ title: Sharing and Embedding for Training Provider Admissions and Inquiry Follow
 slug: /en/industry/education-d004-c043-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Sharing & Embeds | Handover
-meta_description: Training Admissions: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed Governance for Enrollment Materials
+meta_description: Field-level sanitation, shareId and customUid controls, detail scoping, and HEAD-based verification for FastGPT share links and third-party embeds.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Consultation Materials in FastGPT, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Training Provider Admissions and Inquiry Follow-Up: Draft Materials and Hand Over Responsibilities

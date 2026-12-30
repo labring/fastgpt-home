@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c007-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 乳制品收益率的对话日志与审计
-meta_description: 乳制品收益率的对话日志与审计：乳制品收益率的对话日志与审计，涵盖配置与验证建议。
-keywords: 乳制品、收益率与行情日报播报、对话日志与审计
+meta_title: 乳制品收益率行情日报播报：FastGPT对话日志审计
+meta_description: 围绕乳企财报、质检报告、现货报价与零售监测冲突，说明FastGPT按chatId分页审计、detail溯源，拆解chatId与detail参数权衡与运行日志排障闭环。
+keywords: FastGPT, 乳制品, 收益率与行情日报播报, FastGPT对话日志审计, chatId, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

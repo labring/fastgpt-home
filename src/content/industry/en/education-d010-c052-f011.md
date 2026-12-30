@@ -3,10 +3,11 @@ title: Database Connections and Operations for College Admissions and Applicatio
 slug: /en/industry/education-d010-c052-f011
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Databases | Operations
-meta_description: College Admissions: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Admissions Filing: Storage, Quotas, Verification
+meta_description: FastGPT deployment for admissions filing: cross-table field conflicts, MongoDB and Postgres pool quotas, vector recall concurrency, backup alignment.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Provincial Admissions Filing, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for College Admissions and Application Placement: Coordinate Operations and Application Handover

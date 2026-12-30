@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c044-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Commercial Property
-meta_description: Vector Models and Indexing for Commercial Property Marketing Content
+meta_title: FastGPT Vector Indexing for Commercial Property Marketing
+meta_description: Production guide to FastGPT vector indexing for commercial property marketing content, covering multi-source field conflicts, dual-database mapping.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Property Marketing Content, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Commercial Property Marketing Content

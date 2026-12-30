@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Journal Publication Licensing and A
 slug: /en/industry/education-d006-c069-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Citations | Progress
-meta_description: Journal Licensing: review citations for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for License Verification
+meta_description: Covers FastGPT citation traceability in enterprise workloads, detailing similarity constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing Licenses and Annual Verification, FastGPT Citation Traceability, similarity, quoteList, enterprise RAG
 ---
 
 # Citations and Source Traceability for Journal Publication Licensing and Annual Verification: Track Progress and Check Statistics

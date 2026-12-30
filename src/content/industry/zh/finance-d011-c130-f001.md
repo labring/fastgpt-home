@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d011-c130-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 行情数据终端内自然语言检索的HTTP 接口与外部系统
-meta_description: 行情数据终端内自然语言检索的HTTP 接口与外部系统：行情数据终端内自然语言检索的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 行情数据、终端内自然语言检索、HTTP 接口与外部系统
+meta_title: 行情数据终端内自然语言检索：FastGPTHTTP接口集成
+meta_description: 围绕行情快照、分时成交、历史K线与盘后报表的跨表错位，拆解FastGPT工作流HTTP节点鉴权、变量绑定、超时分页权衡及日志排障回归。
+keywords: FastGPT, 行情数据, 终端内自然语言检索, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

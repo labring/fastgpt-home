@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c097-f012
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Model Onboarding and Configuration for Metallurgical Coal
-meta_description: Model Onboarding and Configuration for Metallurgical Coal Financial Report Analysis
+meta_title: FastGPT Coking Coal Report Analysis Architecture Guide
+meta_description: Production-grade FastGPT configuration for coking coal financial report analysis: resolve cross-page table, policy scan, and market data field conflicts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coking Coal Financial Report Analysis Workflows, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Onboarding and Configuration for Metallurgical Coal Financial Report Analysis

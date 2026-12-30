@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c077-f001
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Tourist Attraction
-meta_description: HTTP Interfaces and External Systems for Tourist Attraction Marketing Content
+meta_title: FastGPT HTTP Integration Architecture for Tourism Scenic
+meta_description: Production-grade FastGPT architecture guidance for scenic area marketing workflows, covering HTTP node integration boundaries, schema mismatch risks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Tourism Scenic Area Marketing Content Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Tourist Attraction Marketing Content

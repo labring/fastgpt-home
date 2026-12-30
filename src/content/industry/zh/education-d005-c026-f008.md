@@ -3,10 +3,11 @@ title: 学位授予与证书信息报送的资料版本与变更维护：工作�
 slug: /zh/industry/education-d005-c026-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 学位授予与证书信息报送｜工作流·版本维护
-meta_description: 围绕学位授予与证书信息报送的资料版本与变更维护，说明工作流编排的配置前提与核对动作，结合学位申请表、论文评阅书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学位授予与证书信息报送：资料版本变更工作流编排
+meta_description: 解析学位申请表、评阅书与答辩决议的跨表冲突，基于FastGPT DAG编排实现确定性路由与变量契约防御，提供日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学位授予与证书信息报送, 资料版本与变更维护, FastGPT工作流编排, responseData, selectResult
 ---
 
 # 学位授予与证书信息报送的资料版本与变更维护：工作流编排

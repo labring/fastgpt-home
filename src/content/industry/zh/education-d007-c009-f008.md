@@ -3,10 +3,11 @@ title: 义务教育控辍保学的异常追溯与人工复核：工作流编排
 slug: /zh/industry/education-d007-c009-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 义务教育控辍保学｜工作流·异常追溯
-meta_description: 围绕义务教育控辍保学的异常追溯与人工复核，说明工作流编排的配置前提与核对动作，结合辍学风险台账、劝返记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 义务教育控辍保学异常追溯工作流编排与FastGPT参数防御
+meta_description: 聚焦辍学风险台账与劝返记录跨表冲突，拆解FastGPT工作流编排中variables类型契约、selectResult分支路由与responseData回写校验。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 义务教育控辍保学, 异常追溯与人工复核, FastGPT工作流编排, variables, selectResult
 ---
 
 # 义务教育控辍保学的异常追溯与人工复核：工作流编排

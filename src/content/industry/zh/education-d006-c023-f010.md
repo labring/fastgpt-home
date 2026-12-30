@@ -3,10 +3,11 @@ title: 学生处分与申诉处理的进度记录与统计核对：引用来源�
 slug: /zh/industry/education-d006-c023-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 学生处分与申诉处理｜引用溯源·进度核对
-meta_description: 围绕学生处分与申诉处理的进度记录与统计核对，说明引用来源与溯源的配置前提与核对动作，结合违纪事实材料、处分决定书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生处分申诉进度溯源：FastGPT引用数组与参数约束
+meta_description: 聚焦处分决定书与申诉复查单据的跨源核对，剖析FastGPTquoteList空数组阻断、quoteMaxToken截断与limit配比，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生处分与申诉处理, 进度记录与统计核对, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 学生处分与申诉处理的进度记录与统计核对：引用来源与溯源

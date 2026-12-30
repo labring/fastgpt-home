@@ -3,10 +3,11 @@ title: Database Connections and Operations for Modern Apprenticeships and Employ
 slug: /en/industry/education-d010-c031-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Databases | Operations
-meta_description: Apprenticeships: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Storage and Operations for Apprenticeship Records
+meta_description: FastGPT field conflicts and dirty data across apprenticeship agreements, training plans, and mentor records propagate into MongoDB and pgvector. Connection pool.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Class Management, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Modern Apprenticeships and Employer-Sponsored Classes: Coordinate Operations and Application Handover

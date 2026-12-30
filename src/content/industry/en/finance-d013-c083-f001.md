@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c083-f001
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Water Utility
-meta_description: HTTP Interfaces and External Systems for Water Utility Financing Daily Reports
+meta_title: FastGPT HTTP Integration Architecture for Water Utility
+meta_description: Production-grade FastGPT HTTP integration guide for water financing daily reports, covering heterogeneous data source conflicts, outbound workflow call.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Water Utility Financing Daily Reports, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Water Utility Financing Daily Reports

@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的问答受理与缺项补问：HTTP �
 slug: /zh/industry/education-d003-c049-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜接口调用·缺项补问
-meta_description: 围绕国际学生招生与学籍管理的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国际学生招生与学：HTTP接口集成实操
+meta_description: 聚焦国际学生招生中录取通知书与签证申请表的跨表字段冲突，剖析FastGPT工作流HTTP节点在Authorization头、分页offset与幂等键上的参数制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 问答受理与缺项补问, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 国际学生招生与学籍管理的问答受理与缺项补问：HTTP 接口

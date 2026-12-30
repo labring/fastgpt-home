@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的问答受理与缺项补问：HTTP �
 slug: /zh/industry/education-d003-c050-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜接口调用·缺项补问
-meta_description: 围绕外籍教师聘任与课程安排的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT外籍教师聘任与课：HTTP接口集成实操
+meta_description: 聚焦外籍教师聘任与课程安排中的问答受理与缺项补问，剖析FastGPTHTTP节点参数绑定、假成功识别与分页幂等，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 问答受理与缺项补问, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 外籍教师聘任与课程安排的问答受理与缺项补问：HTTP 接口

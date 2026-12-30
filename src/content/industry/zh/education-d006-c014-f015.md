@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的进度记录与统计核对：知识库�
 slug: /zh/industry/education-d006-c014-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜知识检索·进度核对
-meta_description: 围绕学校德育与班主任工作的进度记录与统计核对，说明知识库检索与召回的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校德育与班主任工作：进度记录统计知识库召回
+meta_description: 德育单据跨表冲突与非标格式导致检索召回失真，FastGPT 混合检索与重排预算需权衡精确编号与模糊语义，日志核验与负向样本回归保障统计核对，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 进度记录与统计核对, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 学校德育与班主任工作的进度记录与统计核对：知识库检索与召回

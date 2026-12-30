@@ -3,10 +3,11 @@ title: 校外培训合规备案与处罚应对的多语资料与术语处理：�
 slug: /zh/industry/education-d009-c045-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 校外培训合规备案与处罚应对｜文档解析·多语术语
-meta_description: 围绕校外培训合规备案与处罚应对的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合办学许可证、课程备案材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT校外培训合规备案：文档解析分块实操
+meta_description: 针对办学许可证、收费公示等非标单据，剖析FastGPT分块参数与三态索引在合规备案场景的工程权衡，给出日志定位与回归验证路径，给出parsed与indexing工程约束与报文核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 校外培训合规备案与处罚应对, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 校外培训合规备案与处罚应对的多语资料与术语处理：文档分块

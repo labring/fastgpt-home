@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c111-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 畜禽养殖投研知识库建设的部署与升级
-meta_description: 畜禽养殖投研知识库建设的部署与升级：畜禽养殖投研知识库建设的部署与升级，涵盖配置与验证建议
-keywords: 畜禽养殖、投研知识库建设与治理、部署与升级
+meta_title: 畜禽养殖投研知识库建设治理：FastGPT私有部署升级
+meta_description: 面向存栏台账、疫病日志、饲料出货与统计报表的口径冲突，梳理FastGPT私有化部署、镜像对齐、数据快照、队列锁控制及日志报文核验的升级落地方法。
+keywords: FastGPT, 畜禽养殖, 投研知识库建设与治理, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

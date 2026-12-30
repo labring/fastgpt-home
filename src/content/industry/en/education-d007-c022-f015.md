@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Student Awards, Financial Aid and Hardship A
 slug: /en/industry/education-d007-c022-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Retrieval | Review
-meta_description: Student Financial Aid: review retrieval for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Aid and Hardship Review
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid, Loan, and Hardship Determination, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Student Awards, Financial Aid and Hardship Assessment: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational College Skills Competition Organization:
 slug: /en/industry/education-d006-c033-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | HTTP | Progress
-meta_description: Skills Competitions: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Request Nodes for Vocational Skills
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Progress Records and Score, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational College Skills Competition Organization: Track Progress and Check Statistics

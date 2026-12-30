@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c094-f005
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Refining
-meta_description: Multi-turn Dialogue and Prompt Engineering for Refining and Chemical Marketing Content
+meta_title: FastGPT Multi-Turn Prompts for Refining Marketing Content
+meta_description: Covers FastGPT multi-turn prompts for Refining Marketing Content, detailing messages and chatId trade-offs, deployment boundaries, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Refining Marketing Content, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Refining and Chemical Marketing Content

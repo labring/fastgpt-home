@@ -3,10 +3,11 @@ title: 研究生培养过程管理的材料起草与责任交接：分享与嵌�
 slug: /zh/industry/education-d004-c025-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜分享嵌入·起草交接
-meta_description: 围绕研究生培养过程管理的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生培养过程管理材料起草责任交接：FastGPT分享与嵌入
+meta_description: 聚焦培养计划、开题报告等单据跨表冲突与扫描件脏数据，剖析FastGPT分享嵌入中shareId、customUid、chatId与detail的权限权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 研究生培养过程管理的材料起草与责任交接：分享与嵌入

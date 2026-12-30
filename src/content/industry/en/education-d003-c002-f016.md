@@ -3,10 +3,11 @@ title: Forms and User Interaction for Kindergarten Play Activity Organization: H
 slug: /en/industry/education-d003-c002-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Forms | Intake
-meta_description: Kindergarten Play: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Intake for Game Activity Records
+meta_description: FastGPT form intake for kindergarten game records: cross-table key conflicts, formInput and variables trade-offs, downstream validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game Activity Records, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Kindergarten Play Activity Organization: Handle Questions and Collect Missing Information

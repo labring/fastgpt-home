@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c058-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Minor Metal Yields
-meta_description: Workflow Orchestration for Minor Metal Yields
+meta_title: FastGPT Minor Metals Yield Workflow Orchestration Guide
+meta_description: Production FastGPT architecture for minor metals yield reporting: resolves heterogeneous data conflicts, enforces DAG contracts, validates runtime field.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Minor Metals Yield Reporting, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Minor Metal Yields

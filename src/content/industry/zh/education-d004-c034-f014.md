@@ -3,10 +3,11 @@ title: 职业技能等级认定社会评价的材料起草与责任交接：模�
 slug: /zh/industry/education-d004-c034-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 职业技能等级认定社会评价｜模型配置·起草交接
-meta_description: 围绕职业技能等级认定社会评价的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合评价实施方案、考生报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业技能等级认定：模型接入配置实操
+meta_description: 聚焦评价实施方案与证书数据上报表的跨表冲突，拆解FastGPT五类模型绑定与参数制约，给出私有化部署下toolChoice兼容与索引重建的排障核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业技能等级认定社会评价, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 职业技能等级认定社会评价的材料起草与责任交接：模型接入与配置

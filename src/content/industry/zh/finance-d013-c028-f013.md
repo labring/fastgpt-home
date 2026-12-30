@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c028-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 动力煤融资日报的知识库检索与召回
-meta_description: 动力煤融资日报的知识库检索与召回：动力煤融资日报的知识库检索与召回，涵盖配置与验证建议
-keywords: 动力煤、融资日报、知识库检索与召回
+meta_title: 动力煤融资日报：FastGPT知识库召回
+meta_description: 围绕秦皇岛现货报价、港口库存、供需平衡表与交割结算单，拆解跨页表头、口径冲突和时序错位下的FastGPT检索参数权衡、日志定位与回归核验。
+keywords: FastGPT, 动力煤, 融资日报, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

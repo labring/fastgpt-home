@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c056-f015
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Home Goods Financial Report
-meta_description: Deployment and Upgrade for Home Goods Financial Report Analysis
+meta_title: FastGPT Deployment and Upgrade Guide for Home Goods
+meta_description: Production FastGPT architecture guidance for home goods financial reporting: covers multi-source data schema conflicts, private cluster migration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Home Goods Financial Reporting Workflows, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Home Goods Financial Report Analysis

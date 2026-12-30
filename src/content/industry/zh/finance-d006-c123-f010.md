@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c123-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 能源金属投研知识库建设的数据库与运维
-meta_description: 能源金属投研知识库建设的数据库与运维：能源金属投研知识库建设的数据库与运维，涵盖配置与验证建议
-keywords: 能源金属、投研知识库建设与治理、数据库与运维
+meta_title: 能源金属投研知识库建设治理：FastGPT数据库运维
+meta_description: 聚焦碳酸锂报价表、矿业财报与行业研报的跨页表头、印章遮挡及口径冲突，拆解FastGPT多存储连接池权衡、持久化备份一致性与日志排障回归。
+keywords: FastGPT, 能源金属, 投研知识库建设与治理, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

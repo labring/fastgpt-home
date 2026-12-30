@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c080-f012
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Apparel and Home Textile
-meta_description: Model Access and Configuration for Apparel and Home Textile Financial Report Analysis
+meta_title: FastGPT Architecture Guide for Apparel & Home Textiles
+meta_description: Covers FastGPT model configuration in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Apparel & Home Textiles Financial Report Analysis, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Apparel and Home Textile Financial Report Analysis

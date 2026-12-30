@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c037-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 卫星通信收益率的部署与升级
-meta_description: 卫星通信收益率的部署与升级：卫星通信收益率的部署与升级，涵盖配置与验证建议。。。
-keywords: 卫星通信、收益率与行情日报播报、部署与升级
+meta_title: 卫星通信收益率行情日报播报：FastGPT私有部署升级
+meta_description: 围绕星历表、频段文件、运营商报告与链路测试文档，解析FastGPT私有化部署、镜像对齐、手动迁移及日志排障，保障收益率与行情日报稳定上线，详解部署与升级参数约束与日志核验路径。
+keywords: FastGPT, 卫星通信, 收益率与行情日报播报, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

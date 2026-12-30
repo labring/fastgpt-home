@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Laboratory Hazardous Chemical Pur
 slug: /en/industry/education-d003-c065-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | Conversation | Intake
-meta_description: Lab Chemicals: review conversation for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Multi-Turn Clarification for Chemical Procurement
+meta_description: Field conflicts across procurement forms and inventory ledgers, memory-window and variables trade-offs in FastGPT, plus log-based verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Hazardous Chemical Procurement and Ledger Reconciliation in, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Laboratory Hazardous Chemical Purchasing and Records: Handle Questions and Collect Missing Information

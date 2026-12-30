@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Project Task Agreement Signing: Maint
 slug: /en/industry/education-d005-c058-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Workflows | Versions
-meta_description: Research Agreements: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Grant Task-Book Signing
+meta_description: Field conflicts and version drift across grant task-book documents, FastGPT DAG parameter contracts for version arbitration, node-level constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grant Task-Book Signing, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Project Task Agreement Signing: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Enterprise Employee Skills Assessment: Compare
 slug: /en/industry/education-d002-c035-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Workflows | Checks
-meta_description: Employee Skills: review workflows for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Enterprise skills Talent
+meta_description: FastGPT DAG orchestration for enterprise skills evaluation material reconciliation: cross-table field conflicts, non-standard OCR payloads, branch routing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise skills Talent Evaluation, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Enterprise Employee Skills Assessment: Compare Documents and Locate Differences

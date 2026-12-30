@@ -3,10 +3,11 @@ title: HTTP Integrations for National Key Research and Development Applications:
 slug: /en/industry/education-d003-c057-f001
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | HTTP | Intake
-meta_description: National R&D Grants: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Q&A Intake and Missing-Item Follow-Up
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Q&A Intake and Missing-Item Follow-Up in National, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for National Key Research and Development Applications: Handle Questions and Collect Missing Information

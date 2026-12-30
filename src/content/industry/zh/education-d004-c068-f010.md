@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的材料起草与责任交接：引用�
 slug: /zh/industry/education-d004-c068-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜引用溯源·起草交接
-meta_description: 围绕期刊三审三校与编校质量的材料起草与责任交接，说明引用来源与溯源的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 期刊三审三校引用溯源：FastGPT参数权衡与排障验证
+meta_description: 针对三审单、校样与付印清样的引用溯源，剖析FastGPTquoteMaxToken与limit配比、quoteList空数组阻断及detail参数核验，提供日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 材料起草与责任交接, FastGPT引用溯源, quoteList, quoteMaxToken
 ---
 
 # 期刊三审三校与编校质量的材料起草与责任交接：引用来源与溯源

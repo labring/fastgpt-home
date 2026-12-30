@@ -3,10 +3,11 @@ title: 职业院校技能竞赛组织的授权访问与对外服务：表单与�
 slug: /zh/industry/education-d008-c033-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校技能竞赛组织｜表单交互·授权访问
-meta_description: 围绕职业院校技能竞赛组织的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合竞赛规程、报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校技能竞赛组织：授权访问对外表单交互编排
+meta_description: 围绕职业院校技能竞赛组织授权访问与对外服务核心单据与跨表冲突，剖析FastGPT在formInput与formInputResult上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校技能竞赛组织, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 职业院校技能竞赛组织的授权访问与对外服务：表单与交互

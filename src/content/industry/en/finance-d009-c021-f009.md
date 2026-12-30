@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c021-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for General Mixed
-meta_description: Citation Sources and Traceability for General Mixed Research Report Retrieval
+meta_title: FastGPT Citation Traceability for Cross-Domain Research
+meta_description: Covers heterogeneous research document fragmentation risks, FastGPT quoteList retrieval constraints, runtime verification matrices.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cross-Domain Research Report Retrieval in FastGPT, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citation Sources and Traceability for General Mixed Research Report Retrieval

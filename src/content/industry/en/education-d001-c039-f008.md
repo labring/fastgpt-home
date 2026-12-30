@@ -3,10 +3,11 @@ title: Workflow Orchestration for Exam Organization and Misconduct Handling: Fin
 slug: /en/industry/education-d001-c039-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Workflows | Evidence
-meta_description: Exam Administration: review workflows for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Architecture for Exam Disciplinary Queries
+meta_description: Architecture guide for FastGPT DAG workflows handling exam operations and disciplinary basis queries: cross-source field conflicts, variables type.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Operations and Disciplinary Basis Queries, FastGPT Workflow Orchestration, formInputResult, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Exam Organization and Misconduct Handling: Find Supporting Evidence

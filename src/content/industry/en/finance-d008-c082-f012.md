@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c082-f012
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Aquaculture Intelligent
-meta_description: Model Access and Configuration for Aquaculture Intelligent Due Diligence Reports
+meta_title: FastGPT Aquaculture Due Diligence Model Architecture Guide
+meta_description: Production-grade FastGPT architecture for aquaculture due diligence reports, covering heterogeneous document conflict governance, model gateway parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Aquaculture Intelligent Due Diligence Reports, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Aquaculture Intelligent Due Diligence Reports

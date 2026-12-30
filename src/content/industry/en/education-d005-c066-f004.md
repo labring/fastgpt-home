@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Initial Review of Academic Journal Submissi
 slug: /en/industry/education-d005-c066-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Vector Indexes | Versions
-meta_description: Journal Submissions: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Journal Manuscript Screening
+meta_description: Engineering guide to FastGPT vector indexing for journal initial screening: heterogeneous document chunking, defaultToken/maxToken trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Initial Screening, FastGPT Vector Indexing, defaultToken, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for Initial Review of Academic Journal Submissions: Maintain Document Versions and Changes

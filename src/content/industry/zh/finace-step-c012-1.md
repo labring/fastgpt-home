@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c012-1
 page_type: 行业作业环节页
 article_section: 信托
 is_part_of: FastGPT 技术中心
-meta_title: 保险金信托的核对保险合同权利人与信托各方身份：哪一部分能交给系统
-meta_description: 保险金信托的核对保险合同权利人与信托各方身份：哪一部分能交给系统：保险金信托的核对保险合同权利人与信托各方身份：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 保险金信托、信托、环节1
+meta_title: 保险金信托身份核对工作流：FastGPT编排与参数契约
+meta_description: 拆解保险合同与信托各方身份核对中跨页表头、印章遮挡、时序错位等脏数据痛点，剖析FastGPT工作流DAG编排，拆解variables与OpenSandbox参数权衡与运行日志排障闭环。
+keywords: FastGPT, 保险金信托, 核对保险合同权利人与信托各方身份, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的部署运维与应用交接：部署�
 slug: /zh/industry/education-d010-c017-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜部署升级·运维交接
-meta_description: 围绕本科专业设置与动态调整的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科专业设置系统部署升级：FastGPT参数对齐与迁移排障
+meta_description: 围绕本科专业设置与动态调整部署运维与应用交接核心单据与跨表冲突，剖析FastGPT在OpenSandbox与fastAgent上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 本科专业设置与动态调整的部署运维与应用交接：部署与升级

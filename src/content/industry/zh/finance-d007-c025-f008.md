@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c025-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 农商行收益率的工具调用与插件
-meta_description: 农商行收益率的工具调用与插件：农商行收益率的工具调用与插件，涵盖配置与验证建议。
-keywords: 农商行、收益率与行情日报播报、工具调用与插件
+meta_title: 农商行收益率行情日报播报：FastGPT工具调用插件
+meta_description: 围绕监管政策、信贷台账、涉农调研与地方经济报告，拆解 FastGPT 工具选择、函数调用、动态鉴权及沙盒插件的参数权衡、日志排障与回归核验。
+keywords: FastGPT, 农商行, 收益率与行情日报播报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

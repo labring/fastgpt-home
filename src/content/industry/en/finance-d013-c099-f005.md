@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c099-f005
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Gas
-meta_description: Multi-turn Dialogue and Prompt Engineering for Gas Financing Daily Reports
+meta_title: FastGPT Gas Daily Report Multi-Turn Architecture Guide
+meta_description: Production FastGPT architecture guidance for gas financing daily report workflows, covering cross-page table parsing risks, context injection boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Gas Financing Daily Report Multi-Turn Workflows, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Gas Financing Daily Reports

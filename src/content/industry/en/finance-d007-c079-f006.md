@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c079-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Carbon Steel Yield Rates
-meta_description: Conversation Logs and Auditing for Carbon Steel Yield Rates
+meta_title: FastGPT Audit Logging for Steel Yield Rate Q&A Workflows
+meta_description: Production-grade FastGPT audit architecture for steel yield rate Q&A: cross-page dirty data handling, paginated conversation retrieval, field constraints.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Steel Yield Rate Q&A Workflows, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Carbon Steel Yield Rates

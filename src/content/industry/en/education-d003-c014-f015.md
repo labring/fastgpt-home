@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Moral Education and Class Teacher Wor
 slug: /en/industry/education-d003-c014-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Retrieval | Intake
-meta_description: Pastoral Education: review retrieval for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Moral Education
+meta_description: Field drift, non-standard formats, and multi-route recall trade-offs in FastGPT knowledge base retrieval for moral education Q&A, with parameter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Moral Education and Homeroom Q&A Pipelines, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Moral Education and Class Teacher Work: Handle Questions and Collect Missing Information

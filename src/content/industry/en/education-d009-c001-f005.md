@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Daily Kindergarten Care Managemen
 slug: /en/industry/education-d009-c001-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Conversation | Multilingual
-meta_description: Kindergarten Care: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Prompt Assembly for Childcare Records
+meta_description: Field conflicts and timing skew across childcare records disrupt FastGPT prompt assembly. Covers memory-window truncation, variables key pinning.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Childcare Daily-Life Management, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Daily Kindergarten Care Management: Handle Multilingual Materials and Terminology

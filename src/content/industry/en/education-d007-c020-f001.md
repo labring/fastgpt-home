@@ -3,10 +3,11 @@ title: HTTP Integrations for Grade Entry and Credit Recognition: Trace Exception
 slug: /en/industry/education-d007-c020-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | HTTP | Review
-meta_description: Grades and Credits: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interfaces for Grade and Credit Tracing
+meta_description: FastGPT HTTP node architecture for grade entry and credit recognition: cross-source field conflicts, auth and pagination constraints, verification matrix.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition Exception, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Grade Entry and Credit Recognition: Trace Exceptions and Review Results

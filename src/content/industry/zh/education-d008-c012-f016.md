@@ -3,10 +3,11 @@ title: 区县教研活动与听评课的授权访问与对外服务：表单与�
 slug: /zh/industry/education-d008-c012-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 区县教研活动与听评课｜表单交互·授权访问
-meta_description: 围绕区县教研活动与听评课的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合教研活动通知、听课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 区县听评课表单交互：FastGPT授权访问与校验边界
+meta_description: 聚焦教研活动通知与听课记录跨表冲突，拆解FastGPTformInput挂起恢复机制与formInputResult下游校验，给出代码沙盒与主数据查验的排障路径及回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 区县教研活动与听评课, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 区县教研活动与听评课的授权访问与对外服务：表单与交互

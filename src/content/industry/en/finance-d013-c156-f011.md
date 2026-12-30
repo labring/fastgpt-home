@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c156-f011
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Black Home Appliance
-meta_description: Document Parsing and Chunking for Black Home Appliance Financing Daily Reports
+meta_title: FastGPT Document Chunking for Black Appliance Financing
+meta_description: Production FastGPT architecture guide for parsing multi-source black appliance financing materials, covering parsing pipelines, chunk size tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Black Appliance Financing Daily Reports, FastGPT Document Chunking, indexed, indexing, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Black Home Appliance Financing Daily Reports

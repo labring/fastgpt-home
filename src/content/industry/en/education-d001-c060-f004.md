@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Research Project Annual Progress and Accept
 slug: /en/industry/education-d001-c060-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Vector Indexes | Evidence
-meta_description: Research Progress: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Indexing for Acceptance Evidence Retrieval
+meta_description: Field-level index governance for annual progress and acceptance evidence in FastGPT: chunk granularity, multi-vector mapping, queue state transitions.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Progress and Acceptance Evidence Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Research Project Annual Progress and Acceptance: Find Supporting Evidence

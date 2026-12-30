@@ -3,10 +3,11 @@ title: 企业合规与安全培训的业务依据查询：引用来源与溯源
 slug: /zh/industry/education-d001-c041-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜引用溯源·依据查询
-meta_description: 围绕企业合规与安全培训的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业合规安全培训依据溯源：FastGPT引用数组与参数配比
+meta_description: 针对合规培训课件与安全规程的法规溯源，剖析FastGPT检索节点quoteList空数组处理、quoteMaxToken与limit配比权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 业务依据查询, FastGPT引用溯源, quoteList, detail
 ---
 
 # 企业合规与安全培训的业务依据查询：引用来源与溯源

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Research Project Task Agreement Signing: Handl
 slug: /en/industry/education-d003-c058-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Tool Calls | Intake
-meta_description: Research Agreements: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for Research Task
+meta_description: Engineering guide for FastGPT-based Q&A acceptance in research project task agreements: field conflicts, mandatory tool parameters, sandbox constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Q&A Acceptance in Research Project Task Agreements, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Research Project Task Agreement Signing: Handle Questions and Collect Missing Information

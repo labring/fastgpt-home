@@ -3,10 +3,11 @@ title: Sharing and Embedding for Vocational College Program Registration: Draft 
 slug: /en/industry/education-d004-c028-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Sharing & Embeds | Handover
-meta_description: Vocational Programs: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed Governance for Filing Workflows
+meta_description: Architecture guide for FastGPT share links in vocational program filing: shareId scope, customUid callback enforcement, detail exposure limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Vocational College Program Registration: Draft Materials and Hand Over Responsibilities

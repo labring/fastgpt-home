@@ -3,10 +3,11 @@ title: 科研项目任务书签订的业务依据查询：文档解析与分块
 slug: /zh/industry/education-d001-c058-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜文档解析·依据查询
-meta_description: 围绕科研项目任务书签订的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研项目任务书签订业务依据查询：FastGPT文档解析分块
+meta_description: 聚焦科研项目任务书签订的业务依据查询，剖析任务书、预算书等单据的解析分块难点，详解FastGPT的chunkSize与chunkSplitter权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 科研项目任务书签订的业务依据查询：文档解析与分块

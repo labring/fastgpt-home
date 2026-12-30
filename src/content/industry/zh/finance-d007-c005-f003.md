@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c005-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 个护用品收益率的分享与嵌入
-meta_description: 个护用品收益率的分享与嵌入：个护用品收益率的分享与嵌入，涵盖配置与验证建议。。。
-keywords: 个护用品、收益率与行情日报播报、分享与嵌入
+meta_title: 个护用品收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 围绕备案文档、供应商白皮书、电商评价与检测报告的跨源冲突，拆解FastGPT免登录分享、iframe嵌入、SSO回调、QPM与引用权限权衡及日志回归方法。
+keywords: FastGPT, 个护用品, 收益率与行情日报播报, FastGPT分享与嵌入, customUid, chatId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

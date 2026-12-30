@@ -3,10 +3,11 @@ title: 科研成果登记与知识产权管理的资料版本与变更维护：�
 slug: /zh/industry/education-d005-c061-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 科研成果登记与知识产权管理｜知识检索·版本维护
-meta_description: 围绕科研成果登记与知识产权管理的资料版本与变更维护，说明知识库检索与召回的配置前提与核对动作，结合成果登记表、专利交底书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研成果登记与知：知识库召回实操
+meta_description: 聚焦成果登记表与专利交底书的跨表权属冲突，拆解FastGPT多路检索中searchMode、similarity与quoteMaxToken的裁剪权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研成果登记与知识产权管理, 资料版本与变更维护, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 科研成果登记与知识产权管理的资料版本与变更维护：检索召回

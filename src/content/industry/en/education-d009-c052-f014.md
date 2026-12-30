@@ -3,10 +3,11 @@ title: Model Integration and Configuration for College Admissions and Applicatio
 slug: /en/industry/education-d009-c052-f014
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Model Setup | Multilingual
-meta_description: College Admissions: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Channels for Admissions Document Processing
+meta_description: Field conflicts across admissions plans and filing rules constrain FastGPT model channels: context window limits, toolChoice compatibility, index rebuilds.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Admissions Document and Terminology Processing, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for College Admissions and Application Placement: Handle Multilingual Materials and Terminology

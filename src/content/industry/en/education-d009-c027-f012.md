@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Graduate Employment Contracts and Desti
 slug: /en/industry/education-d009-c027-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Parsing | Multilingual
-meta_description: Graduate Destinations: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Chunking for Employment Contract Documents
+meta_description: Chunking strategy for cross-page tables, stamped PDFs, and multi-version clauses in FastGPT: parameter constraints, index state transitions.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Employment Contract and Graduate Destination Statisti, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Graduate Employment Contracts and Destination Statistics: Handle Multilingual Materials and Terminology

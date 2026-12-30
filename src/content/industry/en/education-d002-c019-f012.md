@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Course Selection, Timetables and Classr
 slug: /en/industry/education-d002-c019-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Parsing | Checks
-meta_description: Course Scheduling: review parsing for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Chunking for Course Scheduling Data
+meta_description: FastGPT parsing and chunking architecture for heterogeneous course scheduling records: chunkSize and chunkSplitter trade-offs, parsed to indexed state.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Classroom Resource Reconciliation, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Course Selection, Timetables and Classroom Allocation: Compare Documents and Locate Differences

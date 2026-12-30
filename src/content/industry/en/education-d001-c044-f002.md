@@ -3,10 +3,11 @@ title: Context and Token Budgets for Training Provider Scheduling and Lesson Rec
 slug: /en/industry/education-d001-c044-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Context & Tokens | Evidence
-meta_description: Training Schedules: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context & Token Budget for Academic Scheduling
+meta_description: Engineering guide for FastGPT context window and token budgeting in academic scheduling reconciliation: parameter trade-offs, truncation behavior.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling and Attendance Reconciliation Queries, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Training Provider Scheduling and Lesson Records: Find Supporting Evidence

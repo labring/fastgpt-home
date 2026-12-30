@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c093-f014
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Form and Interaction for Game Revenue Metrics
-meta_description: Form and Interaction for Game Revenue Metrics
+meta_title: FastGPT Form State Machine for Game Revenue Rate Workflows
+meta_description: Production FastGPT architecture for game revenue rate workflows: heterogeneous source conflicts, form state boundaries, parameter verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Game Revenue Rate Workflows, FastGPT Interactive Form Nodes, formInputResult, selectResult, enterprise RAG
 ---
 
 # Form and Interaction for Game Revenue Metrics

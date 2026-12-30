@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for District Teaching Research and Cl
 slug: /en/industry/education-d004-c012-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Conversation | Handover
-meta_description: Teaching Reviews: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Teaching-Research Handoffs
+meta_description: FastGPT heterogeneous field conflicts in cross-school lesson-review forms, memory-window truncation versus variables key anchoring, chatId and customUid identity.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching-Research Document Drafting and Review-Handoff Ch, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for District Teaching Research and Classroom Reviews: Draft Materials and Hand Over Responsibilities

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Training Provider Admissions and Inquiry Follo
 slug: /en/industry/education-d002-c043-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Workflows | Checks
-meta_description: Training Admissions: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Enrollment Consultation
+meta_description: Field-level reconciliation of enrollment contracts, trial-class timestamps, and lead costs in FastGPT DAGs, with deterministic branch routing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Consultation Material Reconciliation and Discrepancy Lo, FastGPT Workflow Orchestration, nodeId, responseData, enterprise RAG
 ---
 
 # Workflow Orchestration for Training Provider Admissions and Inquiry Follow-Up: Compare Documents and Locate Differences

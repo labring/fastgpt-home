@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c049-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 基建工程智能尽调报告的工作流编排
-meta_description: 基建工程智能尽调报告的工作流编排：基建工程智能尽调报告的工作流编排，涵盖配置与验证建议
-keywords: 基建工程、智能尽调报告、工作流编排
+meta_title: 基建工程智能尽调报告的FastGPT工作流编排实战
+meta_description: 围绕定额标准、施工图、招投标清单、造价报告与进度台账，解析FastGPT跨页表头、印章遮挡、材料别名与版本冲突下的DAG编排、variables契约及日志回归方法。
+keywords: FastGPT, 基建工程, 智能尽调报告, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

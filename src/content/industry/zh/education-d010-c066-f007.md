@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的部署运维与应用交接：对话日志与�
 slug: /zh/industry/education-d010-c066-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜会话记录·运维交接
-meta_description: 围绕学术期刊来稿初审的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊初审对话日志审计：FastGPT部署运维与应用交接
+meta_description: 针对学术期刊来稿初审中稿件、作者信息、查重报告与初审意见的跨单据核对痛点，剖析FastGPT对话日志审计接口的chatId分页、total消息计量与detail引用溯源机制。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 部署运维与应用交接, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 学术期刊来稿初审的部署运维与应用交接：对话日志与审计

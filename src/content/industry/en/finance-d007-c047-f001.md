@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c047-f001
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for State-owned Large
-meta_description: HTTP Interfaces and External Systems for State-owned Large Bank Yield Data
+meta_title: FastGPT HTTP Node Architecture for Bank Yield Reporting
+meta_description: Production-grade FastGPT HTTP node architecture for state-owned bank yield reporting, covering heterogeneous source data conflicts, network boundary.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, State-Owned Bank Yield Reporting Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for State-owned Large Bank Yield Data

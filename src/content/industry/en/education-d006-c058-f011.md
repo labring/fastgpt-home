@@ -3,10 +3,11 @@ title: Database Connections and Operations for Research Project Task Agreement S
 slug: /en/industry/education-d006-c058-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Databases | Progress
-meta_description: Research Agreements: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Database & Ops for Task Book Signing Progress
+meta_description: Cross-document field conflicts in task book signing, FastGPT storage connection limits across MongoDB, pgvector, and Redis, plus log-driven diagnosis.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Task Book Signing Progress Records and Statistical, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Research Project Task Agreement Signing: Track Progress and Check Statistics

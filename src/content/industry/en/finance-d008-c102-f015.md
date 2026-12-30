@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c102-f015
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Special Steel Intelligent Due
-meta_description: Deployment and Upgrade for Special Steel Intelligent Due Diligence Reports
+meta_title: FastGPT Deployment & Upgrades for Special Steel
+meta_description: Production architecture guide for FastGPT special steel due diligence deployments, covering heterogeneous document input governance, private storage.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Special Steel Intelligent Due Diligence Reports, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Special Steel Intelligent Due Diligence Reports

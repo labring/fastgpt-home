@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c092-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 消费电子营销内容的工具调用与插件
-meta_description: 消费电子营销内容的工具调用与插件：消费电子营销内容的工具调用与插件，涵盖配置与验证建议
-keywords: 消费电子、营销内容与获客、工具调用与插件
+meta_title: 消费电子营销内容获客：FastGPT工具调用插件
+meta_description: 围绕原厂报价单、规格书、电商周报、专利文档的型号口径冲突，拆解FastGPT工作流functionCall触发、必填参数追问、沙盒额度与鉴权变量权衡及日志排障。
+keywords: FastGPT, 消费电子, 营销内容与获客, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

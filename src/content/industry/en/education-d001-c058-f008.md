@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Project Task Agreement Signing: Find 
 slug: /en/industry/education-d001-c058-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Workflows | Evidence
-meta_description: Research Agreements: review workflows for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Grant Task-Book Signing
+meta_description: FastGPT cross-table field conflicts and non-standard report parsing in grant task-book signing, DAG suspension and variable type contracts, component checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grant Task-Book Signing Basis Queries, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Project Task Agreement Signing: Find Supporting Evidence

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c149-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Steel Trade Yield
-meta_description: Conversation Logging and Auditing for Steel Trade Yield Calculations
+meta_title: FastGPT Audit Logging for Steel Trade Yield Reports
+meta_description: Production-grade FastGPT architecture guide for steel trade yield audit logging, covering schema conflicts, pagination, storage boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Steel Trade Yield Reporting Workflows, FastGPT Chat Log Auditing, chatId, total, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Steel Trade Yield Calculations

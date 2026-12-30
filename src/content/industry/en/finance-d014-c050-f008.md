@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c050-f008
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Plastics and Rubber Financial
-meta_description: Tool Calling and Plugins for Plastics and Rubber Financial Report Analysis
+meta_title: FastGPT Tool Calling and Plugin Architecture for Plastics
+meta_description: Production FastGPT architecture guide for plastics and rubber financial research, covering multi-source document alignment, workflow tool node decisioning.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Plastics and Rubber Financial Research Reporting, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Plastics and Rubber Financial Report Analysis

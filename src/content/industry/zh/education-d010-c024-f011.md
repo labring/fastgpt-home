@@ -3,10 +3,11 @@ title: 研究生招生复试录取的部署运维与应用交接：数据库与�
 slug: /zh/industry/education-d010-c024-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生招生复试录取｜部署连接·运维交接
-meta_description: 围绕研究生招生复试录取的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合复试方案、考生成绩表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生复试录取数据库运维：FastGPT连接池与备份一致性
+meta_description: 聚焦复试方案、成绩表与调剂名单的跨库核对，剖析FastGPTMONGODB_URI与PG_URL连接池耗尽、日志共库膨胀及备份时间点脱节，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生招生复试录取, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 研究生招生复试录取的部署运维与应用交接：数据库与运维

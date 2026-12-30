@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d011-c027-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 功能入口终端内自然语言检索的部署与升级
-meta_description: 功能入口终端内自然语言检索的部署与升级：功能入口终端内自然语言检索的部署与升级，涵盖配置与验证建议
-keywords: 功能入口、终端内自然语言检索、部署与升级
+meta_title: 功能入口终端内自然语言检索：FastGPT私有部署升级
+meta_description: 围绕功能入口配置清单、数据集绑定关系表与检索日志，梳理字段混用、阈值错位、密钥脱敏等冲突，结合FastGPT镜像编排、存储连接与沙盒收敛机制给出迁移、排障与回归核验路径。
+keywords: FastGPT, 功能入口, 终端内自然语言检索, FastGPT私有部署升级, REDIS_URL, OpenSandbox
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的材料核对与差异定位：工具调用�
 slug: /zh/industry/education-d002-c011-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜工具调用·材料核对
-meta_description: 围绕中小学考试命题阅卷的材料核对与差异定位，说明工具调用与插件的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学考试命题阅卷：材料核对差异工具调用插件
+meta_description: 聚焦双向细目表与评分细则跨单据核对，拆解FastGPT工具调用必填锁、toolChoice约束与OpenSandbox边界，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 材料核对与差异定位, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 中小学考试命题阅卷的材料核对与差异定位：工具调用与插件

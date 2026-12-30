@@ -3,10 +3,11 @@ title: Sharing and Embedding for Initial Review of Academic Journal Submissions:
 slug: /en/industry/education-d008-c066-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Sharing & Embeds | Access
-meta_description: Journal Submissions: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links for Journal Initial Review
+meta_description: FastGPT share-link architecture for journal initial review: cross-table conflicts, shareId and customUid boundaries, QPM isolation, short-redirect HEAD.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Initial Review, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Initial Review of Academic Journal Submissions: Manage Authorized Access and External Services

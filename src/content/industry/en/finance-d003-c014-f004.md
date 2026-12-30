@@ -4,11 +4,12 @@ slug: /en/industry/finance-d003-c014-f004
 page_type: Industry scenario page
 article_section: Insurance Claim First-Level Review
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexes for Insurance Coverage Liability
-meta_description: Vector Models and Indexes for Insurance Coverage Liability Initial Claim Review
+meta_title: FastGPT Vector Indexing for Liability Insurance Claims
+meta_description: Production FastGPT architecture guide for liability insurance claims first review: covers heterogeneous clause data, chunking tradeoffs, index constraints.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Liability Insurance Claims First-Review Workflows, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Insurance Coverage Liability Initial Claim Review

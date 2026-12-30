@@ -3,10 +3,11 @@ title: 科研成果登记与知识产权管理的多语资料与术语处理：�
 slug: /zh/industry/education-d009-c061-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 科研成果登记与知识产权管理｜知识检索·多语术语
-meta_description: 围绕科研成果登记与知识产权管理的多语资料与术语处理，说明知识库检索与召回的配置前提与核对动作，结合成果登记表、专利交底书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研成果登记多语检索召回：FastGPT参数权衡与排障
+meta_description: 聚焦成果登记表与专利交底书跨语种检索，拆解FastGPTsearchMode、similarity、limit与quoteMaxToken在权属条款召回中的制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研成果登记与知识产权管理, 多语资料与术语处理, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 科研成果登记与知识产权管理的多语资料与术语处理：检索召回

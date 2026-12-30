@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for School Timetables and After-School Sch
 slug: /en/industry/education-d002-c010-f013
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Permissions | Checks
-meta_description: School Timetables: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Team Isolation and File-Level Authorization
+meta_description: Field-level reconciliation of master timetables, teaching assignments, and after-school service rosters under FastGPT team isolation, file-level ACL.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Timetable Reconciliation, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for School Timetables and After-School Scheduling: Compare Documents and Locate Differences

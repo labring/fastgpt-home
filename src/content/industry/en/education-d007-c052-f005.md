@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for College Admissions and Applicatio
 slug: /en/industry/education-d007-c052-f005
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Conversation | Review
-meta_description: College Admissions: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Enrollment Review: Variables, Memory, and Audit
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Anomaly Tracing and Manual Review, FastGPT Multi-Turn Prompts, variables, messages, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for College Admissions and Application Placement: Trace Exceptions and Review Results

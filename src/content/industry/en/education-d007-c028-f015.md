@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational College Program Registration: Tra
 slug: /en/industry/education-d007-c028-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Retrieval | Review
-meta_description: Vocational Programs: review retrieval for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Program Filing Review
+meta_description: Cross-table field conflicts and heterogeneous documents degrade FastGPT recall in program filing review. Covers searchMode routing, similarity thresholds.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational College Program Registration: Trace Exceptions and Review Results

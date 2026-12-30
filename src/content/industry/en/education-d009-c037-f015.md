@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational Training Subsidy Applications: Ha
 slug: /en/industry/education-d009-c037-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Retrieval | Multilingual
-meta_description: Training Subsidies: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for Multilingual Materials
+meta_description: Field conflicts and heterogeneous payloads in vocational training subsidy claims: FastGPT multi-route recall tuning, on-premises integration boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Materials and Terminology in Vocational Training, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational Training Subsidy Applications: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Moral Education and Class Teacher Work:
 slug: /en/industry/education-d003-c014-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Workflows | Intake
-meta_description: Pastoral Education: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Moral Education Intake
+meta_description: Field contracts, branch routing, and runtime verification for FastGPT DAGs handling moral education Q&A intake, missing-field follow-up.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Moral Education Q&A Intake and Missing-Field Follow-Up, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Moral Education and Class Teacher Work: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: Forms and User Interaction for Academic Journal Business Partnerships: Tr
 slug: /en/industry/education-d007-c070-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Forms | Review
-meta_description: Journal Partnerships: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Journal Cooperation Anomaly Tracing
+meta_description: FastGPT form and interaction architecture for journal cooperation anomaly tracing: cross-document field conflicts, formInput suspension and resume.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Operation Cooperation Anomaly Tracing, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Academic Journal Business Partnerships: Trace Exceptions and Review Results

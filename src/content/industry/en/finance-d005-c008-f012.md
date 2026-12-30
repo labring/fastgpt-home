@@ -4,11 +4,12 @@ slug: /en/industry/finance-d005-c008-f012
 page_type: Industry scenario page
 article_section: Customer Service and Account Enquiries
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Trading Rule Customer
-meta_description: Model Access and Configuration for Trading Rule Customer Service
+meta_title: FastGPT Model Access and Configuration for Trading Rules
+meta_description: Production FastGPT architecture guide for trading rules customer service: multi-source document alignment, model gateway binding, runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Trading Rules Customer Service, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Trading Rule Customer Service

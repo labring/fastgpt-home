@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Research Ethics Review: Handle Mult
 slug: /en/industry/education-d009-c062-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Citations | Multilingual
-meta_description: Research Ethics: review citations for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Ethics Review Citation Provenance Architecture
+meta_description: Field conflicts across ethics review forms, OCR-broken tables, and version skew erode provenance chains; FastGPT retrieval nodes must bound quoteMaxToken.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Ethics Review Corpora in FastGPT, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Research Ethics Review: Handle Multilingual Materials and Terminology

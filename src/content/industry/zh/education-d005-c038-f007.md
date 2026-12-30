@@ -3,10 +3,11 @@ title: 继续教育学时认定的资料版本与变更维护：对话日志与�
 slug: /zh/industry/education-d005-c038-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 继续教育学时认定｜会话记录·版本维护
-meta_description: 围绕继续教育学时认定的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合课程备案表、学习证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 继续教育学时认定资料版本变更维护：FastGPT对话日志审计
+meta_description: 聚焦继续教育学时认定中课程备案表与学习证明的版本冲突，剖析FastGPT对话审计接口的chatId分页、total计量与detail溯源机制，给出日志库拆分与排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 继续教育学时认定, 资料版本与变更维护, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 继续教育学时认定的资料版本与变更维护：对话日志与审计

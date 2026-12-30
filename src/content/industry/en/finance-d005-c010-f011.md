@@ -4,11 +4,12 @@ slug: /en/industry/finance-d005-c010-f011
 page_type: Industry scenario page
 article_section: Customer Service and Account Enquiries
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Product Consultation
-meta_description: Document Parsing and Chunking for Product Consultation Customer Service
+meta_title: FastGPT Document Chunking for Product Inquiry Customer
+meta_description: Production guide to cross-source field conflict resolution, three-state index pipelines, chunk parameter constraints, and runtime verification for FastGPT.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Product Inquiry Customer Service Knowledge Bases, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Product Consultation Customer Service

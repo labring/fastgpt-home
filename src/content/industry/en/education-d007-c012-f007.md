@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for District Teaching Research and 
 slug: /en/industry/education-d007-c012-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Chat Records | Review
-meta_description: Teaching Reviews: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Lesson-Observation Review
+meta_description: Field conflicts and non-standard records in cross-school lesson observation, FastGPT conversation log pagination and log-store isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching-Research Observations, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for District Teaching Research and Classroom Reviews: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: Workflow Orchestration for College Admissions and Application Placement: 
 slug: /en/industry/education-d001-c052-f008
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Workflows | Evidence
-meta_description: College Admissions: review workflows for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Admissions Filing Queries
+meta_description: Field conflicts across admissions plans and filing rules erode FastGPT input contracts; DAG branch determinism, typed variables, and regression samples.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Filing-Basis Queries, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for College Admissions and Application Placement: Find Supporting Evidence

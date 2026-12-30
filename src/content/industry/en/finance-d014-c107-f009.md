@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c107-f009
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Electric Power
-meta_description: Citation Source and Traceability for Electric Power Financial Report Analysis
+meta_title: FastGPT Citation Traceability for Electric Power
+meta_description: This production architecture guide covers heterogeneous document conflicts, FastGPT citation parameter boundaries, field-level verification baselines.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Electric Power Financial Report Analysis, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Electric Power Financial Report Analysis

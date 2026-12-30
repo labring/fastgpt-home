@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c046-2
 page_type: 行业作业环节页
 article_section: 证券交易与服务
 is_part_of: FastGPT 技术中心
-meta_title: 融资融券的持续计算担保物价值、负债及风险指标：哪一部分能交给系统
-meta_description: 融资融券的持续计算担保物价值、负债及风险指标：哪一部分能交给系统：融资融券的持续计算担保物价值、负债及风险指标：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 融资融券、证券交易与服务、环节2
+meta_title: FastGPT融资融券：持续计算担保工作流编排
+meta_description: 拆解担保物清单、额度记录与盯市指标跨表冲突，剖析FastGPT的variables类型契约与selectResult分支路由，给出日志定位与回归核验动作。
+keywords: FastGPT, 融资融券, 持续计算担保物价值、负债及风险指标, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

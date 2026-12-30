@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Research Project Task Agreement Signing: Ma
 slug: /en/industry/education-d005-c058-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Vector Indexes | Versions
-meta_description: Research Agreements: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Research Project Task Books
+meta_description: Field-level version lineage for research task books in FastGPT: chunking constraints, multi-vector mapping, model-switch blind spots, and log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Books, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Research Project Task Agreement Signing: Maintain Document Versions and Changes

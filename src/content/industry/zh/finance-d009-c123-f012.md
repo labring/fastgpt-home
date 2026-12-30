@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c123-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 能源金属研报检索的模型接入与配置
-meta_description: 能源金属研报检索的模型接入与配置：能源金属研报检索的模型接入与配置，涵盖配置与验证建议
-keywords: 能源金属、研报检索与问答、模型接入与配置
+meta_title: 能源金属研报检索问答：FastGPT模型接入配置
+meta_description: 聚焦碳酸锂报价表、矿业财报与协会报告的跨页表头、印章遮挡、口径冲突，拆解FastGPT五类模型绑定、上下文与函数调用权衡及日志排障。
+keywords: FastGPT, 能源金属, 研报检索与问答, FastGPT模型接入配置, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

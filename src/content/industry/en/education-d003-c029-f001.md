@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational College Curriculum Planning: Handle Ques
 slug: /en/industry/education-d003-c029-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | HTTP | Intake
-meta_description: Vocational Curricula: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Intake for Talent Plan Follow-Up
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Talent Development Plans, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational College Curriculum Planning: Handle Questions and Collect Missing Information

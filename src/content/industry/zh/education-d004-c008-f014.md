@@ -3,10 +3,11 @@ title: 中小学招生入学组织的材料起草与责任交接：模型接入�
 slug: /zh/industry/education-d004-c008-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜模型配置·起草交接
-meta_description: 围绕中小学招生入学组织的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学招生入学组织：材料起草责任模型接入配置
+meta_description: 聚焦招生方案与录取名单起草中的多源异构数据冲突，详解FastGPT五类模型绑定与maxContext、toolChoice等参数权衡，提供私有化部署排障与日志核验方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 中小学招生入学组织的材料起草与责任交接：模型接入与配置

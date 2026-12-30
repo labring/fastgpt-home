@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c060-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Engineering
-meta_description: Citation Sources and Traceability for Engineering Consulting Research Reports
+meta_title: FastGPT Citation Traceability for Engineering Consulting RAG
+meta_description: Production architecture guide for FastGPT citation chains in engineering consulting RAG, covering heterogeneous evidence conflicts, quoteList output.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Engineering Consulting Research Retrieval, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Engineering Consulting Research Reports

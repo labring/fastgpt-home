@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Timetables and After-School Schedulin
 slug: /en/industry/education-d004-c010-f015
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Retrieval | Handover
-meta_description: School Timetables: review retrieval for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for Timetable Drafting
+meta_description: Cross-source field conflicts in timetable and after-school scheduling drafts amplify recall noise. FastGPT multi-route retrieval, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Timetable and After-School Service Scheduling Drafts, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Timetables and After-School Scheduling: Draft Materials and Hand Over Responsibilities

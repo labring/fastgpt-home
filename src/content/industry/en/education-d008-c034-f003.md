@@ -3,10 +3,11 @@ title: Sharing and Embedding for Public Vocational Skills Level Assessment: Mana
 slug: /en/industry/education-d008-c034-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Sharing & Embeds | Access
-meta_description: Skills Certification: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Sharing & Embedding for Certification Services
+meta_description: Architecture guide for FastGPT sharing and embedding in vocational certification: cross-source field conflicts, shareId and customUid constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Level Certification, FastGPT Share & Web Embed, detail, shareId, enterprise RAG
 ---
 
 # Sharing and Embedding for Public Vocational Skills Level Assessment: Manage Authorized Access and External Services

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c117-f015
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of Textile Manufacturing Financing
-meta_description: Deployment and Upgrade of Textile Manufacturing Financing Daily Reports
+meta_title: FastGPT Deployment and v4.18.0 Migration Guide for Textile
+meta_description: Production-grade FastGPT architecture guide covering unstructured textile document data conflicts, private cluster mirror orchestration, v4.18.0 migration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Textile Manufacturing Financing Daily Reports, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade of Textile Manufacturing Financing Daily Reports

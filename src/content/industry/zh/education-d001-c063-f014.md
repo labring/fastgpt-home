@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的业务依据查询：模型接入与配�
 slug: /zh/industry/education-d001-c063-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜模型配置·依据查询
-meta_description: 围绕学术不端举报调查处理的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术不端举报调查处理业务依据查询：FastGPT模型接入配置
+meta_description: 聚焦举报材料与调查报告的多源异构核对，剖析FastGPT五类模型绑定、maxContext与quoteMaxToken权衡、向量索引重建边界，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 学术不端举报调查处理的业务依据查询：模型接入与配置

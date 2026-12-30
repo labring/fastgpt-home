@@ -3,10 +3,11 @@ title: 职业培训补贴申领的部署运维与应用交接：知识库检索�
 slug: /zh/industry/education-d010-c037-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 职业培训补贴申领｜知识检索·运维交接
-meta_description: 围绕职业培训补贴申领的部署运维与应用交接，说明知识库检索与召回的配置前提与核对动作，结合培训开班备案、签到记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业培训补贴申领部署运维应用交接：FastGPT知识库召回
+meta_description: 聚焦开班备案与签到记录跨表冲突，拆解FastGPT多路召回中searchMode与similarity的误杀风险、limit与quoteMaxToken的截断平衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业培训补贴申领, 部署运维与应用交接, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 职业培训补贴申领的部署运维与应用交接：知识库检索与召回

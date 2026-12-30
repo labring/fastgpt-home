@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Initial Review of Academic Journa
 slug: /en/industry/education-d001-c066-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Model Setup | Evidence
-meta_description: Journal Submissions: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Journal Pre-Screening
+meta_description: Engineering guide for FastGPT model integration in journal pre-screening: five model roles, context and billing constraints, component verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Manuscript Pre-Screening Evidence Queries, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Initial Review of Academic Journal Submissions: Find Supporting Evidence

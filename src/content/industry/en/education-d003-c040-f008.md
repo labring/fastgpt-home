@@ -3,10 +3,11 @@ title: Workflow Orchestration for New Employee Onboarding and Training: Handle Q
 slug: /en/industry/education-d003-c040-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Workflows | Intake
-meta_description: Employee Onboarding: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Onboarding Workflow: Q&A and Missing-Item Follow-Up
+meta_description: FastGPT workflow design for onboarding Q&A: field conflicts across HRIS, training, and role documents; DAG state machine constraints; node-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Q&A and Missing-Item Follow-Up, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for New Employee Onboarding and Training: Handle Questions and Collect Missing Information

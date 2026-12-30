@@ -3,10 +3,11 @@ title: 成人高考报名与录取管理的部署运维与应用交接：数据�
 slug: /zh/industry/education-d010-c055-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 成人高考报名与录取管理｜部署连接·运维交接
-meta_description: 围绕成人高考报名与录取管理的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合成人高考报名表、照顾加分材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT成人高考报名与录取管理：部署运维应用数据库运维
+meta_description: 聚焦成人高考报名表、加分材料与录取名册的跨库核对痛点，剖析FastGPT私有化部署中MONGODB_URI、PG_URL连接池与备份一致性权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成人高考报名与录取管理, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 成人高考报名与录取管理的部署运维与应用交接：数据库与运维

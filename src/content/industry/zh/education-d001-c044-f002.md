@@ -3,10 +3,11 @@ title: 培训机构教务排课与消课的业务依据查询：上下文与 tok
 slug: /zh/industry/education-d001-c044-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构教务排课与消课｜上下文·依据查询
-meta_description: 围绕培训机构教务排课与消课的业务依据查询，说明上下文与 token的配置前提与核对动作，结合课表、消课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT培训机构教务排课：上下文与Token实操
+meta_description: 聚焦课表、消课记录与课酬表跨表核对，剖析FastGPT的maxContext、quoteMaxToken与maxResponse在长单据注入时的预算博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构教务排课与消课, 业务依据查询, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 培训机构教务排课与消课的业务依据查询：上下文与 token

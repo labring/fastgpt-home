@@ -3,10 +3,11 @@ title: 科研经费预算调整与报销的多语资料与术语处理：模型�
 slug: /zh/industry/education-d009-c059-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 科研经费预算调整与报销｜模型配置·多语术语
-meta_description: 围绕科研经费预算调整与报销的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合预算调整申请、报销单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研经费预算调整：模型接入配置实操
+meta_description: 围绕科研经费预算调整与报销多语资料与术语处理核心单据与跨表冲突，剖析FastGPT在maxContext与indexed上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研经费预算调整与报销, 多语资料与术语处理, FastGPT模型接入配置, maxContext, pricing.tiers
 ---
 
 # 科研经费预算调整与报销的多语资料与术语处理：模型接入与配置

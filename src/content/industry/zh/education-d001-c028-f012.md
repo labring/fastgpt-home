@@ -3,10 +3,11 @@ title: 职业院校专业设置备案的业务依据查询：文档解析与分�
 slug: /zh/industry/education-d001-c028-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校专业设置备案｜文档解析·依据查询
-meta_description: 围绕职业院校专业设置备案的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合专业设置备案表、人才需求论证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业院校专业设置备案业务依据查询：FastGPT文档解析分块
+meta_description: 聚焦专业设置备案表与人才需求论证的跨页表头、扫描印章解析难题，拆解FastGPT分块参数与三态索引流转的制约关系，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校专业设置备案, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 职业院校专业设置备案的业务依据查询：文档解析与分块

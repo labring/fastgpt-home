@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Kindergarten Healthcare and Meal Management:
 slug: /en/industry/education-d010-c003-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Retrieval | Operations
-meta_description: Child Health and Meals: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for Health Ledger Deployments
+meta_description: Field conflicts and recall noise across heterogeneous kindergarten health ledgers, FastGPT hybrid retrieval parameter trade-offs, private deployment.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Dietary Ledger Deployments, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Kindergarten Healthcare and Meal Management: Coordinate Operations and Application Handover

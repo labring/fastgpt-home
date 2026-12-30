@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c136-f012
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Precious Metal
-meta_description: Model Integration and Configuration for Precious Metal Yield Rates
+meta_title: FastGPT Precious Metals Yield Model Integration Guide
+meta_description: Covers FastGPT model configuration for Precious Metals Yield Reporting, detailing maxContext constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Precious Metals Yield Reporting, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Precious Metal Yield Rates

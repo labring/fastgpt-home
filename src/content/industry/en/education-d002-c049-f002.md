@@ -3,10 +3,11 @@ title: Context and Token Budgets for International Student Admissions and Enroll
 slug: /en/industry/education-d002-c049-f002
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Context & Tokens | Checks
-meta_description: International Students: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context & Token Budget for International Student
+meta_description: FastGPT context token budgeting for international student admissions: cross-document field conflicts, heterogeneous message timing, parameter trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Student Admissions and Enrollment Record Reconciliat, FastGPT Context & Token Budget, messages, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for International Student Admissions and Enrollment Records: Compare Documents and Locate Differences

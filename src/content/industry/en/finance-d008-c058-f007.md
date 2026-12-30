@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c058-f007
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Minor Metals Intelligent Due
-meta_description: Workflow Orchestration for Minor Metals Intelligent Due Diligence Reports
+meta_title: FastGPT Workflow Orchestration for Minor Metals
+meta_description: Production architecture guidance for FastGPT DAG workflows for minor metals due diligence, covering multi-source data reconciliation, private deployment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Minor Metals Intelligent Due Diligence Reporting, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Minor Metals Intelligent Due Diligence Reports

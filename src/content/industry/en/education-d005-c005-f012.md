@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Kindergarten Safety and Emergency Drill
 slug: /en/industry/education-d005-c005-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Parsing | Versions
-meta_description: Kindergarten Safety: review parsing for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Safety Record Versions
+meta_description: Engineering guide to FastGPT parsing pipelines, chunkSize and chunkSplitter constraints, parsed to indexed state transitions, and regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Kindergarten Safety and Emergency Drills: Maintain Document Versions and Changes

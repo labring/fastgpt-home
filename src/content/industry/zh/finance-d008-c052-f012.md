@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c052-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 多元控股智能尽调报告的模型接入与配置
-meta_description: 多元控股智能尽调报告的模型接入与配置：多元控股智能尽调报告的模型接入与配置，涵盖配置与验证建议
-keywords: 多元控股、智能尽调报告、模型接入与配置
+meta_title: 多元控股智能尽调报告：FastGPT模型接入配置
+meta_description: 面向子公司财报、合并报表、监管批复与跨板块研报，拆解FastGPT实体错位、扫描遮挡、时序冲突下的五类模型绑定、参数权衡、向量重建与日志排障验证。
+keywords: FastGPT, 多元控股, 智能尽调报告, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

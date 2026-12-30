@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的问答受理与缺项补问：表单与�
 slug: /zh/industry/education-d003-c051-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜表单交互·缺项补问
-meta_description: 围绕普通高考报名资格审核的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高考报名资格审核：问答受理缺项表单交互编排
+meta_description: 聚焦高考报名表与随迁子女材料核验，拆解FastGPT表单节点formInputResult与userSelect的挂起恢复机制，给出跨表冲突排障与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 问答受理与缺项补问, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 普通高考报名资格审核的问答受理与缺项补问：表单与交互

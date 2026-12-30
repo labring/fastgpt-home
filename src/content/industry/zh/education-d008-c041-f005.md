@@ -3,10 +3,11 @@ title: 企业合规与安全培训的授权访问与对外服务：多轮对话�
 slug: /zh/industry/education-d008-c041-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜多轮对话·授权访问
-meta_description: 围绕企业合规与安全培训的授权访问与对外服务，说明多轮对话与提示词的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业合规与安全培训：授权访问对外多轮对话编排
+meta_description: 聚焦合规培训课件、考试记录与整改通知的跨表冲突，拆解FastGPT记忆轮数、variables主键固化与customUid身份锁定在私有化部署中的参数权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 授权访问与对外服务, FastGPT多轮对话编排, messages, chatId
 ---
 
 # 企业合规与安全培训的授权访问与对外服务：多轮对话与提示词

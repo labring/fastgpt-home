@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c127-f001
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Aerospace
-meta_description: HTTP Interfaces and External Systems for Aerospace Equipment Intelligent Due Diligence Reports
+meta_title: FastGPT HTTP API Integration for Aviation Equipment
+meta_description: Production-grade FastGPT workflow guidance for cross-source aviation equipment data ingestion, covering HTTP node authentication, pagination constraints.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Aviation Equipment Intelligent Due Diligence Reporting, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Aerospace Equipment Intelligent Due Diligence Reports

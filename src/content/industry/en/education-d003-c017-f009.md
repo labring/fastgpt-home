@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Undergraduate Program Establishment and Adjust
 slug: /en/industry/education-d003-c017-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Tool Calls | Intake
-meta_description: Undergraduate Programs: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Program Approval Workflows
+meta_description: Covers FastGPT tool calling & plugins in enterprise workloads, detailing functionCall constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Approval, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Undergraduate Program Establishment and Adjustment: Handle Questions and Collect Missing Information

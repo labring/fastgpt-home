@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c053-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 多元金融研报检索的文档解析与分块
-meta_description: 多元金融研报检索的文档解析与分块：多元金融研报检索的文档解析与分块，涵盖配置与验证建议
-keywords: 多元金融、研报检索与问答、文档解析与分块
+meta_title: 多元金融研报检索问答：FastGPT文档解析分块
+meta_description: 覆盖监管文件、行业研报、交易日志的混排解析、代码映射与时间戳治理，结合FastGPTchunkSize、chunkSplitter权衡及三态索引核验，降低误召回与报送偏差。
+keywords: FastGPT, 多元金融, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Graduate Education Process Mana
 slug: /en/industry/education-d010-c025-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Chat Records | Operations
-meta_description: Graduate Education: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Audit Logs for Graduate Training Ops
+meta_description: Graduate training document heterogeneity versus coarse audit parsing: FastGPT conversation log pagination, shared MONGODB_URI boundaries, detail snapshots.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Workflow Deployments on FastGPT, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Graduate Education Process Management: Coordinate Operations and Application Handover

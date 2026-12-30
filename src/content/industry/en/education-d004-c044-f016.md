@@ -3,10 +3,11 @@ title: Forms and User Interaction for Training Provider Scheduling and Lesson Re
 slug: /en/industry/education-d004-c044-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Forms | Handover
-meta_description: Training Schedules: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input and Interaction for Academic
+meta_description: Covers FastGPT interactive form nodes for Academic Scheduling, detailing formInput constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Training Provider Scheduling and Lesson Records: Draft Materials and Hand Over Responsibilities

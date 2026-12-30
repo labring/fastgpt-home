@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c017-f001
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Optical
-meta_description: HTTP Interfaces and External Systems for Optical and Optoelectronic Intelligent Due Diligence Reports
+meta_title: FastGPT HTTP API Integration: Enterprise Architecture Guide
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Optoelectronics Due Diligence Data Ingest, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Optical and Optoelectronic Intelligent Due Diligence Reports

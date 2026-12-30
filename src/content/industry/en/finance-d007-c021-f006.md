@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c021-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Other Comprehensive
-meta_description: Conversation Logs and Auditing for Other Comprehensive Yield Rates
+meta_title: FastGPT Audit Logging for Composite Yield Reporting
+meta_description: Production-grade FastGPT architecture guide covering heterogeneous yield data lineage, paginated conversation audit chains, storage boundary trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Composite Yield Reporting, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Other Comprehensive Yield Rates

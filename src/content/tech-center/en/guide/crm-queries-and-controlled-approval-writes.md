@@ -4,11 +4,12 @@ slug: /en/guide/crm-queries-and-controlled-approval-writes
 page_type: deep
 source: https://doc.fastgpt.io/guide/build/workflow/nodes/http
 source_type: 深度场景内容
-meta_title: Connect Models, CRM and Approval APIs in FastGPT
-meta_description: Learn how FastGPT document workflows connect knowledge bases, CRM queries, forms, approvals, HTTP APIs, field mapping, validation, and controlled writes.
+meta_title: Connect Models, CRM & Approval APIs in FastGPT Workflows
+meta_description: Connect existing LLMs, CRM lookups, and approval APIs in FastGPT workflows using typed variables, HTTP request nodes, confirmation gates, and responseData.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-deep-04","article_id":"W22-deep-04-en","language":"en","content_type":"deep","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"crm-queries-and-controlled-approval-writes","source_file":"深度内容-W22/英文/W22-deep-04-en.md","sha256":"16aed8279a7f6cfdbeec55dc1ba01a23d1ea10bba25a74a8adbfc99e90cc414e","meta_title":"Connect Models, CRM and Approval APIs in FastGPT","meta_description":"Learn how FastGPT document workflows connect knowledge bases, CRM queries, forms, approvals, HTTP APIs, field mapping, validation, and controlled writes.","paired_zh_sha256":"eb4a16ca3e19b2d9ccb1b150275564ecdc7e67b753baf2fe302feeedbbceab14"},"editorial_notes":["**Source**: \"Connecting Existing Models, CRM Queries, and Approval APIs in FastGPT Document Workflows\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, document workflow, CRM API integration, approval workflow, HTTP request node, responseData
 ---
 
 # Connecting Existing Models, CRM Queries, and Approval APIs in FastGPT Document Workflows

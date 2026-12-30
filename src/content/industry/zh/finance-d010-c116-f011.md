@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d010-c116-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 竞对报价竞价的文档解析与分块
-meta_description: 竞对报价竞价的文档解析与分块：竞对报价竞价的文档解析与分块，涵盖配置与验证建议。
-keywords: 竞对报价、竞价与投标报告、文档解析与分块
+meta_title: 竞对报价竞价投标报告：FastGPT文档解析分块
+meta_description: 围绕招标公告、中标公示、分项报价与第三方接口，解析跨页表头、主体别名、税额口径冲突，权衡FastGPT分块参数并核验三态索引与召回链路。
+keywords: FastGPT, 竞对报价, 竞价与投标报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

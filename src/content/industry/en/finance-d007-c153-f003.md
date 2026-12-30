@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c153-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Wind Power Generation Yield
-meta_description: Sharing and Embedding for Wind Power Generation Yield
+meta_title: FastGPT Sharing and Embedding for Wind Yield Reporting
+meta_description: Production architecture guide for FastGPT sharing, embedding, and cross-source time-series alignment for wind energy yield reporting, covering parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Wind Energy Yield Reporting, FastGPT Share & Web Embed, customUid, chatId, enterprise RAG
 ---
 
 # Sharing and Embedding for Wind Power Generation Yield

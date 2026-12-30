@@ -3,10 +3,11 @@ title: 中小学学籍建立与异动的部署运维与应用交接：对话日�
 slug: /zh/industry/education-d010-c007-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学学籍建立与异动｜会话记录·运维交接
-meta_description: 围绕中小学学籍建立与异动的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合学籍档案、转学申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学学籍异动部署运维：对话日志审计与FastGPT参数调优
+meta_description: 聚焦学籍异动场景下多源单据核验与日志审计，剖析FastGPT对话记录分页接口的chatId、responseChatItemId与total字段制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学学籍建立与异动, 部署运维与应用交接, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 中小学学籍建立与异动的部署运维与应用交接：对话日志与审计

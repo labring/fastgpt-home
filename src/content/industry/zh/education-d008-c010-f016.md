@@ -3,10 +3,11 @@ title: 中小学课程表与课后服务排课的授权访问与对外服务：�
 slug: /zh/industry/education-d008-c010-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学课程表与课后服务排课｜表单交互·授权访问
-meta_description: 围绕中小学课程表与课后服务排课的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合总课表、教师任课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学排课表单交互：FastGPT授权访问与冲突校验落地
+meta_description: 聚焦总课表与课后服务项目表跨表冲突，解析FastGPTformInput节点挂起恢复机制与formInputResult传递边界，给出教师课时冲突、选课名单汇总的日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学课程表与课后服务排课, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 中小学课程表与课后服务排课的授权访问与对外服务：表单与交互

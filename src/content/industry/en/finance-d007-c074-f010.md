@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c074-f010
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Education Service Yield
-meta_description: Database and Operations for Education Service Yield Reporting: covering configuration and validation guidance.
+meta_title: FastGPT Architecture for Education Service Yield
+meta_description: Covers FastGPT database & ops for Education Service Yield Reporting, detailing MONGODB_URI constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Education Service Yield Reporting, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for Education Service Yield Reporting

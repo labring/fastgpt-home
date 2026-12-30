@@ -3,10 +3,11 @@ title: Workflow Orchestration for Peer Review Organization: Draft Materials and 
 slug: /en/industry/education-d004-c067-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Workflows | Handover
-meta_description: Peer Review: review workflows for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Peer Review Handover
+meta_description: Field conflicts across review invitations, expert opinions, and revision notes in FastGPT DAG workflows: variables contracts, branch drift, silent no-op.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Material Drafting and Responsibility Handover, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Peer Review Organization: Draft Materials and Hand Over Responsibilities

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Sino-Foreign Education Establishment and Annua
 slug: /en/industry/education-d002-c048-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Workflows | Checks
-meta_description: Joint Education: review workflows for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Sino-Foreign Cooperative
+meta_description: FastGPT DAG state machine with typed variables and interactive branches for cross-document verification. Covers parameter contracts, silent skips.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Institutions, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Sino-Foreign Education Establishment and Annual Reports: Compare Documents and Locate Differences

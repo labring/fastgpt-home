@@ -3,10 +3,11 @@ title: Database Connections and Operations for Enterprise Employee Skills Assess
 slug: /en/industry/education-d010-c035-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Databases | Operations
-meta_description: Employee Skills: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment for Enterprise Skills Evaluation
+meta_description: Cross-source field conflicts, MongoDB and pgvector consistency, connection pool sizing, and backup snapshot verification for FastGPT enterprise skills.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Skills Evaluation, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Enterprise Employee Skills Assessment: Coordinate Operations and Application Handover

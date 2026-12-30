@@ -3,10 +3,11 @@ title: HTTP Integrations for Enterprise Employee Skills Assessment: Manage Autho
 slug: /en/industry/education-d008-c035-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | HTTP | Access
-meta_description: Employee Skills: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface for Enterprise skills Evaluation
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Autonomous skills Talent Evaluation, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Enterprise Employee Skills Assessment: Manage Authorized Access and External Services

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d011-c038-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 历史查询记录终端内自然语言检索的HTTP 接口与外部系统
-meta_description: 历史查询记录终端内自然语言检索的HTTP 接口与外部系统：历史查询记录终端内自然语言检索的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 历史查询记录、终端内自然语言检索、HTTP 接口与外部系统
+meta_title: FastGPT历史查询记录：终端内自然语HTTP接口集成
+meta_description: 围绕历史查询记录终端内自然语言检索核心单据与跨表冲突，剖析FastGPT在variables与responseData上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 历史查询记录, 终端内自然语言检索, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

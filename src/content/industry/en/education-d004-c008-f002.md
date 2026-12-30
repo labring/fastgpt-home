@@ -3,10 +3,11 @@ title: Context and Token Budgets for School Admissions and Enrollment Organizati
 slug: /en/industry/education-d004-c008-f002
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Context & Tokens | Handover
-meta_description: School Admissions: review context & tokens for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context & Token Budget for K-12 Admissions Document
+meta_description: Field-level conflicts across admissions plans, rosters, and notices erode context assembly. FastGPT maxContext, quoteMaxToken, and maxResponse trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Admissions Document Generation, FastGPT Context & Token Budget, maxContext, messages, enterprise RAG
 ---
 
 # Context and Token Budgets for School Admissions and Enrollment Organization: Draft Materials and Hand Over Responsibilities

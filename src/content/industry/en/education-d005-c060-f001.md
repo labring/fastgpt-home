@@ -3,10 +3,11 @@ title: HTTP Integrations for Research Project Annual Progress and Acceptance: Ma
 slug: /en/industry/education-d005-c060-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | HTTP | Versions
-meta_description: Research Progress: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP API Integration for Annual Progress
+meta_description: Field-level provenance for annual progress and acceptance evidence across heterogeneous research systems, with FastGPT HTTP node authentication.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Progress and Acceptance Evidence Versioning, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Research Project Annual Progress and Acceptance: Maintain Document Versions and Changes

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c039-f001
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Kitchen & Bath
-meta_description: HTTP Interfaces and External Systems for Kitchen & Bath Appliance Profit Margins and Daily Market Reports
+meta_title: FastGPT HTTP Node Architecture for Kitchen & Bath
+meta_description: Production architecture guide for FastGPT HTTP node integration with kitchen and bath appliance yield rate daily reporting, covering multi-source document.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Kitchen & Bath Appliance Yield Rate Daily, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Kitchen & Bath Appliance Profit Margins and Daily Market Reports

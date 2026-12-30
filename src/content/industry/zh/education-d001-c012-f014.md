@@ -3,10 +3,11 @@ title: 区县教研活动与听评课的业务依据查询：模型接入与配�
 slug: /zh/industry/education-d001-c012-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 区县教研活动与听评课｜模型配置·依据查询
-meta_description: 围绕区县教研活动与听评课的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合教研活动通知、听课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 区县教研活动与听评课业务依据查询：FastGPT模型接入配置
+meta_description: 聚焦教研活动通知、听课记录与评课纪要的跨单据核对痛点，详解FastGPT五类模型职责绑定、maxContext与quoteMaxToken参数制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 区县教研活动与听评课, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 区县教研活动与听评课的业务依据查询：模型接入与配置

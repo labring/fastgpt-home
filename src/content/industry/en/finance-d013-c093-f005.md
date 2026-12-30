@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c093-f005
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Multiturn Conversations and Prompt Engineering for Game
-meta_description: Multiturn Conversations and Prompt Engineering for Game Financing Daily Reports
+meta_title: FastGPT Multi-Turn Prompts for Game Financing Daily Reports
+meta_description: Covers FastGPT multi-turn prompts for Game Financing Daily Reports, detailing messages and chatId trade-offs, deployment boundaries, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Game Financing Daily Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multiturn Conversations and Prompt Engineering for Game Financing Daily Reports

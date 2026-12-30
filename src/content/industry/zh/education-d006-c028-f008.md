@@ -3,10 +3,11 @@ title: 职业院校专业设置备案的进度记录与统计核对：工作流�
 slug: /zh/industry/education-d006-c028-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校专业设置备案｜工作流·进度核对
-meta_description: 围绕职业院校专业设置备案的进度记录与统计核对，说明工作流编排的配置前提与核对动作，结合专业设置备案表、人才需求论证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校专业设置备案：进度记录统计工作流编排
+meta_description: 围绕职业院校专业设置备案非标单据与跨表冲突，拆解FastGPT在工作流编排中的responseData与formInputResult参数边界、内网权限控制及运行日志回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校专业设置备案, 进度记录与统计核对, FastGPT工作流编排, responseData, formInputResult
 ---
 
 # 职业院校专业设置备案的进度记录与统计核对：工作流编排

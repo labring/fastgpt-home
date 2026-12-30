@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c005-f013
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Personal Care
-meta_description: Knowledge Base Retrieval and Recall for Personal Care Product Marketing Content
+meta_title: FastGPT Knowledge Retrieval for Personal Care Marketing
+meta_description: This guide covers heterogeneous personal care document retrieval, FastGPT recall pipeline tuning, alias normalization, citation budget controls.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Personal Care Product Marketing Content, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Personal Care Product Marketing Content

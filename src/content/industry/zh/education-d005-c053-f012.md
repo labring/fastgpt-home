@@ -3,10 +3,11 @@ title: 高校招生体检组织的资料版本与变更维护：文档解析与�
 slug: /zh/industry/education-d005-c053-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜文档解析·版本维护
-meta_description: 围绕高校招生体检组织的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校招生体检组织资料版本变更维护：FastGPT文档解析分块
+meta_description: 针对体检表、复检申请与受限专业告知的跨页表格与扫描印章，剖析FastGPT分块参数与三态索引流转的制约关系，给出日志定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 高校招生体检组织的资料版本与变更维护：文档解析与分块

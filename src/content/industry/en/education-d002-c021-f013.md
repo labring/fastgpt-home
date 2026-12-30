@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Enrollment Changes and Graduation Elig
 slug: /en/industry/education-d002-c021-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Permissions | Checks
-meta_description: Graduation Eligibility: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Academic Audit: Permissions and Data Isolation
+meta_description: Heterogeneous academic status and certificate eligibility fields require structured alignment before retrieval. FastGPT teamId and tmbId file-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Cross-System Academic Status and Graduation Eligibility Audit, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Enrollment Changes and Graduation Eligibility: Compare Documents and Locate Differences

@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Journal Review, Proofreading and Edito
 slug: /en/industry/education-d001-c068-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Reranking | Evidence
-meta_description: Journal Editing: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hybrid Retrieval and Reranking for Editorial QA
+meta_description: Field conflicts across proofing documents degrade naive keyword search. FastGPT hybrid recall, Cross-Encoder reranking, and truncation controls restore.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Editorial Quality Evidence Queries, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Journal Review, Proofreading and Editorial Quality: Find Supporting Evidence

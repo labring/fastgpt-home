@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c091-f014
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Consumer Building Materials
-meta_description: Forms and Interactions for Consumer Building Materials Marketing Content
+meta_title: FastGPT Form Interaction Architecture for Building
+meta_description: Production FastGPT architecture guide covering form state machine boundaries, field validation, cross-system integration, and runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Building Materials Marketing Workflows, FastGPT Interactive Form Nodes, formInputResult, selectResult, enterprise RAG
 ---
 
 # Forms and Interactions for Consumer Building Materials Marketing Content

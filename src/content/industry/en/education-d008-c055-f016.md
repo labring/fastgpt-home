@@ -3,10 +3,11 @@ title: Forms and User Interaction for Adult College Entrance Applications and Ad
 slug: /en/industry/education-d008-c055-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Forms | Access
-meta_description: Adult Admissions: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Exam Registration Workflows
+meta_description: FastGPT formInput and userSelect nodes for adult exam registration: suspend-resume state, cross-table validation limits, master-data checks, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Higher Education Registration and Admission, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Adult College Entrance Applications and Admissions: Manage Authorized Access and External Services

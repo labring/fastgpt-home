@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c007-f013
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Dairy Industry
-meta_description: Knowledge Base Retrieval and Recall for Dairy Industry Financial Report Analysis
+meta_title: FastGPT Knowledge Base Retrieval Architecture for Dairy
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing usingReRank constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Dairy Sector Financial Report Analysis, FastGPT RAG Retrieval, usingReRank, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Dairy Industry Financial Report Analysis

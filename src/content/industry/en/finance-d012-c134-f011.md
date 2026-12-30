@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c134-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Condiment Marketing
-meta_description: Document Parsing and Chunking for Condiment Marketing Content
+meta_title: FastGPT Parsing & Chunking for Condiment Research Docs
+meta_description: Production FastGPT parsing, chunking, and indexing guidance for condiment marketing research documents, covering cross-page table risks, three-state index.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Condiment Marketing Research Content, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Condiment Marketing Content

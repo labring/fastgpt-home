@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的异常追溯与人工复核：对�
 slug: /zh/industry/education-d007-c029-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜会话记录·异常追溯
-meta_description: 围绕职业院校人才培养方案制定的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校人才培养：对话日志审计实操
+meta_description: 针对职业院校人才培养方案制定的异常追溯与人工复核：对话日志与审计，剖析FastGPT在chatId与pageSize上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 异常追溯与人工复核, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 职业院校人才培养方案制定的异常追溯与人工复核：对话日志与审计

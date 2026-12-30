@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d001-c040-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 受益所有人KYC 的文档解析与分块
-meta_description: 受益所有人KYC 的文档解析与分块：受益所有人KYC 的文档解析与分块，涵盖配置与验证建议
-keywords: 受益所有人、KYC 与反洗钱资料核验、文档解析与分块
+meta_title: 受益所有人KYC 反洗钱资料核验：FastGPT文档解析分块
+meta_description: 聚焦工商档案、股权说明与第三方核验报告，解析跨页表格、印章遮挡及口径冲突，结合FastGPT分块参数权衡、三态索引与日志排障，支撑受益所有人识别。
+keywords: FastGPT, 受益所有人, KYC 与反洗钱资料核验, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

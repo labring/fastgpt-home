@@ -3,10 +3,11 @@ title: Workflow Orchestration for New Employee Onboarding and Training: Trace Ex
 slug: /en/industry/education-d007-c040-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Workflows | Review
-meta_description: Employee Onboarding: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Onboarding Exception Traceability Architecture
+meta_description: Field conflicts and non-standard formats across onboarding documents, FastGPT DAG branch and variable contracts, runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Onboarding Training, FastGPT Workflow Orchestration, selectResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for New Employee Onboarding and Training: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Laboratory Hazardous Chemical Purchasi
 slug: /en/industry/education-d005-c065-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | Automation | Versions
-meta_description: Lab Chemicals: review automation for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Scheduled Workflows for Hazardous Chemical
+meta_description: Field-level conflicts and timing skew across procurement, warehouse, and disposal records; FastGPT scheduler, toolChoice, and responseData constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Hazardous Chemical Procurement and Ledger Version Control, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Laboratory Hazardous Chemical Purchasing and Records: Maintain Document Versions and Changes

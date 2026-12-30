@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Research Ethics Review: Maintain Docum
 slug: /en/industry/education-d005-c062-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Automation | Versions
-meta_description: Research Ethics: review automation for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Ethics Document Versioning Pipelines
+meta_description: Batch pipeline design for research ethics document versioning on FastGPT: window-aware cursors, tool-direct convergence, idempotency, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Document Versioning, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Research Ethics Review: Maintain Document Versions and Changes

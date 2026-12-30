@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Teacher Qualification Exams and Certification
 slug: /en/industry/education-d010-c056-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Upgrades | Operations
-meta_description: Teacher Qualifications: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Upgrade Architecture for Certification Pipelines
+meta_description: Field conflict propagation across heterogeneous certification documents, FastGPT private cluster component alignment, migration trigger boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Workloads, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Teacher Qualification Exams and Certification: Coordinate Operations and Application Handover

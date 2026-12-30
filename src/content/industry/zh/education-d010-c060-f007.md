@@ -3,10 +3,11 @@ title: 科研项目年度进展与验收的部署运维与应用交接：对话�
 slug: /zh/industry/education-d010-c060-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目年度进展与验收｜会话记录·运维交接
-meta_description: 围绕科研项目年度进展与验收的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合年度进展报告、中期检查材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目年度进展：对话日志审计实操
+meta_description: 聚焦年度进展报告与验收材料的多源单据核对，拆解FastGPT对话审计接口按chatId分页拉取，结合chatId与pageSize配置约束，拆解私有化边界、报文排障与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目年度进展与验收, 部署运维与应用交接, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 科研项目年度进展与验收的部署运维与应用交接：对话日志与审计

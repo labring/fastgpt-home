@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c095-f007
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Thermal Energy Intelligent Due
-meta_description: Workflow Orchestration for Thermal Energy Intelligent Due Diligence Reports
+meta_title: FastGPT Workflow Orchestration for District Heating
+meta_description: Production FastGPT architecture guide for district heating due diligence reporting, covering cross-source data conflict resolution, DAG orchestration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, District Heating Intelligent Due Diligence Reporting, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Thermal Energy Intelligent Due Diligence Reports

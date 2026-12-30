@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Adult College Entrance Applications an
 slug: /en/industry/education-d005-c055-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Automation | Versions
-meta_description: Adult Admissions: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Batch Admissions: Idempotent Scheduled Workflows
+meta_description: Covers FastGPT scheduled workflows in enterprise workloads, detailing toolChoice constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Batch Registration and Admissions Data Versioning, FastGPT Scheduled Workflows, toolChoice, responseData, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Adult College Entrance Applications and Admissions: Maintain Document Versions and Changes

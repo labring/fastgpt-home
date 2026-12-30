@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c155-f008
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Feed Industry Financial Report
-meta_description: Tool Calling and Plugins for Feed Industry Financial Report Analysis
+meta_title: FastGPT Tool Calling & Plugins for Feed Industry
+meta_description: Production FastGPT architecture guide for feed research workflows: covers heterogeneous data field conflicts, functionCall execution boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Feed Industry Financial and Market Data Analysis, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Feed Industry Financial Report Analysis

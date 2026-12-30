@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for School Teacher Training Credits: Find 
 slug: /en/industry/education-d001-c013-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Reranking | Evidence
-meta_description: Teacher Credits: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Rerank and Hybrid Retrieval for Credit Evidence
+meta_description: Cross-table field conflicts and non-standard OCR payloads degrade single-vector retrieval. FastGPT hybrid recall, rerank scoring, quoteMaxToken truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training Credit Evidence Queries, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for School Teacher Training Credits: Find Supporting Evidence

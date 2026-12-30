@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的授权访问与对外服务：知识�
 slug: /zh/industry/education-d008-c013-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜知识检索·授权访问
-meta_description: 围绕中小学教师培训学分管理的授权访问与对外服务，说明知识库检索与召回的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学分管理：授权访问对外知识库召回
+meta_description: 聚焦培训通知、学分认定表与参训名单的多源核对，拆解FastGPT混合检索中searchMode、similarity、limit与quoteMaxToken的权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 授权访问与对外服务, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 中小学教师培训学分管理的授权访问与对外服务：知识库检索与召回

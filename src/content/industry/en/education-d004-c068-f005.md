@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Journal Review, Proofreading and 
 slug: /en/industry/education-d004-c068-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Conversation | Handover
-meta_description: Journal Editing: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Editorial Dossier Architecture: Context and Handover
+meta_description: Covers FastGPT multi-turn prompts for Editorial Quality Dossiers, detailing messages and chatId trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Editorial Quality Dossiers, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Journal Review, Proofreading and Editorial Quality: Draft Materials and Hand Over Responsibilities

@@ -3,10 +3,11 @@ title: 国家重点研发计划项目申报的授权访问与对外服务：多�
 slug: /zh/industry/education-d008-c057-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 国家重点研发计划项目申报｜多轮对话·授权访问
-meta_description: 围绕国家重点研发计划项目申报的授权访问与对外服务，说明多轮对话与提示词的配置前提与核对动作，结合项目申报书、预算申报书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国家重点研发计划：多轮对话编排实操
+meta_description: 基于FastGPT拆解申报书与预算书跨表冲突下多轮对话的上下文污染风险，给出chatId记忆轮数、variables主键固化与maxContext约束的工程配置。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国家重点研发计划项目申报, 授权访问与对外服务, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 国家重点研发计划项目申报的授权访问与对外服务：多轮对话

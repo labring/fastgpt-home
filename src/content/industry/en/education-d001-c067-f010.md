@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Peer Review Organization: Find Supp
 slug: /en/industry/education-d001-c067-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Citations | Evidence
-meta_description: Peer Review: review citations for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Peer Review Queries
+meta_description: Covers FastGPT citation traceability for Peer Review Queries in FastGPT, detailing quoteList constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Queries in FastGPT, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citations and Source Traceability for Peer Review Organization: Find Supporting Evidence

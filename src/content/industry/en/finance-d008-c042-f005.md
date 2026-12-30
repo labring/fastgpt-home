@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c042-f005
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Brand Agency
-meta_description: Multi-turn Dialogue and Prompt Engineering for Brand Agency Operation Intelligent Due Diligence Reports
+meta_title: FastGPT Multi-Turn Dialogue and Prompt Architecture
+meta_description: Production architecture guide for FastGPT brand agency due diligence workflows, covering heterogeneous source data conflicts, context assembly mechanisms.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Brand Agency Due Diligence, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Brand Agency Operation Intelligent Due Diligence Reports

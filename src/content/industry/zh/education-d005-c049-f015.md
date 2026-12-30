@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的资料版本与变更维护：知识�
 slug: /zh/industry/education-d005-c049-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜知识检索·版本维护
-meta_description: 围绕国际学生招生与学籍管理的资料版本与变更维护，说明知识库检索与召回的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国际学生招生与学籍管理：资料版本变更知识库召回
+meta_description: 针对国际学生招生简章、录取通知书、签证申请表与学籍异动表的版本冲突与脏数据，剖析FastGPT多路检索中searchMode、similarity，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 资料版本与变更维护, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 国际学生招生与学籍管理的资料版本与变更维护：知识库检索与召回

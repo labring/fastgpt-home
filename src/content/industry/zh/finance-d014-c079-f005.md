@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c079-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 普钢财报分析的多轮对话与提示词
-meta_description: 普钢财报分析的多轮对话与提示词：普钢财报分析的多轮对话与提示词，涵盖配置与验证建议
-keywords: 普钢、财报分析与报告生成、多轮对话与提示词
+meta_title: 普钢财报分析报告生成：FastGPT多轮对话编排
+meta_description: 围绕螺纹钢现货报价、钢厂产销台账、行业供需月报与政策条款，拆解跨页表头、单位口径、时序错位等冲突，结合FastGPT记忆截取、变量固化与日志核验给出排障路径。
+keywords: FastGPT, 普钢, 财报分析与报告生成, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

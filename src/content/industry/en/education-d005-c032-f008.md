@@ -3,10 +3,11 @@ title: Workflow Orchestration for Technical College Program Management: Maintain
 slug: /en/industry/education-d005-c032-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Workflows | Versions
-meta_description: Technical Colleges: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Versioned Records
+meta_description: FastGPT DAG orchestration for cross-table version conflicts in vocational school records: variables type contracts, controlled reflow.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Versioned Records in Vocational School Academic Management, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Technical College Program Management: Maintain Document Versions and Changes

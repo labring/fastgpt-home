@@ -3,10 +3,11 @@ title: 成绩录入与学分认定的部署运维与应用交接：部署与升�
 slug: /zh/industry/education-d010-c020-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 成绩录入与学分认定｜部署升级·运维交接
-meta_description: 围绕成绩录入与学分认定的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合成绩单、缓考申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT成绩录入与学分认定：部署运维应用私有部署升级
+meta_description: 聚焦成绩单、缓考申请与学分认定表跨表冲突，剖析FastGPT私有化集群升级中MONGODB_URI快照、OpenSandbox镜像对齐与训练队列锁风险，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成绩录入与学分认定, 部署运维与应用交接, FastGPT私有部署升级, MONGODB_URI, PG_URL
 ---
 
 # 成绩录入与学分认定的部署运维与应用交接：部署与升级

@@ -3,10 +3,11 @@ title: 幼儿园保育一日生活管理的业务依据查询：文档解析与�
 slug: /zh/industry/education-d001-c001-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园保育一日生活管理｜文档解析·依据查询
-meta_description: 围绕幼儿园保育一日生活管理的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合一日生活安排表、晨午检记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园保育一日生：文档解析分块实操
+meta_description: 围绕幼儿园保育一日生活管理非标单据与跨表冲突，拆解FastGPT在文档解析与分块中的indexing与indexed参数边界、内网权限控制及运行日志回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园保育一日生活管理, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 幼儿园保育一日生活管理的业务依据查询：文档解析与分块

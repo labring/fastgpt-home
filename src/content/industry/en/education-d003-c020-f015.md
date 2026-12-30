@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Grade Entry and Credit Recognition: Handle Q
 slug: /en/industry/education-d003-c020-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Retrieval | Intake
-meta_description: Grades and Credits: review retrieval for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Credit Recognition
+meta_description: FastGPT field conflicts across heterogeneous academic documents, multi-path recall merging under quote budgets, parameter constraints, and log-based regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition Q&A, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Grade Entry and Credit Recognition: Handle Questions and Collect Missing Information

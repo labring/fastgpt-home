@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的部署运维与应用交接：引用来源�
 slug: /zh/industry/education-d010-c004-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜引用溯源·运维交接
-meta_description: 围绕幼儿园家园共育沟通的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园家园共育沟通部署运维应用交接：FastGPT引用溯源
+meta_description: 聚焦家长反馈表与家园联系册多源异构痛点，剖析FastGPT知识库检索节点quoteList空数组与quoteMaxToken裁剪的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 部署运维与应用交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 幼儿园家园共育沟通的部署运维与应用交接：引用来源与溯源

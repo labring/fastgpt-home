@@ -3,10 +3,11 @@ title: HTTP Integrations for Kindergarten Safety and Emergency Drills: Maintain 
 slug: /en/industry/education-d005-c005-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | HTTP | Versions
-meta_description: Kindergarten Safety: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Safety Record Sync Architecture
+meta_description: Field-level validation, Bearer auth, offset pagination, and business-code parsing for syncing kindergarten hazard and drill records through FastGPT HTTP.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Records and Drill Log Synchronization, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Kindergarten Safety and Emergency Drills: Maintain Document Versions and Changes

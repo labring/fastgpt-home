@@ -3,10 +3,11 @@ title: HTTP Integrations for Kindergarten Play Activity Organization: Handle Que
 slug: /en/industry/education-d003-c002-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | HTTP | Intake
-meta_description: Kindergarten Play: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Q&A Intake for Game Activity Records
+meta_description: FastGPT HTTP request node design for kindergarten game activity Q&A intake: non-standard document fields, pagination and timeout trade-offs, field-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game Activity Q&A Intake and Missing-Field, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Kindergarten Play Activity Organization: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: 企业合规与安全培训的资料版本与变更维护：定时任务�
 slug: /zh/industry/education-d005-c041-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜任务触发·版本维护
-meta_description: 围绕企业合规与安全培训的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业合规与安全培训资料版本变更维护：FastGPT定时工作流
+meta_description: 聚焦合规培训课件与安全规程的版本变更维护，拆解FastGPT定时触发批处理中批次幂等、窗口时间戳传递与工具直出收敛的工程权衡，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 企业合规与安全培训的资料版本与变更维护：定时任务与自动化

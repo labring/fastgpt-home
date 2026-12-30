@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的部署运维与应用交接：数�
 slug: /zh/industry/education-d010-c029-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜部署连接·运维交接
-meta_description: 围绕职业院校人才培养方案制定的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业院校人才培养方案数据库运维与FastGPT部署交接指南
+meta_description: 聚焦培养方案多源单据冲突与FastGPT私有化部署，剖析MONGODB_URI、PG_URL连接池与备份一致性，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 职业院校人才培养方案制定的部署运维与应用交接：数据库与运维

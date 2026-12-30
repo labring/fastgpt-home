@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Enterprise Employee Skills Assess
 slug: /en/industry/education-d004-c035-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Model Setup | Handover
-meta_description: Employee Skills: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Access for Enterprise skills Evaluation
+meta_description: Model binding, context window limits, and function-call compatibility for enterprise skills evaluation pipelines on FastGPT, with gateway log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise skills Evaluation Document Drafting and Responsibility, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Enterprise Employee Skills Assessment: Draft Materials and Hand Over Responsibilities

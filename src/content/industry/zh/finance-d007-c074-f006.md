@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c074-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 教育服务收益率的对话日志与审计
-meta_description: 教育服务收益率的对话日志与审计：教育服务收益率的对话日志与审计，涵盖配置与验证建议
-keywords: 教育服务、收益率与行情日报播报、对话日志与审计
+meta_title: 教育服务收益率行情日报播报：FastGPT对话日志审计
+meta_description: 围绕政策多版本、研报跨页表头、课程代码与师资证照冲突，拆解FastGPT对话审计接口的分页、溯源与日志库取舍，并给出报文核验与回归方法。
+keywords: FastGPT, 教育服务, 收益率与行情日报播报, FastGPT对话日志审计, chatId, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

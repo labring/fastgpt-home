@@ -3,10 +3,11 @@ title: HTTP Integrations for Academic Journal Business Partnerships: Track Progr
 slug: /en/industry/education-d006-c070-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | HTTP | Progress
-meta_description: Journal Partnerships: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Journal Cooperation Reconciliation
+meta_description: FastGPT HTTP node for journal cooperation reconciliation: cross-source field conflicts, timeout and pagination trade-offs, and log-based verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Operating Cooperation Management, FastGPT HTTP API Integration, variables, Authorization, enterprise RAG
 ---
 
 # HTTP Integrations for Academic Journal Business Partnerships: Track Progress and Check Statistics

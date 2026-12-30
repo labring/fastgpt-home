@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c079-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 普钢投研知识库建设的部署与升级
-meta_description: 普钢投研知识库建设的部署与升级：普钢投研知识库建设的部署与升级，涵盖配置与验证建议
-keywords: 普钢、投研知识库建设与治理、部署与升级
+meta_title: 普钢投研知识库建设治理：FastGPT私有部署升级
+meta_description: 基于FastGPT围绕交易所行情、协会报告、钢厂台账与贸易商报价，梳理跨页表头、规格口径、政策时效和时序错位治理，说明私有化部署、版本对齐、参数约束及日志回归方法。
+keywords: FastGPT, 普钢, 投研知识库建设与治理, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

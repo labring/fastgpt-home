@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c039-f005
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompting for Kitchen and Bathroom
-meta_description: Multi-turn Dialogue and Prompting for Kitchen and Bathroom Appliance Financial Report Analysis
+meta_title: FastGPT Multi-Turn Orchestration for Heterogeneous Kitchen
+meta_description: Production FastGPT architecture for kitchen and bath appliance financial analysis: cross-page PDF parsing, OCR occlusion handling, context poisoning.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Heterogeneous Kitchen & Bath Appliance Financial Document, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompting for Kitchen and Bathroom Appliance Financial Report Analysis

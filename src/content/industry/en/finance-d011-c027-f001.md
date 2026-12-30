@@ -4,11 +4,12 @@ slug: /en/industry/finance-d011-c027-f001
 page_type: Industry scenario page
 article_section: In-App Natural Language Search
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for In-App Natural
-meta_description: HTTP Interfaces and External Systems for In-App Natural Language Retrieval via Function Entries
+meta_title: FastGPT Natural Language Retrieval: HTTP Interfaces
+meta_description: Production guide for FastGPT natural language retrieval: cross-table data conflicts, workflow HTTP node boundaries, auth header verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Natural Language Retrieval, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for In-App Natural Language Retrieval via Function Entries

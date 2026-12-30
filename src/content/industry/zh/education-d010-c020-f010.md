@@ -3,10 +3,11 @@ title: 成绩录入与学分认定的部署运维与应用交接：引用来源�
 slug: /zh/industry/education-d010-c020-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 成绩录入与学分认定｜引用溯源·运维交接
-meta_description: 围绕成绩录入与学分认定的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合成绩单、缓考申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 成绩录入与学分认定部署运维应用交接：FastGPT引用溯源
+meta_description: 聚焦成绩单、缓考申请与学分认定表的跨源核对痛点，剖析FastGPT检索节点quoteList与quoteMaxToken的工程权衡，给出空引用阻断与日志排障的落地验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成绩录入与学分认定, 部署运维与应用交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 成绩录入与学分认定的部署运维与应用交接：引用来源与溯源

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c119-f014
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Comprehensive Service Marketing
-meta_description: Forms and Interactions for Comprehensive Service Marketing Content
+meta_title: FastGPT Form Architecture for Financial Marketing Content
+meta_description: Production-grade FastGPT architecture guide for financial marketing content, covering heterogeneous document ingestion, form state machine boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Integrated Service Marketing Content, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and Interactions for Comprehensive Service Marketing Content

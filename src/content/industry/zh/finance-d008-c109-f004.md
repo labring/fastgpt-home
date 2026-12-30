@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c109-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电子元件智能尽调报告的向量模型与索引
-meta_description: 电子元件智能尽调报告的向量模型与索引：电子元件智能尽调报告的向量模型与索引，涵盖配置与验证建议
-keywords: 电子元件、智能尽调报告、向量模型与索引
+meta_title: 电子元件智能尽调报告：FastGPT向量索引
+meta_description: 围绕datasheet、报价单、专利与测试报告的跨页表格、参数别名和版本冲突，拆解FastGPT分块、向量索引、模型切换盲区及日志回归验证。
+keywords: FastGPT, 电子元件, 智能尽调报告, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

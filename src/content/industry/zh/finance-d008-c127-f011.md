@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c127-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航空装备智能尽调报告的文档解析与分块
-meta_description: 航空装备智能尽调报告的文档解析与分块：航空装备智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 航空装备、智能尽调报告、文档解析与分块
+meta_title: 航空装备智能尽调报告：FastGPT文档解析分块
+meta_description: 覆盖主机厂年报、型号节点公告、军工研报与航材报价单，解析跨页表头、单位混用、印章遮挡及跨表错位，权衡FastGPT分块参数并给出日志核验路径。
+keywords: FastGPT, 航空装备, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

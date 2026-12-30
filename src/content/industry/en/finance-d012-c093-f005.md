@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c093-f005
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Game
-meta_description: Multi-turn Dialogue and Prompt Engineering for Game Marketing Content
+meta_title: FastGPT Multi-Turn Prompt Architecture for Game Marketing
+meta_description: Production-grade FastGPT architecture guide for game marketing multi-turn dialogue, covering cross-document data conflicts, memory boundary controls.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Game Marketing Content, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Game Marketing Content

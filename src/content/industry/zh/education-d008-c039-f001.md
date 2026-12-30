@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的授权访问与对外服务：HTTP 接口
 slug: /zh/industry/education-d008-c039-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜接口调用·授权访问
-meta_description: 围绕考务组织与违纪处理的授权访问与对外服务，说明HTTP 接口与外部系统的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT考务组织与违纪处：HTTP接口集成实操
+meta_description: 聚焦考务手册与违纪事实记录跨系统核对，拆解FastGPT工作流HTTP节点在Bearer鉴权、variables绑定与responseData解析中的参数权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 授权访问与对外服务, FastGPTHTTP接口集成, variables, Content-Type
 ---
 
 # 考务组织与违纪处理的授权访问与对外服务：HTTP 接口

@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的授权访问与对外服务：工作流�
 slug: /zh/industry/education-d008-c051-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜工作流·授权访问
-meta_description: 围绕普通高考报名资格审核的授权访问与对外服务，说明工作流编排的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高考报名资格审核：授权访问对外工作流编排
+meta_description: 聚焦高考报名资格审核中户籍学籍跨表冲突与随迁子女非标材料，剖析FastGPT工作流编排的变量契约与交互分支状态机，给出日志定位与回归验证的工程路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 授权访问与对外服务, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 普通高考报名资格审核的授权访问与对外服务：工作流编排

@@ -3,10 +3,11 @@ title: HTTP Integrations for Technical College Program Management: Trace Excepti
 slug: /en/industry/education-d007-c032-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | HTTP | Review
-meta_description: Technical Colleges: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Records Traceability Architecture
+meta_description: Architecture guide for FastGPT HTTP request nodes tracing vocational school enrollment and graduation records: cross-source field conflicts, auth headers.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational School Records, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Technical College Program Management: Trace Exceptions and Review Results

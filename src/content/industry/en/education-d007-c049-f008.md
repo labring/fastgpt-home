@@ -3,10 +3,11 @@ title: Workflow Orchestration for International Student Admissions and Enrollmen
 slug: /en/industry/education-d007-c049-f008
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Workflows | Review
-meta_description: International Students: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for International Student
+meta_description: FastGPT DAG orchestration for international student admissions: field conflicts, dirty data propagation, interactive node contracts, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Student Admissions and Enrollment, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for International Student Admissions and Enrollment Records: Trace Exceptions and Review Results

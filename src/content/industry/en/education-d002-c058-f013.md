@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Research Project Task Agreement Signin
 slug: /en/industry/education-d002-c058-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Permissions | Checks
-meta_description: Research Agreements: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RBAC Data Isolation for Task Book Signing Material
+meta_description: Field conflicts across task books, budgets, and KPI sheets in FastGPT: teamId workspaces, tmbId file-level filtering, pendingLeave handover, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Task Book Signing Material Reconciliation and Discrepancy, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Research Project Task Agreement Signing: Compare Documents and Locate Differences

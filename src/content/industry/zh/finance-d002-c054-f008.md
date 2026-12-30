@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d002-c054-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 多应用路由一体化 AI 平台的工具调用与插件
-meta_description: 多应用路由一体化 AI 平台的工具调用与插件：多应用路由一体化 AI 平台的工具调用与插件，涵盖配置与验证建议
-keywords: 多应用路由、一体化 AI 平台与多应用编排、工具调用与插件
+meta_title: FastGPT多应用路由：一体化 AI工具调用插件
+meta_description: 围绕路由JSON、注册信息、变更工单与流量映射四类单据，剖析字段冲突治理、FastGPT工具调用参数权衡及线上排障回归验证路径，详解工具调用与插件参数约束与日志核验路径。
+keywords: FastGPT, 多应用路由, 一体化 AI 平台与多应用编排, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

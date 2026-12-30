@@ -3,10 +3,11 @@ title: 自费出国留学申请服务的业务依据查询：重排与混合检�
 slug: /zh/industry/education-d001-c046-f018
 page_type: 行业问题页
 application_area: education
-meta_title: 自费出国留学申请服务｜重排检索·依据查询
-meta_description: 围绕自费出国留学申请服务的业务依据查询，说明重排与混合检索的配置前提与核对动作，结合留学服务合同、学校申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 自费出国留学申请服务业务依据查询：FastGPT混合检索重排
+meta_description: 留学合同与院校官网多源单据核对易因异构打分截断失真，FastGPT混合检索合并候选后启用重排精排，权衡召回池宽度与P99延迟，日志核验重排分与截断边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自费出国留学申请服务, 业务依据查询, FastGPT混合检索重排, similarity, searchMode
 ---
 
 # 自费出国留学申请服务的业务依据查询：重排与混合检索

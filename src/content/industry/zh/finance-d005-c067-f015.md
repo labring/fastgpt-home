@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d005-c067-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 投诉工单客户服务的部署与升级
-meta_description: 投诉工单客户服务的部署与升级：投诉工单客户服务的部署与升级，涵盖配置与验证建议。
-keywords: 投诉工单、客户服务与账户咨询、部署与升级
+meta_title: 投诉工单客户服务账户咨询：FastGPT私有部署升级
+meta_description: 覆盖客服工单、监管转办单、线下反馈表跨表字段冲突与扫描件错位，说明FastGPT私有化镜像编排、数据存储连接与沙盒参数权衡，给出迁移排障和回归核验方法。
+keywords: FastGPT, 投诉工单, 客户服务与账户咨询, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

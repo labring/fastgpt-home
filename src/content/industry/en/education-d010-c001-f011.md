@@ -3,10 +3,11 @@ title: Database Connections and Operations for Daily Kindergarten Care Managemen
 slug: /en/industry/education-d010-c001-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Databases | Operations
-meta_description: Kindergarten Care: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Storage Ops for Kindergarten Care Records
+meta_description: Cross-table field conflicts, heterogeneous timing skew, and connection pool quotas in FastGPT private deployments: MongoDB and pgvector write paths.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Daily Care Management, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Daily Kindergarten Care Management: Coordinate Operations and Application Handover

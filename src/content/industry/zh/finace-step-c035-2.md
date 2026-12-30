@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c035-2
 page_type: 行业作业环节页
 article_section: 保险
 is_part_of: FastGPT 技术中心
-meta_title: 机动车辆保险承保与理赔的根据损伤照片、工时和配件逐项定损：哪一部分能交给系统
-meta_description: 机动车辆保险承保与理赔的根据损伤照片、工时和配件逐项定损：哪一部分能交给系统：机动车辆保险承保与理赔的根据损伤照片、工时和配件逐项定损：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 机动车辆保险承保与理赔、保险、环节2
+meta_title: FastGPT机动车辆保险承保与理赔：根据损伤照片工作流编排
+meta_description: 拆解车险定损中跨页表头、印章遮挡与多源时序错位痛点，给出FastGPT工作流在确定性路由、variables契约与交互挂起上的参数权衡，附日志核验与回归验证路径。
+keywords: FastGPT, 机动车辆保险承保与理赔, 根据损伤照片、工时和配件逐项定损, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

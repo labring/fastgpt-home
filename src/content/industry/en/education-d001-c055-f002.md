@@ -3,10 +3,11 @@ title: Context and Token Budgets for Adult College Entrance Applications and Adm
 slug: /en/industry/education-d001-c055-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Context & Tokens | Evidence
-meta_description: Adult Admissions: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Token Budgeting for Enrollment Evidence Queries
+meta_description: Covers FastGPT context & token budget in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Higher Education Enrollment and Admission Evidence, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Adult College Entrance Applications and Admissions: Find Supporting Evidence

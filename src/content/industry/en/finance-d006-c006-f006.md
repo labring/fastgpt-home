@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c006-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Traditional Chinese
-meta_description: Conversation Logging and Auditing for Traditional Chinese Medicine (TCM) Investment Research Knowledge Base Construction
+meta_title: TCM Knowledge Base Audit: FastGPT Logging and Pagination
+meta_description: Audit TCM knowledge bases with FastGPT: cross-source dirty data, pagination limits, citation snapshots, and regression testing for alias recall.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, TCM Investment Research Knowledge Bases, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Traditional Chinese Medicine (TCM) Investment Research Knowledge Base Construction

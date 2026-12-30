@@ -3,10 +3,11 @@ title: 职业培训补贴申领的多语资料与术语处理：知识库检索�
 slug: /zh/industry/education-d009-c037-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 职业培训补贴申领｜知识检索·多语术语
-meta_description: 围绕职业培训补贴申领的多语资料与术语处理，说明知识库检索与召回的配置前提与核对动作，结合培训开班备案、签到记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业培训补贴申领多语资料术语处理：FastGPT知识库召回
+meta_description: 围绕职业培训补贴申领多语资料与术语处理核心单据与跨表冲突，剖析FastGPT在searchMode与usingReRank上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业培训补贴申领, 多语资料与术语处理, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 职业培训补贴申领的多语资料与术语处理：知识库检索与召回

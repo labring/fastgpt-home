@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的材料起草与责任交接：引用来源�
 slug: /zh/industry/education-d004-c004-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜引用溯源·起草交接
-meta_description: 围绕幼儿园家园共育沟通的材料起草与责任交接，说明引用来源与溯源的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园家园共育沟通材料起草责任交接：FastGPT引用溯源
+meta_description: 聚焦家长会记录与反馈表起草，剖析FastGPTquoteList空数组阻断、quoteMaxToken裁剪与limit配比，结合detail参数与日志核验，给出私有化部署下的溯源排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 材料起草与责任交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 幼儿园家园共育沟通的材料起草与责任交接：引用来源与溯源

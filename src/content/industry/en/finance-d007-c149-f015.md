@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c149-f015
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Steel Trade Yield and Market
-meta_description: Deployment and Upgrade for Steel Trade Yield and Market Daily Reports
+meta_title: FastGPT Steel Trade Margin Deployment & Upgrade Guide
+meta_description: Production architecture guide for FastGPT-powered steel trade margin workflows, covering heterogeneous document reconciliation, private cluster.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Steel Trade Margin Calculation, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Steel Trade Yield and Market Daily Reports

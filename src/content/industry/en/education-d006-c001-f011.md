@@ -3,10 +3,11 @@ title: Database Connections and Operations for Daily Kindergarten Care Managemen
 slug: /en/industry/education-d006-c001-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Databases | Progress
-meta_description: Kindergarten Care: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Data Layer for Kindergarten Childcare Daily Life
+meta_description: Engineering guide for FastGPT-based childcare daily life management: cross-table field conflicts, MongoDB/pgvector/Redis resource limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Childcare Daily Life Management, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Daily Kindergarten Care Management: Track Progress and Check Statistics

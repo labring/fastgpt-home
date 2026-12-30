@@ -3,10 +3,11 @@ title: 教师资格考试与认定的材料核对与差异定位：知识库检�
 slug: /zh/industry/education-d002-c056-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜知识检索·材料核对
-meta_description: 围绕教师资格考试与认定的材料核对与差异定位，说明知识库检索与召回的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 教师资格考试与认定材料核对差异定位：FastGPT知识库召回
+meta_description: 聚焦笔试面试成绩、普通话证书与体检表跨源核对，拆解FastGPT混合检索中searchMode、similarity与quoteMaxToken的裁剪平衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 材料核对与差异定位, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 教师资格考试与认定的材料核对与差异定位：知识库检索与召回

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c047-f012
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Large State-Owned
-meta_description: Model Integration and Configuration for Large State-Owned Bank Research Report Retrieval
+meta_title: FastGPT Model Configuration for Bank Research Retrieval
+meta_description: Production FastGPT architecture guide for state-owned bank research retrieval, covering heterogeneous document conflicts, model gateway constraints.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, State-Owned Bank Research Report Retrieval, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Large State-Owned Bank Research Report Retrieval

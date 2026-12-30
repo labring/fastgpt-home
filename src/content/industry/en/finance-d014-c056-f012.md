@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c056-f012
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Home Goods Financial
-meta_description: Model Access and Configuration for Home Goods Financial Report Analysis
+meta_title: FastGPT Model Integration and Configuration for Home Goods
+meta_description: Production FastGPT configuration for home goods financial reporting: heterogeneous data conflict resolution, gateway channel binding, context budget.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Home Goods Financial Reporting, FastGPT Model Configuration, quoteMaxToken, maxContext, enterprise RAG
 ---
 
 # Model Access and Configuration for Home Goods Financial Report Analysis

@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Laboratory Hazardous Chemical Pur
 slug: /en/industry/education-d004-c065-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | Model Setup | Handover
-meta_description: Lab Chemicals: review model setup for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Model Access: Hazardous Chemical Procurement Ledgers
+meta_description: Field conflicts in procurement requests and inventory ledgers, five-model role binding, gateway context limits, and runtime verification for FastGPT model.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Hazardous Chemical Procurement and Ledger Handover, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Laboratory Hazardous Chemical Purchasing and Records: Draft Materials and Hand Over Responsibilities

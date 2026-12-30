@@ -3,10 +3,11 @@ title: HTTP Integrations for New Employee Onboarding and Training: Manage Author
 slug: /en/industry/education-d008-c040-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | HTTP | Access
-meta_description: Employee Onboarding: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Onboarding HTTP Interface Architecture Guide
+meta_description: Engineering guide for FastGPT HTTP request nodes in onboarding sync: cross-system key conflicts, Bearer auth migration, offset pagination limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Authorization and External Service Delivery, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for New Employee Onboarding and Training: Manage Authorized Access and External Services

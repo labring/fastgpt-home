@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Graduate Education Process Management: Handl
 slug: /en/industry/education-d009-c025-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Retrieval | Multilingual
-meta_description: Graduate Education: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Graduate Program Management
+meta_description: Engineering guide for FastGPT knowledge base retrieval in graduate program management: cross-form field conflicts, multi-route recall parameter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Program Management, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Graduate Education Process Management: Handle Multilingual Materials and Terminology

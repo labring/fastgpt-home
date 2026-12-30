@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的问答受理与缺项补问：表单与交�
 slug: /zh/industry/education-d003-c004-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜表单交互·缺项补问
-meta_description: 围绕幼儿园家园共育沟通的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园家园共育沟通：问答受理缺项表单交互编排
+meta_description: 聚焦家长反馈表与家园联系册跨表冲突，拆解FastGPT表单节点挂起恢复机制与formInputResult下游校验边界，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 问答受理与缺项补问, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 幼儿园家园共育沟通的问答受理与缺项补问：表单与交互

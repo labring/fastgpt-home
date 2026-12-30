@@ -3,10 +3,11 @@ title: 科研伦理审查的问答受理与缺项补问：HTTP 接口与外部�
 slug: /zh/industry/education-d003-c062-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 科研伦理审查｜接口调用·缺项补问
-meta_description: 围绕科研伦理审查的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合伦理审查申请、知情同意书模板确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研伦理审查问答受理缺项补问：FastGPTHTTP接口集成
+meta_description: 解析伦理审查申请、知情同意书与批件跟踪中的异构系统对接痛点，详述FastGPT HTTP节点鉴权、分页与假成功识别，并给出日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研伦理审查, 问答受理与缺项补问, FastGPTHTTP接口集成, responseData, variables
 ---
 
 # 科研伦理审查的问答受理与缺项补问：HTTP 接口与外部系统

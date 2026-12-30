@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational Training Subsidy Applications: Handle Qu
 slug: /en/industry/education-d003-c037-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | HTTP | Intake
-meta_description: Training Subsidies: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Subsidy Intake Architecture
+meta_description: Engineering guide for FastGPT HTTP request nodes in vocational training subsidy intake: multi-source field conflicts, parameter trade-offs, field-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Intake, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational Training Subsidy Applications: Handle Questions and Collect Missing Information

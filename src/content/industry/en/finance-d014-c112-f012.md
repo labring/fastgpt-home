@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c112-f012
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for White Goods Financial
-meta_description: Model Access and Configuration for White Goods Financial Report Analysis
+meta_title: FastGPT Model Access and Configuration for White Goods
+meta_description: Production-grade FastGPT architecture for white goods financial analysis: resolve cross-document unit conflicts, bind model roles, tune gateway parameters.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, White Goods Financial Report Analysis, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for White Goods Financial Report Analysis

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c143-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 软件开发收益率的工作流编排
-meta_description: 软件开发收益率的工作流编排：软件开发收益率的工作流编排，涵盖配置与验证建议。。。
-keywords: 软件开发、收益率与行情日报播报、工作流编排
+meta_title: 软件开发收益率行情日报播报：FastGPT工作流编排
+meta_description: 面向投研平台代码提交、架构稿、Issue与依赖日志的命名错配、版本冲突和废止条款污染，拆解FastGPT DAG编排、variables契约、交互分支状态机及日志回归验证。
+keywords: FastGPT, 软件开发, 收益率与行情日报播报, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

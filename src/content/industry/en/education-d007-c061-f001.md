@@ -3,10 +3,11 @@ title: HTTP Integrations for Research Outcome Registration and Intellectual Prop
 slug: /en/industry/education-d007-c061-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | HTTP | Review
-meta_description: Research IP: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node Traceability for IP Registration Review
+meta_description: FastGPT HTTP request node design for research output registration and IP review: auth headers, pagination limits, responseData validation, and audit-grade checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Management, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Research Outcome Registration and Intellectual Property: Trace Exceptions and Review Results

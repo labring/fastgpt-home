@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c123-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 能源金属营销内容的表单与交互
-meta_description: 能源金属营销内容的表单与交互：能源金属营销内容的表单与交互，涵盖配置与验证建议。
-keywords: 能源金属、营销内容与获客、表单与交互
+meta_title: 能源金属营销内容获客：FastGPT表单交互编排
+meta_description: 解析碳酸锂报价表、矿业财报与行业研报的跨页表头、印章遮挡及时序错位，结合FastGPT表单节点状态机与下游校验节点，梳理私有化集成边界和日志排障路径。
+keywords: FastGPT, 能源金属, 营销内容与获客, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

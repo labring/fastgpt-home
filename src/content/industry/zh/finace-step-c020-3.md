@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c020-3
 page_type: 行业作业环节页
 article_section: 银行信贷
 is_part_of: FastGPT 技术中心
-meta_title: 商业地产贷款的压力测试租金、空置、利率和偿债现金流：哪一部分能交给系统
-meta_description: 商业地产贷款的压力测试租金、空置、利率和偿债现金流：哪一部分能交给系统：商业地产贷款的压力测试租金、空置、利率和偿债现金流：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 商业地产贷款、银行信贷、环节3
+meta_title: FastGPT商业地产贷款：压力测试租金工作流编排
+meta_description: 商业地产贷款压力测试涉及租赁合同、租金流水与估值报告的多源冲突。FastGPT工作流以DAG编排与交互节点挂起机制处理非标单据，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 商业地产贷款, 压力测试租金、空置、利率和偿债现金流, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

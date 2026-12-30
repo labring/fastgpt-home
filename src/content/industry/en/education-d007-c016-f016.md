@@ -3,10 +3,11 @@ title: Forms and User Interaction for School Safety Inspections and Incident Rep
 slug: /en/industry/education-d007-c016-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Forms | Review
-meta_description: Campus Safety: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Safety Hazard Triage
+meta_description: FastGPT field conflicts across scanned safety forms, formInput suspension semantics, downstream validation constraints, and log-driven regression closure.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Hazard Triage and Incident Reporting, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for School Safety Inspections and Incident Reporting: Trace Exceptions and Review Results

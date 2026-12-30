@@ -3,10 +3,11 @@ title: 科研成果登记与知识产权管理的进度记录与统计核对：�
 slug: /zh/industry/education-d006-c061-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 科研成果登记与知识产权管理｜工具调用·进度核对
-meta_description: 围绕科研成果登记与知识产权管理的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合成果登记表、专利交底书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研成果登记与知：工具调用插件实操
+meta_description: 聚焦成果登记表、专利交底书等单据的权属核对与转化合同条款评估，剖析FastGPT工具调用节点中toolChoice、functionCall与必填主键的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研成果登记与知识产权管理, 进度记录与统计核对, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 科研成果登记与知识产权管理的进度记录与统计核对：工具调用

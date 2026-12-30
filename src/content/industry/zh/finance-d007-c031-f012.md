@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c031-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化学制药收益率的模型接入与配置
-meta_description: 化学制药收益率的模型接入与配置：化学制药收益率的模型接入与配置，涵盖配置与验证建议
-keywords: 化学制药、收益率与行情日报播报、模型接入与配置
+meta_title: 化学制药收益率行情日报播报：FastGPT模型接入配置
+meta_description: 围绕临床试验报告、药企年报、专利文本与药典各论，拆解FastGPT语言、向量、重排模型绑定、上下文参数权衡及多源冲突日志排障，详解模型接入与配置参数约束与日志核验路径。
+keywords: FastGPT, 化学制药, 收益率与行情日报播报, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

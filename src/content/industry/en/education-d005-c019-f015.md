@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Course Selection, Timetables and Classroom A
 slug: /en/industry/education-d005-c019-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Retrieval | Versions
-meta_description: Course Scheduling: review retrieval for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Course Scheduling Records
+meta_description: Heterogeneous course-plan and classroom-ledger recall in FastGPT: searchMode, similarity, usingReRank, limit, and quoteMaxToken trade-offs with log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Classroom Resource Records, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Course Selection, Timetables and Classroom Allocation: Maintain Document Versions and Changes

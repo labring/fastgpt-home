@@ -4,11 +4,12 @@ slug: /en/industry/finance-d010-c063-f001
 page_type: Industry scenario page
 article_section: Bidding and Tender Reports
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Bid Rejection Item
-meta_description: HTTP Interfaces and External Systems for Bid Rejection Item Bidding
+meta_title: FastGPT HTTP Nodes for Failed Bid Tender Data Pipelines
+meta_description: Production-grade FastGPT architecture guide for failed bid tender workflows, covering unstructured announcement parsing, HTTP node execution boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Failed Bid Tender Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Bid Rejection Item Bidding

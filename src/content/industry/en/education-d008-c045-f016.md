@@ -3,10 +3,11 @@ title: Forms and User Interaction for Off-Campus Training Registration and Compl
 slug: /en/industry/education-d008-c045-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Forms | Access
-meta_description: Training Compliance: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Interactive Form Nodes for Off-Campus Training
+meta_description: Heterogeneous filing documents break form intake chains. FastGPT formInput state machines, downstream validation nodes, and runtime log verification close.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Off-Campus Training Compliance Filing and Penalty Response, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Off-Campus Training Registration and Compliance: Manage Authorized Access and External Services

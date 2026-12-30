@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c017-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光学光电子投研知识库建设的对话日志与审计
-meta_description: 光学光电子投研知识库建设的对话日志与审计：光学光电子投研知识库建设的对话日志与审计，涵盖配置与验证建议
-keywords: 光学光电子、投研知识库建设与治理、对话日志与审计
+meta_title: 光学光电子投研知识库建设治理：FastGPT对话日志审计
+meta_description: 拆解协会报告、企业简报、产能公示与专利公报的跨页表头、单位口径冲突，说明FastGPT对话审计接口分页、溯源标识与日志库取舍，并给出报文核验和回归方法。
+keywords: FastGPT, 光学光电子, 投研知识库建设与治理, FastGPT对话日志审计, chatId, pageSize
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

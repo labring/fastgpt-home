@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c028-f005
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Thermal Coal
-meta_description: Multi-turn Dialogue and Prompt Engineering for Thermal Coal Financing Daily Reports
+meta_title: FastGPT Multi-Turn Context and Prompt Architecture
+meta_description: Production-grade FastGPT architecture guide for thermal coal financing daily reports, covering cross-document data conflicts, context boundary controls.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Thermal Coal Financing Daily Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Thermal Coal Financing Daily Reports

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c092-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 消费电子融资日报的引用来源与溯源
-meta_description: 消费电子融资日报的引用来源与溯源：消费电子融资日报的引用来源与溯源，涵盖配置与验证建议
-keywords: 消费电子、融资日报、引用来源与溯源
+meta_title: 消费电子融资日报引用溯源与FastGPT知识库核验
+meta_description: 围绕原厂报价单、规格书、电商周报、专利文档的型号口径冲突，解析FastGPTquoteList引用链路、quoteMaxToken与limit权衡、空引用阻断及日志回归方法。
+keywords: FastGPT, 消费电子, 融资日报, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

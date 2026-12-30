@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c075-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 整车融资日报的工具调用与插件
-meta_description: 整车融资日报的工具调用与插件：整车融资日报的工具调用与插件，涵盖配置与验证建议。
-keywords: 整车、融资日报、工具调用与插件
+meta_title: 整车融资日报：FastGPT工具调用插件
+meta_description: 围绕车企公告、工信部公告、测试报告与财报，解析跨页表头、续航口径、销量口径冲突下的 FastGPT 工具调用、鉴权变量、沙盒插件与日志回归方法。
+keywords: FastGPT, 整车, 融资日报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

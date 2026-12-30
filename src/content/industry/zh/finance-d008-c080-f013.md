@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c080-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 服装家纺智能尽调报告的知识库检索与召回
-meta_description: 服装家纺智能尽调报告的知识库检索与召回：服装家纺智能尽调报告的知识库检索与召回，涵盖配置与验证建议
-keywords: 服装家纺、智能尽调报告、知识库检索与召回
+meta_title: 服装家纺智能尽调报告：FastGPT知识库召回
+meta_description: 围绕POS日报、供应链台账、报关单与行业报告的字段错位和口径冲突，拆解FastGPT混合检索、重排阈值、引用预算权衡及日志排障验证路径。
+keywords: FastGPT, 服装家纺, 智能尽调报告, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

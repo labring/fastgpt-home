@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for College Admissions and Application Placement: 
 slug: /en/industry/education-d002-c052-f009
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Tool Calls | Checks
-meta_description: College Admissions: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calls for Admissions Filing Reconciliation
+meta_description: Cross-table field conflicts in admissions plans and filing rules break template extraction. FastGPT tool calls, sandboxed plugins, and log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Filing Material Reconciliation and Discrepancy, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for College Admissions and Application Placement: Compare Documents and Locate Differences

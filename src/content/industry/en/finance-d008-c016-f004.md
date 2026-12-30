@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c016-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Photovoltaic Intelligent Due
-meta_description: Vector Models and Indexing for Photovoltaic Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Index Guide for Solar PV Due Diligence
+meta_description: Production FastGPT vector index architecture for solar PV due diligence: covers field conflict sources, dual-store mapping, field-level constraints.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Solar PV Intelligent Due Diligence Reports, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Photovoltaic Intelligent Due Diligence Reports

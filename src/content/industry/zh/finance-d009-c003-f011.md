@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c003-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专业连锁研报检索的文档解析与分块
-meta_description: 专业连锁研报检索的文档解析与分块：专业连锁研报检索的文档解析与分块，涵盖配置与验证建议
-keywords: 专业连锁、研报检索与问答、文档解析与分块
+meta_title: 专业连锁研报检索问答：FastGPT文档解析分块
+meta_description: 面向连锁门店报表、补货单、会员流水与商圈调研，解析跨页表头、单位混用与时序错位，结合FastGPT分块参数权衡、三态索引与日志报文核验给出排障路径。
+keywords: FastGPT, 专业连锁, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的资料版本与变更维护：对话�
 slug: /zh/industry/education-d005-c050-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜会话记录·版本维护
-meta_description: 围绕外籍教师聘任与课程安排的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT外籍教师聘任与课：对话日志审计实操
+meta_description: 外籍教师聘任涉及合同、许可、课表多源异构单据，对话日志审计需权衡chatId分页与detail溯源。本文剖析FastGPT日志接口参数约束、共库I/O争抢及故障定位路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 资料版本与变更维护, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 外籍教师聘任与课程安排的资料版本与变更维护：对话日志与审计

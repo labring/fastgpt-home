@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c029-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Packaging and Printing
-meta_description: Vector Models and Indexing for Packaging and Printing Marketing Content
+meta_title: FastGPT Vector Indexing for Packaging & Print Marketing
+meta_description: Production-grade FastGPT architecture guide for packaging print marketing content: multi-source document heterogeneity, dual-store index boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Packaging & Print Marketing Content, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Packaging and Printing Marketing Content

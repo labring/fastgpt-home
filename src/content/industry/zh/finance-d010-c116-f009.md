@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d010-c116-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 竞对报价竞价的引用来源与溯源
-meta_description: 竞对报价竞价的引用来源与溯源：竞对报价竞价的引用来源与溯源，涵盖配置与验证建议。
-keywords: 竞对报价、竞价与投标报告、引用来源与溯源
+meta_title: 竞对报价竞价引用来源与溯源机制及FastGPT落地实践
+meta_description: 围绕招标公告、中标公示、分项报价明细与第三方接口数据，解析跨页表头、主体别名、含税口径冲突下的FastGPT引用裁剪、空数组阻断与日志核验方案。
+keywords: FastGPT, 竞对报价, 竞价与投标报告, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

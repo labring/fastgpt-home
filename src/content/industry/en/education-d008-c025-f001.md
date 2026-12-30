@@ -3,10 +3,11 @@ title: HTTP Integrations for Graduate Education Process Management: Manage Autho
 slug: /en/industry/education-d008-c025-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | HTTP | Access
-meta_description: Graduate Education: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node Integration for Graduate Training Systems
+meta_description: FastGPT field-level conflicts, workflow HTTP node authentication binding, pagination idempotency constraints, and runtime verification for graduate training.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Process Management, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Graduate Education Process Management: Manage Authorized Access and External Services

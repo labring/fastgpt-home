@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c086-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 汽车服务智能尽调报告的文档解析与分块
-meta_description: 汽车服务智能尽调报告的文档解析与分块：汽车服务智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 汽车服务、智能尽调报告、文档解析与分块
+meta_title: 汽车服务智能尽调报告：FastGPT文档解析分块
+meta_description: 围绕主机厂报告、供应链报价、DMS售后日志与协会监测表，解析跨页错位、SKU口径冲突，权衡FastGPT分块参数并给出日志核验路径。
+keywords: FastGPT, 汽车服务, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

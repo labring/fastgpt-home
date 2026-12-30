@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c144-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding of Telecommunications Service Revenue
-meta_description: Sharing and Embedding of Telecommunications Service Revenue Yields
+meta_title: FastGPT Sharing & Embedding Guide for Telecom Yield Reports
+meta_description: Production FastGPT architecture guide for telecom service yield report sharing, covering source data conflicts, shareId/customUid/chatId parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Telecom Service Yield Report Sharing and Embedding, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding of Telecommunications Service Revenue Yields

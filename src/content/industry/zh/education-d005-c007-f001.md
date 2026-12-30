@@ -3,10 +3,11 @@ title: 中小学学籍建立与异动的资料版本与变更维护：HTTP 接�
 slug: /zh/industry/education-d005-c007-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学学籍建立与异动｜接口调用·版本维护
-meta_description: 围绕中小学学籍建立与异动的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合学籍档案、转学申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学学籍建立与：HTTP接口集成实操
+meta_description: 聚焦学籍档案、转学申请等单据在HTTP接口集成中的版本冲突与假成功识别，拆解FastGPT工作流参数约束与日志核验路径，提供可落地的排障与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学学籍建立与异动, 资料版本与变更维护, FastGPTHTTP接口集成, variables, Authorization
 ---
 
 # 中小学学籍建立与异动的资料版本与变更维护：HTTP 接口

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c113-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Baijiu Yield Rates
-meta_description: Conversation Logs and Auditing for Baijiu Yield Rates
+meta_title: FastGPT Audit Architecture for Baijiu Yield Reporting
+meta_description: Production-grade FastGPT v4.17.3-v4.18.0 audit architecture for baijiu yield reporting, covering multi-source document conflict handling, chatId-based checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Baijiu Yield Conversations, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Baijiu Yield Rates

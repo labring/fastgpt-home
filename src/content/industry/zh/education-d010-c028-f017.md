@@ -3,10 +3,11 @@ title: 职业院校专业设置备案的部署运维与应用交接：部署与�
 slug: /zh/industry/education-d010-c028-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校专业设置备案｜部署升级·运维交接
-meta_description: 围绕职业院校专业设置备案的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合专业设置备案表、人才需求论证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业院校专业备案部署升级：FastGPT私有化迁移与排障
+meta_description: 聚焦专业设置备案表与师资清单的跨版本升级，剖析FastGPT主服务、插件与OpenSandbox版本对齐、MONGODB_URI快照回滚及迁移任务手动触发顺序。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校专业设置备案, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 职业院校专业设置备案的部署运维与应用交接：部署与升级

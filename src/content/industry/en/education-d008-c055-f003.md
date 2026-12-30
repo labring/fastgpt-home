@@ -3,10 +3,11 @@ title: Sharing and Embedding for Adult College Entrance Applications and Admissi
 slug: /en/industry/education-d008-c055-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Sharing & Embeds | Access
-meta_description: Adult Admissions: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed Architecture for Enrollment Systems
+meta_description: Covers FastGPT share & web embed in enterprise workloads, detailing shareId constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Higher Education Enrollment and Admission Management, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Adult College Entrance Applications and Admissions: Manage Authorized Access and External Services

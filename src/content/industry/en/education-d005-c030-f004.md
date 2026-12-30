@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Vocational School Student Internships: Main
 slug: /en/industry/education-d005-c030-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Vector Indexes | Versions
-meta_description: Student Internships: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Internship Document Revisions
+meta_description: FastGPT cross-source field conflicts in internship agreements, training queue constraints under private deployment, index state machine checks, and recall score.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Internship Management Document Versions, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Vocational School Student Internships: Maintain Document Versions and Changes

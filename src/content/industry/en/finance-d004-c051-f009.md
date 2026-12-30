@@ -4,11 +4,12 @@ slug: /en/industry/finance-d004-c051-f009
 page_type: Industry scenario page
 article_section: Compliance and Internal Policy Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Penalty Case Compliance Citation Sources and Traceability
-meta_description: Penalty Case Compliance Citation Sources and Traceability
+meta_title: FastGPT Citation Traceability for Regulatory Penalty Case
+meta_description: Production engineering guide for FastGPT citation provenance in regulatory penalty compliance: cross-source field conflicts, quoteList traceability.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Regulatory Penalty Case FastGPT Deployments, FastGPT Citation Traceability, detail, responseData, enterprise RAG
 ---
 
 # Penalty Case Compliance Citation Sources and Traceability

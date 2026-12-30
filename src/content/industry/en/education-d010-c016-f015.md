@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Safety Inspections and Incident Repor
 slug: /en/industry/education-d010-c016-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Retrieval | Operations
-meta_description: Campus Safety: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for School Safety Reporting
+meta_description: Deploying FastGPT retrieval recall for school safety hazard and incident reporting: field conflicts, multi-source noise, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Hazard and Campus Incident Reporting, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Safety Inspections and Incident Reporting: Coordinate Operations and Application Handover

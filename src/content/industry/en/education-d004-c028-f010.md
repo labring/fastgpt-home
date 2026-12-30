@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Vocational College Program Registra
 slug: /en/industry/education-d004-c028-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Citations | Handover
-meta_description: Vocational Programs: review citations for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Vocational Program Filing
+meta_description: Engineering guide for FastGPT retrieval nodes in vocational program filing: cross-source field conflicts, quoteList output constraints, provenance object.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing Drafts, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Vocational College Program Registration: Draft Materials and Hand Over Responsibilities

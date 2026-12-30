@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c091-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 消费建材营销内容的向量模型与索引
-meta_description: 消费建材营销内容的向量模型与索引：消费建材营销内容的向量模型与索引，涵盖配置与验证建议
-keywords: 消费建材、营销内容与获客、向量模型与索引
+meta_title: 消费建材营销内容获客：FastGPT向量索引
+meta_description: 围绕产能价格周报、经销商台账与年报等单据，解析型号混写、口径冲突与时间错位下的FastGPT分块、向量索引链路、参数权衡及日志回归验证方法。
+keywords: FastGPT, 消费建材, 营销内容与获客, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

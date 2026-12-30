@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c113-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 白酒财报分析的引用来源与溯源
-meta_description: 白酒财报分析的引用来源与溯源：白酒财报分析的引用来源与溯源，涵盖配置与验证建议。
-keywords: 白酒、财报分析与报告生成、引用来源与溯源
+meta_title: 白酒财报分析引用来源与溯源的FastGPT落地方案
+meta_description: 聚焦券商研报、定期财报、协会报表、经销商周度监测与品鉴文档的口径冲突，拆解FastGPTquoteList空数组阻断、quoteMaxToken与limit配比及接口溯源核验。
+keywords: FastGPT, 白酒, 财报分析与报告生成, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

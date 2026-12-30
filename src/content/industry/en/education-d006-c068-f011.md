@@ -3,10 +3,11 @@ title: Database Connections and Operations for Journal Review, Proofreading and 
 slug: /en/industry/education-d006-c068-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Databases | Progress
-meta_description: Journal Editing: review databases for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Journal Review: Database Pools and Vector Recall
+meta_description: FastGPT private deployment for journal three-stage review: MongoDB, pgvector, and Redis pool limits, vector recall concurrency, backup alignment.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Three-Stage Review and Proofreading Quality Statistics, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Journal Review, Proofreading and Editorial Quality: Track Progress and Check Statistics

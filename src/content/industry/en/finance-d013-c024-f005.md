@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c024-f005
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Agrochemical
-meta_description: Multi-turn Dialogue and Prompt Engineering for Agrochemical Product Financing Daily Reports
+meta_title: FastGPT Multi-Turn Context Architecture for Agrochemical
+meta_description: Engineering guide for FastGPT multi-turn context governance, variable hardening, prompt assembly, and runtime verification for agrochemical financing daily.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Agrochemical Financing Daily Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Agrochemical Product Financing Daily Reports

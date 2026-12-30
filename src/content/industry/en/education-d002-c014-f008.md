@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Moral Education and Class Teacher Work:
 slug: /en/industry/education-d002-c014-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Workflows | Checks
-meta_description: Pastoral Education: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Moral Education
+meta_description: Field-level contract enforcement, DAG parameter trade-offs, and runtime log verification for FastGPT workflows reconciling moral education records.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Moral Education Records, FastGPT Workflow Orchestration, variables, responseData, enterprise RAG
 ---
 
 # Workflow Orchestration for School Moral Education and Class Teacher Work: Compare Documents and Locate Differences

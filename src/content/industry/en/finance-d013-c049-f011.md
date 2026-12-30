@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c049-f011
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Infrastructure
-meta_description: Document Parsing and Chunking for Infrastructure Construction Project Financing Daily Reports
+meta_title: FastGPT Document Chunking for Infrastructure Engineering
+meta_description: Production guide for FastGPT document parsing, chunking, and index state management for infrastructure engineering financing daily reports, with field.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Infrastructure Engineering Financing Daily Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Infrastructure Construction Project Financing Daily Reports

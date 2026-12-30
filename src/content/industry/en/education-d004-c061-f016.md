@@ -3,10 +3,11 @@ title: Forms and User Interaction for Research Outcome Registration and Intellec
 slug: /en/industry/education-d004-c061-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Forms | Handover
-meta_description: Research IP: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Research Output Registration
+meta_description: FastGPT form input nodes and interaction state machines for research output registration: field validation gaps, downstream verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Management, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Research Outcome Registration and Intellectual Property: Draft Materials and Hand Over Responsibilities

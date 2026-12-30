@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的问答受理与缺项补问：工作流编排
 slug: /zh/industry/education-d003-c066-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜工作流·缺项补问
-meta_description: 围绕学术期刊来稿初审的问答受理与缺项补问，说明工作流编排的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊来稿初审问答受理缺项补问：FastGPT工作流编排
+meta_description: 针对期刊初审中稿件、作者信息表与查重报告的多源核对痛点，剖析FastGPT工作流在确定性路由与交互挂起上的参数权衡，并给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 问答受理与缺项补问, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 学术期刊来稿初审的问答受理与缺项补问：工作流编排

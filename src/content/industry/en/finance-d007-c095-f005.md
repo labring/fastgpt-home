@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c095-f005
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Conversations and Prompt Engineering for Heating
-meta_description: Multi-turn Conversations and Prompt Engineering for Heating Industry Yield and Daily Reports
+meta_title: FastGPT Multi-Turn Context Design for Heat Yield Calculation
+meta_description: Production FastGPT architecture guidance for heat yield calculation: resolve heterogeneous time-series and settlement data conflicts, define chatId.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Heat Yield Calculation Workflows, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Conversations and Prompt Engineering for Heating Industry Yield and Daily Reports

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c044-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Commercial Property
-meta_description: Document Parsing and Chunking for Commercial Property Financial Report Analysis
+meta_title: FastGPT Document Chunking for Commercial Real Estate
+meta_description: Production-grade FastGPT architecture guide for commercial real estate financial analysis, covering cross-system field misalignment, server-side parsing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Real Estate Financial Statement Analysis, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Commercial Property Financial Report Analysis

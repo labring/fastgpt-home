@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Compulsory Education Dropout Prevention: Fi
 slug: /en/industry/education-d001-c009-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Vector Indexes | Evidence
-meta_description: Dropout Prevention: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Index Architecture for Dropout-Risk Retrieval
+meta_description: Field conflicts across dropout-risk ledgers erode index granularity. FastGPT chunking, multi-vector mapping, index state machines.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout-Risk Retrieval, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for Compulsory Education Dropout Prevention: Find Supporting Evidence

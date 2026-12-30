@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Student Awards, Financial Aid and Hardship As
 slug: /en/industry/education-d010-c022-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Upgrades | Operations
-meta_description: Student Financial Aid: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Upgrade Operations: Aid Eligibility Data Migration
+meta_description: Production guide for FastGPT upgrades in student aid eligibility systems: cross-source field conflicts, OpenSandbox and fastAgent alignment, queue lock.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Financial Aid Eligibility Workflows, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Student Awards, Financial Aid and Hardship Assessment: Coordinate Operations and Application Handover

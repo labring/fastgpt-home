@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的异常追溯与人工复核：对话日�
 slug: /zh/industry/education-d007-c030-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜会话记录·异常追溯
-meta_description: 围绕职业学校学生实习管理的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业学校学生实习管理：异常追溯人工对话日志审计
+meta_description: 针对实习协议、日志与考核表的多源冲突，剖析FastGPT对话审计接口中chatId、responseChatItemId与detail的工程约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 异常追溯与人工复核, FastGPT对话日志审计, chatId, responseChatItemId
 ---
 
 # 职业学校学生实习管理的异常追溯与人工复核：对话日志与审计

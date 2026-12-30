@@ -3,10 +3,11 @@ title: Workflow Orchestration for Compulsory Education Dropout Prevention: Draft
 slug: /en/industry/education-d004-c009-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Workflows | Handover
-meta_description: Dropout Prevention: review workflows for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT DAG Orchestration for Dropout Prevention Records
+meta_description: FastGPT DAG orchestration for dropout-prevention ledgers: multi-source field conflicts, interaction suspension, type contracts, silent no-op branches.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout Prevention Records, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Compulsory Education Dropout Prevention: Draft Materials and Hand Over Responsibilities

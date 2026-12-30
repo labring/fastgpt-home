@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c060-f001
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Engineering
-meta_description: HTTP Interfaces and External Systems for Engineering Consulting Financing Daily Reports
+meta_title: FastGPT HTTP Node Architecture for Engineering Consulting
+meta_description: Production-grade FastGPT workflow design for engineering consulting financing daily report integrations, covering HTTP node boundaries, private deployment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Engineering Consulting Financing Daily Report Integration, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Engineering Consulting Financing Daily Reports

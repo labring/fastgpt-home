@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c129-f012
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Financial Leasing
-meta_description: Model Integration and Configuration for Financial Leasing Intelligent Due Diligence Reports
+meta_title: Model Integration and Configuration for FastGPT-Powered
+meta_description: Production architecture guide for FastGPT deployment in financial leasing due diligence, covering heterogeneous input risk, model gateway configuration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, FastGPT-Powered Intelligent Due Diligence Reports in Financial, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Financial Leasing Intelligent Due Diligence Reports

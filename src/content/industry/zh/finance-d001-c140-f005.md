@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d001-c140-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 资金来源KYC 的多轮对话与提示词
-meta_description: 资金来源KYC 的多轮对话与提示词：资金来源KYC 的多轮对话与提示词，涵盖配置与验证建议
-keywords: 资金来源、KYC 与反洗钱资料核验、多轮对话与提示词
+meta_title: 资金来源KYC 反洗钱资料核验：FastGPT多轮对话编排
+meta_description: 围绕银行流水、纳税证明、资产权属与交易合同的字段冲突，拆解FastGPT记忆截取、变量固化及上下文污染权衡，给出日志排障与回归验证方法。
+keywords: FastGPT, 资金来源, KYC 与反洗钱资料核验, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

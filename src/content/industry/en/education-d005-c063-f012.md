@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Academic Misconduct Reports and Investi
 slug: /en/industry/education-d005-c063-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Parsing | Versions
-meta_description: Research Misconduct: review parsing for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Investigation Records
+meta_description: Heterogeneous misconduct case files break naive chunking. FastGPT parsing pipelines, chunkSize and chunkSplitter trade-offs, parsed-to-indexed state flow.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigation Records, FastGPT Document Chunking, trainingType, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Academic Misconduct Reports and Investigations: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for New Employee Onboarding and Training: M
 slug: /en/industry/education-d005-c040-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Parsing | Versions
-meta_description: Employee Onboarding: review parsing for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Onboarding Docs: Parsing, Chunking, Index States
+meta_description: Engineering guide to FastGPT parsing pipelines, chunkSize and chunkSplitter tuning, and parsed-to-indexed state control for versioned onboarding training.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Training Material Versioning, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for New Employee Onboarding and Training: Maintain Document Versions and Changes

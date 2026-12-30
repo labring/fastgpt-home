@@ -3,10 +3,11 @@ title: Context and Token Budgets for Research Project Annual Progress and Accept
 slug: /en/industry/education-d001-c060-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Context & Tokens | Evidence
-meta_description: Research Progress: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Token Budgeting for Research Acceptance Evidence
+meta_description: Covers FastGPT context & token budget in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Progress and Acceptance Evidence Retrieval in, FastGPT Context & Token Budget, maxContext, messages, enterprise RAG
 ---
 
 # Context and Token Budgets for Research Project Annual Progress and Acceptance: Find Supporting Evidence

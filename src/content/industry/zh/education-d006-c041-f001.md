@@ -3,10 +3,11 @@ title: 企业合规与安全培训的进度记录与统计核对：HTTP 接口
 slug: /zh/industry/education-d006-c041-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜接口调用·进度核对
-meta_description: 围绕企业合规与安全培训的进度记录与统计核对，说明HTTP 接口与外部系统的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业合规与安全培：HTTP接口集成实操
+meta_description: 聚焦合规培训课件、考试记录与整改通知的跨系统核对，剖析FastGPTHTTP节点参数绑定、假成功识别与分页幂等，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 进度记录与统计核对, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 企业合规与安全培训的进度记录与统计核对：HTTP 接口

@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Graduate Employment Contracts and
 slug: /en/industry/education-d001-c027-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Model Setup | Evidence
-meta_description: Graduate Destinations: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Configuration for Employment Contract
+meta_description: Heterogeneous employment documents require structured model integration in FastGPT. Configure language, embedding, and rerank models with precise context.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Employment Contract and Graduate Destination Statistics, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Graduate Employment Contracts and Destination Statistics: Find Supporting Evidence

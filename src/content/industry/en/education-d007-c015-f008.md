@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Mental Health Screening and Referrals: 
 slug: /en/industry/education-d007-c015-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Workflows | Review
-meta_description: Student Mental Health: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Mental Health Screening Workflow Architecture
+meta_description: Field contracts, DAG suspension semantics, and runtime type drift controls for FastGPT screening and referral workflows, with log-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening and Referral, FastGPT Workflow Orchestration, formInputResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for School Mental Health Screening and Referrals: Trace Exceptions and Review Results

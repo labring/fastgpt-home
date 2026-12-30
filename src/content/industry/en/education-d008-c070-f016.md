@@ -3,10 +3,11 @@ title: Forms and User Interaction for Academic Journal Business Partnerships: Ma
 slug: /en/industry/education-d008-c070-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Forms | Access
-meta_description: Journal Partnerships: review forms for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Nodes: Agreement Authorization Architecture
+meta_description: FastGPT form node architecture for journal cooperation agreements: cross-table field validation, suspended state recovery, dictionary alignment.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Cooperation Agreement Authorization and External Service, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Academic Journal Business Partnerships: Manage Authorized Access and External Services

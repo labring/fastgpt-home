@@ -3,10 +3,11 @@ title: Database Connections and Operations for Laboratory Hazardous Chemical Pur
 slug: /en/industry/education-d006-c065-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | Databases | Progress
-meta_description: Lab Chemicals: review databases for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hazardous Chemical Ledger Architecture
+meta_description: FastGPT storage architecture for hazardous chemical procurement and ledger reconciliation: MongoDB, pgvector, Redis queue locks, connection pool quotas.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Hazardous Chemical Procurement and Ledger Reconciliation, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Laboratory Hazardous Chemical Purchasing and Records: Track Progress and Check Statistics

@@ -3,10 +3,11 @@ title: 教师资格考试与认定的业务依据查询：上下文与 token
 slug: /zh/industry/education-d001-c056-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜上下文·依据查询
-meta_description: 围绕教师资格考试与认定的业务依据查询，说明上下文与 token的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT教师资格考试与认：上下文与Token实操
+meta_description: 针对教师资格认定中笔试面试成绩、普通话证书与体检表跨系统核验，剖析FastGPT的maxContext，拆解maxContext与messages参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 业务依据查询, FastGPT上下文与Token, maxContext, messages
 ---
 
 # 教师资格考试与认定的业务依据查询：上下文与 token

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d003-c014-f015
 page_type: Industry scenario page
 article_section: Insurance Claim First-Level Review
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Insurance Coverage Liability
-meta_description: Deployment and Upgrade for Insurance Coverage Liability Claim Initial Review
+meta_title: FastGPT Deployment and Upgrade Guide for Liability
+meta_description: Production-grade FastGPT architecture guide for liability insurance claims initial review, covering heterogeneous clause data governance, private cluster.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Liability Insurance Claims Initial Review, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Insurance Coverage Liability Claim Initial Review

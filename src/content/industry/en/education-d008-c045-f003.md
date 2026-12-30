@@ -3,10 +3,11 @@ title: Sharing and Embedding for Off-Campus Training Registration and Compliance
 slug: /en/industry/education-d008-c045-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Sharing & Embeds | Access
-meta_description: Training Compliance: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links and Embedding: Access Boundaries
+meta_description: FastGPT share and embed architecture for compliance filing: shareId scope, customUid callbacks, detail exposure, short-redirect headers, QPM quotas.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Filing and Penalty Response, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Off-Campus Training Registration and Compliance: Manage Authorized Access and External Services

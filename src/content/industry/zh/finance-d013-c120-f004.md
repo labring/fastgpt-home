@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c120-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 网络安全融资日报的向量模型与索引
-meta_description: 网络安全融资日报的向量模型与索引：网络安全融资日报的向量模型与索引，涵盖配置与验证建议
-keywords: 网络安全、融资日报、向量模型与索引
+meta_title: 网络安全融资日报：FastGPT向量索引
+meta_description: 围绕CVE详情、威胁情报告警与厂商公告的版本冲突，拆解FastGPT分块粒度、多向量映射及模型切换窗口期，给出日志核验与回归路径。
+keywords: FastGPT, 网络安全, 融资日报, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

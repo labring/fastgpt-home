@@ -3,10 +3,11 @@ title: 现代学徒制与订单班管理的资料版本与变更维护：工作�
 slug: /zh/industry/education-d005-c031-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 现代学徒制与订单班管理｜工作流·版本维护
-meta_description: 围绕现代学徒制与订单班管理的资料版本与变更维护，说明工作流编排的配置前提与核对动作，结合校企合作协议、订单班培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT现代学徒制与订单班管理：资料版本变更工作流编排
+meta_description: 聚焦校企协议与培养方案版本冲突，拆解FastGPT工作流编排中variables类型契约与selectResult分支稳定性，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 现代学徒制与订单班管理, 资料版本与变更维护, FastGPT工作流编排, variables, responseData
 ---
 
 # 现代学徒制与订单班管理的资料版本与变更维护：工作流编排

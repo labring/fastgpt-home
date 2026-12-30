@@ -3,10 +3,11 @@ title: 继续教育学时认定的部署运维与应用交接：对话日志与�
 slug: /zh/industry/education-d010-c038-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 继续教育学时认定｜会话记录·运维交接
-meta_description: 围绕继续教育学时认定的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合课程备案表、学习证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 继续教育学时认定部署运维应用交接：FastGPT对话日志审计
+meta_description: 聚焦继续教育学时认定单据核验与对话日志审计，剖析FastGPT分页接口参数权衡、共库I/O争抢与排障路径，提供可落地的部署交接验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 继续教育学时认定, 部署运维与应用交接, FastGPT对话日志审计, chatId, total
 ---
 
 # 继续教育学时认定的部署运维与应用交接：对话日志与审计

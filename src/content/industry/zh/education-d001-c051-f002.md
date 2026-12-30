@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的业务依据查询：上下文与 token
 slug: /zh/industry/education-d001-c051-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜上下文·依据查询
-meta_description: 围绕普通高考报名资格审核的业务依据查询，说明上下文与 token的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高考报名资格：上下文与Token实操
+meta_description: 聚焦高考报名资格审核中户籍学籍跨表冲突与脏数据，剖析FastGPT的maxContext、quoteMaxToken与maxResponse在长单据注入时的预算博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 业务依据查询, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 普通高考报名资格审核的业务依据查询：上下文与 token

@@ -3,10 +3,11 @@ title: 学术期刊经营合作管理的多语资料与术语处理：向量模�
 slug: /zh/industry/education-d009-c070-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊经营合作管理｜向量索引·多语术语
-meta_description: 围绕学术期刊经营合作管理的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合经营合作协议、广告审查表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊经营合作管理多语资料术语处理：FastGPT向量索引
+meta_description: 围绕学术期刊经营合作管理非标单据与跨表冲突，拆解FastGPT在向量模型与索引中的MONGODB_URI与PG_URL参数边界、内网权限控制及运行日志回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊经营合作管理, 多语资料与术语处理, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 学术期刊经营合作管理的多语资料与术语处理：向量模型与索引

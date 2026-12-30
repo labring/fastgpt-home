@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Kindergarten Play Activity Organization: Coo
 slug: /en/industry/education-d010-c002-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Retrieval | Operations
-meta_description: Kindergarten Play: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Knowledge Base Retrieval and Recall
+meta_description: Field conflicts across observation records and zone plans degrade recall. FastGPT multi-route retrieval, rerank thresholds, and quote budgets are profiled.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game Activity Operations, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Kindergarten Play Activity Organization: Coordinate Operations and Application Handover

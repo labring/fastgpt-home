@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c068-f015
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Investment Platform Yield
-meta_description: Deployment and Upgrade for Investment Platform Yield and Market Trend Daily Reports
+meta_title: FastGPT Deployment and Upgrade Guide for Investment
+meta_description: Covers FastGPT deployment & upgrades in enterprise workloads, detailing OpenSandbox constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Investment Platform Yield Reporting Workflows, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Investment Platform Yield and Market Trend Daily Reports

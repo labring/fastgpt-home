@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Peer Review Organization: Trace
 slug: /en/industry/education-d007-c067-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Chat Records | Review
-meta_description: Peer Review: review chat records for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Audit Trails for Peer Review Workflows
+meta_description: Field conflicts across review documents, chatId pagination and responseChatItemId traceability in FastGPT v4.17.3, plus log store isolation and regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Organizations, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Peer Review Organization: Trace Exceptions and Review Results

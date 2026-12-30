@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c035-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 医美营销内容的文档解析与分块
-meta_description: 医美营销内容的文档解析与分块：医美营销内容的文档解析与分块，涵盖配置与验证建议。
-keywords: 医美、营销内容与获客、文档解析与分块
+meta_title: 医美营销内容获客：FastGPT文档解析分块
+meta_description: 围绕医美临床日志、合规备案、白皮书、舆情与产品参数五类单据，拆解跨页表格、印章遮挡、俗称错字及跨源名称冲突下的FastGPT解析分块参数权衡、三态索引与排障核验。
+keywords: FastGPT, 医美, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

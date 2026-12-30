@@ -3,10 +3,11 @@ title: 研究生培养过程管理的问答受理与缺项补问：工具调用�
 slug: /zh/industry/education-d003-c025-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜工具调用·缺项补问
-meta_description: 围绕研究生培养过程管理的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT研究生培养过程管理：问答受理缺项工具调用插件
+meta_description: 围绕培养计划、开题报告、中期考核表与实践材料的跨源核对，拆解FastGPT工具调用节点必填主键锁死、工具描述语义撞车抑制与沙盒插件边界，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 研究生培养过程管理的问答受理与缺项补问：工具调用与插件

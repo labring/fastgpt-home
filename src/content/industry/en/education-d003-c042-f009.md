@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Corporate Sales and Product Training: Handle Q
 slug: /en/industry/education-d003-c042-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Tool Calls | Intake
-meta_description: Sales Training: review tool calls for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Invocation for Sales Training
+meta_description: Covers FastGPT tool calling & plugins in enterprise workloads, detailing functionCall constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Training Q&A, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Corporate Sales and Product Training: Handle Questions and Collect Missing Information

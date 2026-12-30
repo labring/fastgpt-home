@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c018-f005
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Optical
-meta_description: Multi-turn Dialogue and Prompt Engineering for Optical Module Intelligent Due Diligence Reports
+meta_title: FastGPT Multi-Turn Prompts for Optical Module Due Diligence
+meta_description: Production-grade FastGPT architecture guide for optical module due diligence, covering unstructured source data conflicts, context assembly boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Optical Module Due Diligence Workflows, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Optical Module Intelligent Due Diligence Reports

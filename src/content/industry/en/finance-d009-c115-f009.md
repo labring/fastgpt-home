@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c115-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Crop Farming Research
-meta_description: Citation Source and Traceability for Crop Farming Research Report Retrieval
+meta_title: FastGPT Citation Traceability for Crop Planting Research
+meta_description: Production architecture guide for FastGPT citation provenance in crop planting research, covering multi-source parsing risks, quoteList parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Crop Planting Research Retrieval in FastGPT, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Crop Farming Research Report Retrieval

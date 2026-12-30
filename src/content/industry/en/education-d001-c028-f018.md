@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Vocational College Program Registratio
 slug: /en/industry/education-d001-c028-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Reranking | Evidence
-meta_description: Vocational Programs: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Reranking for Vocational Program Filing
+meta_description: Field conflicts and heterogeneous OCR payloads degrade coarse retrieval for vocational program filing. FastGPT hybrid recall, Cross-Encoder reranking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing Verification, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Vocational College Program Registration: Find Supporting Evidence

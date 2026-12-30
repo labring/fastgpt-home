@@ -3,10 +3,11 @@ title: Forms and User Interaction for Academic Journal Business Partnerships: Dr
 slug: /en/industry/education-d004-c070-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Forms | Handover
-meta_description: Journal Partnerships: review forms for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Forms for Journal Cooperation Handover
+meta_description: Engineering guide to FastGPT formInput and userSelect nodes for journal cooperation documents: cross-table field conflicts, suspension state machines.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Cooperation Management, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Academic Journal Business Partnerships: Draft Materials and Hand Over Responsibilities

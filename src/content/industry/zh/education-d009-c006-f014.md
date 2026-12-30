@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的多语资料与术语处理：模�
 slug: /zh/industry/education-d009-c006-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜模型配置·多语术语
-meta_description: 围绕幼儿园办园行为与质量自评的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园办园行为与：模型接入配置实操
+meta_description: 聚焦自评报告与督导反馈的多语术语处理，剖析FastGPT五类模型绑定、maxContext与toolChoice权衡，给出日志核验与回归排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 多语资料与术语处理, FastGPT模型接入配置, maxContext, quoteMaxToken
 ---
 
 # 幼儿园办园行为与质量自评的多语资料与术语处理：模型接入与配置

@@ -3,10 +3,11 @@ title: 中小学课程表与课后服务排课的多语资料与术语处理：�
 slug: /zh/industry/education-d009-c010-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学课程表与课后服务排课｜文档解析·多语术语
-meta_description: 围绕中小学课程表与课后服务排课的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合总课表、教师任课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学排课多语资料分块：FastGPT参数与三态索引实战
+meta_description: 聚焦总课表与课后服务项目表的跨页表头、扫描印章与选课名单异构冲突，拆解FastGPTchunkSize与chunkSplitter切分博弈及parsed到indexed三态流转实操闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学课程表与课后服务排课, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 中小学课程表与课后服务排课的多语资料与术语处理：文档分块

@@ -3,10 +3,11 @@ title: Context and Token Budgets for School Teacher Training Credits: Compare Do
 slug: /en/industry/education-d002-c013-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Context & Tokens | Checks
-meta_description: Teacher Credits: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Token Budgets for Teacher Credit Verification
+meta_description: Field conflicts across training notices, credit forms, rosters, and certificates; FastGPT maxContext, quoteMaxToken, and maxResponse budget isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Teacher Training, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for School Teacher Training Credits: Compare Documents and Locate Differences

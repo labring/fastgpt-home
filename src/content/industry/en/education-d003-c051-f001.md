@@ -3,10 +3,11 @@ title: HTTP Integrations for College Entrance Exam Application Eligibility: Hand
 slug: /en/industry/education-d003-c051-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | HTTP | Intake
-meta_description: Entrance Exam Eligibility: review HTTP for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Node: Eligibility Review Q&A Acceptance
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Q&A Acceptance and Missing-Item Follow-Up in General, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for College Entrance Exam Application Eligibility: Handle Questions and Collect Missing Information

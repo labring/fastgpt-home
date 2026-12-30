@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Kindergarten Safety and Emergency Dril
 slug: /en/industry/education-d002-c005-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Permissions | Checks
-meta_description: Kindergarten Safety: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RBAC Data Isolation for Kindergarten Safety Document
+meta_description: FastGPT file-level authorization and data isolation for kindergarten safety document reconciliation: cross-document field conflicts, teamId and tmbId.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Document Reconciliation in FastGPT, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Kindergarten Safety and Emergency Drills: Compare Documents and Locate Differences

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for School Safety Inspections and Incident Reporti
 slug: /en/industry/education-d003-c016-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Tool Calls | Intake
-meta_description: Campus Safety: review tool calls for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Invocation for School Safety Intake
+meta_description: Field conflicts across safety documents, mandatory-key enforcement, tool description isolation, and log-driven regression for FastGPT intake workflows.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Hazard Triage and Campus Incident, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for School Safety Inspections and Incident Reporting: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的进度记录与统计核对：对话日志�
 slug: /zh/industry/education-d006-c039-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜会话记录·进度核对
-meta_description: 围绕考务组织与违纪处理的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT考务组织与违纪处理：进度记录统计对话日志审计
+meta_description: 针对考务手册、考场记录单与违纪事实记录的多源核对，剖析FastGPT对话审计接口按chatId分页拉取消息明细时total计量陷阱，详解对话日志与审计参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 进度记录与统计核对, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 考务组织与违纪处理的进度记录与统计核对：对话日志与审计

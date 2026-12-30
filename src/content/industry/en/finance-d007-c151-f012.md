@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c151-f012
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Railway and Highway
-meta_description: Model Access and Configuration for Railway and Highway Yield Rates: covering configuration and validation guidance.
+meta_title: FastGPT Model Configuration for Rail/Highway Yield Pipelines
+meta_description: Production FastGPT architecture guide for rail and highway yield reporting pipelines, covering multi-source document field alignment, model gateway.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Rail and Highway Yield Reporting Pipelines, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Railway and Highway Yield Rates

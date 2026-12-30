@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c068-f011
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Investment Platform
-meta_description: Document Parsing and Chunking for Investment Platform Research Report Retrieval
+meta_title: FastGPT Parsing & Chunking for Investment Research Retrieval
+meta_description: Covers non-standard research report document structures, FastGPT server-side parsing pipelines, three-state indexing, chunk parameter trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Investment Platform Research Report Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Investment Platform Research Report Retrieval

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c061-f011
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Construction Machinery
-meta_description: Document Parsing and Chunking for Construction Machinery Intelligent Due Diligence Reports
+meta_title: FastGPT Document Chunking for Heavy Equipment
+meta_description: Production FastGPT architecture guide for heavy equipment due diligence: parsing risks, chunking trade-offs, state machine semantics, field-level checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Heavy Equipment Intelligent Due Diligence Workflows, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Construction Machinery Intelligent Due Diligence Reports

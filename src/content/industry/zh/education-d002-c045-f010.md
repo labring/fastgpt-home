@@ -3,10 +3,11 @@ title: 校外培训合规备案与处罚应对的材料核对与差异定位：�
 slug: /zh/industry/education-d002-c045-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 校外培训合规备案与处罚应对｜引用溯源·材料核对
-meta_description: 围绕校外培训合规备案与处罚应对的材料核对与差异定位，说明引用来源与溯源的配置前提与核对动作，结合办学许可证、课程备案材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT校外培训合规备案：引用溯源实操
+meta_description: 针对办学许可证、课程备案、收费公示与整改报告的多源异构核对，剖析FastGPT检索节点quoteList输出、quoteMaxToken裁剪与limit配比。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 校外培训合规备案与处罚应对, 材料核对与差异定位, FastGPT引用溯源, quoteList, quoteMaxToken
 ---
 
 # 校外培训合规备案与处罚应对的材料核对与差异定位：引用溯源

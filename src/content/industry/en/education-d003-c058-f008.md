@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Project Task Agreement Signing: Handl
 slug: /en/industry/education-d003-c058-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Workflows | Intake
-meta_description: Research Agreements: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Task-Book Signing
+meta_description: FastGPT DAG orchestration for research task-book signing: cross-document field conflicts, variables type contracts, suspend/resume at interaction nodes.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Task-Book Signing, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Project Task Agreement Signing: Handle Questions and Collect Missing Information

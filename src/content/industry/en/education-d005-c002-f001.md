@@ -3,10 +3,11 @@ title: HTTP Integrations for Kindergarten Play Activity Organization: Maintain D
 slug: /en/industry/education-d005-c002-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | HTTP | Versions
-meta_description: Kindergarten Play: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Sync for Game Activity Document Versioning
+meta_description: Field conflicts, dirty data, and false-success handling in FastGPT HTTP request nodes syncing kindergarten game observation records, area activity plans.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game Activity Document Versioning and Change, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Kindergarten Play Activity Organization: Maintain Document Versions and Changes

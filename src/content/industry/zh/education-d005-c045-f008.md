@@ -3,10 +3,11 @@ title: 校外培训合规备案与处罚应对的资料版本与变更维护：�
 slug: /zh/industry/education-d005-c045-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 校外培训合规备案与处罚应对｜工作流·版本维护
-meta_description: 围绕校外培训合规备案与处罚应对的资料版本与变更维护，说明工作流编排的配置前提与核对动作，结合办学许可证、课程备案材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT校外培训合规备案：工作流编排实操
+meta_description: 聚焦办学许可证、课程备案材料等单据的版本冲突与脏数据，剖析FastGPT工作流编排中variables类型契约、交互节点挂起与分支路由的工程权衡，并给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 校外培训合规备案与处罚应对, 资料版本与变更维护, FastGPT工作流编排, variables, selectResult
 ---
 
 # 校外培训合规备案与处罚应对的资料版本与变更维护：工作流编排

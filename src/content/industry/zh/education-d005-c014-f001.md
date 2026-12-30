@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的资料版本与变更维护：HTTP 接�
 slug: /zh/industry/education-d005-c014-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜接口调用·版本维护
-meta_description: 围绕学校德育与班主任工作的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校德育与班主任：HTTP接口集成实操
+meta_description: 聚焦主题班会方案、综合素质记录等单据的版本变更与HTTP接口集成，剖析FastGPT工作流节点参数约束、假成功识别与分页幂等，提供日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 资料版本与变更维护, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 学校德育与班主任工作的资料版本与变更维护：HTTP 接口

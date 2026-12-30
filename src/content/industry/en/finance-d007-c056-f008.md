@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c056-f008
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Home Goods Profit Margin
-meta_description: Tool Calling and Plugins for Home Goods Profit Margin and Market Trend Daily Reporting
+meta_title: FastGPT Tool Calling for Home Goods Yield Data Pipelines
+meta_description: Covers multi-source home goods data schema drift, FastGPT functionCall governance, sandbox execution boundaries, and runtime verification for production.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Home Goods Yield Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Home Goods Profit Margin and Market Trend Daily Reporting

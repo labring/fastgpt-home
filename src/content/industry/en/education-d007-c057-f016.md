@@ -3,10 +3,11 @@ title: Forms and User Interaction for National Key Research and Development Appl
 slug: /en/industry/education-d007-c057-f016
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Forms | Review
-meta_description: National R&D Grants: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms for R&D Submission Traceability
+meta_description: FastGPT formInput suspension, code sandbox validation, and HTTP master-data checks for cross-document field conflicts, stale credentials.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National Key R&D Program Submissions, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for National Key Research and Development Applications: Trace Exceptions and Review Results

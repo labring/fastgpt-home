@@ -3,10 +3,11 @@ title: Sharing and Embedding for Research Project Annual Progress and Acceptance
 slug: /en/industry/education-d004-c060-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Sharing & Embeds | Handover
-meta_description: Research Progress: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links for Research Acceptance Dossiers
+meta_description: FastGPT share-link architecture for annual progress and acceptance dossiers: evidence-chain parsing failures, shareId and customUid callback controls.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Progress and Acceptance Dossiers, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Research Project Annual Progress and Acceptance: Draft Materials and Hand Over Responsibilities

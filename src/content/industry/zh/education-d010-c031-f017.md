@@ -3,10 +3,11 @@ title: 现代学徒制与订单班管理的部署运维与应用交接：部署�
 slug: /zh/industry/education-d010-c031-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 现代学徒制与订单班管理｜部署升级·运维交接
-meta_description: 围绕现代学徒制与订单班管理的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合校企合作协议、订单班培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 现代学徒制订单班管理部署升级：FastGPT私有化迁移与排障
+meta_description: 聚焦校企合作协议、师傅带徒记录等单据在私有化部署升级中的字段冲突与迁移风险，剖析FastGPT主服务与OpenSandbox版本对齐，详解部署与升级参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 现代学徒制与订单班管理, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 现代学徒制与订单班管理的部署运维与应用交接：部署与升级

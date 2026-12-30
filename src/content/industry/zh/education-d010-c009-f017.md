@@ -3,10 +3,11 @@ title: 义务教育控辍保学的部署运维与应用交接：部署与升级
 slug: /zh/industry/education-d010-c009-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 义务教育控辍保学｜部署升级·运维交接
-meta_description: 围绕义务教育控辍保学的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合辍学风险台账、劝返记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 义务教育控辍保学部署升级：FastGPT私有化迁移与排障
+meta_description: 控辍保学台账与学籍异动、考勤、家访数据跨表冲突频发，FastGPT私有化升级需对齐主服务、插件与OpenSandbox版本，手动触发迁移并核验日志报文。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 义务教育控辍保学, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 义务教育控辍保学的部署运维与应用交接：部署与升级

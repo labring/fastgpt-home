@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c123-f007
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Energy Metals Financing Daily
-meta_description: Workflow Orchestration for Energy Metals Financing Daily Reports
+meta_title: FastGPT Workflow Orchestration for Energy Metals Financing
+meta_description: Production-grade FastGPT architecture for energy metals financing daily reports: resolve heterogeneous source conflicts, enforce deterministic DAG routing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Energy Metals Financing Daily Reports, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Energy Metals Financing Daily Reports

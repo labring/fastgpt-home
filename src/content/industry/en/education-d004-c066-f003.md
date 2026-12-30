@@ -3,10 +3,11 @@ title: Sharing and Embedding for Initial Review of Academic Journal Submissions:
 slug: /en/industry/education-d004-c066-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Sharing & Embeds | Handover
-meta_description: Journal Submissions: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed for Journal Pre-Review Workflows
+meta_description: FastGPT field conflicts across heterogeneous submission documents, shareId and customUid identity checks, detail exposure limits, and log-driven regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Pre-Review Drafting and Responsibility Handover, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Initial Review of Academic Journal Submissions: Draft Materials and Hand Over Responsibilities

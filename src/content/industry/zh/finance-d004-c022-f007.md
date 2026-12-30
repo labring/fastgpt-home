@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d004-c022-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 内部制度合规的工作流编排
-meta_description: 内部制度合规的工作流编排：内部制度合规的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 内部制度、合规与内部制度问答、工作流编排
+meta_title: 内部制度合规问答的FastGPT工作流编排与冲突校验
+meta_description: 基于FastGPT面向制度正文、扫描件、审批单与监管指引的编号、生效日期、适用范围冲突，说明DAG路由、variables契约、交互挂起及日志报文回归方法。
+keywords: FastGPT, 内部制度, 合规与内部制度问答, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

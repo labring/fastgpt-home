@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的异常追溯与人工复核：知识库�
 slug: /zh/industry/education-d007-c030-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜知识检索·异常追溯
-meta_description: 围绕职业学校学生实习管理的异常追溯与人工复核，说明知识库检索与召回的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业学校学生实习管理：异常追溯人工知识库召回
+meta_description: 针对实习协议、日志与考核表的多源异构核对，剖析FastGPT检索链路中searchMode、similarity与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 异常追溯与人工复核, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 职业学校学生实习管理的异常追溯与人工复核：知识库检索与召回

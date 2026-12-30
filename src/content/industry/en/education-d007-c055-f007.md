@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Adult College Entrance Applicat
 slug: /en/industry/education-d007-c055-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Chat Records | Review
-meta_description: Adult Admissions: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Enrollment Traceability
+meta_description: FastGPT conversation audit for adult education enrollment: cross-source record reconciliation, paginated log retrieval, shared MongoDB I/O contention.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Education Enrollment and Admission Management, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Adult College Entrance Applications and Admissions: Trace Exceptions and Review Results

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c113-f007
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Baijiu Financial Report Analysis
-meta_description: Workflow Orchestration for Baijiu Financial Report Analysis
+meta_title: FastGPT Workflow Guide for Baijiu Financial Report Analysis
+meta_description: Production-grade FastGPT workflow architecture for baijiu financial report analysis, covering cross-document input risks, DAG orchestration boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Baijiu Financial Report Analysis on FastGPT, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Baijiu Financial Report Analysis

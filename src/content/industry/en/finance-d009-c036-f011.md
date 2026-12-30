@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c036-f011
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Semiconductor Industry
-meta_description: Document Parsing and Chunking for Semiconductor Industry Research Report Retrieval
+meta_title: FastGPT Document Chunking for Semiconductor Research
+meta_description: Covers FastGPT document chunking for Semiconductor Research Retrieval, detailing indexing constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Semiconductor Research Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Semiconductor Industry Research Report Retrieval

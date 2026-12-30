@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的材料起草与责任交接：表单�
 slug: /zh/industry/education-d004-c013-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜表单交互·起草交接
-meta_description: 围绕中小学教师培训学分管理的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学：表单交互编排实操
+meta_description: 聚焦学分认定表与参训名单跨表冲突，剖析FastGPT表单节点formInputResult传递与校验边界，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 中小学教师培训学分管理的材料起草与责任交接：表单与交互

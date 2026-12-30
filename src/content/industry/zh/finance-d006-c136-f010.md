@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c136-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 贵金属投研知识库建设的数据库与运维
-meta_description: 贵金属投研知识库建设的数据库与运维：贵金属投研知识库建设的数据库与运维，涵盖配置与验证建议
-keywords: 贵金属、投研知识库建设与治理、数据库与运维
+meta_title: 贵金属投研知识库建设治理：FastGPT数据库运维
+meta_description: 解析行情快照、持仓明细、供需平衡表与交割结算单的代码映射、口径冲突及遮挡断行问题，结合FastGPT连接池、向量召回并发与跨库备份权衡，给出日志排障路径。
+keywords: FastGPT, 贵金属, 投研知识库建设与治理, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

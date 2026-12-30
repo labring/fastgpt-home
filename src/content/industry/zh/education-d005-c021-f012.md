@@ -3,10 +3,11 @@ title: 学籍异动与毕业资格审核的资料版本与变更维护：文档�
 slug: /zh/industry/education-d005-c021-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 学籍异动与毕业资格审核｜文档解析·版本维护
-meta_description: 围绕学籍异动与毕业资格审核的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合休复学申请、转专业申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学籍异动与毕业资：文档解析分块实操
+meta_description: 聚焦休复学申请、转专业申请与毕业审核清单的跨表冲突，剖析FastGPT的chunkSize与chunkSplitter在扫描印章PDF、跨页表头中的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学籍异动与毕业资格审核, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 学籍异动与毕业资格审核的资料版本与变更维护：文档解析与分块

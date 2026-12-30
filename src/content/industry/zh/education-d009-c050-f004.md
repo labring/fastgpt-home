@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的多语资料与术语处理：向量�
 slug: /zh/industry/education-d009-c050-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜向量索引·多语术语
-meta_description: 围绕外籍教师聘任与课程安排的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT外籍教师聘任与课程安排：多语资料术语向量索引
+meta_description: 聚焦聘任合同与课程安排表的多语术语处理，剖析FastGPT分块粒度与多向量映射的召回精度权衡，给出索引重建窗口期盲区与缩写语义坍缩的排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 多语资料与术语处理, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 外籍教师聘任与课程安排的多语资料与术语处理：向量模型与索引

@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的异常追溯与人工�
 slug: /zh/industry/education-d007-c036-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜会话记录·异常追溯
-meta_description: 围绕专业技术人员职业资格考试报名审核的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：对话日志审计实操
+meta_description: 聚焦报名表与学历证明跨表冲突，剖析FastGPT对话日志接口的chatId分页与total计量边界，给出人工复核场景的日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 异常追溯与人工复核, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 专业技术人员职业资格考试报名审核的异常追溯与人工复核：日志审

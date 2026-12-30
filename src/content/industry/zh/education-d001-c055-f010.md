@@ -3,10 +3,11 @@ title: 成人高考报名与录取管理的业务依据查询：引用来源与�
 slug: /zh/industry/education-d001-c055-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 成人高考报名与录取管理｜引用溯源·依据查询
-meta_description: 围绕成人高考报名与录取管理的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合成人高考报名表、照顾加分材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 成人高考报名与录取管理业务依据查询：FastGPT引用溯源
+meta_description: 聚焦成人高考报名表、加分材料与录取名册的跨表字段冲突，剖析FastGPT检索节点quoteList与quoteMaxToken的工程制约，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成人高考报名与录取管理, 业务依据查询, FastGPT引用溯源, quoteList, detail
 ---
 
 # 成人高考报名与录取管理的业务依据查询：引用来源与溯源

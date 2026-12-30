@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d011-c071-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 指标口径终端内自然语言检索的工作流编排
-meta_description: 指标口径终端内自然语言检索的工作流编排：指标口径终端内自然语言检索的工作流编排，涵盖配置与验证建议
-keywords: 指标口径、终端内自然语言检索、工作流编排
+meta_title: 指标口径终端自然语言检索的FastGPT工作流编排实践
+meta_description: 围绕监管统计口径、内部指标登记与交易日志字段，拆解FastGPT多版本口径冲突、单位时间窗口错位下的DAG路由、variables契约及交互挂起机制，并给出日志排障与回归核验方法。
+keywords: FastGPT, 指标口径, 终端内自然语言检索, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

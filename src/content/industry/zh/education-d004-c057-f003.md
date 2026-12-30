@@ -3,10 +3,11 @@ title: 国家重点研发计划项目申报的材料起草与责任交接：分�
 slug: /zh/industry/education-d004-c057-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 国家重点研发计划项目申报｜分享嵌入·起草交接
-meta_description: 围绕国家重点研发计划项目申报的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合项目申报书、预算申报书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国家重点研发计划：分享与嵌入实操
+meta_description: 围绕国家重点研发计划项目申报材料起草与责任交接核心单据与跨表冲突，剖析FastGPT在shareId与customUid上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国家重点研发计划项目申报, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 国家重点研发计划项目申报的材料起草与责任交接：分享与嵌入

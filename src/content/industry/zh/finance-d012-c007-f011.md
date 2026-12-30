@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c007-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 乳制品营销内容的文档解析与分块
-meta_description: 乳制品营销内容的文档解析与分块：乳制品营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 乳制品、营销内容与获客、文档解析与分块
+meta_title: 乳制品营销内容获客：FastGPT文档解析分块
+meta_description: 围绕产销月报、季度财报、质检报告、现货报价与零售监测，梳理单位混用、印章遮挡、跨页表头及时间戳错位，结合FastGPT分块参数权衡与三态索引日志核验给出排障路径。
+keywords: FastGPT, 乳制品, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

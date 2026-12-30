@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c034-f014
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Medical Device Marketing Content
-meta_description: Forms and Interactions for Medical Device Marketing Content
+meta_title: FastGPT Interactive Form Nodes for Medical Device Marketing
+meta_description: Production-grade FastGPT architecture guide for medical device marketing lead capture, covering cross-source field conflicts, form state machine.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Medical Device Marketing Content, FastGPT Interactive Form Nodes, formInputResult, userSelect, enterprise RAG
 ---
 
 # Forms and Interactions for Medical Device Marketing Content

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c005-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 个护用品收益率的部署与升级
-meta_description: 个护用品收益率的部署与升级：个护用品收益率的部署与升级，涵盖配置与验证建议。。。
-keywords: 个护用品、收益率与行情日报播报、部署与升级
+meta_title: 个护用品收益率行情日报播报：FastGPT私有部署升级
+meta_description: 围绕备案文档、供应商白皮书、电商评价与检测报告，拆解FastGPT私有化部署、版本对齐、索引迁移及脏数据核对的参数权衡与日志排障验证。
+keywords: FastGPT, 个护用品, 收益率与行情日报播报, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Undergraduate Program Establishment and Adjust
 slug: /en/industry/education-d009-c017-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Workflows | Multilingual
-meta_description: Undergraduate Programs: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Program Configuration
+meta_description: Field conflicts and non-standard documents constrain FastGPT DAG orchestration for academic program setup: variables type contracts, selectResult routing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Program Configuration and Dynamic Adjustment, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Undergraduate Program Establishment and Adjustment: Handle Multilingual Materials and Terminology

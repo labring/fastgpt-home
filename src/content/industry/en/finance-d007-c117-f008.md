@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c117-f008
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calls and Plugins for Textile Manufacturing Yield Rates
-meta_description: Tool Calls and Plugins for Textile Manufacturing Yield Rates
+meta_title: FastGPT Tool Calling for Textile Yield Reporting
+meta_description: Covers FastGPT tool calling & plugins in enterprise workloads, detailing functionCall constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Textile Manufacturing Yield Reporting, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Textile Manufacturing Yield Rates

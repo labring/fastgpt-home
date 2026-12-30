@@ -3,10 +3,11 @@ title: 培训机构教务排课与消课的多语资料与术语处理：模型�
 slug: /zh/industry/education-d009-c044-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构教务排课与消课｜模型配置·多语术语
-meta_description: 围绕培训机构教务排课与消课的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合课表、消课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT培训机构教务排课：模型接入配置实操
+meta_description: 聚焦课表消课记录调课申请与课酬表的多源异构核对，剖析FastGPT五类模型绑定、maxContext与toolChoice权衡及索引重建边界，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构教务排课与消课, 多语资料与术语处理, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 培训机构教务排课与消课的多语资料与术语处理：模型接入与配置

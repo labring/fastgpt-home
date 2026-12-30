@@ -3,10 +3,11 @@ title: Forms and User Interaction for Daily Kindergarten Care Management: Handle
 slug: /en/industry/education-d003-c001-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Forms | Intake
-meta_description: Kindergarten Care: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Childcare Workflow: Form Input & Validation
+meta_description: Engineering guide for FastGPT workflows in childcare: formInput state machine, cross-document field conflicts, validation nodes, and regression testing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Daily Childcare Management, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Daily Kindergarten Care Management: Handle Questions and Collect Missing Information

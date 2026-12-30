@@ -3,10 +3,11 @@ title: Vector Models and Indexes for School Mental Health Screening and Referral
 slug: /en/industry/education-d001-c015-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Vector Indexes | Evidence
-meta_description: Student Mental Health: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Screening and Referral Evidence
+meta_description: Covers FastGPT vector indexing in enterprise workloads, detailing indexing constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening and Referral Evidence, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for School Mental Health Screening and Referrals: Find Supporting Evidence

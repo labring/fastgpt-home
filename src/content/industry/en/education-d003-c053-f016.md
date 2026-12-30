@@ -3,10 +3,11 @@ title: Forms and User Interaction for College Admissions Health Examination Orga
 slug: /en/industry/education-d003-c053-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Forms | Intake
-meta_description: Admissions Health Exams: review forms for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Intake for Admissions Physical Exams
+meta_description: FastGPT form intake architecture for admissions physical exams: cross-table field conflicts, formInput suspend-resume boundaries, downstream validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Admissions Physical Examinations, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for College Admissions Health Examination Organization: Handle Questions and Collect Missing Information

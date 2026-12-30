@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c132-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding of Computer Equipment Yield Data
-meta_description: Sharing and Embedding of Computer Equipment Yield Data
+meta_title: FastGPT Share and Embedding Architecture for Computer
+meta_description: Covers FastGPT share & web embed for Computer Equipment Yield Reporting, detailing shareId constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Computer Equipment Yield Reporting, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding of Computer Equipment Yield Data

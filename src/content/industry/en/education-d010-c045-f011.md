@@ -3,10 +3,11 @@ title: Database Connections and Operations for Off-Campus Training Registration 
 slug: /en/industry/education-d010-c045-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Databases | Operations
-meta_description: Training Compliance: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Compliance Deployment: Database and Operations
+meta_description: Field normalization, connection pool limits, and cross-store backup alignment for FastGPT compliance filing workloads, with log-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Filing and Enforcement Response, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Off-Campus Training Registration and Compliance: Coordinate Operations and Application Handover

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c152-f005
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Footwear
-meta_description: Multi-turn Dialogue and Prompt Engineering for Footwear Financing Daily Reports
+meta_title: FastGPT Footwear Financing Daily Report Orchestration Guide
+meta_description: Covers FastGPT multi-turn prompts for Footwear Financing Daily Reports, detailing messages constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Footwear Financing Daily Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Footwear Financing Daily Reports

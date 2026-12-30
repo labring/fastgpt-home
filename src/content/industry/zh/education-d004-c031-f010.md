@@ -3,10 +3,11 @@ title: 现代学徒制与订单班管理的材料起草与责任交接：引用�
 slug: /zh/industry/education-d004-c031-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 现代学徒制与订单班管理｜引用溯源·起草交接
-meta_description: 围绕现代学徒制与订单班管理的材料起草与责任交接，说明引用来源与溯源的配置前提与核对动作，结合校企合作协议、订单班培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT现代学徒制与订单班管理：材料起草责任引用溯源
+meta_description: 针对校企合作协议、订单班培养方案等单据的引用溯源难题，剖析FastGPT检索节点quoteList输出机制与quoteMaxToken、limit，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 现代学徒制与订单班管理, 材料起草与责任交接, FastGPT引用溯源, quoteList, detail
 ---
 
 # 现代学徒制与订单班管理的材料起草与责任交接：引用来源与溯源

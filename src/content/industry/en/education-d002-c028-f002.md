@@ -3,10 +3,11 @@ title: Context and Token Budgets for Vocational College Program Registration: Co
 slug: /en/industry/education-d002-c028-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Context & Tokens | Checks
-meta_description: Vocational Programs: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Tokens for Filing Verification
+meta_description: Token budgeting for cross-document filing verification in FastGPT: quoteMaxToken, maxContext, and maxResponse trade-offs, truncation failures.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing Verification in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Vocational College Program Registration: Compare Documents and Locate Differences

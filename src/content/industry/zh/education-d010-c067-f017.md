@@ -3,10 +3,11 @@ title: 同行评议组织的部署运维与应用交接：部署与升级
 slug: /zh/industry/education-d010-c067-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜部署升级·运维交接
-meta_description: 围绕同行评议组织的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议组织部署升级：FastGPT镜像编排与迁移时序
+meta_description: 面向学术期刊同行评议场景，剖析审稿邀请、意见与修改说明的跨单据冲突，详述FastGPT私有化集群升级中OpenSandbox与fastAgent版本对齐，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 同行评议组织的部署运维与应用交接：部署与升级

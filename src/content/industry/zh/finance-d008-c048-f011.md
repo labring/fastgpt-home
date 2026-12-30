@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c048-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 城商行智能尽调报告的文档解析与分块
-meta_description: 城商行智能尽调报告的文档解析与分块：城商行智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 城商行、智能尽调报告、文档解析与分块
+meta_title: 城商行智能尽调报告：FastGPT文档解析分块
+meta_description: 面向信贷台账、1104报表、征信档案与区域经济月报，拆解多级表头跨页、口径冲突、单位混用及废止条款并存下的FastGPT解析分块参数权衡、三态索引核验与日志排障路径。
+keywords: FastGPT, 城商行, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

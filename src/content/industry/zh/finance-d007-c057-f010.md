@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c057-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小家电收益率的数据库与运维
-meta_description: 小家电收益率的数据库与运维：小家电收益率的数据库与运维，涵盖配置与验证建议。。。
-keywords: 小家电、收益率与行情日报播报、数据库与运维
+meta_title: 小家电收益率行情日报播报：FastGPT数据库运维
+meta_description: 围绕产品参数、电商销售、检测认证、协会监测与投研报告，梳理型号错配、口径冲突及PDF脏数据治理，结合FastGPT连接池、向量召回与备份一致性给出排障验证方法。
+keywords: FastGPT, 小家电, 收益率与行情日报播报, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

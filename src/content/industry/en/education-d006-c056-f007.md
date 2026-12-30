@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Teacher Qualification Exams and
 slug: /en/industry/education-d006-c056-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Chat Records | Progress
-meta_description: Teacher Qualifications: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Teacher Certification Verification
+meta_description: Engineering guide to FastGPT conversation audit APIs for teacher certification: pagination limits, detail snapshots, log database isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Workflows, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Teacher Qualification Exams and Certification: Track Progress and Check Statistics

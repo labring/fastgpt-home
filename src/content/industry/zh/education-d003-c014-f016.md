@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的问答受理与缺项补问：表单与�
 slug: /zh/industry/education-d003-c014-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜表单交互·缺项补问
-meta_description: 围绕学校德育与班主任工作的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学校德育问答受理与缺项补问：FastGPT表单交互参数与排障
+meta_description: 针对德育与班主任工作中主题班会方案、家访记录等单据的问答受理，剖析FastGPT表单输入节点formInput与formInputResult的挂起恢复机制。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 问答受理与缺项补问, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 学校德育与班主任工作的问答受理与缺项补问：表单与交互

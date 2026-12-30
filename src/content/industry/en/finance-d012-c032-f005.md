@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c032-f005
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Chemical Raw
-meta_description: Multi-turn Dialogue and Prompt Engineering for Chemical Raw Material Marketing Content
+meta_title: FastGPT Multi-Turn Context Architecture for Chemical Raw
+meta_description: Production-grade FastGPT architecture guide for chemical raw material marketing: covers heterogeneous document conflicts, context window boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chemical Raw Material Marketing Workflows, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Chemical Raw Material Marketing Content

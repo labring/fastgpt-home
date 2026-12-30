@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c117-f008
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Textile Manufacturing
-meta_description: Tool Calling and Plugins for Textile Manufacturing Marketing Content
+meta_title: FastGPT Tool Calling Guide for Textile Marketing Workflows
+meta_description: Production-grade FastGPT architecture guide for textile marketing content pipelines, covering heterogeneous document parsing risks, dynamic authentication.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Textile Manufacturing Marketing Content, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Textile Manufacturing Marketing Content

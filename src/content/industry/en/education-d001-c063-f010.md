@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Academic Misconduct Reports and Inv
 slug: /en/industry/education-d001-c063-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Citations | Evidence
-meta_description: Research Misconduct: review citations for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Misconduct Investigations
+meta_description: Engineering guide to FastGPT citation provenance for misconduct case files: cross-document field conflicts, quoteList blocking, quoteMaxToken and limit.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigation Workflows in FastGPT, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Academic Misconduct Reports and Investigations: Find Supporting Evidence

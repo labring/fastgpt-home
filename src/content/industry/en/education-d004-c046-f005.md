@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Self-Funded Study Abroad Applicat
 slug: /en/industry/education-d004-c046-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Conversation | Handover
-meta_description: Study Abroad Services: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue for Study Abroad Drafting
+meta_description: FastGPT architecture guide for study abroad drafting: cross-document field conflicts, memory turn trade-offs, variables pinning, prompt assembly.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Study Abroad Application Drafting and Handover, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Self-Funded Study Abroad Application Services: Draft Materials and Hand Over Responsibilities

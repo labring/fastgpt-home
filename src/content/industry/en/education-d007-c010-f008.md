@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Timetables and After-School Scheduling:
 slug: /en/industry/education-d007-c010-f008
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Workflows | Review
-meta_description: School Timetables: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow: Timetable Exception Traceability & Review
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing selectResult constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Timetables and After-School Service Scheduling Workflows, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Timetables and After-School Scheduling: Trace Exceptions and Review Results

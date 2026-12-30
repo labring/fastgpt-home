@@ -3,10 +3,11 @@ title: Workflow Orchestration for Training Provider Scheduling and Lesson Record
 slug: /en/industry/education-d002-c044-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Workflows | Checks
-meta_description: Training Schedules: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Scheduling Reconciliation
+meta_description: Engineering guide for reconciling heterogeneous scheduling documents via FastGPT DAG workflows: field conflicts, type contracts, discrepancy nodes.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Material Reconciliation and Discrepancy Localization in Training, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Training Provider Scheduling and Lesson Records: Compare Documents and Locate Differences

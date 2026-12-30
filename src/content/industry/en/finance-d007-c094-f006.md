@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c094-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Refinery Yield Rates
-meta_description: Conversation Logging and Auditing for Refinery Yield Rates
+meta_title: FastGPT Audit Architecture for Refining Yield Workflows
+meta_description: Production FastGPT design guide for refining yield dialogue logs, covering cross-source field conflicts, paginated audit chains, storage I/O boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Refining Yield Dialogue Logs, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Refinery Yield Rates

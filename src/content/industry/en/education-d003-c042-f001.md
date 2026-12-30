@@ -3,10 +3,11 @@ title: HTTP Integrations for Corporate Sales and Product Training: Handle Questi
 slug: /en/industry/education-d003-c042-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | HTTP | Intake
-meta_description: Sales Training: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP API Integration for Enterprise Sales Product
+meta_description: FastGPT HTTP node for sales training Q&A: cross-table conflicts, auth headers, pagination, false-success detection, and log verification for production.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training Q&A Intake and, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Corporate Sales and Product Training: Handle Questions and Collect Missing Information

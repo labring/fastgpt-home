@@ -3,10 +3,11 @@ title: 期刊出版许可与年度核验的多语资料与术语处理：多轮�
 slug: /zh/industry/education-d009-c069-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊出版许可与年度核验｜多轮对话·多语术语
-meta_description: 围绕期刊出版许可与年度核验的多语资料与术语处理，说明多轮对话与提示词的配置前提与核对动作，结合期刊出版许可证、年度核验表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊出版许可与年：多轮对话编排实操
+meta_description: 基于FastGPT拆解许可证与核验表跨表字段冲突及扫描印章非标结构，用记忆轮数截取与全局变量固化主键，规避上下文污染，附日志报文定位与回归核验动作。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊出版许可与年度核验, 多语资料与术语处理, FastGPT多轮对话编排, messages, chatId
 ---
 
 # 期刊出版许可与年度核验的多语资料与术语处理：多轮对话与提示词

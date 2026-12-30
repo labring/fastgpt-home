@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c035-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 医美营销内容的表单与交互
-meta_description: 医美营销内容的表单与交互：医美营销内容的表单与交互，涵盖配置与验证建议。。。。。
-keywords: 医美、营销内容与获客、表单与交互
+meta_title: 医美营销内容获客：FastGPT表单交互编排
+meta_description: 围绕临床日志、备案文件、白皮书、舆情与产品参数冲突，拆解FastGPT表单挂起状态机、结果对象传递、下游校验及私有化集成排障路径。
+keywords: FastGPT, 医美, 营销内容与获客, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

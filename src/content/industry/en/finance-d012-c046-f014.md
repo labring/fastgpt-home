@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c046-f014
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Solid Waste Treatment Marketing
-meta_description: Forms and Interactions for Solid Waste Treatment Marketing Content: covering configuration and validation guidance.
+meta_title: FastGPT Form Interaction Architecture for Solid Waste
+meta_description: Production architecture guide for FastGPT form nodes, cross-source data alignment, and runtime verification for solid waste marketing lead intake workflows.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Solid Waste Marketing Lead Intake, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and Interactions for Solid Waste Treatment Marketing Content

@@ -3,10 +3,11 @@ title: Sharing and Embedding for Corporate Sales and Product Training: Draft Mat
 slug: /en/industry/education-d004-c042-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Sharing & Embeds | Handover
-meta_description: Sales Training: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed: Auth Boundaries and QPM Limits
+meta_description: Field conflicts in multi-source sales training documents, FastGPT share and embed auth boundaries under QPM quotas, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Training Handover, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Corporate Sales and Product Training: Draft Materials and Hand Over Responsibilities

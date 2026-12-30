@@ -3,10 +3,11 @@ title: 学籍异动与毕业资格审核的问答受理与缺项补问：工具�
 slug: /zh/industry/education-d003-c021-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 学籍异动与毕业资格审核｜工具调用·缺项补问
-meta_description: 围绕学籍异动与毕业资格审核的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合休复学申请、转专业申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学籍异动与毕业资：工具调用插件实操
+meta_description: 拆解休复学与毕业审核单据冲突，剖析FastGPT工具必填锁与缺项追问策略，给出日志核验与回归排障路径，拆解functionCall与toolChoice参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学籍异动与毕业资格审核, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 学籍异动与毕业资格审核的问答受理与缺项补问：工具调用与插件

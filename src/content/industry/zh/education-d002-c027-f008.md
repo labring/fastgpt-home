@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的材料核对与差异定位：�
 slug: /zh/industry/education-d002-c027-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜工作流·材料核对
-meta_description: 围绕高校就业签约与毕业去向统计的材料核对与差异定位，说明工作流编排的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校就业签约与毕：工作流编排实操
+meta_description: 围绕高校就业签约与毕业去向统计材料核对与差异定位核心单据与跨表冲突，剖析FastGPT在variables与selectResult上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 材料核对与差异定位, FastGPT工作流编排, variables, selectResult
 ---
 
 # 高校就业签约与毕业去向统计的材料核对与差异定位：工作流编排

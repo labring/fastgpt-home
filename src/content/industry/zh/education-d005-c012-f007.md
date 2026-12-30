@@ -3,10 +3,11 @@ title: 区县教研活动与听评课的资料版本与变更维护：对话日�
 slug: /zh/industry/education-d005-c012-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 区县教研活动与听评课｜会话记录·版本维护
-meta_description: 围绕区县教研活动与听评课的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合教研活动通知、听课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT区县教研活动与听评课：资料版本变更对话日志审计
+meta_description: 聚焦教研活动通知、听课记录与评课纪要的版本变更维护，剖析FastGPT对话审计接口中chatId、responseChatItemId、detail与total的工程制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 区县教研活动与听评课, 资料版本与变更维护, FastGPT对话日志审计, chatId, total
 ---
 
 # 区县教研活动与听评课的资料版本与变更维护：对话日志与审计

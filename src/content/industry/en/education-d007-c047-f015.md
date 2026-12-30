@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Pre-Departure Training and Overseas Safety: 
 slug: /en/industry/education-d007-c047-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Retrieval | Review
-meta_description: Study Abroad Safety: review retrieval for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for Pre-Departure Document Review
+meta_description: Field conflicts and recall noise in pre-departure documents, FastGPT retrieval parameter constraints under private deployment, per-object verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training and Overseas Safety Advisories, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Pre-Departure Training and Overseas Safety: Trace Exceptions and Review Results

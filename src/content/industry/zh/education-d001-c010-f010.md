@@ -3,10 +3,11 @@ title: 中小学课程表与课后服务排课的业务依据查询：引用来�
 slug: /zh/industry/education-d001-c010-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学课程表与课后服务排课｜引用溯源·依据查询
-meta_description: 围绕中小学课程表与课后服务排课的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合总课表、教师任课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学排课溯源：FastGPT引用数组与参数边界工程指南
+meta_description: 聚焦总课表与课后服务项目表的多源冲突，拆解FastGPT检索节点quoteList输出、quoteMaxToken裁剪与limit配比，给出空引用阻断与日志核验的落地路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学课程表与课后服务排课, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 中小学课程表与课后服务排课的业务依据查询：引用来源与溯源

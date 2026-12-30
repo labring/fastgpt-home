@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c126-f007
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Aviation Airport Financial
-meta_description: Workflow Orchestration for Aviation Airport Financial Report Analysis
+meta_title: FastGPT Workflow Guide for Airport Financial Report Analysis
+meta_description: Production architecture guidance for FastGPT workflows processing aviation airport financial reports, covering input conflict resolution, DAG scheduling.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Aviation Airport Financial Report Analysis, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Aviation Airport Financial Report Analysis

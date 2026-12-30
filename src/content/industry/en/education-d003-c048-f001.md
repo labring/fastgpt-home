@@ -3,10 +3,11 @@ title: HTTP Integrations for Sino-Foreign Education Establishment and Annual Rep
 slug: /en/industry/education-d003-c048-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | HTTP | Intake
-meta_description: Joint Education: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes: Filing Intake and Gap Follow-Up
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Filing and Annual Report, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Sino-Foreign Education Establishment and Annual Reports: Handle Questions and Collect Missing Information

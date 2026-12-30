@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c142-f008
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Tool Invocation and Plugins for ID Card KYC
-meta_description: Tool Invocation and Plugins for ID Card KYC
+meta_title: FastGPT Architecture Guide for ID Document KYC Tool
+meta_description: Production FastGPT architecture guide for ID KYC workflows: covers multi-source field conflict resolution, workflow tool node design, MCP authentication.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, ID Document KYC Tool Calling and Plugin, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Invocation and Plugins for ID Card KYC

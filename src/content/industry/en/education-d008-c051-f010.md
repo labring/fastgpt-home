@@ -3,10 +3,11 @@ title: Citations and Source Traceability for College Entrance Exam Application E
 slug: /en/industry/education-d008-c051-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Citations | Access
-meta_description: Entrance Exam Eligibility: review citations for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Exam Qualification Review
+meta_description: Engineering guide to FastGPT quoteList provenance for qualification review: cross-source field conflicts, similarity and quoteMaxToken trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, College Entrance Examination Qualification Review, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for College Entrance Exam Application Eligibility: Manage Authorized Access and External Services

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c117-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 纺织制造财报分析的工作流编排
-meta_description: 纺织制造财报分析的工作流编排：纺织制造财报分析的工作流编排，涵盖配置与验证建议。
-keywords: 纺织制造、财报分析与报告生成、工作流编排
+meta_title: 纺织制造财报分析的FastGPT工作流编排与多源单据校验
+meta_description: 围绕联合会月报、海关报关单、纺企公告与原料报价，拆解FastGPT跨页表头、编码口径和时间戳冲突，说明DAG变量契约、人工分支及日志回归方法，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 纺织制造, 财报分析与报告生成, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

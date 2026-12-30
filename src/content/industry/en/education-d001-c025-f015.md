@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Graduate Education Process Management: Find 
 slug: /en/industry/education-d001-c025-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Retrieval | Evidence
-meta_description: Graduate Education: review retrieval for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for Graduate Training Process
+meta_description: FastGPT retrieval for graduate training documents: cross-form field conflicts, non-standard materials, searchMode and budget trade-offs, plus log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Process Management, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Graduate Education Process Management: Find Supporting Evidence

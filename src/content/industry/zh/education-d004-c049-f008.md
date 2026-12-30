@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的材料起草与责任交接：工作�
 slug: /zh/industry/education-d004-c049-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜工作流·起草交接
-meta_description: 围绕国际学生招生与学籍管理的材料起草与责任交接，说明工作流编排的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国际学生招生与学籍管理：材料起草责任工作流编排
+meta_description: 围绕国际学生招生与学籍管理材料起草与责任交接核心单据与跨表冲突，剖析FastGPT在nodeId与variables上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 材料起草与责任交接, FastGPT工作流编排, nodeId, variables
 ---
 
 # 国际学生招生与学籍管理的材料起草与责任交接：工作流编排

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c002-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专业服务融资日报的向量模型与索引
-meta_description: 专业服务融资日报的向量模型与索引：专业服务融资日报的向量模型与索引，涵盖配置与验证建议
-keywords: 专业服务、融资日报、向量模型与索引
+meta_title: 专业服务融资日报：FastGPT向量索引
+meta_description: 面向研报、监管文件、公告、调研纪要与数据库导出表，拆解融资日报多源口径冲突下的FastGPT分块、向量索引同步、模型切换盲区及日志排障验证。
+keywords: FastGPT, 专业服务, 融资日报, FastGPT向量索引, MILVUS_ADDRESS, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

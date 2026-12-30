@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c056-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 家居用品收益率的部署与升级
-meta_description: 家居用品收益率的部署与升级：家居用品收益率的部署与升级，涵盖配置与验证建议。。。
-keywords: 家居用品、收益率与行情日报播报、部署与升级
+meta_title: 家居用品收益率行情日报播报：FastGPT私有部署升级
+meta_description: 围绕协会报告、产品手册、销售台账与海关通关单的字段冲突，拆解FastGPT私有化镜像编排、队列锁与索引迁移权衡，并给出日志核验和回滚验证路径。
+keywords: FastGPT, 家居用品, 收益率与行情日报播报, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

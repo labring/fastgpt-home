@@ -3,10 +3,11 @@ title: Forms and User Interaction for Pre-Departure Training and Overseas Safety
 slug: /en/industry/education-d003-c047-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Forms | Intake
-meta_description: Study Abroad Safety: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input and User Select Nodes for Pre-Departure
+meta_description: FastGPT formInput and userSelect nodes for pre-departure training: field conflict handling, state machine recovery, downstream validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Pre-Departure Training and Overseas Safety: Handle Questions and Collect Missing Information

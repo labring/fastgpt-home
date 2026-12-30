@@ -3,10 +3,11 @@ title: Sharing and Embedding for College Entrance Exam Application Eligibility: 
 slug: /en/industry/education-d004-c051-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Sharing & Embeds | Handover
-meta_description: Use sharing & embeds for material handover in Entrance Exam Eligibility. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed for Eligibility Review
+meta_description: Field conflicts and coarse sharing leak paths in exam eligibility review, plus FastGPT shareId, customUid, detail, and chatId constraints with log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Registration Eligibility Review, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for College Entrance Exam Application Eligibility: Draft Materials and Hand Over Responsibilities

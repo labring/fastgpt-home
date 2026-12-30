@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Research Outcome Registration and Intel
 slug: /en/industry/education-d009-c061-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Parsing | Multilingual
-meta_description: Research IP: review parsing for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Chunking for IP Records and Multilingual Terms
+meta_description: Chunking constraints for cross-page IP tables, sealed PDFs, and multilingual footnotes in FastGPT, with parsed, indexing, and indexed state verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Terminology and IP Records in FastGPT, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Research Outcome Registration and Intellectual Property: Handle Multilingual Materials and Terminology

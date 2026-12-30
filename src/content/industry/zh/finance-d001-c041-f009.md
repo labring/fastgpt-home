@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d001-c041-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 名单筛查KYC 的引用来源与溯源
-meta_description: 名单筛查KYC 的引用来源与溯源：名单筛查KYC 的引用来源与溯源，涵盖配置与验证建议
-keywords: 名单筛查、KYC 与反洗钱资料核验、引用来源与溯源
+meta_title: 名单筛查KYC 反洗钱资料核验：FastGPT引用溯源
+meta_description: 解析制裁全量包、增量包、PEP与涉恐名单的别名、国籍、证件字段冲突，结合FastGPT引用数组、截断与条数权衡，给出溯源核验与线上排障路径。
+keywords: FastGPT, 名单筛查, KYC 与反洗钱资料核验, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

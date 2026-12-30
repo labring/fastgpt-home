@@ -3,10 +3,11 @@ title: Workflow Orchestration for Public Vocational Skills Level Assessment: Mai
 slug: /en/industry/education-d005-c034-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Workflows | Versions
-meta_description: Skills Certification: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Vocational skills Level
+meta_description: FastGPT DAG engine handles cross-table field conflicts, non-standard payloads, and interactive suspension for vocational certification document versioning.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Level Certification, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Public Vocational Skills Level Assessment: Maintain Document Versions and Changes

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c032-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化学原料财报分析的工作流编排
-meta_description: 化学原料财报分析的工作流编排：化学原料财报分析的工作流编排，涵盖配置与验证建议。
-keywords: 化学原料、财报分析与报告生成、工作流编排
+meta_title: 化学原料财报分析报告生成：FastGPT工作流编排
+meta_description: 围绕报关单、MSDS、供应商报价与年报附注的字段冲突，拆解FastGPT DAG编排、variables契约、交互分支状态持久化及日志排障回归方法。
+keywords: FastGPT, 化学原料, 财报分析与报告生成, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

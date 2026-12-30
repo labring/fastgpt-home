@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c151-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 铁路公路收益率的表单与交互
-meta_description: 铁路公路收益率的表单与交互：铁路公路收益率的表单与交互，涵盖配置与验证建议。。。
-keywords: 铁路公路、收益率与行情日报播报、表单与交互
+meta_title: 铁路公路收益率行情日报播报：FastGPT表单交互编排
+meta_description: 聚焦年度运营报告、养护台账、招投标公示与政策文件的字段错位、印章遮挡和时序冲突，拆解FastGPT表单节点状态机、必填边界、主数据查验及日志回归方法。
+keywords: FastGPT, 铁路公路, 收益率与行情日报播报, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

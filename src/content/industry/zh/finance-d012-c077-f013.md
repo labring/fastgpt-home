@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c077-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 旅游景区营销内容的知识库检索与召回
-meta_description: 旅游景区营销内容的知识库检索与召回：旅游景区营销内容的知识库检索与召回，涵盖配置与验证建议
-keywords: 旅游景区、营销内容与获客、知识库检索与召回
+meta_title: 旅游景区营销内容获客：FastGPT知识库召回
+meta_description: 围绕景区运营日报、客流月报、OTA点评、维护日志与政策公告，拆解口径冲突、废止条款及脏数据治理，结合FastGPT检索参数权衡与日志核验方法。
+keywords: FastGPT, 旅游景区, 营销内容与获客, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

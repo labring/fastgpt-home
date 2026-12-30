@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c082-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Aquaculture Intelligent Due
-meta_description: Vector Models and Indexing for Aquaculture Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Aquaculture Due Diligence
+meta_description: Covers heterogeneous aquaculture document field drift, FastGPT vector index trade-offs, chunking constraints, and runtime verification for production.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Smart Aquaculture Due Diligence Workflows, FastGPT Vector Indexing, PG_URL, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Aquaculture Intelligent Due Diligence Reports

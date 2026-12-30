@@ -3,10 +3,11 @@ title: HTTP Integrations for School Mental Health Screening and Referrals: Track
 slug: /en/industry/education-d006-c015-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | HTTP | Progress
-meta_description: Student Mental Health: review HTTP for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Screening and Referral Architecture
+meta_description: FastGPT cross-system field conflicts, non-standard payload parsing, HTTP node auth binding, pagination cursors, referral status write-back.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening and Referral, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for School Mental Health Screening and Referrals: Track Progress and Check Statistics

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c048-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 城商行融资日报的工具调用与插件
-meta_description: 城商行融资日报的工具调用与插件：城商行融资日报的工具调用与插件，涵盖配置与验证建议
-keywords: 城商行、融资日报、工具调用与插件
+meta_title: 城商行融资日报：FastGPT工具调用插件
+meta_description: 围绕信贷台账、1104报表、征信档案与区域经济月报，拆解FastGPT工具调用链路、必填参数约束、沙盒额度及动态鉴权的工程权衡与日志排障方法。
+keywords: FastGPT, 城商行, 融资日报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Technical College Program Manag
 slug: /en/industry/education-d005-c032-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Chat Records | Versions
-meta_description: Technical Colleges: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Audit for Academic Records
+meta_description: Audit trail design for FastGPT conversation logs in technical college records: chatId pagination, detail snapshots, responseChatItemId tracing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Technical College Academic Records, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Technical College Program Management: Maintain Document Versions and Changes

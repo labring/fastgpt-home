@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Research Outcome Registration and
 slug: /en/industry/education-d004-c061-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Conversation | Handover
-meta_description: Research IP: review conversation for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Multi-Turn Dialogue for IP Management
+meta_description: Engineering guide for FastGPT multi-turn dialogue in research output registration and IP management: cross-table ownership conflicts, memory window.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Management, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Research Outcome Registration and Intellectual Property: Draft Materials and Hand Over Responsibilities

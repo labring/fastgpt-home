@@ -3,10 +3,11 @@ title: Workflow Orchestration for National Key Research and Development Applicat
 slug: /en/industry/education-d009-c057-f008
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Workflows | Multilingual
-meta_description: National R&D Grants: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Multilingual Grant
+meta_description: Engineering constraints for FastGPT DAG workflows verifying grant applications: type contracts, branch routing, sandbox limits, and regression testing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Grant Application Verification, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for National Key Research and Development Applications: Handle Multilingual Materials and Terminology

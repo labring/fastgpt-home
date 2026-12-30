@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Adult College Entrance Applications and Adm
 slug: /en/industry/education-d009-c055-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Vector Indexes | Multilingual
-meta_description: Adult Admissions: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Enrollment Document Pipelines
+meta_description: Chunking constraints, multi-vector mapping, and index state transitions in FastGPT for enrollment and admission records, with log-level verification paths.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Higher Education Enrollment and Admission, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Adult College Entrance Applications and Admissions: Handle Multilingual Materials and Terminology

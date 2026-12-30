@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Corporate Sales and Product Training: Draft 
 slug: /en/industry/education-d004-c042-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Retrieval | Handover
-meta_description: Sales Training: review retrieval for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval and Recall for Enterprise Sales Product
+meta_description: FastGPT field conflicts and retrieval noise across sales training documents, multi-route recall trade-offs with similarity, limit, quoteMaxToken and usingReRank.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Corporate Sales and Product Training: Draft Materials and Hand Over Responsibilities

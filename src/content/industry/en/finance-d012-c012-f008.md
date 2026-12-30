@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c012-f008
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Residential Development
-meta_description: Tool Calling and Plugins for Residential Development Marketing Content
+meta_title: FastGPT Tool Calling and Plugin Architecture
+meta_description: Production FastGPT architecture guide for residential real estate marketing content pipelines, covering heterogeneous document field conflicts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Residential Real Estate Marketing Content Pipelines, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Residential Development Marketing Content

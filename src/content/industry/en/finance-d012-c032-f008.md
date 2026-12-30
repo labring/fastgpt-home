@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c032-f008
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Chemical Raw Material
-meta_description: Tool Calling and Plugins for Chemical Raw Material Marketing Content
+meta_title: FastGPT Tool Calling Guide for Chemical Marketing Content
+meta_description: Production-grade FastGPT architecture guidance for chemical raw material marketing workflows, covering field conflict mitigation, functionCall decision.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chemical Raw Material Marketing Content, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Chemical Raw Material Marketing Content

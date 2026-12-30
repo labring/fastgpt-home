@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c005-f012
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Personal Care Product
-meta_description: Model Access and Configuration for Personal Care Product Smart Due Diligence Reports
+meta_title: FastGPT Model Configuration for Smart Due Diligence Reports
+meta_description: Production architecture guidance for FastGPT model gateway routing, parameter boundaries, evidence validation, and fault diagnosis for personal care.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Smart Due Diligence Reports on Personal Care, FastGPT Model Configuration, quoteMaxToken, maxContext, enterprise RAG
 ---
 
 # Model Access and Configuration for Personal Care Product Smart Due Diligence Reports

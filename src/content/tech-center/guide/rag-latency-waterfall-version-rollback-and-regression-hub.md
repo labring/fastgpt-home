@@ -9,6 +9,7 @@ meta_description: FastGPT商业版在性能分析中按知识库搜索耗时趋�
 delivery_metadata: {"source_front_matter":{"task_id":"W23-hub-03","article_id":"W23-hub-03-zh","language":"zh","content_type":"hub","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"rag-latency-waterfall-version-rollback-and-regression-hub","source_file":"聚合导航-W23/中文/W23-hub-03-zh.md","sha256":"296537cab05d6e9757692493a2de2a7a0df649b6f24d127af8775e1347169a0e","meta_title":"FastGPT可观测性与受控发布入口","meta_description":"FastGPT商业版在性能分析中按知识库搜索耗时趋势、失败率与抽样瀑布图定位瓶颈，社区版经接口返回节点耗时，并含提示词灰度回滚与差评会话回归测试。","suggested_path":"/guide/rag-latency-waterfall-version-rollback-and-regression-hub","length":"1365","length_unit":"叙述汉字"},"editorial_notes":["**来源说明**：本文《FastGPT运行可观测性与受控发布入口：检索阶段耗时瀑布图、提示词灰度回滚与差评会话回归测试》依据 FastGPT v4.18.3 对应官方文档及官方发布资料于 2026-12-21 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, 检索耗时瀑布图, RAG性能排查, 工作流版本回滚, 差评会话回归, 本地知识库
 ---
 
 # FastGPT运行可观测性与受控发布入口：检索阶段耗时瀑布图、提示词灰度回滚与差评会话回归测试

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c033-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding of Chemical Fiber Yield and Market
-meta_description: Sharing and Embedding of Chemical Fiber Yield and Market Data
+meta_title: FastGPT Architecture for Chemical Fiber Yield Report
+meta_description: Production-grade FastGPT architecture guide for chemical fiber yield daily reports, covering cross-source data definition conflicts, shareId/customUid.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chemical Fiber Yield Report Sharing and Embedding, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding of Chemical Fiber Yield and Market Data

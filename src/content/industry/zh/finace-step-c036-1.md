@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c036-1
 page_type: 行业作业环节页
 article_section: 信托
 is_part_of: FastGPT 技术中心
-meta_title: 标准化证券投资类资产管理信托的将信托合同投资范围和限制转成交易控制：哪一部分能交给系统
-meta_description: 标准化证券投资类资产管理信托的将信托合同投资范围和限制转成交易控制：哪一部分能交给系统
-keywords: 标准化证券投资类资产管理信托、信托、环节1
+meta_title: FastGPT标准化证券投资类：工作流编排实操
+meta_description: 解析信托合同条款与投决指令非标对齐时，FastGPT工作流在确定性路由、variables类型契约与受控回流上的工程权衡，并给出日志级排障与回归验证方法。
+keywords: FastGPT, 标准化证券投资类资产管理信托, 将信托合同投资范围和限制转成交易控制, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

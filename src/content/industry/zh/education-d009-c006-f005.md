@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的多语资料与术语处理：多�
 slug: /zh/industry/education-d009-c006-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜多轮对话·多语术语
-meta_description: 围绕幼儿园办园行为与质量自评的多语资料与术语处理，说明多轮对话与提示词的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园办园质量自评多轮对话：FastGPT记忆轮数与变量固化
+meta_description: 针对自评报告与整改计划跨单据核对，剖析FastGPT记忆轮数截取与variables固化主键的权衡，给出日志定位与回归验证方法，详解多轮对话与提示词参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 多语资料与术语处理, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 幼儿园办园行为与质量自评的多语资料与术语处理：多轮对话

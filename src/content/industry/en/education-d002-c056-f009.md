@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Teacher Qualification Exams and Certification:
 slug: /en/industry/education-d002-c056-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Tool Calls | Checks
-meta_description: Teacher Qualifications: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Certification Material Verification
+meta_description: Field-level conflict resolution for heterogeneous certification documents on FastGPT: tool node parameter constraints, OpenSandbox execution boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Material Verification, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Teacher Qualification Exams and Certification: Compare Documents and Locate Differences

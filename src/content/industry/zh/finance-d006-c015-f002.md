@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c015-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 储能投研知识库建设的上下文与 token
-meta_description: 储能投研知识库建设的上下文与 token：储能投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 储能、投研知识库建设与治理、上下文与 token
+meta_title: 储能投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕电芯测试报告、运维日志、可研与政策条款，解析扫描件错行、单位基准冲突及废止版本召回，结合FastGPTmaxContext，详解上下文与 token参数约束与日志核验路径。
+keywords: FastGPT, 储能, 投研知识库建设与治理, FastGPT上下文与Token, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

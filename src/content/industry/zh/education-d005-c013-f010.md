@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的资料版本与变更维护：引用�
 slug: /zh/industry/education-d005-c013-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜引用溯源·版本维护
-meta_description: 围绕中小学教师培训学分管理的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学分管理：资料版本变更引用溯源
+meta_description: 针对中小学教师培训学分管理中培训通知、学分认定表与证书扫描件的跨表冲突，剖析FastGPT检索节点quoteList空数组阻断，详解引用来源与溯源参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 资料版本与变更维护, FastGPT引用溯源, quoteMaxToken, similarity
 ---
 
 # 中小学教师培训学分管理的资料版本与变更维护：引用来源与溯源

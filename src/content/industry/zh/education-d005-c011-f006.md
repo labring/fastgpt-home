@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的资料版本与变更维护：定时任务�
 slug: /zh/industry/education-d005-c011-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜任务触发·版本维护
-meta_description: 围绕中小学考试命题阅卷的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学考试命题阅卷资料版本变更维护：FastGPT定时工作流
+meta_description: 聚焦双向细目表与评分细则的版本漂移，拆解FastGPT定时触发链路中variables批次游标、toolChoice直出取舍与responseData幂等核验，附日志级排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 中小学考试命题阅卷的资料版本与变更维护：定时任务与自动化

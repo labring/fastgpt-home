@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c052-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 多元控股研报检索的工具调用与插件
-meta_description: 多元控股研报检索的工具调用与插件：多元控股研报检索的工具调用与插件，涵盖配置与验证建议
-keywords: 多元控股、研报检索与问答、工具调用与插件
+meta_title: 多元控股研报检索问答：FastGPT工具调用插件
+meta_description: 面向子公司财报、合并报表、跨板块研报与监管文件，拆解FastGPT工具调用链路、必填参数约束、动态鉴权、沙盒边界及日志排障验证方法。
+keywords: FastGPT, 多元控股, 研报检索与问答, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

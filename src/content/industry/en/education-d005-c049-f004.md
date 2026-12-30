@@ -3,10 +3,11 @@ title: Vector Models and Indexes for International Student Admissions and Enroll
 slug: /en/industry/education-d005-c049-f004
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Vector Indexes | Versions
-meta_description: International Students: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Index for International Student Records
+meta_description: Field conflicts and semantic collapse in multi-source student documents. FastGPT index chain constraints, chunking, rebuild windows.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Student Admissions and Enrollment Records, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for International Student Admissions and Enrollment Records: Maintain Document Versions and Changes

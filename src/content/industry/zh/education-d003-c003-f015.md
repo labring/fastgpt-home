@@ -3,10 +3,11 @@ title: 幼儿园卫生保健与膳食管理的问答受理与缺项补问：检�
 slug: /zh/industry/education-d003-c003-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园卫生保健与膳食管理｜知识检索·缺项补问
-meta_description: 围绕幼儿园卫生保健与膳食管理的问答受理与缺项补问，说明知识库检索与召回的配置前提与核对动作，结合膳食食谱、食品留样记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园卫生保健与：知识库召回实操
+meta_description: 聚焦膳食留样、消毒与健康检查台账的跨表冲突，拆解FastGPT混合检索中searchMode、similarity、limit与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园卫生保健与膳食管理, 问答受理与缺项补问, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 幼儿园卫生保健与膳食管理的问答受理与缺项补问：检索召回

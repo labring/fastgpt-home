@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Timetables and After-School Schedulin
 slug: /en/industry/education-d009-c010-f015
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Retrieval | Multilingual
-meta_description: School Timetables: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for Curriculum Scheduling Corpora
+meta_description: Cross-source field conflicts in curriculum and after-school scheduling corpora, FastGPT hybrid retrieval parameter trade-offs, per-document threshold.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Curriculum and After-School Scheduling Corpora, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Timetables and After-School Scheduling: Handle Multilingual Materials and Terminology

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c100-f005
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Property
-meta_description: Multi-turn Dialogue and Prompt Engineering for Property Management Financing Daily Reports
+meta_title: FastGPT Multi-Turn Prompt Architecture for Property
+meta_description: Production engineering guide for FastGPT multi-turn context assembly, structured variable binding, and runtime verification for property management.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Property Management Financing Daily Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Property Management Financing Daily Reports

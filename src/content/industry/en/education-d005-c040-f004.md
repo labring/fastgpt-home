@@ -3,10 +3,11 @@ title: Vector Models and Indexes for New Employee Onboarding and Training: Maint
 slug: /en/industry/education-d005-c040-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Vector Indexes | Versions
-meta_description: Employee Onboarding: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Onboarding Corpus Versioning and Index Lifecycle
+meta_description: FastGPT field conflicts across onboarding documents, chunking trade-offs for defaultToken and maxToken, index queue state transitions, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Corpus Versioning and Change Maintenance in, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for New Employee Onboarding and Training: Maintain Document Versions and Changes

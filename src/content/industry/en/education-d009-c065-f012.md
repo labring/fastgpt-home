@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Laboratory Hazardous Chemical Purchasin
 slug: /en/industry/education-d009-c065-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | Parsing | Multilingual
-meta_description: Lab Chemicals: review parsing for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Document Chunking for Hazardous Chemical Procurement
+meta_description: Engineering guide for parsing and chunking scanned procurement documents in FastGPT: chunkSplitter, chunkSize, trainingType, parsed/indexed states.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Hazardous Chemical Procurement and Ledger Reconciliation, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Laboratory Hazardous Chemical Purchasing and Records: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: Forms and User Interaction for Kindergarten and Family Communication: Man
 slug: /en/industry/education-d008-c004-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Forms | Access
-meta_description: Family Communication: review forms for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Interactive Form Nodes for Kindergarten Home-School
+meta_description: Engineering guide for FastGPT formInput nodes in kindergarten home-school communication: cross-table field conflicts, non-standard payload parsing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Kindergarten and Family Communication: Manage Authorized Access and External Services

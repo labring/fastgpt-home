@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c041-f015
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for List Screening KYC
-meta_description: Deployment and Upgrade for List Screening KYC
+meta_title: FastGPT KYC Sanctions Screening Deployment
+meta_description: Production-grade FastGPT architecture guide for sanctions list KYC screening, covering multi-source data conflict resolution, private mirror orchestration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, KYC Sanctions Screening Deployment and Cross-Version, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for List Screening KYC

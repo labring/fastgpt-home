@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Academic Journal Business Partnerships: Draf
 slug: /en/industry/education-d004-c070-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Retrieval | Handover
-meta_description: Journal Partnerships: review retrieval for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for Journal Cooperation Document
+meta_description: Covers FastGPT rag retrieval for Journal Cooperation Document Drafting, detailing searchMode constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Cooperation Document Drafting and Responsibility Handover, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Academic Journal Business Partnerships: Draft Materials and Hand Over Responsibilities

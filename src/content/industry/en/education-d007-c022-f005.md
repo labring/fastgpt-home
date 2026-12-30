@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Student Awards, Financial Aid and
 slug: /en/industry/education-d007-c022-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Conversation | Review
-meta_description: Student Financial Aid: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Aid Review Architecture
+meta_description: Cross-source field conflicts in hardship forms and loan receipts, FastGPT memory-window and variables trade-offs, parameter constraints, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Anomaly Tracing and Manual Review in Student, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Student Awards, Financial Aid and Hardship Assessment: Trace Exceptions and Review Results

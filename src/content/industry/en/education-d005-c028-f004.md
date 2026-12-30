@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Vocational College Program Registration: Ma
 slug: /en/industry/education-d005-c028-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Vector Indexes | Versions
-meta_description: Vocational Programs: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Program Filing Records
+meta_description: Cross-table field conflicts, chunking limits, and index rebuild windows in FastGPT vector pipelines for vocational program filing records, with queue-state.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing, FastGPT Vector Indexing, defaultToken, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for Vocational College Program Registration: Maintain Document Versions and Changes

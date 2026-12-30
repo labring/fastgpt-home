@@ -3,10 +3,11 @@ title: HTTP Integrations for Journal Review, Proofreading and Editorial Quality:
 slug: /en/industry/education-d003-c068-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | HTTP | Intake
-meta_description: Journal Editing: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Journal Review Q&A Intake Architecture
+meta_description: FastGPT field conflicts between review sheets and proofs, HTTP node auth and variables binding, missing-item follow-up matrices, and log-based diagnosis.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Three-Stage Review and Editorial Quality Q&A, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Journal Review, Proofreading and Editorial Quality: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的资料版本与变更维护：HTTP �
 slug: /zh/industry/education-d005-c017-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜接口调用·版本维护
-meta_description: 围绕本科专业设置与动态调整的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT本科专业设置与动：HTTP接口集成实操
+meta_description: 聚焦专业设置申请表、培养方案与专家论证意见的跨系统核对，剖析FastGPT工作流HTTP节点在Authorization鉴权，详解HTTP 接口与外部系统参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 资料版本与变更维护, FastGPTHTTP接口集成, variables, Content-Type
 ---
 
 # 本科专业设置与动态调整的资料版本与变更维护：HTTP 接口

@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的授权访问与对外服�
 slug: /zh/industry/education-d008-c016-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜多轮对话·授权访问
-meta_description: 围绕学校安全隐患排查与校园事件上报的授权访问与对外服务，说明多轮对话与提示词的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 校园安全排查多轮对话授权与FastGPT参数调优实践
+meta_description: 针对校园安全排查与事件上报中多源单据冲突、非标格式与脏数据痛点，剖析FastGPT多轮对话中记忆轮数截取与variables固化主键的工程权衡，给出日志核验与回归验证闭环方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 授权访问与对外服务, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 学校安全隐患排查与校园事件上报的授权访问与对外服务：多轮对话

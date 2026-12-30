@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Vocational School Student Internships: Handle 
 slug: /en/industry/education-d003-c030-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Tool Calls | Intake
-meta_description: Student Internships: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling and Plugins for Vocational Internship
+meta_description: FastGPT tool calling for vocational internship Q&A: mandatory parameters, semantic collision suppression, primary-key validation, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Q&A, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Vocational School Student Internships: Handle Questions and Collect Missing Information

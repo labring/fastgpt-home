@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Vocational College Curriculum Planning:
 slug: /en/industry/education-d002-c029-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Parsing | Checks
-meta_description: Vocational Curricula: review parsing for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Program Audits
+meta_description: Engineering guide to FastGPT document parsing, chunking parameters, and index state transitions for cross-page tables, scanned seals.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Program Audits, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Vocational College Curriculum Planning: Compare Documents and Locate Differences

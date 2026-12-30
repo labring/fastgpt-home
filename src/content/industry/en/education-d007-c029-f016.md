@@ -3,10 +3,11 @@ title: Forms and User Interaction for Vocational College Curriculum Planning: Tr
 slug: /en/industry/education-d007-c029-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Forms | Review
-meta_description: Vocational Curricula: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes: Talent-Plan Intake Traceability
+meta_description: FastGPT formInput and userSelect nodes for vocational talent-plan intake: cross-table field conflicts, dirty heterogeneous documents, downstream regex.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Talent-Training Plan Intake, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Vocational College Curriculum Planning: Trace Exceptions and Review Results

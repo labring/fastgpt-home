@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的部署运维与应用�
 slug: /zh/industry/education-d010-c036-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜部署升级·运维交接
-meta_description: 围绕专业技术人员职业资格考试报名审核的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：私有部署升级实操
+meta_description: 面向人事考试报名审核场景，拆解FastGPT学历年限证明与告知承诺单据核对难点，给出私有化集群跨版本升级的参数约束、旧实例停机顺序与日志报文排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 专业技术人员职业资格考试报名审核的部署运维与应用交接：部署与升级

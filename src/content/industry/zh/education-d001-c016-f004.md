@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的业务依据查询：向�
 slug: /zh/industry/education-d001-c016-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜向量索引·依据查询
-meta_description: 围绕学校安全隐患排查与校园事件上报的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校安全隐患排查：向量索引实操
+meta_description: 针对安全检查表、隐患整改台账与突发事件报告的多源异构冲突，剖析FastGPT分块粒度与多向量映射的召回权衡，给出索引重建窗口期盲区与专业缩写语义坍缩的排障核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 业务依据查询, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 学校安全隐患排查与校园事件上报的业务依据查询：向量模型与索引

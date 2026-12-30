@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Graduate Education Process Management: Handl
 slug: /en/industry/education-d003-c025-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Retrieval | Intake
-meta_description: Graduate Education: review retrieval for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Graduate Program Q&A Triage
+meta_description: Cross-table field conflicts, hybrid recall tuning, and log-driven regression for FastGPT knowledge base retrieval in graduate program deficiency follow-up.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Program Q&A Triage, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Graduate Education Process Management: Handle Questions and Collect Missing Information

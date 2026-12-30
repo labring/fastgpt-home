@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的材料核对与差异定位：工�
 slug: /zh/industry/education-d002-c015-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜工具调用·材料核对
-meta_description: 围绕中小学心理健康筛查与转介的材料核对与差异定位，说明工具调用与插件的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学心理健康筛：工具调用插件实操
+meta_description: 聚焦心理筛查方案、访谈记录与转介单的跨表冲突，剖析FastGPT工具调用节点必填锁死、动态鉴权与沙盒边界，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 材料核对与差异定位, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 中小学心理健康筛查与转介的材料核对与差异定位：工具调用与插件

@@ -3,10 +3,11 @@ title: Forms and User Interaction for Kindergarten and Family Communication: Tra
 slug: /en/industry/education-d007-c004-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Forms | Review
-meta_description: Family Communication: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes: Exception Tracing for Home-School Data
+meta_description: FastGPT formInput suspension, formInputResult validation, and selectResult branching for kindergarten home-school records: cross-table field conflicts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Kindergarten and Family Communication: Trace Exceptions and Review Results

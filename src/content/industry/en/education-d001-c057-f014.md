@@ -3,10 +3,11 @@ title: Model Integration and Configuration for National Key Research and Develop
 slug: /en/industry/education-d001-c057-f014
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Model Setup | Evidence
-meta_description: National R&D Grants: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Grant Evidence Retrieval
+meta_description: Field conflicts across grant documents, five model role bindings, private deployment parameter limits, and log-driven verification for FastGPT evidence.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grant Application Evidence Retrieval, FastGPT Model Configuration, pricing.tiers, pricing.unitPrice, enterprise RAG
 ---
 
 # Model Integration and Configuration for National Key Research and Development Applications: Find Supporting Evidence

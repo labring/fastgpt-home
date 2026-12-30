@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Professional Qualification Exam Application
 slug: /en/industry/education-d005-c036-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Vector Indexes | Versions
-meta_description: Professional Exams: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Exam Registration Review
+meta_description: Field conflicts across registration forms and degree proofs, FastGPT chunking and multi-vector mapping constraints, plus log-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration Review, FastGPT Vector Indexing, defaultToken, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for Professional Qualification Exam Applications: Maintain Document Versions and Changes

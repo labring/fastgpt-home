@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for New Employee Onboarding and Training: Handle
 slug: /en/industry/education-d009-c040-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Retrieval | Multilingual
-meta_description: Employee Onboarding: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for FastGPT Knowledge Base Retrieval
+meta_description: Onboarding corpora span HRIS, LMS, and scanned forms. FastGPT hybrid retrieval, rerank budgets, and quoteList isolation are constrained and verified diagnostics.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, FastGPT Knowledge Base Retrieval, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for New Employee Onboarding and Training: Handle Multilingual Materials and Terminology

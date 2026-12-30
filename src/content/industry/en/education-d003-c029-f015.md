@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational College Curriculum Planning: Hand
 slug: /en/industry/education-d003-c029-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Retrieval | Intake
-meta_description: Vocational Curricula: review retrieval for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Recall Architecture for Vocational Talent Plans
+meta_description: Covers FastGPT rag retrieval for Vocational Talent-Development Q&A, detailing searchMode constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Talent-Development Q&A, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational College Curriculum Planning: Handle Questions and Collect Missing Information

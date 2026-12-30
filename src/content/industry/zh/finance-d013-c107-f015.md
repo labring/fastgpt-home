@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c107-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电力融资日报的部署与升级
-meta_description: 电力融资日报的部署与升级：电力融资日报的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 电力、融资日报、部署与升级
+meta_title: 电力融资日报：FastGPT私有部署升级
+meta_description: 围绕调度日志、交易成交单、运维台账与政策研报的异构冲突，拆解FastGPT私有化镜像编排、参数权衡、手动迁移顺序及故障报文核验路径。
+keywords: FastGPT, 电力, 融资日报, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

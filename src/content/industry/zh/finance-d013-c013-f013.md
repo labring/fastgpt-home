@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c013-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 保险融资日报的知识库检索与召回
-meta_description: 保险融资日报的知识库检索与召回：保险融资日报的知识库检索与召回，涵盖配置与验证建议
-keywords: 保险、融资日报、知识库检索与召回
+meta_title: 保险融资日报：FastGPT知识库召回
+meta_description: 围绕保险产品条款、精算报告、监管公告与行业统计，解析跨页表格、印章遮挡、废止条款及时序错位下的FastGPT检索参数权衡、权限边界与日志排障验证。
+keywords: FastGPT, 保险, 融资日报, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的授权访问与对外服务：分享�
 slug: /zh/industry/education-d008-c013-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜分享嵌入·授权访问
-meta_description: 围绕中小学教师培训学分管理的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学分管理：授权访问对外分享与嵌入
+meta_description: 聚焦培训通知与学分认定表跨表核对痛点，剖析FastGPT分享链接的shareId与customUid鉴权边界，拆解shareId与customUid参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 中小学教师培训学分管理的授权访问与对外服务：分享与嵌入

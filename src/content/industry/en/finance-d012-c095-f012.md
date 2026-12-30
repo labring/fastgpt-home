@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c095-f012
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Thermal Marketing
-meta_description: Model Integration and Configuration for Thermal Marketing Content
+meta_title: FastGPT Model Integration and Configuration for Thermal
+meta_description: Production FastGPT architecture guidance for thermal marketing content: resolve SCADA, settlement, and regulatory ledger field conflicts; enforce model.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Thermal Marketing Content Workflows, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Thermal Marketing Content

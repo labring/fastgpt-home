@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Kindergarten Operations and Quality Self-Ass
 slug: /en/industry/education-d004-c006-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Retrieval | Handover
-meta_description: Kindergarten Quality: review retrieval for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for Kindergarten Self-Assessment
+meta_description: FastGPT field conflicts across self-assessment reports and remediation plans, multi-path recall trade-offs for exact identifiers versus fuzzy queries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment Drafting and Responsibility Handover, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Kindergarten Operations and Quality Self-Assessment: Draft Materials and Hand Over Responsibilities

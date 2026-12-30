@@ -3,10 +3,11 @@ title: 职业培训补贴申领的多语资料与术语处理：向量模型与�
 slug: /zh/industry/education-d009-c037-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 职业培训补贴申领｜向量索引·多语术语
-meta_description: 围绕职业培训补贴申领的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合培训开班备案、签到记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业培训补贴申领多语资料术语处理：FastGPT向量索引
+meta_description: 针对培训补贴申领中开班备案、签到记录与补贴目录的多语术语匹配，剖析FastGPT分块粒度与多向量映射权衡，给出索引状态机与重建窗口期盲区的排障验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业培训补贴申领, 多语资料与术语处理, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 职业培训补贴申领的多语资料与术语处理：向量模型与索引

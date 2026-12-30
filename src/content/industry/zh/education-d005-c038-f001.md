@@ -3,10 +3,11 @@ title: 继续教育学时认定的资料版本与变更维护：HTTP 接口
 slug: /zh/industry/education-d005-c038-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 继续教育学时认定｜接口调用·版本维护
-meta_description: 围绕继续教育学时认定的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合课程备案表、学习证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT继续教育学时认定：资料版本变更HTTP接口集成
+meta_description: 聚焦课程备案表与学时认定表的跨系统版本冲突，剖析FastGPT工作流HTTP节点在分页拉取、假成功识别与幂等防重中的参数权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 继续教育学时认定, 资料版本与变更维护, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 继续教育学时认定的资料版本与变更维护：HTTP 接口

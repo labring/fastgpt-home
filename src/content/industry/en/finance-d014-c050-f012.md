@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c050-f012
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Plastics and Rubber
-meta_description: Model Access and Configuration for Plastics and Rubber Financial Report Analysis
+meta_title: FastGPT Model Configuration for Plastics & Rubber
+meta_description: Production-grade FastGPT architecture for plastics and rubber financial report analysis, covering multi-source data normalization, model gateway binding.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Plastics & Rubber Financial Report Analysis Workflows, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Plastics and Rubber Financial Report Analysis

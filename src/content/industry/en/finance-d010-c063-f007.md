@@ -4,11 +4,12 @@ slug: /en/industry/finance-d010-c063-f007
 page_type: Industry scenario page
 article_section: Bidding and Tender Reports
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Bid Rejection Tendering Reports
-meta_description: Workflow Orchestration for Bid Rejection Tendering Reports
+meta_title: FastGPT Workflow Orchestration for Failed Bid Re-Tendering
+meta_description: Production FastGPT architecture for failed bid re-tendering: covers heterogeneous field conflict domains, DAG scheduling boundaries, field contract.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Failed Bid Re-Tendering Operations, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Bid Rejection Tendering Reports

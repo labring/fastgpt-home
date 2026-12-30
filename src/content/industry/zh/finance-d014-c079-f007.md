@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c079-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 普钢财报分析的工作流编排
-meta_description: 普钢财报分析的工作流编排：普钢财报分析的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 普钢、财报分析与报告生成、工作流编排
+meta_title: 普钢财报分析报告生成：FastGPT工作流编排
+meta_description: 围绕行情日报、供需报告、产销台账与报价单，拆解跨页表头、印章遮挡、时序错位和口径冲突，说明FastGPT DAG节点契约、交互挂起及日志回归方法。
+keywords: FastGPT, 普钢, 财报分析与报告生成, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

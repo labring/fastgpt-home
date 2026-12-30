@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for National Key Research and Development Applicat
 slug: /en/industry/education-d002-c057-f009
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Tool Calls | Checks
-meta_description: National R&D Grants: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Grant Submission Verification
+meta_description: Field-level conflict detection across grant submission documents using FastGPT tool calling, sandboxed plugins, mandatory primary keys.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Cross-Document Verification in National Key R&D Program, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for National Key Research and Development Applications: Compare Documents and Locate Differences

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c015-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 储能营销内容的文档解析与分块
-meta_description: 储能营销内容的文档解析与分块：储能营销内容的文档解析与分块，涵盖配置与验证建议。
-keywords: 储能、营销内容与获客、文档解析与分块
+meta_title: 储能营销内容获客：FastGPT文档解析分块
+meta_description: 面向储能投研、核保与获客场景，拆解电芯测试报告、运维日志、可研与政策文件的扫描表格、时序错位、版本冲突问题，说明FastGPT分块参数权衡、索引三态与排障核验。
+keywords: FastGPT, 储能, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

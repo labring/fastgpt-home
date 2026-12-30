@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c058-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小金属营销内容的表单与交互
-meta_description: 小金属营销内容的表单与交互：小金属营销内容的表单与交互，涵盖配置与验证建议。。。
-keywords: 小金属、营销内容与获客、表单与交互
+meta_title: 小金属营销内容获客：FastGPT表单交互编排
+meta_description: 围绕现货价格表、供需报告、政策文件与企业披露材料，拆解FastGPT表单节点状态机、必填校验边界及跨表口径冲突的日志排障路径，详解表单与交互参数约束与日志核验路径。
+keywords: FastGPT, 小金属, 营销内容与获客, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

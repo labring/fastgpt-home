@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Student Awards, Financial Aid and Hardship Ass
 slug: /en/industry/education-d003-c022-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Tool Calls | Intake
-meta_description: Student Financial Aid: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling and Plugins for Student Aid
+meta_description: FastGPT tool calling and plugins for student aid Q&A: mandatory field locks, dynamic authorization, sandbox limits, and log-based regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid Q&A, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Student Awards, Financial Aid and Hardship Assessment: Handle Questions and Collect Missing Information

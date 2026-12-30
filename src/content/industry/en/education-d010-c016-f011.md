@@ -3,10 +3,11 @@ title: Database Connections and Operations for School Safety Inspections and Inc
 slug: /en/industry/education-d010-c016-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Databases | Operations
-meta_description: Campus Safety: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Campus Safety Deployment: Storage and Verification
+meta_description: Deployment guide for campus hazard ledgers on FastGPT: MongoDB and pgvector split, DB_MAX_LINK budgeting, sandbox quotas, backup consistency.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Campus Safety Hazard Ledger and Incident Reporting, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for School Safety Inspections and Incident Reporting: Coordinate Operations and Application Handover

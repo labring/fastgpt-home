@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的资料版本与变更维护：�
 slug: /zh/industry/education-d005-c027-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜文档解析·版本维护
-meta_description: 围绕高校就业签约与毕业去向统计的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校就业签约材料分块工程：FastGPT解析与索引三态维护
+meta_description: 针对就业协议书、去向登记表等非标单据，剖析FastGPT文档解析分块参数与三态索引机制，给出跨页表格切分、扫描件解析选型及日志排障的工程判定与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 高校就业签约与毕业去向统计的资料版本与变更维护：文档分块

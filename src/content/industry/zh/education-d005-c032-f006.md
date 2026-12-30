@@ -3,10 +3,11 @@ title: 技工院校学制教育管理的资料版本与变更维护：定时任�
 slug: /zh/industry/education-d005-c032-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 技工院校学制教育管理｜任务触发·版本维护
-meta_description: 围绕技工院校学制教育管理的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合学籍注册表、教学计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT技工院校学制教育管理：资料版本变更定时工作流
+meta_description: 针对技工院校学籍注册、教学计划与技能训练记录的版本变更维护，剖析FastGPT定时触发链路中variables批次游标、toolChoice直出与responseData收敛的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 技工院校学制教育管理, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 技工院校学制教育管理的资料版本与变更维护：定时任务与自动化

@@ -3,10 +3,11 @@ title: 幼儿园游戏活动组织的资料版本与变更维护：知识库检�
 slug: /zh/industry/education-d005-c002-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园游戏活动组织｜知识检索·版本维护
-meta_description: 围绕幼儿园游戏活动组织的资料版本与变更维护，说明知识库检索与召回的配置前提与核对动作，结合游戏观察记录、区域活动计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园游戏活动组织资料版本变更维护：FastGPT知识库召回
+meta_description: 聚焦游戏观察记录、区域计划与材料清单的版本冲突，剖析FastGPT混合检索中searchMode、similarity与quoteMaxToken的权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园游戏活动组织, 资料版本与变更维护, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 幼儿园游戏活动组织的资料版本与变更维护：知识库检索与召回

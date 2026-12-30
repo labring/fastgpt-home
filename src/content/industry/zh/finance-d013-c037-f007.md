@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c037-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 卫星通信融资日报的工作流编排
-meta_description: 卫星通信融资日报的工作流编排：卫星通信融资日报的工作流编排，涵盖配置与验证建议。
-keywords: 卫星通信、融资日报、工作流编排
+meta_title: 卫星通信融资日报：FastGPT工作流编排
+meta_description: 围绕星历、运营商报告、频段文件与链路测试文档，拆解FastGPT DAG编排、交互状态持久化、variables契约及日志排障，降低融资日报中的轨道、合规与单位风险。
+keywords: FastGPT, 卫星通信, 融资日报, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

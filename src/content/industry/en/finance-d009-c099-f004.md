@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c099-f004
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexes for Gas Industry Research Report
-meta_description: Vector Models and Indexes for Gas Industry Research Report Retrieval
+meta_title: FastGPT Vector Indexing for Gas Utility Research Retrieval
+meta_description: Architecture guide for FastGPT retrieval over gas utility filings: chunking, multi-vector mapping, index states, and log-based fault isolation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Gas Utility Research Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Gas Industry Research Report Retrieval

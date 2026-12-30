@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c052-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Portfolio Yield
-meta_description: Conversation Logs and Auditing for Portfolio Yield and Market Daily Reports
+meta_title: FastGPT Chat Log Auditing for Multi-Holding Yield Dialogue
+meta_description: Production-grade FastGPT architecture guide for multi-holding yield dialogue audit, covering heterogeneous financial data conflicts, paginated retrieval.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Holding Yield Dialogue Logs and Audit, FastGPT Chat Log Auditing, offset, chatId, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Portfolio Yield and Market Daily Reports

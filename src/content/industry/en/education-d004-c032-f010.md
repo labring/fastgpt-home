@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Technical College Program Managemen
 slug: /en/industry/education-d004-c032-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Citations | Handover
-meta_description: Technical Colleges: review citations for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Traceability for FastGPT-Based Vocational
+meta_description: FastGPT retrieval node citation arrays, quoteMaxToken and limit trade-offs, empty quoteList handling, and runtime log verification for vocational education.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, FastGPT-Based Vocational Education Material Drafting, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for Technical College Program Management: Draft Materials and Hand Over Responsibilities

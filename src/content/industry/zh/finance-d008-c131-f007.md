@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c131-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 装修装饰智能尽调报告的工作流编排
-meta_description: 装修装饰智能尽调报告的工作流编排：装修装饰智能尽调报告的工作流编排，涵盖配置与验证建议
-keywords: 装修装饰、智能尽调报告、工作流编排
+meta_title: 装修装饰智能尽调报告：FastGPT工作流编排
+meta_description: 围绕招投标公告、施工日志、报价库、结算台账与验收规范，拆解 FastGPT DAG 编排、variables 契约、人工分支及异常报文核验方法。
+keywords: FastGPT, 装修装饰, 智能尽调报告, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d002-c106-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 用量统计一体化 AI 平台的表单与交互
-meta_description: 用量统计一体化 AI 平台的表单与交互：用量统计一体化 AI 平台的表单与交互，涵盖配置与验证建议
-keywords: 用量统计、一体化 AI 平台与多应用编排、表单与交互
+meta_title: FastGPT用量统计：一体化 AI表单交互编排
+meta_description: 围绕API调用日志、日账单、聚合报表与对外对账单，解析字段错位、时间戳混用、重试重复计数等冲突，说明FastGPT表单节点挂起恢复机制、必填校验边界及日志回归核验方法。
+keywords: FastGPT, 用量统计, 一体化 AI 平台与多应用编排, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

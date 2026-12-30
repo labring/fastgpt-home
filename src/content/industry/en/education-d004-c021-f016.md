@@ -3,10 +3,11 @@ title: Forms and User Interaction for Enrollment Changes and Graduation Eligibil
 slug: /en/industry/education-d004-c021-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Forms | Handover
-meta_description: Graduation Eligibility: review forms for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Interactive Form Nodes for Academic Status Changes
+meta_description: Cross-source field conflicts, formInput suspension state machines, downstream validation constraints, and session timeout diagnostics for FastGPT academic.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Status Changes and Graduation Eligibility Review, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Enrollment Changes and Graduation Eligibility: Draft Materials and Hand Over Responsibilities

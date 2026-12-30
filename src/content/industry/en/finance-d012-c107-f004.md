@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c107-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Power Marketing Content
-meta_description: Vector Models and Indexing for Power Marketing Content: covering configuration and validation guidance.
+meta_title: FastGPT Vector Indexing for Power Marketing Content
+meta_description: FastGPT architecture guide for heterogeneous power marketing corpora, covering chunking tradeoffs, queue state validation, and troubleshooting diagnostics.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Power Marketing Content, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Power Marketing Content

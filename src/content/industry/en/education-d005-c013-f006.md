@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for School Teacher Training Credits: Maint
 slug: /en/industry/education-d005-c013-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Automation | Versions
-meta_description: Teacher Credits: review automation for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Credit Batch Pipelines: Scheduling and Idempotency
+meta_description: Architecture for FastGPT scheduled credit batch pipelines: trigger timing, toolChoice gating, variables idempotency keys, responseData normalization.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training Records, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for School Teacher Training Credits: Maintain Document Versions and Changes

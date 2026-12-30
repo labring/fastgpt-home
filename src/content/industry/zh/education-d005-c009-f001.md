@@ -3,10 +3,11 @@ title: 义务教育控辍保学的资料版本与变更维护：HTTP 接口
 slug: /zh/industry/education-d005-c009-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 义务教育控辍保学｜接口调用·版本维护
-meta_description: 围绕义务教育控辍保学的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合辍学风险台账、劝返记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT义务教育控辍保学：资料版本变更HTTP接口集成
+meta_description: 聚焦辍学风险台账与劝返记录跨系统同步，剖析FastGPT HTTP节点在Authorization鉴权、variables绑定与responseData解析中的参数权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 义务教育控辍保学, 资料版本与变更维护, FastGPTHTTP接口集成, variables, Content-Type
 ---
 
 # 义务教育控辍保学的资料版本与变更维护：HTTP 接口

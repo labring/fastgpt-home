@@ -3,10 +3,11 @@ title: 高校实验室安全分级分类的业务依据查询：引用来源与�
 slug: /zh/industry/education-d001-c064-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 高校实验室安全分级分类｜引用溯源·依据查询
-meta_description: 围绕高校实验室安全分级分类的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合实验室分级分类表、危险源清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校实验室安全分级分类业务依据查询：FastGPT引用溯源
+meta_description: 聚焦实验室分级分类表与危险源清单的跨单据冲突，剖析FastGPT检索节点quoteList输出与quoteMaxToken裁剪权衡，给出空引用阻断与日志核验的工程排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校实验室安全分级分类, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 高校实验室安全分级分类的业务依据查询：引用来源与溯源

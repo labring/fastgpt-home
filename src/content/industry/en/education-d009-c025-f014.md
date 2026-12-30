@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Graduate Education Process Manage
 slug: /en/industry/education-d009-c025-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Model Setup | Multilingual
-meta_description: Graduate Education: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Graduate Program Records
+meta_description: Cross-table field conflicts in graduate program records propagate into model integration. FastGPT model-role binding, parameter constraints, chunk rebuild.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Program Management, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Graduate Education Process Management: Handle Multilingual Materials and Terminology

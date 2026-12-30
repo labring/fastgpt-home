@@ -3,10 +3,11 @@ title: 科研经费预算调整与报销的资料版本与变更维护：HTTP �
 slug: /zh/industry/education-d005-c059-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 科研经费预算调整与报销｜接口调用·版本维护
-meta_description: 围绕科研经费预算调整与报销的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合预算调整申请、报销单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研经费预算调整：HTTP接口集成实操
+meta_description: 聚焦预算调整申请与报销单跨系统核对，拆解FastGPT工作流HTTP节点在票据匹配、科目调剂与执行进度更新中的参数约束、假成功识别与分页幂等排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研经费预算调整与报销, 资料版本与变更维护, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 科研经费预算调整与报销的资料版本与变更维护：HTTP 接口

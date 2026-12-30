@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Corporate Compliance and Safety Training: M
 slug: /en/industry/education-d005-c041-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Vector Indexes | Versions
-meta_description: Compliance Training: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Index Versioning for Compliance Training
+meta_description: Versioned vector indexing for compliance and safety training in FastGPT: chunk boundaries, model-switch windows, cross-store mapping, and log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Compliance and Security Training, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for Corporate Compliance and Safety Training: Maintain Document Versions and Changes

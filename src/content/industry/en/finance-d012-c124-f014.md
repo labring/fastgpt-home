@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c124-f014
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Automated Equipment Marketing
-meta_description: Forms and Interactions for Automated Equipment Marketing Content
+meta_title: FastGPT Form Interaction Architecture for Industrial
+meta_description: Production-grade FastGPT workflow design for industrial automation lead intake: form suspension, primary key collection, cross-document validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Automation Marketing Lead Intake, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and Interactions for Automated Equipment Marketing Content

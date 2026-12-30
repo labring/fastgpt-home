@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Journal Review, Proofreading and Editorial Q
 slug: /en/industry/education-d006-c068-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Retrieval | Progress
-meta_description: Journal Editing: review retrieval for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval Architecture for Editorial Review Records
+meta_description: FastGPT field conflicts across review forms and proofs, multi-channel recall tuning with searchMode, similarity, limit, and quoteMaxToken, plus log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Three-Stage Review and Proofreading Quality Records, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Journal Review, Proofreading and Editorial Quality: Track Progress and Check Statistics

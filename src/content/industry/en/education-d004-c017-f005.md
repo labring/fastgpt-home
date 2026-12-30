@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Undergraduate Program Establishme
 slug: /en/industry/education-d004-c017-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Conversation | Handover
-meta_description: Undergraduate Programs: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Program Filing Architecture
+meta_description: Heterogeneous program filing sources, cross-table field conflicts, and non-standard report parsing under FastGPT memory truncation, variables pinning.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Filing and Responsibility Handover, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Undergraduate Program Establishment and Adjustment: Draft Materials and Hand Over Responsibilities

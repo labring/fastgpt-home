@@ -3,10 +3,11 @@ title: Citations and Source Traceability for School Exam Question Setting and Gr
 slug: /en/industry/education-d006-c011-f010
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Citations | Progress
-meta_description: School Exams: review citations for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Exam Scoring Pipelines
+meta_description: FastGPT field conflicts across two-way specification tables and scoring rubrics, quoteList and quoteMaxToken trimming trade-offs, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Authoring and Scoring Workflows in FastGPT, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citations and Source Traceability for School Exam Question Setting and Grading: Track Progress and Check Statistics

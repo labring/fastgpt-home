@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c125-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航天装备投研知识库建设的文档解析与分块
-meta_description: 航天装备投研知识库建设的文档解析与分块：航天装备投研知识库建设的文档解析与分块，涵盖配置与验证建议
-keywords: 航天装备、投研知识库建设与治理、文档解析与分块
+meta_title: 航天装备投研知识库建设治理：FastGPT文档解析分块
+meta_description: 面向军工研报、院所披露、发射通报、标准规范与试验报告，拆解跨页表格、印章遮挡、型号别名、版本冲突下的 FastGPT 解析分块参数权衡、三态索引核验与日志排障。
+keywords: FastGPT, 航天装备, 投研知识库建设与治理, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

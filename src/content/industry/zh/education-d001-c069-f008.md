@@ -3,10 +3,11 @@ title: 期刊出版许可与年度核验的业务依据查询：工作流编排
 slug: /zh/industry/education-d001-c069-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊出版许可与年度核验｜工作流·依据查询
-meta_description: 围绕期刊出版许可与年度核验的业务依据查询，说明工作流编排的配置前提与核对动作，结合期刊出版许可证、年度核验表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 期刊出版许可核验工作流编排：FastGPT多源单据核对与排障
+meta_description: 针对期刊出版许可证与年度核验表跨表字段冲突、扫描印章非标结构，拆解FastGPT工作流编排中variables类型契约，详解工作流编排参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊出版许可与年度核验, 业务依据查询, FastGPT工作流编排, variables, selectResult
 ---
 
 # 期刊出版许可与年度核验的业务依据查询：工作流编排

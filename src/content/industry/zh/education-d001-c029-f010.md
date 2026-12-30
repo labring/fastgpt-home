@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的业务依据查询：引用来源�
 slug: /zh/industry/education-d001-c029-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜引用溯源·依据查询
-meta_description: 围绕职业院校人才培养方案制定的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业院校人才培养方案制定业务依据查询：FastGPT引用溯源
+meta_description: 针对人才培养方案制定中岗位能力与课程映射的溯源需求，剖析FastGPT检索引用数组quoteList与quoteMaxToken裁剪的工程权衡，给出空引用阻断与日志核验的落地方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 职业院校人才培养方案制定的业务依据查询：引用来源与溯源

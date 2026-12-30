@@ -3,10 +3,11 @@ title: 普通高校招生录取投档的进度记录与统计核对：引用来�
 slug: /zh/industry/education-d006-c052-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高校招生录取投档｜引用溯源·进度核对
-meta_description: 围绕普通高校招生录取投档的进度记录与统计核对，说明引用来源与溯源的配置前提与核对动作，结合招生计划、投档规则确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 普通高校招生录取投档进度记录统计核对：FastGPT引用溯源
+meta_description: 面向省级招考院与高校招办，剖析FastGPT投档录取多源单据核对中引用数组输出与溯源角标渲染的工程权衡，给出quoteMaxToken与limit配比约束及空引用阻断策略，附日志核验方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高校招生录取投档, 进度记录与统计核对, FastGPT引用溯源, quoteMaxToken, quoteList
 ---
 
 # 普通高校招生录取投档的进度记录与统计核对：引用来源与溯源

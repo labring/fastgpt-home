@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Academic Misconduct Reports and
 slug: /en/industry/education-d007-c063-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Chat Records | Review
-meta_description: Research Misconduct: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Trails for Misconduct Case Review
+meta_description: Engineering guide to FastGPT conversation log pagination, chatId version binding, responseChatItemId provenance snapshots, and MONGODB_URI log store.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigations, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Academic Misconduct Reports and Investigations: Trace Exceptions and Review Results

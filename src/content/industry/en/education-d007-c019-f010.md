@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Course Selection, Timetables and Cl
 slug: /en/industry/education-d007-c019-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Citations | Review
-meta_description: Course Scheduling: review citations for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Course Scheduling
+meta_description: Engineering guide to FastGPT quoteList provenance for course scheduling: quoteMaxToken trimming, limit and similarity constraints, empty-array blocking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Classroom Resource Allocation, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Course Selection, Timetables and Classroom Allocation: Trace Exceptions and Review Results

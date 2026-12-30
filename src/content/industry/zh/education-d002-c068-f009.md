@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的材料核对与差异定位：工具�
 slug: /zh/industry/education-d002-c068-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜工具调用·材料核对
-meta_description: 围绕期刊三审三校与编校质量的材料核对与差异定位，说明工具调用与插件的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊三审三校与编：工具调用插件实操
+meta_description: 针对三审单、校样与付印清样的跨单据核对，剖析FastGPT工具调用节点中functionCall参数约束、toolChoice策略与OpenSandbox沙盒边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 材料核对与差异定位, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 期刊三审三校与编校质量的材料核对与差异定位：工具调用与插件

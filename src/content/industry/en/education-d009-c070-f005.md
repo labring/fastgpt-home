@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Academic Journal Business Partner
 slug: /en/industry/education-d009-c070-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Conversation | Multilingual
-meta_description: Journal Partnerships: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue for Journal Contract Review
+meta_description: FastGPT multi-turn dialogue for journal cooperation contracts: cross-form field conflicts, OCR misalignment, variables key anchoring, memory truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Business Cooperation Management, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Academic Journal Business Partnerships: Handle Multilingual Materials and Terminology

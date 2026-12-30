@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c060-2
 page_type: 行业作业环节页
 article_section: 信托
 is_part_of: FastGPT 技术中心
-meta_title: 风险处置服务信托的接收、登记和管理待处置资产：哪一部分能交给系统
-meta_description: 风险处置服务信托的接收、登记和管理待处置资产：哪一部分能交给系统：风险处置服务信托的接收、登记和管理待处置资产：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 风险处置服务信托、信托、环节2
+meta_title: FastGPT风险处置服务信托：接收、登记和工作流编排
+meta_description: 拆解债权确认书、受益权清单与分配表的跨表字段冲突，剖析FastGPT DAG工作流中variables契约，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 风险处置服务信托, 接收、登记和管理待处置资产, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

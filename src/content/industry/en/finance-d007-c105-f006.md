@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c105-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Biologic Product
-meta_description: Conversation Logging and Auditing for Biologic Product Yield Rates
+meta_title: FastGPT Biologics Yield Log Audit & Provenance Guide
+meta_description: Production FastGPT architecture guide for biologics yield audit: heterogeneous document conflicts, chatId pagination, knowledge snapshot traceability.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Biologics Yield Conversation Logs and Knowledge Provenance, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Biologic Product Yield Rates

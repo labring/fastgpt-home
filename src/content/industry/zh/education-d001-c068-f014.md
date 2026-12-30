@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的业务依据查询：模型接入与�
 slug: /zh/industry/education-d001-c068-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜模型配置·依据查询
-meta_description: 围绕期刊三审三校与编校质量的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊三审三校与编：模型接入配置实操
+meta_description: 针对三审单、校样与付印清样的跨单据核对，剖析FastGPT五类模型绑定、maxContext与quoteMaxToken制约，详解模型接入与配置参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 期刊三审三校与编校质量的业务依据查询：模型接入与配置

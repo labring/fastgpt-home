@@ -4,11 +4,12 @@ slug: /en/industry/finance-d002-c054-f005
 page_type: Industry scenario page
 article_section: Unified AI Platform and Multi-App Orchestration
 is_part_of: FastGPT Tech Center
-meta_title: Multi-App Routing Integrated AI Platform: Multi-Turn
-meta_description: Multi-App Routing Integrated AI Platform: Multi-Turn Dialogue and Prompt Engineering
+meta_title: FastGPT Multi-Application Routing: Multi-Turn Context
+meta_description: Production-grade FastGPT architecture guide covering cross-table routing field conflicts, multi-turn context boundaries, runtime verification matrix.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Application Routing, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-App Routing Integrated AI Platform: Multi-Turn Dialogue and Prompt Engineering

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c044-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业物业智能尽调报告的多轮对话与提示词
-meta_description: 商业物业智能尽调报告的多轮对话与提示词：商业物业智能尽调报告的多轮对话与提示词，涵盖配置与验证建议
-keywords: 商业物业、智能尽调报告、多轮对话与提示词
+meta_title: 商业物业智能尽调报告：FastGPT多轮对话编排
+meta_description: 围绕租赁合同、租金台账、运维日志与商圈调研的非标冲突，拆解FastGPT记忆截取、变量固化与上下文污染权衡，并给出报文级排障验证路径。
+keywords: FastGPT, 商业物业, 智能尽调报告, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

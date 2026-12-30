@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c093-f013
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Game Industry
-meta_description: Knowledge Base Retrieval and Recall for Game Industry Research Report Queries
+meta_title: FastGPT Knowledge Base Retrieval for Game Investment
+meta_description: Production-grade FastGPT architecture guide for game investment research retrieval: addresses cross-system evidence contamination, hybrid recall tuning.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Game Investment Research, FastGPT RAG Retrieval, usingReRank, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Game Industry Research Report Queries

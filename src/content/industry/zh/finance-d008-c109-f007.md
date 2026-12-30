@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c109-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电子元件智能尽调报告的工作流编排
-meta_description: 电子元件智能尽调报告的工作流编排：电子元件智能尽调报告的工作流编排，涵盖配置与验证建议
-keywords: 电子元件、智能尽调报告、工作流编排
+meta_title: 电子元件智能尽调报告的FastGPT工作流编排实战
+meta_description: 围绕datasheet、报价单、专利与测试报告的跨页表头、参数别名和停产冲突，拆解FastGPT DAG节点契约、人工分支状态持久化与日志回归核验。
+keywords: FastGPT, 电子元件, 智能尽调报告, FastGPT工作流编排, selectResult, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

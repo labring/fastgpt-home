@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Journal Publication Licensing and Annual Ve
 slug: /en/industry/education-d009-c069-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Vector Indexes | Multilingual
-meta_description: Journal Licensing: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Journal License Verification
+meta_description: Chunking constraints, multi-vector mapping, and index rebuild windows in FastGPT for journal license and annual verification corpora, with state-machine.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing Licenses and Annual Verification, FastGPT Vector Indexing, defaultToken, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for Journal Publication Licensing and Annual Verification: Handle Multilingual Materials and Terminology

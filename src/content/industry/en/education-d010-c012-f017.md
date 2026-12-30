@@ -3,10 +3,11 @@ title: Deployment and Upgrades for District Teaching Research and Classroom Revi
 slug: /en/industry/education-d010-c012-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Upgrades | Operations
-meta_description: Teaching Reviews: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Upgrade Operations for Teaching-Research Platforms
+meta_description: Covers FastGPT deployment & upgrades in enterprise workloads, detailing OpenSandbox constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching-Research Workflows, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for District Teaching Research and Classroom Reviews: Coordinate Operations and Application Handover

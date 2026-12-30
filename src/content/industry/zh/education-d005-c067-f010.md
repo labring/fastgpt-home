@@ -3,10 +3,11 @@ title: 同行评议组织的资料版本与变更维护：引用来源与溯源
 slug: /zh/industry/education-d005-c067-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜引用溯源·版本维护
-meta_description: 围绕同行评议组织的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议资料版本维护：引用溯源与FastGPT参数调优
+meta_description: 针对审稿邀请、专家意见等单据的版本冲突与溯源难题，剖析FastGPT引用数组输出机制中quoteMaxToken与limit的配比权衡，给出日志核验与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 资料版本与变更维护, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 同行评议组织的资料版本与变更维护：引用来源与溯源

@@ -4,11 +4,12 @@ slug: /zh/compare/contract-branch-rules-vs-semantic-review
 page_type: matrix
 source: https://doc.fastgpt.cn/guide/build/workflow/nodes/content_extract
 source_type: 深度场景内容
-meta_title: 确定性规则与大模型语义比对在合同初审中的协同
-meta_description: 企业合同单据自动初审需先分离证据、规则执行与人工结论：硬性字段与阈值交由确定性条件分支，条款缺失与风险相似性交由大模型和知识库检索，最终交易是否接受仍保留人工复核。
+meta_title: FastGPT确定性分支规则与大模型合同语义初审对照
+meta_description: 拆解FastGPT企业合同与财务单据初审工作流：金额阈值、日期先后与主体一致性交由确定性判断器分支，条款偏离与风险相似性交由大模型结合quoteList知识库比对。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-matrix-09","article_id":"W22-matrix-09-zh","language":"zh","content_type":"matrix","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"contract-branch-rules-vs-semantic-review","source_file":"决策矩阵-W22/中文/W22-matrix-09-zh.md","sha256":"c8bf0df5042ac9553b5a6407f45244326538773cbd48aedc2b8206d952811b57","meta_title":"确定性规则与大模型语义比对在合同初审中的协同","meta_description":"企业合同单据自动初审需先分离证据、规则执行与人工结论：硬性字段与阈值交由确定性条件分支，条款缺失与风险相似性交由大模型和知识库检索，最终交易是否接受仍保留人工复核。"},"editorial_notes":["**来源说明**：本文《确定性条件分支规则与大模型语义比对在合同单据初审中的协同对照》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 合同单据自动初审, 确定性条件分支, 大模型语义比对, AI工作流, quoteList条款核对
 ---
 
 # 确定性条件分支规则与大模型语义比对在合同单据初审中的协同对照

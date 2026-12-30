@@ -3,10 +3,11 @@ title: Forms and User Interaction for Compulsory Education Dropout Prevention: H
 slug: /en/industry/education-d003-c009-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Forms | Intake
-meta_description: Dropout Prevention: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input and Interactive Follow-up
+meta_description: FastGPT form input nodes, suspended session state machines, and downstream validation for dropout risk ledgers. Covers cross-table field conflicts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout Prevention, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Compulsory Education Dropout Prevention: Handle Questions and Collect Missing Information

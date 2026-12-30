@@ -3,10 +3,11 @@ title: 研究生培养过程管理的授权访问与对外服务：表单与交�
 slug: /zh/industry/education-d008-c025-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜表单交互·授权访问
-meta_description: 围绕研究生培养过程管理的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT研究生培养过程管理：授权访问对外表单交互编排
+meta_description: 聚焦培养计划、开题报告等单据的跨表冲突与脏数据，拆解FastGPT表单节点参数权衡与私有化集成边界，给出日志定位与回归验证路径，详解表单与交互参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 研究生培养过程管理的授权访问与对外服务：表单与交互

@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Kindergarten Healthcare and Meal Management
 slug: /en/industry/education-d009-c003-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Vector Indexes | Multilingual
-meta_description: Child Health and Meals: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Kindergarten Health Records
+meta_description: FastGPT vector pipeline for kindergarten health and dietary records: cross-table field conflicts, index training queue constraints, state machine mapping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Dietary Records, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Kindergarten Healthcare and Meal Management: Handle Multilingual Materials and Terminology

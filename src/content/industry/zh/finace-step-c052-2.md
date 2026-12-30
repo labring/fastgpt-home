@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c052-2
 page_type: 行业作业环节页
 article_section: 信托
 is_part_of: FastGPT 技术中心
-meta_title: 资产证券化服务信托的按交易文件归集和分配现金流：哪一部分能交给系统
-meta_description: 资产证券化服务信托的按交易文件归集和分配现金流：哪一部分能交给系统：资产证券化服务信托的按交易文件归集和分配现金流：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 资产证券化服务信托、信托、环节2
+meta_title: FastGPT资产证券化服务信托：按交易文件归工作流编排
+meta_description: 剖析信托合同、基础资产清单与现金流报告间的字段冲突与OCR脏数据，详解FastGPT DAG编排中variables契约，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 资产证券化服务信托, 按交易文件归集和分配现金流, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

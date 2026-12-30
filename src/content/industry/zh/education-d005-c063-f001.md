@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的资料版本与变更维护：HTTP 接�
 slug: /zh/industry/education-d005-c063-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜接口调用·版本维护
-meta_description: 围绕学术不端举报调查处理的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术不端举报调查：HTTP接口集成实操
+meta_description: 围绕学术不端举报调查处理资料版本与变更维护业务单据与跨表冲突，剖析FastGPT在offset与pageSize上的参数权衡，给出运行日志定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 资料版本与变更维护, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 学术不端举报调查处理的资料版本与变更维护：HTTP 接口

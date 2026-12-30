@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c056-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 家居用品投研知识库建设的文档解析与分块
-meta_description: 家居用品投研知识库建设的文档解析与分块：家居用品投研知识库建设的文档解析与分块，涵盖配置与验证建议
-keywords: 家居用品、投研知识库建设与治理、文档解析与分块
+meta_title: 家居用品投研知识库建设治理：FastGPT文档解析分块
+meta_description: 聚焦行业报告、产品手册、销售台账与海关单据，解析SKU编码冲突、跨页表格、印章遮挡及时序错位，结合FastGPT分块参数权衡与三态索引日志核验，给出可落地排障方案。
+keywords: FastGPT, 家居用品, 投研知识库建设与治理, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

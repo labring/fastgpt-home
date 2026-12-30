@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d004-c051-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 处罚案例合规的HTTP 接口与外部系统
-meta_description: 处罚案例合规的HTTP 接口与外部系统：处罚案例合规的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 处罚案例、合规与内部制度问答、HTTP 接口与外部系统
+meta_title: 处罚案例合规内部制度问答：FastGPTHTTP接口集成
+meta_description: 围绕监管处罚通报、决定书扫描件、内部记录与制度条款冲突，拆解FastGPT工作流HTTP节点鉴权、变量绑定、超时分页及假成功排障验证。
+keywords: FastGPT, 处罚案例, 合规与内部制度问答, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

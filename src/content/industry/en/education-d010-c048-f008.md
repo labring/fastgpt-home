@@ -3,10 +3,11 @@ title: Workflow Orchestration for Sino-Foreign Education Establishment and Annua
 slug: /en/industry/education-d010-c048-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Workflows | Operations
-meta_description: Joint Education: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Sino-Foreign
+meta_description: FastGPT field conflicts and non-standard payloads across setup applications and annual reports, deterministic DAG routing, node parameter contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Institution Setup and Annual, FastGPT Workflow Orchestration, variables, responseData, enterprise RAG
 ---
 
 # Workflow Orchestration for Sino-Foreign Education Establishment and Annual Reports: Coordinate Operations and Application Handover

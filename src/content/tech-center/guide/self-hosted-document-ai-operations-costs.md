@@ -4,11 +4,12 @@ slug: /zh/guide/self-hosted-document-ai-operations-costs
 page_type: deep
 source: https://doc.fastgpt.cn/self-host/upgrading/4-18/4181
 source_type: 深度场景内容
-meta_title: 私有化AI文档应用持续运维与升级成本核对
-meta_description: 私有化部署AI文档应用交付后仍需持续运维，采购与IT选型应先看清组件边界、数据流向、v4.18.1升级核对动作与费用构成，避免知识库运营、系统运维和模型账号管理全部压给同一人。
+meta_title: FastGPT私有化文档应用运维与v4.18.1升级成本核对
+meta_description: 针对FastGPT私有化部署AI文档应用的持续运维，梳理MONGODB_URI与向量库组件数据流、v4.18.1升级核对动作及算力存储成本构成，明确研发与业务分工。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-deep-03","article_id":"W22-deep-03-zh","language":"zh","content_type":"deep","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"self-hosted-document-ai-operations-costs","source_file":"深度内容-W22/中文/W22-deep-03-zh.md","sha256":"877a454f45a80e50bcbf5dd8c6ee72a5241253f4c45463d4197c0d42659f5f71","meta_title":"私有化AI文档应用持续运维与升级成本核对","meta_description":"私有化部署AI文档应用交付后仍需持续运维，采购与IT选型应先看清组件边界、数据流向、v4.18.1升级核对动作与费用构成，避免知识库运营、系统运维和模型账号管理全部压给同一人。"},"editorial_notes":["**来源说明**：本文《私有化部署AI文档应用的持续运维：组件数据流、v4.18.1升级核对与成本构成》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 私有化部署, AI文档应用运维, v4.18.1升级, MONGODB_URI, 私有云成本构成
 ---
 
 # 私有化部署AI文档应用的持续运维：组件数据流、v4.18.1升级核对与成本构成

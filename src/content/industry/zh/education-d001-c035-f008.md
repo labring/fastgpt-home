@@ -3,10 +3,11 @@ title: 企业自主技能人才评价的业务依据查询：工作流编排
 slug: /zh/industry/education-d001-c035-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 企业自主技能人才评价｜工作流·依据查询
-meta_description: 围绕企业自主技能人才评价的业务依据查询，说明工作流编排的配置前提与核对动作，结合企业评价备案表、评价规范确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业自主技能人才评价业务依据查询：FastGPT工作流编排
+meta_description: 聚焦企业评价备案表与岗位能力指标转换，剖析FastGPT工作流在确定性路由与类型契约上的权衡，给出多源单据核对与日志排障的落地验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业自主技能人才评价, 业务依据查询, FastGPT工作流编排, variables, selectResult
 ---
 
 # 企业自主技能人才评价的业务依据查询：工作流编排

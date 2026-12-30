@@ -3,10 +3,11 @@ title: HTTP Integrations for Kindergarten Healthcare and Meal Management: Trace 
 slug: /en/industry/education-d007-c003-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | HTTP | Review
-meta_description: Child Health and Meals: review HTTP for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Traceability for Kindergarten Hygiene Records
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing responseData constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Hygiene and Meal Management, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Kindergarten Healthcare and Meal Management: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的异常追溯与人工复核：对话�
 slug: /zh/industry/education-d007-c050-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜会话记录·异常追溯
-meta_description: 围绕外籍教师聘任与课程安排的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT外籍教师聘任与课：对话日志审计实操
+meta_description: 聚焦外籍教师聘任与课程安排异常追溯，剖析聘任合同、工作许可材料与教务排课表跨源核对冲突，详解FastGPT对话审计接口的chatId分页，详解对话日志与审计参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 异常追溯与人工复核, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 外籍教师聘任与课程安排的异常追溯与人工复核：对话日志与审计

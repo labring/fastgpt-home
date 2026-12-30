@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c016-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光伏智能尽调报告的引用来源与溯源
-meta_description: 光伏智能尽调报告的引用来源与溯源：光伏智能尽调报告的引用来源与溯源，涵盖配置与验证建议
-keywords: 光伏、智能尽调报告、引用来源与溯源
+meta_title: 光伏智能尽调报告：FastGPT引用溯源
+meta_description: 围绕研报截图、跨页财报、规格书单位、政策版本与电站时序错位，拆解FastGPTquoteList、quoteMaxToken与limit的引用裁剪权衡，并给出报文核验与回归方法。
+keywords: FastGPT, 光伏, 智能尽调报告, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

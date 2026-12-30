@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Kindergarten Play Activity Organization: Compa
 slug: /en/industry/education-d002-c002-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Tool Calls | Checks
-meta_description: Kindergarten Play: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling & Plugins for Kindergarten Game
+meta_description: FastGPT workflow tool nodes reconcile kindergarten game activity records and material lists. Covers functionCall parameters, tool description.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game Activities, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Kindergarten Play Activity Organization: Compare Documents and Locate Differences

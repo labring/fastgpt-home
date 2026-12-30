@@ -4,11 +4,12 @@ slug: /en/industry/finance-d003-c014-f001
 page_type: Industry scenario page
 article_section: Insurance Claim First-Level Review
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Coverage Liability
-meta_description: HTTP Interfaces and External Systems for Coverage Liability Insurance Claim Initial Review
+meta_title: FastGPT HTTP API Integration for Liability Insurance Claims
+meta_description: Production FastGPT architecture guide for liability insurance claims first review, covering cross-source field conflicts, HTTP node trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Liability Insurance Claims First Review, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Coverage Liability Insurance Claim Initial Review

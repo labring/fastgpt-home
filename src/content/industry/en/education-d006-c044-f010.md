@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Training Provider Scheduling and Le
 slug: /en/industry/education-d006-c044-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Citations | Progress
-meta_description: Training Schedules: review citations for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Lesson Reconciliation
+meta_description: Field conflicts in heterogeneous academic records, FastGPT quoteList and similarity filtering, parameter constraints, and log-based regression verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Scheduling and Lesson-Consumption Reconciliation in Training Insti, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Training Provider Scheduling and Lesson Records: Track Progress and Check Statistics

@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for School Moral Education and Class 
 slug: /en/industry/education-d003-c014-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Conversation | Intake
-meta_description: Pastoral Education: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Slot-Filling for Moral Education Records
+meta_description: Field-level alignment, memory-window truncation, variables key pinning, and customUid identity locking for multi-turn missing-field questioning in FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Moral Education Records in FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for School Moral Education and Class Teacher Work: Handle Questions and Collect Missing Information

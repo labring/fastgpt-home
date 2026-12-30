@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的多语资料与术语处�
 slug: /zh/industry/education-d009-c016-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜文档解析·多语术语
-meta_description: 围绕学校安全隐患排查与校园事件上报的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校安全隐患排查：文档解析分块实操
+meta_description: 针对安全检查表、隐患整改台账等非标单据，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的切分博弈，以及parsed到indexed三态流转的排障。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 学校安全隐患排查与校园事件上报的多语资料与术语处理：文档分块

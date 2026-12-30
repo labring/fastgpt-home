@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c109-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电子元件研报检索的引用来源与溯源
-meta_description: 电子元件研报检索的引用来源与溯源：电子元件研报检索的引用来源与溯源，涵盖配置与验证建议
-keywords: 电子元件、研报检索与问答、引用来源与溯源
+meta_title: 电子元件研报检索问答：FastGPT引用溯源
+meta_description: 聚焦datasheet、报价单、专利与测试报告的跨源字段冲突，拆解FastGPT引用数组、裁剪令牌与条数配比权衡，并给出报文核验和线上回归方法。
+keywords: FastGPT, 电子元件, 研报检索与问答, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 继续教育学时认定的业务依据查询：知识库检索与召回
 slug: /zh/industry/education-d001-c038-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 继续教育学时认定｜知识检索·依据查询
-meta_description: 围绕继续教育学时认定的业务依据查询，说明知识库检索与召回的配置前提与核对动作，结合课程备案表、学习证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 继续教育学时认定业务依据查询：FastGPT知识库召回
+meta_description: 聚焦课程备案表与学时认定表字段冲突，剖析FastGPT多路检索中searchMode、similarity与quoteMaxToken的制约关系，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 继续教育学时认定, 业务依据查询, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 继续教育学时认定的业务依据查询：知识库检索与召回

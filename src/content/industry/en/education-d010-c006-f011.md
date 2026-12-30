@@ -3,10 +3,11 @@ title: Database Connections and Operations for Kindergarten Operations and Quali
 slug: /en/industry/education-d010-c006-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Databases | Operations
-meta_description: Kindergarten Quality: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment for Kindergarten Self-Assessment
+meta_description: Cross-document field conflicts, OCR evidence gaps, MongoDB and pgvector connection-pool sizing, backup consistency, and regression checks for FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Kindergarten Operations and Quality Self-Assessment: Coordinate Operations and Application Handover

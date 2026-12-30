@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c080-f005
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Apparel
-meta_description: Multi-turn Dialogue and Prompt Engineering for Apparel and Home Textile Investment Research Knowledge Base Construction
+meta_title: FastGPT Multi-Turn Prompts for Apparel and Home Textile
+meta_description: Covers heterogeneous document field drift, FastGPT context boundary controls, prompt verification matrices, and regression governance for apparel and home.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Apparel and Home Textile Investment Research Knowledge, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Apparel and Home Textile Investment Research Knowledge Base Construction

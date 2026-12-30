@@ -3,10 +3,11 @@ title: 现代学徒制与订单班管理的异常追溯与人工复核：表单�
 slug: /zh/industry/education-d007-c031-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 现代学徒制与订单班管理｜表单交互·异常追溯
-meta_description: 围绕现代学徒制与订单班管理的异常追溯与人工复核，说明表单与交互的配置前提与核对动作，结合校企合作协议、订单班培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT现代学徒制与订单：表单交互编排实操
+meta_description: 针对校企合作协议与师傅带徒记录跨表冲突，剖析FastGPTformInput挂起恢复与formInputResult传递机制，结合代码沙盒校验与HTTP主数据查验。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 现代学徒制与订单班管理, 异常追溯与人工复核, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 现代学徒制与订单班管理的异常追溯与人工复核：表单与交互

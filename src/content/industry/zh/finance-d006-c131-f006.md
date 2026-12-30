@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c131-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 装修装饰投研知识库建设的对话日志与审计
-meta_description: 装修装饰投研知识库建设的对话日志与审计：装修装饰投研知识库建设的对话日志与审计，涵盖配置与验证建议
-keywords: 装修装饰、投研知识库建设与治理、对话日志与审计
+meta_title: 装修装饰投研知识库建设治理：FastGPT对话日志审计
+meta_description: 围绕招投标公告、施工日志、报价库与结算台账冲突，说明FastGPT按chatId分页拉取、detail溯源、total口径及独立日志库权衡，并给出报文排障与回归核验方法。
+keywords: FastGPT, 装修装饰, 投研知识库建设与治理, FastGPT对话日志审计, chatId, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

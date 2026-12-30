@@ -3,10 +3,11 @@ title: 学生处分与申诉处理的材料起草与责任交接：模型接入�
 slug: /zh/industry/education-d004-c023-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 学生处分与申诉处理｜模型配置·起草交接
-meta_description: 围绕学生处分与申诉处理的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合违纪事实材料、处分决定书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生处分与申诉处理：材料起草责任模型接入配置
+meta_description: 学生处分申诉材料起草涉及违纪事实、处分决定与复查意见的跨源字段冲突，FastGPT 语言生成与重排模型需按 maxContext 与 toolChoice 约束绑定。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生处分与申诉处理, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 学生处分与申诉处理的材料起草与责任交接：模型接入与配置

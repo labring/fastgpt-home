@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c057-f001
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Small Home
-meta_description: HTTP Interfaces and External Systems for Small Home Appliance Research Report Retrieval
+meta_title: FastGPT HTTP Integration Architecture for Small Home
+meta_description: Production-grade FastGPT architecture guide for small home appliance research retrieval, covering field alignment risks, HTTP node boundary design.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Small Home Appliance Research Retrieval, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Small Home Appliance Research Report Retrieval

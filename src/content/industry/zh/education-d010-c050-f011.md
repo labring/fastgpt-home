@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的部署运维与应用交接：数据�
 slug: /zh/industry/education-d010-c050-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜部署连接·运维交接
-meta_description: 围绕外籍教师聘任与课程安排的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 外籍教师聘任系统数据库运维：FastGPT参数调优与故障排查
+meta_description: 聚焦外籍教师聘任与课程安排场景，解析FastGPT聘任合同、工作许可、课程表等单据的跨库冲突，详解MONGODB_URI、PG_URL、DB_MAX_LINK等参数权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 外籍教师聘任与课程安排的部署运维与应用交接：数据库与运维

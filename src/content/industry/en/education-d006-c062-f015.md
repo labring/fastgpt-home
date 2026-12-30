@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Ethics Review: Track Progress and C
 slug: /en/industry/education-d006-c062-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Retrieval | Progress
-meta_description: Research Ethics: review retrieval for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval for Ethics Review Records
+meta_description: Heterogeneous ethics review documents, multi-route retrieval trade-offs in FastGPT, parameter constraints for precise clauses, and log-driven regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Ethics Review: Track Progress and Check Statistics

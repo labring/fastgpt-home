@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c082-f005
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Aquaculture
-meta_description: Multi-turn Dialogue and Prompt Engineering for Aquaculture Marketing Content
+meta_title: FastGPT Multi-Turn Orchestration for Aquaculture Marketing
+meta_description: Production FastGPT architecture for aquaculture marketing workflows: mitigate semantic contamination from heterogeneous farm records, configure chatId.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Aquaculture Marketing Workflows, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Aquaculture Marketing Content

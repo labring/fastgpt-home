@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的业务依据查询：引用来源与�
 slug: /zh/industry/education-d001-c049-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜引用溯源·依据查询
-meta_description: 围绕国际学生招生与学籍管理的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 国际学生招生与学籍管理业务依据查询：FastGPT引用溯源
+meta_description: 针对国际学生招生简章、录取通知书与学籍异动表的跨单据核对，剖析FastGPT检索节点quoteList引用数组与quoteMaxToken裁剪的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 业务依据查询, FastGPT引用溯源, quoteList, detail
 ---
 
 # 国际学生招生与学籍管理的业务依据查询：引用来源与溯源

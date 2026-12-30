@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c003-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专业连锁投研知识库建设的上下文与 token
-meta_description: 专业连锁投研知识库建设的上下文与 token：专业连锁投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 专业连锁、投研知识库建设与治理、上下文与 token
+meta_title: 专业连锁投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕门店报表、补货单、会员流水与商圈调研的字段错位、时序冲突和版本混用，拆解FastGPT上下文窗口、引用Token与生成长度的预算博弈，并给出日志核验与回归方法。
+keywords: FastGPT, 专业连锁, 投研知识库建设与治理, FastGPT上下文与Token, messages, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

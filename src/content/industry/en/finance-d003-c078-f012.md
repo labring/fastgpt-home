@@ -4,11 +4,12 @@ slug: /en/industry/finance-d003-c078-f012
 page_type: Industry scenario page
 article_section: Insurance Claim First-Level Review
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Pre-existing
-meta_description: Model Integration and Configuration for Pre-existing Condition Determination in Insurance Claim Initial Review
+meta_title: FastGPT Pre-Existing Condition Claims Triage: Model
+meta_description: Production architecture guide for FastGPT pre-existing condition claims triage, covering multi-source medical data conflict resolution, model gateway.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Pre-Existing Condition Claims Triage, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Pre-existing Condition Determination in Insurance Claim Initial Review

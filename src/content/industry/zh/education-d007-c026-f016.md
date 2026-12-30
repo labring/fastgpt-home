@@ -3,10 +3,11 @@ title: 学位授予与证书信息报送的异常追溯与人工复核：表单�
 slug: /zh/industry/education-d007-c026-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 学位授予与证书信息报送｜表单交互·异常追溯
-meta_description: 围绕学位授予与证书信息报送的异常追溯与人工复核，说明表单与交互的配置前提与核对动作，结合学位申请表、论文评阅书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学位授予与证书信：表单交互编排实操
+meta_description: 聚焦学位申请表、论文评阅书与答辩决议的跨表冲突，剖析FastGPT表单节点formInput与formInputResult的挂起恢复机制，结合代码沙盒与主数据查验的排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学位授予与证书信息报送, 异常追溯与人工复核, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 学位授予与证书信息报送的异常追溯与人工复核：表单与交互

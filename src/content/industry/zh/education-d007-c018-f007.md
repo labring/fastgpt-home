@@ -3,10 +3,11 @@ title: 本科培养方案修订的异常追溯与人工复核：对话日志与�
 slug: /zh/industry/education-d007-c018-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 本科培养方案修订｜会话记录·异常追溯
-meta_description: 围绕本科培养方案修订的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合培养方案、课程大纲确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科培养方案修订异常追溯人工复核：FastGPT对话日志审计
+meta_description: 培养方案修订中课程矩阵与学分结构冲突频发，FastGPT对话审计接口按chatId分页拉取消息，total计量条目非会话数，给出chatId与pageSize工程约束与报文核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科培养方案修订, 异常追溯与人工复核, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 本科培养方案修订的异常追溯与人工复核：对话日志与审计

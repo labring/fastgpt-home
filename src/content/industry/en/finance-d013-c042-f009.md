@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c042-f009
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Brand Agency
-meta_description: Citation Sources and Traceability for Brand Agency Operation Financing Daily Reports
+meta_title: FastGPT Citation Traceability for Brand Agency Operations
+meta_description: Production-grade FastGPT architecture guide for brand agency financing daily reports, covering multi-source data conflict root causes, quoteList retrieval.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Brand Agency Operations Financing Daily Reports, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Brand Agency Operation Financing Daily Reports

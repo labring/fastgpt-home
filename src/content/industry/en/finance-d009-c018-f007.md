@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c018-f007
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Optical Module Research Report
-meta_description: Workflow Orchestration for Optical Module Research Report Retrieval
+meta_title: FastGPT Workflow Guide for Optical Module Research Retrieval
+meta_description: FastGPT workflow architecture for optical module research retrieval, covering heterogeneous document parsing, DAG orchestration, sandbox normalization.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Optical Module Research Retrieval, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Optical Module Research Report Retrieval

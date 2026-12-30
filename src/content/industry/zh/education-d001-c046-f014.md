@@ -3,10 +3,11 @@ title: 自费出国留学申请服务的业务依据查询：模型接入与配�
 slug: /zh/industry/education-d001-c046-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 自费出国留学申请服务｜模型配置·依据查询
-meta_description: 围绕自费出国留学申请服务的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合留学服务合同、学校申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 自费出国留学申请服务业务依据查询：FastGPT模型接入配置
+meta_description: 聚焦留学合同与院校官网多源单据核对，拆解FastGPT五类模型绑定、上下文窗口与计费参数权衡，给出私有化部署下日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自费出国留学申请服务, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 自费出国留学申请服务的业务依据查询：模型接入与配置

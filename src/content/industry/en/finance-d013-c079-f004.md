@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c079-f004
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Carbon Steel Financing Daily
-meta_description: Vector Models and Indexing for Carbon Steel Financing Daily Reports
+meta_title: FastGPT Vector Indexing for Steel Trade Finance Reports
+meta_description: Production-grade FastGPT architecture guide for steel trade finance RAG: covers heterogeneous document risks, index pipeline tradeoffs, field-level checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Steel Trade Finance Daily Reports, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Carbon Steel Financing Daily Reports

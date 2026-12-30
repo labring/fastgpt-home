@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的业务依据查询：引用来�
 slug: /zh/industry/education-d001-c027-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜引用溯源·依据查询
-meta_description: 围绕高校就业签约与毕业去向统计的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校就业签约去向统计溯源：FastGPT引用数组与参数权衡
+meta_description: 聚焦就业协议书与去向登记表多源冲突，拆解FastGPT检索节点quoteList输出、quoteMaxToken与limit配比，给出空引用阻断与日志排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 高校就业签约与毕业去向统计的业务依据查询：引用来源与溯源

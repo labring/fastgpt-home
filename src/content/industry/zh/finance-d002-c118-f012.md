@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d002-c118-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 统一入口一体化 AI 平台的模型接入与配置
-meta_description: 统一入口一体化 AI 平台的模型接入与配置：统一入口一体化 AI 平台的模型接入与配置，涵盖配置与验证建议
-keywords: 统一入口、一体化 AI 平台与多应用编排、模型接入与配置
+meta_title: FastGPT统一入口：一体化 AI模型接入配置
+meta_description: 围绕AI应用注册单、请求报文、鉴权日志与权限变更记录，梳理FastGPT五类模型绑定、上下文与函数调用权衡、计费口径及调用链排障验证。
+keywords: FastGPT, 统一入口, 一体化 AI 平台与多应用编排, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

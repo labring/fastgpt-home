@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Initial Review of Academic Journa
 slug: /en/industry/education-d009-c066-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Model Setup | Multilingual
-meta_description: Journal Submissions: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Configuration for Academic Journal Initial
+meta_description: Engineering guide for integrating FastGPT into academic journal initial review: model role binding, parameter trade-offs, field conflict resolution.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Initial Review, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Initial Review of Academic Journal Submissions: Handle Multilingual Materials and Terminology

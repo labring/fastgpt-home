@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Peer Review Organization: Compare Documents 
 slug: /en/industry/education-d002-c067-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Retrieval | Checks
-meta_description: Peer Review: review retrieval for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Knowledge Base Retrieval and Recall for Peer
+meta_description: Field conflicts and retrieval noise across heterogeneous review documents, FastGPT multi-path recall parameters, permission boundaries, and log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Material Reconciliation, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Peer Review Organization: Compare Documents and Locate Differences

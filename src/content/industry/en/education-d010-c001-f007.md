@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Daily Kindergarten Care Managem
 slug: /en/industry/education-d010-c001-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Chat Records | Operations
-meta_description: Kindergarten Care: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Childcare Daily-Life Handover
+meta_description: Audit architecture for childcare daily-life management on FastGPT: chatId pagination, responseChatItemId provenance, detail snapshots, log-store isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Childcare Daily-Life Management, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Daily Kindergarten Care Management: Coordinate Operations and Application Handover

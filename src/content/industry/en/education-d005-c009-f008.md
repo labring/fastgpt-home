@@ -3,10 +3,11 @@ title: Workflow Orchestration for Compulsory Education Dropout Prevention: Maint
 slug: /en/industry/education-d005-c009-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Workflows | Versions
-meta_description: Dropout Prevention: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Version Chains for Dropout-Prevention Records
+meta_description: Field-level version chains for multi-source dropout-prevention ledgers in FastGPT: variables contracts, DAG branch exits, suspension recovery.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Versioned Dropout-Prevention Records in FastGPT, FastGPT Workflow Orchestration, formInputResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Compulsory Education Dropout Prevention: Maintain Document Versions and Changes

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c035-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 医美融资日报的HTTP 接口与外部系统
-meta_description: 医美融资日报的HTTP 接口与外部系统：医美融资日报的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 医美、融资日报、HTTP 接口与外部系统
+meta_title: 医美融资日报：FastGPTHTTP接口集成
+meta_description: 围绕临床日志、合规备案、白皮书、舆情与厂商参数单据，拆解FastGPT HTTP节点鉴权、变量绑定、分页幂等及假成功识别的工程权衡与排障验证。
+keywords: FastGPT, 医美, 融资日报, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

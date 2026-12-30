@@ -3,10 +3,11 @@ title: 义务教育控辍保学的多语资料与术语处理：向量模型与�
 slug: /zh/industry/education-d009-c009-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 义务教育控辍保学｜向量索引·多语术语
-meta_description: 围绕义务教育控辍保学的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合辍学风险台账、劝返记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 控辍保学多语资料向量索引：FastGPT模型与参数工程权衡
+meta_description: 聚焦辍学风险台账与劝返记录的多语术语处理，剖析FastGPT分块参数与向量模型切换的索引盲区，给出日志核验与回归验证的工程路径，详解向量模型与索引参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 义务教育控辍保学, 多语资料与术语处理, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 义务教育控辍保学的多语资料与术语处理：向量模型与索引

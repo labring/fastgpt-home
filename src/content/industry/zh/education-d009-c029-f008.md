@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的多语资料与术语处理：工�
 slug: /zh/industry/education-d009-c029-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜工作流·多语术语
-meta_description: 围绕职业院校人才培养方案制定的多语资料与术语处理，说明工作流编排的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校人才培养：工作流编排实操
+meta_description: 聚焦培养方案与岗位能力分析表的多语术语映射，剖析FastGPT工作流中variables类型契约与交互节点状态机权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 多语资料与术语处理, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 职业院校人才培养方案制定的多语资料与术语处理：工作流编排

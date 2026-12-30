@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的业务依据查询：文�
 slug: /zh/industry/education-d001-c016-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜文档解析·依据查询
-meta_description: 围绕学校安全隐患排查与校园事件上报的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学校安全隐患排查文档解析与分块：FastGPT参数调优与排障
+meta_description: 针对安全检查表、隐患整改台账等单据的跨页表头与扫描印章痛点，剖析FastGPT分块参数chunkSize与chunkSplitter的切分博弈，结合三态索引流转与日志报文定位。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 学校安全隐患排查与校园事件上报的业务依据查询：文档解析与分块

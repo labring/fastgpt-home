@@ -3,10 +3,11 @@ title: Forms and User Interaction for School Teacher Training Credits: Handle Qu
 slug: /en/industry/education-d003-c013-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Forms | Intake
-meta_description: Teacher Credits: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Intake for Teacher Credit Management
+meta_description: FastGPT formInput state machine for teacher credit intake: cross-table field conflicts, downstream validation, session persistence, and regression testing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Teacher Credit Management, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for School Teacher Training Credits: Handle Questions and Collect Missing Information

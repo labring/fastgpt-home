@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c045-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexes for Commercial Vehicle
-meta_description: Vector Models and Indexes for Commercial Vehicle Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Commercial Vehicle Due Diligence
+meta_description: Production-grade FastGPT architecture guidance for commercial vehicle due diligence, covering heterogeneous document field conflicts, storage boundary.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Vehicle Intelligent Due Diligence Workflows, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Commercial Vehicle Intelligent Due Diligence Reports

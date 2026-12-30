@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Enrollment Changes and Graduation
 slug: /en/industry/education-d004-c021-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Model Setup | Handover
-meta_description: Graduation Eligibility: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Academic Status Changes
+meta_description: Cross-table field conflicts, five model roles, and channel binding constraints for FastGPT in academic status changes and graduation eligibility review.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Status Changes and Graduation Eligibility Review, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Enrollment Changes and Graduation Eligibility: Draft Materials and Hand Over Responsibilities

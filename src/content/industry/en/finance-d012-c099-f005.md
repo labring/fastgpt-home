@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c099-f005
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogues and Prompt Engineering for Gas
-meta_description: Multi-turn Dialogues and Prompt Engineering for Gas Marketing Content
+meta_title: FastGPT Multi-Turn Conversation and Prompt Engineering
+meta_description: Production-grade FastGPT guidance for cross-source gas marketing data conflicts, context window tuning, variable hardening, identity boundary controls.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Gas Marketing Content, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogues and Prompt Engineering for Gas Marketing Content

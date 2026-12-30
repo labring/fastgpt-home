@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d010-c070-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 招标公告竞价的工作流编排
-meta_description: 招标公告竞价的工作流编排：招标公告竞价的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 招标公告、竞价与投标报告、工作流编排
+meta_title: 招标公告竞价工作流编排与FastGPT冲突核验落地
+meta_description: 围绕招标公告、补遗、资格附件与报价清单，解析跨页表头、印章遮挡、预算单位错位等冲突，结合FastGPT状态挂起、variables契约与日志回归给出排障路径。
+keywords: FastGPT, 招标公告, 竞价与投标报告, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

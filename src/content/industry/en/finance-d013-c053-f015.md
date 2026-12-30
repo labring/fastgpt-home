@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c053-f015
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Multi-Financial Financing Daily
-meta_description: Deployment and Upgrade for Multi-Financial Financing Daily Reports
+meta_title: FastGPT Deployment & Upgrades: Enterprise Architecture Guide
+meta_description: Covers FastGPT deployment & upgrades in enterprise workloads, detailing MONGODB_URI constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Source Financial Financing Daily Reports, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Multi-Financial Financing Daily Reports

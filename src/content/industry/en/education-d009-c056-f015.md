@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Teacher Qualification Exams and Certificatio
 slug: /en/industry/education-d009-c056-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Retrieval | Multilingual
-meta_description: Teacher Qualifications: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Tuning for Teacher Certification Records
+meta_description: Field conflicts and retrieval noise in multi-source certification documents. FastGPT searchMode, similarity, limit, usingReRank, quoteMaxToken trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Knowledge Bases, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Teacher Qualification Exams and Certification: Handle Multilingual Materials and Terminology

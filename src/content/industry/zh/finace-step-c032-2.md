@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c032-2
 page_type: 行业作业环节页
 article_section: 银行信贷
 is_part_of: FastGPT 技术中心
-meta_title: 应收账款及供应链融资的确认应收账款真实、权属清晰且不存在已知重：哪一部分能交给系统
-meta_description: 应收账款及供应链融资的确认应收账款真实、权属清晰且不存在已知重：哪一部分能交给系统
-keywords: 应收账款及供应链融资、银行信贷、环节2
+meta_title: 应收账款确权工作流编排：FastGPT参数契约与单据核验排障
+meta_description: 聚焦贸易合同、发票、验收单与确权凭证的多源冲突，剖析FastGPT工作流中variables类型契约、selectResult分支路由与responseData回写约束。
+keywords: FastGPT, 应收账款及供应链融资, 确认应收账款真实、权属清晰且不存在已知重, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

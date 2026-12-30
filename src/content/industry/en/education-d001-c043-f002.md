@@ -3,10 +3,11 @@ title: Context and Token Budgets for Training Provider Admissions and Inquiry Fo
 slug: /en/industry/education-d001-c043-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Context & Tokens | Evidence
-meta_description: Training Admissions: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Budgeting for Enrollment Consultation
+meta_description: Engineering guide for FastGPT context window budgeting in enrollment consultation: field conflicts across CRM, contracts, and trial feedback; token.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Consultation Retrieval in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Training Provider Admissions and Inquiry Follow-Up: Find Supporting Evidence

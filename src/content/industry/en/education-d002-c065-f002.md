@@ -3,10 +3,11 @@ title: Context and Token Budgets for Laboratory Hazardous Chemical Purchasing an
 slug: /en/industry/education-d002-c065-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | Context & Tokens | Checks
-meta_description: Lab Chemicals: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context & Token Budget for Hazardous Chemical
+meta_description: Field conflicts and non-standard documents in hazardous chemical reconciliation: FastGPT context assembly, quoteMaxToken and maxContext trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Hazardous Chemical Procurement and Ledger Reconciliation in, FastGPT Context & Token Budget, quoteMaxToken, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for Laboratory Hazardous Chemical Purchasing and Records: Compare Documents and Locate Differences

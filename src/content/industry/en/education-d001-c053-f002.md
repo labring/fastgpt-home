@@ -3,10 +3,11 @@ title: Context and Token Budgets for College Admissions Health Examination Organ
 slug: /en/industry/education-d001-c053-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Context & Tokens | Evidence
-meta_description: Admissions Health Exams: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context and Token Budgeting for Admissions Queries
+meta_description: Cross-source document conflicts in admissions physical examination queries, FastGPT context and token parameter trade-offs, per-document budget.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Physical Examination Evidence Queries in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for College Admissions Health Examination Organization: Find Supporting Evidence

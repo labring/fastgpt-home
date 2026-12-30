@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Off-Campus Training Registration and Complia
 slug: /en/industry/education-d003-c045-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Retrieval | Intake
-meta_description: Training Compliance: review retrieval for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for Compliance Q&A Architecture
+meta_description: Engineering guide to FastGPT retrieval recall for compliance Q&A: heterogeneous document field conflicts, searchMode routing, similarity and quoteMaxToken.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Filing and Penalty Q&A, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Off-Campus Training Registration and Compliance: Handle Questions and Collect Missing Information

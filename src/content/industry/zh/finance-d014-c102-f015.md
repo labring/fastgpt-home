@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c102-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 特钢财报分析的部署与升级
-meta_description: 特钢财报分析的部署与升级：特钢财报分析的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 特钢、财报分析与报告生成、部署与升级
+meta_title: 特钢财报分析报告生成：FastGPT私有部署升级
+meta_description: 围绕生产报表、质检报告、牌号标准库与现货报价单的字段冲突，梳理FastGPT私有化部署、镜像对齐、数据快照、队列锁控制及日志回归验证方法。
+keywords: FastGPT, 特钢, 财报分析与报告生成, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c124-f009
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Automated Equipment
-meta_description: Citation Source and Traceability for Automated Equipment Investment Research Knowledge Base Construction
+meta_title: FastGPT Citation Traceability for Industrial Automation
+meta_description: Covers heterogeneous document ingestion, quote array token budgeting, live source anchor verification, and regression testing for FastGPT-powered.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Automation Equipment Research Knowledge Bases, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citation Source and Traceability for Automated Equipment Investment Research Knowledge Base Construction

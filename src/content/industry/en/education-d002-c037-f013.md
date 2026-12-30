@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Vocational Training Subsidy Applicatio
 slug: /en/industry/education-d002-c037-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Permissions | Checks
-meta_description: Training Subsidies: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RBAC Data Isolation for Vocational Training Subsidy
+meta_description: Covers FastGPT rbac data isolation for Vocational Training Subsidy Claims, detailing teamId constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Claims, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Vocational Training Subsidy Applications: Compare Documents and Locate Differences

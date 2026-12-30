@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c057-2
 page_type: 行业作业环节页
 article_section: 信托
 is_part_of: FastGPT 技术中心
-meta_title: 非标债权、股权及项目投资类资产管理信托的重建合同现金流、退出和回收情景并完成投决：哪一部分能交给系统
-meta_description: 非标债权、股权及项目投资类资产管理信托的重建合同现金流、退出和回收情景并完成投决：哪一部分能交给系统
-keywords: 非标债权、股权及项目投资类资产管理信托、信托、环节2
+meta_title: FastGPT非标债权、股权及：工作流编排实操
+meta_description: 拆解信托合同、担保函与投后报告跨表冲突，剖析FastGPT工作流节点变量契约与交互挂起机制，给出日志定位与回归验证路径，拆解variables与nodeId参数权衡与运行日志排障闭环。
+keywords: FastGPT, 非标债权、股权及项目投资类资产管理信托, 重建合同现金流、退出和回收情景并完成投决, FastGPT工作流编排, variables, nodeId
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c131-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 装修装饰智能尽调报告的文档解析与分块
-meta_description: 装修装饰智能尽调报告的文档解析与分块：装修装饰智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 装修装饰、智能尽调报告、文档解析与分块
+meta_title: 装修装饰智能尽调报告：FastGPT文档解析分块
+meta_description: 围绕招投标公告、施工日志、报价库、结算台账与验收规范，解析跨页表格、印章遮挡、条款并存和口径冲突，结合FastGPT分块参数、索引三态与日志核验给出落地方案。
+keywords: FastGPT, 装修装饰, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

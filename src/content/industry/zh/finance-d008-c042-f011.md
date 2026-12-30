@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c042-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 品牌代运营智能尽调报告的文档解析与分块
-meta_description: 品牌代运营智能尽调报告的文档解析与分块：品牌代运营智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 品牌代运营、智能尽调报告、文档解析与分块
+meta_title: 品牌代运营智能尽调报告：FastGPT文档解析分块
+meta_description: 围绕电商交易报表、社媒互动导出、月度PDF报表与平台规则版本，解析跨页表格、口径冲突和时区错位，结合FastGPT分块参数、三态索引与日志核验给出落地方案。
+keywords: FastGPT, 品牌代运营, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

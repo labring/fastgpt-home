@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的授权访问与对外服务：工作�
 slug: /zh/industry/education-d008-c013-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜工作流·授权访问
-meta_description: 围绕中小学教师培训学分管理的授权访问与对外服务，说明工作流编排的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学分管理：授权访问对外工作流编排
+meta_description: 针对培训通知、学分认定表与参训名单的跨表冲突，剖析FastGPT工作流编排中variables类型契约、selectResult分支路由与responseData回传的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 授权访问与对外服务, FastGPT工作流编排, variables, selectResult
 ---
 
 # 中小学教师培训学分管理的授权访问与对外服务：工作流编排

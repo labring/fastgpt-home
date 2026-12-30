@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Corporate Sales and Product Training: C
 slug: /en/industry/education-d002-c042-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Parsing | Checks
-meta_description: Sales Training: review parsing for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Chunking for Sales Training Reconciliation
+meta_description: Heterogeneous sales training documents break naive chunking. FastGPT parsing states, chunkSize and chunkSplitter trade-offs, and log-driven discrepancy.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Corporate Sales and Product Training: Compare Documents and Locate Differences

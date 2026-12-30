@@ -3,10 +3,11 @@ title: 学籍异动与毕业资格审核的资料版本与变更维护：向量�
 slug: /zh/industry/education-d005-c021-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 学籍异动与毕业资格审核｜向量索引·版本维护
-meta_description: 围绕学籍异动与毕业资格审核的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合休复学申请、转专业申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学籍异动与毕业资格审核：资料版本变更向量索引
+meta_description: 聚焦休复学申请、毕业审核清单等单据的跨表字段冲突与脏数据，剖析FastGPT分块粒度、索引重建窗口期与语义坍缩权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学籍异动与毕业资格审核, 资料版本与变更维护, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 学籍异动与毕业资格审核的资料版本与变更维护：向量模型与索引

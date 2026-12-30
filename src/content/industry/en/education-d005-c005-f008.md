@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten Safety and Emergency Drills: Main
 slug: /en/industry/education-d005-c005-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Workflows | Versions
-meta_description: Kindergarten Safety: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Safety Record Versioning
+meta_description: Field conflicts and version drift across kindergarten safety documents, FastGPT DAG routing trade-offs, node parameter contracts, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Records, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten Safety and Emergency Drills: Maintain Document Versions and Changes

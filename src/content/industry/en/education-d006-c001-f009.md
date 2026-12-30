@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Daily Kindergarten Care Management: Track Prog
 slug: /en/industry/education-d006-c001-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Tool Calls | Progress
-meta_description: Kindergarten Care: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calls for Childcare Record Reconciliation
+meta_description: Engineering guide to FastGPT tool-call nodes for childcare daily-life records: required-parameter locks, dynamic Authorization, sandbox limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Daily Childcare Record Progress Tracking and Statistical, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Daily Kindergarten Care Management: Track Progress and Check Statistics

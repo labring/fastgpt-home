@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c096-f015
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Coke Investment Research
-meta_description: Deployment and Upgrade for Coke Investment Research Knowledge Base
+meta_title: FastGPT Deployment and Upgrade Architecture for Coke
+meta_description: Production FastGPT architecture guidance for coke investment research knowledge bases, covering heterogeneous document field conflict boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coke Investment Research Knowledge Bases, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Coke Investment Research Knowledge Base

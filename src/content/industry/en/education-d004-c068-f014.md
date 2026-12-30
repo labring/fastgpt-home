@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Journal Review, Proofreading and 
 slug: /en/industry/education-d004-c068-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Model Setup | Handover
-meta_description: Journal Editing: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Onboarding for Journal Review Workflows
+meta_description: Covers FastGPT model configuration in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Three-Stage Review and Proofreading Quality Control, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Journal Review, Proofreading and Editorial Quality: Draft Materials and Hand Over Responsibilities

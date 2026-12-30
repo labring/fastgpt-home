@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d004-c114-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 监管办法合规的知识库检索与召回
-meta_description: 监管办法合规的知识库检索与召回：监管办法合规的知识库检索与召回，涵盖配置与验证建议
-keywords: 监管办法、合规与内部制度问答、知识库检索与召回
+meta_title: 监管办法合规内部制度问答：FastGPT知识库召回
+meta_description: 面向监管文件、处罚决定书与监管问答，解析文号错位、废止条款、脚注适用限制等脏数据，结合FastGPT混合检索、重排与引用预算参数，给出日志排障和回归验证路径。
+keywords: FastGPT, 监管办法, 合规与内部制度问答, FastGPT知识库召回, usingReRank, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

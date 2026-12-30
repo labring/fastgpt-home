@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的部署运维与应用交接：数�
 slug: /zh/industry/education-d010-c006-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜部署连接·运维交接
-meta_description: 围绕幼儿园办园行为与质量自评的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园办园行为与：数据库运维实操
+meta_description: 针对幼儿园办园行为自评中48个考查要点取证与整改项拆解的脏数据痛点，剖析FastGPT私有化部署下MONGODB_URI、PG_URL连接池与备份一致性。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 幼儿园办园行为与质量自评的部署运维与应用交接：数据库与运维

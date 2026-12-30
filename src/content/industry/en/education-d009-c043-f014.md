@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Training Provider Admissions and 
 slug: /en/industry/education-d009-c043-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Model Setup | Multilingual
-meta_description: Training Admissions: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Multilingual Enrollment Data
+meta_description: Engineering guide for FastGPT model channels handling multilingual enrollment records: language generation, vector indexing, reranking, billing tiers.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Enrollment Consultation Data and Terminology Handling, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Training Provider Admissions and Inquiry Follow-Up: Handle Multilingual Materials and Terminology

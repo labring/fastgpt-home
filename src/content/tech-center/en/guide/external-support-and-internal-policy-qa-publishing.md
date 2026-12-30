@@ -4,11 +4,12 @@ slug: /en/guide/external-support-and-internal-policy-qa-publishing
 page_type: hub
 source: https://doc.fastgpt.io/guide/build/workflow/nodes/dataset_search
 source_type: 深度场景内容
-meta_title: FastGPT Scope and Publishing Hub for Support and Policy Q&A
-meta_description: Define approved knowledge inputs, retrieval and HTTP workflows, permissions, branch checks, and publishing entry points for support and policy assistants.
+meta_title: FastGPT Support & Internal Policy Q&A Publishing Hub
+meta_description: Define dataset inputs, shareId external channels, tmbId employee permissions, and workflow outputs for FastGPT product support and internal policy Q&A.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-hub-04","article_id":"W22-hub-04-en","language":"en","content_type":"hub","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"external-support-and-internal-policy-qa-publishing","source_file":"聚合导航-W22/英文/W22-hub-04-en.md","sha256":"77d3d39285f8bc1f80b1edc6c4a7c55ca988ce0008761e39cef5a30fac85220a","meta_title":"FastGPT Scope and Publishing Hub for Support and Policy Q&A","meta_description":"Define approved knowledge inputs, retrieval and HTTP workflows, permissions, branch checks, and publishing entry points for support and policy assistants.","paired_zh_sha256":"7d914aaa8d6439ed4d34685b575fbc935bceada740baeadd1fd34d853f288d28"},"editorial_notes":["**Source**: \"Input Scope and Publishing Hub for External Product Support and Internal Policy Q&A\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, product support chatbot, internal policy Q&A, shareId publishing, tmbId permissions, knowledge base scope
 ---
 
 # Input Scope and Publishing Hub for External Product Support and Internal Policy Q&A

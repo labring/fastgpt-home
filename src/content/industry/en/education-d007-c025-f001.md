@@ -3,10 +3,11 @@ title: HTTP Integrations for Graduate Education Process Management: Trace Except
 slug: /en/industry/education-d007-c025-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | HTTP | Review
-meta_description: Graduate Education: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Graduate Training Data Traceability
+meta_description: FastGPT HTTP request node design for graduate training audits: variable binding, timeout windows, pagination idempotency, false-success detection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Process Management, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Graduate Education Process Management: Trace Exceptions and Review Results

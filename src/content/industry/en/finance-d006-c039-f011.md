@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c039-f011
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Kitchen and Bath
-meta_description: Document Parsing and Chunking for Kitchen and Bath Appliance Investment Research Knowledge Base Construction
+meta_title: FastGPT Parsing & Chunking Guide for Appliance Research RAG
+meta_description: Production guide for FastGPT document parsing, chunking, and three-state indexing for multi-source kitchen and bathroom appliance research knowledge bases.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Kitchen and Bathroom Appliance Investment Research Knowledge, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Kitchen and Bath Appliance Investment Research Knowledge Base Construction

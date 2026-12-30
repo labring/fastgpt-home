@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c031-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化学制药融资日报的文档解析与分块
-meta_description: 化学制药融资日报的文档解析与分块：化学制药融资日报的文档解析与分块，涵盖配置与验证建议
-keywords: 化学制药、融资日报、文档解析与分块
+meta_title: 化学制药融资日报：FastGPT文档解析分块
+meta_description: 围绕临床试验报告、药企年报、专利文本与药典各论，梳理跨页表格、权利要求嵌套、版本冲突等解析风险，结合FastGPT分块参数、索引三态与日志核验给出落地方案。
+keywords: FastGPT, 化学制药, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

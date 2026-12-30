@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d001-c040-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 受益所有人KYC 的工作流编排
-meta_description: 受益所有人KYC 的工作流编排：受益所有人KYC 的工作流编排，涵盖配置与验证建议
-keywords: 受益所有人、KYC 与反洗钱资料核验、工作流编排
+meta_title: 受益所有人KYC 反洗钱资料核验：FastGPT工作流编排
+meta_description: 解析工商档案、股权说明、受益所有人声明与第三方报告的字段冲突，结合FastGPT的variables契约、交互挂起与确定性路由权衡，给出日志排障与回归验证方法。
+keywords: FastGPT, 受益所有人, KYC 与反洗钱资料核验, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

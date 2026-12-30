@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for District Teaching Research and Cl
 slug: /en/industry/education-d007-c012-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Conversation | Review
-meta_description: Teaching Reviews: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT for Lesson Observation Anomaly Tracing
+meta_description: Engineering guide for tracing anomalies in cross-school lesson observation records using FastGPT. Covers heterogeneous field conflicts, memory truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District-Level Teaching Research and Lesson Observation, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for District Teaching Research and Classroom Reviews: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Off-Campus Training Registration and C
 slug: /en/industry/education-d005-c045-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Automation | Versions
-meta_description: Training Compliance: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Compliance Batch Pipelines
+meta_description: Scheduled FastGPT batch pipelines for compliance filing: timestamp skew, cursor stalls, toolChoice termination, variables idempotency, and nodeId log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Filing, FastGPT Scheduled Workflows, toolChoice, variables, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Off-Campus Training Registration and Compliance: Maintain Document Versions and Changes

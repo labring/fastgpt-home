@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Research Budget Adjustments and R
 slug: /en/industry/education-d008-c059-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Conversation | Access
-meta_description: Research Finance: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue for Budget Adjustments
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing messages constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Budget Adjustments and Reimbursements, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Research Budget Adjustments and Reimbursement: Manage Authorized Access and External Services

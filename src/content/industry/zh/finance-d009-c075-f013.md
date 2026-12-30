@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c075-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 整车研报检索的知识库检索与召回
-meta_description: 整车研报检索的知识库检索与召回：整车研报检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 整车、研报检索与问答、知识库检索与召回
+meta_title: 整车研报检索问答：FastGPT知识库召回
+meta_description: 聚焦车企公告、工信部参数表、测试报告与财报跨页表头、印章遮挡、续航口径冲突，拆解FastGPT混合检索、重排阈值与引用预算权衡及日志回归方法。
+keywords: FastGPT, 整车, 研报检索与问答, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

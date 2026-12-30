@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c115-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 种植业研报检索的HTTP 接口与外部系统
-meta_description: 种植业研报检索的HTTP 接口与外部系统：种植业研报检索的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 种植业、研报检索与问答、HTTP 接口与外部系统
+meta_title: 种植业研报检索问答：FastGPTHTTP接口集成
+meta_description: 围绕农情周报、地方报送表、种业年报与期货库存接口，解析跨页表头、单位口径、时序错位及假成功识别，结合FastGPT工作流鉴权、变量绑定与日志核验给出落地方案。
+keywords: FastGPT, 种植业, 研报检索与问答, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

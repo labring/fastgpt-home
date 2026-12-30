@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c045-2
 page_type: 行业作业环节页
 article_section: 保险
 is_part_of: FastGPT 技术中心
-meta_title: 种植业农业保险的灾害后结合现场、遥感：哪一部分能交给系统
-meta_description: 种植业农业保险的灾害后结合现场、遥感：哪一部分能交给系统：种植业农业保险的灾害后结合现场、遥感：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 种植业农业保险、保险、环节2
+meta_title: 种植业农业保险灾害后结合现场、遥感：FastGPT工作流编排
+meta_description: 聚焦投保清单、地块GIS与查勘影像的跨表冲突，拆解FastGPT工作流中variables契约、selectResult分支与responseData回写的工程约束。
+keywords: FastGPT, 种植业农业保险, 灾害后结合现场、遥感, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

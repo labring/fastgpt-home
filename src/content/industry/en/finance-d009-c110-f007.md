@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c110-f007
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Power Grid Equipment Research
-meta_description: Workflow Orchestration for Power Grid Equipment Research Report Retrieval and Q&A
+meta_title: FastGPT Workflow Guide for Grid Equipment Research Retrieval
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing nodeId constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Grid Equipment Research Report Retrieval, FastGPT Workflow Orchestration, nodeId, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Power Grid Equipment Research Report Retrieval and Q&A

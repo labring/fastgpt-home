@@ -4,11 +4,12 @@ slug: /en/compare/static-retrieval-vs-live-api-reporting
 page_type: matrix
 source: https://doc.fastgpt.io/guide/build/workflow/nodes/dataset_search
 source_type: 深度场景内容
-meta_title: FastGPT Static Retrieval vs Live API Queries
-meta_description: Compare FastGPT knowledge-base retrieval with live HTTP API queries for report workflows, covering fields, routing, outputs, exceptions, and upkeep.
+meta_title: FastGPT Static Policy Retrieval vs Live API Queries
+meta_description: Compare FastGPT quoteList knowledge retrieval with live HTTP responseData API queries in report workflows across field routing, timeouts, and upkeep.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-matrix-05","article_id":"W22-matrix-05-en","language":"en","content_type":"matrix","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"static-retrieval-vs-live-api-reporting","source_file":"决策矩阵-W22/英文/W22-matrix-05-en.md","sha256":"e15fe19424ca55599edb5e5be5ebb5f69b5431036c184a8ff6c8ae018cfbfbff","meta_title":"FastGPT Static Retrieval vs Live API Queries","meta_description":"Compare FastGPT knowledge-base retrieval with live HTTP API queries for report workflows, covering fields, routing, outputs, exceptions, and upkeep.","paired_zh_sha256":"16202d99e777bca85c5eb2693ca7a1d43a8116f44e0f2151a486b7bda0543b88"},"editorial_notes":["**Source**: \"Static Document Retrieval vs. Live Business API Queries in Report Workflows Matrix\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, static document retrieval, live business API query, report workflow, quoteList, HTTP responseData
 ---
 
 # Static Document Retrieval vs. Live Business API Queries in Report Workflows Matrix

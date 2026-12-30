@@ -3,10 +3,11 @@ title: 企业合规与安全培训的多语资料与术语处理：文档解析�
 slug: /zh/industry/education-d009-c041-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜文档解析·多语术语
-meta_description: 围绕企业合规与安全培训的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业合规与安全培训：多语资料术语文档解析分块
+meta_description: 聚焦合规培训课件与安全规程的多语解析分块，剖析FastGPT跨页表格与扫描印章PDF在chunkSize与chunkSplitter间的切分博弈，结合三态索引与私有化集成边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 企业合规与安全培训的多语资料与术语处理：文档解析与分块

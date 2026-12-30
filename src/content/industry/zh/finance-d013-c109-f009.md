@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c109-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电子元件融资日报的引用来源与溯源
-meta_description: 电子元件融资日报的引用来源与溯源：电子元件融资日报的引用来源与溯源，涵盖配置与验证建议
-keywords: 电子元件、融资日报、引用来源与溯源
+meta_title: 电子元件融资日报：FastGPT引用溯源
+meta_description: 围绕datasheet、报价单、协会报告、专利与测试报告的跨源冲突，拆解FastGPT引用数组、Token裁剪与条数配比的工程权衡，并给出报文核验与回归验证路径。
+keywords: FastGPT, 电子元件, 融资日报, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

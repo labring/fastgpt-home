@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c084-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水处理研报检索的知识库检索与召回
-meta_description: 水处理研报检索的知识库检索与召回：水处理研报检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 水处理、研报检索与问答、知识库检索与召回
+meta_title: 水处理研报检索问答：FastGPT知识库召回
+meta_description: 围绕水质监测日报、水务台账、可研报告与标准文本，解析跨表口径冲突、废止条款及扫描表格对召回的干扰，落地FastGPT混合检索、重排与引用预算参数权衡，并给出日志排障与回归核验路径。
+keywords: FastGPT, 水处理, 研报检索与问答, FastGPT知识库召回, searchMode, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

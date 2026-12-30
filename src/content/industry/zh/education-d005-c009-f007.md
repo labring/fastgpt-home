@@ -3,10 +3,11 @@ title: 义务教育控辍保学的资料版本与变更维护：对话日志与�
 slug: /zh/industry/education-d005-c009-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 义务教育控辍保学｜会话记录·版本维护
-meta_description: 围绕义务教育控辍保学的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合辍学风险台账、劝返记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 义务教育控辍保学资料版本变更维护：FastGPT对话日志审计
+meta_description: 聚焦辍学风险台账与劝返记录跨表冲突，拆解FastGPT对话日志分页查询中chatId、responseChatItemId与detail的工程制约，给出日志报文定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 义务教育控辍保学, 资料版本与变更维护, FastGPT对话日志审计, chatId, total
 ---
 
 # 义务教育控辍保学的资料版本与变更维护：对话日志与审计

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c044-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业物业研报检索的部署与升级
-meta_description: 商业物业研报检索的部署与升级：商业物业研报检索的部署与升级，涵盖配置与验证建议。
-keywords: 商业物业、研报检索与问答、部署与升级
+meta_title: 商业物业研报检索问答：FastGPT私有部署升级
+meta_description: 围绕租赁合同扫描件、租金台账、运维日志与商圈调研的跨表冲突，拆解FastGPT私有化镜像编排、数据存储连接、沙盒资源约束、停机迁移与日志报文核验。
+keywords: FastGPT, 商业物业, 研报检索与问答, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c151-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Railway and Highway
-meta_description: Document Parsing and Chunking for Railway and Highway Marketing Content
+meta_title: FastGPT Document Parsing for Railway and Highway Marketing
+meta_description: Covers cross-table field conflicts, layout pollution, FastGPT server-side parsing, chunking trade-offs, three-state indexing, and runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Railway and Highway Marketing Content, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Railway and Highway Marketing Content

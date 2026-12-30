@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的资料版本与变更维护：HTTP 接�
 slug: /zh/industry/education-d005-c030-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜接口调用·版本维护
-meta_description: 围绕职业学校学生实习管理的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业学校学生实习：HTTP接口集成实操
+meta_description: 聚焦实习协议、计划与考核表跨系统版本冲突，拆解FastGPT HTTP节点参数约束与假成功识别，给出日志定位与回归验证路径，详解HTTP 接口与外部系统参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 资料版本与变更维护, FastGPTHTTP接口集成, variables, Authorization
 ---
 
 # 职业学校学生实习管理的资料版本与变更维护：HTTP 接口

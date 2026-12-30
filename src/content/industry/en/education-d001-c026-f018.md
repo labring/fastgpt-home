@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Degree Awards and Certificate Informat
 slug: /en/industry/education-d001-c026-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Reranking | Evidence
-meta_description: Degree Certificates: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Reranking for Degree Conferral
+meta_description: FastGPT field conflicts across degree conferral documents, hybrid retrieval merge layers, Cross-Encoder re-ranking trade-offs, and log-driven regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral and Certificate Reporting Evidence Queries, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Degree Awards and Certificate Information Reporting: Find Supporting Evidence

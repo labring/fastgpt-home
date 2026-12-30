@@ -3,10 +3,11 @@ title: 学籍异动与毕业资格审核的多语资料与术语处理：文档�
 slug: /zh/industry/education-d009-c021-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 学籍异动与毕业资格审核｜文档解析·多语术语
-meta_description: 围绕学籍异动与毕业资格审核的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合休复学申请、转专业申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学籍异动与毕业资：文档解析分块实操
+meta_description: 聚焦休复学申请、转专业申请与毕业审核清单的跨表冲突与扫描印章PDF解析，剖析FastGPTchunkSize与chunkSplitter切分博弈及parsed到indexed状态流转。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学籍异动与毕业资格审核, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 学籍异动与毕业资格审核的多语资料与术语处理：文档解析与分块

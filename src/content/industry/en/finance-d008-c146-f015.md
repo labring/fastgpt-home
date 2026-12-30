@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c146-f015
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for General Equipment Intelligent
-meta_description: Deployment and Upgrade for General Equipment Intelligent Due Diligence Reports
+meta_title: FastGPT Deployment & Upgrades for General Equipment
+meta_description: Production-grade FastGPT architecture for multi-source equipment due diligence, covering heterogeneous field governance, private image orchestration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, General Equipment Intelligent Due Diligence Workflows, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for General Equipment Intelligent Due Diligence Reports

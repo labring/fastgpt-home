@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Outcome Registration and Intellectual
 slug: /en/industry/education-d006-c061-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Workflows | Progress
-meta_description: Research IP: review workflows for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for IP Compliance
+meta_description: Field conflicts and heterogeneous timing across patent, contract, and registration systems constrain FastGPT DAG orchestration; covers variable contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Compliance, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Outcome Registration and Intellectual Property: Track Progress and Check Statistics

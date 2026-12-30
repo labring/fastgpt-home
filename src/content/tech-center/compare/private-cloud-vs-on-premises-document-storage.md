@@ -4,11 +4,12 @@ slug: /zh/compare/private-cloud-vs-on-premises-document-storage
 page_type: matrix
 source: https://doc.fastgpt.cn/self-host/deploy/docker
 source_type: 深度场景内容
-meta_title: 专有云托管与内网本地化部署对照
-meta_description: 从容器组件、对象存储与模型链路对比专有云托管和内网本地化部署，明确服务运行位置、文件存放网络、模型出口与运维责任，并给出输入形态、字段约定、处理路径与输出样式对照。
+meta_title: FastGPT专有云托管与内网本地化部署架构对照
+meta_description: 从容器组件、对象存储、MONGODB_URI与PG_URL数据库及模型请求出口四个维度，对比FastGPT专有云托管与企业内网Docker本地化部署的架构边界与日常运维职责。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-matrix-06","article_id":"W22-matrix-06-zh","language":"zh","content_type":"matrix","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"private-cloud-vs-on-premises-document-storage","source_file":"决策矩阵-W22/中文/W22-matrix-06-zh.md","sha256":"c644d7475d25506cae22abf43afd4deb79a40ac3d59de1b5a669a0e7b841559f","meta_title":"专有云托管与内网本地化部署对照","meta_description":"从容器组件、对象存储与模型链路对比专有云托管和内网本地化部署，明确服务运行位置、文件存放网络、模型出口与运维责任，并给出输入形态、字段约定、处理路径与输出样式对照。"},"editorial_notes":["**来源说明**：本文《专有云托管与内网本地化部署在容器组件、对象存储与模型链路上的对照》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 私有化部署和本地化部署, 专有云托管, 内网本地部署, Docker容器组件, 对象存储链路
 ---
 
 # 专有云托管与内网本地化部署在容器组件、对象存储与模型链路上的对照

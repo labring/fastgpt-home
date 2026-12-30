@@ -3,10 +3,11 @@ title: 职业院校技能竞赛组织的材料起草与责任交接：知识库�
 slug: /zh/industry/education-d004-c033-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校技能竞赛组织｜知识检索·起草交接
-meta_description: 围绕职业院校技能竞赛组织的材料起草与责任交接，说明知识库检索与召回的配置前提与核对动作，结合竞赛规程、报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校技能竞赛组织：材料起草责任知识库召回
+meta_description: 聚焦竞赛规程与成绩确认单的检索召回，剖析FastGPTsearchMode与similarity的误杀风险、limit与quoteMaxToken的截断平衡，并给出日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校技能竞赛组织, 材料起草与责任交接, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 职业院校技能竞赛组织的材料起草与责任交接：知识库检索与召回

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c058-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小金属投研知识库建设的模型接入与配置
-meta_description: 小金属投研知识库建设的模型接入与配置：小金属投研知识库建设的模型接入与配置，涵盖配置与验证建议
-keywords: 小金属、投研知识库建设与治理、模型接入与配置
+meta_title: 小金属投研知识库建设治理：FastGPT模型接入配置
+meta_description: 围绕现货价格表、供需报告、政策文件与企业披露PDF，拆解FastGPT五类模型绑定、向量重建、上下文参数取舍及多源口径冲突的日志排障路径。
+keywords: FastGPT, 小金属, 投研知识库建设与治理, FastGPT模型接入配置, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 成绩录入与学分认定的问答受理与缺项补问：多轮对话�
 slug: /zh/industry/education-d003-c020-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 成绩录入与学分认定｜多轮对话·缺项补问
-meta_description: 围绕成绩录入与学分认定的问答受理与缺项补问，说明多轮对话与提示词的配置前提与核对动作，结合成绩单、缓考申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT成绩录入与学分认定：问答受理缺项多轮对话编排
+meta_description: 围绕成绩录入与学分认定问答受理与缺项补问核心单据与跨表冲突，剖析FastGPT在chatId与messages上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成绩录入与学分认定, 问答受理与缺项补问, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 成绩录入与学分认定的问答受理与缺项补问：多轮对话与提示词

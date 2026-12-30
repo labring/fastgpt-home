@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c047-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 国有大行融资日报的文档解析与分块
-meta_description: 国有大行融资日报的文档解析与分块：国有大行融资日报的文档解析与分块，涵盖配置与验证建议
-keywords: 国有大行、融资日报、文档解析与分块
+meta_title: 国有大行融资日报：FastGPT文档解析分块
+meta_description: 针对研报跨页表格、监管多版本条款、同业指标口径与宏观单位差异，拆解FastGPT解析链路、chunkSize与chunkSplitter权衡、三态索引核验及故障回归。
+keywords: FastGPT, 国有大行, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

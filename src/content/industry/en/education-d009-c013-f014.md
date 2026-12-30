@@ -3,10 +3,11 @@ title: Model Integration and Configuration for School Teacher Training Credits: 
 slug: /en/industry/education-d009-c013-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Model Setup | Multilingual
-meta_description: Teacher Credits: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Teacher Credit Records
+meta_description: Field conflicts and term drift across training rosters, credit forms, and notices constrain FastGPT model routing, index rebuilds, rerank token limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Teacher-Training Credit Records, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for School Teacher Training Credits: Handle Multilingual Materials and Terminology

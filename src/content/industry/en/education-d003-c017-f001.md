@@ -3,10 +3,11 @@ title: HTTP Integrations for Undergraduate Program Establishment and Adjustment:
 slug: /en/industry/education-d003-c017-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | HTTP | Intake
-meta_description: Undergraduate Programs: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node for Program Approval Workflows
+meta_description: Architecture guide for FastGPT HTTP request nodes handling program approval forms, expert opinion parsing, offset pagination, idempotency keys.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Approval, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Undergraduate Program Establishment and Adjustment: Handle Questions and Collect Missing Information

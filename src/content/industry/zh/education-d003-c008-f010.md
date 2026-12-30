@@ -3,10 +3,11 @@ title: 中小学招生入学组织的问答受理与缺项补问：引用来源�
 slug: /zh/industry/education-d003-c008-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜引用溯源·缺项补问
-meta_description: 围绕中小学招生入学组织的问答受理与缺项补问，说明引用来源与溯源的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学招生问答溯源：FastGPT引用数组与缺项补问工程实践
+meta_description: 围绕中小学招生入学组织问答受理与缺项补问核心单据与跨表冲突，剖析FastGPT在quoteList与similarity上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 问答受理与缺项补问, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 中小学招生入学组织的问答受理与缺项补问：引用来源与溯源

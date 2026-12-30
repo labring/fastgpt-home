@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Student Awards, Financial Aid a
 slug: /en/industry/education-d005-c022-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Chat Records | Versions
-meta_description: Student Financial Aid: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Aid Records: Versioning and Isolation
+meta_description: Field conflicts and version drift across aid documents, FastGPT chatId pagination constraints, log database I/O contention, and regression checks for audit.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid Records, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Student Awards, Financial Aid and Hardship Assessment: Maintain Document Versions and Changes

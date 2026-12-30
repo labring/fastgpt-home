@@ -3,10 +3,11 @@ title: Forms and User Interaction for Vocational Training Subsidy Applications: 
 slug: /en/industry/education-d003-c037-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Forms | Intake
-meta_description: Training Subsidies: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Intake for Training Subsidy Claims
+meta_description: Architecture guide for FastGPT formInput suspension, formInputResult mapping, userSelect branch routing, and verification-node checks across enrollment.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Claims, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Vocational Training Subsidy Applications: Handle Questions and Collect Missing Information

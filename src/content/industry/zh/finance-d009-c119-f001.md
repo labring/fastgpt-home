@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c119-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 综合服务研报检索的HTTP接口与外部系统
-meta_description: 综合服务研报检索的HTTP接口与外部系统：综合服务研报检索的HTTP接口与外部系统，涵盖配置与验证建议
-keywords: 综合服务、研报检索与问答、HTTP 接口与外部系统
+meta_title: 综合服务研报检索问答：FastGPTHTTP接口集成
+meta_description: 聚焦券商研报、监管文件与上市公司公告的跨源字段冲突，拆解FastGPT工作流HTTP节点鉴权、变量绑定、分页超时权衡及报文排障回归。
+keywords: FastGPT, 综合服务, 研报检索与问答, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

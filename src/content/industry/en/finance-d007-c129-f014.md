@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c129-f014
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Financial Lease Yield Rates
-meta_description: Forms and Interactions for Financial Lease Yield Rates
+meta_title: FastGPT Interactive Form Nodes for Financial Lease Yield
+meta_description: Production-grade FastGPT architecture guide for lease yield calculation workflows, covering heterogeneous field conflicts, form state machine boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Financial Lease Yield Calculation Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and Interactions for Financial Lease Yield Rates

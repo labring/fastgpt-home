@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c042-f007
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Brand Agency Marketing Content
-meta_description: Workflow Orchestration for Brand Agency Marketing Content
+meta_title: FastGPT Workflow Orchestration for Brand Agency Marketing
+meta_description: Production FastGPT architecture for brand agency marketing workflows: resolve heterogeneous data conflicts, enforce DAG type contracts, verify node-level checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Brand Agency Marketing Content Operations, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Brand Agency Marketing Content

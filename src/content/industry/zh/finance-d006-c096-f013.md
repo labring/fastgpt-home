@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c096-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 焦炭投研知识库建设的知识库检索与召回
-meta_description: 焦炭投研知识库建设的知识库检索与召回：焦炭投研知识库建设的知识库检索与召回，涵盖配置与验证建议
-keywords: 焦炭、投研知识库建设与治理、知识库检索与召回
+meta_title: 焦炭投研知识库检索召回：多源单据解析与FastGPT参数调优
+meta_description: 针对焦炭投研中交割单、港口报价、采购台账的多源冲突与印章遮挡、跨页表头等脏数据，拆解FastGPT检索链路中searchMode、similarity，给出参数约束与日志排障路径。
+keywords: FastGPT, 焦炭, 投研知识库建设与治理, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

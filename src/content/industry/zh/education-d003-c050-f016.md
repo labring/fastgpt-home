@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的问答受理与缺项补问：表单�
 slug: /zh/industry/education-d003-c050-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜表单交互·缺项补问
-meta_description: 围绕外籍教师聘任与课程安排的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT外籍教师聘任与课：表单交互编排实操
+meta_description: 聚焦外籍教师聘任与课程安排中多源单据核验与缺项补问，剖析FastGPT表单节点formInput与formInputResult的交互状态机。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 问答受理与缺项补问, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 外籍教师聘任与课程安排的问答受理与缺项补问：表单与交互

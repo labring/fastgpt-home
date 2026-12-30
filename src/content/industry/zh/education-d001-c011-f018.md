@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的业务依据查询：重排与混合检索
 slug: /zh/industry/education-d001-c011-f018
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜重排检索·依据查询
-meta_description: 围绕中小学考试命题阅卷的业务依据查询，说明重排与混合检索的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学考试命题阅卷业务依据查询：FastGPT混合检索重排
+meta_description: 聚焦双向细目表与评分细则跨表冲突，拆解FastGPT混合检索合并候选后启用重排的精度与延迟权衡，给出参数边界与日志排障核验路径，详解重排与混合检索参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 业务依据查询, FastGPT混合检索重排, searchMode, similarity
 ---
 
 # 中小学考试命题阅卷的业务依据查询：重排与混合检索

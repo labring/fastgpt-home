@@ -3,10 +3,11 @@ title: Sharing and Embedding for School Moral Education and Class Teacher Work: 
 slug: /en/industry/education-d004-c014-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Sharing & Embeds | Handover
-meta_description: Pastoral Education: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Embedding: Auth Boundaries and QPM Limits
+meta_description: Cross-table field conflicts and asynchronous timing gaps in moral education documents propagate through FastGPT share embedding. This guide details auth.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Moral Education Document Drafting and Responsibility Handover, FastGPT Share & Web Embed, detail, shareId, enterprise RAG
 ---
 
 # Sharing and Embedding for School Moral Education and Class Teacher Work: Draft Materials and Hand Over Responsibilities

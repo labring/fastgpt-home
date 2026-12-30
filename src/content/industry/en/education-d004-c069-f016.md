@@ -3,10 +3,11 @@ title: Forms and User Interaction for Journal Publication Licensing and Annual V
 slug: /en/industry/education-d004-c069-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Forms | Handover
-meta_description: Journal Licensing: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes: License Verification Architecture
+meta_description: Field conflicts in journal license and annual verification forms, FastGPT formInput suspend-resume semantics, downstream master-data checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing License and Annual Verification Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Journal Publication Licensing and Annual Verification: Draft Materials and Hand Over Responsibilities

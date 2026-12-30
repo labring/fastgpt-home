@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c066-f012
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Real Estate Construction
-meta_description: Model Access and Configuration for Real Estate Construction Project Financing Daily Reports
+meta_title: FastGPT Model Integration and Configuration for Building
+meta_description: Production-grade FastGPT architecture for building construction financing reports: heterogeneous document field conflict handling, model gateway.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Building Construction Project Financing Daily Reports, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Real Estate Construction Project Financing Daily Reports

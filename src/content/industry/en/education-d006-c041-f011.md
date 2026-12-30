@@ -3,10 +3,11 @@ title: Database Connections and Operations for Corporate Compliance and Safety T
 slug: /en/industry/education-d006-c041-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Databases | Progress
-meta_description: Compliance Training: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Compliance Training Reconciliation Architecture
+meta_description: Field conflicts and timing skew across compliance training documents, FastGPT connection pool and vector recall constraints, and log-based verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Training Progress Records and Statistical Reconciliation, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Corporate Compliance and Safety Training: Track Progress and Check Statistics

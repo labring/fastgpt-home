@@ -3,10 +3,11 @@ title: 义务教育控辍保学的问答受理与缺项补问：表单与交互
 slug: /zh/industry/education-d003-c009-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 义务教育控辍保学｜表单交互·缺项补问
-meta_description: 围绕义务教育控辍保学的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合辍学风险台账、劝返记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 控辍保学表单交互：FastGPT缺项补问与多源单据核验
+meta_description: 聚焦辍学风险台账与劝返记录跨表冲突，拆解FastGPT表单节点挂起恢复机制、formInputResult传递约束与下游代码沙盒校验路径，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 义务教育控辍保学, 问答受理与缺项补问, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 义务教育控辍保学的问答受理与缺项补问：表单与交互

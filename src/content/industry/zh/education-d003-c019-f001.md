@@ -3,10 +3,11 @@ title: 选课排课与教室资源调度的问答受理与缺项补问：HTTP �
 slug: /zh/industry/education-d003-c019-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 选课排课与教室资源调度｜接口调用·缺项补问
-meta_description: 围绕选课排课与教室资源调度的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合开课计划、排课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT选课排课与教室资：HTTP接口集成实操
+meta_description: 聚焦选课排课中开课计划、教室借用单与候补名单的字段冲突，剖析FastGPT HTTP节点Authorization鉴权、分页offset与假成功识别。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 选课排课与教室资源调度, 问答受理与缺项补问, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 选课排课与教室资源调度的问答受理与缺项补问：HTTP 接口

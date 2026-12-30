@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c109-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电子元件投研知识库建设的对话日志与审计
-meta_description: 电子元件投研知识库建设的对话日志与审计：电子元件投研知识库建设的对话日志与审计，涵盖配置与验证建议
-keywords: 电子元件、投研知识库建设与治理、对话日志与审计
+meta_title: 电子元件投研知识库建设治理：FastGPT对话日志审计
+meta_description: 围绕datasheet、报价单、专利与测试报告冲突，拆解FastGPT对话记录分页、引用快照还原、日志库拆分及异常报文回归核验方法。
+keywords: FastGPT, 电子元件, 投研知识库建设与治理, FastGPT对话日志审计, chatId, pageSize
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

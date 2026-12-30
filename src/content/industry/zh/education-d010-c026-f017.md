@@ -3,10 +3,11 @@ title: 学位授予与证书信息报送的部署运维与应用交接：部署�
 slug: /zh/industry/education-d010-c026-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 学位授予与证书信息报送｜部署升级·运维交接
-meta_description: 围绕学位授予与证书信息报送的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合学位申请表、论文评阅书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学位授予证书报送部署升级：FastGPT私有化版本对齐与迁移
+meta_description: 面向学位授予信息报送场景，拆解论文评阅书、答辩决议与学位授予信息表跨单据核对冲突，给出FastGPT私有化升级中镜像版本对齐、迁移脚本手动触发与回滚核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学位授予与证书信息报送, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 学位授予与证书信息报送的部署运维与应用交接：部署与升级

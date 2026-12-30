@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Exam Organization and Misconduct Handling: Co
 slug: /en/industry/education-d010-c039-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Upgrades | Operations
-meta_description: Exam Administration: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment & Upgrade: Exam Violation Processing
+meta_description: FastGPT private deployment for exam violation processing: cross-table field conflicts, non-standard payloads, and upgrade constraints. Covers OpenSandbox.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Administration and Violation Processing, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Exam Organization and Misconduct Handling: Coordinate Operations and Application Handover

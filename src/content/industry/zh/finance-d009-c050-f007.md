@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c050-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 塑料橡胶研报检索的工作流编排
-meta_description: 塑料橡胶研报检索的工作流编排：塑料橡胶研报检索的工作流编排，涵盖配置与验证建议。
-keywords: 塑料橡胶、研报检索与问答、工作流编排
+meta_title: 塑料橡胶研报检索问答：FastGPT工作流编排
+meta_description: 围绕交易所交割、协会研报、现货报价、海关统计与企业财报，拆解跨页表头、商品别名、时序错配在 FastGPT DAG 中的路由、变量契约、交互挂起与日志回归方法。
+keywords: FastGPT, 塑料橡胶, 研报检索与问答, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

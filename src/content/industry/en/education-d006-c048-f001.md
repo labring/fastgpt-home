@@ -3,10 +3,11 @@ title: HTTP Integrations for Sino-Foreign Education Establishment and Annual Rep
 slug: /en/industry/education-d006-c048-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | HTTP | Progress
-meta_description: Joint Education: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes: Filing and Annual Report Verification
+meta_description: Field-level constraints for FastGPT HTTP request nodes pulling regulatory filing and annual report data: variables binding, Bearer auth, offset pagination.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Filing and Annual Report, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Sino-Foreign Education Establishment and Annual Reports: Track Progress and Check Statistics

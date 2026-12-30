@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Kindergarten Healthcare and Meal 
 slug: /en/industry/education-d007-c003-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Conversation | Review
-meta_description: Child Health and Meals: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Traceability for Health and Meal Records
+meta_description: Architecture guide for FastGPT multi-turn dialogue in kindergarten health and meal management: cross-table field conflicts, variables key anchoring.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Meal Management, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Kindergarten Healthcare and Meal Management: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的授权访问与对外服务：分�
 slug: /zh/industry/education-d008-c015-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜分享嵌入·授权访问
-meta_description: 围绕中小学心理健康筛查与转介的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学心理健康筛：分享与嵌入实操
+meta_description: 心理筛查方案与转介单跨系统核对易漏风险，FastGPT分享嵌入需权衡免登录便利与底稿防泄密，通过shareId与customUid约束及日志报文定位隐蔽故障。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 中小学心理健康筛查与转介的授权访问与对外服务：分享与嵌入

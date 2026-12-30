@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c150-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 铁矿石投研知识库建设的引用来源与溯源
-meta_description: 铁矿石投研知识库建设的引用来源与溯源：铁矿石投研知识库建设的引用来源与溯源，涵盖配置与验证建议
-keywords: 铁矿石、投研知识库建设与治理、引用来源与溯源
+meta_title: 铁矿石投研知识库建设治理：FastGPT引用溯源
+meta_description: 针对现货日报、供需周报、航运日志与持仓报告的口径冲突，拆解FastGPT引用数组、裁剪长度与条数权衡，给出空引用阻断及报文核验路径。
+keywords: FastGPT, 铁矿石, 投研知识库建设与治理, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

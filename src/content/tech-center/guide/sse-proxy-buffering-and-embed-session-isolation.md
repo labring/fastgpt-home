@@ -9,6 +9,7 @@ meta_description: FastGPT排障按链路分层：stream=true仍整段返回先�
 delivery_metadata: {"source_front_matter":{"task_id":"W23-hub-02","article_id":"W23-hub-02-zh","language":"zh","content_type":"hub","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"sse-proxy-buffering-and-embed-session-isolation","source_file":"聚合导航-W23/中文/W23-hub-02-zh.md","sha256":"6cc96a390109c6c23e39072b5ec234a557daa612a2b4ccef500c926eca66f9a9","meta_title":"FastGPT流式接口与网页嵌入排障入口","meta_description":"FastGPT排障按链路分层：stream=true仍整段返回先查反代SSE缓冲，外嵌访客串话核对customUid与chatId边界，并分层定位模型与工作流报错。","suggested_path":"/troubleshoot/sse-proxy-buffering-and-embed-session-isolation","length":"1579","length_unit":"叙述汉字"},"editorial_notes":["**来源说明**：本文《FastGPT流式接口与网页嵌入排障入口：反代SSE缓冲攒包、访客chatId防串话与模型/工作流报错分层》依据 FastGPT v4.18.3 对应官方文档及官方发布资料于 2026-12-21 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, SSE流式排障, Nginx反代缓冲, 网页嵌入客服, chatId防串话, 知识库系统
 ---
 
 # FastGPT流式接口与网页嵌入排障入口：反代SSE缓冲攒包、访客chatId防串话与模型/工作流报错分层

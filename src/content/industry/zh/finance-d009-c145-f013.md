@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c145-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通信设备研报检索的知识库检索与召回
-meta_description: 通信设备研报检索的知识库检索与召回：通信设备研报检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 通信设备、研报检索与问答、知识库检索与召回
+meta_title: 通信设备研报检索问答：FastGPT知识库召回
+meta_description: 围绕集采公告、3GPP标准、白皮书与运维日志的扫描脏数据、版本冲突和编码错位，拆解FastGPT混合检索、重排阈值与引用预算权衡及日志回归方法。
+keywords: FastGPT, 通信设备, 研报检索与问答, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

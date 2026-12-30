@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c003-f012
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Professional Chain
-meta_description: Model Integration and Configuration for Professional Chain Intelligent Due Diligence Reports
+meta_title: FastGPT Chain Due Diligence Model Integration Guide
+meta_description: Production-grade FastGPT architecture guide for chain due diligence workflows: heterogeneous document governance, model role binding, launch validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Professional Chain Due Diligence Reports, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Professional Chain Intelligent Due Diligence Reports

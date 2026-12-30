@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的多语资料与术语处理：工作�
 slug: /zh/industry/education-d009-c049-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜工作流·多语术语
-meta_description: 围绕国际学生招生与学籍管理的多语资料与术语处理，说明工作流编排的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 国际学生招生学籍管理多语资料工作流编排FastGPT落地
+meta_description: 聚焦国际学生招生中学籍异动与签证材料的多语术语处理，剖析FastGPT工作流编排中变量契约与交互分支的工程权衡，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 多语资料与术语处理, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 国际学生招生与学籍管理的多语资料与术语处理：工作流编排

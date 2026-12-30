@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的进度记录与统计核对：知识�
 slug: /zh/industry/education-d006-c013-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜知识检索·进度核对
-meta_description: 围绕中小学教师培训学分管理的进度记录与统计核对，说明知识库检索与召回的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学分管理：进度记录统计知识库召回
+meta_description: 聚焦学分认定表与参训名单跨表核对，拆解FastGPT混合检索中searchMode、similarity与quoteMaxToken的制约关系，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 进度记录与统计核对, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 中小学教师培训学分管理的进度记录与统计核对：知识库检索与召回

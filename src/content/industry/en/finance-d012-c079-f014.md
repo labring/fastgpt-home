@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c079-f014
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Carbon Steel Marketing Content
-meta_description: Forms and Interactions for Carbon Steel Marketing Content
+meta_title: FastGPT Form & Interaction Architecture for Commodity
+meta_description: Production FastGPT architecture guide for commodity steel marketing workflows, covering heterogeneous data input boundaries, form execution trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commodity Steel Marketing Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and Interactions for Carbon Steel Marketing Content

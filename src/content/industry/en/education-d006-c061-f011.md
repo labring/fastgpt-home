@@ -3,10 +3,11 @@ title: Database Connections and Operations for Research Outcome Registration and
 slug: /en/industry/education-d006-c061-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Databases | Progress
-meta_description: Research IP: review databases for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Research Output and IP Management Architecture
+meta_description: Cross-store field conflicts between scanned registration forms and patent disclosures, FastGPT connection pool and vector recall trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Management, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Research Outcome Registration and Intellectual Property: Track Progress and Check Statistics

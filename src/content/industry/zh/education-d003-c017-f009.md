@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的问答受理与缺项补问：工具�
 slug: /zh/industry/education-d003-c017-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜工具调用·缺项补问
-meta_description: 围绕本科专业设置与动态调整的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT本科专业设置与动：工具调用插件实操
+meta_description: 针对专业设置申请表与培养方案跨表冲突、非标扫描件脏数据，剖析FastGPT工具调用节点必填锁与追问策略、OpenSandbox插件额度边界，并给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 本科专业设置与动态调整的问答受理与缺项补问：工具调用与插件

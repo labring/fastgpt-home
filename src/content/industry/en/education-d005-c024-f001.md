@@ -3,10 +3,11 @@ title: HTTP Integrations for Graduate Admissions Interviews and Selection: Maint
 slug: /en/industry/education-d005-c024-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | HTTP | Versions
-meta_description: Graduate Admissions: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes: Admissions Document Version Control
+meta_description: FastGPT field-level version drift across re-examination plans and score sheets, HTTP node variable binding, pagination and idempotency constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Re-Examination Document Versioning, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Graduate Admissions Interviews and Selection: Maintain Document Versions and Changes

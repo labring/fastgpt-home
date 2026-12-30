@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Laboratory Hazardous Chemical Purch
 slug: /en/industry/education-d009-c065-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | Citations | Multilingual
-meta_description: Lab Chemicals: review citations for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Hazardous Chemical Ledgers
+meta_description: Engineering constraints for FastGPT retrieval nodes in hazardous chemical procurement: quoteList, quoteMaxToken, similarity, and detail parameters.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Hazardous Chemical Procurement and Ledger, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for Laboratory Hazardous Chemical Purchasing and Records: Handle Multilingual Materials and Terminology

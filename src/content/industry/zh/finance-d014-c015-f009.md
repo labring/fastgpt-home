@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c015-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 储能财报分析的引用来源与溯源
-meta_description: 储能财报分析的引用来源与溯源：储能财报分析的引用来源与溯源，涵盖配置与验证建议。
-keywords: 储能、财报分析与报告生成、引用来源与溯源
+meta_title: 储能财报分析报告生成：FastGPT引用溯源
+meta_description: 围绕电芯测试报告、运维日志、可研与政策文件的版本冲突，解析FastGPTquoteList空数组、quoteMaxToken截断与limit条数权衡，给出溯源链路核验与回归方法。
+keywords: FastGPT, 储能, 财报分析与报告生成, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

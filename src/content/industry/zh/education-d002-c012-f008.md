@@ -3,10 +3,11 @@ title: 区县教研活动与听评课的材料核对与差异定位：工作流�
 slug: /zh/industry/education-d002-c012-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 区县教研活动与听评课｜工作流·材料核对
-meta_description: 围绕区县教研活动与听评课的材料核对与差异定位，说明工作流编排的配置前提与核对动作，结合教研活动通知、听课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT区县教研活动与听评课：材料核对差异工作流编排
+meta_description: 围绕区县教研活动与听评课非标单据与跨表冲突，拆解FastGPT在工作流编排中的selectResult与formInputResult参数边界、内网权限控制及运行日志回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 区县教研活动与听评课, 材料核对与差异定位, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 区县教研活动与听评课的材料核对与差异定位：工作流编排

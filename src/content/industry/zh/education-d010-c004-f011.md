@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的部署运维与应用交接：数据库与�
 slug: /zh/industry/education-d010-c004-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜部署连接·运维交接
-meta_description: 围绕幼儿园家园共育沟通的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园家园共育沟通数据库运维与FastGPT参数调优指南
+meta_description: 聚焦家园联系册与家长反馈表多源异构痛点，剖析FastGPT的MONGODB_URI、PG_URL、DB_MAX_LINK参数权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 幼儿园家园共育沟通的部署运维与应用交接：数据库与运维

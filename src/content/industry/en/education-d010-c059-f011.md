@@ -3,10 +3,11 @@ title: Database Connections and Operations for Research Budget Adjustments and R
 slug: /en/industry/education-d010-c059-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Databases | Operations
-meta_description: Research Finance: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Storage and Ops for Grant Reimbursement Systems
+meta_description: Cross-table field conflicts, MongoDB and pgvector connection limits, backup time-point alignment, and runtime verification for FastGPT grant reimbursement.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Grant Budget Adjustment and Reimbursement, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Research Budget Adjustments and Reimbursement: Coordinate Operations and Application Handover

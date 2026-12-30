@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c039-f004
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Kitchen and Bathroom
-meta_description: Vector Models and Indexing for Kitchen and Bathroom Appliance Financial Report Analysis
+meta_title: FastGPT Vector Indexing for Kitchen and Bathroom Appliance
+meta_description: Production-grade FastGPT architecture guide for kitchen and bathroom appliance financial report analysis, covering multi-source document conflict patterns.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Kitchen and Bathroom Appliance Financial Report Analysis, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Kitchen and Bathroom Appliance Financial Report Analysis

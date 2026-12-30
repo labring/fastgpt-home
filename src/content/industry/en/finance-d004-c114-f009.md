@@ -4,11 +4,12 @@ slug: /en/industry/finance-d004-c114-f009
 page_type: Industry scenario page
 article_section: Compliance and Internal Policy Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Regulatory Compliance Reference Source and Traceability
-meta_description: Regulatory Compliance Reference Source and Traceability
+meta_title: FastGPT Citation Traceability for Regulated Compliance
+meta_description: Engineering guide for FastGPT citation provenance, covering regulatory document timing conflicts, retrieval parameter boundaries, component verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Regulated Compliance Workflows on FastGPT, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Regulatory Compliance Reference Source and Traceability

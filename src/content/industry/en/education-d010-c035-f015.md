@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Enterprise Employee Skills Assessment: Coord
 slug: /en/industry/education-d010-c035-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Retrieval | Operations
-meta_description: Employee Skills: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for skills Evaluation: Ops & Handover
+meta_description: Field conflicts and retrieval noise in multi-source evaluation documents. FastGPT hybrid search parameter tuning, private deployment boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Autonomous skills Talent Evaluation, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Enterprise Employee Skills Assessment: Coordinate Operations and Application Handover

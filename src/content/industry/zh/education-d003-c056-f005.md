@@ -3,10 +3,11 @@ title: 教师资格考试与认定的问答受理与缺项补问：多轮对话�
 slug: /zh/industry/education-d003-c056-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜多轮对话·缺项补问
-meta_description: 围绕教师资格考试与认定的问答受理与缺项补问，说明多轮对话与提示词的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT教师资格考试与认定：问答受理缺项多轮对话编排
+meta_description: 聚焦教师资格认定多源单据核验，拆解FastGPT记忆轮数、变量固化与上下文污染权衡，给出日志级排障与回归验证路径，拆解chatId与messages参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 问答受理与缺项补问, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 教师资格考试与认定的问答受理与缺项补问：多轮对话与提示词

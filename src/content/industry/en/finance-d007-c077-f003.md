@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c077-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Tourist Attraction Revenue Yield
-meta_description: Sharing and Embedding for Tourist Attraction Revenue Yield
+meta_title: FastGPT Sharing & Embedding for Scenic Yield Reporting
+meta_description: Production architecture guidance for FastGPT share channels, iframe embedding, identity mapping, citation exposure controls, and regression testing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Scenic Area Yield Reporting Workflows, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Tourist Attraction Revenue Yield

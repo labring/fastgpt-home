@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c151-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 铁路公路财报分析的向量模型与索引
-meta_description: 铁路公路财报分析的向量模型与索引：铁路公路财报分析的向量模型与索引，涵盖配置与验证建议
-keywords: 铁路公路、财报分析与报告生成、向量模型与索引
+meta_title: 铁路公路财报分析报告生成：FastGPT向量索引
+meta_description: 聚焦年报、养护台账、招投标文件与政策库的跨页表头、印章遮挡、口径冲突，拆解FastGPT分块参数、向量索引链路及故障回归核验方法。
+keywords: FastGPT, 铁路公路, 财报分析与报告生成, FastGPT向量索引, MILVUS_ADDRESS, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

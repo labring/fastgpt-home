@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c034-f015
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Medical Device Investment
-meta_description: Deployment and Upgrade for Medical Device Investment Research Knowledge Base Construction
+meta_title: FastGPT Deployment and Upgrade Guide for Medical Device
+meta_description: Production-grade FastGPT architecture guidance for medical device investment research knowledge bases, covering unstructured regulatory document.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Medical Device Investment Research Knowledge Bases, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Medical Device Investment Research Knowledge Base Construction

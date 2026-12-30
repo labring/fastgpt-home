@@ -3,10 +3,11 @@ title: Context and Token Budgets for Kindergarten Operations and Quality Self-As
 slug: /en/industry/education-d001-c006-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Context & Tokens | Evidence
-meta_description: Kindergarten Quality: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Budgeting for Cross-Table Evidence Retrieval
+meta_description: Token budget allocation across maxContext, quoteMaxToken, and maxResponse in FastGPT, with log-level verification for truncation faults in multi-document.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, FastGPT Self-Assessment Evidence Retrieval, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Kindergarten Operations and Quality Self-Assessment: Find Supporting Evidence

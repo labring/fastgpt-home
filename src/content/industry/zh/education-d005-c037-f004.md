@@ -3,10 +3,11 @@ title: 职业培训补贴申领的资料版本与变更维护：向量模型与�
 slug: /zh/industry/education-d005-c037-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 职业培训补贴申领｜向量索引·版本维护
-meta_description: 围绕职业培训补贴申领的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合培训开班备案、签到记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业培训补贴申领资料版本变更维护：FastGPT向量索引
+meta_description: 聚焦开班备案、签到记录与补贴申请表的多源冲突，剖析FastGPT分块粒度与索引重建窗口期盲区，给出日志定位与回归验证的工程方法，详解向量模型与索引参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业培训补贴申领, 资料版本与变更维护, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 职业培训补贴申领的资料版本与变更维护：向量模型与索引

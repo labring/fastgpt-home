@@ -3,10 +3,11 @@ title: Workflow Orchestration for College Admissions Health Examination Organiza
 slug: /en/industry/education-d007-c053-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Workflows | Review
-meta_description: Admissions Health Exams: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Admissions Physical
+meta_description: Engineering constraints for FastGPT workflows tracing admissions physical examination anomalies: cross-system field conflicts, interaction node state.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Physical Examination Anomaly Tracing and Manual, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for College Admissions Health Examination Organization: Trace Exceptions and Review Results

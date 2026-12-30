@@ -3,10 +3,11 @@ title: 本科培养方案修订的进度记录与统计核对：引用来源与�
 slug: /zh/industry/education-d006-c018-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 本科培养方案修订｜引用溯源·进度核对
-meta_description: 围绕本科培养方案修订的进度记录与统计核对，说明引用来源与溯源的配置前提与核对动作，结合培养方案、课程大纲确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科培养方案修订溯源：FastGPT引用数组与学分核对
+meta_description: 培养方案修订需对齐毕业要求与课程矩阵，FastGPT检索节点输出quoteList引用数组，需权衡quoteMaxToken裁剪与limit条数，空数组时强制阻断无据生成。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科培养方案修订, 进度记录与统计核对, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 本科培养方案修订的进度记录与统计核对：引用来源与溯源

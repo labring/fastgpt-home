@@ -3,10 +3,11 @@ title: Workflow Orchestration for Academic Journal Business Partnerships: Trace 
 slug: /en/industry/education-d007-c070-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Workflows | Review
-meta_description: Journal Partnerships: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Academic Journal
+meta_description: FastGPT DAG orchestration for journal cooperation audits: cross-source field conflicts, variables type contracts, suspended review nodes.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Operating Cooperation Management, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Academic Journal Business Partnerships: Trace Exceptions and Review Results

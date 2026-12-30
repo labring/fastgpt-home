@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的进度记录与统计核�
 slug: /zh/industry/education-d006-c016-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜会话记录·进度核对
-meta_description: 围绕学校安全隐患排查与校园事件上报的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校安全隐患排查：对话日志审计实操
+meta_description: 围绕学校安全隐患排查与校园事件上报进度记录与统计核对核心单据与跨表冲突，剖析FastGPT在chatId与pageSize上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 进度记录与统计核对, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 学校安全隐患排查与校园事件上报的进度记录与统计核对：日志审计

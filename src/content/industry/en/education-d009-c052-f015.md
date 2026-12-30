@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for College Admissions and Application Placement
 slug: /en/industry/education-d009-c052-f015
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Retrieval | Multilingual
-meta_description: College Admissions: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Knowledge Retrieval for Admissions Enrollment
+meta_description: Field conflicts across enrollment plans and admission rules, FastGPT multi-path retrieval parameter trade-offs, object-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Enrollment, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for College Admissions and Application Placement: Handle Multilingual Materials and Terminology

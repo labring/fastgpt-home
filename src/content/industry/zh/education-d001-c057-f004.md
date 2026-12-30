@@ -3,10 +3,11 @@ title: 国家重点研发计划项目申报的业务依据查询：向量模型�
 slug: /zh/industry/education-d001-c057-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 国家重点研发计划项目申报｜向量索引·依据查询
-meta_description: 围绕国家重点研发计划项目申报的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合项目申报书、预算申报书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 国家重点研发计划项目申报业务依据查询：FastGPT向量索引
+meta_description: 聚焦申报书与指南跨表冲突，拆解FastGPT分块粒度与多向量映射权衡，给出索引重建窗口期盲区与语义坍缩的日志级排障路径，给出MONGODB_URI与PG_URL工程约束与报文核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国家重点研发计划项目申报, 业务依据查询, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 国家重点研发计划项目申报的业务依据查询：向量模型与索引

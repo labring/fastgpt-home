@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Off-Campus Training Registration an
 slug: /en/industry/education-d004-c045-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Citations | Handover
-meta_description: Training Compliance: review citations for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Compliance Filing
+meta_description: FastGPT field conflicts across OCR-scanned filings, quoteList output semantics, quoteMaxToken and limit constraints, and log-driven regression for citation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Filing and Penalty Response in FastGPT, FastGPT Citation Traceability, similarity, quoteList, enterprise RAG
 ---
 
 # Citations and Source Traceability for Off-Campus Training Registration and Compliance: Draft Materials and Hand Over Responsibilities

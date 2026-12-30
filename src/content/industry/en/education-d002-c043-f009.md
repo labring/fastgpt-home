@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Training Provider Admissions and Inquiry Follo
 slug: /en/industry/education-d002-c043-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Tool Calls | Checks
-meta_description: Training Admissions: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling: Enrollment Document Verification
+meta_description: Engineering guide to FastGPT tool calling for enrollment document verification: heterogeneous field conflicts, functionCall gating, sandbox plugin.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Consultation Material Verification and Discrepancy Loca, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Training Provider Admissions and Inquiry Follow-Up: Compare Documents and Locate Differences

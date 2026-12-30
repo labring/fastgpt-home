@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c083-f008
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Water Utility Intelligent Due
-meta_description: Tool Calling and Plugins for Water Utility Intelligent Due Diligence Reports
+meta_title: FastGPT Tool Governance for Water Due Diligence Workflows
+meta_description: Production architecture guidance for FastGPT tool routing, field alignment, dynamic auth, and sandbox limits across SCADA, ledger, and project document.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Water Utility Due Diligence Reporting, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Water Utility Intelligent Due Diligence Reports

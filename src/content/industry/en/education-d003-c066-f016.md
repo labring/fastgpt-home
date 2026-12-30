@@ -3,10 +3,11 @@ title: Forms and User Interaction for Initial Review of Academic Journal Submiss
 slug: /en/industry/education-d003-c066-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Forms | Intake
-meta_description: Journal Submissions: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Intake for Journal Preliminary Review
+meta_description: FastGPT field conflicts in multi-source journal intake, formInput suspend-resume state machines, downstream validation constraints, and production fault isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Preliminary Review, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Initial Review of Academic Journal Submissions: Handle Questions and Collect Missing Information

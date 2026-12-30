@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Peer Review Organization: Maintain Docu
 slug: /en/industry/education-d005-c067-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Parsing | Versions
-meta_description: Peer Review: review parsing for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Peer Review Records
+meta_description: Covers FastGPT document chunking for Peer Review Record Versioning, detailing indexing and indexed trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Record Versioning, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Peer Review Organization: Maintain Document Versions and Changes

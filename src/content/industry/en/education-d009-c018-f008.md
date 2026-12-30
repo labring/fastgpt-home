@@ -3,10 +3,11 @@ title: Workflow Orchestration for Undergraduate Curriculum Planning: Handle Mult
 slug: /en/industry/education-d009-c018-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Workflows | Multilingual
-meta_description: Program Revision: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Curriculum Revision
+meta_description: Field conflicts, DAG branch routing, variable type contracts, and log-based regression verification for FastGPT workflows governing multi-source curriculum.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Source Curriculum Revision, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Undergraduate Curriculum Planning: Handle Multilingual Materials and Terminology

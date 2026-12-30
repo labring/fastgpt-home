@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的材料起草与责任交接：多轮对话与�
 slug: /zh/industry/education-d004-c066-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜多轮对话·起草交接
-meta_description: 围绕学术期刊来稿初审的材料起草与责任交接，说明多轮对话与提示词的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊初审多轮对话与提示词：FastGPT参数权衡与排障
+meta_description: 面向期刊编辑部的技术落地指南，剖析投稿稿件、查重报告与初审意见的跨表冲突，详解FastGPT记忆轮数截取、variables固化主键与maxContext约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 材料起草与责任交接, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 学术期刊来稿初审的材料起草与责任交接：多轮对话与提示词

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c044-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业物业营销内容的向量模型与索引
-meta_description: 商业物业营销内容的向量模型与索引：商业物业营销内容的向量模型与索引，涵盖配置与验证建议
-keywords: 商业物业、营销内容与获客、向量模型与索引
+meta_title: 商业物业营销内容获客：FastGPT向量索引
+meta_description: 解析租赁合同扫描件、租金台账、运维日志与商圈调研的跨表字段冲突，结合FastGPT分块参数、双库映射与训练队列状态，给出索引重建盲区、缩写语义坍缩的报文核验与回归路径。
+keywords: FastGPT, 商业物业, 营销内容与获客, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

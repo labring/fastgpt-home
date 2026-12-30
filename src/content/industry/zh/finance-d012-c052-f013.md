@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c052-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 多元控股营销内容的知识库检索与召回
-meta_description: 多元控股营销内容的知识库检索与召回：多元控股营销内容的知识库检索与召回，涵盖配置与验证建议
-keywords: 多元控股、营销内容与获客、知识库检索与召回
+meta_title: 多元控股营销内容获客：FastGPT知识库召回
+meta_description: 围绕子公司财报、合并报表、监管批复处罚与跨板块研报，拆解FastGPT实体错位、版本混杂下的检索链路、参数权衡及日志回归方法，给出searchMode与usingReRank工实操闭环。
+keywords: FastGPT, 多元控股, 营销内容与获客, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

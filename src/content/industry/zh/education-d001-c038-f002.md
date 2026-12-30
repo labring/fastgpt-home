@@ -3,10 +3,11 @@ title: 继续教育学时认定的业务依据查询：上下文与 token
 slug: /zh/industry/education-d001-c038-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 继续教育学时认定｜上下文·依据查询
-meta_description: 围绕继续教育学时认定的业务依据查询，说明上下文与 token的配置前提与核对动作，结合课程备案表、学习证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT继续教育学时认定：上下文与Token实操
+meta_description: 聚焦课程备案表与学时认定表的跨表冲突，拆解FastGPT中maxContext、quoteMaxToken与maxResponse的预算博弈，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 继续教育学时认定, 业务依据查询, FastGPT上下文与Token, maxContext, messages
 ---
 
 # 继续教育学时认定的业务依据查询：上下文与 token

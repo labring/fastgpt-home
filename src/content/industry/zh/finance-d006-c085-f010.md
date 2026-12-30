@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c085-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水泥投研知识库建设的数据库与运维
-meta_description: 水泥投研知识库建设的数据库与运维：水泥投研知识库建设的数据库与运维，涵盖配置与验证建议
-keywords: 水泥、投研知识库建设与治理、数据库与运维
+meta_title: 水泥投研知识库建设治理：FastGPT数据库运维
+meta_description: 围绕水泥行业简报、财报PDF、区域价格表与政策文件的非标解析冲突，拆解FastGPT多库连接、向量召回并发及备份一致性的运维权衡与故障核验路径。
+keywords: FastGPT, 水泥, 投研知识库建设与治理, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

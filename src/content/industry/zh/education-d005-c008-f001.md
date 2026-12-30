@@ -3,10 +3,11 @@ title: 中小学招生入学组织的资料版本与变更维护：HTTP 接口
 slug: /zh/industry/education-d005-c008-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜接口调用·版本维护
-meta_description: 围绕中小学招生入学组织的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学招生入学组：HTTP接口集成实操
+meta_description: 聚焦招生方案、报名清单与录取名单的版本变更，剖析FastGPTHTTP节点变量绑定、假成功识别与分页幂等，结合日志报文定位跨系统时序差与字段冲突。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 资料版本与变更维护, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 中小学招生入学组织的资料版本与变更维护：HTTP 接口

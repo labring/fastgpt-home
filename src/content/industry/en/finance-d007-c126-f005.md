@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c126-f005
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Airport
-meta_description: Multi-turn Dialogue and Prompt Engineering for Airport Revenue Yield
+meta_title: FastGPT Yield Reporting Prompt & Context Architecture
+meta_description: Production FastGPT architecture for aviation airport yield reporting: resolve heterogeneous field conflicts, bound context windows, validate key variables.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Aviation Airport Yield Reporting, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Airport Revenue Yield

@@ -3,10 +3,11 @@ title: 职业院校专业设置备案的材料起草与责任交接：分享与�
 slug: /zh/industry/education-d004-c028-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校专业设置备案｜分享嵌入·起草交接
-meta_description: 围绕职业院校专业设置备案的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合专业设置备案表、人才需求论证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校专业设置备案：材料起草责任分享与嵌入
+meta_description: 聚焦专业设置备案表与师资设备清单的跨表冲突，剖析FastGPT分享嵌入中shareId与customUid的鉴权边界，给出QPM限流与原文暴露的排障验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校专业设置备案, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 职业院校专业设置备案的材料起草与责任交接：分享与嵌入

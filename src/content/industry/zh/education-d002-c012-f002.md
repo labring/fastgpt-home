@@ -3,10 +3,11 @@ title: 区县教研活动与听评课的材料核对与差异定位：上下文 
 slug: /zh/industry/education-d002-c012-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 区县教研活动与听评课｜上下文·材料核对
-meta_description: 围绕区县教研活动与听评课的材料核对与差异定位，说明上下文与 token的配置前提与核对动作，结合教研活动通知、听课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT区县教研活动与听：上下文与Token实操
+meta_description: 聚焦教研通知、听课记录、评课纪要与改进清单的跨单据核对，剖析FastGPT中maxContext、quoteMaxToken与maxResponse的预算博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 区县教研活动与听评课, 材料核对与差异定位, FastGPT上下文与Token, maxContext, messages
 ---
 
 # 区县教研活动与听评课的材料核对与差异定位：上下文 token

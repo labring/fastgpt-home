@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c112-f015
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for White Goods Financial Report
-meta_description: Deployment and Upgrade for White Goods Financial Report Analysis
+meta_title: FastGPT White Goods Report Deployment & Upgrade Guide
+meta_description: Production architecture guidance for FastGPT white goods financial report analytics, covering cross-system data reconciliation, on-premises mirror.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, White Goods Financial Report Analytics, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for White Goods Financial Report Analysis

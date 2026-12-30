@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c077-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 旅游景区融资日报的工具调用与插件
-meta_description: 旅游景区融资日报的工具调用与插件：旅游景区融资日报的工具调用与插件，涵盖配置与验证建议
-keywords: 旅游景区、融资日报、工具调用与插件
+meta_title: 旅游景区融资日报：FastGPT工具调用插件
+meta_description: 围绕景区运营日报、客流月报、OTA点评与政策公告的口径冲突，拆解FastGPT工具调用链路、必填参数与鉴权沙盒权衡，并给出日志报文核验和线上回归方法。
+keywords: FastGPT, 旅游景区, 融资日报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

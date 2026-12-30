@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c144-f008
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Telecommunications Services
-meta_description: Tool Calling and Plugins for Telecommunications Services Financing Daily Reports
+meta_title: FastGPT Tool Call Architecture for Telecom Financing Daily
+meta_description: Production-grade FastGPT architecture guide for telecom financing daily reports, covering heterogeneous data conflicts, functionCall routing, dynamic auth.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Telecom Financing Daily Reports, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Telecommunications Services Financing Daily Reports

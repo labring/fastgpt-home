@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Kindergarten Play Activity Organization: Com
 slug: /en/industry/education-d002-c002-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Retrieval | Checks
-meta_description: Kindergarten Play: review retrieval for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Knowledge Base Retrieval for Kindergarten Play
+meta_description: Production FastGPT retrieval design for kindergarten play activity material reconciliation, covering cross-document field conflicts, parameter trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Play Activity Material Reconciliation, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Kindergarten Play Activity Organization: Compare Documents and Locate Differences

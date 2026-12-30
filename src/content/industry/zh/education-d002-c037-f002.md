@@ -3,10 +3,11 @@ title: 职业培训补贴申领的材料核对与差异定位：上下文与 tok
 slug: /zh/industry/education-d002-c037-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 职业培训补贴申领｜上下文·材料核对
-meta_description: 围绕职业培训补贴申领的材料核对与差异定位，说明上下文与 token的配置前提与核对动作，结合培训开班备案、签到记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业培训补贴申领：上下文与Token实操
+meta_description: 针对职业培训补贴申领中开班备案、签到记录、结业考核表与补贴申请表的跨表核对，剖析FastGPT的maxContext，详解上下文与 token参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业培训补贴申领, 材料核对与差异定位, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 职业培训补贴申领的材料核对与差异定位：上下文与 token

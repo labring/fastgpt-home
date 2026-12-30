@@ -4,11 +4,12 @@ slug: /en/compare/single-turn-document-qa-vs-workflow-agents
 page_type: matrix
 source: https://doc.fastgpt.io/guide/build/workflow/nodes/dataset_search
 source_type: 深度场景内容
-meta_title: Document Q&A vs Workflow Agent Selection Matrix
-meta_description: Compare FastGPT document Q&A assistants with multi-step workflow agents across inputs, fields, retrieval, branches, outputs, and acceptance criteria.
+meta_title: FastGPT Document Q&A vs Workflow Agent Matrix
+meta_description: Compare FastGPT single-turn document Q&A assistants with multi-step workflow agents across inputs, variables contracts, quoteList handling, and API actions.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-matrix-01","article_id":"W22-matrix-01-en","language":"en","content_type":"matrix","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"single-turn-document-qa-vs-workflow-agents","source_file":"决策矩阵-W22/英文/W22-matrix-01-en.md","sha256":"30282991bac56b1072126f90c429e0343f452c84122ceb47e09c6b2ecb08cdc0","meta_title":"Document Q&A vs Workflow Agent Selection Matrix","meta_description":"Compare FastGPT document Q&A assistants with multi-step workflow agents across inputs, fields, retrieval, branches, outputs, and acceptance criteria.","paired_zh_sha256":"1ab6ba4dc595b54feccbcb6e727141bdfee07a5ff320e21036c58532b0789393"},"editorial_notes":["**Source**: \"Single-Turn Document Q&A Assistants vs. Multi-Step Workflow Agents: Input-Output Selection Matrix\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, document Q&A vs workflow agent, multi-step AI agent, quoteList retrieval, variables contract, selection matrix
 ---
 
 # Single-Turn Document Q&A Assistants vs. Multi-Step Workflow Agents: Input-Output Selection Matrix

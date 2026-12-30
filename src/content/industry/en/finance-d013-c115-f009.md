@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c115-f009
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Planting Industry
-meta_description: Citation Source and Traceability for Planting Industry Financing Daily Reports
+meta_title: FastGPT Citation Traceability for Crop Production Financing
+meta_description: Covers heterogeneous agricultural document ingestion risks, FastGPT retrieval citation parameter boundaries, runtime verification matrices.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Crop Production Financing Daily Reports, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citation Source and Traceability for Planting Industry Financing Daily Reports

@@ -3,10 +3,11 @@ title: Sharing and Embedding for Enrollment Changes and Graduation Eligibility: 
 slug: /en/industry/education-d004-c021-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Sharing & Embeds | Handover
-meta_description: Graduation Eligibility: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed for Graduation Review Drafts
+meta_description: FastGPT cross-system status drift, shareId quota control, customUid identity callbacks, detail-level redaction, and short-redirect download verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Status Change and Graduation Eligibility Review, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Enrollment Changes and Graduation Eligibility: Draft Materials and Hand Over Responsibilities

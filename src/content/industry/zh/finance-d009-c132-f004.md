@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c132-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 计算机设备研报检索的向量模型与索引
-meta_description: 计算机设备研报检索的向量模型与索引：计算机设备研报检索的向量模型与索引，涵盖配置与验证建议
-keywords: 计算机设备、研报检索与问答、向量模型与索引
+meta_title: 计算机设备研报检索问答：FastGPT向量索引
+meta_description: 围绕原厂规格、第三方测试、固件日志与标准规范，解析型号、制程、功耗冲突下的FastGPT分块、向量库映射、模型切换重建与排障核验。
+keywords: FastGPT, 计算机设备, 研报检索与问答, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

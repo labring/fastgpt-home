@@ -3,10 +3,11 @@ title: 成人高考报名与录取管理的业务依据查询：向量模型与�
 slug: /zh/industry/education-d001-c055-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 成人高考报名与录取管理｜向量索引·依据查询
-meta_description: 围绕成人高考报名与录取管理的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合成人高考报名表、照顾加分材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 成人高考报名与录取管理业务依据查询：FastGPT向量索引
+meta_description: 聚焦成人高考报名表、照顾加分材料与录取名册的跨表冲突，剖析FastGPT分块粒度与多向量映射的召回精度权衡，给出索引重建窗口期盲区与语义坍缩的排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成人高考报名与录取管理, 业务依据查询, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 成人高考报名与录取管理的业务依据查询：向量模型与索引

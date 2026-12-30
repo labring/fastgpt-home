@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c146-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通用设备研报检索的工具调用与插件
-meta_description: 通用设备研报检索的工具调用与插件：通用设备研报检索的工具调用与插件，涵盖配置与验证建议
-keywords: 通用设备、研报检索与问答、工具调用与插件
+meta_title: 通用设备研报检索问答：FastGPT工具调用插件
+meta_description: 围绕设备型号、功率单位、扫描报价单与跨页行业报告，拆解FastGPT工作流工具调用、MCP鉴权、沙盒额度及必填参数追问的工程权衡与日志排障方法。
+keywords: FastGPT, 通用设备, 研报检索与问答, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c003-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专业连锁营销内容的知识库检索与召回
-meta_description: 专业连锁营销内容的知识库检索与召回：专业连锁营销内容的知识库检索与召回，涵盖配置与验证建议
-keywords: 专业连锁、营销内容与获客、知识库检索与召回
+meta_title: 专业连锁营销内容获客：FastGPT知识库召回
+meta_description: 面向门店报表、补货单、会员流水与商圈调研的字段错位、版本混用问题，拆解FastGPT混合检索、重排阈值与引用预算权衡，并给出日志核验路径。
+keywords: FastGPT, 专业连锁, 营销内容与获客, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c042-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Brand Agency Financial
-meta_description: Document Parsing and Chunking for Brand Agency Financial Report Analysis
+meta_title: FastGPT Document Chunking for Brand Agency
+meta_description: Production guide for FastGPT document parsing, chunking, and index state validation for brand agency financial reporting, covering non-standard source.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Brand Agency Financial Reporting Workflows, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Brand Agency Financial Report Analysis

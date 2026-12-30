@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Vocational College Curriculum Planning
 slug: /en/industry/education-d002-c029-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Permissions | Checks
-meta_description: Vocational Curricula: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Permission Isolation for Talent Plan Verification
+meta_description: Field conflicts across heterogeneous documents and coarse permission models distort verification. FastGPT file-level filtering, team roles.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Talent Development Plans, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Vocational College Curriculum Planning: Compare Documents and Locate Differences

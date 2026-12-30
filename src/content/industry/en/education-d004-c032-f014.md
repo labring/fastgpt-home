@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Technical College Program Managem
 slug: /en/industry/education-d004-c032-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Model Setup | Handover
-meta_description: Technical Colleges: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Access for Academic Records Drafting
+meta_description: Heterogeneous OCR records, five model roles, and private deployment limits shape FastGPT model access for academic drafting, with gateway logs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational School Academic Records Drafting, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Technical College Program Management: Draft Materials and Hand Over Responsibilities

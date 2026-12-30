@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for International Student Admissions 
 slug: /en/industry/education-d007-c049-f005
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Conversation | Review
-meta_description: International Students: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for International Student
+meta_description: Cross-document field conflicts and non-standard formats pollute multi-turn verification. FastGPT memory truncation and variables key fixation trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Student Admissions and Enrollment, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for International Student Admissions and Enrollment Records: Trace Exceptions and Review Results

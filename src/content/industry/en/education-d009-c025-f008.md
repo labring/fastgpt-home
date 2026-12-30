@@ -3,10 +3,11 @@ title: Workflow Orchestration for Graduate Education Process Management: Handle 
 slug: /en/industry/education-d009-c025-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Workflows | Multilingual
-meta_description: Graduate Education: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Multilingual Records
+meta_description: Field-level normalization, DAG parameter contracts, and log-based verification for multilingual graduate milestone workflows on FastGPT, including silent.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Records and Terminology in Graduate Program, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Graduate Education Process Management: Handle Multilingual Materials and Terminology

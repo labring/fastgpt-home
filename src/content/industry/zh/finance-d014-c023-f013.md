@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c023-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 军工电子财报分析的知识库检索与召回
-meta_description: 军工电子财报分析的知识库检索与召回：军工电子财报分析的知识库检索与召回，涵盖配置与验证建议
-keywords: 军工电子、财报分析与报告生成、知识库检索与召回
+meta_title: 军工电子财报分析报告生成：FastGPT知识库召回
+meta_description: 解析军工公告、财报、参数文档与招投标文件中的印章遮挡、表头错位、版本冲突等问题，结合FastGPT检索链路参数权衡与日志核验方法，给出落地排障路径。
+keywords: FastGPT, 军工电子, 财报分析与报告生成, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

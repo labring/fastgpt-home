@@ -3,10 +3,11 @@ title: Database Connections and Operations for School Mental Health Screening an
 slug: /en/industry/education-d010-c015-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Databases | Operations
-meta_description: Student Mental Health: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Storage Ops for Screening and Referral Handover
+meta_description: Covers FastGPT database & ops in enterprise workloads, detailing MONGODB_URI constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening and Referral Handover, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for School Mental Health Screening and Referrals: Coordinate Operations and Application Handover

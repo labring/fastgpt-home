@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c087-f004
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Auto Parts Investment
-meta_description: Vector Models and Indexing for Auto Parts Investment Research Knowledge Base Construction
+meta_title: FastGPT Vector Index Guide for Automotive Parts Research
+meta_description: Production architecture guidance for FastGPT vector indexing, covering semantic collapse risks, MongoDB-pgvector mapping, chunk governance, queue state.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automotive Parts Investment Research Knowledge Bases, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Auto Parts Investment Research Knowledge Base Construction

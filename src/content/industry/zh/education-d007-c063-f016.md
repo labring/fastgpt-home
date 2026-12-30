@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的异常追溯与人工复核：表单与�
 slug: /zh/industry/education-d007-c063-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜表单交互·异常追溯
-meta_description: 围绕学术不端举报调查处理的异常追溯与人工复核，说明表单与交互的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术不端举报调查表单交互：FastGPT异常追溯与人工复核
+meta_description: 针对学术不端举报调查中多源异构单据核对难题，剖析FastGPT表单输入节点formInput与formInputResult的工程权衡，给出跨表字段冲突的日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 异常追溯与人工复核, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 学术不端举报调查处理的异常追溯与人工复核：表单与交互

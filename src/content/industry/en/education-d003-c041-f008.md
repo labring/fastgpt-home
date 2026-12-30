@@ -3,10 +3,11 @@ title: Workflow Orchestration for Corporate Compliance and Safety Training: Hand
 slug: /en/industry/education-d003-c041-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Workflows | Intake
-meta_description: Compliance Training: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow: Compliance Training Q&A Intake
+meta_description: FastGPT workflow orchestration for compliance training Q&A: cross-table field conflicts, DAG state machine trade-offs, variables type contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Compliance and Security Training, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Corporate Compliance and Safety Training: Handle Questions and Collect Missing Information

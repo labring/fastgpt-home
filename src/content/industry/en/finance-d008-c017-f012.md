@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c017-f012
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Optoelectronics Industry
-meta_description: Model Access and Configuration for Optoelectronics Industry Intelligent Due Diligence Reports
+meta_title: FastGPT Model Access and Configuration for Optoelectronics
+meta_description: Production-grade FastGPT architecture guide for optoelectronics due diligence workflows, covering cross-page table parsing, model gateway routing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Optoelectronics Intelligent Due Diligence Workflows, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Optoelectronics Industry Intelligent Due Diligence Reports

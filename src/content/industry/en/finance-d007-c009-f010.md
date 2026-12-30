@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c009-f010
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Industrial Park Yield Rates
-meta_description: Database and Operations for Industrial Park Yield Rates
+meta_title: FastGPT Architecture Guide: Multi-Source Industrial Park
+meta_description: Production FastGPT deployment guide for industrial park yield reporting: multi-source data conflict governance, containerized connection layer capacity.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Architecture Guide, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for Industrial Park Yield Rates

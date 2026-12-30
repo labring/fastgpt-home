@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c101-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 物流研报检索的部署与升级
-meta_description: 物流研报检索的部署与升级：物流研报检索的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 物流、研报检索与问答、部署与升级
+meta_title: 物流研报检索问答：FastGPT私有部署升级
+meta_description: 围绕承运商运单、仓储库存、运输轨迹、合同费率等异构单据冲突，拆解FastGPT私有化部署、版本对齐、迁移触发、参数权衡与日志排障验证。
+keywords: FastGPT, 物流, 研报检索与问答, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

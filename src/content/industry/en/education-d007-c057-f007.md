@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for National Key Research and Devel
 slug: /en/industry/education-d007-c057-f007
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Chat Records | Review
-meta_description: National R&D Grants: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Trails for Grant Submission Review
+meta_description: Engineering guide to FastGPT conversation audit APIs for grant submission traceability: chatId pagination, detail citation snapshots, MONGODB_URI.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National Key R&D Program Submissions, FastGPT Chat Log Auditing, chatId, total, enterprise RAG
 ---
 
 # Conversation Records and Traceability for National Key Research and Development Applications: Trace Exceptions and Review Results

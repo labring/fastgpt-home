@@ -3,10 +3,11 @@ title: Forms and User Interaction for Vocational College Program Registration: M
 slug: /en/industry/education-d008-c028-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Forms | Access
-meta_description: Vocational Programs: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Interaction for Program Filing Systems
+meta_description: FastGPT field conflict resolution, formInput suspension state machines, validation matrices, and silent misalignment diagnosis for vocational program filing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational College Program Filing, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Vocational College Program Registration: Manage Authorized Access and External Services

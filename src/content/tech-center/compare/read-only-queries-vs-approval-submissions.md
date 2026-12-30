@@ -4,11 +4,12 @@ slug: /zh/compare/read-only-queries-vs-approval-submissions
 page_type: matrix
 source: https://doc.fastgpt.cn/guide/build/workflow/nodes/form_input
 source_type: 深度场景内容
-meta_title: FastGPT只读查询与审批写入边界
-meta_description: 面向出差申请、CRM核验与知识库问答，FastGPT工作流需划分只读查询与审批写入：查询链路返回可核对信息，写入链路在用户补齐字段并确认后创建审批单。
+meta_title: FastGPT只读查询与审批单据写入工作流边界对照
+meta_description: 面向CRM核验、差旅查询与审批建单场景，对照FastGPT工作流只读查询与受控写入差异，通过formInputResult与selectResult人工确认锁定写入安全。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-matrix-08","article_id":"W22-matrix-08-zh","language":"zh","content_type":"matrix","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"read-only-queries-vs-approval-submissions","source_file":"决策矩阵-W22/中文/W22-matrix-08-zh.md","sha256":"2fb215cba99ee5542f2a790fc9350595d88c05d588ecb72d491c8323896643c1","meta_title":"FastGPT只读查询与审批写入边界","meta_description":"面向出差申请、CRM核验与知识库问答，FastGPT工作流需划分只读查询与审批写入：查询链路返回可核对信息，写入链路在用户补齐字段并确认后创建审批单。"},"editorial_notes":["**来源说明**：本文《只读业务数据查询与审批单据写入工作流的输入确认及回执边界对照》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 只读数据查询, 审批单据写入, 工作流人工确认, selectResult, 自动化工作流
 ---
 
 # 只读业务数据查询与审批单据写入工作流的输入确认及回执边界对照

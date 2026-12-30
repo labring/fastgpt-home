@@ -3,10 +3,11 @@ title: Database Connections and Operations for Professional Qualification Exam A
 slug: /en/industry/education-d010-c036-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Databases | Operations
-meta_description: Professional Exams: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Exam Audit: Database Architecture & Handover
+meta_description: FastGPT deployment for exam registration audit: MongoDB and pgvector field conflicts, connection pool quotas under peak load, backup desynchronization.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration Audit, FastGPT Database & Ops, DB_MAX_LINK, vectorRecallConcurrency, enterprise RAG
 ---
 
 # Database Connections and Operations for Professional Qualification Exam Applications: Coordinate Operations and Application Handover

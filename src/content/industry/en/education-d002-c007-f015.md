@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Enrollment Records and Status Changes
 slug: /en/industry/education-d002-c007-f015
 page_type: 行业问题页
 application_area: education
-meta_title: School Enrollment | Retrieval | Checks
-meta_description: School Enrollment: review retrieval for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval for Student Status Records: Material
+meta_description: Engineering guide for FastGPT retrieval on student status records: cross-table field conflicts, non-standard OCR materials, searchMode trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Status Records, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Enrollment Records and Status Changes: Compare Documents and Locate Differences

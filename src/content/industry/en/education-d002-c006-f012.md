@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Kindergarten Operations and Quality Sel
 slug: /en/industry/education-d002-c006-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Parsing | Checks
-meta_description: Kindergarten Quality: review parsing for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Document Chunking for Kindergarten Self-Assessment
+meta_description: Engineering guide for FastGPT document parsing and chunking in kindergarten self-assessment: cross-page tables, scanned seals, clause versioning.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Kindergarten Operations and Quality Self-Assessment: Compare Documents and Locate Differences

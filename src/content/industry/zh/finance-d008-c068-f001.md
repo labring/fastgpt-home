@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c068-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 投资平台智能尽调报告的HTTP 接口与外部系统
-meta_description: 投资平台智能尽调报告的HTTP 接口与外部系统：投资平台智能尽调报告的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 投资平台、智能尽调报告、HTTP 接口与外部系统
+meta_title: 投资平台智能尽调报告：FastGPTHTTP接口集成
+meta_description: 围绕研报、定期报告、统计数据集与财经资讯终端，拆解跨单据口径冲突、FastGPT HTTP节点鉴权变量绑定、超时分页幂等权衡及报文日志排障验证。
+keywords: FastGPT, 投资平台, 智能尽调报告, FastGPTHTTP接口集成, responseData, variables
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

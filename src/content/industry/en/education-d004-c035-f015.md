@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Enterprise Employee Skills Assessment: Draft
 slug: /en/industry/education-d004-c035-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Retrieval | Handover
-meta_description: Employee Skills: review retrieval for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval Architecture for skills Evaluation Records
+meta_description: Heterogeneous field conflicts, hybrid recall tuning, permission boundaries, and log-level verification for FastGPT knowledge base retrieval in enterprise.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise skills Evaluation Document Drafting and Responsibility, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Enterprise Employee Skills Assessment: Draft Materials and Hand Over Responsibilities

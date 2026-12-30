@@ -3,10 +3,11 @@ title: Workflow Orchestration for Corporate Sales and Product Training: Coordina
 slug: /en/industry/education-d010-c042-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Workflows | Operations
-meta_description: Sales Training: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Enterprise Sales Product
+meta_description: Deploy FastGPT workflows for sales product training: field mapping conflicts, DAG state machine contracts, branch routing limits, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Corporate Sales and Product Training: Coordinate Operations and Application Handover

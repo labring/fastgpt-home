@@ -3,10 +3,11 @@ title: 研究生培养过程管理的材料核对与差异定位：引用来源�
 slug: /zh/industry/education-d002-c025-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜引用溯源·材料核对
-meta_description: 围绕研究生培养过程管理的材料核对与差异定位，说明引用来源与溯源的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生培养材料核对与差异定位：FastGPT引用溯源参数调优
+meta_description: 针对培养计划、开题报告等单据的跨表冲突与扫描印章脏数据，剖析FastGPT检索节点quoteList输出机制、quoteMaxToken与limit配比权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 材料核对与差异定位, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 研究生培养过程管理的材料核对与差异定位：引用来源与溯源

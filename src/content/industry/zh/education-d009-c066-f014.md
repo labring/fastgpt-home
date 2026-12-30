@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的多语资料与术语处理：模型接入与�
 slug: /zh/industry/education-d009-c066-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜模型配置·多语术语
-meta_description: 围绕学术期刊来稿初审的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊来稿初审多语资料术语处理：FastGPT模型接入配置
+meta_description: 针对期刊来稿初审中栏目范围判定、作者基金核查与退稿送审意见生成，剖析多源异构单据字段冲突与脏数据痛点，详解FastGPT五类模型职责绑定，详解模型接入与配置参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 多语资料与术语处理, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 学术期刊来稿初审的多语资料与术语处理：模型接入与配置

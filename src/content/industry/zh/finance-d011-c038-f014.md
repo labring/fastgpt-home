@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d011-c038-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 历史查询记录终端内自然语言检索的表单与交互
-meta_description: 历史查询记录终端内自然语言检索的表单与交互：历史查询记录终端内自然语言检索的表单与交互，涵盖配置与验证建议
-keywords: 历史查询记录、终端内自然语言检索、表单与交互
+meta_title: 历史查询记录终端内自然语言检索：FastGPT表单交互编排
+meta_description: 围绕历史查询记录非标单据与跨表冲突，拆解FastGPT在表单与交互中的formInput与formInputResult参数边界、内网权限控制及运行日志回归核验路径。
+keywords: FastGPT, 历史查询记录, 终端内自然语言检索, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

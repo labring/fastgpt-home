@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c068-f012
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Investment Platform
-meta_description: Model Access and Configuration for Investment Platform Marketing Content
+meta_title: FastGPT Model Integration and Configuration for Investment
+meta_description: Production-grade FastGPT configuration for investment marketing content: resolve heterogeneous document field mismatches, bind model roles, enforce gateway.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Investment Platform Marketing Content, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Investment Platform Marketing Content

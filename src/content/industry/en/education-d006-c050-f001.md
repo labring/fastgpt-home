@@ -3,10 +3,11 @@ title: HTTP Integrations for Foreign Teacher Recruitment and Course Scheduling: 
 slug: /en/industry/education-d006-c050-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | HTTP | Progress
-meta_description: Foreign Teachers: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Faculty Appointment Data Reconciliation
+meta_description: FastGPT field-level conflict handling, auth headers, pagination bounds, and idempotent reconciliation across appointment, scheduling, and evaluation systems.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Faculty Appointment and Course Scheduling Reconciliation, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Foreign Teacher Recruitment and Course Scheduling: Track Progress and Check Statistics

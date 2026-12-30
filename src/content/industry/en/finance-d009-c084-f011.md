@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c084-f011
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Water Treatment Research
-meta_description: Document Parsing and Chunking for Water Treatment Research Report Retrieval
+meta_title: FastGPT Document Chunking for Water Treatment Research
+meta_description: Production guide for water treatment research retrieval on FastGPT: covers heterogeneous source document risks, server-side parsing pipeline trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Water Treatment Research Retrieval on FastGPT, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Water Treatment Research Report Retrieval

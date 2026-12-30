@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Teacher Training Credits: Coordinate 
 slug: /en/industry/education-d010-c013-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Retrieval | Operations
-meta_description: Teacher Credits: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Knowledge Base Retrieval and Recall for Teacher
+meta_description: Cross-source credit record reconciliation with FastGPT: hybrid retrieval, RRF fusion, rerank constraints, quote token budgets, and log-based verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training Credit Administration, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Teacher Training Credits: Coordinate Operations and Application Handover

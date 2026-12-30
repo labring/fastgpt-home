@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c086-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 汽车服务营销内容的工具调用与插件
-meta_description: 汽车服务营销内容的工具调用与插件：汽车服务营销内容的工具调用与插件，涵盖配置与验证建议
-keywords: 汽车服务、营销内容与获客、工具调用与插件
+meta_title: 汽车服务营销内容获客：FastGPT工具调用插件
+meta_description: 围绕主机厂报告、供应链报价、DMS售后日志与协会监测数据，拆解FastGPT工具调用参数权衡、沙盒边界、鉴权隔离及多源报文排障回归方法。
+keywords: FastGPT, 汽车服务, 营销内容与获客, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

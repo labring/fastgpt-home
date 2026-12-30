@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Professional Qualification Exam Applications
 slug: /en/industry/education-d008-c036-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Retrieval | Access
-meta_description: Professional Exams: review retrieval for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for Qualification Audit
+meta_description: Field conflicts and recall noise across multi-source audit documents, FastGPT multi-path retrieval parameter trade-offs, private deployment boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Qualification Audit Workflows on FastGPT, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Professional Qualification Exam Applications: Manage Authorized Access and External Services

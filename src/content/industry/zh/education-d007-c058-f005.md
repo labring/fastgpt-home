@@ -3,10 +3,11 @@ title: 科研项目任务书签订的异常追溯与人工复核：多轮对话�
 slug: /zh/industry/education-d007-c058-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜多轮对话·异常追溯
-meta_description: 围绕科研项目任务书签订的异常追溯与人工复核，说明多轮对话与提示词的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目任务书签订：异常追溯人工多轮对话编排
+meta_description: 聚焦任务书与预算书、绩效指标表的跨表冲突，拆解FastGPT记忆轮数截取与variables主键固化权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 异常追溯与人工复核, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 科研项目任务书签订的异常追溯与人工复核：多轮对话与提示词

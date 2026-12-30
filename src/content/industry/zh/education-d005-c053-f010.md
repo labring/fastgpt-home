@@ -3,10 +3,11 @@ title: 高校招生体检组织的资料版本与变更维护：引用来源与�
 slug: /zh/industry/education-d005-c053-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜引用溯源·版本维护
-meta_description: 围绕高校招生体检组织的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校招生体检组织资料版本变更维护：FastGPT引用溯源
+meta_description: 聚焦体检表、复检申请与受限专业告知的跨源核对，拆解FastGPT引用数组输出层在quoteMaxToken与limit配比下的溯源边界，并给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 资料版本与变更维护, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 高校招生体检组织的资料版本与变更维护：引用来源与溯源

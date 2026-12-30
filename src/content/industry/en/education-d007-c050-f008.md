@@ -3,10 +3,11 @@ title: Workflow Orchestration for Foreign Teacher Recruitment and Course Schedul
 slug: /en/industry/education-d007-c050-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Workflows | Review
-meta_description: Foreign Teachers: review workflows for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Foreign Teacher
+meta_description: FastGPT DAG workflow for foreign teacher appointment anomaly tracing: cross-document field conflicts, variables type contracts, manual review.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Teacher Appointment Anomaly Tracing and Manual, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Foreign Teacher Recruitment and Course Scheduling: Trace Exceptions and Review Results

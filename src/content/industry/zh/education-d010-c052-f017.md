@@ -3,10 +3,11 @@ title: 普通高校招生录取投档的部署运维与应用交接：部署与�
 slug: /zh/industry/education-d010-c052-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高校招生录取投档｜部署升级·运维交接
-meta_description: 围绕普通高校招生录取投档的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合招生计划、投档规则确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校招生投档系统部署升级：FastGPT私有化集群迁移与排障
+meta_description: 针对招生计划、投档规则与录取名册的跨表冲突，剖析FastGPT私有化集群升级中MONGODB_URI快照、OpenSandbox镜像对齐与训练队列锁抢占的排障路径与回归验证。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高校招生录取投档, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 普通高校招生录取投档的部署运维与应用交接：部署与升级

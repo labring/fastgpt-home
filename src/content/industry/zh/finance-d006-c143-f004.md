@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c143-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 软件开发投研知识库建设的向量模型与索引
-meta_description: 软件开发投研知识库建设的向量模型与索引：软件开发投研知识库建设的向量模型与索引，涵盖配置与验证建议
-keywords: 软件开发、投研知识库建设与治理、向量模型与索引
+meta_title: 软件开发投研知识库建设治理：FastGPT向量索引
+meta_description: 面向代码提交、架构稿、Issue与依赖日志的命名冲突、版本错配和废止条款污染，拆解FastGPT分块、向量库映射、模型切换重建窗口及检索排障核验。
+keywords: FastGPT, 软件开发, 投研知识库建设与治理, FastGPT向量索引, MONGODB_URI, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

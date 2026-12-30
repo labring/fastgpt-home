@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Exam Question Setting and Grading: Coor
 slug: /en/industry/education-d010-c011-f008
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Workflows | Operations
-meta_description: School Exams: review workflows for operational handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Exam Grading Workflow: Contracts and Verification
+meta_description: FastGPT DAG orchestration for exam authoring and grading handover: field lineage across item specs, rubrics, and answer sheets, plus runtime contract.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Authoring and Grading Handover, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Exam Question Setting and Grading: Coordinate Operations and Application Handover

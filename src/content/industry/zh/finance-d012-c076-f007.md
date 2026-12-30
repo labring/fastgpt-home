@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c076-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 文娱用品营销内容的工作流编排
-meta_description: 文娱用品营销内容的工作流编排：文娱用品营销内容的工作流编排，涵盖配置与验证建议。
-keywords: 文娱用品、营销内容与获客、工作流编排
+meta_title: 文娱用品营销内容获客：FastGPT工作流编排
+meta_description: 围绕协会监测报告、品牌公告、电商页、线下台账与版权公示，拆解文娱用品营销获客中的字段口径冲突、FastGPT交互分支状态持久化及日志回归验证。
+keywords: FastGPT, 文娱用品, 营销内容与获客, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

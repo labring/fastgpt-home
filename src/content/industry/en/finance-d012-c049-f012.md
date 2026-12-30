@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c049-f012
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Infrastructure
-meta_description: Model Access and Configuration for Infrastructure Construction Marketing Content
+meta_title: FastGPT Model Integration for Construction Marketing Content
+meta_description: Production-grade FastGPT architecture guide for capital construction marketing content: covers heterogeneous document field conflicts, server-side model.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Capital Construction Marketing Content, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Infrastructure Construction Marketing Content

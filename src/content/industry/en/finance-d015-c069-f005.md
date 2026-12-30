@@ -4,11 +4,12 @@ slug: /en/industry/finance-d015-c069-f005
 page_type: Industry scenario page
 article_section: Risk Control and Credit Document Review
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Collateral
-meta_description: Multi-turn Dialogue and Prompt Engineering for Collateral Material Risk Control
+meta_title: FastGPT Multi-Turn Dialogue and Prompt Architecture
+meta_description: Production-grade FastGPT architecture guide for collateral document risk control, covering cross-document conflict detection, multi-turn context tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Collateral Document Risk Control, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Collateral Material Risk Control

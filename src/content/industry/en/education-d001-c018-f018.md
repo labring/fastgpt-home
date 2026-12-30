@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Undergraduate Curriculum Planning: Fin
 slug: /en/industry/education-d001-c018-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Reranking | Evidence
-meta_description: Program Revision: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hybrid Reranking for Curriculum Revision Evidence
+meta_description: Cross-table field conflicts and non-standard document parsing in curriculum revision queries, FastGPT hybrid retrieval with Cross-Encoder reranking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Evidence Queries, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Undergraduate Curriculum Planning: Find Supporting Evidence

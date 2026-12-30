@@ -3,10 +3,11 @@ title: 职业培训补贴申领的业务依据查询：引用来源与溯源
 slug: /zh/industry/education-d001-c037-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 职业培训补贴申领｜引用溯源·依据查询
-meta_description: 围绕职业培训补贴申领的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合培训开班备案、签到记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业培训补贴申领溯源：FastGPT引用数组与参数裁剪工程
+meta_description: 围绕职业培训补贴申领业务依据查询核心单据与跨表冲突，剖析FastGPT在quoteList与similarity上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业培训补贴申领, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 职业培训补贴申领的业务依据查询：引用来源与溯源

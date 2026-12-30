@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for College Entrance Exam Application
 slug: /en/industry/education-d004-c051-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Conversation | Handover
-meta_description: Entrance Exam Eligibility: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompt Assembly for Eligibility Review
+meta_description: Field conflicts across household and enrollment records, memory truncation, variable pinning, and identity locking in FastGPT prompt assembly for exam.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Registration Eligibility Review, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for College Entrance Exam Application Eligibility: Draft Materials and Hand Over Responsibilities

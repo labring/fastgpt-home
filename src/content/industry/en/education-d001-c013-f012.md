@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for School Teacher Training Credits: Find S
 slug: /en/industry/education-d001-c013-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Parsing | Evidence
-meta_description: Teacher Credits: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Training Credit Documents
+meta_description: Parsing and chunking design for teacher training credit documents on FastGPT: cross-page tables, stamp-covered PDFs, parsed-to-indexed state flow.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training Credit Management, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for School Teacher Training Credits: Find Supporting Evidence

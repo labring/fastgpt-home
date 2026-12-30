@@ -3,10 +3,11 @@ title: 成绩录入与学分认定的异常追溯与人工复核：知识库检�
 slug: /zh/industry/education-d007-c020-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 成绩录入与学分认定｜知识检索·异常追溯
-meta_description: 围绕成绩录入与学分认定的异常追溯与人工复核，说明知识库检索与召回的配置前提与核对动作，结合成绩单、缓考申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 成绩录入与学分认定异常追溯人工复核：FastGPT知识库召回
+meta_description: 聚焦成绩单、缓考申请与学分认定表跨源核对，拆解FastGPT混合检索中searchMode、similarity、limit与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成绩录入与学分认定, 异常追溯与人工复核, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 成绩录入与学分认定的异常追溯与人工复核：知识库检索与召回

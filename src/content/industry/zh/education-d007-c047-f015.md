@@ -3,10 +3,11 @@ title: 留学行前培训与境外安全提醒的异常追溯与人工复核：�
 slug: /zh/industry/education-d007-c047-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 留学行前培训与境外安全提醒｜知识检索·异常追溯
-meta_description: 围绕留学行前培训与境外安全提醒的异常追溯与人工复核，说明知识库检索与召回的配置前提与核对动作，结合行前培训课件、安全提示清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT留学行前培训与境：知识库召回实操
+meta_description: 针对行前培训课件与安全提醒的多源异构单据，剖析FastGPT检索链路中searchMode、similarity与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 留学行前培训与境外安全提醒, 异常追溯与人工复核, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 留学行前培训与境外安全提醒的异常追溯与人工复核：检索召回

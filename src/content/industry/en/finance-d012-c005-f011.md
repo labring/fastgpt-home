@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c005-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Personal Care Product
-meta_description: Document Parsing and Chunking for Personal Care Product Marketing Content
+meta_title: FastGPT Document Chunking for Personal Care Marketing
+meta_description: Production-grade FastGPT architecture guide for personal care marketing document parsing, chunk boundary trade-offs, three-state indexing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Personal Care Marketing Content, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Personal Care Product Marketing Content

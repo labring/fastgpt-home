@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c084-f014
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Water Treatment Marketing Content
-meta_description: Forms and Interactions for Water Treatment Marketing Content
+meta_title: FastGPT Interactive Form Nodes for Water Treatment Marketing
+meta_description: Production-grade FastGPT architecture for water treatment marketing, covering entity mismatch, form state boundaries, field constraints.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Water Treatment Marketing Content, FastGPT Interactive Form Nodes, formInputResult, userSelect, enterprise RAG
 ---
 
 # Forms and Interactions for Water Treatment Marketing Content

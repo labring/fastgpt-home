@@ -4,11 +4,12 @@ slug: /en/industry/finance-d004-c051-f011
 page_type: Industry scenario page
 article_section: Compliance and Internal Policy Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Penalty Case Compliance Document Parsing and Chunking
-meta_description: Penalty Case Compliance Document Parsing and Chunking
+meta_title: FastGPT Penalty Case Parsing, Chunking, and Indexing Guide
+meta_description: Production guide for FastGPT document parsing, chunk parameter tuning, three-state indexing, and field-level verification for compliance penalty case.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Compliance Penalty Case Knowledge Bases, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Penalty Case Compliance Document Parsing and Chunking

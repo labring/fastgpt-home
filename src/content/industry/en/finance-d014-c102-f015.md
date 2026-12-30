@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c102-f015
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Special Steel Financial Report
-meta_description: Deployment and Upgrade for Special Steel Financial Report Analysis
+meta_title: FastGPT Deployment and Upgrade Guide for Specialty Steel
+meta_description: Production FastGPT architecture guide for specialty steel financial report analysis, covering multi-source document conflict resolution, private deployment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Specialty Steel Financial Report Analysis, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Special Steel Financial Report Analysis

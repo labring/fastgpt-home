@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Off-Campus Training Registration and Compli
 slug: /en/industry/education-d005-c045-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Vector Indexes | Versions
-meta_description: Training Compliance: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Compliance Record Versioning
+meta_description: Field conflicts, chunking trade-offs, and index sync windows in FastGPT vector retrieval for compliance filings, with parameter constraints and log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Filing Records, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Off-Campus Training Registration and Compliance: Maintain Document Versions and Changes

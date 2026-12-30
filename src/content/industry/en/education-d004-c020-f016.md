@@ -3,10 +3,11 @@ title: Forms and User Interaction for Grade Entry and Credit Recognition: Draft 
 slug: /en/industry/education-d004-c020-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Forms | Handover
-meta_description: Grades and Credits: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Grade Entry and Credit Recognition
+meta_description: Cross-table field conflicts in grade entry and credit recognition, FastGPT formInput and userSelect trade-offs, downstream validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Grade Entry and Credit Recognition: Draft Materials and Hand Over Responsibilities

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c131-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Construction
-meta_description: Document Parsing and Chunking for Construction and Decoration Financial Report Analysis
+meta_title: FastGPT Document Chunking for Construction and Decoration
+meta_description: Covers cross-system field drift in construction financial documents, FastGPT server-side parsing, three-state indexing, chunk size trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Construction and Decoration Financial Reporting, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Construction and Decoration Financial Report Analysis

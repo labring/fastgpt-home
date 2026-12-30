@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的进度记录与统计核对：工具调�
 slug: /zh/industry/education-d006-c063-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜工具调用·进度核对
-meta_description: 围绕学术不端举报调查处理的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术不端举报调查处理：进度记录统计工具调用插件
+meta_description: 针对举报材料、调查报告、专家鉴定意见与处理决定的多源异构核对，剖析FastGPT工具调用节点必填主键锁死、toolChoice抑制误触发与OpenSandbox沙盒边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 进度记录与统计核对, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 学术不端举报调查处理的进度记录与统计核对：工具调用与插件

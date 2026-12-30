@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c077-f005
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Tourist
-meta_description: Multi-turn Dialogue and Prompt Engineering for Tourist Attraction Revenue Yield
+meta_title: FastGPT Multi-Turn Prompt Architecture for Scenic Area
+meta_description: Production FastGPT architecture guide for scenic area yield reporting: resolve multi-source document conflicts, configure memory truncation and prompt.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Scenic Area Yield Reporting, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Tourist Attraction Revenue Yield

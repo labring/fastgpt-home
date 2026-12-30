@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c092-f004
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexes for Consumer Electronics Research
-meta_description: Vector Models and Indexes for Consumer Electronics Research Report Retrieval
+meta_title: FastGPT Vector Indexing for Consumer Electronics Research
+meta_description: Field heterogeneity across supply chain quotes, spec sheets, sales trackers, and patents creates semantic collapse risks. FastGPT separates original text.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Consumer Electronics Research Report Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Consumer Electronics Research Report Retrieval

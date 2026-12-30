@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c079-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 普钢融资日报的部署与升级
-meta_description: 普钢融资日报的部署与升级：普钢融资日报的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 普钢、融资日报、部署与升级
+meta_title: 普钢融资日报：FastGPT私有部署升级
+meta_description: 围绕普钢行情日报、供需报告、产销台账与报价单的跨页表头、印章遮挡、时序错位等脏数据，梳理FastGPT私有化部署参数权衡、镜像迁移及日志排障验证路径。
+keywords: FastGPT, 普钢, 融资日报, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

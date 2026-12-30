@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c103-f008
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Environmental Monitoring
-meta_description: Tool Calling and Plugins for Environmental Monitoring Marketing Content: covering configuration and validation guidance.
+meta_title: FastGPT Tool Calling and Plugin Architecture
+meta_description: Production-grade FastGPT architecture guide for environmental monitoring marketing content: covers heterogeneous document field conflicts, workflow tool.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Environmental Monitoring Marketing Content, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Environmental Monitoring Marketing Content

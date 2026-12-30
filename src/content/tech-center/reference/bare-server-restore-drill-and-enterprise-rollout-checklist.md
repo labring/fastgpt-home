@@ -9,6 +9,7 @@ meta_description: 面向空白服务器灾备演练与试点扩产场景，梳�
 delivery_metadata: {"source_front_matter":{"task_id":"W23-baseline-02","article_id":"W23-baseline-02-zh","language":"zh","content_type":"baseline","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"bare-server-restore-drill-and-enterprise-rollout-checklist","source_file":"基准数据页-W23/中文/W23-baseline-02-zh.md","sha256":"23c9f6d4f842b7662c3b3c9fe0a2f6a2fc9c2eacb3b9dafb313d8b3926bb02b3","meta_title":"FastGPT空白服务器灾备恢复演练与试点扩产验收记录表","meta_description":"面向空白服务器灾备演练与试点扩产场景，梳理FastGPT三层状态持久化备份恢复、解析队列与对话负载隔离、权限校验及RTO实测的核对项与验收记录表。","suggested_path":"/reference/bare-server-restore-drill-and-enterprise-rollout-checklist","length":"942","length_unit":"叙述汉字"},"editorial_notes":["**来源说明**：本文《FastGPT空白服务器灾备恢复演练与50人试点扩全公司生产上线验收记录表》依据 FastGPT v4.18.3 对应官方文档及官方发布资料于 2026-12-21 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, 空白服务器灾备恢复, 数据库备份演练, 试点扩全公司验收表, 生产上线核对清单, 工作流编排
 ---
 
 # FastGPT空白服务器灾备恢复演练与50人试点扩全公司生产上线验收记录表

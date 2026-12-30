@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c151-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 铁路公路收益率的HTTP 接口与外部系统
-meta_description: 铁路公路收益率的HTTP 接口与外部系统：铁路公路收益率的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 铁路公路、收益率与行情日报播报、HTTP 接口与外部系统
+meta_title: 铁路公路收益率行情日报播报：FastGPTHTTP接口集成
+meta_description: 围绕年度运营报告、养护台账、招投标公示与政策PDF，解析跨页表头、印章遮挡、口径冲突下的FastGPT HTTP节点鉴权、变量绑定、分页幂等及报文排障。
+keywords: FastGPT, 铁路公路, 收益率与行情日报播报, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

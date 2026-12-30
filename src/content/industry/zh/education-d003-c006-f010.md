@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的问答受理与缺项补问：引�
 slug: /zh/industry/education-d003-c006-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜引用溯源·缺项补问
-meta_description: 围绕幼儿园办园行为与质量自评的问答受理与缺项补问，说明引用来源与溯源的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园自评问答溯源：FastGPT引用数组与缺项补问工程实践
+meta_description: 针对幼儿园办园行为自评中48考查要点取证与外部反馈拆解，剖析FastGPT检索节点quoteList引用数组与quoteMaxToken裁剪权衡，给出空引用阻断与日志排障验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 问答受理与缺项补问, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 幼儿园办园行为与质量自评的问答受理与缺项补问：引用来源与溯源

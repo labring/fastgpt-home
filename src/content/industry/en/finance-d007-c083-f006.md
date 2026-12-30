@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c083-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Water Utility Revenue Rate Conversation Logs and Auditing
-meta_description: Water Utility Revenue Rate Conversation Logs and Auditing
+meta_title: FastGPT Chat Log Auditing for Water Utility Revenue Yield
+meta_description: Production-grade FastGPT architecture for water utility revenue yield dialogue audit: heterogeneous document field risks, chatId-based pagination.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Water Utility Revenue Yield Dialogue Logging, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Water Utility Revenue Rate Conversation Logs and Auditing

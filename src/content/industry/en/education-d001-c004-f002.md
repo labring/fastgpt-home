@@ -3,10 +3,11 @@ title: Context and Token Budgets for Kindergarten and Family Communication: Find
 slug: /en/industry/education-d001-c004-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Context & Tokens | Evidence
-meta_description: Family Communication: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context and Token Budgeting for Home-School Records
+meta_description: Cross-document conflicts, stale policy scans, and token budget trade-offs in FastGPT context assembly for kindergarten home-school communication.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication Queries in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Kindergarten and Family Communication: Find Supporting Evidence

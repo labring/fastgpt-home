@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c074-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 教育服务财报分析的向量模型与索引
-meta_description: 教育服务财报分析的向量模型与索引：教育服务财报分析的向量模型与索引，涵盖配置与验证建议
-keywords: 教育服务、财报分析与报告生成、向量模型与索引
+meta_title: 教育服务财报分析报告生成：FastGPT向量索引
+meta_description: 围绕政策文件、研报、运营报表与师资材料，解析FastGPT多版本条款、跨页表头、实体码冲突下的分块参数、索引队列与向量库映射排障方法。
+keywords: FastGPT, 教育服务, 财报分析与报告生成, FastGPT向量索引, PG_URL, MONGODB_URI
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

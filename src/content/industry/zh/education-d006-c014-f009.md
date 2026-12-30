@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的进度记录与统计核对：工具调�
 slug: /zh/industry/education-d006-c014-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜工具调用·进度核对
-meta_description: 围绕学校德育与班主任工作的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校德育与班主任工作：进度记录统计工具调用插件
+meta_description: 聚焦主题班会、家访记录与综合素质单据的跨表冲突，剖析FastGPT工具调用节点必填锁与动态鉴权参数权衡，给出日志报文定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 进度记录与统计核对, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 学校德育与班主任工作的进度记录与统计核对：工具调用与插件

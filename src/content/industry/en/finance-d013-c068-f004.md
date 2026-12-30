@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c068-f004
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Investment Platform
-meta_description: Vector Models and Indexing for Investment Platform Financing Daily Reports
+meta_title: FastGPT Vector Index Guide for Daily Financing Reports
+meta_description: Production-grade FastGPT architecture for daily financing report retrieval: covers multi-source document noise, chunking trade-offs, index state.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Investment Platform Daily Financing Reports, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Investment Platform Financing Daily Reports

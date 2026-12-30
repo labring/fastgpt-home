@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的授权访问与对外服务：分享与嵌�
 slug: /zh/industry/education-d008-c039-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜分享嵌入·授权访问
-meta_description: 围绕考务组织与违纪处理的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 考务违纪处理分享嵌入：FastGPT授权访问与泄密防线
+meta_description: 聚焦考务手册与违纪记录单的跨表冲突，剖析FastGPT免登录分享下shareId与customUid的权限边界，给出QPM限流与原文下载的日志核验路径及回归验证闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 考务组织与违纪处理的授权访问与对外服务：分享与嵌入

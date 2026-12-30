@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Kindergarten Play Activity Organization
 slug: /en/industry/education-d009-c002-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Parsing | Multilingual
-meta_description: Kindergarten Play: review parsing for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Non-Standard Records
+meta_description: Engineering guide to FastGPT parsing and chunking for kindergarten game activity records: chunkSize and chunkSplitter trade-offs, parsed to indexed state.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Non-Standard Kindergarten Game Activity Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Kindergarten Play Activity Organization: Handle Multilingual Materials and Terminology

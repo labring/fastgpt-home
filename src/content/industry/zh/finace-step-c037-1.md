@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c037-1
 page_type: 行业作业环节页
 article_section: 银行信贷
 is_part_of: FastGPT 技术中心
-meta_title: 流动资金贷款的交叉核对财报、流水、纳税：哪一部分能交给系统
-meta_description: 流动资金贷款的交叉核对财报、流水、纳税：哪一部分能交给系统：流动资金贷款的交叉核对财报、流水、纳税：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 流动资金贷款、银行信贷、环节1
+meta_title: FastGPT流动资金贷款：交叉核对财报工作流编排
+meta_description: 聚焦财报跨页表头、流水印章遮挡、税票时序错位等非标痛点，剖析FastGPT工作流编排中variables类型契约，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 流动资金贷款, 交叉核对财报、流水、纳税, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

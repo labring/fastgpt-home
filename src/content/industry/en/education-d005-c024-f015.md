@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Graduate Admissions Interviews and Selection
 slug: /en/industry/education-d005-c024-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Retrieval | Versions
-meta_description: Graduate Admissions: review retrieval for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Graduate Admissions: Versioned Recall
+meta_description: Engineering guide for FastGPT knowledge base retrieval in graduate admissions: cross-document field conflicts, multi-route recall parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Reexamination and Enrollment, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Graduate Admissions Interviews and Selection: Maintain Document Versions and Changes

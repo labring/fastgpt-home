@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c040-f007
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Beneficial Owner KYC
-meta_description: Workflow Orchestration for Beneficial Owner KYC
+meta_title: FastGPT Workflow Orchestration for Beneficial Owner KYC
+meta_description: Production-grade FastGPT architecture for beneficial owner KYC: field conflict boundaries, DAG scheduling, node contracts, silent failure troubleshooting.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Beneficial Owner KYC, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Beneficial Owner KYC

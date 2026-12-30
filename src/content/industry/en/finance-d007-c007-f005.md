@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c007-f005
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompting for Dairy Product Yield
-meta_description: Multi-turn Dialogue and Prompting for Dairy Product Yield Rates
+meta_title: FastGPT Dairy Yield Context & Prompt Engineering Guide
+meta_description: Production FastGPT architecture guide for dairy yield reporting: resolve cross-document field conflicts, configure multi-turn context, and validate runtime.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Dairy Yield Reporting on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompting for Dairy Product Yield Rates

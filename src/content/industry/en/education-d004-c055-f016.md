@@ -3,10 +3,11 @@ title: Forms and User Interaction for Adult College Entrance Applications and Ad
 slug: /en/industry/education-d004-c055-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Forms | Handover
-meta_description: Adult Admissions: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Enrollment Record Handoff
+meta_description: FastGPT form and interaction architecture for adult higher education enrollment: cross-table field conflicts, formInput suspension state machines.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Higher Education Enrollment and Admission Records, FastGPT Interactive Form Nodes, formInputResult, formInput, enterprise RAG
 ---
 
 # Forms and User Interaction for Adult College Entrance Applications and Admissions: Draft Materials and Hand Over Responsibilities

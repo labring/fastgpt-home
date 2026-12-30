@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c046-f012
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Solid Waste Management
-meta_description: Model Access and Configuration for Solid Waste Management Investment Research Knowledge Base Construction
+meta_title: FastGPT Solid Waste Knowledge Base Model Configuration Guide
+meta_description: Production-grade FastGPT architecture guidance for solid waste research knowledge bases, covering cross-system data conflict governance, model role.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Solid Waste Treatment Research Knowledge Bases, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Solid Waste Management Investment Research Knowledge Base Construction

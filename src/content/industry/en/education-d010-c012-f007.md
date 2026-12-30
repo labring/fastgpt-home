@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for District Teaching Research and 
 slug: /en/industry/education-d010-c012-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Chat Records | Operations
-meta_description: Teaching Reviews: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for District Lesson Review Deployments
+meta_description: Field conflicts across lesson review documents, chatId pagination limits, shared MONGODB_URI log storage trade-offs, and regression checks for FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Cross-School Lesson Review Workflows, FastGPT Chat Log Auditing, chatId, total, enterprise RAG
 ---
 
 # Conversation Records and Traceability for District Teaching Research and Classroom Reviews: Coordinate Operations and Application Handover

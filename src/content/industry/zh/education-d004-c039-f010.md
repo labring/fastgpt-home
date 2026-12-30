@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的材料起草与责任交接：引用来源�
 slug: /zh/industry/education-d004-c039-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜引用溯源·起草交接
-meta_description: 围绕考务组织与违纪处理的材料起草与责任交接，说明引用来源与溯源的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 考务违纪材料溯源：FastGPT引用数组与参数裁剪工程
+meta_description: 考务手册与违纪记录跨源核对时，FastGPT检索节点输出quoteList引用数组，需权衡quoteMaxToken截断与limit条数配比，空数组时强制阻断无据生成。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 材料起草与责任交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 考务组织与违纪处理的材料起草与责任交接：引用来源与溯源

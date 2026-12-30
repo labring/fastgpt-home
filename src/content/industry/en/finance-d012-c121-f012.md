@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c121-f012
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Refractory
-meta_description: Model Integration and Configuration for Refractory Materials Marketing Content
+meta_title: FastGPT Model Configuration for Refractory Material
+meta_description: Production-grade FastGPT architecture guide for refractory marketing content: resolve heterogeneous document field conflicts, configure model gateway.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Refractory Material Marketing Content Workflows, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Refractory Materials Marketing Content

@@ -3,10 +3,11 @@ title: 期刊出版许可与年度核验的异常追溯与人工复核：对话�
 slug: /zh/industry/education-d007-c069-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊出版许可与年度核验｜会话记录·异常追溯
-meta_description: 围绕期刊出版许可与年度核验的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合期刊出版许可证、年度核验表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊出版许可与年：对话日志审计实操
+meta_description: 针对期刊出版许可证与年度核验中跨表字段冲突、扫描印章非标结构，剖析FastGPT对话审计接口的chatId分页、total消息计量与detail引用溯源机制。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊出版许可与年度核验, 异常追溯与人工复核, FastGPT对话日志审计, detail, total
 ---
 
 # 期刊出版许可与年度核验的异常追溯与人工复核：对话日志与审计

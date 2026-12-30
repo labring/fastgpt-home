@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c111-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 畜禽养殖智能尽调报告的部署与升级
-meta_description: 畜禽养殖智能尽调报告的部署与升级：畜禽养殖智能尽调报告的部署与升级，涵盖配置与验证建议
-keywords: 畜禽养殖、智能尽调报告、部署与升级
+meta_title: 畜禽养殖智能尽调报告：FastGPT私有部署升级
+meta_description: 聚焦存栏出栏、饲料出货、疫病日志等异构单据冲突，梳理FastGPT私有化部署、镜像对齐、数据快照与迁移顺序，结合运行日志报文完成排障核验。
+keywords: FastGPT, 畜禽养殖, 智能尽调报告, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

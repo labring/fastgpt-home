@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c047-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 国有大行财报分析的知识库检索与召回
-meta_description: 国有大行财报分析的知识库检索与召回：国有大行财报分析的知识库检索与召回，涵盖配置与验证建议
-keywords: 国有大行、财报分析与报告生成、知识库检索与召回
+meta_title: 国有大行财报分析报告生成：FastGPT知识库召回
+meta_description: 围绕监管文件、行内研报、同业披露表与宏观指标，解析版本错配、口径冲突下的FastGPT检索链路、参数裁剪及日志排障验证，详解知识库检索与召回参数约束与日志核验路径。
+keywords: FastGPT, 国有大行, 财报分析与报告生成, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

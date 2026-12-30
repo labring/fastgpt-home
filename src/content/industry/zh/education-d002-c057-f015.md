@@ -3,10 +3,11 @@ title: 国家重点研发计划项目申报的材料核对与差异定位：检�
 slug: /zh/industry/education-d002-c057-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 国家重点研发计划项目申报｜知识检索·材料核对
-meta_description: 围绕国家重点研发计划项目申报的材料核对与差异定位，说明知识库检索与召回的配置前提与核对动作，结合项目申报书、预算申报书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国家重点研发计划：知识库召回实操
+meta_description: 面向高校科研院与项目办，剖析FastGPT申报书、预算书、合作协议跨单据核对时检索召回失真根因，给出searchMode、similarity，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国家重点研发计划项目申报, 材料核对与差异定位, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 国家重点研发计划项目申报的材料核对与差异定位：检索召回

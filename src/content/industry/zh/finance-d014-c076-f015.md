@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c076-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 文娱用品财报分析的部署与升级
-meta_description: 文娱用品财报分析的部署与升级：文娱用品财报分析的部署与升级，涵盖配置与验证建议。
-keywords: 文娱用品、财报分析与报告生成、部署与升级
+meta_title: 文娱用品财报分析报告生成：FastGPT私有部署升级
+meta_description: 围绕协会监测、品牌公告、电商页、渠道台账与版权公示的字段冲突，拆解FastGPT私有化镜像编排、数据存储依赖、沙盒资源约束及跨版本迁移顺序与日志核验方法。
+keywords: FastGPT, 文娱用品, 财报分析与报告生成, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

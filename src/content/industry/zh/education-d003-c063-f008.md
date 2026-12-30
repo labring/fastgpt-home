@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的问答受理与缺项补问：工作流�
 slug: /zh/industry/education-d003-c063-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜工作流·缺项补问
-meta_description: 围绕学术不端举报调查处理的问答受理与缺项补问，说明工作流编排的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术不端举报受理工作流编排：缺项补问与FastGPT状态机
+meta_description: 针对举报材料与调查报告的跨表冲突，剖析FastGPT工作流中selectResult与formInputResult的挂起恢复机制。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 问答受理与缺项补问, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 学术不端举报调查处理的问答受理与缺项补问：工作流编排

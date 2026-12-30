@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的问答受理与缺项补问：工具调用�
 slug: /zh/industry/education-d003-c011-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜工具调用·缺项补问
-meta_description: 围绕中小学考试命题阅卷的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学命题阅卷问答受理的FastGPT工具调用与插件工程实践
+meta_description: 聚焦双向细目表、评分细则与质量分析报告的单据冲突，拆解FastGPT工具调用节点中必填参数与追问策略的制约，给出日志定位与回归验证的工程方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 中小学考试命题阅卷的问答受理与缺项补问：工具调用与插件

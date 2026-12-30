@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c136-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Precious Metal Yield
-meta_description: Conversation Logging and Auditing for Precious Metal Yield Data
+meta_title: FastGPT Chat Log Auditing for Precious Metals Yield
+meta_description: Production-grade FastGPT architecture guide for precious metals yield conversation audit, covering multi-source data conflict resolution, paginated log.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Precious Metals Yield Conversations on FastGPT, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Precious Metal Yield Data

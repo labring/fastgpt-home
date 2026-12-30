@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c062-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 广告营销智能尽调报告的文档解析与分块
-meta_description: 广告营销智能尽调报告的文档解析与分块：广告营销智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 广告营销、智能尽调报告、文档解析与分块
+meta_title: 广告营销智能尽调报告：FastGPT文档解析分块
+meta_description: 面向投放报表、监测API、竞品素材、平台规则与研报，拆解字段口径冲突、时序错位和版本并存问题，结合FastGPT分块参数权衡、索引三态与日志核验给出落地方案。
+keywords: FastGPT, 广告营销, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

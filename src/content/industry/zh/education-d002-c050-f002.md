@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的材料核对与差异定位：上下�
 slug: /zh/industry/education-d002-c050-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜上下文·材料核对
-meta_description: 围绕外籍教师聘任与课程安排的材料核对与差异定位，说明上下文与 token的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT外籍教师聘任与课：上下文与Token实操
+meta_description: 聚焦聘任合同与课程安排表跨单据核对，剖析FastGPTmaxContext与quoteMaxToken预算博弈及maxResponse截断风险，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 材料核对与差异定位, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 外籍教师聘任与课程安排的材料核对与差异定位：上下文 toke

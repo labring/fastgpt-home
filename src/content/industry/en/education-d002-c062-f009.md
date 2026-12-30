@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Research Ethics Review: Compare Documents and 
 slug: /en/industry/education-d002-c062-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Tool Calls | Checks
-meta_description: Research Ethics: review tool calls for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Calling for Ethics Review Verification
+meta_description: FastGPT tool calling and plugins for ethics review material verification: cross-form field conflicts, parameter constraints, sandbox execution.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Ethics Review Material Verification and Discrepancy Localization, FastGPT Tool Calling & Plugins, functionCall, variables, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Research Ethics Review: Compare Documents and Locate Differences

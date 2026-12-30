@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c060-f009
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Engineering Consulting
-meta_description: Citation Source and Traceability for Engineering Consulting Investment Research Knowledge Base Construction
+meta_title: FastGPT Citation Traceability for Engineering Consulting
+meta_description: FastGPT engineering consulting knowledge bases face citation drift from long feasibility reports, scanned ledgers, and versioned standards. This guide covers.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Engineering Consulting Investment Research Knowledge Bases, FastGPT Citation Traceability, quoteList, responseData, enterprise RAG
 ---
 
 # Citation Source and Traceability for Engineering Consulting Investment Research Knowledge Base Construction

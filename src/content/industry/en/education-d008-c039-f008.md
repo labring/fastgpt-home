@@ -3,10 +3,11 @@ title: Workflow Orchestration for Exam Organization and Misconduct Handling: Man
 slug: /en/industry/education-d008-c039-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Workflows | Access
-meta_description: Exam Administration: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Exam Violation Handling
+meta_description: FastGPT DAG workflows for exam violation handling: field-level conflicts, type contract mismatches, silent empty runs, branch drift, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Authorized Access and External Services in Exam, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Exam Organization and Misconduct Handling: Manage Authorized Access and External Services

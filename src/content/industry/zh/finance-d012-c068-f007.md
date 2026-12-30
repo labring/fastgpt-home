@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c068-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 投资平台营销内容的工作流编排
-meta_description: 投资平台营销内容的工作流编排：投资平台营销内容的工作流编排，涵盖配置与验证建议。
-keywords: 投资平台、营销内容与获客、工作流编排
+meta_title: 投资平台营销内容获客：FastGPT工作流编排
+meta_description: 围绕行业研报、定期报告、统计数据集与财经资讯，拆解跨页表头、证券简称映射、口径错位等问题，结合FastGPT的variables契约、交互挂起与DAG校验给出排障验证方法。
+keywords: FastGPT, 投资平台, 营销内容与获客, FastGPT工作流编排, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

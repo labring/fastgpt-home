@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c151-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 铁路公路智能尽调报告的HTTP 接口与外部系统
-meta_description: 铁路公路智能尽调报告的HTTP 接口与外部系统：铁路公路智能尽调报告的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 铁路公路、智能尽调报告、HTTP 接口与外部系统
+meta_title: 铁路公路智能尽调报告：FastGPTHTTP接口集成
+meta_description: 围绕年度运营报告、养护台账、招投标公示与政策文件，拆解多源字段冲突、FastGPT工作流鉴权变量绑定、分页幂等权衡及报文日志排障验证。
+keywords: FastGPT, 铁路公路, 智能尽调报告, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

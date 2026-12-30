@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Continuing Education Training Hour Rec
 slug: /en/industry/education-d001-c038-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Reranking | Evidence
-meta_description: Continuing Education: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Reranking for Continuing Education Credit
+meta_description: Field conflicts across credit documents degrade recall. FastGPT hybrid retrieval, Cross-Encoder reranking, and parameter constraints are mapped to runtime.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing Education Credit Basis Queries, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Continuing Education Training Hour Recognition: Find Supporting Evidence

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c120-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 网络安全投研知识库建设的向量模型与索引
-meta_description: 网络安全投研知识库建设的向量模型与索引：网络安全投研知识库建设的向量模型与索引，涵盖配置与验证建议
-keywords: 网络安全、投研知识库建设与治理、向量模型与索引
+meta_title: 网络安全投研知识库建设治理：FastGPT向量索引
+meta_description: 围绕CVE条目、威胁情报告警与主机配置报告的多源冲突，拆解FastGPT分块粒度、向量索引重建窗口及私有化部署边界，给出日志级排障核验路径。
+keywords: FastGPT, 网络安全, 投研知识库建设与治理, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

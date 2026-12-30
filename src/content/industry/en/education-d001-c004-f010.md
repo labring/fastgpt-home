@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Kindergarten and Family Communicati
 slug: /en/industry/education-d001-c004-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Citations | Evidence
-meta_description: Family Communication: review citations for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Home-School Records
+meta_description: Field conflicts and non-standard OCR payloads erode citation tracing in FastGPT. Covers quoteList output, quoteMaxToken and limit tuning, detail mapping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication Queries, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Kindergarten and Family Communication: Find Supporting Evidence

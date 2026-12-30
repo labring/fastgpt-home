@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c127-f001
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Aviation Equipment
-meta_description: HTTP Interfaces and External Systems for Aviation Equipment Marketing Content
+meta_title: FastGPT HTTP API Integration for Aviation Equipment
+meta_description: Production-grade FastGPT architecture guidance for aviation equipment marketing workflows, covering multi-source document parsing risks, HTTP node boundary.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Aviation Equipment Marketing Content Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Aviation Equipment Marketing Content

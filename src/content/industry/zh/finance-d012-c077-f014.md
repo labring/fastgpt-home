@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c077-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 旅游景区营销内容的表单与交互
-meta_description: 旅游景区营销内容的表单与交互：旅游景区营销内容的表单与交互，涵盖配置与验证建议。
-keywords: 旅游景区、营销内容与获客、表单与交互
+meta_title: 旅游景区营销内容获客：FastGPT表单交互编排
+meta_description: 围绕景区运营日报、客流月报、OTA点评、维护日志与政策公告，拆解承载量口径冲突、废止条款和时序错位，说明FastGPT表单挂起恢复、结果对象传递及下游正则与主数据查验权衡。
+keywords: FastGPT, 旅游景区, 营销内容与获客, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

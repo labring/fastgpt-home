@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c053-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 多元金融研报检索的引用来源与溯源
-meta_description: 多元金融研报检索的引用来源与溯源：多元金融研报检索的引用来源与溯源，涵盖配置与验证建议
-keywords: 多元金融、研报检索与问答、引用来源与溯源
+meta_title: 多元金融研报检索问答：FastGPT引用溯源
+meta_description: 围绕监管文件、第三方统计、内部研报与交易日志的代码冲突和时序错位，解析FastGPTquoteList溯源链路、quoteMaxToken与limit配比，并给出空引用阻断及报文核验方法。
+keywords: FastGPT, 多元金融, 研报检索与问答, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

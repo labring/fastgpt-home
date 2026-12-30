@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c007-f014
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Dairy Product Marketing Content
-meta_description: Forms and Interactions for Dairy Product Marketing Content
+meta_title: FastGPT Form Nodes for Dairy Marketing Data Workflows
+meta_description: Production-grade FastGPT architecture guide for dairy marketing workflows, covering heterogeneous dairy data reconciliation, form node suspension/resume.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Dairy Marketing Content Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and Interactions for Dairy Product Marketing Content

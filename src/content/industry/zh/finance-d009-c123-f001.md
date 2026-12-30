@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c123-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 能源金属研报检索的HTTP 接口与外部系统
-meta_description: 能源金属研报检索的HTTP 接口与外部系统：能源金属研报检索的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 能源金属、研报检索与问答、HTTP 接口与外部系统
+meta_title: 能源金属研报检索问答：FastGPTHTTP接口集成
+meta_description: 聚焦碳酸锂报价表、财报与协会报告的跨页表头、印章遮挡及时间戳错位，拆解FastGPT工作流HTTP节点鉴权、变量绑定、分页超时权衡与报文排障。
+keywords: FastGPT, 能源金属, 研报检索与问答, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

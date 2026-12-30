@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for College Entrance Exam Application Eligibilit
 slug: /en/industry/education-d005-c051-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Retrieval | Versions
-meta_description: Entrance Exam Eligibility: review retrieval for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Versioned Eligibility Records
+meta_description: Engineering guide to FastGPT retrieval for exam eligibility records: cross-system version skew, hybrid recall, rerank constraints, quoteList budget.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Eligibility Document Versioning, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for College Entrance Exam Application Eligibility: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Undergraduate Curriculum Planning: Manage Au
 slug: /en/industry/education-d008-c018-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Retrieval | Access
-meta_description: Program Revision: review retrieval for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Curriculum Revision: Auth & Service
+meta_description: Covers FastGPT rag retrieval for Curriculum Revision, detailing searchMode and similarity trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Undergraduate Curriculum Planning: Manage Authorized Access and External Services

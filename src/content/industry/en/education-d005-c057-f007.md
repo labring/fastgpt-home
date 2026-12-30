@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for National Key Research and Devel
 slug: /en/industry/education-d005-c057-f007
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Chat Records | Versions
-meta_description: National R&D Grants: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Audit for Grant Document Versions
+meta_description: Covers FastGPT chat log auditing for Grant Application Document Versions, detailing chatId constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grant Application Document Versions and Change Maintenance, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for National Key Research and Development Applications: Maintain Document Versions and Changes

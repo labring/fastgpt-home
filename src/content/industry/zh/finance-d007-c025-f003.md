@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c025-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 农商行收益率的分享与嵌入
-meta_description: 农商行收益率的分享与嵌入：农商行收益率的分享与嵌入，涵盖配置与验证建议。。。。。
-keywords: 农商行、收益率与行情日报播报、分享与嵌入
+meta_title: 农商行收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 围绕监管政策、信贷台账、涉农调研与经济动态的字段冲突，拆解FastGPT免登录分享、iframe嵌入、SSO回调、QPM配额及原文暴露边界，并给出日志排障与回归方法。
+keywords: FastGPT, 农商行, 收益率与行情日报播报, FastGPT分享与嵌入, shareId, customUid
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

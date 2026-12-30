@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational School Student Internships: Trace Except
 slug: /en/industry/education-d007-c030-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | HTTP | Review
-meta_description: Student Internships: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Internship Exception Review Architecture
+meta_description: Cross-source reconciliation of internship agreements and check-in logs via the FastGPT HTTP request node: bearer auth, offset pagination, field-level queue.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Management, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational School Student Internships: Trace Exceptions and Review Results

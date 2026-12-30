@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的授权访问与对外服务：知识�
 slug: /zh/industry/education-d008-c054-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜知识检索·授权访问
-meta_description: 围绕自学考试考籍与毕业审核的授权访问与对外服务，说明知识库检索与召回的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自学考试考籍与毕业审核：授权访问对外知识库召回
+meta_description: 针对自考考籍档案、课程合格证与毕业申请表的多源异构核对，剖析FastGPT检索链路中searchMode、similarity、limit与quoteMaxToken的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 授权访问与对外服务, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 自学考试考籍与毕业审核的授权访问与对外服务：知识库检索与召回

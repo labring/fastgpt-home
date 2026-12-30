@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d001-c041-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 名单筛查KYC 的HTTP 接口与外部系统
-meta_description: 名单筛查KYC 的HTTP 接口与外部系统：名单筛查KYC 的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 名单筛查、KYC 与反洗钱资料核验、HTTP 接口与外部系统
+meta_title: FastGPT名单筛查：KYC 反洗HTTP接口集成
+meta_description: 围绕名单筛查非标单据与跨表冲突，拆解FastGPT在HTTP 接口与外部系统中的variables与responseData参数边界、内网权限控制及运行日志回归核验路径。
+keywords: FastGPT, 名单筛查, KYC 与反洗钱资料核验, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Foreign Teacher Recruitment and
 slug: /en/industry/education-d010-c050-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Chat Records | Operations
-meta_description: Foreign Teachers: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Appointment and Scheduling Handover
+meta_description: Audit log pagination, shared MongoDB log storage, and traceability checks for FastGPT deployments supporting foreign teacher contracts, work permits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Teacher Appointment and Course Scheduling Handover, FastGPT Chat Log Auditing, chatId, total, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Foreign Teacher Recruitment and Course Scheduling: Coordinate Operations and Application Handover

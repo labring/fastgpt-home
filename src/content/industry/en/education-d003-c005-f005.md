@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Kindergarten Safety and Emergency
 slug: /en/industry/education-d003-c005-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Conversation | Intake
-meta_description: Kindergarten Safety: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Kindergarten Safety and Drill
+meta_description: Engineering guide to FastGPT multi-turn safety intake: cross-table field conflicts, memory-turn truncation, variables key anchoring, customUid locking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety and Drill Records, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Kindergarten Safety and Emergency Drills: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Vocational College Curriculum P
 slug: /en/industry/education-d010-c029-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Chat Records | Operations
-meta_description: Vocational Curricula: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Chat Log Auditing for Vocational Talent-Training
+meta_description: Field conflicts across vocational training-plan documents, FastGPT conversation audit pagination, shared MONGODB_URI I/O contention.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Talent-Training Plan Authoring, FastGPT Chat Log Auditing, chatId, responseChatItemId, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Vocational College Curriculum Planning: Coordinate Operations and Application Handover

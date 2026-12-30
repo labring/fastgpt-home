@@ -3,10 +3,11 @@ title: Workflow Orchestration for College Entrance Exam Application Eligibility:
 slug: /en/industry/education-d006-c051-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Workflows | Progress
-meta_description: Entrance Exam Eligibility: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Gaokao Eligibility Audit
+meta_description: FastGPT DAG orchestration for Gaokao eligibility audit: cross-document field conflicts, deterministic branch routing, node-level contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Gaokao Registration Eligibility Audit, FastGPT Workflow Orchestration, nodeId, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for College Entrance Exam Application Eligibility: Track Progress and Check Statistics

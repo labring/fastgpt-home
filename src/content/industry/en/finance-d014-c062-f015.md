@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c062-f015
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Advertising and Marketing
-meta_description: Deployment and Upgrade for Advertising and Marketing Financial Report Analysis
+meta_title: FastGPT Architecture Guide for Ad Financial Report Analytics
+meta_description: Production-grade FastGPT deployment guidance for ad marketing financial report analysis, covering heterogeneous metric governance, private mirror.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Ad Marketing Financial Report Analysis, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Advertising and Marketing Financial Report Analysis

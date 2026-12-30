@@ -3,10 +3,11 @@ title: Sharing and Embedding for Academic Misconduct Reports and Investigations:
 slug: /en/industry/education-d004-c063-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Sharing & Embeds | Handover
-meta_description: Research Misconduct: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share & Web Embed for Academic Misconduct
+meta_description: Field conflicts across heterogeneous misconduct documents, FastGPT shareId and customUid authorization limits, and log-verified regression for embedded.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigation Records, FastGPT Share & Web Embed, shareId, detail, enterprise RAG
 ---
 
 # Sharing and Embedding for Academic Misconduct Reports and Investigations: Draft Materials and Hand Over Responsibilities

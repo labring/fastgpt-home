@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的材料起草与责任交接：引用�
 slug: /zh/industry/education-d004-c050-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜引用溯源·起草交接
-meta_description: 围绕外籍教师聘任与课程安排的材料起草与责任交接，说明引用来源与溯源的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 外籍教师聘任材料溯源：FastGPT引用数组与参数裁剪工程
+meta_description: 聚焦聘任合同与课程安排表的跨系统字段冲突，剖析FastGPT检索节点quoteList输出与quoteMaxToken裁剪的制约关系，给出空引用阻断与日志核验的落地路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 材料起草与责任交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 外籍教师聘任与课程安排的材料起草与责任交接：引用来源与溯源

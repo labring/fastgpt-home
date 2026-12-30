@@ -3,10 +3,11 @@ title: Forms and User Interaction for Student Discipline and Appeals: Manage Aut
 slug: /en/industry/education-d008-c023-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Forms | Access
-meta_description: Student Appeals: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Intake for Disciplinary Appeals
+meta_description: Covers FastGPT interactive form nodes in enterprise workloads, detailing formInput constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Student Discipline and Appeals: Manage Authorized Access and External Services

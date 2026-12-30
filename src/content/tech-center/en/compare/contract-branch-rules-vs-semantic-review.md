@@ -4,11 +4,12 @@ slug: /en/compare/contract-branch-rules-vs-semantic-review
 page_type: matrix
 source: https://doc.fastgpt.io/guide/build/workflow/nodes/content_extract
 source_type: 深度场景内容
-meta_title: Deterministic Branch Rules vs LLM Semantic Comparison
-meta_description: Compare deterministic IF/ELSE branch rules with LLM semantic comparison and knowledge-base retrieval for contract, invoice, and payment review workflows.
+meta_title: FastGPT Deterministic Rules vs LLM Contract Review
+meta_description: Combine deterministic FastGPT branch rules for amount and date thresholds with quoteList RAG and LLM semantic comparison in enterprise contract review.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-matrix-09","article_id":"W22-matrix-09-en","language":"en","content_type":"matrix","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"contract-branch-rules-vs-semantic-review","source_file":"决策矩阵-W22/英文/W22-matrix-09-en.md","sha256":"d80ef9fde44ec46d8311ca6cdabf7abe6901b79be541a27cd635a92eebc8d75a","meta_title":"Deterministic Branch Rules vs LLM Semantic Comparison","meta_description":"Compare deterministic IF/ELSE branch rules with LLM semantic comparison and knowledge-base retrieval for contract, invoice, and payment review workflows.","paired_zh_sha256":"c8bf0df5042ac9553b5a6407f45244326538773cbd48aedc2b8206d952811b57"},"editorial_notes":["**Source**: \"Deterministic Branch Rules vs. LLM Semantic Comparison in Contract and Document Review Matrix\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, contract review workflow, deterministic branch rules, LLM semantic comparison, quoteList RAG, document audit
 ---
 
 # Deterministic Branch Rules vs. LLM Semantic Comparison in Contract and Document Review Matrix

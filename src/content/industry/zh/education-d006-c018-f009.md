@@ -3,10 +3,11 @@ title: 本科培养方案修订的进度记录与统计核对：工具调用与�
 slug: /zh/industry/education-d006-c018-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 本科培养方案修订｜工具调用·进度核对
-meta_description: 围绕本科培养方案修订的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合培养方案、课程大纲确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科培养方案修订进度记录统计核对：FastGPT工具调用插件
+meta_description: 聚焦培养方案修订中学分结构表与课程矩阵对齐痛点，拆解FastGPT工具调用节点必填锁与插件沙盒边界，给出日志定位与回归验证路径，详解工具调用与插件参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科培养方案修订, 进度记录与统计核对, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 本科培养方案修订的进度记录与统计核对：工具调用与插件

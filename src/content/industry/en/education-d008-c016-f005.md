@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for School Safety Inspections and Inc
 slug: /en/industry/education-d008-c016-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Conversation | Access
-meta_description: Campus Safety: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue for School Hazard Inspection
+meta_description: Field conflicts, non-standard report parsing, memory-window truncation, variables key pinning, and log-based regression verification for FastGPT checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Hazard Inspection and Campus Incident Reporting, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for School Safety Inspections and Incident Reporting: Manage Authorized Access and External Services

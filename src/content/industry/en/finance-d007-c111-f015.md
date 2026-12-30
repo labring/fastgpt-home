@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c111-f015
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Livestock and Poultry Farming
-meta_description: Deployment and Upgrade for Livestock and Poultry Farming Profitability
+meta_title: FastGPT Livestock Yield Deployment & v4.18.0 Upgrade Guide
+meta_description: Production-grade FastGPT architecture for livestock yield analytics: resolve heterogeneous field conflicts, align v4.18.0 private image orchestration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Livestock Yield Deployment & v4 18, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Livestock and Poultry Farming Profitability

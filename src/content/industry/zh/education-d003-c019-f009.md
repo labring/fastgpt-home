@@ -3,10 +3,11 @@ title: 选课排课与教室资源调度的问答受理与缺项补问：工具�
 slug: /zh/industry/education-d003-c019-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 选课排课与教室资源调度｜工具调用·缺项补问
-meta_description: 围绕选课排课与教室资源调度的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合开课计划、排课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT选课排课与教室资：工具调用插件实操
+meta_description: 针对选课排课与教室调度中跨学院冲突、教室容量匹配等脏数据，剖析FastGPT工具调用节点必填锁与追问策略，结合日志报文定位误触发与脑补参数故障。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 选课排课与教室资源调度, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 选课排课与教室资源调度的问答受理与缺项补问：工具调用与插件

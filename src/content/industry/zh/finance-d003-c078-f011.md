@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d003-c078-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 既往症判定保险理赔初审的文档解析与分块
-meta_description: 既往症判定保险理赔初审的文档解析与分块：既往症判定保险理赔初审的文档解析与分块，涵盖配置与验证建议
-keywords: 既往症判定、保险理赔初审、文档解析与分块
+meta_title: 既往症判定保险理赔初审：FastGPT文档解析分块
+meta_description: 围绕医保结算单、电子病历、历史投保告知与理赔申请材料，拆解跨页表头、印章遮挡、条款版本冲突及FastGPT分块参数权衡与日志核验。
+keywords: FastGPT, 既往症判定, 保险理赔初审, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

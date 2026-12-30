@@ -3,10 +3,11 @@ title: Database Connections and Operations for Undergraduate Program Establishme
 slug: /en/industry/education-d010-c017-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Databases | Operations
-meta_description: Undergraduate Programs: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment Operations for Undergraduate Program
+meta_description: FastGPT cross-source field conflicts and heterogeneous timing skew in program filing records stress MongoDB, pgvector, and Redis. Connection pool sizing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Configuration, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Undergraduate Program Establishment and Adjustment: Coordinate Operations and Application Handover

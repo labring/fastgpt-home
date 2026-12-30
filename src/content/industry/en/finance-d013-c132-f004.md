@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c132-f004
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Computer Equipment Financing
-meta_description: Vector Models and Indexing for Computer Equipment Financing Daily Reports
+meta_title: FastGPT Vector Model and Indexing for Computer Equipment
+meta_description: Production FastGPT architecture for computer equipment financing daily reports: covers heterogeneous document ingestion, vector index pipeline trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Computer Equipment Financing Daily Reports, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Computer Equipment Financing Daily Reports

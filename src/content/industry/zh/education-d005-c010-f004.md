@@ -3,10 +3,11 @@ title: 中小学课程表与课后服务排课的资料版本与变更维护：�
 slug: /zh/industry/education-d005-c010-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学课程表与课后服务排课｜向量索引·版本维护
-meta_description: 围绕中小学课程表与课后服务排课的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合总课表、教师任课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学课程表与课：向量索引实操
+meta_description: 聚焦总课表、教师任课表与课后服务项目表的版本变更维护，剖析FastGPT分块粒度与多向量映射的召回精度权衡，揭示parsed状态数据在模型切换重建时的漏召回盲区。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学课程表与课后服务排课, 资料版本与变更维护, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 中小学课程表与课后服务排课的资料版本与变更维护：向量索引

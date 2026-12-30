@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Admissions and Enrollment Organization:
 slug: /en/industry/education-d007-c008-f008
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Workflows | Review
-meta_description: School Admissions: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Enrollment Review Workflow Architecture
+meta_description: FastGPT field-level conflict tracing, DAG suspension and resume semantics, variables type contracts, and log-based diagnosis for K-12 enrollment review workflows.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Exception Tracing and Manual Review, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Admissions and Enrollment Organization: Trace Exceptions and Review Results

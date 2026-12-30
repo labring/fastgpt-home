@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c087-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Auto Parts Research
-meta_description: Citation Source and Traceability for Auto Parts Research Reports
+meta_title: FastGPT Citation Traceability for Automotive Parts Research
+meta_description: Production-grade FastGPT architecture guide for automotive parts research retrieval: covers cross-source citation risks, retrieval node parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automotive Parts Research Retrieval in FastGPT, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Auto Parts Research Reports

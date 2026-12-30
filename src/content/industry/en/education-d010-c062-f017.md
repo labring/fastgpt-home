@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Research Ethics Review: Coordinate Operations
 slug: /en/industry/education-d010-c062-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Upgrades | Operations
-meta_description: Research Ethics: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Ethics Review Deployment and Upgrade Guide
+meta_description: Covers FastGPT deployment & upgrades for Research Ethics Review, detailing OpenSandbox constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Research Ethics Review: Coordinate Operations and Application Handover

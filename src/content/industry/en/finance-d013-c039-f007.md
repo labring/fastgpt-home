@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c039-f007
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Kitchen & Bath Appliance
-meta_description: Workflow Orchestration for Kitchen & Bath Appliance Financing Daily Report
+meta_title: FastGPT Workflow Orchestration for Kitchen & Bath
+meta_description: Production-grade FastGPT architecture guide for multi-source kitchen & bath appliance financing daily reports, covering field drift, DAG state persistence.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Kitchen & Bath Appliance Financing Daily Reports, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kitchen & Bath Appliance Financing Daily Report

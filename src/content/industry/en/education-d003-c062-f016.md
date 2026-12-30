@@ -3,10 +3,11 @@ title: Forms and User Interaction for Research Ethics Review: Handle Questions a
 slug: /en/industry/education-d003-c062-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Forms | Intake
-meta_description: Research Ethics: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Ethics Review Intake: Form Nodes and Validation
+meta_description: Cross-document conflicts and timing gaps in ethics review intake. FastGPT formInput and userSelect nodes enforce key integrity while downstream sandbox.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Ethics Review Intake and Missing-Item Follow-Up, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Research Ethics Review: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: 科研经费预算调整与报销的问答受理与缺项补问：HTTP �
 slug: /zh/industry/education-d003-c059-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 科研经费预算调整与报销｜接口调用·缺项补问
-meta_description: 围绕科研经费预算调整与报销的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合预算调整申请、报销单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研经费预算调整：HTTP接口集成实操
+meta_description: 围绕科研经费预算调整与报销问答受理与缺项补问核心单据与跨表冲突，剖析FastGPT在variables与responseData上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研经费预算调整与报销, 问答受理与缺项补问, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 科研经费预算调整与报销的问答受理与缺项补问：HTTP 接口

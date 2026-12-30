@@ -3,10 +3,11 @@ title: 自费出国留学申请服务的资料版本与变更维护：文档解�
 slug: /zh/industry/education-d005-c046-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 自费出国留学申请服务｜文档解析·版本维护
-meta_description: 围绕自费出国留学申请服务的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合留学服务合同、学校申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 留学申请文档解析与分块：FastGPT版本维护实战
+meta_description: 针对留学合同、个人陈述等非标单据，剖析FastGPT文档解析与分块中chunkSize、chunkSplitter与三态索引的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自费出国留学申请服务, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 自费出国留学申请服务的资料版本与变更维护：文档解析与分块

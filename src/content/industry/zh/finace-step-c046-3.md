@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c046-3
 page_type: 行业作业环节页
 article_section: 证券交易与服务
 is_part_of: FastGPT 技术中心
-meta_title: 融资融券的处理追加担保、停牌、违约及强制处置事件：哪一部分能交给系统
-meta_description: 融资融券的处理追加担保、停牌、违约及强制处置事件：哪一部分能交给系统：融资融券的处理追加担保、停牌、违约及强制处置事件：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 融资融券、证券交易与服务、环节3
+meta_title: 融资融券事件处置工作流：FastGPT编排与单据核验
+meta_description: 拆解追加担保、停牌、违约处置中担保物清单、额度记录、盯市指标表的跨表冲突，剖析FastGPT工作流状态机与variables契约，给出日志定位与回归核验路径。
+keywords: FastGPT, 融资融券, 处理追加担保、停牌、违约及强制处置事件, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

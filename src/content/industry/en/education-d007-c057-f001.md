@@ -3,10 +3,11 @@ title: HTTP Integrations for National Key Research and Development Applications:
 slug: /en/industry/education-d007-c057-f001
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | HTTP | Review
-meta_description: National R&D Grants: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node Traceability for Grant Application Review
+meta_description: Architecture guide for FastGPT HTTP request nodes tracing grant application anomalies: cross-document field conflicts, heterogeneous system timing skew.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Anomaly Traceability and Manual Review in National, FastGPT HTTP API Integration, variables, Authorization, enterprise RAG
 ---
 
 # HTTP Integrations for National Key Research and Development Applications: Trace Exceptions and Review Results

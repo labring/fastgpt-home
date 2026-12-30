@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的业务依据查询：上下文与 
 slug: /zh/industry/education-d001-c029-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜上下文·依据查询
-meta_description: 围绕职业院校人才培养方案制定的业务依据查询，说明上下文与 token的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校人才培养：上下文与Token实操
+meta_description: 聚焦人才培养方案跨单据核对与岗位能力映射，剖析FastGPT上下文窗口参数博弈，提供日志级排障与回归验证方法，规避课程脱节与评估风险。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 业务依据查询, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 职业院校人才培养方案制定的业务依据查询：上下文与 token

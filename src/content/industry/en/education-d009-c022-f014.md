@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Student Awards, Financial Aid and
 slug: /en/industry/education-d009-c022-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Model Setup | Multilingual
-meta_description: Student Financial Aid: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Multilingual Student Aid
+meta_description: Field conflicts across hardship forms and loan receipts constrain FastGPT model binding: context truncation, toolChoice gaps, index rebuilds.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Student Aid, Loan, and Hardship Verification, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Student Awards, Financial Aid and Hardship Assessment: Handle Multilingual Materials and Terminology

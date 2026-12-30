@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c096-f001
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Coke Financial
-meta_description: HTTP Interfaces and External Systems for Coke Financial Report Analysis
+meta_title: FastGPT HTTP API Integration for Coke Financial Reporting
+meta_description: Production-grade FastGPT architecture for coke financial reporting: cross-source data alignment, HTTP node authentication boundaries, payload validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coke Financial Reporting, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Coke Financial Report Analysis

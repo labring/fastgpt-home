@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c052-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 多元控股营销内容的向量模型与索引
-meta_description: 多元控股营销内容的向量模型与索引：多元控股营销内容的向量模型与索引，涵盖配置与验证建议
-keywords: 多元控股、营销内容与获客、向量模型与索引
+meta_title: 多元控股营销内容获客：FastGPT向量索引
+meta_description: 面向子公司财报、合并报表、监管批复与跨板块研报，拆解FastGPT脏数据分块、向量索引同步、模型重建盲区及日志报文核验路径，拆解PG_URL与MILVUS_ADDRESS参数权实操闭环。
+keywords: FastGPT, 多元控股, 营销内容与获客, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

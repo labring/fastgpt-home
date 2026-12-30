@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c004-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专用设备投研知识库建设的引用来源与溯源
-meta_description: 专用设备投研知识库建设的引用来源与溯源：专用设备投研知识库建设的引用来源与溯源，涵盖配置与验证建议
-keywords: 专用设备、投研知识库建设与治理、引用来源与溯源
+meta_title: 专用设备投研知识库建设治理：FastGPT引用溯源
+meta_description: 聚焦厂商白皮书、监管检测报告、第三方测试报告与协会标准中的型号、单位、版本冲突，说明FastGPT引用数组、裁剪额度与条数配比，并给出空引用阻断及溯源核验方法。
+keywords: FastGPT, 专用设备, 投研知识库建设与治理, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

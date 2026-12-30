@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c126-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航空机场收益率的分享与嵌入
-meta_description: 航空机场收益率的分享与嵌入：航空机场收益率的分享与嵌入，涵盖配置与验证建议。。。
-keywords: 航空机场、收益率与行情日报播报、分享与嵌入
+meta_title: 航空机场收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 围绕民航统计报表、机场运营台账、管制公告与研报口径冲突，拆解 FastGPT 免登录分享、iframe 嵌入、SSO 回调、QPM 与原文暴露边界，并给出日志核验路径。
+keywords: FastGPT, 航空机场, 收益率与行情日报播报, FastGPT分享与嵌入, shareId, customUid
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

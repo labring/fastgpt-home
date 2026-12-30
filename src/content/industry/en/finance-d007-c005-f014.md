@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c005-f014
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Form and Interaction for Personal Care Product Profit
-meta_description: Form and Interaction for Personal Care Product Profit Margins
+meta_title: FastGPT Form & Interaction Architecture for Personal Care
+meta_description: Production-grade FastGPT workflow architecture for personal care yield reporting: cross-document data conflict domains, form interaction execution.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Personal Care Yield Reporting Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Form and Interaction for Personal Care Product Profit Margins

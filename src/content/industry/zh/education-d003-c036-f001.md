@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的问答受理与缺项�
 slug: /zh/industry/education-d003-c036-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜接口调用·缺项补问
-meta_description: 围绕专业技术人员职业资格考试报名审核的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：HTTP接口集成实操
+meta_description: 围绕专业技术人员职业资格跨表单据冲突，拆解FastGPT在HTTP 接口与外部系统中的variables参数权衡、内网隔离约束及运行日志回归核验闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 问答受理与缺项补问, FastGPTHTTP接口集成, variables, Content-Type
 ---
 
 # 专业技术人员职业资格考试报名审核的问答受理与缺项补问：HTT

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c030-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化妆品融资日报的文档解析与分块
-meta_description: 化妆品融资日报的文档解析与分块：化妆品融资日报的文档解析与分块，涵盖配置与验证建议
-keywords: 化妆品、融资日报、文档解析与分块
+meta_title: 化妆品融资日报：FastGPT文档解析分块
+meta_description: 围绕备案文件、成分检测报告、电商评论与合规公告，拆解跨页表头、印章遮挡、条款时序冲突下的FastGPT解析链路、chunkSize权衡及三态索引排障。
+keywords: FastGPT, 化妆品, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

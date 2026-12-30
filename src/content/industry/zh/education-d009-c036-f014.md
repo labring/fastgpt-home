@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的多语资料与术语�
 slug: /zh/industry/education-d009-c036-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜模型配置·多语术语
-meta_description: 围绕专业技术人员职业资格考试报名审核的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：模型接入配置实操
+meta_description: 聚焦报名表与学历证明跨表核对痛点，拆解FastGPT五类模型绑定与参数制约，给出私有化部署下工具调用兼容性及索引重建的排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 多语资料与术语处理, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 专业技术人员职业资格考试报名审核的多语资料与术语处理：模型配

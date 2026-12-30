@@ -3,10 +3,11 @@ title: 教师资格考试与认定的业务依据查询：模型接入与配置
 slug: /zh/industry/education-d001-c056-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜模型配置·依据查询
-meta_description: 围绕教师资格考试与认定的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 教师资格考试与认定业务依据查询：FastGPT模型接入配置
+meta_description: 聚焦教师资格认定中笔试面试成绩、普通话证书与体检表的多源核验，剖析FastGPT五类模型绑定、maxContext与toolChoice参数权衡，给出日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 教师资格考试与认定的业务依据查询：模型接入与配置

@@ -3,10 +3,11 @@ title: HTTP Integrations for Kindergarten Safety and Emergency Drills: Track Pro
 slug: /en/industry/education-d006-c005-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | HTTP | Progress
-meta_description: Kindergarten Safety: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Safety Record Reconciliation Architecture
+meta_description: FastGPT HTTP request node architecture for kindergarten safety records: heterogeneous timestamps, pagination limits, idempotent write-back.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Records, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Kindergarten Safety and Emergency Drills: Track Progress and Check Statistics

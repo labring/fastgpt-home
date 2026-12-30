@@ -3,10 +3,11 @@ title: 中小学招生入学组织的部署运维与应用交接：知识库检�
 slug: /zh/industry/education-d010-c008-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜知识检索·运维交接
-meta_description: 围绕中小学招生入学组织的部署运维与应用交接，说明知识库检索与召回的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学招生入学组织部署运维应用交接：FastGPT知识库召回
+meta_description: 聚焦招生方案与录取名单多源冲突，拆解FastGPT混合检索中searchMode、similarity与quoteMaxToken的制约关系，给出日志定位与回归验证的工程方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 部署运维与应用交接, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 中小学招生入学组织的部署运维与应用交接：知识库检索与召回

@@ -3,10 +3,11 @@ title: 科研伦理审查的业务依据查询：引用来源与溯源
 slug: /zh/industry/education-d001-c062-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 科研伦理审查｜引用溯源·依据查询
-meta_description: 围绕科研伦理审查的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合伦理审查申请、知情同意书模板确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研伦理审查引用溯源：FastGPT参数权衡与排障验证
+meta_description: 针对伦理审查申请与知情同意书等单据，剖析FastGPT检索节点quoteList空数组、quoteMaxToken截断与limit配比等工程约束，给出日志核验与回归验证闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研伦理审查, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 科研伦理审查的业务依据查询：引用来源与溯源

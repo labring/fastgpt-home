@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c133-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 证券融资日报的多轮对话与提示词
-meta_description: 证券融资日报的多轮对话与提示词：证券融资日报的多轮对话与提示词，涵盖配置与验证建议
-keywords: 证券、融资日报、多轮对话与提示词
+meta_title: 证券融资日报：FastGPT多轮对话编排
+meta_description: 拆解定期报告、临时公告、研报、监管文件与行情快照的字段错位，说明FastGPT记忆截取、变量固化与提示词装配的权衡，并给出日志核验和回归方法。
+keywords: FastGPT, 证券, 融资日报, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

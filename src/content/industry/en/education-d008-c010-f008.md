@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Timetables and After-School Scheduling:
 slug: /en/industry/education-d008-c010-f008
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Workflows | Access
-meta_description: School Timetables: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Timetable Scheduling Workflow Architecture Guide
+meta_description: Cross-source field conflicts, DAG interaction state machines, variables type contracts, and runtime log verification for FastGPT timetable and after-school.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Timetable and After-School Service Scheduling, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Timetables and After-School Scheduling: Manage Authorized Access and External Services

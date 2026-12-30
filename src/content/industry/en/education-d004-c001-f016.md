@@ -3,10 +3,11 @@ title: Forms and User Interaction for Daily Kindergarten Care Management: Draft 
 slug: /en/industry/education-d004-c001-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Forms | Handover
-meta_description: Kindergarten Care: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Kindergarten Care Record Handover
+meta_description: Engineering guide to FastGPT formInput and userSelect nodes for kindergarten daily care records: cross-table field conflicts, non-standard payload.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Daily Care Records, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Daily Kindergarten Care Management: Draft Materials and Hand Over Responsibilities

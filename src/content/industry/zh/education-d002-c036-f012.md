@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的材料核对与差异�
 slug: /zh/industry/education-d002-c036-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜文档解析·材料核对
-meta_description: 围绕专业技术人员职业资格考试报名审核的材料核对与差异定位，说明文档解析与分块的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：文档解析分块实操
+meta_description: 聚焦报名表、学历证明与工作年限证明的跨表字段冲突，剖析FastGPT文档解析管线中chunkSize与chunkSplitter的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 材料核对与差异定位, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 专业技术人员职业资格考试报名审核的材料核对与差异定位：文档分

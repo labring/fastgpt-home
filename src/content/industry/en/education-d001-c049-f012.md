@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for International Student Admissions and En
 slug: /en/industry/education-d001-c049-f012
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Parsing | Evidence
-meta_description: International Students: review parsing for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Admissions Records
+meta_description: FastGPT parsing and chunking for admissions records: cross-page tables, scanned seals, three-state indexing, and runtime verification of parsed to indexed.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Student Admissions Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for International Student Admissions and Enrollment Records: Find Supporting Evidence

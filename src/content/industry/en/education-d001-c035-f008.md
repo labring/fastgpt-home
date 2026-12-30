@@ -3,10 +3,11 @@ title: Workflow Orchestration for Enterprise Employee Skills Assessment: Find Su
 slug: /en/industry/education-d001-c035-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Workflows | Evidence
-meta_description: Employee Skills: review workflows for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Enterprise skills-Talent
+meta_description: FastGPT field-level normalization, deterministic DAG branching, type contracts, and log-based regression checks for enterprise skills-talent evaluation evidence.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise skills-Talent Evaluation Evidence Queries, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Enterprise Employee Skills Assessment: Find Supporting Evidence

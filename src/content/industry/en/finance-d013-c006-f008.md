@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c006-f008
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Traditional Chinese Medicine
-meta_description: Tool Calling and Plugins for Traditional Chinese Medicine (TCM) Financing Daily Reports
+meta_title: FastGPT Tool Call and Plugin Architecture for TCM
+meta_description: Covers FastGPT tool calling & plugins for TCM Financing Daily Reports, detailing functionCall constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, TCM Financing Daily Reports, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Traditional Chinese Medicine (TCM) Financing Daily Reports

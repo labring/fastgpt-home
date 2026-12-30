@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Academic Journal Business Partnerships: Comp
 slug: /en/industry/education-d002-c070-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Retrieval | Checks
-meta_description: Journal Partnerships: review retrieval for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Journal Cooperative Operations
+meta_description: Field conflicts and OCR noise in journal cooperative operations disrupt FastGPT retrieval. Covers multi-channel recall, rerank budget trimming.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, FastGPT Knowledge Base Retrieval for Journal Cooperative, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Academic Journal Business Partnerships: Compare Documents and Locate Differences

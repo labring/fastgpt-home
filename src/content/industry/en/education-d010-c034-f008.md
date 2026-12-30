@@ -3,10 +3,11 @@ title: Workflow Orchestration for Public Vocational Skills Level Assessment: Coo
 slug: /en/industry/education-d010-c034-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Workflows | Operations
-meta_description: Skills Certification: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for skills Evaluation
+meta_description: Field-contract conflicts, DAG suspension routing, and silent no-op diagnosis in FastGPT workflow orchestration for vocational skills evaluation deployments.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Evaluation, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Public Vocational Skills Level Assessment: Coordinate Operations and Application Handover

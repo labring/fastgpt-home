@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Corporate Sales and Product Tra
 slug: /en/industry/education-d010-c042-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Chat Records | Operations
-meta_description: Sales Training: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Chat Log Auditing for Enterprise Sales Product
+meta_description: Operational guide for FastGPT conversation audit: cross-source knowledge conflicts, paginated log queries with chatId and detail, log database isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training Deployments, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Corporate Sales and Product Training: Coordinate Operations and Application Handover

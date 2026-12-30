@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c143-f004
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Software Development
-meta_description: Vector Models and Indexing for Software Development Research Report Retrieval
+meta_title: FastGPT Vector Indexing for Software Dev Research Retrieval
+meta_description: Covers field drift across multi-source engineering documents, FastGPT chunking and training queue execution, verification matrices.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Software Development Research Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Software Development Research Report Retrieval

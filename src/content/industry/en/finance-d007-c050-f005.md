@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c050-f005
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Plastics
-meta_description: Multi-turn Dialogue and Prompt Engineering for Plastics and Rubber Yield Rates
+meta_title: FastGPT Multi-Turn Orchestration for Plastics & Rubber
+meta_description: Production FastGPT architecture guide for plastics and rubber yield reporting: resolve cross-sheet header misalignment, alias drift, frequency mismatches.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Plastics & Rubber Yield Reporting, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Plastics and Rubber Yield Rates

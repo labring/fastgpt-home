@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Technical College Program Managemen
 slug: /en/industry/education-d002-c032-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Citations | Checks
-meta_description: Technical Colleges: review citations for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Traceability for Vocational School Academic
+meta_description: Production-grade FastGPT architecture guide for vocational school material reconciliation, covering cross-table field conflicts, retrieval node parameter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational School Academic Program Management, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Technical College Program Management: Compare Documents and Locate Differences

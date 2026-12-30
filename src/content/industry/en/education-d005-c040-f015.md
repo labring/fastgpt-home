@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for New Employee Onboarding and Training: Mainta
 slug: /en/industry/education-d005-c040-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Retrieval | Versions
-meta_description: Employee Onboarding: review retrieval for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Onboarding Retrieval: Versioning and Recall Control
+meta_description: Field conflicts across HRIS, training, and role documents degrade FastGPT retrieval. Covers version metadata isolation, searchMode and similarity.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Onboarding Knowledge Retrieval, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for New Employee Onboarding and Training: Maintain Document Versions and Changes

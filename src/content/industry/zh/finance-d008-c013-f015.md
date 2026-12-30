@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c013-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 保险智能尽调报告的部署与升级
-meta_description: 保险智能尽调报告的部署与升级：保险智能尽调报告的部署与升级，涵盖配置与验证建议。
-keywords: 保险、智能尽调报告、部署与升级
+meta_title: 保险智能尽调报告：FastGPT私有部署升级
+meta_description: 围绕保险条款、精算报告、监管公告与协会统计的跨页表头、印章遮挡、废止条款及编码错位，拆解FastGPT私有化部署、镜像对齐、迁移顺序与日志核验路径。
+keywords: FastGPT, 保险, 智能尽调报告, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

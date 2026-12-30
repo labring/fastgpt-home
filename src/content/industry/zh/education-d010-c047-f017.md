@@ -3,10 +3,11 @@ title: 留学行前培训与境外安全提醒的部署运维与应用交接：�
 slug: /zh/industry/education-d010-c047-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 留学行前培训与境外安全提醒｜部署升级·运维交接
-meta_description: 围绕留学行前培训与境外安全提醒的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合行前培训课件、安全提示清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT留学行前培训与境：私有部署升级实操
+meta_description: 聚焦行前培训多源单据核对与境外安全提醒，剖析FastGPT私有化升级中MONGODB_URI快照、OpenSandbox镜像对齐及滚动升级队列锁冲突，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 留学行前培训与境外安全提醒, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 留学行前培训与境外安全提醒的部署运维与应用交接：部署与升级

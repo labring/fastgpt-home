@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Professional Qualification Exam Applications
 slug: /en/industry/education-d001-c036-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Retrieval | Evidence
-meta_description: Professional Exams: review retrieval for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for Exam Registration Audits
+meta_description: Heterogeneous credential documents, OCR noise, and cross-document field conflicts erode recall granularity in FastGPT retrieval pipelines; parameter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration Audits, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Professional Qualification Exam Applications: Find Supporting Evidence

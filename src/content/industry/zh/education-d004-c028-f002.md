@@ -3,10 +3,11 @@ title: 职业院校专业设置备案的材料起草与责任交接：上下文 
 slug: /zh/industry/education-d004-c028-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校专业设置备案｜上下文·起草交接
-meta_description: 围绕职业院校专业设置备案的材料起草与责任交接，说明上下文与 token的配置前提与核对动作，结合专业设置备案表、人才需求论证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校专业设置：上下文与Token实操
+meta_description: 聚焦专业设置备案表与师资设备清单的跨表冲突，拆解FastGPTmaxContext与quoteMaxToken在长单据注入时的预算博弈，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校专业设置备案, 材料起草与责任交接, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 职业院校专业设置备案的材料起草与责任交接：上下文 token

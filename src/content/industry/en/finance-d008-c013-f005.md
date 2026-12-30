@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c013-f005
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Conversation and Prompt Engineering
-meta_description: Multi-turn Conversation and Prompt Engineering for Insurance Intelligent Due Diligence Reports
+meta_title: FastGPT Multi-Turn Prompts: Enterprise Architecture Guide
+meta_description: Production-grade FastGPT architecture guidance for insurance intelligent due diligence, covering cross-document data pollution, context truncation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Insurance Intelligent Due Diligence Reports on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Conversation and Prompt Engineering for Insurance Intelligent Due Diligence Reports

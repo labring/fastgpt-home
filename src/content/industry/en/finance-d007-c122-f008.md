@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c122-f008
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Joint-Stock Bank Yield
-meta_description: Tool Calling and Plugins for Joint-Stock Bank Yield and Market Quotation Data
+meta_title: FastGPT Tool Orchestration for Joint-Stock Bank Yield
+meta_description: Production FastGPT architecture for joint-stock bank yield reporting: resolve cross-source data conflicts, tune functionCall routing, enforce sandbox.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Joint-Stock Bank Yield Reporting, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Joint-Stock Bank Yield and Market Quotation Data

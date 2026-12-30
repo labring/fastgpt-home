@@ -3,10 +3,11 @@ title: Vector Models and Indexes for School Exam Question Setting and Grading: F
 slug: /en/industry/education-d001-c011-f004
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Vector Indexes | Evidence
-meta_description: School Exams: review vector indexes for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Vector Indexing for Exam Authoring and Scoring
+meta_description: Cross-source field conflicts in exam blueprints and rubrics impose rigid constraints on index granularity. FastGPT multi-vector mapping, document-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Exam Item Authoring and Scoring, FastGPT Vector Indexing, defaultToken, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for School Exam Question Setting and Grading: Find Supporting Evidence

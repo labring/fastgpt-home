@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c047-f011
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for State-owned Large Bank
-meta_description: Document Parsing and Chunking for State-owned Large Bank Intelligent Due Diligence Reports
+meta_title: FastGPT Parsing & Chunking for Banking Due Diligence RAG
+meta_description: Production FastGPT architecture for banking due diligence RAG: resolve layout pollution, version conflicts, tune chunking, and validate three-state.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Enterprise Due Diligence Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for State-owned Large Bank Intelligent Due Diligence Reports

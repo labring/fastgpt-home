@@ -4,11 +4,12 @@ slug: /zh/guide/external-support-and-internal-policy-qa-publishing
 page_type: hub
 source: https://doc.fastgpt.cn/guide/build/workflow/nodes/dataset_search
 source_type: 深度场景内容
-meta_title: 产品客服与员工制度问答输入边界
-meta_description: 按对外产品资料客服、对内员工制度问答两类场景，梳理输入材料、字段约定、工作流处理路径、输出栏目与官方文档入口，便于按服务对象完成应用搭建与发布核对。
+meta_title: FastGPT对外产品客服与对内员工制度问答发布入口
+meta_description: 区分FastGPT对外产品资料客服与对内员工制度问答两类场景，从公开手册与内部规章输入边界、shareId免登录分享与tmbId登录鉴权到输出栏目给出配置与发布入口。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-hub-04","article_id":"W22-hub-04-zh","language":"zh","content_type":"hub","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"external-support-and-internal-policy-qa-publishing","source_file":"聚合导航-W22/中文/W22-hub-04-zh.md","sha256":"7d914aaa8d6439ed4d34685b575fbc935bceada740baeadd1fd34d853f288d28","meta_title":"产品客服与员工制度问答输入边界","meta_description":"按对外产品资料客服、对内员工制度问答两类场景，梳理输入材料、字段约定、工作流处理路径、输出栏目与官方文档入口，便于按服务对象完成应用搭建与发布核对。"},"editorial_notes":["**来源说明**：本文《对外产品资料客服与对内员工制度问答的输入边界与发布入口》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 自动问答机器人, 产品客服知识库, 员工制度问答, shareId发布渠道, 知识库系统
 ---
 
 # 对外产品资料客服与对内员工制度问答的输入边界与发布入口

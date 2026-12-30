@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的进度记录与统计核�
 slug: /zh/industry/education-d006-c016-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜部署连接·进度核对
-meta_description: 围绕学校安全隐患排查与校园事件上报的进度记录与统计核对，说明数据库与运维的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校安全隐患排查：数据库运维实操
+meta_description: 聚焦安全检查表与隐患整改台账的跨表字段冲突，剖析FastGPT在私有化部署下MONGODB_URI、PG_URL与DB_MAX_LINK的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 进度记录与统计核对, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 学校安全隐患排查与校园事件上报的进度记录与统计核对：数据库运

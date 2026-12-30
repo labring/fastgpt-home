@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c110-f001
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Power Grid
-meta_description: HTTP Interfaces and External Systems for Power Grid Equipment Financial Report Analysis
+meta_title: FastGPT HTTP Integration Architecture for Grid Equipment
+meta_description: Production-grade FastGPT HTTP node architecture for grid equipment financial report analysis, covering cross-system data conflicts, Bearer authentication.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Grid Equipment Financial Report Analysis Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Power Grid Equipment Financial Report Analysis

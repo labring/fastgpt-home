@@ -3,10 +3,11 @@ title: HTTP Integrations for Academic Journal Business Partnerships: Maintain Do
 slug: /en/industry/education-d005-c070-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | HTTP | Versions
-meta_description: Journal Partnerships: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Journal Cooperation Version Control
+meta_description: Engineering guide for cross-source field conflicts, HTTP node constraints, and runtime verification in FastGPT workflows managing journal cooperation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Operation Cooperation Management, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Academic Journal Business Partnerships: Maintain Document Versions and Changes

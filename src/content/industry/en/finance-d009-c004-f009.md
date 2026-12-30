@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c004-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Specialized Equipment
-meta_description: Citation Source and Traceability for Specialized Equipment Research Reports
+meta_title: FastGPT Citation Traceability for Specialized Equipment
+meta_description: Engineering guide for FastGPT citation provenance in specialized equipment research: covers multi-source document drift, quoteList evidence chain.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Specialized Equipment Research Report Retrieval, FastGPT Citation Traceability, detail, responseData, enterprise RAG
 ---
 
 # Citation Source and Traceability for Specialized Equipment Research Reports

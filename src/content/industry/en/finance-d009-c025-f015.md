@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c025-f015
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Rural Commercial Bank Research
-meta_description: Deployment and Upgrade for Rural Commercial Bank Research Report Retrieval
+meta_title: FastGPT Deployment and Upgrade for Agricultural Rural
+meta_description: Production FastGPT architecture for agricultural rural commercial bank research retrieval: resolve heterogeneous document fields, align private cluster.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Agricultural Rural Commercial Bank Research Report Retrieval, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Rural Commercial Bank Research Report Retrieval

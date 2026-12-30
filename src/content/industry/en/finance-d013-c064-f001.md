@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c064-f001
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Film Theater
-meta_description: HTTP Interfaces and External Systems for Film Theater Financing Daily Reports
+meta_title: FastGPT HTTP Node Guide for Cinema Financing Daily Reports
+meta_description: Production FastGPT architecture guide for cinema financing daily report workflows, covering dirty multi-source data handling, HTTP node boundary.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cinema Financing Daily Reports, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Film Theater Financing Daily Reports

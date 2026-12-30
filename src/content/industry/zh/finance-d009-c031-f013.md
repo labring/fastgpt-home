@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c031-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化学制药研报检索的知识库检索与召回
-meta_description: 化学制药研报检索的知识库检索与召回：化学制药研报检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 化学制药、研报检索与问答、知识库检索与召回
+meta_title: 化学制药研报检索问答：FastGPT知识库召回
+meta_description: 围绕临床试验报告、药企年报、专利文本与药典各论，拆解跨页表格、权利要求嵌套、版本冲突等召回噪声，说明FastGPT检索参数权衡、私有化边界及日志回归核验方法。
+keywords: FastGPT, 化学制药, 研报检索与问答, FastGPT知识库召回, searchMode, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

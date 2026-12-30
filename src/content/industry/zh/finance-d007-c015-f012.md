@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c015-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 储能收益率的模型接入与配置
-meta_description: 储能收益率的模型接入与配置：储能收益率的模型接入与配置，涵盖配置与验证建议。。。
-keywords: 储能、收益率与行情日报播报、模型接入与配置
+meta_title: 储能收益率行情日报播报：FastGPT模型接入配置
+meta_description: 围绕电芯测试报告、可研、调度指令与政策文件的非标冲突，说明FastGPT五类模型绑定、上下文与引用参数权衡、向量重建及日志排障验证。
+keywords: FastGPT, 储能, 收益率与行情日报播报, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

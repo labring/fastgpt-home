@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c153-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 风电投研知识库建设的知识库检索与召回
-meta_description: 风电投研知识库建设的知识库检索与召回：风电投研知识库建设的知识库检索与召回，涵盖配置与验证建议
-keywords: 风电、投研知识库建设与治理、知识库检索与召回
+meta_title: 风电投研知识库建设治理：FastGPT知识库召回
+meta_description: 围绕风电白皮书、运行日志、气象API与并网指标，解析跨页表格、时区错位、量纲冲突下的FastGPT检索链路、参数权衡及报文级排障验证。
+keywords: FastGPT, 风电, 投研知识库建设与治理, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

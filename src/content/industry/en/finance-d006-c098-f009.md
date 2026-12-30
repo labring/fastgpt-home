@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c098-f009
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Coal Chemical Industry
-meta_description: Citation Source and Traceability for Coal Chemical Industry Investment Research Knowledge Base Construction
+meta_title: FastGPT Citation Traceability for Coal Chemical Research
+meta_description: Production architecture guidance for FastGPT citation lineage in coal chemical research knowledge bases, covering heterogeneous document field drift.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coal Chemical Investment Research Knowledge Bases, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Coal Chemical Industry Investment Research Knowledge Base Construction

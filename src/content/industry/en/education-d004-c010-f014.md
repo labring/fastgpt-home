@@ -3,10 +3,11 @@ title: Model Integration and Configuration for School Timetables and After-Schoo
 slug: /en/industry/education-d004-c010-f014
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Model Setup | Handover
-meta_description: School Timetables: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Config for K-12 Timetable Scheduling
+meta_description: Field-level constraints, model role isolation, and runtime verification for FastGPT deployments parsing K-12 timetable and after-school service scheduling.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Timetable and After-School Service Scheduling Documents, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for School Timetables and After-School Scheduling: Draft Materials and Hand Over Responsibilities

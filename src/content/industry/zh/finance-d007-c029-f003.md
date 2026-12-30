@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c029-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 包装印刷收益率的分享与嵌入
-meta_description: 包装印刷收益率的分享与嵌入：包装印刷收益率的分享与嵌入，涵盖配置与验证建议。。。
-keywords: 包装印刷、收益率与行情日报播报、分享与嵌入
+meta_title: 包装印刷收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 面向生产工单、采购台账、订单明细与合规文件的跨表冲突治理，说明FastGPT免登录分享、SSO回调、引用暴露、QPM配额及短链预览的工程权衡与日志回归方法。
+keywords: FastGPT, 包装印刷, 收益率与行情日报播报, FastGPT分享与嵌入, customUid, chatId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

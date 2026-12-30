@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Enrollment Changes and Graduation Eligibility:
 slug: /en/industry/education-d003-c021-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Tool Calls | Intake
-meta_description: Graduation Eligibility: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Enrollment and Graduation Audits
+meta_description: Cross-table field conflicts, mandatory-key locking, toolChoice constraints, sandbox timeouts, and log-driven regression for FastGPT enrollment.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Change and Graduation Eligibility Q&A, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Enrollment Changes and Graduation Eligibility: Handle Questions and Collect Missing Information

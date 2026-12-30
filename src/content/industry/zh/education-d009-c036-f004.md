@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的多语资料与术语�
 slug: /zh/industry/education-d009-c036-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜向量索引·多语术语
-meta_description: 围绕专业技术人员职业资格考试报名审核的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：向量索引实操
+meta_description: 围绕专业技术人员职业资格考试报名审核多语资料与术语处理核心单据与跨表冲突，结合defaultToken与maxToken配置约束，拆解FastGPT私有化边界、报文排障与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 多语资料与术语处理, FastGPT向量索引, defaultToken, maxToken
 ---
 
 # 专业技术人员职业资格考试报名审核的多语资料与术语处理：向量索

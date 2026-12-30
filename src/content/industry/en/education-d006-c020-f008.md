@@ -3,10 +3,11 @@ title: Workflow Orchestration for Grade Entry and Credit Recognition: Track Prog
 slug: /en/industry/education-d006-c020-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Workflows | Progress
-meta_description: Grades and Credits: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Grade Entry and Credit
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Grade Entry and Credit Recognition: Track Progress and Check Statistics

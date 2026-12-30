@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Pre-Departure Training and Overseas Safety: 
 slug: /en/industry/education-d001-c047-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Retrieval | Evidence
-meta_description: Study Abroad Safety: review retrieval for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval and Recall for Pre-Departure Training
+meta_description: Covers FastGPT rag retrieval for Pre-Departure Training and Overseas Safe, detailing limit constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training and Overseas Safety Advisory Evidence, FastGPT RAG Retrieval, limit, searchMode, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Pre-Departure Training and Overseas Safety: Find Supporting Evidence

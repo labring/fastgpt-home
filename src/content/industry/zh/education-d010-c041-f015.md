@@ -3,10 +3,11 @@ title: 企业合规与安全培训的部署运维与应用交接：知识库检�
 slug: /zh/industry/education-d010-c041-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜知识检索·运维交接
-meta_description: 围绕企业合规与安全培训的部署运维与应用交接，说明知识库检索与召回的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业合规与安全培训部署运维应用交接：FastGPT知识库召回
+meta_description: 聚焦合规培训课件与安全规程检索召回，剖析FastGPT法规条款精确匹配与岗位风险模糊提问的searchMode权衡、similarity误杀与quoteMaxToken截断平衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 部署运维与应用交接, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 企业合规与安全培训的部署运维与应用交接：知识库检索与召回

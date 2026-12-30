@@ -3,10 +3,11 @@ title: Forms and User Interaction for Enterprise Employee Skills Assessment: Han
 slug: /en/industry/education-d003-c035-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Forms | Intake
-meta_description: Employee Skills: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Intake for skills Evaluation Workflows
+meta_description: FastGPT cross-document field conflicts in enterprise skills evaluation intake, formInput suspend/resume state machines, validation node constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise skills Evaluation Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Enterprise Employee Skills Assessment: Handle Questions and Collect Missing Information

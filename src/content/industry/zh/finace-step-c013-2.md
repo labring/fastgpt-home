@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c013-2
 page_type: 行业作业环节页
 article_section: 银行信贷
 is_part_of: FastGPT 技术中心
-meta_title: 信用卡的持续评估额度、账单和还款风险：哪一部分能交给系统
-meta_description: 信用卡的持续评估额度、账单和还款风险：哪一部分能交给系统：信用卡的持续评估额度、账单和还款风险：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 信用卡、银行信贷、环节2
+meta_title: 信用卡额度账单还款风险工作流编排与FastGPT参数契约
+meta_description: 拆解信用卡申请表、账单、分期协议与催收记录跨表字段冲突，剖析FastGPT工作流中variables类型契约，给出variables与responseData工程约束与报文核验路径。
+keywords: FastGPT, 信用卡, 持续评估额度、账单和还款风险, FastGPT工作流编排, variables, responseData
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

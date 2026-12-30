@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Vocational Training Subsidy App
 slug: /en/industry/education-d006-c037-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Chat Records | Progress
-meta_description: Training Subsidies: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Subsidy Claim Reconciliation
+meta_description: Field conflicts across enrollment and attendance records, chatId pagination limits, detail provenance tracing, and MongoDB log isolation for FastGPT audit.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Claims, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Vocational Training Subsidy Applications: Track Progress and Check Statistics

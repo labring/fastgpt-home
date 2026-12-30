@@ -3,10 +3,11 @@ title: 幼儿园游戏活动组织的资料版本与变更维护：工作流编�
 slug: /zh/industry/education-d005-c002-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园游戏活动组织｜工作流·版本维护
-meta_description: 围绕幼儿园游戏活动组织的资料版本与变更维护，说明工作流编排的配置前提与核对动作，结合游戏观察记录、区域活动计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园游戏活动组织资料版本变更维护：FastGPT工作流编排
+meta_description: 聚焦游戏观察记录与区域活动计划的版本变更维护，剖析FastGPT工作流编排中variables类型契约与selectResult分支路由的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园游戏活动组织, 资料版本与变更维护, FastGPT工作流编排, variables, selectResult
 ---
 
 # 幼儿园游戏活动组织的资料版本与变更维护：工作流编排

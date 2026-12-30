@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的多语资料与术语处理：�
 slug: /zh/industry/education-d009-c048-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜引用溯源·多语术语
-meta_description: 围绕中外合作办学机构设立与年报的多语资料与术语处理，说明引用来源与溯源的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中外合作办学机构：引用溯源实操
+meta_description: 聚焦设立申请书与年报多语条款溯源，拆解FastGPTquoteMaxToken裁剪与limit条数配比、quoteList空数组阻断策略，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 多语资料与术语处理, FastGPT引用溯源, quoteList, detail
 ---
 
 # 中外合作办学机构设立与年报的多语资料与术语处理：引用溯源

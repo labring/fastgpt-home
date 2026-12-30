@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c146-f009
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for General Equipment
-meta_description: Citation Sources and Traceability for General Equipment Financial Report Analysis
+meta_title: FastGPT Citation Provenance for Equipment Financial Reports
+meta_description: Engineering guide for FastGPT citation traceability in equipment financial analysis, covering multi-source data conflicts, retrieval parameter trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, General Equipment Financial Report Analysis, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for General Equipment Financial Report Analysis

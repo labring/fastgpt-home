@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c128-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Shipping Port Intelligent
-meta_description: Vector Models and Indexing for Shipping Port Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Index Guide for Maritime Port Due Diligence
+meta_description: Production FastGPT architecture guidance for port due diligence RAG: resolve cross-sheet ledger distortion, map MongoDB rows to pgvector indexes, run queue.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Maritime Port Due Diligence Workflows on FastGPT, FastGPT Vector Indexing, PG_URL, defaultToken, enterprise RAG
 ---
 
 # Vector Models and Indexing for Shipping Port Intelligent Due Diligence Reports

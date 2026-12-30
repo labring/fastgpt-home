@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Sino-Foreign Education Establishment a
 slug: /en/industry/education-d001-c048-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Reranking | Evidence
-meta_description: Joint Education: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hybrid Reranking for Sino-Foreign Cooperative
+meta_description: FastGPT hybrid retrieval and Cross-Encoder reranking for Sino-foreign education document verification: field conflicts, parameter trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Document Verification, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Sino-Foreign Education Establishment and Annual Reports: Find Supporting Evidence

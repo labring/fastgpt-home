@@ -3,10 +3,11 @@ title: Forms and User Interaction for Graduate Admissions Interviews and Selecti
 slug: /en/industry/education-d003-c024-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Forms | Intake
-meta_description: Graduate Admissions: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Interactive Form Nodes for Graduate Admissions
+meta_description: FastGPT form intake for graduate admissions: cross-table conflicts, formInput state machine, downstream validation contracts, and log-driven regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Re-Examination, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Graduate Admissions Interviews and Selection: Handle Questions and Collect Missing Information

@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c003-3
 page_type: 行业作业环节页
 article_section: 证券投行
 is_part_of: FastGPT 技术中心
-meta_title: 上市公司再融资的将申报文件与既往定期/临时公告逐项勾稽：哪一部分能交给系统
-meta_description: 上市公司再融资的将申报文件与既往定期/临时公告逐项勾稽：哪一部分能交给系统：上市公司再融资的将申报文件与既往定期/临时公告逐项勾稽：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 上市公司再融资、证券投行、环节3
+meta_title: 再融资申报文件与公告勾稽：FastGPT工作流编排落地边界
+meta_description: 拆解募集说明书跨页表头、专户流水时序错位等脏数据，用FastGPT的variables契约与selectResult分支路由实现确定性勾稽，并给出日志级排障验证路径。
+keywords: FastGPT, 上市公司再融资, 将申报文件与既往定期/临时公告逐项勾稽, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

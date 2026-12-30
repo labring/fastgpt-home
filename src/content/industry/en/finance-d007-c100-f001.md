@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c100-f001
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Property
-meta_description: HTTP Interfaces and External Systems for Property Management Yield Rates
+meta_title: FastGPT HTTP Node Integration for Property Yield
+meta_description: Production-grade guide for FastGPT HTTP node integration with property management yield reporting systems, covering heterogeneous data conflict resolution.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Property Yield Reporting, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Property Management Yield Rates

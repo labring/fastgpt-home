@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c109-f001
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Electronic
-meta_description: HTTP Interfaces and External Systems for Electronic Component Intelligent Due Diligence Reports
+meta_title: FastGPT HTTP API Integration for Electronic Component
+meta_description: FastGPT covers heterogeneous field conflict resolution, HTTP node authentication boundaries, pre-launch verification matrices, and runtime fault localization.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Electronic Component Due Diligence Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Electronic Component Intelligent Due Diligence Reports

@@ -3,10 +3,11 @@ title: 继续教育学时认定的资料版本与变更维护：工作流编排
 slug: /zh/industry/education-d005-c038-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 继续教育学时认定｜工作流·版本维护
-meta_description: 围绕继续教育学时认定的资料版本与变更维护，说明工作流编排的配置前提与核对动作，结合课程备案表、学习证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 继续教育学时认定资料版本变更维护：FastGPT工作流编排
+meta_description: 围绕继续教育学时认定资料版本与变更维护核心单据与跨表冲突，剖析FastGPT在selectResult与formInputResult上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 继续教育学时认定, 资料版本与变更维护, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 继续教育学时认定的资料版本与变更维护：工作流编排

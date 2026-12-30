@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c136-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 贵金属智能尽调报告的多轮对话与提示词
-meta_description: 贵金属智能尽调报告的多轮对话与提示词：贵金属智能尽调报告的多轮对话与提示词，涵盖配置与验证建议
-keywords: 贵金属、智能尽调报告、多轮对话与提示词
+meta_title: 贵金属智能尽调报告：FastGPT多轮对话编排
+meta_description: 针对黄金合约代码混排、持仓跨页表头、供需表断行与交割单印章遮挡，拆解FastGPT记忆轮数、chatId上下文及variables主键固化的权衡与日志核验路径。
+keywords: FastGPT, 贵金属, 智能尽调报告, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c121-f004
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Refractory Material
-meta_description: Vector Models and Indexing for Refractory Material Financing Daily Reports
+meta_title: FastGPT Vector Indexing for Refractory Materials Financing
+meta_description: Covers unstructured data conflict boundaries, FastGPT chunking and storage mapping, component constraints, and regression paths for refractory materials.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Refractory Materials Financing Daily Reports, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Refractory Material Financing Daily Reports

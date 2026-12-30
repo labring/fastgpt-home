@@ -3,10 +3,11 @@ title: Database Connections and Operations for Initial Review of Academic Journa
 slug: /en/industry/education-d010-c066-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Databases | Operations
-meta_description: Journal Submissions: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment for Journal Manuscript Triage: Data
+meta_description: Production guide for FastGPT manuscript triage deployments: MongoDB chunk stores, pgvector indexes, Redis locks, connection-pool limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Manuscript Triage, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Initial Review of Academic Journal Submissions: Coordinate Operations and Application Handover

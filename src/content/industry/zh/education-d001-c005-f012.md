@@ -3,10 +3,11 @@ title: 幼儿园安全防护与应急演练的业务依据查询：文档解析�
 slug: /zh/industry/education-d001-c005-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园安全防护与应急演练｜文档解析·依据查询
-meta_description: 围绕幼儿园安全防护与应急演练的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合安全隐患排查表、应急预案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园安全防护与：文档解析分块实操
+meta_description: 针对幼儿园安全隐患排查表、应急预案等非标单据，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园安全防护与应急演练, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 幼儿园安全防护与应急演练的业务依据查询：文档解析与分块

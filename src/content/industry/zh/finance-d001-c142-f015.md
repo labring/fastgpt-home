@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d001-c142-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 身份证件KYC 的部署与升级
-meta_description: 身份证件KYC 的部署与升级：身份证件KYC 的部署与升级，涵盖配置与验证建议。
-keywords: 身份证件、KYC 与反洗钱资料核验、部署与升级
+meta_title: 身份证件KYC 反洗钱资料核验：FastGPT私有部署升级
+meta_description: 围绕身份证影像、公安报文与客户登记表的字段冲突，拆解FastGPT私有化部署、版本对齐、迁移顺序及Air-gapped回滚，并给出日志与负向样本核验方法。
+keywords: FastGPT, 身份证件, KYC 与反洗钱资料核验, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

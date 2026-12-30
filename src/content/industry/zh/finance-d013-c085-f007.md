@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c085-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水泥融资日报的工作流编排
-meta_description: 水泥融资日报的工作流编排：水泥融资日报的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 水泥、融资日报、工作流编排
+meta_title: 水泥融资日报：FastGPT工作流编排
+meta_description: 围绕月度简报、财报PDF、价格监测与政策文件，解析跨页表头、口径冲突和废止条款，结合FastGPT DAG、variables契约、交互挂起与日志回归设计。
+keywords: FastGPT, 水泥, 融资日报, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

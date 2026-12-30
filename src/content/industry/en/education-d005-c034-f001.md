@@ -3,10 +3,11 @@ title: HTTP Integrations for Public Vocational Skills Level Assessment: Maintain
 slug: /en/industry/education-d005-c034-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | HTTP | Versions
-meta_description: Skills Certification: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Credential Document Versioning
+meta_description: Covers FastGPT http api integration for Vocational Credential Evaluation, detailing variables constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Credential Evaluation, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Public Vocational Skills Level Assessment: Maintain Document Versions and Changes

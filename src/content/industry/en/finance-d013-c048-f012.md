@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c048-f012
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Urban Commercial
-meta_description: Model Integration and Configuration for Urban Commercial Bank Financing Daily Reports
+meta_title: FastGPT Model Access and Configuration for City Commercial
+meta_description: Production-grade FastGPT architecture guidance for city commercial bank financing daily reports, covering multi-source data reconciliation, model parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, City Commercial Bank Financing Daily Reports, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Urban Commercial Bank Financing Daily Reports

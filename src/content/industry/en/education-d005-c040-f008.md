@@ -3,10 +3,11 @@ title: Workflow Orchestration for New Employee Onboarding and Training: Maintain
 slug: /en/industry/education-d005-c040-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Workflows | Versions
-meta_description: Employee Onboarding: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Onboarding Workflow: Versioning and Change Control
+meta_description: Field conflicts and version skew across onboarding documents in FastGPT DAG workflows: variable contracts, interaction suspension, node-level audit.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Training Document Versioning and Change Maintenance, FastGPT Workflow Orchestration, responseData, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for New Employee Onboarding and Training: Maintain Document Versions and Changes

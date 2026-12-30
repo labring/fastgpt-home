@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Kindergarten Healthcare and Meal Manage
 slug: /en/industry/education-d005-c003-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Parsing | Versions
-meta_description: Child Health and Meals: review parsing for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Chunking for Health and Dietary Records
+meta_description: FastGPT parsing and chunking constraints for cross-page tables, scanned stamps, and versioned records, with chunkSize trade-offs, index state transitions.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Dietary Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Kindergarten Healthcare and Meal Management: Maintain Document Versions and Changes

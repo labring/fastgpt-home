@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c029-1
 page_type: 行业作业环节页
 article_section: 保险
 is_part_of: FastGPT 技术中心
-meta_title: 寿险理赔的建立保险事故时间线并核对合同责任：哪一部分能交给系统
-meta_description: 寿险理赔的建立保险事故时间线并核对合同责任：哪一部分能交给系统：寿险理赔的建立保险事故时间线并核对合同责任：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 寿险理赔、保险、环节1
+meta_title: FastGPT寿险理赔：建立保险事故工作流编排
+meta_description: 拆解死亡证明印章遮挡、批单时间戳错位与受益人同音异字在FastGPT工作流中的字段契约、分支路由与日志排障路径，给出可回归验证的工程约束。
+keywords: FastGPT, 寿险理赔, 建立保险事故时间线并核对合同责任, FastGPT工作流编排, variables, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

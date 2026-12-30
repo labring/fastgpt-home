@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c077-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Tourist Attraction
-meta_description: Document Parsing and Chunking for Tourist Attraction Financial Report Analysis
+meta_title: FastGPT Document Chunking for Scenic Area Financial Report
+meta_description: Engineering guide for FastGPT document parsing, chunking, and index state handling for multi-source scenic area financial reports, covering non-standard.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Scenic Area Financial Report Analysis on FastGPT, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Tourist Attraction Financial Report Analysis

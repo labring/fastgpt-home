@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c125-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航天装备营销内容的部署与升级
-meta_description: 航天装备营销内容的部署与升级：航天装备营销内容的部署与升级，涵盖配置与验证建议。
-keywords: 航天装备、营销内容与获客、部署与升级
+meta_title: 航天装备营销内容获客：FastGPT私有部署升级
+meta_description: 围绕航天研报、院所披露、发射通报、标准规范与试验报告，解析跨页表头、印章遮挡、版本冲突及时间戳错位下的 FastGPT 私有化部署、版本迁移、参数权衡与日志核验。
+keywords: FastGPT, 航天装备, 营销内容与获客, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

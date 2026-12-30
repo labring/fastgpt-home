@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的问答受理与缺项补问：引用来�
 slug: /zh/industry/education-d003-c022-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜引用溯源·缺项补问
-meta_description: 围绕学生奖助贷与困难认定的问答受理与缺项补问，说明引用来源与溯源的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生奖助贷与困难认定问答受理缺项补问：FastGPT引用溯源
+meta_description: 聚焦困难认定表与贷款回执的跨表冲突，拆解FastGPT引用数组输出、quoteMaxToken裁剪与空引用阻断策略，给出日志定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 问答受理与缺项补问, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 学生奖助贷与困难认定的问答受理与缺项补问：引用来源与溯源

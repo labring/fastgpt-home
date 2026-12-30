@@ -3,10 +3,11 @@ title: Database Connections and Operations for International Student Admissions 
 slug: /en/industry/education-d006-c049-f011
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Databases | Progress
-meta_description: International Students: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Storage Topology for Enrollment Record Verification
+meta_description: Field conflicts across passport, admission, and visa documents, FastGPT storage connection limits, and packet-level verification of vector and chunk.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Student Enrollment Records, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for International Student Admissions and Enrollment Records: Track Progress and Check Statistics

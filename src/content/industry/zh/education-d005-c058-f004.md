@@ -3,10 +3,11 @@ title: 科研项目任务书签订的资料版本与变更维护：向量模型�
 slug: /zh/industry/education-d005-c058-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜向量索引·版本维护
-meta_description: 围绕科研项目任务书签订的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研项目任务书签订资料版本变更维护：FastGPT向量索引
+meta_description: 聚焦科研项目任务书签订中资料版本与变更维护，剖析跨单据字段冲突与脏数据对向量索引的冲击，详解FastGPT分块参数与索引重建窗口期盲区，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 资料版本与变更维护, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 科研项目任务书签订的资料版本与变更维护：向量模型与索引

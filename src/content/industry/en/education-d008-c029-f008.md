@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational College Curriculum Planning: Manage
 slug: /en/industry/education-d008-c029-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Workflows | Access
-meta_description: Vocational Curricula: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Authorized Access
+meta_description: Engineering guide for FastGPT workflow orchestration in vocational talent development: field conflicts, DAG state machine trade-offs, node constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Authorized Access and External Services in Vocational, FastGPT Workflow Orchestration, formInputResult, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational College Curriculum Planning: Manage Authorized Access and External Services

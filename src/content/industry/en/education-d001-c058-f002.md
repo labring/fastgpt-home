@@ -3,10 +3,11 @@ title: Context and Token Budgets for Research Project Task Agreement Signing: Fi
 slug: /en/industry/education-d001-c058-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Context & Tokens | Evidence
-meta_description: Research Agreements: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Token Budgeting for Grant Task-Book Queries
+meta_description: Token budget design for FastGPT grant task-book basis queries: quoteMaxToken, maxContext, maxResponse and messages allocation, field-level filtering.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grant Task-Book Basis Queries in FastGPT, FastGPT Context & Token Budget, quoteMaxToken, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for Research Project Task Agreement Signing: Find Supporting Evidence

@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的材料起草与责任交接：表单与交互
 slug: /zh/industry/education-d004-c066-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜表单交互·起草交接
-meta_description: 围绕学术期刊来稿初审的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊初审表单交互：FastGPT工作流挂起恢复与校验边界
+meta_description: 拆解期刊来稿初审中投稿稿件、作者信息表与查重报告的多源冲突，剖析FastGPT表单节点formInput挂起恢复机制与formInputResult传递边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 学术期刊来稿初审的材料起草与责任交接：表单与交互

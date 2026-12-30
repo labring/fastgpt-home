@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Research Project Annual Progress 
 slug: /en/industry/education-d003-c060-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Conversation | Intake
-meta_description: Research Progress: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Q&A for Research Project Acceptance
+meta_description: Engineering guide for FastGPT-based multi-turn Q&A in annual research project progress and acceptance: cross-document field conflicts, memory truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Research Project Progress and Acceptance, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Research Project Annual Progress and Acceptance: Handle Questions and Collect Missing Information

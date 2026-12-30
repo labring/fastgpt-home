@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c128-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航运港口融资日报的知识库检索与召回
-meta_description: 航运港口融资日报的知识库检索与召回：航运港口融资日报的知识库检索与召回，涵盖配置与验证建议
-keywords: 航运港口、融资日报、知识库检索与召回
+meta_title: 航运港口融资日报：FastGPT知识库召回
+meta_description: 围绕港口台账、船期API、海关舱单、水文报表与政策公告，解析跨页表头、别名混用、时序错位下的FastGPT检索参数权衡、私有化边界及日志回归验证。
+keywords: FastGPT, 航运港口, 融资日报, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

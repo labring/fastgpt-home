@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的进度记录与统计核对：数�
 slug: /zh/industry/education-d006-c029-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜部署连接·进度核对
-meta_description: 围绕职业院校人才培养方案制定的进度记录与统计核对，说明数据库与运维的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校人才培养：数据库运维实操
+meta_description: 聚焦人才培养方案与课程标准、岗位能力分析表的跨表核对，剖析FastGPTMONGODB_URI与PG_URL分库存储、DB_MAX_LINK连接池耗尽风险及向量索引脱节排障。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 进度记录与统计核对, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 职业院校人才培养方案制定的进度记录与统计核对：数据库与运维

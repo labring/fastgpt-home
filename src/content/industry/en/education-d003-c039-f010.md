@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Exam Organization and Misconduct Ha
 slug: /en/industry/education-d003-c039-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Citations | Intake
-meta_description: Exam Administration: review citations for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Exam Operations
+meta_description: Cross-document conflicts in exam operations Q&A: FastGPT retrieval node quoteList provenance, quoteMaxToken and limit trade-offs, empty-citation blocking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Operations and Violation Handling Q&A, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Exam Organization and Misconduct Handling: Handle Questions and Collect Missing Information

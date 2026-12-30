@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c029-f008
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Packaging and Printing Yield
-meta_description: Tool Calling and Plugins for Packaging and Printing Yield Rates
+meta_title: FastGPT Tool Calling for Packaging Yield Reporting
+meta_description: Field heterogeneity, execution boundaries, and runtime verification for FastGPT tool calling and plugins in packaging and printing yield reporting.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Packaging and Printing Yield Reporting, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Packaging and Printing Yield Rates

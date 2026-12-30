@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Vocational School Student Interns
 slug: /en/industry/education-d008-c030-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Conversation | Access
-meta_description: Student Internships: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Vocational School Internship
+meta_description: FastGPT architecture for vocational internship management: multi-turn dialogue, variable injection, memory truncation, and runtime verification against.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational School Internship Management, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Vocational School Student Internships: Manage Authorized Access and External Services

@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Research Budget Adjustments and
 slug: /en/industry/education-d007-c059-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Chat Records | Review
-meta_description: Research Finance: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Audit Trails for Research Grant
+meta_description: FastGPT field conflicts across budget adjustments and reimbursement forms, chatId pagination limits, detail traceability trade-offs, log store I/O contention.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Grant Budget Adjustments and Reimbursement Anomaly, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Research Budget Adjustments and Reimbursement: Trace Exceptions and Review Results

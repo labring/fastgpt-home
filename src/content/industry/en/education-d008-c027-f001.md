@@ -3,10 +3,11 @@ title: HTTP Integrations for Graduate Employment Contracts and Destination Stati
 slug: /en/industry/education-d008-c027-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | HTTP | Access
-meta_description: Graduate Destinations: review HTTP for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP API Integration for Graduate Employment
+meta_description: Field conflicts, pagination offset trade-offs, and false-success detection for FastGPT HTTP nodes serving graduate employment destination verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Employment Contract Signing and Destination Statistics, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Graduate Employment Contracts and Destination Statistics: Manage Authorized Access and External Services

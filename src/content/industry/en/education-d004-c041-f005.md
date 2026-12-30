@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Corporate Compliance and Safety T
 slug: /en/industry/education-d004-c041-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Conversation | Handover
-meta_description: Compliance Training: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Compliance Drafting Architecture
+meta_description: Heterogeneous compliance documents, stale-clause context pollution, and post-code mismatches in FastGPT multi-turn drafting: memory-window truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance and Safety Training Material Drafting, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Corporate Compliance and Safety Training: Draft Materials and Hand Over Responsibilities

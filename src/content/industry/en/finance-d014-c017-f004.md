@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c017-f004
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Optical and Optoelectronic
-meta_description: Vector Models and Indexing for Optical and Optoelectronic Financial Report Analysis
+meta_title: FastGPT Vector Model and Indexing Architecture for Optical
+meta_description: Production FastGPT architecture guide for optical optoelectronics financial research: parse cross-page tables, map vectors to source rows, verify indexing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Optical Optoelectronics Financial Research Workflows, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Optical and Optoelectronic Financial Report Analysis

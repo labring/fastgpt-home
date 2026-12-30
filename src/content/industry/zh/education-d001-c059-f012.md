@@ -3,10 +3,11 @@ title: 科研经费预算调整与报销的业务依据查询：文档解析与�
 slug: /zh/industry/education-d001-c059-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 科研经费预算调整与报销｜文档解析·依据查询
-meta_description: 围绕科研经费预算调整与报销的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合预算调整申请、报销单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研经费预算调整：文档解析分块实操
+meta_description: 聚焦预算调整申请与报销单跨表字段冲突，剖析FastGPT分块参数与三态索引机制在票据核验中的权衡，给出日志定位与回归验证路径，给出parsed与indexing工程约束与报文核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研经费预算调整与报销, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 科研经费预算调整与报销的业务依据查询：文档解析与分块

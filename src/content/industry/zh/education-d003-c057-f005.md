@@ -3,10 +3,11 @@ title: 国家重点研发计划项目申报的问答受理与缺项补问：多�
 slug: /zh/industry/education-d003-c057-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 国家重点研发计划项目申报｜多轮对话·缺项补问
-meta_description: 围绕国家重点研发计划项目申报的问答受理与缺项补问，说明多轮对话与提示词的配置前提与核对动作，结合项目申报书、预算申报书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国家重点研发计划：多轮对话编排实操
+meta_description: 聚焦申报书与预算书跨表冲突，剖析FastGPT记忆轮数截取与variables固化主键的权衡，给出日志定位与回归验证的工程路径，详解多轮对话与提示词参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国家重点研发计划项目申报, 问答受理与缺项补问, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 国家重点研发计划项目申报的问答受理与缺项补问：多轮对话

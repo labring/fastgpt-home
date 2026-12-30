@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c099-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 燃气投研知识库建设的文档解析与分块
-meta_description: 燃气投研知识库建设的文档解析与分块：燃气投研知识库建设的文档解析与分块，涵盖配置与验证建议
-keywords: 燃气、投研知识库建设与治理、文档解析与分块
+meta_title: 燃气投研知识库建设治理：FastGPT文档解析分块
+meta_description: 围绕燃气财报、管网台账、气源价格与政策文件，处理跨页表头、口径冲突、印章遮挡和时序错位，结合FastGPT分块参数、索引三态与日志核验控制投研引用风险。
+keywords: FastGPT, 燃气, 投研知识库建设与治理, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

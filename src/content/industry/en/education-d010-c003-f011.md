@@ -3,10 +3,11 @@ title: Database Connections and Operations for Kindergarten Healthcare and Meal 
 slug: /en/industry/education-d010-c003-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Databases | Operations
-meta_description: Child Health and Meals: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Database and Runtime Operations for Health Records
+meta_description: FastGPT cross-source field conflicts in meal sampling and health ledgers, connection pool and vector recall limits under private deployment, parameter checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Meal Management, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Kindergarten Healthcare and Meal Management: Coordinate Operations and Application Handover

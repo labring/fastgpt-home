@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c007-3
 page_type: 行业作业环节页
 article_section: 银行信贷
 is_part_of: FastGPT 技术中心
-meta_title: 个人消费贷款的监测贷款用途、逾期征兆及合作渠道资产质量：哪一部分能交给系统
-meta_description: 个人消费贷款的监测贷款用途、逾期征兆及合作渠道资产质量：哪一部分能交给系统：个人消费贷款的监测贷款用途、逾期征兆及合作渠道资产质量：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 个人消费贷款、银行信贷、环节3
+meta_title: 个人消费贷款多源单据核验：FastGPT工作流编排与参数契约
+meta_description: 拆解消费贷款申请、征信、用途凭证与催收记录的非标冲突，剖析FastGPT工作流在确定性路由、交互挂起与variables类型契约上的工程边界，给出日志级排障与回归核验路径。
+keywords: FastGPT, 个人消费贷款, 监测贷款用途、逾期征兆及合作渠道资产质量, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

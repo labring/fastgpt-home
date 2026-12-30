@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Training Provider Scheduling and 
 slug: /en/industry/education-d001-c044-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Model Setup | Evidence
-meta_description: Training Schedules: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Scheduling Queries
+meta_description: Field normalization, five-model role binding, channel constraints, and log-driven regression for FastGPT-based scheduling and attendance reconciliation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling and Attendance Reconciliation, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Training Provider Scheduling and Lesson Records: Find Supporting Evidence

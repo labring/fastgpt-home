@@ -3,10 +3,11 @@ title: 期刊出版许可与年度核验的材料起草与责任交接：知识�
 slug: /zh/industry/education-d004-c069-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊出版许可与年度核验｜知识检索·起草交接
-meta_description: 围绕期刊出版许可与年度核验的材料起草与责任交接，说明知识库检索与召回的配置前提与核对动作，结合期刊出版许可证、年度核验表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊出版许可与年度核验：材料起草责任知识库召回
+meta_description: 聚焦期刊出版许可证与年度核验材料起草，剖析多源单据字段冲突与脏数据，详解FastGPT检索链路中searchMode、similarity，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊出版许可与年度核验, 材料起草与责任交接, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 期刊出版许可与年度核验的材料起草与责任交接：知识库检索与召回

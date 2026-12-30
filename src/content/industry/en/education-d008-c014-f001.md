@@ -3,10 +3,11 @@ title: HTTP Integrations for School Moral Education and Class Teacher Work: Mana
 slug: /en/industry/education-d008-c014-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | HTTP | Access
-meta_description: Pastoral Education: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node Integration for Moral Education Records
+meta_description: Field conflicts, authorization boundaries, pagination limits, and runtime verification for FastGPT HTTP node integrations with moral education and homeroom.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Moral Education Records and Homeroom Operations, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for School Moral Education and Class Teacher Work: Manage Authorized Access and External Services

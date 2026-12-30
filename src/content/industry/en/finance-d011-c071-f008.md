@@ -4,11 +4,12 @@ slug: /en/industry/finance-d011-c071-f008
 page_type: Industry scenario page
 article_section: In-App Natural Language Search
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for In-App Natural Language
-meta_description: Tool Calling and Plugins for In-App Natural Language Retrieval for Indicator Caliber
+meta_title: FastGPT Tool Calling & Plugins for Natural-Language Metric
+meta_description: Production engineering guide for FastGPT metric definition retrieval: covers heterogeneous regulatory and internal data conflicts, workflow tool execution.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Natural-Language Metric Definition Retrieval in FastGPT, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for In-App Natural Language Retrieval for Indicator Caliber

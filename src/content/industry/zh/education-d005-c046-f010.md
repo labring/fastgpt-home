@@ -3,10 +3,11 @@ title: 自费出国留学申请服务的资料版本与变更维护：引用来�
 slug: /zh/industry/education-d005-c046-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 自费出国留学申请服务｜引用溯源·版本维护
-meta_description: 围绕自费出国留学申请服务的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合留学服务合同、学校申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 留学申请资料版本溯源：FastGPT引用数组与参数裁剪工程
+meta_description: 拆解留学合同、个人陈述与签证清单的跨源核对冲突，剖析FastGPT检索节点quoteList空数组、quoteMaxToken裁剪与limit配比的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自费出国留学申请服务, 资料版本与变更维护, FastGPT引用溯源, quoteList, detail
 ---
 
 # 自费出国留学申请服务的资料版本与变更维护：引用来源与溯源

@@ -3,10 +3,11 @@ title: 技工院校学制教育管理的多语资料与术语处理：模型接�
 slug: /zh/industry/education-d009-c032-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 技工院校学制教育管理｜模型配置·多语术语
-meta_description: 围绕技工院校学制教育管理的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合学籍注册表、教学计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT技工院校学制教育管理：多语资料术语模型接入配置
+meta_description: 针对技工院校学籍注册、教学计划与技能训练记录的多语术语处理，剖析FastGPT模型网关五类绑定与参数制约，提供私有化部署下上下文窗口、函数调用兼容性及索引重建的排障核验方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 技工院校学制教育管理, 多语资料与术语处理, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 技工院校学制教育管理的多语资料与术语处理：模型接入与配置

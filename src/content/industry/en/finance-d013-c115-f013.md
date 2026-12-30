@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c115-f013
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Crop Farming
-meta_description: Knowledge Base Retrieval and Recall for Crop Farming Financing Daily Reports
+meta_title: FastGPT Retrieval Architecture for Crop-Finance Reports
+meta_description: Heterogeneous headers, unit drift, and timestamp misalignment break recall in FastGPT knowledge bases; parameter budgets and log-driven regression restore.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Crop-Finance Daily Reports, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Crop Farming Financing Daily Reports

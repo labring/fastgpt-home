@@ -3,10 +3,11 @@ title: 教师资格考试与认定的进度记录与统计核对：HTTP 接口
 slug: /zh/industry/education-d006-c056-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜接口调用·进度核对
-meta_description: 围绕教师资格考试与认定的进度记录与统计核对，说明HTTP 接口与外部系统的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT教师资格考试与认：HTTP接口集成实操
+meta_description: 聚焦笔试面试成绩、普通话证书与体检表跨系统核验，拆解FastGPT工作流HTTP节点在variables绑定、responseData解析与分页幂等上的参数权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 进度记录与统计核对, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 教师资格考试与认定的进度记录与统计核对：HTTP 接口

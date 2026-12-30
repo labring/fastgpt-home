@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c104-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 玻璃研报检索的引用来源与溯源
-meta_description: 玻璃研报检索的引用来源与溯源：玻璃研报检索的引用来源与溯源，涵盖配置与验证建议。
-keywords: 玻璃、研报检索与问答、引用来源与溯源
+meta_title: 玻璃研报检索问答：FastGPT引用溯源
+meta_description: 围绕浮法玻璃产能表、价格日报、光伏玻璃研报与下游订单，拆解FastGPT跨页表头、单位口径、政策版本冲突下的引用链路，说明quoteList、quoteMaxToken。
+keywords: FastGPT, 玻璃, 研报检索与问答, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

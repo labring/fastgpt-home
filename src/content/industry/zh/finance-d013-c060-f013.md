@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c060-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工程咨询融资日报的知识库检索与召回
-meta_description: 工程咨询融资日报的知识库检索与召回：工程咨询融资日报的知识库检索与召回，涵盖配置与验证建议
-keywords: 工程咨询、融资日报、知识库检索与召回
+meta_title: 工程咨询融资日报：FastGPT知识库召回
+meta_description: 围绕可研估算、概预算、招投标台账、规范图集与施工日志，解析跨页表格、废止条款、标段口径和时序错位下的FastGPT检索链路、参数权衡及日志排障验证。
+keywords: FastGPT, 工程咨询, 融资日报, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

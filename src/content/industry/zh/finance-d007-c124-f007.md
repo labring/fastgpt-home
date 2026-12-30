@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c124-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 自动化设备收益率的工作流编排
-meta_description: 自动化设备收益率的工作流编排：自动化设备收益率的工作流编排，涵盖配置与验证建议。
-keywords: 自动化设备、收益率与行情日报播报、工作流编排
+meta_title: 自动化设备收益率行情日报播报：FastGPT工作流编排
+meta_description: 围绕产品手册、专利、标准、供应链报价与研报，拆解跨页参数、废止条款和时序错位，结合FastGPT DAG状态契约、交互分支与日志报文核验方法。
+keywords: FastGPT, 自动化设备, 收益率与行情日报播报, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

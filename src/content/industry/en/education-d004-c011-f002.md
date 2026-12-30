@@ -3,10 +3,11 @@ title: Context and Token Budgets for School Exam Question Setting and Grading: D
 slug: /en/industry/education-d004-c011-f002
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Context & Tokens | Handover
-meta_description: School Exams: review context & tokens for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context and Token Budgeting for Exam Authoring
+meta_description: Field conflicts across exam blueprints and grading rubrics erode context assembly. FastGPT token budgeting, retrieval filters, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Authoring and Grading Material Drafts, FastGPT Context & Token Budget, quoteMaxToken, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for School Exam Question Setting and Grading: Draft Materials and Hand Over Responsibilities

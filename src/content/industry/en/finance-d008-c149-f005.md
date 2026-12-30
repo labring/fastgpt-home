@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c149-f005
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Steel Trade
-meta_description: Multi-turn Dialogue and Prompt Engineering for Steel Trade Intelligent Due Diligence Reports
+meta_title: FastGPT Architecture Guide: Multi-Turn Conversational
+meta_description: Production-grade FastGPT architecture guidance for multi-turn steel trade due diligence workflows, covering heterogeneous document context pollution.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Steel Trade Due Diligence, FastGPT Multi-Turn Prompts, chatId, messages, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Steel Trade Intelligent Due Diligence Reports

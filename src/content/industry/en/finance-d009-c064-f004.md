@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c064-f004
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexes for Film and Theater Industry
-meta_description: Vector Models and Indexes for Film and Theater Industry Research Report Retrieval
+meta_title: FastGPT Vector Indexing for Film Exhibition Industry
+meta_description: Production-grade FastGPT architecture guide for film exhibition research retrieval, covering multi-source field alignment, chunking trade-offs, queue state.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Film Exhibition Industry Research Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Film and Theater Industry Research Report Retrieval

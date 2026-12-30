@@ -3,10 +3,11 @@ title: 学籍异动与毕业资格审核的授权访问与对外服务：分享�
 slug: /zh/industry/education-d008-c021-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 学籍异动与毕业资格审核｜分享嵌入·授权访问
-meta_description: 围绕学籍异动与毕业资格审核的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合休复学申请、转专业申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学籍异动与毕业审核的分享嵌入：FastGPT授权访问工程实践
+meta_description: 聚焦休复学、转专业、毕业审核清单与学历证书信息表，剖析FastGPT免登录分享与iframe嵌入下shareId、customUid、chatId、detail。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学籍异动与毕业资格审核, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 学籍异动与毕业资格审核的授权访问与对外服务：分享与嵌入

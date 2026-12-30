@@ -3,10 +3,11 @@ title: Context and Token Budgets for Graduate Employment Contracts and Destinati
 slug: /en/industry/education-d001-c027-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Context & Tokens | Evidence
-meta_description: Graduate Destinations: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Tokens for Employment Evidence Queries
+meta_description: Field conflicts across scanned contracts and destination forms, FastGPT context truncation trade-offs across maxContext, quoteMaxToken and maxResponse.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Employment Contract and Graduate Destination Evidence Queries, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Graduate Employment Contracts and Destination Statistics: Find Supporting Evidence

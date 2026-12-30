@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的异常追溯与人工复核：多�
 slug: /zh/industry/education-d007-c006-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜多轮对话·异常追溯
-meta_description: 围绕幼儿园办园行为与质量自评的异常追溯与人工复核，说明多轮对话与提示词的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园办园行为与：多轮对话编排实操
+meta_description: 针对自评报告与整改计划跨表冲突，剖析FastGPT记忆轮数截取与variables固化主键的工程取舍，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 异常追溯与人工复核, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 幼儿园办园行为与质量自评的异常追溯与人工复核：多轮对话

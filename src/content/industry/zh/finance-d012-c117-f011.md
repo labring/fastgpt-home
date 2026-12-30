@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c117-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 纺织制造营销内容的文档解析与分块
-meta_description: 纺织制造营销内容的文档解析与分块：纺织制造营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 纺织制造、营销内容与获客、文档解析与分块
+meta_title: 纺织制造营销内容获客：FastGPT文档解析分块
+meta_description: 面向纺织制造投研与供应链金融场景，拆解跨页报关单、月度运行报告、企业公告及原料报价单的解析冲突，说明FastGPT分块参数权衡、三态索引流转与日志核验路径。
+keywords: FastGPT, 纺织制造, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

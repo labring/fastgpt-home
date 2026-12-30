@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的进度记录与统计核�
 slug: /zh/industry/education-d006-c016-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜引用溯源·进度核对
-meta_description: 围绕学校安全隐患排查与校园事件上报的进度记录与统计核对，说明引用来源与溯源的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校安全隐患排查：引用溯源实操
+meta_description: 聚焦安全检查表与隐患整改台账的跨表冲突，剖析FastGPT检索节点quoteList与quoteMaxToken的工程制约，给出引用为空时的下游阻断策略与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 进度记录与统计核对, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 学校安全隐患排查与校园事件上报的进度记录与统计核对：引用溯源

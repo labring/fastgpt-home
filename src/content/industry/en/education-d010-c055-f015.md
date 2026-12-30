@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Adult College Entrance Applications and Admi
 slug: /en/industry/education-d010-c055-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Retrieval | Operations
-meta_description: Adult Admissions: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Knowledge Retrieval for Adult Education Enrollment
+meta_description: Field conflicts, multi-route recall, rerank parameters, and runtime verification for FastGPT knowledge bases serving adult education enrollment.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Education Enrollment and Admissions Handover, FastGPT RAG Retrieval, quoteList, searchMode, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Adult College Entrance Applications and Admissions: Coordinate Operations and Application Handover

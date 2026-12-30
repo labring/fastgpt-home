@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c086-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 汽车服务收益率的多轮对话与提示词
-meta_description: 汽车服务收益率的多轮对话与提示词：汽车服务收益率的多轮对话与提示词，涵盖配置与验证建议
-keywords: 汽车服务、收益率与行情日报播报、多轮对话与提示词
+meta_title: 汽车服务收益率多轮对话提示词与FastGPT记忆排障
+meta_description: 围绕主机厂报告、供应链报价、DMS售后日志与协会监测表，解析SKU多编码、口径冲突下的FastGPT记忆截取、变量固化及日志回归验证。
+keywords: FastGPT, 汽车服务, 收益率与行情日报播报, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

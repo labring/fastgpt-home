@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c083-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水务研报检索的文档解析与分块
-meta_description: 水务研报检索的文档解析与分块：水务研报检索的文档解析与分块，涵盖配置与验证建议。
-keywords: 水务、研报检索与问答、文档解析与分块
+meta_title: 水务研报检索问答：FastGPT文档解析分块
+meta_description: 面向SCADA记录、运营台账、月度报表、可研与招投标文件，解析FastGPT跨页表头、印章遮挡、标准并存和口径冲突，权衡chunkSize与chunkSplitter。
+keywords: FastGPT, 水务, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

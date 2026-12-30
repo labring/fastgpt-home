@@ -3,10 +3,11 @@ title: 研究生培养过程管理的资料版本与变更维护：定时任务�
 slug: /zh/industry/education-d005-c025-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜任务触发·版本维护
-meta_description: 围绕研究生培养过程管理的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生培养过程管理资料版本变更维护：FastGPT定时工作流
+meta_description: 聚焦培养计划、开题报告等单据的版本变更与定时批处理，剖析FastGPT定时触发与工具终止链路中variables批次幂等、toolChoice取舍及日志排障验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 研究生培养过程管理的资料版本与变更维护：定时任务与自动化

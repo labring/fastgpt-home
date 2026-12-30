@@ -3,10 +3,11 @@ title: 选课排课与教室资源调度的材料起草与责任交接：知识�
 slug: /zh/industry/education-d004-c019-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 选课排课与教室资源调度｜知识检索·起草交接
-meta_description: 围绕选课排课与教室资源调度的材料起草与责任交接，说明知识库检索与召回的配置前提与核对动作，结合开课计划、排课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 选课排课单据检索召回：FastGPT参数权衡与排障
+meta_description: 聚焦开课计划、排课表与教室借用单的跨表冲突，拆解FastGPTsearchMode、similarity、limit与quoteMaxToken在知识库检索中的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 选课排课与教室资源调度, 材料起草与责任交接, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 选课排课与教室资源调度的材料起草与责任交接：知识库检索与召回

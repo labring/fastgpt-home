@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的部署运维与应用交接：数�
 slug: /zh/industry/education-d010-c015-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜部署连接·运维交接
-meta_description: 围绕中小学心理健康筛查与转介的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学心理健康筛：数据库运维实操
+meta_description: 心理筛查方案与转介单跨库存储时，MongoDB原文分块与pgvector向量索引易脱节。解析FastGPTDB_MAX_LINK连接池耗尽与备份时间点一致性，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 中小学心理健康筛查与转介的部署运维与应用交接：数据库与运维

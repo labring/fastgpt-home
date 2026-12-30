@@ -3,10 +3,11 @@ title: Sharing and Embedding for District Teaching Research and Classroom Review
 slug: /en/industry/education-d008-c012-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Sharing & Embeds | Access
-meta_description: Teaching Reviews: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share & Web Embed for District Teaching Research
+meta_description: Field conflicts in cross-school lesson records, FastGPT share-link auth boundaries, QPM quotas, detail exposure, and log-driven regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching Research and Lesson Observation, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for District Teaching Research and Classroom Reviews: Manage Authorized Access and External Services

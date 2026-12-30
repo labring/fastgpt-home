@@ -3,10 +3,11 @@ title: 企业新员工入职培训的业务依据查询：模型接入与配置
 slug: /zh/industry/education-d001-c040-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 企业新员工入职培训｜模型配置·依据查询
-meta_description: 围绕企业新员工入职培训的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合入职培训计划、课程签到表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业新员工入职培训业务依据查询：FastGPT模型接入配置
+meta_description: 聚焦入职培训计划与岗位说明书等单据的模型接入配置，剖析FastGPT五类模型职责绑定、maxContext与pricing.tiers权衡，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业新员工入职培训, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 企业新员工入职培训的业务依据查询：模型接入与配置

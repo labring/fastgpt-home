@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c032-3
 page_type: 行业作业环节页
 article_section: 银行信贷
 is_part_of: FastGPT 技术中心
-meta_title: 应收账款及供应链融资的持续核对付款义务人、电子凭证流转：哪一部分能交给系统
-meta_description: 应收账款及供应链融资的持续核对付款义务人、电子凭证流转：哪一部分能交给系统：应收账款及供应链融资的持续核对付款义务人、电子凭证流转：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 应收账款及供应链融资、银行信贷、环节3
+meta_title: FastGPT应收账款及供应链融资：持续核对付款工作流编排
+meta_description: 聚焦贸易合同、发票、验收单、确权凭证与回款流水跨表冲突，拆解FastGPT工作流编排中variables类型契约，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 应收账款及供应链融资, 持续核对付款义务人、电子凭证流转, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

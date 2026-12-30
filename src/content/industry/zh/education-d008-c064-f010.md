@@ -3,10 +3,11 @@ title: 高校实验室安全分级分类的授权访问与对外服务：引用�
 slug: /zh/industry/education-d008-c064-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 高校实验室安全分级分类｜引用溯源·授权访问
-meta_description: 围绕高校实验室安全分级分类的授权访问与对外服务，说明引用来源与溯源的配置前提与核对动作，结合实验室分级分类表、危险源清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校实验室安全分级分类：授权访问对外引用溯源
+meta_description: 聚焦实验室分级分类表与危险源清单的跨单据冲突，剖析FastGPT检索节点quoteList输出机制与quoteMaxToken、limit的配比约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校实验室安全分级分类, 授权访问与对外服务, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 高校实验室安全分级分类的授权访问与对外服务：引用来源与溯源

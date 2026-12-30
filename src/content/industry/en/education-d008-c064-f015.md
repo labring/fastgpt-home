@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for University Laboratory Safety Classification:
 slug: /en/industry/education-d008-c064-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Retrieval | Access
-meta_description: Lab Safety Categories: review retrieval for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for University Laboratory Safety
+meta_description: Engineering guide for FastGPT retrieval in lab safety: cross-source field conflicts, multi-route recall parameter constraints, node verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Laboratory Safety Classification, FastGPT RAG Retrieval, searchMode, limit, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for University Laboratory Safety Classification: Manage Authorized Access and External Services

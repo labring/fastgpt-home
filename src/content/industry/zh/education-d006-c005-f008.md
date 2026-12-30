@@ -3,10 +3,11 @@ title: 幼儿园安全防护与应急演练的进度记录与统计核对：工�
 slug: /zh/industry/education-d006-c005-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园安全防护与应急演练｜工作流·进度核对
-meta_description: 围绕幼儿园安全防护与应急演练的进度记录与统计核对，说明工作流编排的配置前提与核对动作，结合安全隐患排查表、应急预案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园安全防护与：工作流编排实操
+meta_description: 聚焦隐患排查表与演练记录跨表冲突，拆解FastGPT工作流编排中variables类型契约与selectResult分支路由的工程边界，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园安全防护与应急演练, 进度记录与统计核对, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 幼儿园安全防护与应急演练的进度记录与统计核对：工作流编排

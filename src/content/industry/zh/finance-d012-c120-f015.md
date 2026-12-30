@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c120-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 网络安全营销内容的部署与升级
-meta_description: 网络安全营销内容的部署与升级：网络安全营销内容的部署与升级，涵盖配置与验证建议。
-keywords: 网络安全、营销内容与获客、部署与升级
+meta_title: 网络安全营销内容获客：FastGPT私有部署升级
+meta_description: 围绕CVE详情、威胁情报告警、流量日志与厂商公告的字段冲突，拆解FastGPT私有化部署、镜像对齐、参数权衡、手动迁移及上线回归排障路径。
+keywords: FastGPT, 网络安全, 营销内容与获客, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

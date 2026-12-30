@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c005-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 个护用品财报分析的文档解析与分块
-meta_description: 个护用品财报分析的文档解析与分块：个护用品财报分析的文档解析与分块，涵盖配置与验证建议
-keywords: 个护用品、财报分析与报告生成、文档解析与分块
+meta_title: 个护用品财报分析报告生成：FastGPT文档解析分块
+meta_description: 围绕备案文档、供应商白皮书、电商评价与检测报告，梳理跨页表格、印章遮挡、别名冲突和单位差异下的 FastGPT 分块、索引状态与日志核验路径。
+keywords: FastGPT, 个护用品, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

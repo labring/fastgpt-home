@@ -3,10 +3,11 @@ title: 同行评议组织的授权访问与对外服务：分享与嵌入
 slug: /zh/industry/education-d008-c067-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜分享嵌入·授权访问
-meta_description: 围绕同行评议组织的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议组织授权访问对外服务：FastGPT分享与嵌入
+meta_description: 聚焦审稿邀请与意见整合的脏数据痛点，拆解FastGPT分享链接的shareId、customUid与QPM限流权衡，给出日志核验与故障定位路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 同行评议组织的授权访问与对外服务：分享与嵌入

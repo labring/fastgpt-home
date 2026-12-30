@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c111-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 畜禽养殖智能尽调报告的多轮对话与提示词
-meta_description: 畜禽养殖智能尽调报告的多轮对话与提示词：畜禽养殖智能尽调报告的多轮对话与提示词，涵盖配置与验证建议
-keywords: 畜禽养殖、智能尽调报告、多轮对话与提示词
+meta_title: 畜禽养殖智能尽调报告：FastGPT多轮对话编排
+meta_description: 聚焦存栏台账、饲料出货与疫病日志的口径冲突，拆解FastGPT记忆轮数、变量固化与上下文污染取舍，给出日志报文核验路径，拆解chatId与messages参数权衡与运行日志排障闭环。
+keywords: FastGPT, 畜禽养殖, 智能尽调报告, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

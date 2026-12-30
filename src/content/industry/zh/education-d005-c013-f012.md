@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的资料版本与变更维护：文档�
 slug: /zh/industry/education-d005-c013-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜文档解析·版本维护
-meta_description: 围绕中小学教师培训学分管理的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学：文档解析分块实操
+meta_description: 聚焦培训通知、学分认定表等单据的跨页表头与扫描印章解析难题，剖析FastGPT中chunkSize与chunkSplitter的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 中小学教师培训学分管理的资料版本与变更维护：文档解析与分块

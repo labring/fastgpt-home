@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的授权访问与对外服务：分享�
 slug: /zh/industry/education-d008-c050-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜分享嵌入·授权访问
-meta_description: 围绕外籍教师聘任与课程安排的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT外籍教师聘任与课程安排：授权访问对外分享与嵌入
+meta_description: 聚焦外籍教师聘任与课程安排场景，剖析聘任合同、工作许可材料与课程安排表跨表冲突，详解FastGPT分享嵌入的shareId、customUid、chatId参数权衡与日志排障验证。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 外籍教师聘任与课程安排的授权访问与对外服务：分享与嵌入

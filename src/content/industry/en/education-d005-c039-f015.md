@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Exam Organization and Misconduct Handling: M
 slug: /en/industry/education-d005-c039-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Retrieval | Versions
-meta_description: Exam Administration: review retrieval for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Knowledge Retrieval for Exam Operations
+meta_description: Cross-source field conflicts in exam manuals and violation records degrade FastGPT retrieval. Covers searchMode trade-offs, version metadata filtering.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Operations and Violation Handling, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Exam Organization and Misconduct Handling: Maintain Document Versions and Changes

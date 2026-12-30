@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c142-f009
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for ID Document KYC
-meta_description: Citation Source and Traceability for ID Document KYC
+meta_title: FastGPT ID KYC Citation Traceability Architecture Guide
+meta_description: Production guide for FastGPT ID KYC citation handling: covers heterogeneous evidence conflicts, quoteList-driven traceability, field-level verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, ID Document KYC Workflows, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for ID Document KYC

@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Continuing Education Training Hou
 slug: /en/industry/education-d009-c038-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Conversation | Multilingual
-meta_description: Continuing Education: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Credit Validation: Evidence & Terminology
+meta_description: Cross-document field conflicts and non-standard formats disrupt multilingual terminology checks. FastGPT memory truncation and variables keying trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing Education Credit Validation, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Continuing Education Training Hour Recognition: Handle Multilingual Materials and Terminology

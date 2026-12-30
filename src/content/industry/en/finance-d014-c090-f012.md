@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c090-f012
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Coatings and Ink
-meta_description: Model Integration and Configuration for Coatings and Ink Financial Report Analysis
+meta_title: FastGPT Model Configuration for Coatings & Ink
+meta_description: Production-grade FastGPT configuration for coatings and ink financial report analysis, covering unstructured document parsing, model gateway binding.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coatings & Ink Financial Report Analysis Workflows, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Coatings and Ink Financial Report Analysis

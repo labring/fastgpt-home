@@ -3,10 +3,11 @@ title: HTTP Integrations for School Teacher Training Credits: Manage Authorized 
 slug: /en/industry/education-d008-c013-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | HTTP | Access
-meta_description: Teacher Credits: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Teacher Credit API Integration
+meta_description: Field normalization, Bearer auth, pagination cursors, and false-success detection for FastGPT HTTP request nodes serving teacher training credit.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Teacher Training, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for School Teacher Training Credits: Manage Authorized Access and External Services

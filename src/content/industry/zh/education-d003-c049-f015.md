@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的问答受理与缺项补问：知识�
 slug: /zh/industry/education-d003-c049-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜知识检索·缺项补问
-meta_description: 围绕国际学生招生与学籍管理的问答受理与缺项补问，说明知识库检索与召回的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 国际学生招生问答检索召回：FastGPT参数调优与排障
+meta_description: 拆解招生简章、签证表与学籍异动单的跨表冲突，剖析FastGPTsearchMode、similarity与quoteMaxToken在混合检索中的裁剪权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 问答受理与缺项补问, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 国际学生招生与学籍管理的问答受理与缺项补问：知识库检索与召回

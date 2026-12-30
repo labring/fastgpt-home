@@ -3,10 +3,11 @@ title: 幼儿园安全防护与应急演练的问答受理与缺项补问：多�
 slug: /zh/industry/education-d003-c005-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园安全防护与应急演练｜多轮对话·缺项补问
-meta_description: 围绕幼儿园安全防护与应急演练的问答受理与缺项补问，说明多轮对话与提示词的配置前提与核对动作，结合安全隐患排查表、应急预案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园安全防护多轮对话：FastGPT记忆轮数与变量固化实战
+meta_description: 针对幼儿园安全隐患排查表与演练记录的多轮问答受理，剖析FastGPT记忆轮数截取与variables固化主键的权衡，给出跨单据冲突定位与回归验证的工程方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园安全防护与应急演练, 问答受理与缺项补问, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 幼儿园安全防护与应急演练的问答受理与缺项补问：多轮对话

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c012-f013
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Residential
-meta_description: Knowledge Base Retrieval and Recall for Residential Development Financing Daily Reports
+meta_title: FastGPT Knowledge Base Retrieval for Residential
+meta_description: Production FastGPT retrieval architecture for residential development financing daily reports, covering heterogeneous document noise, multi-path recall.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Residential Development Financing Daily Reports, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Residential Development Financing Daily Reports

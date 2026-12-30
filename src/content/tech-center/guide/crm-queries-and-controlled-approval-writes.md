@@ -4,11 +4,12 @@ slug: /zh/guide/crm-queries-and-controlled-approval-writes
 page_type: deep
 source: https://doc.fastgpt.cn/guide/build/workflow/nodes/http
 source_type: 深度场景内容
-meta_title: FastGPT工作流接入模型与CRM审批实操
-meta_description: 讲解FastGPT工作流接入既有模型、CRM查询与审批系统的实操方法，涵盖输入材料与字段契约定义、字段映射、受控写入及节点核对，助团队搭建可验证的智能业务流程。
+meta_title: FastGPT工作流接入模型与CRM审批接口实操
+meta_description: 详解FastGPT工作流连接既有模型、CRM查询与内部审批接口的实操路径，通过variables字段映射、表单确认与HTTP节点responseData回执实现受控业务写入。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-deep-04","article_id":"W22-deep-04-zh","language":"zh","content_type":"deep","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"crm-queries-and-controlled-approval-writes","source_file":"深度内容-W22/中文/W22-deep-04-zh.md","sha256":"eb4a16ca3e19b2d9ccb1b150275564ecdc7e67b753baf2fe302feeedbbceab14","meta_title":"FastGPT工作流接入模型与CRM审批实操","meta_description":"讲解FastGPT工作流接入既有模型、CRM查询与审批系统的实操方法，涵盖输入材料与字段契约定义、字段映射、受控写入及节点核对，助团队搭建可验证的智能业务流程。"},"editorial_notes":["**来源说明**：本文《把既有模型、CRM查询与审批系统接入FastGPT工作流：字段映射与受控写入实操》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 可视化工作流, CRM接口集成, 审批系统对接, HTTP请求节点, responseData
 ---
 
 # 把既有模型、CRM查询与审批系统接入FastGPT工作流：字段映射与受控写入实操

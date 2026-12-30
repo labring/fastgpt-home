@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for College Entrance Exam Application Eligibility:
 slug: /en/industry/education-d006-c051-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Tool Calls | Progress
-meta_description: Entrance Exam Eligibility: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Exam Eligibility Review
+meta_description: FastGPT tool-calling architecture for exam eligibility review: cross-table field conflicts, sandbox parsing limits, toolChoice and variables constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Eligibility Review, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for College Entrance Exam Application Eligibility: Track Progress and Check Statistics

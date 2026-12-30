@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的授权访问与对外服务：工作流编排
 slug: /zh/industry/education-d008-c066-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜工作流·授权访问
-meta_description: 围绕学术期刊来稿初审的授权访问与对外服务，说明工作流编排的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊来稿初审授权访问对外服务：FastGPT工作流编排
+meta_description: 拆解期刊初审中稿件、作者信息与查重报告的多源核对难题，剖析FastGPT工作流在确定性路由与交互挂起间的参数约束，给出日志定位与回归验证的工程方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 授权访问与对外服务, FastGPT工作流编排, variables, selectResult
 ---
 
 # 学术期刊来稿初审的授权访问与对外服务：工作流编排

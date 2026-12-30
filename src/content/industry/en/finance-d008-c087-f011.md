@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c087-f011
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Auto Parts Intelligent
-meta_description: Document Parsing and Chunking for Auto Parts Intelligent Due Diligence Reports
+meta_title: FastGPT Document Chunking for Automotive Parts
+meta_description: Production-grade FastGPT architecture guide for automotive parts due diligence document parsing, chunking, state management, and runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automotive Parts Intelligent Due Diligence Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Auto Parts Intelligent Due Diligence Reports

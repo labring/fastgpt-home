@@ -3,10 +3,11 @@ title: HTTP Integrations for Continuing Education Training Hour Recognition: Tra
 slug: /en/industry/education-d006-c038-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | HTTP | Progress
-meta_description: Continuing Education: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes for Credit Verification Records
+meta_description: Heterogeneous credit documents, FastGPT HTTP node auth and pagination constraints, responseData verification, and regression paths for false-success.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing-Education Credit Verification, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Continuing Education Training Hour Recognition: Track Progress and Check Statistics

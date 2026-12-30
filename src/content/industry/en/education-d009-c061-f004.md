@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Research Outcome Registration and Intellect
 slug: /en/industry/education-d009-c061-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Vector Indexes | Multilingual
-meta_description: Research IP: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Research IP Records
+meta_description: Chunking constraints for research registration forms and patent disclosures, FastGPT vector pipeline trade-offs across MONGODB_URI and PG_URL.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Research Output Registration and IP Management, FastGPT Vector Indexing, defaultToken, maxToken, enterprise RAG
 ---
 
 # Vector Models and Indexes for Research Outcome Registration and Intellectual Property: Handle Multilingual Materials and Terminology

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c119-f001
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Comprehensive
-meta_description: HTTP Interfaces and External Systems for Comprehensive Service Financing Daily Reports
+meta_title: HTTP Integration Architecture for FastGPT-Powered Daily
+meta_description: Production-grade FastGPT architecture guide for daily financing research workflows, covering heterogeneous document parsing, HTTP node trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, FastGPT-Powered Daily Financing Research Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Comprehensive Service Financing Daily Reports

@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的授权访问与对外服务：分享�
 slug: /zh/industry/education-d008-c054-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜分享嵌入·授权访问
-meta_description: 围绕自学考试考籍与毕业审核的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自学考试考籍与毕业审核：授权访问对外分享与嵌入
+meta_description: 聚焦考籍档案与毕业申请表跨源核对，拆解FastGPT分享链接的shareId、customUid、detail参数权衡，给出QPM限流与原文暴露的日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 自学考试考籍与毕业审核的授权访问与对外服务：分享与嵌入

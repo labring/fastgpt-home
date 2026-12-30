@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Pre-Departure Training and Over
 slug: /en/industry/education-d007-c047-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Chat Records | Review
-meta_description: Study Abroad Safety: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logging for Pre-Departure Safety Advisories
+meta_description: Covers FastGPT chat log auditing in enterprise workloads, detailing chatId constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training and Overseas Safety Advisories, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Pre-Departure Training and Overseas Safety: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: 培训机构招生咨询转化的材料起草与责任交接：工作流�
 slug: /zh/industry/education-d004-c043-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构招生咨询转化｜工作流·起草交接
-meta_description: 围绕培训机构招生咨询转化的材料起草与责任交接，说明工作流编排的配置前提与核对动作，结合招生简章、咨询记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT培训机构招生咨询转化：材料起草责任工作流编排
+meta_description: 聚焦招生简章、咨询记录与合同退费条款的多源冲突，拆解FastGPT工作流中variables类型契约、selectResult分支路由与responseData回写的工程约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构招生咨询转化, 材料起草与责任交接, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 培训机构招生咨询转化的材料起草与责任交接：工作流编排

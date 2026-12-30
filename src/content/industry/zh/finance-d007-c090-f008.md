@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c090-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 涂料油墨收益率的工具调用与插件
-meta_description: 涂料油墨收益率的工具调用与插件：涂料油墨收益率的工具调用与插件，涵盖配置与验证建议
-keywords: 涂料油墨、收益率与行情日报播报、工具调用与插件
+meta_title: 涂料油墨收益率行情日报播报：FastGPT工具调用插件
+meta_description: 围绕报价单、检测报告、财报与合规标准的跨页表头、印章遮挡、时序错位，拆解FastGPT工具调用链路、必填参数与沙盒权衡及日志回归方法。
+keywords: FastGPT, 涂料油墨, 收益率与行情日报播报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

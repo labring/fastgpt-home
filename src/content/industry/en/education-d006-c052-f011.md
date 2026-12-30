@@ -3,10 +3,11 @@ title: Database Connections and Operations for College Admissions and Applicatio
 slug: /en/industry/education-d006-c052-f011
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Databases | Progress
-meta_description: College Admissions: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT for Provincial Admissions: Cross-Table Record
+meta_description: FastGPT on-premises architecture for admissions batch reconciliation: MongoDB chunk storage, pgvector index lag, Redis queue locks, connection pool limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Provincial Admissions, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for College Admissions and Application Placement: Track Progress and Check Statistics

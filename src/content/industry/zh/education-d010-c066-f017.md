@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的部署运维与应用交接：部署与升级
 slug: /zh/industry/education-d010-c066-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜部署升级·运维交接
-meta_description: 围绕学术期刊来稿初审的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊来稿初审部署升级：FastGPT参数权衡与排障验证
+meta_description: 针对期刊初审多源单据核对与脏数据痛点，剖析FastGPT私有化部署升级中MONGODB_URI、PG_URL等参数制约，给出迁移顺序与日志排障验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 学术期刊来稿初审的部署运维与应用交接：部署与升级

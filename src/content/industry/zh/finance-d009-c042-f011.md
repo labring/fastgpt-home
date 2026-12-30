@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c042-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 品牌代运营研报检索的文档解析与分块
-meta_description: 品牌代运营研报检索的文档解析与分块：品牌代运营研报检索的文档解析与分块，涵盖配置与验证建议
-keywords: 品牌代运营、研报检索与问答、文档解析与分块
+meta_title: 品牌代运营研报检索问答：FastGPT文档解析分块
+meta_description: 围绕电商交易报表、社媒互动导出、月度品牌报表与平台规则文档，拆解多级表头、跨页表格、时区偏移及版本冲突下的FastGPT解析分块参数权衡与日志排障验证。
+keywords: FastGPT, 品牌代运营, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

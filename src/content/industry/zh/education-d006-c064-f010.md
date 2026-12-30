@@ -3,10 +3,11 @@ title: 高校实验室安全分级分类的进度记录与统计核对：引用�
 slug: /zh/industry/education-d006-c064-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 高校实验室安全分级分类｜引用溯源·进度核对
-meta_description: 围绕高校实验室安全分级分类的进度记录与统计核对，说明引用来源与溯源的配置前提与核对动作，结合实验室分级分类表、危险源清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校实验室分级分类溯源：FastGPT引用数组与参数权衡
+meta_description: 聚焦实验室分级分类表与危险源清单的跨表核对，剖析FastGPT检索节点quoteList引用数组与quoteMaxToken、limit的工程制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校实验室安全分级分类, 进度记录与统计核对, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 高校实验室安全分级分类的进度记录与统计核对：引用来源与溯源

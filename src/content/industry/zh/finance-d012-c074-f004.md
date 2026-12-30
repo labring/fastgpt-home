@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c074-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 教育服务营销内容的向量模型与索引
-meta_description: 教育服务营销内容的向量模型与索引：教育服务营销内容的向量模型与索引，涵盖配置与验证建议
-keywords: 教育服务、营销内容与获客、向量模型与索引
+meta_title: 教育服务｜FastGPT向量索引治理实践
+meta_description: 教育服务营销内容涉及研报、政策、课程与师资多源单据，向量模型与索引需处理跨页表头、废止条款与实体对齐冲突。FastGPT通过defaultToken与maxToken权衡召回粒度。
+keywords: FastGPT, 教育服务, 营销内容与获客, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

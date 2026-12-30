@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Course Selection, Timetables an
 slug: /en/industry/education-d005-c019-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Chat Records | Versions
-meta_description: Course Scheduling: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Chat Log Auditing for Course Scheduling
+meta_description: Engineering guide for FastGPT audit logs in course scheduling: cross-table field conflicts, chatId pagination constraints, log DB I/O trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Classroom Resource Allocation, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Course Selection, Timetables and Classroom Allocation: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Kindergarten Operations and Quality Se
 slug: /en/industry/education-d001-c006-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Reranking | Evidence
-meta_description: Kindergarten Quality: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Retrieval and Reranking for Evidence Queries
+meta_description: Covers FastGPT hybrid reranking in enterprise workloads, detailing similarity constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment Evidence Queries, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Kindergarten Operations and Quality Self-Assessment: Find Supporting Evidence

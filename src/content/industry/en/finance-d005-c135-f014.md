@@ -4,11 +4,12 @@ slug: /en/industry/finance-d005-c135-f014
 page_type: Industry scenario page
 article_section: Customer Service and Account Enquiries
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Account Issue Customer Service
-meta_description: Forms and Interactions for Account Issue Customer Service
+meta_title: FastGPT Architecture Guide for Account Services Customer
+meta_description: Production-grade FastGPT architecture guidance for account services customer support, covering heterogeneous field conflict risks, form state machine.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Account Services Customer Support Workflows, FastGPT Interactive Form Nodes, formInputResult, selectResult, enterprise RAG
 ---
 
 # Forms and Interactions for Account Issue Customer Service

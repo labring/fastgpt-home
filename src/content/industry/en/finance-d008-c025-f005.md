@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c025-f005
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Rural
-meta_description: Multi-turn Dialogue and Prompt Engineering for Rural Commercial Bank Intelligent Due Diligence Reports
+meta_title: FastGPT Architecture Guide for Agricultural Bank
+meta_description: Production FastGPT context boundary, variable binding, and policy version verification for agricultural bank intelligent due diligence workflows.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Agricultural Bank Intelligent Due Diligence Multi-Turn Dialogue, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Rural Commercial Bank Intelligent Due Diligence Reports

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d011-c027-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 功能入口终端内自然语言检索的工具调用与插件
-meta_description: 功能入口终端内自然语言检索的工具调用与插件：功能入口终端内自然语言检索的工具调用与插件，涵盖配置与验证建议
-keywords: 功能入口、终端内自然语言检索、工具调用与插件
+meta_title: 功能入口终端内自然语言检索：FastGPT工具调用插件
+meta_description: 围绕功能入口配置清单、数据集绑定表与终端查询日志，拆解字段混用、阈值错位、密钥脱敏等冲突，说明FastGPT工具调用参数权衡、沙盒边界及排障回归方法。
+keywords: FastGPT, 功能入口, 终端内自然语言检索, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

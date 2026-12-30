@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的异常追溯与人工复核：表单与交互
 slug: /zh/industry/education-d007-c066-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜表单交互·异常追溯
-meta_description: 围绕学术期刊来稿初审的异常追溯与人工复核，说明表单与交互的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊来稿初审异常追溯：表单交互与FastGPT参数工程
+meta_description: 聚焦学术期刊来稿初审中稿件、作者信息表、查重报告与初审意见的跨表核对冲突，剖析FastGPT表单输入节点formInput与formInputResult的输出边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 异常追溯与人工复核, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 学术期刊来稿初审的异常追溯与人工复核：表单与交互

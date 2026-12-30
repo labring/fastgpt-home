@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c105-f012
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Biologics Investment
-meta_description: Model Access and Configuration for Biologics Investment Research Knowledge Base Construction
+meta_title: FastGPT Biopharma Knowledge Base Model Architecture Guide
+meta_description: Production FastGPT architecture for biopharma investment research: model gateway routing, parameter constraints, document conflict handling.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Biopharma Investment Research Knowledge Bases, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Biologics Investment Research Knowledge Base Construction

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c144-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通信服务营销内容的工具调用与插件
-meta_description: 通信服务营销内容的工具调用与插件：通信服务营销内容的工具调用与插件，涵盖配置与验证建议
-keywords: 通信服务、营销内容与获客、工具调用与插件
+meta_title: 通信服务营销内容获客：FastGPT工具调用插件
+meta_description: 围绕运营商财报、频谱公告、基站日志与标准白皮书的跨源口径冲突，拆解FastGPT工具调用参数权衡、鉴权边界、沙盒限制及报文级排障验证路径。
+keywords: FastGPT, 通信服务, 营销内容与获客, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

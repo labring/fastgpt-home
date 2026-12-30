@@ -3,10 +3,11 @@ title: Context and Token Budgets for School Exam Question Setting and Grading: C
 slug: /en/industry/education-d002-c011-f002
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Context & Tokens | Checks
-meta_description: School Exams: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Budgets for Exam Material Review
+meta_description: Heterogeneous exam blueprints and scoring rubrics stress FastGPT context assembly: quoteMaxToken, messages history, maxResponse truncation, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Item Review and Discrepancy Localization in, FastGPT Context & Token Budget, messages, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for School Exam Question Setting and Grading: Compare Documents and Locate Differences

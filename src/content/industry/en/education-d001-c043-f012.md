@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Training Provider Admissions and Inquir
 slug: /en/industry/education-d001-c043-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Parsing | Evidence
-meta_description: Training Admissions: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Document Parsing and Chunking for Enrollment Queries
+meta_description: Engineering guide to FastGPT parsing and chunking for enrollment inquiry retrieval: heterogeneous source documents, chunkSplitter and chunkSize trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Inquiry Evidence Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Training Provider Admissions and Inquiry Follow-Up: Find Supporting Evidence

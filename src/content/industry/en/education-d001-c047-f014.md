@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Pre-Departure Training and Overse
 slug: /en/industry/education-d001-c047-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Model Setup | Evidence
-meta_description: Study Abroad Safety: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Advisory Evidence Retrieval
+meta_description: Model binding, chunk rebuild, and gateway verification for FastGPT evidence retrieval across pre-departure training decks, safety advisories.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training and Overseas Safety Advisory Evidence, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Pre-Departure Training and Overseas Safety: Find Supporting Evidence

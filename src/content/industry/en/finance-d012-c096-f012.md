@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c096-f012
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Coke Marketing Content
-meta_description: Model Access and Configuration for Coke Marketing Content
+meta_title: FastGPT Coke Marketing Model Gateway Configuration Guide
+meta_description: Production FastGPT configuration for coke settlement, port quote, and procurement ledger workflows, covering model channel binding, index rebuild rules.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coke Marketing Document Workflows, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Coke Marketing Content

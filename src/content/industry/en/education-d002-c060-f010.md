@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Research Project Annual Progress an
 slug: /en/industry/education-d002-c060-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Citations | Checks
-meta_description: Research Progress: review citations for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Traceability for Annual Research Progress
+meta_description: Cross-table field conflicts and non-standard formats in annual progress and acceptance review: FastGPT quoteList provenance, quoteMaxToken and limit.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Research Progress and Acceptance Materials, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Research Project Annual Progress and Acceptance: Compare Documents and Locate Differences

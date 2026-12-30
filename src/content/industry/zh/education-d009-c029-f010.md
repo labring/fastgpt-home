@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的多语资料与术语处理：引�
 slug: /zh/industry/education-d009-c029-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜引用溯源·多语术语
-meta_description: 围绕职业院校人才培养方案制定的多语资料与术语处理，说明引用来源与溯源的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校人才培养方案制定：多语资料术语引用溯源
+meta_description: 聚焦人才培养方案与岗位能力分析表的多语术语溯源，拆解FastGPT检索节点quoteList空数组、quoteMaxToken截断与limit配比权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 多语资料与术语处理, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 职业院校人才培养方案制定的多语资料与术语处理：引用来源与溯源

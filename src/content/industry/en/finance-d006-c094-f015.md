@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c094-f015
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of Refining and Chemical Investment
-meta_description: Deployment and Upgrade of Refining and Chemical Investment Research Knowledge Base
+meta_title: FastGPT Refining Research Knowledge Base Deployment Guide
+meta_description: Production-grade FastGPT architecture for refining investment research knowledge bases, covering heterogeneous field conflict resolution, private cluster.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Refining Investment Research Knowledge Bases, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade of Refining and Chemical Investment Research Knowledge Base

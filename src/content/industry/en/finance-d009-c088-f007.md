@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c088-f007
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Oilfield Service Engineering
-meta_description: Workflow Orchestration for Oilfield Service Engineering Research Report Retrieval
+meta_title: FastGPT Workflow Orchestration for Oilfield Service
+meta_description: Production-grade FastGPT workflow design for oilfield research retrieval, covering entity alignment conflicts, DAG state persistence, release verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Oilfield Service Engineering Research Retrieval, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Oilfield Service Engineering Research Report Retrieval

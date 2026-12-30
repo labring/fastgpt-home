@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c093-f004
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Game Financial Report
-meta_description: Vector Models and Indexing for Game Financial Report Analysis
+meta_title: FastGPT Vector Index Guide for Game Earnings RAG
+meta_description: Production FastGPT architecture guide for game investment research knowledge bases, covering heterogeneous document field conflicts, index sync chains.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Game Earnings Report Analysis, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Game Financial Report Analysis

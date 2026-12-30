@@ -3,10 +3,11 @@ title: Workflow Orchestration for Academic Journal Business Partnerships: Mainta
 slug: /en/industry/education-d005-c070-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Workflows | Versions
-meta_description: Journal Partnerships: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Version Chains for Journal Cooperation Records
+meta_description: FastGPT field-level version chains, deterministic DAG branching, and runtime log verification for journal cooperation agreements, ad review forms.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Business Cooperation Workflows on FastGPT, FastGPT Workflow Orchestration, selectResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Academic Journal Business Partnerships: Maintain Document Versions and Changes

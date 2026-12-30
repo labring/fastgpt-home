@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c133-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 证券智能尽调报告的知识库检索与召回
-meta_description: 证券智能尽调报告的知识库检索与召回：证券智能尽调报告的知识库检索与召回，涵盖配置与验证建议
-keywords: 证券、智能尽调报告、知识库检索与召回
+meta_title: 证券智能尽调报告：FastGPT知识库召回
+meta_description: 围绕定期报告、临时公告、研报、监管文件与行情快照，解析多源字段冲突、时序错位及FastGPT检索参数权衡、日志排障与回归核验，详解知识库检索与召回参数约束与日志核验路径。
+keywords: FastGPT, 证券, 智能尽调报告, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

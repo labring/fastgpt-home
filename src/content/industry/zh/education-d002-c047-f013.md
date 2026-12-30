@@ -3,10 +3,11 @@ title: 留学行前培训与境外安全提醒的材料核对与差异定位：�
 slug: /zh/industry/education-d002-c047-f013
 page_type: 行业问题页
 application_area: education
-meta_title: 留学行前培训与境外安全提醒｜文件权限·材料核对
-meta_description: 围绕留学行前培训与境外安全提醒的材料核对与差异定位，说明权限与数据隔离的配置前提与核对动作，结合行前培训课件、安全提示清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT留学行前培训与境：权限数据隔离实操
+meta_description: 留学行前培训材料核对面临扫描印章、跨页表头与异构时序差等脏数据，FastGPT 以 teamId 与 tmbId 文件级鉴权过滤召回。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 留学行前培训与境外安全提醒, 材料核对与差异定位, FastGPT权限数据隔离, teamId, tmbId
 ---
 
 # 留学行前培训与境外安全提醒的材料核对与差异定位：权限隔离

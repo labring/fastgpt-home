@@ -3,10 +3,11 @@ title: Workflow Orchestration for Exam Organization and Misconduct Handling: Com
 slug: /en/industry/education-d002-c039-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Workflows | Checks
-meta_description: Exam Administration: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Exam Material
+meta_description: FastGPT workflow orchestration for exam material reconciliation: cross-source field conflicts, DAG state machine contracts, component verification matrix.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Material Reconciliation and Discrepancy Localization, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Exam Organization and Misconduct Handling: Compare Documents and Locate Differences

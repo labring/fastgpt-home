@@ -3,10 +3,11 @@ title: 企业新员工入职培训的材料起草与责任交接：模型接入�
 slug: /zh/industry/education-d004-c040-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 企业新员工入职培训｜模型配置·起草交接
-meta_description: 围绕企业新员工入职培训的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合入职培训计划、课程签到表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业新员工入职培训：材料起草责任模型接入配置
+meta_description: 聚焦入职培训计划、签到表与试用期评估表的多源字段冲突，拆解FastGPT五类模型绑定与参数制约，给出私有化部署下toolChoice兼容性排障与索引重建验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业新员工入职培训, 材料起草与责任交接, FastGPT模型接入配置, maxContext, quoteMaxToken
 ---
 
 # 企业新员工入职培训的材料起草与责任交接：模型接入与配置

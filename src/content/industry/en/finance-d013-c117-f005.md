@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c117-f005
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Textile
-meta_description: Multi-turn Dialogue and Prompt Engineering for Textile Manufacturing Financing Daily Reports
+meta_title: FastGPT Textile Financing Daily Report Context Architecture
+meta_description: Production FastGPT guidance for textile financing daily reports: cross-document field conflicts, multi-turn context truncation, structured variable.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Textile Manufacturing Financing Daily Reports on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Textile Manufacturing Financing Daily Reports

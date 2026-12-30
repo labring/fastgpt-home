@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c089-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 油气开采融资日报的文档解析与分块
-meta_description: 油气开采融资日报的文档解析与分块：油气开采融资日报的文档解析与分块，涵盖配置与验证建议
-keywords: 油气开采、融资日报、文档解析与分块
+meta_title: 油气开采融资日报：FastGPT文档解析分块
+meta_description: 围绕钻井日志、地质报告、传感器监测与生产台账，解析跨页表头、印章遮挡、时序错位和单位混用，结合FastGPT分块参数、三态索引与日志核验控制融资日报风险。
+keywords: FastGPT, 油气开采, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

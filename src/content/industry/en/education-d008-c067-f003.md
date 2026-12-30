@@ -3,10 +3,11 @@ title: Sharing and Embedding for Peer Review Organization: Manage Authorized Acc
 slug: /en/industry/education-d008-c067-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Sharing & Embeds | Access
-meta_description: Peer Review: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links and Embedding Architecture Guide
+meta_description: FastGPT field conflicts and non-standard payload parsing across peer review systems, shareId and customUid permission boundaries, embedding constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Organizations, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Peer Review Organization: Manage Authorized Access and External Services

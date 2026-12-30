@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c010-1
 page_type: 行业作业环节页
 article_section: 证券投行
 is_part_of: FastGPT 技术中心
-meta_title: 企业资产证券化 ABS的对基础资产逐项/抽样核验真实性、权属：哪一部分能交给系统
-meta_description: 企业资产证券化 ABS的对基础资产逐项/抽样核验真实性、权属：哪一部分能交给系统
-keywords: 企业资产证券化 ABS、证券投行、环节1
+meta_title: ABS基础资产核验工作流：FastGPT编排与参数契约
+meta_description: 拆解ABS基础资产逐项核验中跨表字段冲突与扫描件解析难题，剖析FastGPT工作流状态机、variables类型契约与selectResult分支路由的工程权衡。
+keywords: FastGPT, 企业资产证券化 ABS, 对基础资产逐项/抽样核验真实性、权属, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

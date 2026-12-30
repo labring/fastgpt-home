@@ -4,11 +4,12 @@ slug: /en/industry/finance-d002-c054-f008
 page_type: Industry scenario page
 article_section: Unified AI Platform and Multi-App Orchestration
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Multi-App Routing Unified AI
-meta_description: Tool Calling and Plugins for Multi-App Routing Unified AI Platform
+meta_title: FastGPT Tool Calling and Plugin Architecture
+meta_description: Covers field heterogeneity, parameter constraints, pre-release verification, and fault regression for FastGPT tool calling in multi-application routing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Application Routing Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Multi-App Routing Unified AI Platform

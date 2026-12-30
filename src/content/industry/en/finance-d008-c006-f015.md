@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c006-f015
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Traditional Chinese Medicine
-meta_description: Deployment and Upgrade for Traditional Chinese Medicine Intelligent Due Diligence Reports
+meta_title: FastGPT Deployment and Upgrade Guide for Traditional
+meta_description: Covers FastGPT deployment & upgrades in enterprise workloads, detailing OpenSandbox constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Traditional Chinese Medicine Due Diligence Workflows, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Traditional Chinese Medicine Intelligent Due Diligence Reports

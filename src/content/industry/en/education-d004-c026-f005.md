@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Degree Awards and Certificate Inf
 slug: /en/industry/education-d004-c026-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Conversation | Handover
-meta_description: Degree Certificates: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Degree Conferral Prompt Assembly Guide
+meta_description: Field conflicts across degree forms, memory truncation, variables pinning, and log verification for FastGPT prompt assembly in degree conferral.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral and Certificate Reporting on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Degree Awards and Certificate Information Reporting: Draft Materials and Hand Over Responsibilities

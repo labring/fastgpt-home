@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c095-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Share and Embed for Thermal Utility Yield Data
-meta_description: Share and Embed for Thermal Utility Yield Data
+meta_title: FastGPT Sharing & Embedding for Heat Yield Daily Reports
+meta_description: Production-grade FastGPT architecture guide for heat yield daily report sharing, covering cross-source draft conflicts, shareId/customUid access controls.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Heat Yield Daily Reports, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Share and Embed for Thermal Utility Yield Data

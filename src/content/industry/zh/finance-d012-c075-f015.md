@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c075-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 整车营销内容的部署与升级
-meta_description: 整车营销内容的部署与升级：整车营销内容的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 整车、营销内容与获客、部署与升级
+meta_title: 整车营销内容部署升级：多源公告解析与FastGPT迁移
+meta_description: 面向车企公告、工信部参数表、测试报告与财报，拆解FastGPT跨页表头、续航口径冲突及配置代码错配，结合私有化镜像、队列锁与快照回滚完成升级核验。
+keywords: FastGPT, 整车, 营销内容与获客, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

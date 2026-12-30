@@ -3,10 +3,11 @@ title: 本科培养方案修订的材料起草与责任交接：表单与交互
 slug: /zh/industry/education-d004-c018-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 本科培养方案修订｜表单交互·起草交接
-meta_description: 围绕本科培养方案修订的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合培养方案、课程大纲确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科培养方案修订表单交互：FastGPT工作流挂起恢复与校验
+meta_description: 聚焦培养方案修订中课程矩阵与学分结构表跨表冲突，拆解FastGPT表单节点挂起恢复机制与formInputResult传递边界，详解表单与交互参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科培养方案修订, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 本科培养方案修订的材料起草与责任交接：表单与交互

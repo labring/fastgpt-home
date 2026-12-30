@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c052-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 多元控股财报分析的文档解析与分块
-meta_description: 多元控股财报分析的文档解析与分块：多元控股财报分析的文档解析与分块，涵盖配置与验证建议
-keywords: 多元控股、财报分析与报告生成、文档解析与分块
+meta_title: 多元控股财报分析报告生成：FastGPT文档解析分块
+meta_description: 覆盖子公司报表、合并报表、监管批复与跨板块研报，解析FastGPT跨页表头、印章遮挡、版本并存和时间戳错位，权衡chunkSize与chunkSplitter并核验三态索引。
+keywords: FastGPT, 多元控股, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

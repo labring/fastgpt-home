@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c128-f005
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Shipping
-meta_description: Multi-turn Dialogue and Prompt Engineering for Shipping Port Marketing Content
+meta_title: FastGPT Multi-Turn Dialogue for Port Shipping Marketing
+meta_description: Production FastGPT architecture guide for port marketing multi-turn workflows: cross-source ETA, manifest, and policy data conflicts, memory truncation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Shipping Port Marketing Content, FastGPT Multi-Turn Prompts, chatId, messages, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Shipping Port Marketing Content

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for College Admissions and Application Placement
 slug: /en/industry/education-d006-c052-f015
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Retrieval | Progress
-meta_description: College Admissions: review retrieval for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Admissions Enrollment
+meta_description: Cross-table field conflicts and batch metadata misalignment degrade FastGPT retrieval in admissions enrollment. Parameter constraints, verification matrix.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Enrollment Knowledge Bases, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for College Admissions and Application Placement: Track Progress and Check Statistics

@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Compulsory Education Dropout Prev
 slug: /en/industry/education-d004-c009-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Model Setup | Handover
-meta_description: Dropout Prevention: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Dropout Prevention Records
+meta_description: FastGPT model gateway configuration for dropout prevention: five-model role isolation, context window trade-offs, indexed rebuild, and log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout Prevention, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Compulsory Education Dropout Prevention: Draft Materials and Hand Over Responsibilities

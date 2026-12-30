@@ -3,10 +3,11 @@ title: 培训机构教务排课与消课的材料起草与责任交接：分享�
 slug: /zh/industry/education-d004-c044-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构教务排课与消课｜分享嵌入·起草交接
-meta_description: 围绕培训机构教务排课与消课的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合课表、消课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT培训机构教务排课与消课：材料起草责任分享与嵌入
+meta_description: 聚焦课表、消课记录、调课申请与教师课酬表的跨表核对，剖析FastGPT分享嵌入中shareId、customUid、chatId与detail的权限权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构教务排课与消课, 材料起草与责任交接, FastGPT分享与嵌入, chatId, shareId
 ---
 
 # 培训机构教务排课与消课的材料起草与责任交接：分享与嵌入

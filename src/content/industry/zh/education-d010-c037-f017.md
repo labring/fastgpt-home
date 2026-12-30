@@ -3,10 +3,11 @@ title: 职业培训补贴申领的部署运维与应用交接：部署与升级
 slug: /zh/industry/education-d010-c037-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 职业培训补贴申领｜部署升级·运维交接
-meta_description: 围绕职业培训补贴申领的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合培训开班备案、签到记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业培训补贴申领部署运维应用交接：FastGPT私有部署升级
+meta_description: 聚焦开班备案、签到记录与补贴申请表的多源核对，剖析FastGPT私有化集群跨版本升级中主服务、插件与OpenSandbox的版本对齐。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业培训补贴申领, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 职业培训补贴申领的部署运维与应用交接：部署与升级

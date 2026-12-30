@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的多语资料与术语处理：检�
 slug: /zh/industry/education-d009-c015-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜知识检索·多语术语
-meta_description: 围绕中小学心理健康筛查与转介的多语资料与术语处理，说明知识库检索与召回的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学心理筛查转介多语术语检索召回与FastGPT参数调优
+meta_description: 针对心理筛查方案、访谈记录与转介单的多语术语检索，剖析FastGPTsearchMode、similarity、limit与quoteMaxToken的权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 多语资料与术语处理, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 中小学心理健康筛查与转介的多语资料与术语处理：检索召回

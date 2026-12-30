@@ -3,10 +3,11 @@ title: Forms and User Interaction for Training Provider Scheduling and Lesson Re
 slug: /en/industry/education-d003-c044-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Forms | Intake
-meta_description: Training Schedules: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Intake for Tutoring Scheduling and Deduction
+meta_description: FastGPT cross-table field conflicts in tutoring scheduling and deduction intake, formInput suspension and resume state machine, downstream validation nodes.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Tutoring Scheduling and Attendance Deduction, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Training Provider Scheduling and Lesson Records: Handle Questions and Collect Missing Information

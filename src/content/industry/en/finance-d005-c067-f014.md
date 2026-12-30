@@ -4,11 +4,12 @@ slug: /en/industry/finance-d005-c067-f014
 page_type: Industry scenario page
 article_section: Customer Service and Account Enquiries
 is_part_of: FastGPT Tech Center
-meta_title: Form and Interaction for Complaint Ticket Customer Service
-meta_description: Form and Interaction for Complaint Ticket Customer Service
+meta_title: FastGPT Form and Interaction Architecture for Insurance
+meta_description: Production FastGPT workflow guidance for insurance complaint intake: multi-source document key alignment, form state machine boundaries, field validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Insurance Complaint Ticket Processing, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Form and Interaction for Complaint Ticket Customer Service

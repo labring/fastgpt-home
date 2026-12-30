@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c004-f015
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Specialized Equipment Financing
-meta_description: Deployment and Upgrade for Specialized Equipment Financing Daily Reports
+meta_title: FastGPT Deployment & Upgrades for Specialized Equipment
+meta_description: Production-grade FastGPT architecture guide for specialized equipment financing daily reports, covering multi-source document parsing, private cluster.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Specialized Equipment Financing Daily Reports, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Specialized Equipment Financing Daily Reports

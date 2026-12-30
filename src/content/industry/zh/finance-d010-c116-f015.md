@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d010-c116-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 竞对报价竞价的部署与升级
-meta_description: 竞对报价竞价的部署与升级：竞对报价竞价的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 竞对报价、竞价与投标报告、部署与升级
+meta_title: 竞对报价竞价投标报告：FastGPT私有部署升级
+meta_description: 围绕招标公告、中标公示、竞对分项报价与第三方接口数据，梳理跨页表头、主体别名、含税口径冲突下的 FastGPT 私有化部署、镜像对齐、迁移顺序与日志核验方法。
+keywords: FastGPT, 竞对报价, 竞价与投标报告, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

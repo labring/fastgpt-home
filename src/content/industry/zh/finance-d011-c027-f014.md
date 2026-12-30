@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d011-c027-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 功能入口终端内自然语言检索的表单与交互
-meta_description: 功能入口终端内自然语言检索的表单与交互：功能入口终端内自然语言检索的表单与交互，涵盖配置与验证建议
-keywords: 功能入口、终端内自然语言检索、表单与交互
+meta_title: 功能入口终端内自然语言检索：FastGPT表单交互编排
+meta_description: 围绕功能入口配置清单、数据集绑定表与检索日志，解析字段错位、密钥脱敏、阈值口径冲突，结合FastGPT表单节点状态机权衡及报文核验方法。
+keywords: FastGPT, 功能入口, 终端内自然语言检索, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

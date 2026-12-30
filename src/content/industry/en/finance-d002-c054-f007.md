@@ -4,11 +4,12 @@ slug: /en/industry/finance-d002-c054-f007
 page_type: Industry scenario page
 article_section: Unified AI Platform and Multi-App Orchestration
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Multi-App Routing Unified AI
-meta_description: Workflow Orchestration for Multi-App Routing Unified AI Platform
+meta_title: FastGPT Multi-App Routing Workflow Architecture Guide
+meta_description: Covers field conflict resolution, DAG state machine trade-offs, runtime verification matrices, and fault localization for FastGPT-powered multi-application.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Application Routing, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Multi-App Routing Unified AI Platform

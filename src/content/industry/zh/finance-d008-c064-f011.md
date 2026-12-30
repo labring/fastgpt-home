@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c064-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 影视院线智能尽调报告的文档解析与分块
-meta_description: 影视院线智能尽调报告的文档解析与分块：影视院线智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 影视院线、智能尽调报告、文档解析与分块
+meta_title: 影视院线智能尽调报告：FastGPT文档解析分块
+meta_description: 围绕院线运营报表、票房导出表、排期日志与备案公示，拆解跨页表头、印章遮挡、编码错列和时点错位，结合 FastGPT 分块参数、索引状态与日志核验给出工程方案。
+keywords: FastGPT, 影视院线, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

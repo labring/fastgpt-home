@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Initial Review of Academic Journal Submissions
 slug: /en/industry/education-d006-c066-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Tool Calls | Progress
-meta_description: Journal Submissions: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Manuscript Review Reconciliation
+meta_description: Engineering guide to FastGPT tool calling and plugins for manuscript initial-review reconciliation: cross-table field conflicts, sandbox boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Manuscript Initial-Review Progress Logging and Statistica, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Initial Review of Academic Journal Submissions: Track Progress and Check Statistics

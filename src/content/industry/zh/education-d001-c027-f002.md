@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的业务依据查询：上下文 
 slug: /zh/industry/education-d001-c027-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜上下文·依据查询
-meta_description: 围绕高校就业签约与毕业去向统计的业务依据查询，说明上下文与 token的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校就业签约与毕：上下文与Token实操
+meta_description: 高校就业签约统计中，就业协议书与去向登记表跨源核验面临扫描件、跨页表头与系统时序差。FastGPT以maxContext、quoteMaxToken，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 业务依据查询, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 高校就业签约与毕业去向统计的业务依据查询：上下文 token

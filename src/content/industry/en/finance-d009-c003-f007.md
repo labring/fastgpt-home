@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c003-f007
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Professional Chain Industry
-meta_description: Workflow Orchestration for Professional Chain Industry Research Report Retrieval
+meta_title: FastGPT Workflow Guide for Chain Retail Research Retrieval
+meta_description: Production FastGPT workflow design for chain retail research retrieval: resolve field drift, time conflicts, DAG state contracts, runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chain Retail Research Report Retrieval on FastGPT, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Professional Chain Industry Research Report Retrieval

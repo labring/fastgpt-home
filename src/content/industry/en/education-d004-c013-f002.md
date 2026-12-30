@@ -3,10 +3,11 @@ title: Context and Token Budgets for School Teacher Training Credits: Draft Mate
 slug: /en/industry/education-d004-c013-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Context & Tokens | Handover
-meta_description: Teacher Credits: review context & tokens for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Token Budgets for Teacher Credit Reconciliation
+meta_description: Engineering guide for FastGPT token budgeting in teacher credit reconciliation: cross-document conflicts, quoteMaxToken and maxResponse trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Teacher Training, FastGPT Context & Token Budget, maxContext, messages, enterprise RAG
 ---
 
 # Context and Token Budgets for School Teacher Training Credits: Draft Materials and Hand Over Responsibilities

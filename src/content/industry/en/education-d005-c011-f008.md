@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Exam Question Setting and Grading: Main
 slug: /en/industry/education-d005-c011-f008
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Workflows | Versions
-meta_description: School Exams: review workflows for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Versioning for Exam Design and Grading
+meta_description: Field-level version drift across item specification tables, grading rubrics, and curriculum standards, with FastGPT DAG state machines, type contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Item Design and Grading Document Versioning, FastGPT Workflow Orchestration, formInputResult, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Exam Question Setting and Grading: Maintain Document Versions and Changes

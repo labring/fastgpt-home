@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c029-2
 page_type: 行业作业环节页
 article_section: 保险
 is_part_of: FastGPT 技术中心
-meta_title: 寿险理赔的核实受益权、身份、告知及事故证明材料：哪一部分能交给系统
-meta_description: 寿险理赔的核实受益权、身份、告知及事故证明材料：哪一部分能交给系统：寿险理赔的核实受益权、身份、告知及事故证明材料：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 寿险理赔、保险、环节2
+meta_title: 寿险理赔材料核验工作流编排：FastGPT参数边界与排障
+meta_description: 寿险理赔材料核验涉及多源异构单据与跨表冲突，FastGPT工作流以确定性分支与变量契约约束路由，本文剖析参数权衡、节点校验与日志排障路径。
+keywords: FastGPT, 寿险理赔, 核实受益权、身份、告知及事故证明材料, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 研究生招生复试录取的材料起草与责任交接：引用来源�
 slug: /zh/industry/education-d004-c024-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生招生复试录取｜引用溯源·起草交接
-meta_description: 围绕研究生招生复试录取的材料起草与责任交接，说明引用来源与溯源的配置前提与核对动作，结合复试方案、考生成绩表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生复试材料起草溯源：FastGPT引用数组与参数权衡
+meta_description: 围绕研究生招生复试录取材料起草与责任交接核心单据与跨表冲突，剖析FastGPT在quoteList与similarity上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生招生复试录取, 材料起草与责任交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 研究生招生复试录取的材料起草与责任交接：引用来源与溯源

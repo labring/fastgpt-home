@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for School Teacher Training Credits
 slug: /en/industry/education-d010-c013-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Chat Records | Operations
-meta_description: Teacher Credits: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Teacher Credit Management
+meta_description: Cross-source credit verification on FastGPT: chatId pagination, total message accounting, detail and responseChatItemId traceability, MONGODB_URI log-store.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Credit Management on FastGPT, FastGPT Chat Log Auditing, chatId, total, enterprise RAG
 ---
 
 # Conversation Records and Traceability for School Teacher Training Credits: Coordinate Operations and Application Handover

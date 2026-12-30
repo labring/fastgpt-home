@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c031-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化学制药研报检索的模型接入与配置
-meta_description: 化学制药研报检索的模型接入与配置：化学制药研报检索的模型接入与配置，涵盖配置与验证建议
-keywords: 化学制药、研报检索与问答、模型接入与配置
+meta_title: 化学制药研报检索问答：FastGPT模型接入配置
+meta_description: 围绕CSR、专利权利要求、药典各论与药企年报的跨页表格、结构式图片、版本并存及状态冲突，拆解FastGPT五类模型绑定、上下文与引用参数权衡、私有化部署边界及日志排障回归。
+keywords: FastGPT, 化学制药, 研报检索与问答, FastGPT模型接入配置, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

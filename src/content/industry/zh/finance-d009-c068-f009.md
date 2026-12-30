@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c068-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 投资平台研报检索的引用来源与溯源
-meta_description: 投资平台研报检索的引用来源与溯源：投资平台研报检索的引用来源与溯源，涵盖配置与验证建议
-keywords: 投资平台、研报检索与问答、引用来源与溯源
+meta_title: 投资平台研报检索问答：FastGPT引用溯源
+meta_description: 围绕行业研报、定期报告、统计数据集与即时点评，解析FastGPT跨表口径冲突、quoteList空数组阻断、quoteMaxToken与limit配比及API detail溯源核验。
+keywords: FastGPT, 投资平台, 研报检索与问答, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

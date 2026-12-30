@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Corporate Sales and Product Training: 
 slug: /en/industry/education-d002-c042-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Permissions | Checks
-meta_description: Sales Training: review permissions for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Permission Isolation for Sales Training Verification
+meta_description: Field conflicts in multi-source sales training documents challenge naive verification. FastGPTs teamId/tmbId isolation, file-level filtering.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Training Material Verification, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Corporate Sales and Product Training: Compare Documents and Locate Differences

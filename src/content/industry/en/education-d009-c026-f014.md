@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Degree Awards and Certificate Inf
 slug: /en/industry/education-d009-c026-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Model Setup | Multilingual
-meta_description: Degree Certificates: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Configuration for Multilingual Degree
+meta_description: Engineering guide for binding FastGPT model types to degree conferral workflows: parameter constraints, private gateway limits, index rebuild triggers.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Degree Conferral and Certificate Reporting, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Degree Awards and Certificate Information Reporting: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的问答受理与缺项补问：工具调�
 slug: /zh/industry/education-d003-c022-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜工具调用·缺项补问
-meta_description: 围绕学生奖助贷与困难认定的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生奖助贷与困难认定：问答受理缺项工具调用插件
+meta_description: 聚焦困难认定表与贷款回执核验，剖析FastGPT工具调用节点必填锁与动态鉴权权衡，给出多源单据冲突排障与回归验证路径，详解工具调用与插件参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 学生奖助贷与困难认定的问答受理与缺项补问：工具调用与插件

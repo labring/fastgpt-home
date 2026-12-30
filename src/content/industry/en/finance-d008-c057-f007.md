@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c057-f007
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Small Home Appliance Intelligent
-meta_description: Workflow Orchestration for Small Home Appliance Intelligent Due Diligence Reports
+meta_title: FastGPT Workflow Orchestration for Small Home Appliance
+meta_description: Production-grade FastGPT architecture guide for small home appliance due diligence, covering heterogeneous document field mismatch, DAG state machine.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Small Home Appliance Intelligent Due Diligence, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Small Home Appliance Intelligent Due Diligence Reports

@@ -4,11 +4,12 @@ slug: /zh/compare/report-section-drafts-vs-formatted-delivery
 page_type: matrix
 source: https://doc.fastgpt.cn/guide/build/workflow/nodes/text_editor
 source_type: 深度场景内容
-meta_title: 工作流结构化章节初稿与正式版式报告交付链路分工对照
-meta_description: 选型先划定边界：运营日报周报月报取数回写用结构化报告链路，按模板撰写章节用章节成稿链路，两类链路可在同一应用衔接，字段责任与验收口径需分开。
+meta_title: FastGPT工作流结构化章节初稿与正式版式报告对照
+meta_description: 划分FastGPT工作流在企业周报月报与业务报告中的两段职责：结构化报告链路负责内部接口取数与固定字段回写，章节成稿链路依据quoteList材料按模板成文并衔接外部排版。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-matrix-10","article_id":"W22-matrix-10-zh","language":"zh","content_type":"matrix","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"report-section-drafts-vs-formatted-delivery","source_file":"决策矩阵-W22/中文/W22-matrix-10-zh.md","sha256":"634f1f53c54857fe64a4524c758fafbfe5afc7398dc22b46670ed9e2cbe6a8f3","meta_title":"工作流结构化章节初稿与正式版式报告交付链路分工对照","meta_description":"选型先划定边界：运营日报周报月报取数回写用结构化报告链路，按模板撰写章节用章节成稿链路，两类链路可在同一应用衔接，字段责任与验收口径需分开。"},"editorial_notes":["**来源说明**：本文《工作流结构化章节初稿生成与正式版式报告成稿交付的链路分工对照》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 报告自动生成工作流, 结构化章节初稿, 版式报告交付, AI工作流, 企业报告模板
 ---
 
 # 工作流结构化章节初稿生成与正式版式报告成稿交付的链路分工对照

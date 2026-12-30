@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c145-f009
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Telecommunications
-meta_description: Citation Sources and Traceability for Telecommunications Equipment Financial Report Analysis
+meta_title: FastGPT Citation Traceability for Telecom Equipment
+meta_description: Production-grade FastGPT architecture guide for telecom equipment financial report analysis, covering cross-page OCR conflicts, quoteList traceability.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Telecom Equipment Financial Report Analysis, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Telecommunications Equipment Financial Report Analysis

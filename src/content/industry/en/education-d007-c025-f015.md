@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Graduate Education Process Management: Trace
 slug: /en/industry/education-d007-c025-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Retrieval | Review
-meta_description: Graduate Education: review retrieval for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Graduate Training Anomaly Tracing
+meta_description: Heterogeneous graduate training documents, FastGPT multi-route retrieval trade-offs across searchMode, similarity, limit, usingReRank and quoteMaxToken.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Process Anomaly Tracing and Manual, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Graduate Education Process Management: Trace Exceptions and Review Results

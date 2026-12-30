@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c005-f001
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Personal Care
-meta_description: HTTP Interfaces and External Systems for Personal Care Product Research Report Retrieval
+meta_title: FastGPT HTTP Integration Architecture for Personal Care
+meta_description: Production-grade FastGPT integration guide for personal care research retrieval: covers heterogeneous document conflict resolution, HTTP node and OpenAPI.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Personal Care Product Research Retrieval, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Personal Care Product Research Report Retrieval

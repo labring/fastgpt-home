@@ -3,10 +3,11 @@ title: Workflow Orchestration for Laboratory Hazardous Chemical Purchasing and R
 slug: /en/industry/education-d009-c065-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | Workflows | Multilingual
-meta_description: Lab Chemicals: review workflows for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Multilingual Hazardous
+meta_description: Field conflicts and multilingual terminology drift across procurement, inventory, and usage records; FastGPT DAG state machine contracts, variables typing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Hazardous Chemical Procurement and Ledger Terminology, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Laboratory Hazardous Chemical Purchasing and Records: Handle Multilingual Materials and Terminology

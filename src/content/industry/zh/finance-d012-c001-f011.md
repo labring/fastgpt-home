@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c001-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: IT 服务营销内容的文档解析与分块
-meta_description: IT 服务营销内容的文档解析与分块：IT 服务营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: IT 服务、营销内容与获客、文档解析与分块
+meta_title: IT 服务营销内容获客：FastGPT文档解析分块
+meta_description: 围绕IT 服务营销内容与获客核心单据与跨表冲突，剖析FastGPT在parsed与indexing上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, IT 服务, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

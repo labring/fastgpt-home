@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c052-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 多元控股智能尽调报告的文档解析与分块
-meta_description: 多元控股智能尽调报告的文档解析与分块：多元控股智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 多元控股、智能尽调报告、文档解析与分块
+meta_title: 多元控股智能尽调报告：FastGPT文档解析分块
+meta_description: 针对多元控股尽调中子公司报表跨页表头错位、监管扫描件印章遮挡、研报实体混用等痛点，剖析FastGPT分块参数与三态索引机制，给出日志核验与排障路径。
+keywords: FastGPT, 多元控股, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

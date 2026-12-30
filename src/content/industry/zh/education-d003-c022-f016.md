@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的问答受理与缺项补问：表单与�
 slug: /zh/industry/education-d003-c022-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜表单交互·缺项补问
-meta_description: 围绕学生奖助贷与困难认定的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生奖助贷表单交互：FastGPT缺项补问与跨表核验工程
+meta_description: 围绕学生奖助贷与困难认定问答受理与缺项补问核心单据与跨表冲突，剖析FastGPT在formInput与formInputResult上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 问答受理与缺项补问, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 学生奖助贷与困难认定的问答受理与缺项补问：表单与交互

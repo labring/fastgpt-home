@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c032-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化学原料研报检索的引用来源与溯源
-meta_description: 化学原料研报检索的引用来源与溯源：化学原料研报检索的引用来源与溯源，涵盖配置与验证建议
-keywords: 化学原料、研报检索与问答、引用来源与溯源
+meta_title: 化学原料研报检索问答：FastGPT引用溯源
+meta_description: 围绕报关单、MSDS、供应商报价与年报附注的字段冲突，拆解FastGPT引用数组、裁剪参数与空结果阻断，并给出报文核验和回归排障路径。
+keywords: FastGPT, 化学原料, 研报检索与问答, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

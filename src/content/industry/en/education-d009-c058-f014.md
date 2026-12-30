@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Research Project Task Agreement S
 slug: /en/industry/education-d009-c058-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Model Setup | Multilingual
-meta_description: Research Agreements: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Binding for Multilingual Task Agreements
+meta_description: FastGPT model gateway binding, context and token limits, index rebuilds, and log-based regression checks for multilingual terminology in research project task.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Agreements, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Research Project Task Agreement Signing: Handle Multilingual Materials and Terminology

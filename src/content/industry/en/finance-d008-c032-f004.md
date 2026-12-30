@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c032-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Chemical Raw Material
-meta_description: Vector Models and Indexing for Chemical Raw Material Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Chemical Raw Material
+meta_description: Production-grade FastGPT architecture guide for chemical raw material due diligence, covering heterogeneous document field risks, index consistency chains.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chemical Raw Material Due Diligence Workflows in, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Chemical Raw Material Intelligent Due Diligence Reports

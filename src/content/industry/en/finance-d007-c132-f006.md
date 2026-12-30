@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c132-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Computer Equipment
-meta_description: Conversation Logging and Auditing for Computer Equipment Yield Rates and Market Data
+meta_title: FastGPT Conversation Logging and Audit Architecture
+meta_description: Production FastGPT v4.17.3/v4.18.0 architecture guide covering multi-source spec conflict mitigation, chatId-paginated audit APIs, storage trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Hardware Yield Reporting, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Computer Equipment Yield Rates and Market Data

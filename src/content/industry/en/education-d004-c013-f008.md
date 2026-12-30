@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Teacher Training Credits: Draft Materia
 slug: /en/industry/education-d004-c013-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Workflows | Handover
-meta_description: Teacher Credits: review workflows for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Teacher Credit Management
+meta_description: FastGPT DAG orchestration for teacher credit management: cross-source field conflicts, variable contracts, deterministic routing, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Teacher Credit Management, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Teacher Training Credits: Draft Materials and Hand Over Responsibilities

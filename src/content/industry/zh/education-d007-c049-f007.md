@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的异常追溯与人工复核：对话�
 slug: /zh/industry/education-d007-c049-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜会话记录·异常追溯
-meta_description: 围绕国际学生招生与学籍管理的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国际学生招生与学：对话日志审计实操
+meta_description: 聚焦国际学生录取与学籍异动单据核验，拆解FastGPT对话审计接口的chatId分页、total计量与detail溯源机制，给出共库I/O争抢与合规抽检的排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 异常追溯与人工复核, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 国际学生招生与学籍管理的异常追溯与人工复核：对话日志与审计

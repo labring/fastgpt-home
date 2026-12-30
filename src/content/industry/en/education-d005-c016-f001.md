@@ -3,10 +3,11 @@ title: HTTP Integrations for School Safety Inspections and Incident Reporting: M
 slug: /en/industry/education-d005-c016-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | HTTP | Versions
-meta_description: Campus Safety: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Hazard Ledger Version Consistency
+meta_description: Engineering guide for FastGPT HTTP node integration with school safety hazard ledgers: cross-table field conflicts, auth headers, pagination idempotency.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Hazard Ledger, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for School Safety Inspections and Incident Reporting: Maintain Document Versions and Changes

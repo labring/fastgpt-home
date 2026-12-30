@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c093-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 游戏收益率的对话日志与审计
-meta_description: 游戏收益率的对话日志与审计：游戏收益率的对话日志与审计，涵盖配置与验证建议。。。
-keywords: 游戏、收益率与行情日报播报、对话日志与审计
+meta_title: 游戏收益率行情日报播报：FastGPT对话日志审计
+meta_description: 围绕版号公示、财报、渠道流水、社区舆情与研报口径冲突，拆解FastGPT对话记录分页、知识分块溯源及MongoDB共库取舍，形成可回归的审计排障路径。
+keywords: FastGPT, 游戏, 收益率与行情日报播报, FastGPT对话日志审计, chatId, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

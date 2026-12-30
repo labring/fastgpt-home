@@ -3,10 +3,11 @@ title: 职业院校专业设置备案的资料版本与变更维护：文档解�
 slug: /zh/industry/education-d005-c028-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校专业设置备案｜文档解析·版本维护
-meta_description: 围绕职业院校专业设置备案的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合专业设置备案表、人才需求论证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业院校专业备案文档解析与分块：FastGPT参数权衡与排障
+meta_description: 聚焦专业设置备案表、人才需求论证等单据的跨页表格与扫描印章解析，剖析FastGPTchunkSize与chunkSplitter切分博弈、三态索引流转，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校专业设置备案, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 职业院校专业设置备案的资料版本与变更维护：文档解析与分块

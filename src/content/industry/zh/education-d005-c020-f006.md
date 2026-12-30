@@ -3,10 +3,11 @@ title: 成绩录入与学分认定的资料版本与变更维护：定时任务�
 slug: /zh/industry/education-d005-c020-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 成绩录入与学分认定｜任务触发·版本维护
-meta_description: 围绕成绩录入与学分认定的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合成绩单、缓考申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 成绩录入与学分认定资料版本变更维护：FastGPT定时工作流
+meta_description: 面向成绩单、缓考申请与学分认定表，剖析FastGPT定时触发链路中variables批次幂等、toolChoice直出与responseData收敛的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成绩录入与学分认定, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 成绩录入与学分认定的资料版本与变更维护：定时任务与自动化

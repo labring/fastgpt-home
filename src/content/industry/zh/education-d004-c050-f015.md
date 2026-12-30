@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的材料起草与责任交接：知识�
 slug: /zh/industry/education-d004-c050-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜知识检索·起草交接
-meta_description: 围绕外籍教师聘任与课程安排的材料起草与责任交接，说明知识库检索与召回的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 外籍教师聘任材料检索召回：FastGPT参数调优与排障
+meta_description: 聚焦外籍教师聘任合同、工作许可与课程安排表的跨源检索，剖析FastGPTsearchMode、similarity与quoteMaxToken的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 材料起草与责任交接, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 外籍教师聘任与课程安排的材料起草与责任交接：知识库检索与召回

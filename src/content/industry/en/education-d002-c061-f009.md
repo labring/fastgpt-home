@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Research Outcome Registration and Intellectual
 slug: /en/industry/education-d002-c061-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Tool Calls | Checks
-meta_description: Research IP: review tool calls for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Invocation for IP Material Verification
+meta_description: Cross-table ownership conflicts and heterogeneous patent report timing skew: FastGPT tool invocation constraints, required primary keys, sandbox quotas.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Material Verification, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Research Outcome Registration and Intellectual Property: Compare Documents and Locate Differences

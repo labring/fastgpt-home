@@ -3,10 +3,11 @@ title: 学术期刊经营合作管理的异常追溯与人工复核：知识库�
 slug: /zh/industry/education-d007-c070-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊经营合作管理｜知识检索·异常追溯
-meta_description: 围绕学术期刊经营合作管理的异常追溯与人工复核，说明知识库检索与召回的配置前提与核对动作，结合经营合作协议、广告审查表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术期刊经营合作管理：异常追溯人工知识库召回
+meta_description: 针对期刊社合作资质、广告审查与发行台账的多源异构单据，剖析FastGPT检索链中searchMode、similarity与quoteMaxToken的工程制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊经营合作管理, 异常追溯与人工复核, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 学术期刊经营合作管理的异常追溯与人工复核：知识库检索与召回

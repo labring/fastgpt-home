@@ -3,10 +3,11 @@ title: HTTP Integrations for Undergraduate Program Establishment and Adjustment:
 slug: /en/industry/education-d007-c017-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | HTTP | Review
-meta_description: Undergraduate Programs: review HTTP for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Node: Program Setup Anomaly Tracing
+meta_description: Covers FastGPT http api integration for Undergraduate Program Setup, detailing variables constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Setup, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Undergraduate Program Establishment and Adjustment: Trace Exceptions and Review Results

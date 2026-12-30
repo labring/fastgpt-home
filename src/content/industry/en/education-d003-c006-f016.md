@@ -3,10 +3,11 @@ title: Forms and User Interaction for Kindergarten Operations and Quality Self-A
 slug: /en/industry/education-d003-c006-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Forms | Intake
-meta_description: Kindergarten Quality: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input for Kindergarten Self-Assessment
+meta_description: FastGPT formInput suspension and recovery for kindergarten self-assessment: cross-table field conflicts, evidence mapping, validation boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment Q&A, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Kindergarten Operations and Quality Self-Assessment: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: 科研伦理审查的业务依据查询：知识库检索与召回
 slug: /zh/industry/education-d001-c062-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 科研伦理审查｜知识检索·依据查询
-meta_description: 围绕科研伦理审查的业务依据查询，说明知识库检索与召回的配置前提与核对动作，结合伦理审查申请、知情同意书模板确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研伦理审查知识库检索召回：FastGPT参数调优与排障
+meta_description: 针对伦理审查申请与知情同意书模板的检索召回，剖析FastGPTsearchMode与similarity的取舍、limit与quoteMaxToken的截断平衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研伦理审查, 业务依据查询, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 科研伦理审查的业务依据查询：知识库检索与召回

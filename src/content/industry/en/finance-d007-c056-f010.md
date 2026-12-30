@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c056-f010
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Home Goods Yield Rates
-meta_description: Database and Operations for Home Goods Yield Rates
+meta_title: FastGPT Production Architecture Guide: Home Goods Yield
+meta_description: Production-grade FastGPT architecture guidance for home goods yield rate reporting, covering multi-source document alignment, containerized storage.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Production Architecture Guide, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for Home Goods Yield Rates

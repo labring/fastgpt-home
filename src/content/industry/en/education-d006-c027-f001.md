@@ -3,10 +3,11 @@ title: HTTP Integrations for Graduate Employment Contracts and Destination Stati
 slug: /en/industry/education-d006-c027-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | HTTP | Progress
-meta_description: Graduate Destinations: review HTTP for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Node: Employment Data Payload & Auth
+meta_description: FastGPT HTTP node architecture for graduate employment data: cross-source field conflicts, Bearer auth, offset pagination, responseData validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Employment Data, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Graduate Employment Contracts and Destination Statistics: Track Progress and Check Statistics

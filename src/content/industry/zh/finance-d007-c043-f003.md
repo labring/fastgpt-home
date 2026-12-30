@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c043-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业地产收益率的分享与嵌入
-meta_description: 商业地产收益率的分享与嵌入：商业地产收益率的分享与嵌入，涵盖配置与验证建议。。。
-keywords: 商业地产、收益率与行情日报播报、分享与嵌入
+meta_title: 商业地产收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 围绕项目备案、商圈监测、物业台账、租约与运维档案，解析FastGPT免登录分享、SSO回调、引用粒度、QPM配额及short-redirect排障。
+keywords: FastGPT, 商业地产, 收益率与行情日报播报, FastGPT分享与嵌入, shareId, customUid
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

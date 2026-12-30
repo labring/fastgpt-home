@@ -4,11 +4,12 @@ slug: /zh/reference/self-hosted-document-media-and-upgrade-record
 page_type: baseline
 source: https://doc.fastgpt.cn/self-host/deploy/docker
 source_type: 深度场景内容
-meta_title: 私有化部署文档应用容器组件与升级核对记录表
-meta_description: 面向技术团队的私有化部署核对页，登记对象存储、解析、模型与外部接口，给出两类输入材料、字段约定、处理路径与输出栏目，并对齐v4.18.1与v4.17.8的升级与权限边界。
+meta_title: FastGPT私有化文档应用容器组件与升级核对记录表
+meta_description: 面向技术运维团队的FastGPT私有化部署核对记录表，统一登记容器镜像、对象存储短链读取、MONGODB_URI与PG_URL连接、模型提供商渠道及v4.18.1升级前后核验结果。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-baseline-02","article_id":"W22-baseline-02-zh","language":"zh","content_type":"baseline","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"self-hosted-document-media-and-upgrade-record","source_file":"基准数据页-W22/中文/W22-baseline-02-zh.md","sha256":"142dc31bc98b4e03f3ca77f30d85247892aa858a39252d226b0433de9b1fe411","meta_title":"私有化部署文档应用容器组件与升级核对记录表","meta_description":"面向技术团队的私有化部署核对页，登记对象存储、解析、模型与外部接口，给出两类输入材料、字段约定、处理路径与输出栏目，并对齐v4.18.1与v4.17.8的升级与权限边界。"},"editorial_notes":["**来源说明**：本文《私有化部署文档应用的容器组件、媒体读取链路与版本升级核对记录表》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 私有化部署核对表, 容器组件登记, 对象存储短链, v4.18.1升级核验, 本地部署运维
 ---
 
 # 私有化部署文档应用的容器组件、媒体读取链路与版本升级核对记录表

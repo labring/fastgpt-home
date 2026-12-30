@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c048-f015
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Urban Commercial Bank Financing
-meta_description: Deployment and Upgrade for Urban Commercial Bank Financing Daily Reports
+meta_title: FastGPT Deployment and Upgrade Guide for City Commercial
+meta_description: Covers FastGPT deployment & upgrades in enterprise workloads, detailing MONGODB_URI constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, City Commercial Bank Financing Daily Reports, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Urban Commercial Bank Financing Daily Reports

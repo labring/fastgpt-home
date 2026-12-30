@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的授权访问与对外服务：HTTP �
 slug: /zh/industry/education-d008-c049-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜接口调用·授权访问
-meta_description: 围绕国际学生招生与学籍管理的授权访问与对外服务，说明HTTP 接口与外部系统的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国际学生招生与学：HTTP接口集成实操
+meta_description: 聚焦录取通知书与签证申请表跨系统核验，拆解FastGPT工作流HTTP节点参数约束与假成功识别，给出日志级排障与回归验证路径，详解HTTP 接口与外部系统参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 授权访问与对外服务, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 国际学生招生与学籍管理的授权访问与对外服务：HTTP 接口

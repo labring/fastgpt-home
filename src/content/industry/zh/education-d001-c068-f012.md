@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的业务依据查询：文档解析与�
 slug: /zh/industry/education-d001-c068-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜文档解析·依据查询
-meta_description: 围绕期刊三审三校与编校质量的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊三审三校与编：文档解析分块实操
+meta_description: 针对三审单、校样与付印清样的非标结构，剖析FastGPT文档解析管线中chunkSize与chunkSplitter的切分博弈、三态索引流转边界，并给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 期刊三审三校与编校质量的业务依据查询：文档解析与分块

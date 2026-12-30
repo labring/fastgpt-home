@@ -3,10 +3,11 @@ title: Context and Token Budgets for Teacher Qualification Exams and Certificati
 slug: /en/industry/education-d002-c056-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Context & Tokens | Checks
-meta_description: Teacher Qualifications: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context and Token Budgeting for Teacher
+meta_description: Covers FastGPT context & token budget in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Material Verification, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Teacher Qualification Exams and Certification: Compare Documents and Locate Differences

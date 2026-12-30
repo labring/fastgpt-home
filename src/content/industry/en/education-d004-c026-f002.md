@@ -3,10 +3,11 @@ title: Context and Token Budgets for Degree Awards and Certificate Information R
 slug: /en/industry/education-d004-c026-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Context & Tokens | Handover
-meta_description: Degree Certificates: review context & tokens for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Budgets for Degree Conferral Drafting
+meta_description: Heterogeneous degree conferral documents stress FastGPT context budgets. Token allocation across maxContext, quoteMaxToken, and maxResponse, plus checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral Document Drafting in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Degree Awards and Certificate Information Reporting: Draft Materials and Hand Over Responsibilities

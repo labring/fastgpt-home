@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的问答受理与缺项�
 slug: /zh/industry/education-d003-c036-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜多轮对话·缺项补问
-meta_description: 围绕专业技术人员职业资格考试报名审核的问答受理与缺项补问，说明多轮对话与提示词的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：多轮对话编排实操
+meta_description: 聚焦报名表与学历证明跨表冲突、告知承诺核查等非标痛点，拆解FastGPT记忆轮数与variables固化主键的权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 问答受理与缺项补问, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 专业技术人员职业资格考试报名审核的问答受理与缺项补问：多轮对

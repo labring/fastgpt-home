@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c016-f010
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Photovoltaic Investment
-meta_description: Database and Operations for Photovoltaic Investment Research Knowledge Base Construction
+meta_title: FastGPT PV Research Knowledge Base: Database & Ops Guide
+meta_description: FastGPT covers field distortion across heterogeneous solar PV documents, private deployment storage connection trade-offs, core storage constraints.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Solar PV Investment Research Knowledge Bases, FastGPT Database & Ops, DB_MAX_LINK, vectorRecallConcurrency, enterprise RAG
 ---
 
 # Database and Operations for Photovoltaic Investment Research Knowledge Base Construction

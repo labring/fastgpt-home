@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的问答受理与缺项补问：工�
 slug: /zh/industry/education-d003-c029-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜工作流·缺项补问
-meta_description: 围绕职业院校人才培养方案制定的问答受理与缺项补问，说明工作流编排的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校人才培养：工作流编排实操
+meta_description: 针对人才培养方案与课程标准、岗位能力分析表、实践教学计划的多源异构冲突，剖析FastGPT工作流中variables类型契约，详解工作流编排参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 问答受理与缺项补问, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 职业院校人才培养方案制定的问答受理与缺项补问：工作流编排

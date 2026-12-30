@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的部署运维与应用交接：部署�
 slug: /zh/industry/education-d010-c013-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜部署升级·运维交接
-meta_description: 围绕中小学教师培训学分管理的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学：私有部署升级实操
+meta_description: 聚焦学分认定表与参训名单的多源核对冲突，拆解FastGPT私有化集群跨版本升级中MONGODB_URI与PG_URL快照回滚，详解部署与升级参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 中小学教师培训学分管理的部署运维与应用交接：部署与升级

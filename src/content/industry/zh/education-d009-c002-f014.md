@@ -3,10 +3,11 @@ title: 幼儿园游戏活动组织的多语资料与术语处理：模型接入�
 slug: /zh/industry/education-d009-c002-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园游戏活动组织｜模型配置·多语术语
-meta_description: 围绕幼儿园游戏活动组织的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合游戏观察记录、区域活动计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园游戏活动多语术语处理：FastGPT模型接入配置与排障
+meta_description: 围绕幼儿园游戏活动组织多语资料与术语处理核心单据与跨表冲突，剖析FastGPT在maxContext与maxTokens上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园游戏活动组织, 多语资料与术语处理, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 幼儿园游戏活动组织的多语资料与术语处理：模型接入与配置

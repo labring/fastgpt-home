@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的异常追溯与人工复�
 slug: /zh/industry/education-d007-c016-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜接口调用·异常追溯
-meta_description: 围绕学校安全隐患排查与校园事件上报的异常追溯与人工复核，说明HTTP 接口与外部系统的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校安全隐患排查：HTTP接口集成实操
+meta_description: 聚焦安全检查表与隐患整改台账跨系统核对，拆解FastGPT工作流HTTP节点在Authorization鉴权，给出responseData与variables工程约束与报文核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 异常追溯与人工复核, FastGPTHTTP接口集成, responseData, variables
 ---
 
 # 学校安全隐患排查与校园事件上报的异常追溯与人工复核：HTTP

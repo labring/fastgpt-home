@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Vocational College Program Registratio
 slug: /en/industry/education-d002-c028-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Permissions | Checks
-meta_description: Vocational Programs: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT File-Level Authorization for Filing Verification
+meta_description: Engineering guide to FastGPT team space isolation, file-level retrieval filtering, pendingLeave ownership handoff, and regression checks for cross-source.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing Verification, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Vocational College Program Registration: Compare Documents and Locate Differences

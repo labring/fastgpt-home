@@ -3,10 +3,11 @@ title: 高校实验室安全分级分类的授权访问与对外服务：HTTP �
 slug: /zh/industry/education-d008-c064-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 高校实验室安全分级分类｜接口调用·授权访问
-meta_description: 围绕高校实验室安全分级分类的授权访问与对外服务，说明HTTP 接口与外部系统的配置前提与核对动作，结合实验室分级分类表、危险源清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校实验室安全分：HTTP接口集成实操
+meta_description: 聚焦实验室分级分类表与危化品台账跨系统核对，拆解FastGPT工作流HTTP节点在Authorization鉴权，详解HTTP 接口与外部系统参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校实验室安全分级分类, 授权访问与对外服务, FastGPTHTTP接口集成, variables, Content-Type
 ---
 
 # 高校实验室安全分级分类的授权访问与对外服务：HTTP 接口

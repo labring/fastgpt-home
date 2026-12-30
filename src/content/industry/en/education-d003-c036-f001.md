@@ -3,10 +3,11 @@ title: HTTP Integrations for Professional Qualification Exam Applications: Handl
 slug: /en/industry/education-d003-c036-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | HTTP | Intake
-meta_description: Professional Exams: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes for Exam Audit: Auth, Variables, Parsing
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Source Exam Registration Audit, FastGPT HTTP API Integration, variables, Authorization, enterprise RAG
 ---
 
 # HTTP Integrations for Professional Qualification Exam Applications: Handle Questions and Collect Missing Information

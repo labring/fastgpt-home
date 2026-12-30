@@ -3,10 +3,11 @@ title: Context and Token Budgets for School Admissions and Enrollment Organizati
 slug: /en/industry/education-d002-c008-f002
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Context & Tokens | Checks
-meta_description: School Admissions: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Token Budgets for Enrollment Document Reconciliation
+meta_description: Token budget design for FastGPT enrollment document reconciliation: maxContext, quoteMaxToken, maxResponse, and limit constraints with log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Material Reconciliation in FastGPT, FastGPT Context & Token Budget, maxContext, messages, enterprise RAG
 ---
 
 # Context and Token Budgets for School Admissions and Enrollment Organization: Compare Documents and Locate Differences

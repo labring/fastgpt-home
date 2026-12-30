@@ -3,10 +3,11 @@ title: 学籍异动与毕业资格审核的进度记录与统计核对：工作�
 slug: /zh/industry/education-d006-c021-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 学籍异动与毕业资格审核｜工作流·进度核对
-meta_description: 围绕学籍异动与毕业资格审核的进度记录与统计核对，说明工作流编排的配置前提与核对动作，结合休复学申请、转专业申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学籍异动与毕业审核工作流编排：FastGPT参数契约与排障
+meta_description: 针对休复学、转专业与毕业审核清单的跨表冲突与脏数据，剖析FastGPT工作流编排中variables类型契约，详解工作流编排参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学籍异动与毕业资格审核, 进度记录与统计核对, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 学籍异动与毕业资格审核的进度记录与统计核对：工作流编排

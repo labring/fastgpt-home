@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Vocational School Student Inter
 slug: /en/industry/education-d010-c030-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Chat Records | Operations
-meta_description: Student Internships: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logging for Internship Management
+meta_description: Production guide for FastGPT conversation audit APIs: pagination semantics, shared MongoDB I/O trade-offs, detail traceability, and regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Management on FastGPT, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Vocational School Student Internships: Coordinate Operations and Application Handover

@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的多语资料与术语处理：文档�
 slug: /zh/industry/education-d009-c017-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜文档解析·多语术语
-meta_description: 围绕本科专业设置与动态调整的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科专业设置多语资料解析与分块：FastGPT参数权衡与排障
+meta_description: 针对专业设置申请表与培养方案等异构单据，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的切分博弈，结合三态索引流转与日志核验。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 本科专业设置与动态调整的多语资料与术语处理：文档解析与分块

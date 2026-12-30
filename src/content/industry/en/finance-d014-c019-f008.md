@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c019-f008
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Duty-Free Financial Report
-meta_description: Tool Calling and Plugins for Duty-Free Financial Report Analysis
+meta_title: FastGPT Tool Calling for Duty-Free Financial Reporting
+meta_description: Production-grade FastGPT architecture guide for duty-free financial reporting: covers cross-source data field conflicts, tool call parameter tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Duty-Free Financial Reporting, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Duty-Free Financial Report Analysis

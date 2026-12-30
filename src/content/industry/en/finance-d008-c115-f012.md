@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c115-f012
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Crop Farming Intelligent
-meta_description: Model Access and Configuration for Crop Farming Intelligent Due Diligence Reports
+meta_title: FastGPT Model Configuration for Smart Agricultural Planting
+meta_description: Production-grade FastGPT architecture guidance for agricultural planting due diligence reporting, covering heterogeneous input risk, model role boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Smart Agricultural Planting Due Diligence Reporting on, FastGPT Model Configuration, quoteMaxToken, maxContext, enterprise RAG
 ---
 
 # Model Access and Configuration for Crop Farming Intelligent Due Diligence Reports

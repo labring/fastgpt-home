@@ -3,10 +3,11 @@ title: Database Connections and Operations for School Safety Inspections and Inc
 slug: /en/industry/education-d006-c016-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Databases | Progress
-meta_description: Campus Safety: review databases for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT for School Safety Records: Heterogeneous Document
+meta_description: Covers FastGPT database & ops for School Safety Records, detailing MONGODB_URI and PG_URL trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Records, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for School Safety Inspections and Incident Reporting: Track Progress and Check Statistics

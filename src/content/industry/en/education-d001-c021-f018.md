@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Enrollment Changes and Graduation Elig
 slug: /en/industry/education-d001-c021-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Reranking | Evidence
-meta_description: Graduation Eligibility: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Retrieval and Reranking for Academic Audits
+meta_description: Field conflicts across academic records, hybrid recall merging, Cross-Encoder reranking constraints, and log-driven regression verification for FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Status Change and Graduation Eligibility Audits, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Enrollment Changes and Graduation Eligibility: Find Supporting Evidence

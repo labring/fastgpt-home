@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for International Student Admissions and Enrollmen
 slug: /en/industry/education-d006-c049-f009
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Tool Calls | Progress
-meta_description: International Students: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for Admissions Record Integrity
+meta_description: Covers FastGPT tool calling & plugins in enterprise workloads, detailing functionCall constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Admissions Progress Records and Statistical Reconcil, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for International Student Admissions and Enrollment Records: Track Progress and Check Statistics

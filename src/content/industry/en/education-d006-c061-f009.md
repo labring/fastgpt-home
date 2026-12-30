@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Research Outcome Registration and Intellectual
 slug: /en/industry/education-d006-c061-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Tool Calls | Progress
-meta_description: Research IP: review tool calls for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Invocation for IP Registration Compliance
+meta_description: Field conflicts and timing skew across patent, contract, and output registries erode FastGPT tool chains; parameter locking and log verification restore.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Compliance, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Research Outcome Registration and Intellectual Property: Track Progress and Check Statistics

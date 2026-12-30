@@ -3,10 +3,11 @@ title: 科研经费预算调整与报销的资料版本与变更维护：对话�
 slug: /zh/industry/education-d005-c059-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 科研经费预算调整与报销｜会话记录·版本维护
-meta_description: 围绕科研经费预算调整与报销的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合预算调整申请、报销单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研经费预算调整：对话日志审计实操
+meta_description: 科研经费预算调整与报销场景下，预算调整申请、报销单与合同发票的跨单据核对常因扫描印章，剖析FastGPT在chatId与total上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研经费预算调整与报销, 资料版本与变更维护, FastGPT对话日志审计, chatId, total
 ---
 
 # 科研经费预算调整与报销的资料版本与变更维护：对话日志与审计

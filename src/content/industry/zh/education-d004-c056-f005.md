@@ -3,10 +3,11 @@ title: 教师资格考试与认定的材料起草与责任交接：多轮对话�
 slug: /zh/industry/education-d004-c056-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜多轮对话·起草交接
-meta_description: 围绕教师资格考试与认定的材料起草与责任交接，说明多轮对话与提示词的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT教师资格考试与认定：材料起草责任多轮对话编排
+meta_description: 聚焦教师资格认定材料起草与责任交接，剖析笔试面试成绩、普通话证书、体检表跨源核对的脏数据痛点，拆解FastGPT记忆轮数与variables固化主键的工程取舍。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 材料起草与责任交接, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 教师资格考试与认定的材料起草与责任交接：多轮对话与提示词

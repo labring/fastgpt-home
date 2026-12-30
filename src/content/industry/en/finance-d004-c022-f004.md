@@ -4,11 +4,12 @@ slug: /en/industry/finance-d004-c022-f004
 page_type: Industry scenario page
 article_section: Compliance and Internal Policy Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Internal Policy Compliance
-meta_description: Vector Models and Indexing for Internal Policy Compliance
+meta_title: FastGPT Vector Indexing for Internal Compliance Policy
+meta_description: Production architecture guide for FastGPT compliance knowledge bases: resolve heterogeneous policy field conflicts, tune vector indexing parameters.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Internal Compliance Policy Knowledge Bases, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Internal Policy Compliance

@@ -3,10 +3,11 @@ title: 职业技能等级认定社会评价的授权访问与对外服务：检�
 slug: /zh/industry/education-d008-c034-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 职业技能等级认定社会评价｜知识检索·授权访问
-meta_description: 围绕职业技能等级认定社会评价的授权访问与对外服务，说明知识库检索与召回的配置前提与核对动作，结合评价实施方案、考生报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业技能等级认定：知识库召回实操
+meta_description: 围绕职业技能等级认定社会评价授权访问与对外服务核心单据与跨表冲突，剖析FastGPT在searchMode与usingReRank上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业技能等级认定社会评价, 授权访问与对外服务, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 职业技能等级认定社会评价的授权访问与对外服务：检索召回

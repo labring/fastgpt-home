@@ -3,10 +3,11 @@ title: 自费出国留学申请服务的资料版本与变更维护：定时任�
 slug: /zh/industry/education-d005-c046-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 自费出国留学申请服务｜任务触发·版本维护
-meta_description: 围绕自费出国留学申请服务的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合留学服务合同、学校申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自费出国留学申请服务：资料版本变更定时工作流
+meta_description: 针对留学合同、个人陈述与签证清单的版本变更，剖析FastGPT定时触发与工具终止链路的参数权衡，给出批次幂等与日志排障的工程核验方法，详解定时任务与自动化参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自费出国留学申请服务, 资料版本与变更维护, FastGPT定时工作流, toolChoice, variables
 ---
 
 # 自费出国留学申请服务的资料版本与变更维护：定时任务与自动化

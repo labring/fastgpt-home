@@ -3,10 +3,11 @@ title: 企业新员工入职培训的异常追溯与人工复核：引用来源�
 slug: /zh/industry/education-d007-c040-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 企业新员工入职培训｜引用溯源·异常追溯
-meta_description: 围绕企业新员工入职培训的异常追溯与人工复核，说明引用来源与溯源的配置前提与核对动作，结合入职培训计划、课程签到表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业新员工入职培训异常追溯人工复核：FastGPT引用溯源
+meta_description: 针对入职培训多源单据核对痛点，剖析FastGPT检索节点quoteList输出与quoteMaxToken裁剪的工程制约，给出空引用阻断与日志核验的排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业新员工入职培训, 异常追溯与人工复核, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 企业新员工入职培训的异常追溯与人工复核：引用来源与溯源

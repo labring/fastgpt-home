@@ -3,10 +3,11 @@ title: Forms and User Interaction for Peer Review Organization: Manage Authorize
 slug: /en/industry/education-d008-c067-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Forms | Access
-meta_description: Peer Review: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Interactive Form Nodes for Peer Review Organizations
+meta_description: FastGPT workflow design for peer review intake: formInput suspension, userSelect enums, downstream validation nodes, session reclamation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Organizations, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Peer Review Organization: Manage Authorized Access and External Services

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c039-f008
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Kitchen and Bathroom Appliance
-meta_description: Tool Calling and Plugins for Kitchen and Bathroom Appliance Research Report Retrieval
+meta_title: FastGPT Tool Calling for Appliance Research Retrieval
+meta_description: Production architecture guide for FastGPT tool calling, plugin routing, field drift control, version governance, authentication, and runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Kitchen and Bathroom Appliance Research Retrieval, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Kitchen and Bathroom Appliance Research Report Retrieval

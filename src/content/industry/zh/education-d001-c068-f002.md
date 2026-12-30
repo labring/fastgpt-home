@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的业务依据查询：上下文与 tok
 slug: /zh/industry/education-d001-c068-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜上下文·依据查询
-meta_description: 围绕期刊三审三校与编校质量的业务依据查询，说明上下文与 token的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊三审三校与编：上下文与Token实操
+meta_description: 针对三审单、校样与付印清样的多源异构核对，剖析FastGPT中maxContext、quoteMaxToken与maxResponse的截断博弈，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 业务依据查询, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 期刊三审三校与编校质量的业务依据查询：上下文与 token

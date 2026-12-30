@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c031-f004
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Chemical Pharmaceutical
-meta_description: Vector Models and Indexing for Chemical Pharmaceutical Research Report Retrieval
+meta_title: FastGPT Vector Indexing for Chemical Pharmaceutical Research
+meta_description: FastGPT covers unstructured document drift, cross-source entity conflicts, dual-store chunking trade-offs, queue state boundaries, and runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chemical Pharmaceutical Research Report Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Chemical Pharmaceutical Research Report Retrieval

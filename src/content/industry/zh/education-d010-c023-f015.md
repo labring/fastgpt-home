@@ -3,10 +3,11 @@ title: 学生处分与申诉处理的部署运维与应用交接：知识库检�
 slug: /zh/industry/education-d010-c023-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 学生处分与申诉处理｜知识检索·运维交接
-meta_description: 围绕学生处分与申诉处理的部署运维与应用交接，说明知识库检索与召回的配置前提与核对动作，结合违纪事实材料、处分决定书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生处分与申诉处理部署运维应用交接：FastGPT知识库召回
+meta_description: 聚焦违纪事实材料与申诉书跨单据核对，剖析FastGPT多路检索中searchMode、similarity与quoteMaxToken的工程权衡，给出日志报文定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生处分与申诉处理, 部署运维与应用交接, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 学生处分与申诉处理的部署运维与应用交接：知识库检索与召回

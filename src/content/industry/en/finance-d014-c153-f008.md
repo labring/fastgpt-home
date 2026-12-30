@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c153-f008
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Wind Power Financial Report
-meta_description: Tool Calling and Plugins for Wind Power Financial Report Analysis
+meta_title: FastGPT Tool Calling and Plugin Architecture for Wind
+meta_description: Production-grade FastGPT architecture guide for wind power financial report analysis, covering cross-page table parsing, time-series alignment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Wind Power Financial Report Analysis, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Wind Power Financial Report Analysis

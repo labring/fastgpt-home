@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c074-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 教育服务研报检索的知识库检索与召回
-meta_description: 教育服务研报检索的知识库检索与召回：教育服务研报检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 教育服务、研报检索与问答、知识库检索与召回
+meta_title: 教育服务研报检索问答：FastGPT知识库召回
+meta_description: 覆盖政策多版本、研报跨页表格、课程代码与师资证照冲突，解析FastGPT检索链路参数权衡、私有化权限边界及日志报文排障回归，给出searchMode与usingReRank工程实操闭环。
+keywords: FastGPT, 教育服务, 研报检索与问答, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c013-1
 page_type: 行业作业环节页
 article_section: 银行信贷
 is_part_of: FastGPT 技术中心
-meta_title: 信用卡的在高频交易中识别盗刷、套现等异常：哪一部分能交给系统
-meta_description: 信用卡的在高频交易中识别盗刷、套现等异常：哪一部分能交给系统：信用卡的在高频交易中识别盗刷、套现等异常：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 信用卡、银行信贷、环节1
+meta_title: FastGPT信用卡：在高频交易中工作流编排
+meta_description: 拆解信用卡申请表、账单、分期协议与反欺诈记录的字段冲突，用FastGPT的variables契约、selectResult分支与responseData回写构建可审计工作流。
+keywords: FastGPT, 信用卡, 在高频交易中识别盗刷、套现等异常, FastGPT工作流编排, variables, responseData
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

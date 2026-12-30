@@ -3,10 +3,11 @@ title: 研究生培养过程管理的进度记录与统计核对：引用来源�
 slug: /zh/industry/education-d006-c025-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜引用溯源·进度核对
-meta_description: 围绕研究生培养过程管理的进度记录与统计核对，说明引用来源与溯源的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生培养过程管理引用溯源：FastGPT参数权衡与排障验证
+meta_description: 针对培养计划、开题报告等单据的跨表冲突与脏数据，剖析FastGPT检索节点quoteList空数组、quoteMaxToken裁剪与limit配比，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 进度记录与统计核对, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 研究生培养过程管理的进度记录与统计核对：引用来源与溯源

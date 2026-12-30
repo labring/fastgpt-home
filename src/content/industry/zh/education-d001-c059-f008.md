@@ -3,10 +3,11 @@ title: 科研经费预算调整与报销的业务依据查询：工作流编排
 slug: /zh/industry/education-d001-c059-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 科研经费预算调整与报销｜工作流·依据查询
-meta_description: 围绕科研经费预算调整与报销的业务依据查询，说明工作流编排的配置前提与核对动作，结合预算调整申请、报销单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研经费预算调整与报销业务依据查询：FastGPT工作流编排
+meta_description: 围绕科研经费预算调整与报销业务依据查询核心单据与跨表冲突，剖析FastGPT在variables与nodeId上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研经费预算调整与报销, 业务依据查询, FastGPT工作流编排, variables, nodeId
 ---
 
 # 科研经费预算调整与报销的业务依据查询：工作流编排

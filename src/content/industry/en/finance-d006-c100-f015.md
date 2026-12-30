@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c100-f015
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of Property Management Investment
-meta_description: Deployment and Upgrade of Property Management Investment Research Knowledge Base Construction
+meta_title: FastGPT Property Knowledge Base Deployment & Upgrade Guide
+meta_description: Production-grade FastGPT architecture guidance for property management investment research knowledge bases, covering heterogeneous document ingestion.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Property Management Investment Research Knowledge Bases on, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade of Property Management Investment Research Knowledge Base Construction

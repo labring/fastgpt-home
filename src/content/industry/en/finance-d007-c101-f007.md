@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c101-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Logistics Profit Yield
-meta_description: Workflow Orchestration for Logistics Profit Yield
+meta_title: FastGPT Workflow Orchestration for Logistics Yield Rate
+meta_description: FastGPT DAG workflows for logistics yield rate reporting: heterogeneous document conflicts, node contracts, state persistence, and runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Logistics Yield Rate Reporting, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Logistics Profit Yield

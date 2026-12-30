@@ -3,10 +3,11 @@ title: 职业院校技能竞赛组织的材料核对与差异定位：权限与�
 slug: /zh/industry/education-d002-c033-f013
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校技能竞赛组织｜文件权限·材料核对
-meta_description: 围绕职业院校技能竞赛组织的材料核对与差异定位，说明权限与数据隔离的配置前提与核对动作，结合竞赛规程、报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校技能竞赛组织：材料核对差异权限数据隔离
+meta_description: 聚焦竞赛规程与评分表跨源核对痛点，拆解FastGPT团队空间与文件级鉴权在赛项材料隔离中的参数制约，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校技能竞赛组织, 材料核对与差异定位, FastGPT权限数据隔离, teamId, tmbId
 ---
 
 # 职业院校技能竞赛组织的材料核对与差异定位：权限与数据隔离

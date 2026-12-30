@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c105-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 生物制品投研知识库建设的对话日志与审计
-meta_description: 生物制品投研知识库建设的对话日志与审计：生物制品投研知识库建设的对话日志与审计，涵盖配置与验证建议
-keywords: 生物制品、投研知识库建设与治理、对话日志与审计
+meta_title: 生物制品投研知识库建设治理：FastGPT对话日志审计
+meta_description: 围绕药审扫描件、年报、临床试验库与药典版本冲突，说明FastGPT对话记录分页、引用快照还原、日志库拆分及审计排障验证方法，拆解chatId与detail参数权衡与运行日志排障闭环。
+keywords: FastGPT, 生物制品, 投研知识库建设与治理, FastGPT对话日志审计, chatId, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

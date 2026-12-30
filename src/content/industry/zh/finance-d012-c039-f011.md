@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c039-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 厨卫电器营销内容的文档解析与分块
-meta_description: 厨卫电器营销内容的文档解析与分块：厨卫电器营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 厨卫电器、营销内容与获客、文档解析与分块
+meta_title: 厨卫电器营销内容获客：FastGPT文档解析分块
+meta_description: 围绕说明书PDF、能效报告、详情页与元器件规格书，梳理跨页表头、印章遮挡、型号版本冲突的解析分块方案，结合FastGPT状态流转。
+keywords: FastGPT, 厨卫电器, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

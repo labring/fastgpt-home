@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Kindergarten Play Activity Organization: Tra
 slug: /en/industry/education-d007-c002-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Retrieval | Review
-meta_description: Kindergarten Play: review retrieval for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Kindergarten Activity Tracing
+meta_description: Field conflicts and non-standard records in kindergarten game activity tracing, with FastGPT searchMode, similarity, and quoteMaxToken trade-offs plus.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game Activity Anomaly Tracing, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Kindergarten Play Activity Organization: Trace Exceptions and Review Results

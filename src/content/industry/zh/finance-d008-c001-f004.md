@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c001-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: IT 服务智能尽调报告的向量模型与索引
-meta_description: IT 服务智能尽调报告的向量模型与索引：IT 服务智能尽调报告的向量模型与索引，涵盖配置与验证建议
-keywords: IT 服务、智能尽调报告、向量模型与索引
+meta_title: IT 服务智能尽调报告：FastGPT向量索引
+meta_description: 聚焦IT厂商文档、运维日志、财报与评测报告的异构字段冲突，拆解FastGPT分块参数、多向量映射及模型切换重建盲区，给出日志核验与回归路径。
+keywords: FastGPT, IT 服务, 智能尽调报告, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

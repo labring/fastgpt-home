@@ -3,10 +3,11 @@ title: 企业新员工入职培训的多语资料与术语处理：工作流编�
 slug: /zh/industry/education-d009-c040-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 企业新员工入职培训｜工作流·多语术语
-meta_description: 围绕企业新员工入职培训的多语资料与术语处理，说明工作流编排的配置前提与核对动作，结合入职培训计划、课程签到表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业新员工入职培训多语资料术语处理：FastGPT工作流编排
+meta_description: 入职培训计划与岗位说明书跨表冲突、扫描印章与跨页表头非标格式使粗放编排失效。FastGPT 工作流以variables类型契约，详解工作流编排参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业新员工入职培训, 多语资料与术语处理, FastGPT工作流编排, variables, selectResult
 ---
 
 # 企业新员工入职培训的多语资料与术语处理：工作流编排

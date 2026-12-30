@@ -4,11 +4,12 @@ slug: /en/industry/finance-d005-c010-f007
 page_type: Industry scenario page
 article_section: Customer Service and Account Enquiries
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Product Consultation Customer
-meta_description: Workflow Orchestration for Product Consultation Customer Service
+meta_title: FastGPT Workflow Orchestration for Product Advisory
+meta_description: Production-grade FastGPT workflow design for product advisory customer service, covering cross-source field conflict resolution, DAG execution contracts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Product Advisory Customer Service, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Product Consultation Customer Service

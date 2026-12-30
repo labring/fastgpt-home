@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Teacher Qualification Exams and
 slug: /en/industry/education-d005-c056-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Chat Records | Versions
-meta_description: Teacher Qualifications: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Teacher Certification Verification
+meta_description: Field conflicts across heterogeneous certification documents, FastGPT conversation audit pagination with chatId and detail, shared MONGODB_URI I/O.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Verification, FastGPT Chat Log Auditing, offset, MONGODB_URI, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Teacher Qualification Exams and Certification: Maintain Document Versions and Changes

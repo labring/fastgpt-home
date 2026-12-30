@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的资料版本与变更维护：�
 slug: /zh/industry/education-d005-c027-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜任务触发·版本维护
-meta_description: 围绕高校就业签约与毕业去向统计的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校就业签约与毕：定时工作流实操
+meta_description: 聚焦就业协议书与毕业去向登记表的跨表字段冲突，拆解FastGPT定时触发链路中variables批次游标与toolChoice直出取舍，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 高校就业签约与毕业去向统计的资料版本与变更维护：定时任务

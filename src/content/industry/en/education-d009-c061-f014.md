@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Research Outcome Registration and
 slug: /en/industry/education-d009-c061-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Model Setup | Multilingual
-meta_description: Research IP: review model setup for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Model Config for Research IP and Multilingual Terms
+meta_description: Model binding, context limits, index rebuilds, and tool-call verification for FastGPT deployments handling multilingual research registration and patent.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Research Output Registration and IP Ownership, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Research Outcome Registration and Intellectual Property: Handle Multilingual Materials and Terminology

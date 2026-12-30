@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c055-f004
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Air Pollution Control
-meta_description: Vector Models and Indexing for Air Pollution Control Financial Report Analysis
+meta_title: FastGPT Vector Indexing for Atmospheric Governance
+meta_description: Covers FastGPT vector indexing for Atmospheric Governance Financial Report, detailing PG_URL constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Atmospheric Governance Financial Report Analysis, FastGPT Vector Indexing, PG_URL, defaultToken, enterprise RAG
 ---
 
 # Vector Models and Indexing for Air Pollution Control Financial Report Analysis

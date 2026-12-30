@@ -3,10 +3,11 @@ title: Workflow Orchestration for College Admissions Health Examination Organiza
 slug: /en/industry/education-d003-c053-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Workflows | Intake
-meta_description: Admissions Health Exams: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow for Admissions Physical Exam Q&A Intake
+meta_description: FastGPT DAG orchestration for admissions physical exam Q&A: suspended interaction nodes, deterministic branch routing, variables contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Physical Examination Q&A Intake and Missing-Item, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for College Admissions Health Examination Organization: Handle Questions and Collect Missing Information

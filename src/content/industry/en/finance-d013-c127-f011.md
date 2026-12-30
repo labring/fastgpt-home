@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c127-f011
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Aviation Equipment
-meta_description: Document Parsing and Chunking for Aviation Equipment Financing Daily Reports
+meta_title: FastGPT Document Chunking for Aviation Equipment Financing
+meta_description: Production FastGPT architecture guide for aviation equipment financing daily reports: covers heterogeneous document conflicts, server-side parsing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Aviation Equipment Financing Daily Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Aviation Equipment Financing Daily Reports

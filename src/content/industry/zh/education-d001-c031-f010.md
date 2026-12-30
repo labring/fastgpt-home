@@ -3,10 +3,11 @@ title: 现代学徒制与订单班管理的业务依据查询：引用来源与�
 slug: /zh/industry/education-d001-c031-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 现代学徒制与订单班管理｜引用溯源·依据查询
-meta_description: 围绕现代学徒制与订单班管理的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合校企合作协议、订单班培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 现代学徒制订单班管理引用溯源：FastGPT参数与排障
+meta_description: 聚焦校企合作协议、师傅带徒记录等单据的引用溯源，剖析FastGPTquoteMaxToken裁剪与limit配比权衡，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 现代学徒制与订单班管理, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 现代学徒制与订单班管理的业务依据查询：引用来源与溯源

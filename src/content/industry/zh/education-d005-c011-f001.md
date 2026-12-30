@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的资料版本与变更维护：HTTP 接口
 slug: /zh/industry/education-d005-c011-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜接口调用·版本维护
-meta_description: 围绕中小学考试命题阅卷的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学考试命题阅：HTTP接口集成实操
+meta_description: 聚焦双向细目表与评分细则的跨系统版本同步，剖析FastGPTHTTP节点变量绑定、假成功识别与分页幂等，给出日志核验与回归验证路径，详解HTTP 接口与外部系统参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 资料版本与变更维护, FastGPTHTTP接口集成, variables, Content-Type
 ---
 
 # 中小学考试命题阅卷的资料版本与变更维护：HTTP 接口

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational School Student Internships: Find 
 slug: /en/industry/education-d001-c030-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Retrieval | Evidence
-meta_description: Student Internships: review retrieval for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Internship Compliance
+meta_description: Cross-source recall conflicts, multi-route merge and rerank budget constraints, field-level parameter checks, and log-driven regression for FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Compliance Queries, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational School Student Internships: Find Supporting Evidence

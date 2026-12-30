@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c041-1
 page_type: 行业作业环节页
 article_section: 银行运营与支付
 is_part_of: FastGPT 技术中心
-meta_title: 监管统计与数据报送的将跨系统字段映射到监管统计口径：哪一部分能交给系统
-meta_description: 监管统计与数据报送的将跨系统字段映射到监管统计口径：哪一部分能交给系统：监管统计与数据报送的将跨系统字段映射到监管统计口径：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 监管统计与数据报送、银行运营与支付、环节1
+meta_title: 监管统计跨系统字段映射工作流编排与FastGPT参数权衡
+meta_description: 针对1104与EAST报表跨系统字段映射，剖析多级表头与印章遮挡等非标痛点，详解FastGPT工作流中variables类型契约与selectResult分支路由的工程边界。
+keywords: FastGPT, 监管统计与数据报送, 将跨系统字段映射到监管统计口径, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

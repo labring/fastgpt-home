@@ -3,10 +3,11 @@ title: Sharing and Embedding for Modern Apprenticeships and Employer-Sponsored C
 slug: /en/industry/education-d008-c031-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Sharing & Embeds | Access
-meta_description: Apprenticeships: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share & Web Embed for Modern Apprenticeship
+meta_description: Covers FastGPT share & web embed in enterprise workloads, detailing shareId constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Class Management, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Modern Apprenticeships and Employer-Sponsored Classes: Manage Authorized Access and External Services

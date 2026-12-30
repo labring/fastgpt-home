@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c100-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 物业管理融资日报的知识库检索与召回
-meta_description: 物业管理融资日报的知识库检索与召回：物业管理融资日报的知识库检索与召回，涵盖配置与验证建议
-keywords: 物业管理、融资日报、知识库检索与召回
+meta_title: 物业管理融资日报：FastGPT知识库召回
+meta_description: 围绕设备巡检、能耗报表、业主反馈、招投标与监管政策文件，拆解跨表编号冲突、多级表头与版本污染下的FastGPT检索链路、参数权衡及日志排障验证。
+keywords: FastGPT, 物业管理, 融资日报, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

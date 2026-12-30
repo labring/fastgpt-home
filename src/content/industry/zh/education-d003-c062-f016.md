@@ -3,10 +3,11 @@ title: 科研伦理审查的问答受理与缺项补问：表单与交互
 slug: /zh/industry/education-d003-c062-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 科研伦理审查｜表单交互·缺项补问
-meta_description: 围绕科研伦理审查的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合伦理审查申请、知情同意书模板确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研伦理审查问答受理缺项补问：FastGPT表单交互编排
+meta_description: 针对伦理审查申请单跨表冲突与脏数据，剖析FastGPT表单节点挂起恢复机制下formInputResult传递与下游校验的权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研伦理审查, 问答受理与缺项补问, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 科研伦理审查的问答受理与缺项补问：表单与交互

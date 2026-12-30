@@ -3,10 +3,11 @@ title: Workflow Orchestration for Professional Qualification Exam Applications: 
 slug: /en/industry/education-d007-c036-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Workflows | Review
-meta_description: Professional Exams: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Architecture for Exam Registration Review
+meta_description: Field-level anomaly tracing and manual review workflows in FastGPT: DAG suspension semantics, variables type contracts, interaction node routing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Registration Anomaly Tracing and Manual Review, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Professional Qualification Exam Applications: Trace Exceptions and Review Results

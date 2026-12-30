@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c146-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通用设备智能尽调报告的引用来源与溯源
-meta_description: 通用设备智能尽调报告的引用来源与溯源：通用设备智能尽调报告的引用来源与溯源，涵盖配置与验证建议
-keywords: 通用设备、智能尽调报告、引用来源与溯源
+meta_title: 通用设备智能尽调报告：FastGPT引用溯源
+meta_description: 拆解设备型号混排、扫描报价单印章遮挡、跨页表头错位等单据痛点，结合FastGPT检索引用参数权衡与空数组阻断策略，给出报文级排障与回归核验方法。
+keywords: FastGPT, 通用设备, 智能尽调报告, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

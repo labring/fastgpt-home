@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的部署运维与应用交接：对话日�
 slug: /zh/industry/education-d010-c022-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜会话记录·运维交接
-meta_description: 围绕学生奖助贷与困难认定的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生奖助贷与困难认定：部署运维应用对话日志审计
+meta_description: 聚焦家庭经济困难认定表与贷款回执的跨系统核对，拆解FastGPT对话审计接口按chatId分页拉取消息明细的工程约束，拆解chatId与pageSize参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 部署运维与应用交接, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 学生奖助贷与困难认定的部署运维与应用交接：对话日志与审计

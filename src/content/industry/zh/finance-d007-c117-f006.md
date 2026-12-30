@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c117-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 纺织制造收益率的对话日志与审计
-meta_description: 纺织制造收益率的对话日志与审计：纺织制造收益率的对话日志与审计，涵盖配置与验证建议
-keywords: 纺织制造、收益率与行情日报播报、对话日志与审计
+meta_title: 纺织制造收益率行情日报播报：FastGPT对话日志审计
+meta_description: 围绕纺织联合会月报、海关报关单、纺企公告与原料报价单的跨页错版冲突，拆解FastGPT对话审计接口分页、溯源标识与日志库取舍及回归核验路径。
+keywords: FastGPT, 纺织制造, 收益率与行情日报播报, FastGPT对话日志审计, chatId, pageSize
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c019-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 免税研报检索的工作流编排
-meta_description: 免税研报检索的工作流编排：免税研报检索的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 免税、研报检索与问答、工作流编排
+meta_title: 免税研报检索问答：FastGPT工作流编排
+meta_description: 围绕海关监管报表、离岛免税台账、政策文件与品牌SKU清单，拆解FastGPT DAG编排中的variables契约、交互挂起、确定性路由权衡及日志报文排障验证路径。
+keywords: FastGPT, 免税, 研报检索与问答, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Exam Organization and Misconduct Handling: Han
 slug: /en/industry/education-d003-c039-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Tool Calls | Intake
-meta_description: Exam Administration: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling & Plugins for Exam Administration
+meta_description: FastGPT workflow tool nodes for exam administration Q&A: mandatory parameter enforcement, toolChoice scoping, OpenSandbox limits, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Administration Q&A, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Exam Organization and Misconduct Handling: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Degree Awards and Certificate Information Repo
 slug: /en/industry/education-d007-c026-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Workflows | Review
-meta_description: Degree Certificates: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow: Degree Conferral Exception Traceability
+meta_description: FastGPT engineering guide for degree conferral reporting: multi-source document conflicts, DAG state machine constraints, manual review branching.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral and Certificate Reporting, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Degree Awards and Certificate Information Reporting: Trace Exceptions and Review Results

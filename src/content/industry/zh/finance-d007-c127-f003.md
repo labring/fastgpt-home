@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c127-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航空装备收益率的分享与嵌入
-meta_description: 航空装备收益率的分享与嵌入：航空装备收益率的分享与嵌入，涵盖配置与验证建议。。。
-keywords: 航空装备、收益率与行情日报播报、分享与嵌入
+meta_title: 航空装备收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 围绕主机厂年报、型号节点公告、军工研报与航材报价的跨表错位问题，拆解FastGPT免登录分享、SSO回调、引用暴露、QPM配额及短链预览的工程权衡与日志核验。
+keywords: FastGPT, 航空装备, 收益率与行情日报播报, FastGPT分享与嵌入, shareId, customUid
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

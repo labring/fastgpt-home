@@ -3,10 +3,11 @@ title: 企业合规与安全培训的多语资料与术语处理：多轮对话�
 slug: /zh/industry/education-d009-c041-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜多轮对话·多语术语
-meta_description: 围绕企业合规与安全培训的多语资料与术语处理，说明多轮对话与提示词的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业合规与安全培训：多语资料术语多轮对话编排
+meta_description: 针对合规培训课件与安全规程的多语术语处理，剖析FastGPT多轮对话中记忆轮数截取与提示词装配的工程权衡，结合chatId、variables等参数给出排障与验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 多语资料与术语处理, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 企业合规与安全培训的多语资料与术语处理：多轮对话与提示词

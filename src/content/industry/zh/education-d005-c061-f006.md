@@ -3,10 +3,11 @@ title: 科研成果登记与知识产权管理的资料版本与变更维护：�
 slug: /zh/industry/education-d005-c061-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 科研成果登记与知识产权管理｜任务触发·版本维护
-meta_description: 围绕科研成果登记与知识产权管理的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合成果登记表、专利交底书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研成果登记与知：定时工作流实操
+meta_description: 针对成果登记表、专利交底书等单据的权属冲突与异构时序差，剖析FastGPT定时触发链路中variables批次幂等、toolChoice直出取舍与日志排障验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研成果登记与知识产权管理, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 科研成果登记与知识产权管理的资料版本与变更维护：定时任务

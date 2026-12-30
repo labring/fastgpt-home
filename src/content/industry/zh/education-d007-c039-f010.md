@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的异常追溯与人工复核：引用来源�
 slug: /zh/industry/education-d007-c039-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜引用溯源·异常追溯
-meta_description: 围绕考务组织与违纪处理的异常追溯与人工复核，说明引用来源与溯源的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 考务违纪异常追溯的引用溯源：FastGPT参数权衡与排障
+meta_description: 围绕考务组织与违纪处理异常追溯与人工复核核心单据与跨表冲突，剖析FastGPT在quoteList与similarity上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 异常追溯与人工复核, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 考务组织与违纪处理的异常追溯与人工复核：引用来源与溯源

@@ -3,10 +3,11 @@ title: 现代学徒制与订单班管理的多语资料与术语处理：模型�
 slug: /zh/industry/education-d009-c031-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 现代学徒制与订单班管理｜模型配置·多语术语
-meta_description: 围绕现代学徒制与订单班管理的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合校企合作协议、订单班培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT现代学徒制与订单：模型接入配置实操
+meta_description: 聚焦校企合作协议与培养方案的多语术语处理，剖析FastGPT模型网关五类绑定与参数制约，给出私有化部署下上下文窗口、函数调用兼容性及索引重建的排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 现代学徒制与订单班管理, 多语资料与术语处理, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 现代学徒制与订单班管理的多语资料与术语处理：模型接入与配置

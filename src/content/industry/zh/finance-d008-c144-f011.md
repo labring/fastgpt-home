@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c144-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通信服务智能尽调报告的文档解析与分块
-meta_description: 通信服务智能尽调报告的文档解析与分块：通信服务智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 通信服务、智能尽调报告、文档解析与分块
+meta_title: 通信服务智能尽调报告：FastGPT文档解析分块
+meta_description: 围绕运营商财报、通信标准、基站日志、频谱公告与白皮书，拆解跨页表格、术语版本和频段口径冲突，结合 FastGPT 分块参数、索引三态与日志核验给出实施方案。
+keywords: FastGPT, 通信服务, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

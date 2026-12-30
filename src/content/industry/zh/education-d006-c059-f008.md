@@ -3,10 +3,11 @@ title: 科研经费预算调整与报销的进度记录与统计核对：工作�
 slug: /zh/industry/education-d006-c059-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 科研经费预算调整与报销｜工作流·进度核对
-meta_description: 围绕科研经费预算调整与报销的进度记录与统计核对，说明工作流编排的配置前提与核对动作，结合预算调整申请、报销单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研经费预算调整报销工作流编排与FastGPT参数核验
+meta_description: 解析科研经费预算调整与报销中跨单据字段冲突与脏数据痛点，阐述FastGPT工作流编排的确定性路由与变量契约权衡，提供日志报文定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研经费预算调整与报销, 进度记录与统计核对, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 科研经费预算调整与报销的进度记录与统计核对：工作流编排

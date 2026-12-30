@@ -3,10 +3,11 @@ title: 培训机构招生咨询转化的问答受理与缺项补问：表单与�
 slug: /zh/industry/education-d003-c043-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构招生咨询转化｜表单交互·缺项补问
-meta_description: 围绕培训机构招生咨询转化的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合招生简章、咨询记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 培训机构招生咨询表单交互与缺项补问的FastGPT工程实践
+meta_description: 聚焦招生咨询中简章、咨询记录与合同条款的跨表冲突，剖析FastGPTformInput挂起恢复与formInputResult传递的工程权衡，给出正则校验与主数据查验的排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构招生咨询转化, 问答受理与缺项补问, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 培训机构招生咨询转化的问答受理与缺项补问：表单与交互

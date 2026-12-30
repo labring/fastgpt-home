@@ -3,10 +3,11 @@ title: HTTP Integrations for Laboratory Hazardous Chemical Purchasing and Record
 slug: /en/industry/education-d007-c065-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | HTTP | Review
-meta_description: Lab Chemicals: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Traceability for Hazardous Chemical Procurement
+meta_description: Field-level payload reconciliation for hazardous chemical procurement and ledger traceability in FastGPT workflows, covering HTTP node parameter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Hazardous Chemical Procurement Traceability and Manual Review, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Laboratory Hazardous Chemical Purchasing and Records: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的材料核对与差异定位：工�
 slug: /zh/industry/education-d002-c029-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜工作流·材料核对
-meta_description: 围绕职业院校人才培养方案制定的材料核对与差异定位，说明工作流编排的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校人才培养：工作流编排实操
+meta_description: 针对培养方案与课程标准、岗位能力分析表的多源异构冲突，拆解FastGPT工作流编排中variables类型契约，详解工作流编排参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 材料核对与差异定位, FastGPT工作流编排, formInputResult, selectResult
 ---
 
 # 职业院校人才培养方案制定的材料核对与差异定位：工作流编排

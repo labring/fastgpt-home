@@ -3,10 +3,11 @@ title: Context and Token Budgets for College Admissions and Application Placemen
 slug: /en/industry/education-d001-c052-f002
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Context & Tokens | Evidence
-meta_description: College Admissions: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Token Budgets for Enrollment Evidence Queries
+meta_description: Token budget design for FastGPT evidence queries over enrollment plans, filing rules, and withdrawal records, with parameter constraints, log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admission Enrollment Evidence Queries in FastGPT, FastGPT Context & Token Budget, messages, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for College Admissions and Application Placement: Find Supporting Evidence

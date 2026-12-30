@@ -3,10 +3,11 @@ title: 企业自主技能人才评价的多语资料与术语处理：文档解�
 slug: /zh/industry/education-d009-c035-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 企业自主技能人才评价｜文档解析·多语术语
-meta_description: 围绕企业自主技能人才评价的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合企业评价备案表、评价规范确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业自主技能人才评价：多语资料术语文档解析分块
+meta_description: 针对企业自主评价备案表、评价规范等多语单据，剖析跨页表格与扫描印章PDF的解析分块权衡，详解FastGPT的chunkSize与chunkSplitter参数制约及三态索引排障。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业自主技能人才评价, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 企业自主技能人才评价的多语资料与术语处理：文档解析与分块

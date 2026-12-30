@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c060-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工程咨询智能尽调报告的文档解析与分块
-meta_description: 工程咨询智能尽调报告的文档解析与分块：工程咨询智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 工程咨询、智能尽调报告、文档解析与分块
+meta_title: 工程咨询智能尽调报告：FastGPT文档解析分块
+meta_description: 面向可研、概预算、招投标台账、规范图集与施工日志，梳理跨页表格、扫描印章、版本错配等解析难点，结合FastGPT分块参数权衡与三态索引日志核验给出排障路径。
+keywords: FastGPT, 工程咨询, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -9,6 +9,7 @@ meta_description: Operational runbook for FastGPT app API key rotation, remote M
 delivery_metadata: {"source_front_matter":{"task_id":"W23-baseline-01","article_id":"W23-baseline-01-en","language":"en","content_type":"baseline","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"app-key-rotation-mcp-refresh-and-version-rollback-record","source_file":"基准数据页-W23/英文/W23-baseline-01-en.md","sha256":"692d56906d9bd34694a35c1ded730e2e3922afafdf0d3b2f12397ed571548def","meta_title":"FastGPT API Key, MCP, and Workflow Runbook","meta_description":"Operational runbook for FastGPT app API key rotation, remote MCP schema refresh, workflow rollback checks, thresholds, evidence, and audit records.","paired_zh_sha256":"e93bc721efad4ec850dae6bde3097aa69482e091947d94c5e98e8a6b2cc25a1a","suggested_path":"/reference/app-key-rotation-mcp-refresh-and-version-rollback-record","length":"1046","length_unit":"en_words"},"editorial_notes":["**Source**: \"FastGPT App API Key Rotation, MCP Schema Refresh, and Workflow Version Rollback Runbook Record\" is compiled and verified against FastGPT v4.18.3 official documentation as of 2026-12-21; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, API key rotation checklist, MCP schema refresh record, workflow rollback runbook, self-hosted operations log, on-premises deployment
 ---
 
 # FastGPT App API Key Rotation, MCP Schema Refresh, and Workflow Version Rollback Runbook Record

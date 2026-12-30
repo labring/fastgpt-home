@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c155-f004
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Feed Industry Financial
-meta_description: Vector Models and Indexing for Feed Industry Financial Report Analysis
+meta_title: FastGPT Vector Indexing for Feed Financial Report and Market
+meta_description: Production-grade FastGPT architecture guidance for feed research pipelines, covering non-standard document structures, cross-source field conflicts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Feed Financial Report and Market Data Pipelines, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Feed Industry Financial Report Analysis

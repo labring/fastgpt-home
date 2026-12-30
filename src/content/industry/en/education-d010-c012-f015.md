@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for District Teaching Research and Classroom Rev
 slug: /en/industry/education-d010-c012-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Retrieval | Operations
-meta_description: Teaching Reviews: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Teaching-Research Records
+meta_description: Field conflicts across heterogeneous teaching-research documents, FastGPT multi-route retrieval parameter constraints, on-premises permission boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching-Research Records, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for District Teaching Research and Classroom Reviews: Coordinate Operations and Application Handover

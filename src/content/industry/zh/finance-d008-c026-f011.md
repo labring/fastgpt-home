@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c026-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 出版智能尽调报告的文档解析与分块
-meta_description: 出版智能尽调报告的文档解析与分块：出版智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 出版、智能尽调报告、文档解析与分块
+meta_title: 出版智能尽调报告：FastGPT文档解析分块
+meta_description: 面向行业专著、期刊与内部研究资料，梳理跨页表格、ISBN错配、引用冲突等解析难题，结合FastGPT分块参数权衡、三态索引机制与日志排障给出落地方案。
+keywords: FastGPT, 出版, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

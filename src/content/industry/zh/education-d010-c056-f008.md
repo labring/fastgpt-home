@@ -3,10 +3,11 @@ title: 教师资格考试与认定的部署运维与应用交接：工作流编�
 slug: /zh/industry/education-d010-c056-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜工作流·运维交接
-meta_description: 围绕教师资格考试与认定的部署运维与应用交接，说明工作流编排的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 教师资格考试与认定部署运维应用交接：FastGPT工作流编排
+meta_description: 聚焦教师资格认定多源单据核验与工作流编排，剖析FastGPT变量契约、交互节点状态持久化与分支路由稳定性，给出日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 部署运维与应用交接, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 教师资格考试与认定的部署运维与应用交接：工作流编排

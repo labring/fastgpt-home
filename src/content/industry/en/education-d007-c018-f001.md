@@ -3,10 +3,11 @@ title: HTTP Integrations for Undergraduate Curriculum Planning: Trace Exceptions
 slug: /en/industry/education-d007-c018-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | HTTP | Review
-meta_description: Program Revision: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Curriculum Revision Anomaly Tracing
+meta_description: Field conflicts and non-standard payloads in undergraduate curriculum revision, FastGPT HTTP request node constraints, and log-based verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Anomaly Tracing, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Undergraduate Curriculum Planning: Trace Exceptions and Review Results

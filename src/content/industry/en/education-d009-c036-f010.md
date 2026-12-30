@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Professional Qualification Exam App
 slug: /en/industry/education-d009-c036-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Citations | Multilingual
-meta_description: Professional Exams: review citations for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Credential Review
+meta_description: FastGPT retrieval architecture for credential review: cross-source field conflicts, non-standard documents, quoteList handling, similarity thresholds.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Source Credential Review, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Professional Qualification Exam Applications: Handle Multilingual Materials and Terminology

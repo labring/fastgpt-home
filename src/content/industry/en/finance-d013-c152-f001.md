@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c152-f001
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Footwear Financing
-meta_description: HTTP Interfaces and External Systems for Footwear Financing Daily Reports
+meta_title: FastGPT HTTP API Integration for Footwear Financing Daily
+meta_description: Production-grade architecture guide for FastGPT HTTP node integration with footwear financing daily report systems, covering multi-source data conflicts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Footwear Financing Daily Reports on FastGPT, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Footwear Financing Daily Reports

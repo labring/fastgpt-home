@@ -3,10 +3,11 @@ title: 职业技能等级认定社会评价的材料核对与差异定位：权�
 slug: /zh/industry/education-d002-c034-f013
 page_type: 行业问题页
 application_area: education
-meta_title: 职业技能等级认定社会评价｜文件权限·材料核对
-meta_description: 围绕职业技能等级认定社会评价的材料核对与差异定位，说明权限与数据隔离的配置前提与核对动作，结合评价实施方案、考生报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业技能等级认定材料核对：FastGPT权限隔离与差异定位
+meta_description: 围绕职业技能等级认定社会评价材料核对与差异定位核心单据与跨表冲突，剖析FastGPT在teamId与tmbId上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业技能等级认定社会评价, 材料核对与差异定位, FastGPT权限数据隔离, teamId, tmbId
 ---
 
 # 职业技能等级认定社会评价的材料核对与差异定位：权限与数据隔离

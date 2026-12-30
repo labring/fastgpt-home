@@ -3,10 +3,11 @@ title: Citations and Source Traceability for College Admissions and Application 
 slug: /en/industry/education-d008-c052-f010
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Citations | Access
-meta_description: College Admissions: review citations for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Admissions Filing
+meta_description: FastGPT field conflicts across admissions plans and filing rules, quoteList and quoteMaxToken trade-offs, document-level authorization, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Filing Workflows in FastGPT, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for College Admissions and Application Placement: Manage Authorized Access and External Services

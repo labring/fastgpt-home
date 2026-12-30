@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c124-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 自动化设备营销内容的文档解析与分块
-meta_description: 自动化设备营销内容的文档解析与分块：自动化设备营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 自动化设备、营销内容与获客、文档解析与分块
+meta_title: 自动化设备营销内容获客：FastGPT文档解析分块
+meta_description: 面向产品手册、专利文献、标准条款与供应链报价的跨页表格、印章遮挡、版本冲突治理，拆解FastGPT分块参数权衡、三态索引链路及日志回归核验方法。
+keywords: FastGPT, 自动化设备, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

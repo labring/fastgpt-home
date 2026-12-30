@@ -3,10 +3,11 @@ title: 科研经费预算调整与报销的资料版本与变更维护：工作�
 slug: /zh/industry/education-d005-c059-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 科研经费预算调整与报销｜工作流·版本维护
-meta_description: 围绕科研经费预算调整与报销的资料版本与变更维护，说明工作流编排的配置前提与核对动作，结合预算调整申请、报销单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研经费预算调整与报销：资料版本变更工作流编排
+meta_description: 聚焦预算调整申请与报销单跨表冲突，拆解FastGPT工作流编排中variables类型契约与交互节点挂起恢复机制，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研经费预算调整与报销, 资料版本与变更维护, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 科研经费预算调整与报销的资料版本与变更维护：工作流编排

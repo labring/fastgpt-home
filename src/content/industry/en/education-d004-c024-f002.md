@@ -3,10 +3,11 @@ title: Context and Token Budgets for Graduate Admissions Interviews and Selectio
 slug: /en/industry/education-d004-c024-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Context & Tokens | Handover
-meta_description: Graduate Admissions: review context & tokens for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context and Token Budgeting for Admissions Drafting
+meta_description: FastGPT field conflicts across admissions sources, maxContext and quoteMaxToken budget splits, a four-object constraint matrix, and runtime troubleshooting.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Drafting Pipelines on FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Graduate Admissions Interviews and Selection: Draft Materials and Hand Over Responsibilities

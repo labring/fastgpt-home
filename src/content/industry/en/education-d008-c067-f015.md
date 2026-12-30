@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Peer Review Organization: Manage Authorized 
 slug: /en/industry/education-d008-c067-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Retrieval | Access
-meta_description: Peer Review: review retrieval for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval for Peer Review Document Recall
+meta_description: Field conflicts, OCR noise, and version drift in peer review records: FastGPT multi-path retrieval tuning, parameter constraints, and log-based regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Workflows on FastGPT, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Peer Review Organization: Manage Authorized Access and External Services

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c029-f014
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Packaging Printing Marketing
-meta_description: Forms and Interactions for Packaging Printing Marketing Content
+meta_title: FastGPT Form Architecture for Print Marketing Workflows
+meta_description: Production-grade FastGPT workflow architecture for packaging and print marketing use cases, covering cross-source field conflict resolution, form state.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Packaging and Print Marketing Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and Interactions for Packaging Printing Marketing Content

@@ -3,10 +3,11 @@ title: 教师资格考试与认定的部署运维与应用交接：对话日志�
 slug: /zh/industry/education-d010-c056-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜会话记录·运维交接
-meta_description: 围绕教师资格考试与认定的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 教师资格认定对话日志审计：FastGPT部署运维交接
+meta_description: 聚焦教师资格认定多源单据核验与对话日志审计，剖析FastGPT分页接口参数制约、共库I/O争抢与独立日志库拆分决策，给出报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 部署运维与应用交接, FastGPT对话日志审计, chatId, total
 ---
 
 # 教师资格考试与认定的部署运维与应用交接：对话日志与审计

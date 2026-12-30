@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的材料起草与责任交接：�
 slug: /zh/industry/education-d004-c027-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜模型配置·起草交接
-meta_description: 围绕高校就业签约与毕业去向统计的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校就业签约与毕：模型接入配置实操
+meta_description: 聚焦就业协议书与去向登记表的多源核验，拆解FastGPT五类模型绑定、上下文与计费参数制约，以及私有化部署下索引重建与日志排障的工程边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 高校就业签约与毕业去向统计的材料起草与责任交接：模型配置

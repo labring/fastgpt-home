@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的授权访问与对外服务：HTTP 接口
 slug: /zh/industry/education-d008-c066-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜接口调用·授权访问
-meta_description: 围绕学术期刊来稿初审的授权访问与对外服务，说明HTTP 接口与外部系统的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术期刊来稿初审：授权访问对外HTTP接口集成
+meta_description: 解析期刊初审中投稿系统、查重报告与作者信息的HTTP接口集成，聚焦FastGPTAuthorization鉴权、variables绑定与responseData假成功识别。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 授权访问与对外服务, FastGPTHTTP接口集成, variables, Content-Type
 ---
 
 # 学术期刊来稿初审的授权访问与对外服务：HTTP 接口

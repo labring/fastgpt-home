@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的业务依据查询：上下文与 token
 slug: /zh/industry/education-d001-c011-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜上下文·依据查询
-meta_description: 围绕中小学考试命题阅卷的业务依据查询，说明上下文与 token的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学考试命题阅：上下文与Token实操
+meta_description: 聚焦中小学命题阅卷业务依据查询，剖析FastGPT双向细目表与评分细则跨表冲突，详解maxContext、quoteMaxToken、maxResponse预算博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 业务依据查询, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 中小学考试命题阅卷的业务依据查询：上下文与 token

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c085-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水泥财报分析的HTTP 接口与外部系统
-meta_description: 水泥财报分析的HTTP 接口与外部系统：水泥财报分析的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 水泥、财报分析与报告生成、HTTP 接口与外部系统
+meta_title: 水泥财报分析报告生成：FastGPTHTTP接口集成
+meta_description: 围绕水泥行业简报、上市财报PDF、区域价格表与政策文件，解析跨页表头、口径冲突、假成功响应及FastGPT工作流鉴权、变量绑定、分页幂等的排障验证。
+keywords: FastGPT, 水泥, 财报分析与报告生成, FastGPTHTTP接口集成, responseData, variables
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

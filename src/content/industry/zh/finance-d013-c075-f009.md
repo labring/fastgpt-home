@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c075-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 整车融资日报的引用来源与溯源
-meta_description: 整车融资日报的引用来源与溯源：整车融资日报的引用来源与溯源，涵盖配置与验证建议。
-keywords: 整车、融资日报、引用来源与溯源
+meta_title: 整车融资日报：FastGPT引用溯源
+meta_description: 面向车企公告、工信部公告、测试报告与财报的跨页表头、印章遮挡、续航口径冲突，拆解FastGPT引用数组、token裁剪与条数配比及空引用阻断排障。
+keywords: FastGPT, 整车, 融资日报, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

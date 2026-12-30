@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for New Employee Onboarding and Tra
 slug: /en/industry/education-d007-c040-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Chat Records | Review
-meta_description: Employee Onboarding: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Onboarding Audit: Conversation Logs and Traceability
+meta_description: Engineering guide for FastGPT onboarding audit: multi-source document conflicts, paginated conversation audit pulls, shared MONGODB_URI log store.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Training Exception Traceability and Manual Review, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for New Employee Onboarding and Training: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: 成人高考报名与录取管理的资料版本与变更维护：文档�
 slug: /zh/industry/education-d005-c055-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 成人高考报名与录取管理｜文档解析·版本维护
-meta_description: 围绕成人高考报名与录取管理的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合成人高考报名表、照顾加分材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT成人高考报名与录：文档解析分块实操
+meta_description: 聚焦成人高考报名表、加分材料与录取名册的版本变更维护，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的切分博弈、三态索引流转及私有化集成边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成人高考报名与录取管理, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 成人高考报名与录取管理的资料版本与变更维护：文档解析与分块

@@ -3,10 +3,11 @@ title: Workflow Orchestration for College Entrance Exam Application Eligibility:
 slug: /en/industry/education-d005-c051-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Workflows | Versions
-meta_description: Entrance Exam Eligibility: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Document Versioning
+meta_description: Engineering guide for FastGPT workflow orchestration in exam registration qualification review: cross-table field conflicts, DAG state machine contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Document Versioning and Change Maintenance in General, FastGPT Workflow Orchestration, nodeId, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for College Entrance Exam Application Eligibility: Maintain Document Versions and Changes

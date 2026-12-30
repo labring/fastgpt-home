@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c017-f008
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calls and Plugins for Optoelectronics Industry Yield
-meta_description: Tool Calls and Plugins for Optoelectronics Industry Yield and Market Daily Report
+meta_title: FastGPT Tool Calling & Plugins for Optoelectronics Yield
+meta_description: Production-grade FastGPT architecture guide for optoelectronics yield rate workflows, covering heterogeneous document ingestion, tool call parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Optoelectronics Yield Rate Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Optoelectronics Industry Yield and Market Daily Report

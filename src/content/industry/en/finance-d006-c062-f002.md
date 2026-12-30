@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c062-f002
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Context and Token Management for Advertising and Marketing
-meta_description: Context and Token Management for Advertising and Marketing Research Knowledge Base Construction
+meta_title: FastGPT Ad Research Context & Token Budget Guide
+meta_description: Production guide for FastGPT ad marketing knowledge bases: resolve metric conflicts, enforce token budgets, validate retrieval output.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Ad Marketing Research Knowledge Bases, FastGPT Context & Token Budget, messages, maxContext, enterprise RAG
 ---
 
 # Context and Token Management for Advertising and Marketing Research Knowledge Base Construction

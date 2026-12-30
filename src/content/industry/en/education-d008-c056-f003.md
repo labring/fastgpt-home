@@ -3,10 +3,11 @@ title: Sharing and Embedding for Teacher Qualification Exams and Certification: 
 slug: /en/industry/education-d008-c056-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Sharing & Embeds | Access
-meta_description: Teacher Qualifications: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links for Teacher Certification Verification
+meta_description: Heterogeneous document verification for teacher certification on FastGPT: shareId scoping, customUid callback authorization, detail exposure controls.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Workflows, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Teacher Qualification Exams and Certification: Manage Authorized Access and External Services

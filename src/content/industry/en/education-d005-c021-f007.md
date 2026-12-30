@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Enrollment Changes and Graduati
 slug: /en/industry/education-d005-c021-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Chat Records | Versions
-meta_description: Graduation Eligibility: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Graduation Eligibility Review
+meta_description: Field conflicts across academic status and graduation audit records, FastGPT chatId pagination, detail citation snapshots, MONGODB_URI log isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Status Change and Graduation Eligibility Audit, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Enrollment Changes and Graduation Eligibility: Maintain Document Versions and Changes

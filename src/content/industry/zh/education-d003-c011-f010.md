@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的问答受理与缺项补问：引用来源�
 slug: /zh/industry/education-d003-c011-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜引用溯源·缺项补问
-meta_description: 围绕中小学考试命题阅卷的问答受理与缺项补问，说明引用来源与溯源的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学考试命题阅卷问答受理缺项补问：FastGPT引用溯源
+meta_description: 针对中小学命题阅卷问答受理，剖析双向细目表与评分细则跨表冲突，详解FastGPT引用数组quoteList空值阻断、quoteMaxToken裁剪与limit配比。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 问答受理与缺项补问, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 中小学考试命题阅卷的问答受理与缺项补问：引用来源与溯源

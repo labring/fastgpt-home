@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c068-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 投资平台财报分析的工作流编排
-meta_description: 投资平台财报分析的工作流编排：投资平台财报分析的工作流编排，涵盖配置与验证建议。
-keywords: 投资平台、财报分析与报告生成、工作流编排
+meta_title: 投资平台财报分析报告生成：FastGPT工作流编排
+meta_description: 围绕年报季报、研报、统计数据集与资讯流，拆解跨页表头、证券简称错位、口径冲突；结合FastGPT DAG状态持久化、variables契约与交互分支，给出排障核验路径。
+keywords: FastGPT, 投资平台, 财报分析与报告生成, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

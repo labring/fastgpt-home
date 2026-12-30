@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Outcome Registration and Intellectu
 slug: /en/industry/education-d003-c061-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Retrieval | Intake
-meta_description: Research IP: review retrieval for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval Recall for Research Output and IP
+meta_description: Cross-source field conflicts, multi-channel recall merging, and rerank budget constraints in FastGPT knowledge bases for research output registration.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Q&A, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Outcome Registration and Intellectual Property: Handle Questions and Collect Missing Information

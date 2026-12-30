@@ -3,10 +3,11 @@ title: HTTP Integrations for Professional Qualification Exam Applications: Maint
 slug: /en/industry/education-d005-c036-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | HTTP | Versions
-meta_description: Professional Exams: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Exam Audit Document Versioning
+meta_description: FastGPT HTTP node integration for exam registration audit: cross-source field conflicts, version drift, auth headers, pagination idempotency.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration Audit, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Professional Qualification Exam Applications: Maintain Document Versions and Changes

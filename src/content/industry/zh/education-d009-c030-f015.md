@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的多语资料与术语处理：知识库�
 slug: /zh/industry/education-d009-c030-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜知识检索·多语术语
-meta_description: 围绕职业学校学生实习管理的多语资料与术语处理，说明知识库检索与召回的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业学校实习管理多语资料检索召回与FastGPT参数调优指南
+meta_description: 聚焦实习协议、日志与考核表的多语术语检索，剖析FastGPTsearchMode、similarity与quoteMaxToken的工程权衡，提供日志报文定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 多语资料与术语处理, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 职业学校学生实习管理的多语资料与术语处理：知识库检索与召回

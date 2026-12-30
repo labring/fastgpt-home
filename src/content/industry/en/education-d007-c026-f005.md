@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Degree Awards and Certificate Inf
 slug: /en/industry/education-d007-c026-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Conversation | Review
-meta_description: Degree Certificates: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Degree Conferral
+meta_description: FastGPT architecture for degree conferral anomaly traceability: cross-document field conflicts, memory window and variables key anchoring, prompt assembly.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral and Certificate Reporting, FastGPT Multi-Turn Prompts, messages, variables, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Degree Awards and Certificate Information Reporting: Trace Exceptions and Review Results

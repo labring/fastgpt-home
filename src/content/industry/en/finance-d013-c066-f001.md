@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c066-f001
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Building
-meta_description: HTTP Interfaces and External Systems for Building Construction Finance Daily Reports
+meta_title: FastGPT HTTP API Integration for Building Construction
+meta_description: Covers source-data conflicts, workflow HTTP node boundaries, field verification matrices, and packet-level troubleshooting for FastGPT-powered building.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Building Construction Financing Daily Reports, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Building Construction Finance Daily Reports

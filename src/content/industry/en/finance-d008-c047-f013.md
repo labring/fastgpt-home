@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c047-f013
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Large State-Owned
-meta_description: Knowledge Base Retrieval and Recall for Large State-Owned Bank Intelligent Due Diligence Reports
+meta_title: FastGPT Knowledge Base Retrieval Architecture
+meta_description: Production-grade FastGPT retrieval architecture for state-owned bank due diligence workflows, covering heterogeneous source risks, hybrid recall tuning.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Intelligent Due Diligence Reports at State-Owned Commercial, FastGPT RAG Retrieval, usingReRank, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Large State-Owned Bank Intelligent Due Diligence Reports

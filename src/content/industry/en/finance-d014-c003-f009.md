@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c003-f009
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Professional Chain
-meta_description: Citation Source and Traceability for Professional Chain Store Financial Report Analysis
+meta_title: FastGPT Citation Traceability for Specialty Retail
+meta_description: Engineering guide for FastGPT retrieval citation integrity, covering multi-source POS, WMS, CRM, and policy document alignment, quoteList output.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Specialty Retail Financial Reporting, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citation Source and Traceability for Professional Chain Store Financial Report Analysis

@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Adult College Entrance Applications and
 slug: /en/industry/education-d001-c055-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Parsing | Evidence
-meta_description: Adult Admissions: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Enrollment Records
+meta_description: FastGPT heterogeneous enrollment documents demand layout-aware parsing, chunkSplitter tuning, and strict parsed, indexing, and indexed state control to keep.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Education Enrollment and Admission Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Adult College Entrance Applications and Admissions: Find Supporting Evidence

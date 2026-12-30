@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Adult College Entrance Applications and Admis
 slug: /en/industry/education-d010-c055-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Upgrades | Operations
-meta_description: Adult Admissions: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment Upgrade: Adult Education Enrollment
+meta_description: Production guide for FastGPT upgrades in adult education enrollment: cross-source field drift, OpenSandbox migration, snapshot rollback, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Education Enrollment and Admission Management, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Adult College Entrance Applications and Admissions: Coordinate Operations and Application Handover

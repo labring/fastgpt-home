@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for School Admissions and Enrollment Organ
 slug: /en/industry/education-d005-c008-f006
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Automation | Versions
-meta_description: School Admissions: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Tasks and Automation for K-12 Admissions
+meta_description: Engineering guide to FastGPT scheduled triggers, variables batch cursors, toolChoice locking, and responseData termination for K-12 admissions document.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Admissions Document Versioning, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for School Admissions and Enrollment Organization: Maintain Document Versions and Changes

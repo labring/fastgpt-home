@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Mental Health Screening and Referrals: 
 slug: /en/industry/education-d006-c015-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Workflows | Progress
-meta_description: Student Mental Health: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Screening Referral Workflow Architecture
+meta_description: Multi-source document conflicts and heterogeneous timing skew in school mental health screening referral workflows: FastGPT DAG routing, variables type.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening and Referral Progress, FastGPT Workflow Orchestration, formInputResult, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Mental Health Screening and Referrals: Track Progress and Check Statistics

@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Research Ethics Review: Coordin
 slug: /en/industry/education-d010-c062-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Chat Records | Operations
-meta_description: Research Ethics: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Chat Log Auditing for Research Ethics Review
+meta_description: Engineering guide for FastGPT conversation audit logs in research ethics review: pagination boundaries, reference snapshots, and shared-database I/O.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review Deployments, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Research Ethics Review: Coordinate Operations and Application Handover

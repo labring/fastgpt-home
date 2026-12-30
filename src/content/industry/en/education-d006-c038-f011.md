@@ -3,10 +3,11 @@ title: Database Connections and Operations for Continuing Education Training Hou
 slug: /en/industry/education-d006-c038-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Databases | Progress
-meta_description: Continuing Education: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Credit Verification: Data Integrity and Ops
+meta_description: FastGPT field conflicts across MongoDB and pgvector, connection-pool and backup consistency constraints, and log-driven verification for continuing-education.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing-Education Credit Verification, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Continuing Education Training Hour Recognition: Track Progress and Check Statistics

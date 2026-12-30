@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c148-f005
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Hotel &
-meta_description: Multi-turn Dialogue and Prompt Engineering for Hotel & Catering Financing Daily Reports
+meta_title: FastGPT Multi-Turn Dialogue for Financing Daily Reports
+meta_description: Architecture guide for hotel and catering financing daily reports: context poisoning risks, FastGPT memory truncation, system prompt assembly, business key.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Hotel and Catering Financing Daily Reports, FastGPT Multi-Turn Prompts, chatId, messages, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Hotel & Catering Financing Daily Reports

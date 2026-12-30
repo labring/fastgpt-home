@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Off-Campus Training Registration and Complia
 slug: /en/industry/education-d002-c045-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Retrieval | Checks
-meta_description: Training Compliance: review retrieval for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Retrieval for Compliance Filing Verification
+meta_description: FastGPT hybrid retrieval for compliance filing verification: OCR layout loss, cross-terminology recall noise, searchMode and similarity trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Filing Verification and Discrepancy Localization in, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Off-Campus Training Registration and Compliance: Compare Documents and Locate Differences

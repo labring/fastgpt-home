@@ -3,10 +3,11 @@ title: 培训机构教务排课与消课的业务依据查询：工作流编排
 slug: /zh/industry/education-d001-c044-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构教务排课与消课｜工作流·依据查询
-meta_description: 围绕培训机构教务排课与消课的业务依据查询，说明工作流编排的配置前提与核对动作，结合课表、消课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 培训机构教务排课与消课业务依据查询：FastGPT工作流编排
+meta_description: 针对课表、消课记录与课酬表的多源异构核对，剖析FastGPT工作流编排中variables类型契约、selectResult分支路由与responseData回传的工程边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构教务排课与消课, 业务依据查询, FastGPT工作流编排, variables, selectResult
 ---
 
 # 培训机构教务排课与消课的业务依据查询：工作流编排

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c110-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电网设备研报检索的知识库检索与召回
-meta_description: 电网设备研报检索的知识库检索与召回：电网设备研报检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 电网设备、研报检索与问答、知识库检索与召回
+meta_title: 电网设备研报检索问答：FastGPT知识库召回
+meta_description: 围绕产品手册、运维日志、标准规范、招投标文件与故障报告，解析跨表编码冲突、扫描脏数据下的 FastGPT 检索链路、参数权衡及报文级回归核验。
+keywords: FastGPT, 电网设备, 研报检索与问答, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

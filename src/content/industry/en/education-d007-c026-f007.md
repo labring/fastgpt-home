@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Degree Awards and Certificate I
 slug: /en/industry/education-d007-c026-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Chat Records | Review
-meta_description: Degree Certificates: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Degree Conferral Reporting
+meta_description: Field-level audit design for degree conferral reporting on FastGPT: chatId pagination, detail citation snapshots, MONGODB_URI co-tenancy I/O contention.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral Reporting Audit, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Degree Awards and Certificate Information Reporting: Trace Exceptions and Review Results

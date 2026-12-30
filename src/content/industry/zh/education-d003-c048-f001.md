@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的问答受理与缺项补问：H
 slug: /zh/industry/education-d003-c048-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜接口调用·缺项补问
-meta_description: 围绕中外合作办学机构设立与年报的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中外合作办学机构：HTTP接口集成实操
+meta_description: 聚焦设立申请书与年报材料跨系统核验，拆解FastGPT工作流HTTP节点在Authorization鉴权、分页拉取与假成功识别中的参数权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 问答受理与缺项补问, FastGPTHTTP接口集成, variables, Content-Type
 ---
 
 # 中外合作办学机构设立与年报的问答受理与缺项补问：HTTP 接

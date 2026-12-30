@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的部署运维与应用交接：�
 slug: /zh/industry/education-d010-c027-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜引用溯源·运维交接
-meta_description: 围绕高校就业签约与毕业去向统计的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校就业签约溯源部署：FastGPT引用数组与参数权衡
+meta_description: 针对就业协议书与去向登记表的多源核验，剖析FastGPT检索节点quoteList空数组处理、quoteMaxToken与limit配比，以及私有化部署下的溯源排障与回归验证。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 部署运维与应用交接, FastGPT引用溯源, quoteList, quoteMaxToken
 ---
 
 # 高校就业签约与毕业去向统计的部署运维与应用交接：引用溯源

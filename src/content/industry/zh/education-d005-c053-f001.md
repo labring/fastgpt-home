@@ -3,10 +3,11 @@ title: 高校招生体检组织的资料版本与变更维护：HTTP 接口
 slug: /zh/industry/education-d005-c053-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜接口调用·版本维护
-meta_description: 围绕高校招生体检组织的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校招生体检组织：资料版本变更HTTP接口集成
+meta_description: 聚焦体检表、复检申请与电子档案的版本变更，剖析FastGPTHTTP节点参数绑定与假成功识别，给出分页幂等与日志排障的工程验证路径，详解HTTP 接口与外部系统参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 资料版本与变更维护, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 高校招生体检组织的资料版本与变更维护：HTTP 接口

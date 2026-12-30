@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c006-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 中药智能尽调报告的文档解析与分块
-meta_description: 中药智能尽调报告的文档解析与分块：中药智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 中药、智能尽调报告、文档解析与分块
+meta_title: 中药智能尽调报告文档解析与分块：FastGPT参数调优与排障
+meta_description: 针对药典多级表头、炮制规范废止条款、指南别名混用等非标单据，剖析FastGPT分块参数chunkSize与chunkSplitter的权衡。
+keywords: FastGPT, 中药, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

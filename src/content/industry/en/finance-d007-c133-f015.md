@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c133-f015
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Securities Yield Data
-meta_description: Deployment and Upgrade for Securities Yield Data
+meta_title: FastGPT Securities Daily Deployment & Upgrade Guide
+meta_description: Production-grade FastGPT architecture guidance for securities daily yield workloads, covering heterogeneous document conflicts, private deployment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Securities Daily Yield Workloads, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Securities Yield Data

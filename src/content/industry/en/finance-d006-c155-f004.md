@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c155-f004
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Feed Industry Research
-meta_description: Vector Models and Indexing for Feed Industry Research and Investment Knowledge Bases
+meta_title: FastGPT Vector Indexing for Feed Investment Research
+meta_description: Production FastGPT vector index design for feed research: heterogeneous data normalization, chunk parameter tuning, storage separation, queue state.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Feed Investment Research Knowledge Bases, FastGPT Vector Indexing, PG_URL, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Feed Industry Research and Investment Knowledge Bases

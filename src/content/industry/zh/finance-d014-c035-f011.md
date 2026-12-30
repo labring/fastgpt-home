@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c035-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 医美财报分析的文档解析与分块
-meta_description: 医美财报分析的文档解析与分块：医美财报分析的文档解析与分块，涵盖配置与验证建议。
-keywords: 医美、财报分析与报告生成、文档解析与分块
+meta_title: 医美财报分析报告生成：FastGPT文档解析分块
+meta_description: 围绕临床日志、备案文件、白皮书、舆情与产品参数，拆解跨页表格、印章遮挡、实体错称和单位冲突下的FastGPT解析分块、索引状态核验及排障方法。
+keywords: FastGPT, 医美, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

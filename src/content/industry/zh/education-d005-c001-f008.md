@@ -3,10 +3,11 @@ title: 幼儿园保育一日生活管理的资料版本与变更维护：工作�
 slug: /zh/industry/education-d005-c001-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园保育一日生活管理｜工作流·版本维护
-meta_description: 围绕幼儿园保育一日生活管理的资料版本与变更维护，说明工作流编排的配置前提与核对动作，结合一日生活安排表、晨午检记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园保育一日生活管理：资料版本变更工作流编排
+meta_description: 针对保育一日生活安排表、晨午检记录等单据的版本变更与跨班交接，剖析FastGPT工作流编排中variables类型契约，详解工作流编排参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园保育一日生活管理, 资料版本与变更维护, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 幼儿园保育一日生活管理的资料版本与变更维护：工作流编排

@@ -3,10 +3,11 @@ title: Sharing and Embedding for National Key Research and Development Applicati
 slug: /en/industry/education-d008-c057-f003
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Sharing & Embeds | Access
-meta_description: National R&D Grants: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links and Embedding for Grant Submissions
+meta_description: FastGPT field conflicts across grant and budget documents, shareId authorization boundaries, QPM quotas, customUid callback timing, and log-level regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National Key R&D Program Submissions, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for National Key Research and Development Applications: Manage Authorized Access and External Services

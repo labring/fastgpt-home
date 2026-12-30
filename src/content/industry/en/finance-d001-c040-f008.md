@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c040-f008
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Beneficial Owner KYC
-meta_description: Tool Calling and Plugins for Beneficial Owner KYC
+meta_title: FastGPT Tool Calling & Plugins for Beneficial Owner KYC Tool
+meta_description: Production FastGPT architecture for beneficial owner KYC: covers multi-source document conflict domains, tool execution boundaries, plugin validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Beneficial Owner KYC Tool Calling and, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Beneficial Owner KYC

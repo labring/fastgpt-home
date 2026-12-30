@@ -3,10 +3,11 @@ title: Sharing and Embedding for Vocational Training Subsidy Applications: Manag
 slug: /en/industry/education-d008-c037-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Sharing & Embeds | Access
-meta_description: Training Subsidies: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Sharing and Embedding for Subsidy Claims
+meta_description: FastGPT share and embed architecture for vocational training subsidy claims: shareId and customUid callback binding, detail exposure granularity, QPM quota.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Claims, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Vocational Training Subsidy Applications: Manage Authorized Access and External Services

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten Play Activity Organization: Handl
 slug: /en/industry/education-d009-c002-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Workflows | Multilingual
-meta_description: Kindergarten Play: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Multilingual Terminology
+meta_description: FastGPT DAG workflow orchestration for kindergarten game activities: cross-table field conflicts, variable contracts, branch routing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Terminology and Material Reconciliation in Kindergart, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten Play Activity Organization: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Graduate Employment Contracts and
 slug: /en/industry/education-d004-c027-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Conversation | Handover
-meta_description: Graduate Destinations: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Employment Dialogue Architecture
+meta_description: Field conflicts across employment agreements and destination registries, FastGPT memory-window trade-offs, variables-based primary-key recall.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Employment Contract and Destination Statistics, FastGPT Multi-Turn Prompts, variables, messages, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Graduate Employment Contracts and Destination Statistics: Draft Materials and Hand Over Responsibilities

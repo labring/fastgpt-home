@@ -3,10 +3,11 @@ title: 教师资格考试与认定的业务依据查询：文档解析与分块
 slug: /zh/industry/education-d001-c056-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜文档解析·依据查询
-meta_description: 围绕教师资格考试与认定的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 教师资格认定单据解析与分块：FastGPT参数权衡与排障
+meta_description: 聚焦教师资格认定中体检表、普通话证书等异构单据的解析分块，剖析FastGPTchunkSize与chunkSplitter在跨页表格与扫描印章下的切分博弈，结合三态索引流转与日志核验。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 业务依据查询, FastGPT文档解析分块, chunkSplitter, indexing
 ---
 
 # 教师资格考试与认定的业务依据查询：文档解析与分块

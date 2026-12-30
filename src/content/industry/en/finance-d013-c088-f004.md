@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c088-f004
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Oilfield Services
-meta_description: Vector Models and Indexing for Oilfield Services Engineering Financing Daily Reports
+meta_title: FastGPT Vector Indexing for Oilfield Financing Daily Reports
+meta_description: Production-grade FastGPT architecture guide covering indexing mismatch sources, chunking boundaries, verification matrices, and troubleshooting diagnostics.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Oilfield Services Financing Daily Reports, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Oilfield Services Engineering Financing Daily Reports

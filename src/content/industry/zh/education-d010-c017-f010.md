@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的部署运维与应用交接：引用�
 slug: /zh/industry/education-d010-c017-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜引用溯源·运维交接
-meta_description: 围绕本科专业设置与动态调整的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科专业设置溯源部署：FastGPT引用数组与参数权衡
+meta_description: 针对专业设置申请表与培养方案跨单据核对，剖析FastGPT检索节点quoteList空数组、quoteMaxToken裁剪与limit配比，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 部署运维与应用交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 本科专业设置与动态调整的部署运维与应用交接：引用来源与溯源

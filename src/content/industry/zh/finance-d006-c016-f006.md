@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c016-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光伏投研知识库建设的对话日志与审计
-meta_description: 光伏投研知识库建设的对话日志与审计：光伏投研知识库建设的对话日志与审计，涵盖配置与验证建议
-keywords: 光伏、投研知识库建设与治理、对话日志与审计
+meta_title: 光伏投研知识库建设治理：FastGPT对话日志审计
+meta_description: 围绕研报截图、跨页财报、组件规格书、废止政策与电站时序错位，说明FastGPT对话记录分页、引用快照还原及日志库拆分的审计排障方法。
+keywords: FastGPT, 光伏, 投研知识库建设与治理, FastGPT对话日志审计, chatId, pageSize
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

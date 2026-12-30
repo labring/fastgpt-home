@@ -3,10 +3,11 @@ title: 选课排课与教室资源调度的授权访问与对外服务：分享�
 slug: /zh/industry/education-d008-c019-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 选课排课与教室资源调度｜分享嵌入·授权访问
-meta_description: 围绕选课排课与教室资源调度的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合开课计划、排课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT选课排课与教室资源调度：授权访问对外分享与嵌入
+meta_description: 解析排课表与教室借用单在免登录分享中的泄密风险，结合FastGPTshareId、customUid与short-redirect参数约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 选课排课与教室资源调度, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 选课排课与教室资源调度的授权访问与对外服务：分享与嵌入

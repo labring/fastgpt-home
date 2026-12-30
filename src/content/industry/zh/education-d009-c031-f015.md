@@ -3,10 +3,11 @@ title: 现代学徒制与订单班管理的多语资料与术语处理：知识�
 slug: /zh/industry/education-d009-c031-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 现代学徒制与订单班管理｜知识检索·多语术语
-meta_description: 围绕现代学徒制与订单班管理的多语资料与术语处理，说明知识库检索与召回的配置前提与核对动作，结合校企合作协议、订单班培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT现代学徒制与订单班管理：多语资料术语知识库召回
+meta_description: 聚焦校企协议、培养方案与带徒记录的多语术语检索，剖析FastGPTsearchMode、similarity与quoteMaxToken的裁剪权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 现代学徒制与订单班管理, 多语资料与术语处理, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 现代学徒制与订单班管理的多语资料与术语处理：知识库检索与召回

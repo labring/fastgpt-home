@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c125-f012
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Aerospace Equipment
-meta_description: Model Access and Configuration for Aerospace Equipment Research Report Retrieval
+meta_title: FastGPT Architecture Guide for Aerospace Equipment
+meta_description: Production-grade FastGPT architecture guide for aerospace equipment research retrieval, covering input conflict mitigation, model role binding.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Aerospace Equipment Research Report Retrieval, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Aerospace Equipment Research Report Retrieval

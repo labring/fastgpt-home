@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c107-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电力研报检索的部署与升级
-meta_description: 电力研报检索的部署与升级：电力研报检索的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 电力、研报检索与问答、部署与升级
+meta_title: 电力研报检索问答：FastGPT私有部署升级
+meta_description: 围绕调度日志、交易成交单、运维台账与政策研报，拆解FastGPT私有化部署、镜像对齐、索引迁移及参数权衡，给出排障核验路径，详解部署与升级参数约束与日志核验路径。
+keywords: FastGPT, 电力, 研报检索与问答, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

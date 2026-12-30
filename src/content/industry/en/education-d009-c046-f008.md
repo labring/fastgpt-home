@@ -3,10 +3,11 @@ title: Workflow Orchestration for Self-Funded Study Abroad Application Services:
 slug: /en/industry/education-d009-c046-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Workflows | Multilingual
-meta_description: Study Abroad Services: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Study-Abroad Documents
+meta_description: Field-level alignment and version gating for study-abroad document workflows on FastGPT: variables contracts, deterministic routing, responseData checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Study-Abroad Application Services, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Self-Funded Study Abroad Application Services: Handle Multilingual Materials and Terminology

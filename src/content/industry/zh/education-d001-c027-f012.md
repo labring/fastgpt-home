@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的业务依据查询：文档解�
 slug: /zh/industry/education-d001-c027-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜文档解析·依据查询
-meta_description: 围绕高校就业签约与毕业去向统计的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校就业签约与毕：文档解析分块实操
+meta_description: 聚焦就业协议书、毕业去向登记表等非标单据，剖析FastGPT文档解析管线中chunkSize与chunkSplitter的切分博弈、三态索引流转机制。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 高校就业签约与毕业去向统计的业务依据查询：文档解析与分块

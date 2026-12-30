@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c024-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 农化制品智能尽调报告的部署与升级
-meta_description: 农化制品智能尽调报告的部署与升级：农化制品智能尽调报告的部署与升级，涵盖配置与验证建议
-keywords: 农化制品、智能尽调报告、部署与升级
+meta_title: 农化制品智能尽调报告：FastGPT私有部署升级
+meta_description: 覆盖协会月报、财报、专利与田间试验跨页表头、单位混用、证号冲突，说明镜像编排、队列锁与迁移顺序，结合FastGPT日志报文核验和回滚预案，详解部署与升级参数约束与日志核验路径。
+keywords: FastGPT, 农化制品, 智能尽调报告, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

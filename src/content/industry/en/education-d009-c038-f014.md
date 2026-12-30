@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Continuing Education Training Hou
 slug: /en/industry/education-d009-c038-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Model Setup | Multilingual
-meta_description: Continuing Education: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Credit Validation
+meta_description: Field conflicts in heterogeneous credit documents require strict model role isolation and parameter tuning in FastGPT. This guide covers binding.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing Education Credit Validation, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Continuing Education Training Hour Recognition: Handle Multilingual Materials and Terminology

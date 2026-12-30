@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Modern Apprenticeships and Employer-Spo
 slug: /en/industry/education-d005-c031-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Parsing | Versions
-meta_description: Apprenticeships: review parsing for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Apprenticeship Records
+meta_description: Field alignment, chunking parameters, and state-machine recovery for cross-page apprenticeship documents in FastGPT: parsing pipelines, rebuild scope.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Class Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Modern Apprenticeships and Employer-Sponsored Classes: Maintain Document Versions and Changes

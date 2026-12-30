@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的进度记录与统计核对：数据库�
 slug: /zh/industry/education-d006-c063-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜部署连接·进度核对
-meta_description: 围绕学术不端举报调查处理的进度记录与统计核对，说明数据库与运维的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术不端调查进度统计的数据库运维与FastGPT参数调优
+meta_description: 学术不端举报调查中，举报材料、调查报告与专家鉴定意见的跨表核对常因扫描印章，剖析FastGPT在MONGODB_URI与PG_URL上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 进度记录与统计核对, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 学术不端举报调查处理的进度记录与统计核对：数据库与运维

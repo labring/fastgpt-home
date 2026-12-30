@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c129-f007
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Financial Leasing Daily
-meta_description: Workflow Orchestration for Financial Leasing Daily Financing Reports
+meta_title: FastGPT Workflow Guide for Financing Lease Daily Reports
+meta_description: Production FastGPT architecture for financing lease daily reports: multi-source dirty document handling, DAG node contracts, interaction state machines.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Financing Lease Daily Reports, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Financial Leasing Daily Financing Reports

@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的材料起草与责任交接：表单与�
 slug: /zh/industry/education-d004-c051-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜表单交互·起草交接
-meta_description: 围绕普通高考报名资格审核的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高考报名资格审核表单交互：FastGPT挂起恢复与跨表核验
+meta_description: 拆解高考报名表与户籍学籍证明的跨表冲突，剖析FastGPTformInput挂起恢复与formInputResult传递边界，给出代码沙盒正则校验与HTTP主数据查验的排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 普通高考报名资格审核的材料起草与责任交接：表单与交互

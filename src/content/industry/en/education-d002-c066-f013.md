@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Initial Review of Academic Journal Sub
 slug: /en/industry/education-d002-c066-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Permissions | Checks
-meta_description: Journal Submissions: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Manuscript Screening: Permissions and Data Isolation
+meta_description: FastGPT field conflicts across heterogeneous intake documents, teamId and tmbId file-level authorization chains, permission matrix checks, and retrieval recall.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Manuscript Intake Screening in FastGPT, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Initial Review of Academic Journal Submissions: Compare Documents and Locate Differences

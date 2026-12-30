@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Research Project Annual Progress and Acceptanc
 slug: /en/industry/education-d006-c060-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Tool Calls | Progress
-meta_description: Research Progress: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for Grant Acceptance Review
+meta_description: Covers FastGPT tool calling & plugins in enterprise workloads, detailing functionCall constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Project Progress and Acceptance Review, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Research Project Annual Progress and Acceptance: Track Progress and Check Statistics

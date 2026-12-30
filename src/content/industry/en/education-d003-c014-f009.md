@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for School Moral Education and Class Teacher Work:
 slug: /en/industry/education-d003-c014-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Tool Calls | Intake
-meta_description: Pastoral Education: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling: Locking, Auth, and Sandbox Checks
+meta_description: Engineering guide to FastGPT tool-call nodes for student affairs records: required-parameter locking, toolChoice routing, variables-based Authorization.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Affairs Records, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for School Moral Education and Class Teacher Work: Handle Questions and Collect Missing Information

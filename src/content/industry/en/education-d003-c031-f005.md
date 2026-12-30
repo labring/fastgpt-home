@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Modern Apprenticeships and Employ
 slug: /en/industry/education-d003-c031-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Conversation | Intake
-meta_description: Apprenticeships: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Intake for Apprenticeship Programs
+meta_description: FastGPT field conflicts across school-enterprise agreements and training plans, memory-window truncation versus variables key pinning, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Class Programs, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Modern Apprenticeships and Employer-Sponsored Classes: Handle Questions and Collect Missing Information

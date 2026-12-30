@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c082-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水产养殖营销内容的文档解析与分块
-meta_description: 水产养殖营销内容的文档解析与分块：水产养殖营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 水产养殖、营销内容与获客、文档解析与分块
+meta_title: 水产养殖营销内容获客：FastGPT文档解析分块
+meta_description: 面向养殖监测、投喂、繁育与病害档案，梳理单位混用、跨页表头、时序错位及条款冲突，结合FastGPT分块参数权衡、三态索引与日志核验给出落地路径。
+keywords: FastGPT, 水产养殖, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

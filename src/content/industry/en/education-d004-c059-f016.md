@@ -3,10 +3,11 @@ title: Forms and User Interaction for Research Budget Adjustments and Reimbursem
 slug: /en/industry/education-d004-c059-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Forms | Handover
-meta_description: Research Finance: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes: Budget Adjustment and Reimbursement
+meta_description: FastGPT field conflicts across budget adjustment and reimbursement forms, formInput suspend-resume state machines, downstream validation constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Budget Adjustment and Reimbursement Handoff, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Research Budget Adjustments and Reimbursement: Draft Materials and Hand Over Responsibilities

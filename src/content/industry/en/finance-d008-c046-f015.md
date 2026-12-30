@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c046-f015
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Solid Waste Treatment
-meta_description: Deployment and Upgrade for Solid Waste Treatment Intelligent Due Diligence Reports
+meta_title: FastGPT Solid Waste Due Diligence Deployment & Upgrade Guide
+meta_description: Production FastGPT architecture for solid waste due diligence: field conflict governance, private cluster version control, rollout verification matrix.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Solid Waste Due Diligence Intelligence, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Solid Waste Treatment Intelligent Due Diligence Reports

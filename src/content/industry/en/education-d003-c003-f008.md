@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten Healthcare and Meal Management: H
 slug: /en/industry/education-d003-c003-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Workflows | Intake
-meta_description: Child Health and Meals: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Health Q&A Follow-Up
+meta_description: Cross-table field conflicts, dirty OCR payloads, and type-contract mismatches in FastGPT workflows for kindergarten meal-sampling and health ledgers.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Meal-Management Q&A, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten Healthcare and Meal Management: Handle Questions and Collect Missing Information

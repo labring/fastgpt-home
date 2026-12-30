@@ -3,10 +3,11 @@ title: Workflow Orchestration for Self-Funded Study Abroad Application Services:
 slug: /en/industry/education-d002-c046-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Workflows | Checks
-meta_description: Study Abroad Services: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT DAG Workflows for Study-Abroad Material Verification
+meta_description: Cross-document field conflicts and non-standard scans break template extraction. FastGPT DAG variable contracts, branch routing, and log-based regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Study-Abroad Application Material Verification, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Self-Funded Study Abroad Application Services: Compare Documents and Locate Differences

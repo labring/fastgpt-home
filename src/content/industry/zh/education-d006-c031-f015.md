@@ -3,10 +3,11 @@ title: 现代学徒制与订单班管理的进度记录与统计核对：知识�
 slug: /zh/industry/education-d006-c031-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 现代学徒制与订单班管理｜知识检索·进度核对
-meta_description: 围绕现代学徒制与订单班管理的进度记录与统计核对，说明知识库检索与召回的配置前提与核对动作，结合校企合作协议、订单班培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT现代学徒制与订单班管理：进度记录统计知识库召回
+meta_description: 针对校企协议、培养方案与带徒记录的多源异构冲突，剖析FastGPT检索链路中searchMode、similarity与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 现代学徒制与订单班管理, 进度记录与统计核对, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 现代学徒制与订单班管理的进度记录与统计核对：知识库检索与召回

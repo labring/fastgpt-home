@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Student Discipline and Appeals: F
 slug: /en/industry/education-d001-c023-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Model Setup | Evidence
-meta_description: Student Appeals: review model setup for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Model Binding for Disciplinary Appeal Retrieval
+meta_description: Heterogeneous disciplinary documents, model role binding, context and billing parameters, and log-level regression checks for FastGPT appeal evidence.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Evidence Retrieval, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Student Discipline and Appeals: Find Supporting Evidence

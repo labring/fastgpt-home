@@ -3,10 +3,11 @@ title: 企业合规与安全培训的材料核对与差异定位：知识库检�
 slug: /zh/industry/education-d002-c041-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜知识检索·材料核对
-meta_description: 围绕企业合规与安全培训的材料核对与差异定位，说明知识库检索与召回的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业合规与安全培训材料核对差异定位：FastGPT知识库召回
+meta_description: 面向合规课件、安全规程与考试记录的差异定位，拆解FastGPT混合检索、重排与引用预算的工程约束，给出日志级排障与回归核验路径，给出searchMode与similarity工实操闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 材料核对与差异定位, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 企业合规与安全培训的材料核对与差异定位：知识库检索与召回

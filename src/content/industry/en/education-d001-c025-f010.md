@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Graduate Education Process Manageme
 slug: /en/industry/education-d001-c025-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Citations | Evidence
-meta_description: Graduate Education: review citations for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Graduate Training Records
+meta_description: Engineering guide to FastGPT retrieval citation provenance across heterogeneous graduate training records: quoteList output, quoteMaxToken and limit.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Records in FastGPT, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Graduate Education Process Management: Find Supporting Evidence

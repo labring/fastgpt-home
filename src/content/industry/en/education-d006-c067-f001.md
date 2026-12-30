@@ -3,10 +3,11 @@ title: HTTP Integrations for Peer Review Organization: Track Progress and Check 
 slug: /en/industry/education-d006-c067-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | HTTP | Progress
-meta_description: Peer Review: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes for Peer Review Reconciliation
+meta_description: FastGPT field conflicts, non-standard payload parsing, HTTP node parameter trade-offs, and log-based verification for peer review progress tracking and statistical.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Progress Tracking and Statistical Reconciliation, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Peer Review Organization: Track Progress and Check Statistics

@@ -3,10 +3,11 @@ title: Vector Models and Indexes for College Admissions Health Examination Organ
 slug: /en/industry/education-d001-c053-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Vector Indexes | Evidence
-meta_description: Admissions Health Exams: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Admissions Physical Examination
+meta_description: Heterogeneous medical record fields, chunk granularity, multi-vector mapping, and index state machines in FastGPT, with queue backlog and semantic collapse.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Physical Examination Retrieval in FastGPT, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for College Admissions Health Examination Organization: Find Supporting Evidence

@@ -3,10 +3,11 @@ title: 本科培养方案修订的业务依据查询：文档解析与分块
 slug: /zh/industry/education-d001-c018-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 本科培养方案修订｜文档解析·依据查询
-meta_description: 围绕本科培养方案修订的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合培养方案、课程大纲确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科培养方案修订业务依据查询：FastGPT文档解析分块
+meta_description: 聚焦培养方案修订中课程矩阵与学分结构表解析，剖析FastGPT分块参数与三态索引制约，给出跨页表格切分与扫描件解析的排障核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科培养方案修订, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 本科培养方案修订的业务依据查询：文档解析与分块

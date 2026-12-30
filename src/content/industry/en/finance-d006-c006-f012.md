@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c006-f012
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Traditional Chinese
-meta_description: Model Access and Configuration for Traditional Chinese Medicine (TCM) Investment Research Knowledge Base Construction
+meta_title: FastGPT TCM Research Knowledge Base Model Architecture Guide
+meta_description: Covers FastGPT gateway routing, parameter boundaries, extraction validation, and regression workflows for TCM pharmacopeia, clinical, and lab document.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Traditional Chinese Medicine Investment Research Knowledge Bases, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Traditional Chinese Medicine (TCM) Investment Research Knowledge Base Construction

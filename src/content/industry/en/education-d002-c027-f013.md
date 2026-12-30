@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Graduate Employment Contracts and Dest
 slug: /en/industry/education-d002-c027-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Permissions | Checks
-meta_description: Graduate Destinations: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RBAC Data Isolation for Graduate Employment Signing
+meta_description: Field-level reconciliation of employment signing records under FastGPT file-level authorization: teamId and tmbId recall boundaries, pendingLeave handover.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Employment Signing Records, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Graduate Employment Contracts and Destination Statistics: Compare Documents and Locate Differences

@@ -3,10 +3,11 @@ title: 校外培训合规备案与处罚应对的资料版本与变更维护：�
 slug: /zh/industry/education-d005-c045-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 校外培训合规备案与处罚应对｜向量索引·版本维护
-meta_description: 围绕校外培训合规备案与处罚应对的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合办学许可证、课程备案材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT校外培训合规备案：向量索引实操
+meta_description: 针对办学许可证、课程备案与收费公示等多源单据，剖析FastGPT分块参数与向量模型切换的索引同步盲区，给出日志定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 校外培训合规备案与处罚应对, 资料版本与变更维护, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 校外培训合规备案与处罚应对的资料版本与变更维护：向量索引

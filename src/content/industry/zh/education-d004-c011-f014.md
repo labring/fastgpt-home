@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的材料起草与责任交接：模型接入�
 slug: /zh/industry/education-d004-c011-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜模型配置·起草交接
-meta_description: 围绕中小学考试命题阅卷的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学考试命题阅卷：材料起草责任模型接入配置
+meta_description: 聚焦双向细目表与评分细则跨表冲突，剖析FastGPT五类模型绑定、上下文窗口与计费参数权衡，给出私有化部署排障与回归验证路径，详解模型接入与配置参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 中小学考试命题阅卷的材料起草与责任交接：模型接入与配置

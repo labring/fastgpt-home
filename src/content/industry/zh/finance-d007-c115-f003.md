@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c115-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 种植业收益率的分享与嵌入
-meta_description: 种植业收益率的分享与嵌入：种植业收益率的分享与嵌入，涵盖配置与验证建议。。。。。
-keywords: 种植业、收益率与行情日报播报、分享与嵌入
+meta_title: 种植业收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 解析农情周报跨页表头、扫描报送表、期货库存错位与失效政策条款，说明FastGPT分享链接、SSO回调、引用粒度及QPM配额权衡，给出日志核验与回归方法。
+keywords: FastGPT, 种植业, 收益率与行情日报播报, FastGPT分享与嵌入, shareId, customUid
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

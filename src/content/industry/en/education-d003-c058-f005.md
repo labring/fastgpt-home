@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Research Project Task Agreement S
 slug: /en/industry/education-d003-c058-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Conversation | Intake
-meta_description: Research Agreements: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Q&A for Task Book Signing
+meta_description: Field-level conflict resolution across task book, budget, and KPI documents using FastGPT chatId memory, variables primary keys, maxContext truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Book Signing, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Research Project Task Agreement Signing: Handle Questions and Collect Missing Information

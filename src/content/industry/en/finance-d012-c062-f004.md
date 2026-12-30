@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c062-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Advertising and Marketing
-meta_description: Vector Models and Indexing for Advertising and Marketing Content
+meta_title: FastGPT Vector Indexing for Cross-Channel Advertising
+meta_description: Production-grade FastGPT architecture guide covering heterogeneous ad data semantic conflicts, dual-store chunk mapping, training queue boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cross-Channel Advertising Marketing Content, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Advertising and Marketing Content

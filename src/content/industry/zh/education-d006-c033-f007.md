@@ -3,10 +3,11 @@ title: 职业院校技能竞赛组织的进度记录与统计核对：对话日�
 slug: /zh/industry/education-d006-c033-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校技能竞赛组织｜会话记录·进度核对
-meta_description: 围绕职业院校技能竞赛组织的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合竞赛规程、报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校技能竞赛组织：进度记录统计对话日志审计
+meta_description: 聚焦竞赛规程、报名表与成绩确认单的跨单据核对，剖析FastGPT对话日志接口的chatId分页、total消息计数与detail溯源明细的工程权衡，并给出日志库拆分与报文核验的排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校技能竞赛组织, 进度记录与统计核对, FastGPT对话日志审计, chatId, total
 ---
 
 # 职业院校技能竞赛组织的进度记录与统计核对：对话日志与审计

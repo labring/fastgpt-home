@@ -3,10 +3,11 @@ title: 成绩录入与学分认定的材料起草与责任交接：模型接入�
 slug: /zh/industry/education-d004-c020-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 成绩录入与学分认定｜模型配置·起草交接
-meta_description: 围绕成绩录入与学分认定的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合成绩单、缓考申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT成绩录入与学分认定：材料起草责任模型接入配置
+meta_description: 聚焦成绩单、缓考申请与学分认定表的多源异构核对，剖析FastGPT五类模型绑定、maxContext与toolChoice参数制约，给出日志异常报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成绩录入与学分认定, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 成绩录入与学分认定的材料起草与责任交接：模型接入与配置

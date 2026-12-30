@@ -3,10 +3,11 @@ title: 研究生招生复试录取的材料起草与责任交接：分享与嵌�
 slug: /zh/industry/education-d004-c024-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生招生复试录取｜分享嵌入·起草交接
-meta_description: 围绕研究生招生复试录取的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合复试方案、考生成绩表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生复试材料分享嵌入：FastGPT参数边界与排障实战
+meta_description: 聚焦复试方案、成绩表与拟录取公示的跨表冲突，拆解FastGPT分享嵌入中shareId、customUid与QPM配额制约，给出日志定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生招生复试录取, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 研究生招生复试录取的材料起草与责任交接：分享与嵌入

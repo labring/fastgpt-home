@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c012-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Residential Development Yield Data
-meta_description: Sharing and Embedding for Residential Development Yield Data
+meta_title: FastGPT Yield Report Sharing & Embedding Architecture Guide
+meta_description: Production-grade FastGPT architecture for residential development yield reports, covering heterogeneous source conflicts, sharing parameter tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Real Estate Yield Report Sharing and, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Residential Development Yield Data

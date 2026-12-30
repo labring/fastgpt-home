@@ -4,11 +4,12 @@ slug: /en/industry/finance-d015-c072-f004
 page_type: Industry scenario page
 article_section: Risk Control and Credit Document Review
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Credit Application Risk
-meta_description: Vector Models and Indexing for Credit Application Risk Control
+meta_title: FastGPT Vector Index Guide for Credit Risk Control Workflows
+meta_description: Production FastGPT architecture for credit risk retrieval: heterogeneous document parsing, dual-store mapping, chunking trade-offs, queue state.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Credit Application Risk Control, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Credit Application Risk Control

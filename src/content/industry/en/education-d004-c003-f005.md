@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Kindergarten Healthcare and Meal 
 slug: /en/industry/education-d004-c003-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Conversation | Handover
-meta_description: Child Health and Meals: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Reconciliation: Health & Meal Management
+meta_description: FastGPT architecture for multi-turn reconciliation in kindergarten health and meal management: field conflicts, memory truncation, variables pinning.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Meal Management, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Kindergarten Healthcare and Meal Management: Draft Materials and Hand Over Responsibilities

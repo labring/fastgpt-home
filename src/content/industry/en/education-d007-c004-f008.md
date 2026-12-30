@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten and Family Communication: Trace E
 slug: /en/industry/education-d007-c004-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Workflows | Review
-meta_description: Family Communication: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Anomaly Traceability
+meta_description: FastGPT workflow orchestration for anomaly traceability in home-school communication: cross-source field conflicts, interactive node suspension.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Anomaly Traceability and Manual Review in Kindergarten, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten and Family Communication: Trace Exceptions and Review Results

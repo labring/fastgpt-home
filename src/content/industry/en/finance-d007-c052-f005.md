@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c052-f005
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Multi-Holdings Group Yield Multi-Turn Dialogue and Prompt
-meta_description: Multi-Holdings Group Yield Multi-Turn Dialogue and Prompt Engineering
+meta_title: FastGPT Multi-Turn Prompts for Diversified Holding Yield
+meta_description: Production-grade FastGPT architecture guide for diversified holding yield reporting, covering heterogeneous document field conflicts, chatId context.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Diversified Holding Yield Reporting on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Holdings Group Yield Multi-Turn Dialogue and Prompt Engineering

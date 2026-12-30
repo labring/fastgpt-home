@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for College Admissions Health Examination 
 slug: /en/industry/education-d002-c053-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Permissions | Checks
-meta_description: Admissions Health Exams: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RBAC Data Isolation for Admissions Physical
+meta_description: Field-level divergence localization across hospital, school, and provincial systems on FastGPT: team-scoped file authorization, batch synchronization.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Physical Examination Records, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for College Admissions Health Examination Organization: Compare Documents and Locate Differences

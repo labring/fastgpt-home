@@ -3,10 +3,11 @@ title: 普通高校招生录取投档的多语资料与术语处理：文档解�
 slug: /zh/industry/education-d009-c052-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高校招生录取投档｜文档解析·多语术语
-meta_description: 围绕普通高校招生录取投档的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合招生计划、投档规则确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高校招生录取投档：多语资料术语文档解析分块
+meta_description: 围绕普通高校招生录取投档多语资料与术语处理业务单据与跨表冲突，剖析FastGPT在parsed与indexing上的参数权衡，给出运行日志定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高校招生录取投档, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 普通高校招生录取投档的多语资料与术语处理：文档解析与分块

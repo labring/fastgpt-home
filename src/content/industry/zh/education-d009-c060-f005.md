@@ -3,10 +3,11 @@ title: 科研项目年度进展与验收的多语资料与术语处理：多轮�
 slug: /zh/industry/education-d009-c060-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目年度进展与验收｜多轮对话·多语术语
-meta_description: 围绕科研项目年度进展与验收的多语资料与术语处理，说明多轮对话与提示词的配置前提与核对动作，结合年度进展报告、中期检查材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研验收多语术语处理：FastGPT多轮对话与提示词工程
+meta_description: 针对年度进展报告与验收材料的多语术语核对，剖析FastGPT记忆轮数截取与variables固化主键的权衡，给出跨表字段冲突的日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目年度进展与验收, 多语资料与术语处理, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 科研项目年度进展与验收的多语资料与术语处理：多轮对话与提示词

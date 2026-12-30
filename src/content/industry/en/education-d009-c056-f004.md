@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Teacher Qualification Exams and Certificati
 slug: /en/industry/education-d009-c056-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Vector Indexes | Multilingual
-meta_description: Teacher Qualifications: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Teacher Certification Records
+meta_description: Field conflicts and multilingual terms across certification documents, FastGPT chunking and index queue constraints, state-machine checks, and log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Verification, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Teacher Qualification Exams and Certification: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: Forms and User Interaction for Pre-Departure Training and Overseas Safety
 slug: /en/industry/education-d007-c047-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Forms | Review
-meta_description: Study Abroad Safety: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Interactive Form Nodes for Pre-Departure Training
+meta_description: FastGPT formInput suspension state machines, formInputResult validation, userSelect option sourcing, and cross-table conflict tracing for pre-departure.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training and Overseas Safety Reminder Exception, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Pre-Departure Training and Overseas Safety: Trace Exceptions and Review Results

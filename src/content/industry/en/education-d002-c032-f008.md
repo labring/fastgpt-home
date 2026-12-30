@@ -3,10 +3,11 @@ title: Workflow Orchestration for Technical College Program Management: Compare 
 slug: /en/industry/education-d002-c032-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Workflows | Checks
-meta_description: Technical Colleges: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Enrollment Verification
+meta_description: FastGPT DAG orchestration for vocational enrollment reconciliation: variables type contracts, branch routing boundaries, responseData whitelisting.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational School Enrollment Verification, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Technical College Program Management: Compare Documents and Locate Differences

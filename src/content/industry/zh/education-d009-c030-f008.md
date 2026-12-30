@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的多语资料与术语处理：工作流�
 slug: /zh/industry/education-d009-c030-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜工作流·多语术语
-meta_description: 围绕职业学校学生实习管理的多语资料与术语处理，说明工作流编排的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业学校学生实习管理：多语资料术语工作流编排
+meta_description: 针对实习协议、日志与考核表的多语术语处理，剖析FastGPT工作流编排中变量契约、交互挂起与分支路由的工程权衡，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 多语资料与术语处理, FastGPT工作流编排, variables, selectResult
 ---
 
 # 职业学校学生实习管理的多语资料与术语处理：工作流编排

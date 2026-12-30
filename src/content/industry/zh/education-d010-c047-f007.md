@@ -3,10 +3,11 @@ title: 留学行前培训与境外安全提醒的部署运维与应用交接：�
 slug: /zh/industry/education-d010-c047-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 留学行前培训与境外安全提醒｜会话记录·运维交接
-meta_description: 围绕留学行前培训与境外安全提醒的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合行前培训课件、安全提示清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 留学行前培训日志审计：FastGPT对话记录分页与溯源核验
+meta_description: 针对行前培训多源单据核对与安全提醒场景，剖析FastGPT对话日志接口的chatId分页、total计量陷阱与responseChatItemId溯源机制。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 留学行前培训与境外安全提醒, 部署运维与应用交接, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 留学行前培训与境外安全提醒的部署运维与应用交接：日志审计

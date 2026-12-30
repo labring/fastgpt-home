@@ -4,11 +4,12 @@ slug: /en/industry/finance-d003-c078-f007
 page_type: Industry scenario page
 article_section: Insurance Claim First-Level Review
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Pre-existing Condition
-meta_description: Workflow Orchestration for Pre-existing Condition Determination in Insurance Claim Initial Review
+meta_title: FastGPT Workflow Orchestration for Pre-Existing Condition
+meta_description: Production FastGPT architecture for insurance claims initial review: cross-source document conflict baselines, DAG orchestration boundaries, node contract.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Pre-Existing Condition Determination in Insurance Claims Initial, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Pre-existing Condition Determination in Insurance Claim Initial Review

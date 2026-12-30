@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational School Student Internships: Trace
 slug: /en/industry/education-d007-c030-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Retrieval | Review
-meta_description: Student Internships: review retrieval for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Internship Exception Traceback
+meta_description: Covers FastGPT rag retrieval for Vocational Internship Management, detailing searchMode constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Management, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational School Student Internships: Trace Exceptions and Review Results

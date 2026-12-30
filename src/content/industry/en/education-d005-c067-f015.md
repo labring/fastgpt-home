@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Peer Review Organization: Maintain Document 
 slug: /en/industry/education-d005-c067-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Retrieval | Versions
-meta_description: Peer Review: review retrieval for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval Architecture for Peer Review Versioning
+meta_description: Field conflicts and recall noise across peer review records, FastGPT retrieval chain parameters, dataset-level access control, and log-driven regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Document Versioning, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Peer Review Organization: Maintain Document Versions and Changes

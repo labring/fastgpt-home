@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c146-f009
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for General Equipment
-meta_description: Citation Source and Traceability for General Equipment Investment Research Knowledge Base Construction
+meta_title: FastGPT Citation Traceability for General Equipment
+meta_description: Production-grade FastGPT architecture guide for citation traceability, covering heterogeneous equipment document conflicts, quoteList output boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, General Equipment Investment Research Knowledge Bases, FastGPT Citation Traceability, detail, responseData, enterprise RAG
 ---
 
 # Citation Source and Traceability for General Equipment Investment Research Knowledge Base Construction

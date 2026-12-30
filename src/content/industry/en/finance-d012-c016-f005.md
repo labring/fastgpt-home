@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c016-f005
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Multiturn Conversations and Prompting for Photovoltaic
-meta_description: Multiturn Conversations and Prompting for Photovoltaic Marketing Content
+meta_title: FastGPT Architecture Guide for Solar Marketing Multi-Turn
+meta_description: Production FastGPT guidance for solar marketing multi-turn workflows: resolve heterogeneous document field conflicts, enforce memory and variable execution.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Solar Marketing Multi-Turn Workflows, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multiturn Conversations and Prompting for Photovoltaic Marketing Content

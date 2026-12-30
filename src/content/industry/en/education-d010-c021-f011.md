@@ -3,10 +3,11 @@ title: Database Connections and Operations for Enrollment Changes and Graduation
 slug: /en/industry/education-d010-c021-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Databases | Operations
-meta_description: Graduation Eligibility: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Database and Operations for Graduation Review
+meta_description: FastGPT private deployment for graduation eligibility review: MongoDB, pgvector, and Redis connection pool limits, vector recall concurrency trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Status Change and Graduation Eligibility Review, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Enrollment Changes and Graduation Eligibility: Coordinate Operations and Application Handover

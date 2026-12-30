@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c025-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 农商行智能尽调报告的向量模型与索引
-meta_description: 农商行智能尽调报告的向量模型与索引：农商行智能尽调报告的向量模型与索引，涵盖配置与验证建议
-keywords: 农商行、智能尽调报告、向量模型与索引
+meta_title: 农商行智能尽调报告：FastGPT向量索引
+meta_description: 围绕监管政策、信贷台账、涉农调研与地方经济报告，拆解FastGPT分块粒度、多向量映射、模型切换重建窗口及跨源核对排障，详解向量模型与索引参数约束与日志核验路径。
+keywords: FastGPT, 农商行, 智能尽调报告, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

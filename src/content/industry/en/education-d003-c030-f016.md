@@ -3,10 +3,11 @@ title: Forms and User Interaction for Vocational School Student Internships: Han
 slug: /en/industry/education-d003-c030-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Forms | Intake
-meta_description: Student Internships: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Intake for Internship Q&A Workflows
+meta_description: Cross-table field conflicts, formInput suspension and resume semantics, validation gates, and log-based diagnosis for FastGPT internship intake workflows.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Management, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Vocational School Student Internships: Handle Questions and Collect Missing Information

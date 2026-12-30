@@ -4,11 +4,12 @@ slug: /en/industry/finance-d004-c022-f008
 page_type: Industry scenario page
 article_section: Compliance and Internal Policy Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Internal Policy Compliance
-meta_description: Tool Calling and Plugins for Internal Policy Compliance
+meta_title: FastGPT Tool Calling for Internal Compliance Workflows
+meta_description: Production-grade FastGPT architecture guide for internal compliance tool calling, covering multi-source document conflicts, workflow tool nodes.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Internal Compliance Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Internal Policy Compliance

@@ -3,10 +3,11 @@ title: Model Integration and Configuration for College Admissions and Applicatio
 slug: /en/industry/education-d004-c052-f014
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Model Setup | Handover
-meta_description: College Admissions: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Access for Admissions Filing Workflows
+meta_description: FastGPT model gateway configuration for admissions filing: five model roles, context and token budgets, index rebuilds, tool-call validation, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Filing and Handover Documentation, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for College Admissions and Application Placement: Draft Materials and Hand Over Responsibilities

@@ -3,10 +3,11 @@ title: 企业新员工入职培训的授权访问与对外服务：多轮对话�
 slug: /zh/industry/education-d008-c040-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 企业新员工入职培训｜多轮对话·授权访问
-meta_description: 围绕企业新员工入职培训的授权访问与对外服务，说明多轮对话与提示词的配置前提与核对动作，结合入职培训计划、课程签到表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业新员工入职培训：授权访问对外多轮对话编排
+meta_description: 聚焦入职培训计划、签到表与试用期评估跨表冲突，拆解FastGPT记忆轮数截取与variables固化主键的权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业新员工入职培训, 授权访问与对外服务, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 企业新员工入职培训的授权访问与对外服务：多轮对话与提示词

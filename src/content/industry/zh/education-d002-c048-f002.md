@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的材料核对与差异定位：�
 slug: /zh/industry/education-d002-c048-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜上下文·材料核对
-meta_description: 围绕中外合作办学机构设立与年报的材料核对与差异定位，说明上下文与 token的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中外合作办学机构：上下文与Token实操
+meta_description: 针对设立申请书、合作协议与年报的跨表字段冲突，剖析FastGPT的maxContext、quoteMaxToken与maxResponse在长单据注入时的预算博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 材料核对与差异定位, FastGPT上下文与Token, quoteMaxToken, messages
 ---
 
 # 中外合作办学机构设立与年报的材料核对与差异定位：上下文 to

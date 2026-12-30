@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的业务依据查询：知识库�
 slug: /zh/industry/education-d001-c048-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜知识检索·依据查询
-meta_description: 围绕中外合作办学机构设立与年报的业务依据查询，说明知识库检索与召回的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中外合作办学机构：知识库召回实操
+meta_description: 聚焦设立申请书、合作协议与年报单据冲突，拆解FastGPT多路召回中searchMode、similarity与quoteMaxToken的权衡，给出日志核验与回归排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 业务依据查询, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 中外合作办学机构设立与年报的业务依据查询：知识库检索与召回

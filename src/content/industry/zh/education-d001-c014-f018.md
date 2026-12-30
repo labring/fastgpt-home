@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的业务依据查询：重排与混合检�
 slug: /zh/industry/education-d001-c014-f018
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜重排检索·依据查询
-meta_description: 围绕学校德育与班主任工作的业务依据查询，说明重排与混合检索的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学校德育与班主任工作业务依据查询：FastGPT混合检索重排
+meta_description: 聚焦主题班会方案、家访记录等单据跨表冲突，拆解FastGPT混合检索与重排参数权衡，给出日志核验与回归排障路径，给出similarity与searchMode工程约束与报文核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 业务依据查询, FastGPT混合检索重排, similarity, searchMode
 ---
 
 # 学校德育与班主任工作的业务依据查询：重排与混合检索

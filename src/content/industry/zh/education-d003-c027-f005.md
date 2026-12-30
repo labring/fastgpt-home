@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的问答受理与缺项补问：�
 slug: /zh/industry/education-d003-c027-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜多轮对话·缺项补问
-meta_description: 围绕高校就业签约与毕业去向统计的问答受理与缺项补问，说明多轮对话与提示词的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校就业签约与毕：多轮对话编排实操
+meta_description: 针对就业协议书与去向登记表的多轮缺项补问，剖析FastGPT记忆轮数截取与variables主键固化的权衡，给出日志定位与回归验证的工程方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 问答受理与缺项补问, FastGPT多轮对话编排, messages, chatId
 ---
 
 # 高校就业签约与毕业去向统计的问答受理与缺项补问：多轮对话

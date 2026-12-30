@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d011-c027-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 功能入口终端内自然语言检索的知识库检索与召回
-meta_description: 功能入口终端内自然语言检索的知识库检索与召回：功能入口终端内自然语言检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 功能入口、终端内自然语言检索、知识库检索与召回
+meta_title: 功能入口终端内自然语言检索：FastGPT知识库召回
+meta_description: 围绕功能入口配置清单、数据集绑定关系与终端查询日志，解析字段错位、阈值混用、密钥脱敏等问题，结合FastGPT检索参数权衡与报文核验方法，支撑召回排障和上线回归。
+keywords: FastGPT, 功能入口, 终端内自然语言检索, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

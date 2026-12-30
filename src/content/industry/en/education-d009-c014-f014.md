@@ -3,10 +3,11 @@ title: Model Integration and Configuration for School Moral Education and Class 
 slug: /en/industry/education-d009-c014-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Model Setup | Multilingual
-meta_description: Pastoral Education: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Multilingual Moral Education
+meta_description: Heterogeneous moral education documents, multilingual terminology, and FastGPT model channel binding: context budgets, index rebuilds, tool-call fallbacks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Moral Education Records and Homeroom Workflows, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for School Moral Education and Class Teacher Work: Handle Multilingual Materials and Terminology

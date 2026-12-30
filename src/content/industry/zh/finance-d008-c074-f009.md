@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c074-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 教育服务智能尽调报告的引用来源与溯源
-meta_description: 教育服务智能尽调报告的引用来源与溯源：教育服务智能尽调报告的引用来源与溯源，涵盖配置与验证建议
-keywords: 教育服务、智能尽调报告、引用来源与溯源
+meta_title: 教育服务智能尽调报告：FastGPT引用溯源
+meta_description: 面向教育政策、研报、教务与师资材料的版本冲突、脏表解析和实体错配，剖析FastGPT在quoteList与detail上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 教育服务, 智能尽调报告, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c117-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 纺织制造投研知识库建设的对话日志与审计
-meta_description: 纺织制造投研知识库建设的对话日志与审计：纺织制造投研知识库建设的对话日志与审计，涵盖配置与验证建议
-keywords: 纺织制造、投研知识库建设与治理、对话日志与审计
+meta_title: 纺织制造投研知识库建设治理：FastGPT对话日志审计
+meta_description: 围绕纺联月报、海关报关单、纺企公告与原料报价，拆解跨页表头、编码口径和时间戳冲突，结合FastGPT分页审计参数、日志库取舍及报文核验给出排障路径。
+keywords: FastGPT, 纺织制造, 投研知识库建设与治理, FastGPT对话日志审计, chatId, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

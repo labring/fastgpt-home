@@ -3,10 +3,11 @@ title: Sharing and Embedding for Kindergarten Safety and Emergency Drills: Manag
 slug: /en/industry/education-d008-c005-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Sharing & Embeds | Access
-meta_description: Kindergarten Safety: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share & Web Embed for Kindergarten Safety Records
+meta_description: FastGPT share-link architecture for kindergarten safety ledgers: shareId and customUid auth callbacks, team QPM quotas, original-text exposure controls.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Records, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Kindergarten Safety and Emergency Drills: Manage Authorized Access and External Services

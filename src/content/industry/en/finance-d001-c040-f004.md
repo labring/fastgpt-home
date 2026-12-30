@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c040-f004
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Beneficial Owner KYC
-meta_description: Vector Models and Indexing for Beneficial Owner KYC
+meta_title: FastGPT Vector Indexing for Beneficial Owner KYC Compliance
+meta_description: Production FastGPT architecture guide for beneficial owner KYC vector retrieval, covering heterogeneous document field conflicts, index state tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Beneficial Owner KYC Workflows, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Beneficial Owner KYC

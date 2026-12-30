@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的资料版本与变更维护：定�
 slug: /zh/industry/education-d005-c029-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜任务触发·版本维护
-meta_description: 围绕职业院校人才培养方案制定的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校人才培养：定时工作流实操
+meta_description: 聚焦人才培养方案跨单据字段冲突与定时任务链路，剖析FastGPT中variables批次幂等、toolChoice直出取舍及日志排障路径，保障课程岗位映射一致性。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 职业院校人才培养方案制定的资料版本与变更维护：定时任务

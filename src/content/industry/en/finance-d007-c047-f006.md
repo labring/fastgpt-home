@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c047-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Large State-Owned Bank
-meta_description: Conversation Logs and Auditing for Large State-Owned Bank Yield Data
+meta_title: FastGPT Chat Log Auditing for State-Owned Bank Yield
+meta_description: Production-grade FastGPT v4.17.3–v4.18.0 audit architecture for bank yield Q&A: resolves regulatory document version conflicts, implements paginated chat.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, State-Owned Bank Yield Q&A Workflows on FastGPT, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Large State-Owned Bank Yield Data

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c085-f015
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Cement Yield Rate
-meta_description: Deployment and Upgrade for Cement Yield Rate
+meta_title: Cement Yield Rate Deployment and Upgrade Guide for FastGPT
+meta_description: Production-grade FastGPT architecture guide for cement yield rate workloads, covering multi-source document governance, on-premises dependency tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cement Yield Rate Deployment and Upgrade, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Cement Yield Rate

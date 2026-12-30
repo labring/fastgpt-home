@@ -3,10 +3,11 @@ title: Forms and User Interaction for Compulsory Education Dropout Prevention: T
 slug: /en/industry/education-d007-c009-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Forms | Review
-meta_description: Dropout Prevention: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input for Dropout Risk Traceability
+meta_description: FastGPT formInput and userSelect nodes for dropout risk traceability: cross-table field conflicts, parameter trade-offs, downstream validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Dropout Risk Traceability and Manual Review, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Compulsory Education Dropout Prevention: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Self-Study Exam Records and Graduation Review:
 slug: /en/industry/education-d003-c054-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Workflows | Intake
-meta_description: Self-Study Exams: review workflows for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Self-Taught Examination
+meta_description: FastGPT workflow design for self-taught exam record and graduation review Q&A: cross-table field conflicts, deterministic branch variable contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Taught Examination Records and Graduation Review, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Self-Study Exam Records and Graduation Review: Handle Questions and Collect Missing Information

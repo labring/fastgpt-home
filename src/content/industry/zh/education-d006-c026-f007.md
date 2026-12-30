@@ -3,10 +3,11 @@ title: 学位授予与证书信息报送的进度记录与统计核对：对话�
 slug: /zh/industry/education-d006-c026-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 学位授予与证书信息报送｜会话记录·进度核对
-meta_description: 围绕学位授予与证书信息报送的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合学位申请表、论文评阅书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学位授予与证书信：对话日志审计实操
+meta_description: 针对学位申请表、评阅书与答辩决议的跨单据核对，剖析FastGPT对话审计接口中chatId分页、total计量与detail溯源在私有化部署下的参数约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学位授予与证书信息报送, 进度记录与统计核对, FastGPT对话日志审计, chatId, detail
 ---
 
 # 学位授予与证书信息报送的进度记录与统计核对：对话日志与审计

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Teacher Training Credits: Trace Excep
 slug: /en/industry/education-d007-c013-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Retrieval | Review
-meta_description: Teacher Credits: review retrieval for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for Teacher Training
+meta_description: FastGPT field conflicts across heterogeneous credit documents, hybrid retrieval parameter constraints, private deployment boundaries, and log-driven regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Teacher Training Credits: Trace Exceptions and Review Results

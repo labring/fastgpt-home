@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c076-f008
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Cultural and Entertainment
-meta_description: Tool Calling and Plugins for Cultural and Entertainment Goods Financing Daily Reports
+meta_title: FastGPT Tool Call Architecture for Entertainment Goods
+meta_description: Production-grade FastGPT architecture guidance for multi-source entertainment goods financing daily report workflows, covering cross-document field.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Entertainment Goods Financing Daily Report Workflows, FastGPT Tool Calling & Plugins, toolChoice, Authorization, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Cultural and Entertainment Goods Financing Daily Reports

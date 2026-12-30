@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c061-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工程机械投研知识库建设的部署与升级
-meta_description: 工程机械投研知识库建设的部署与升级：工程机械投研知识库建设的部署与升级，涵盖配置与验证建议
-keywords: 工程机械、投研知识库建设与治理、部署与升级
+meta_title: 工程机械投研知识库建设治理：FastGPT私有部署升级
+meta_description: 面向整机规格书、工况日志、招投标公示与故障报告，梳理FastGPT私有化部署、版本对齐、索引迁移及参数冲突核验，控制授信估值与理赔风险。
+keywords: FastGPT, 工程机械, 投研知识库建设与治理, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

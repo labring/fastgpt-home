@@ -3,10 +3,11 @@ title: 企业新员工入职培训的部署运维与应用交接：数据库与�
 slug: /zh/industry/education-d010-c040-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 企业新员工入职培训｜部署连接·运维交接
-meta_description: 围绕企业新员工入职培训的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合入职培训计划、课程签到表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业新员工入职培训部署运维应用交接：FastGPT数据库运维
+meta_description: 聚焦入职培训计划、签到表与试用期评估的跨源核对痛点，拆解FastGPT私有化部署中MONGODB_URI、PG_URL与DB_MAX_LINK的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业新员工入职培训, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 企业新员工入职培训的部署运维与应用交接：数据库与运维

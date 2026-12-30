@@ -3,10 +3,11 @@ title: 职业院校技能竞赛组织的多语资料与术语处理：工作流�
 slug: /zh/industry/education-d009-c033-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校技能竞赛组织｜工作流·多语术语
-meta_description: 围绕职业院校技能竞赛组织的多语资料与术语处理，说明工作流编排的配置前提与核对动作，结合竞赛规程、报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校技能竞赛组织：多语资料术语工作流编排
+meta_description: 围绕职业院校技能竞赛组织非标单据与跨表冲突，拆解FastGPT在工作流编排中的selectResult与formInputResult参数边界、内网权限控制及运行日志回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校技能竞赛组织, 多语资料与术语处理, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 职业院校技能竞赛组织的多语资料与术语处理：工作流编排

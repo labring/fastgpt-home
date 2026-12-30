@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Student Awards, Financial Aid and Hard
 slug: /en/industry/education-d002-c022-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Permissions | Checks
-meta_description: Student Financial Aid: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RBAC Data Isolation for Financial Aid Materials
+meta_description: Engineering guide for field-level reconciliation of financial aid documents in FastGPT, covering team space isolation, file-level authorization.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Financial Aid Materials in FastGPT, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Student Awards, Financial Aid and Hardship Assessment: Compare Documents and Locate Differences

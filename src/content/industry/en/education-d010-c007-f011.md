@@ -3,10 +3,11 @@ title: Database Connections and Operations for School Enrollment Records and Sta
 slug: /en/industry/education-d010-c007-f011
 page_type: 行业问题页
 application_area: education
-meta_title: School Enrollment | Databases | Operations
-meta_description: School Enrollment: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Database & Ops for Student Record Enrollment
+meta_description: FastGPT cross-table field conflicts in student transfer documents, connection pool quotas under private deployment, vector and log store separation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Record Enrollment and Transfer Operations, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for School Enrollment Records and Status Changes: Coordinate Operations and Application Handover

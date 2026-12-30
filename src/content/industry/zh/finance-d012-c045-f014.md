@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c045-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商用车营销内容的表单与交互
-meta_description: 商用车营销内容的表单与交互：商用车营销内容的表单与交互，涵盖配置与验证建议。。。
-keywords: 商用车、营销内容与获客、表单与交互
+meta_title: 商用车营销内容获客：FastGPT表单交互编排
+meta_description: 围绕工信部公告、中汽协月报、上牌溯源与TMS台账冲突，拆解FastGPT表单节点挂起恢复、必填非空边界及下游正则主数据查验排障路径。
+keywords: FastGPT, 商用车, 营销内容与获客, FastGPT表单交互编排, formInputResult, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 选课排课与教室资源调度的异常追溯与人工复核：多轮�
 slug: /zh/industry/education-d007-c019-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 选课排课与教室资源调度｜多轮对话·异常追溯
-meta_description: 围绕选课排课与教室资源调度的异常追溯与人工复核，说明多轮对话与提示词的配置前提与核对动作，结合开课计划、排课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT选课排课与教室资：多轮对话编排实操
+meta_description: 针对跨学院课程冲突与教室容量匹配难题，拆解FastGPT记忆轮数与variables主键固化的权衡，给出多轮对话中单据指代消解与日志报文核验的工程路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 选课排课与教室资源调度, 异常追溯与人工复核, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 选课排课与教室资源调度的异常追溯与人工复核：多轮对话与提示词

@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Vocational Training Subsidy Appli
 slug: /en/industry/education-d009-c037-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Model Setup | Multilingual
-meta_description: Training Subsidies: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Configuration for Vocational Training Subsidy
+meta_description: Engineering guide for FastGPT model integration in vocational training subsidy claims: field conflict resolution, context budgeting, configuration checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Claim Processing, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Vocational Training Subsidy Applications: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Academic Journal Business Partnerships: Find S
 slug: /en/industry/education-d001-c070-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Workflows | Evidence
-meta_description: Journal Partnerships: review workflows for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Academic Journal
+meta_description: Cross-source field conflicts, DAG state machine contracts, and node-level verification for FastGPT workflows orchestrating journal cooperation agreement.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Business Cooperation Compliance Queries, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Academic Journal Business Partnerships: Find Supporting Evidence

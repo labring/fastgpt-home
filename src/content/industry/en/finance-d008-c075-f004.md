@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c075-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Vehicle Due Diligence Reports
-meta_description: Vector Models and Indexing for Vehicle Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Automotive Due Diligence Reports
+meta_description: Production-grade FastGPT vector indexing guidance for automotive due diligence datasets, covering field alignment, multi-vector mapping, queue state.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automotive Due Diligence Reports on FastGPT, FastGPT Vector Indexing, PG_URL, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Vehicle Due Diligence Reports

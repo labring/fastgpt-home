@@ -3,10 +3,11 @@ title: Deployment and Upgrades for School Admissions and Enrollment Organization
 slug: /en/industry/education-d010-c008-f017
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Upgrades | Operations
-meta_description: School Admissions: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Admissions Deployment and Upgrade Architecture
+meta_description: Cross-document field conflicts, private cluster image alignment, migration trigger boundaries, and log-driven regression closure for FastGPT admissions.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Admissions Platforms, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for School Admissions and Enrollment Organization: Coordinate Operations and Application Handover

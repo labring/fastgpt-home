@@ -3,10 +3,11 @@ title: Workflow Orchestration for New Employee Onboarding and Training: Manage A
 slug: /en/industry/education-d008-c040-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Workflows | Access
-meta_description: Employee Onboarding: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Authorized Access
+meta_description: FastGPT DAG orchestration for onboarding training: field mapping, variables contracts, interactive branches, responseData trimming, and regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Authorized Access and External Services in Enterprise, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for New Employee Onboarding and Training: Manage Authorized Access and External Services

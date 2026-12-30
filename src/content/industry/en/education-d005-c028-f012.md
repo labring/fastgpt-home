@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Vocational College Program Registration
 slug: /en/industry/education-d005-c028-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Parsing | Versions
-meta_description: Vocational Programs: review parsing for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Document Parsing and Chunking for Filing Records
+meta_description: Cross-page headers, scanned seals, and version drift in filing records: FastGPT parsing pipeline states, chunkSize and chunkSplitter trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Vocational College Program Registration: Maintain Document Versions and Changes

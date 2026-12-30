@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c042-f005
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Conversation and Prompt Engineering for Brand
-meta_description: Multi-turn Conversation and Prompt Engineering for Brand Agency Marketing Content
+meta_title: FastGPT Multi-Turn Context Architecture for Brand Agency
+meta_description: Production FastGPT architecture for brand agency marketing: resolve non-standard cross-platform data conflicts, bound multi-turn context, enforce identity.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Brand Agency Marketing Workflows, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Conversation and Prompt Engineering for Brand Agency Marketing Content

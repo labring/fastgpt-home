@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for International Student Admissions and Enrollmen
 slug: /en/industry/education-d003-c049-f009
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Tool Calls | Intake
-meta_description: International Students: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling and Plugins for International Student
+meta_description: Engineering guide for FastGPT tool calling in international student admissions: mandatory parameter locking, dynamic Authorization via variables.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Student Admissions, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for International Student Admissions and Enrollment Records: Handle Questions and Collect Missing Information

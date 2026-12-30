@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c042-f015
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Brand Agency Financial Report
-meta_description: Deployment and Upgrade for Brand Agency Financial Report Analysis
+meta_title: FastGPT Deployment and Upgrade Guide for Brand Agency
+meta_description: Production FastGPT architecture guidance for brand agency financial report analytics, covering non-standard document governance, private cluster.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Brand Agency Financial Report Analytics, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Brand Agency Financial Report Analysis

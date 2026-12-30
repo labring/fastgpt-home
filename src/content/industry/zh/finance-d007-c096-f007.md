@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c096-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 焦炭收益率的工作流编排
-meta_description: 焦炭收益率的工作流编排：焦炭收益率的工作流编排，涵盖配置与验证建议。。。。。。。
-keywords: 焦炭、收益率与行情日报播报、工作流编排
+meta_title: 焦炭收益率日报的FastGPT工作流编排与多单据校验
+meta_description: 围绕大商所焦炭交割结算单、港口现货报价、钢厂采购台账与协会调研，拆解FastGPT跨页表头、印章遮挡、品级口径和时序错位下的DAG编排、状态挂起、variables契约与日志回归。
+keywords: FastGPT, 焦炭, 收益率与行情日报播报, FastGPT工作流编排, selectResult, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

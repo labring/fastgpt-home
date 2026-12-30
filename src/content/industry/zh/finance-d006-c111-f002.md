@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c111-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 畜禽养殖投研知识库建设的上下文与 token
-meta_description: 畜禽养殖投研知识库建设的上下文与 token：畜禽养殖投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 畜禽养殖、投研知识库建设与治理、上下文与 token
+meta_title: 畜禽养殖投研知识库建设治理：FastGPT上下文与Token
+meta_description: 面向存栏台账、疫病日志、饲料出货与协会报表的口径冲突，拆解FastGPTmaxContext、quoteMaxToken与回复长度的预算博弈，并给出截断、错配与口径污染的报文核验路径。
+keywords: FastGPT, 畜禽养殖, 投研知识库建设与治理, FastGPT上下文与Token, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

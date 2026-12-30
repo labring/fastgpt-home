@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c145-f008
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Communications Equipment
-meta_description: Tool Calling and Plugins for Communications Equipment Financing Daily Reports
+meta_title: FastGPT Tool Call and Plugin Architecture for Telecom
+meta_description: Production FastGPT architecture for telecom equipment financing daily reports: multi-source data conflict resolution, workflow tool node execution.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Telecom Equipment Financing Daily Reports, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Communications Equipment Financing Daily Reports

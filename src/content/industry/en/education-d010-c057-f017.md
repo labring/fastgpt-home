@@ -3,10 +3,11 @@ title: Deployment and Upgrades for National Key Research and Development Applica
 slug: /en/industry/education-d010-c057-f017
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Upgrades | Operations
-meta_description: National R&D Grants: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment Baseline and Upgrade Runbook
+meta_description: Field consistency across grant applications, budget sheets, and scanned partner credentials, plus FastGPT image alignment, migration ordering.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National R&D Project Filing Systems, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for National Key Research and Development Applications: Coordinate Operations and Application Handover

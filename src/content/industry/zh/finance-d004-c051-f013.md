@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d004-c051-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 处罚案例合规的知识库检索与召回
-meta_description: 处罚案例合规的知识库检索与召回：处罚案例合规的知识库检索与召回，涵盖配置与验证建议
-keywords: 处罚案例、合规与内部制度问答、知识库检索与召回
+meta_title: 处罚案例合规内部制度问答：FastGPT知识库召回
+meta_description: 围绕监管通报、处罚决定书、内部记录与制度条款，解析FastGPT扫描遮挡、主体别名、废止条款及金额冲突下的检索模式、阈值与引用预算权衡，附日志核验与回归方法。
+keywords: FastGPT, 处罚案例, 合规与内部制度问答, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

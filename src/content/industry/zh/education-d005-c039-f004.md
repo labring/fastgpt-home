@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的资料版本与变更维护：向量模型�
 slug: /zh/industry/education-d005-c039-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜向量索引·版本维护
-meta_description: 围绕考务组织与违纪处理的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 考务组织与违纪处理资料版本变更维护：FastGPT向量索引
+meta_description: 考务手册与违纪记录跨源核对常遇扫描件、时序差与缩写坍缩。FastGPT以defaultToken与maxToken权衡召回，PG_URL与MONGODB_URI分离存储。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 资料版本与变更维护, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 考务组织与违纪处理的资料版本与变更维护：向量模型与索引

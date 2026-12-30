@@ -3,10 +3,11 @@ title: 成人高考报名与录取管理的多语资料与术语处理：模型�
 slug: /zh/industry/education-d009-c055-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 成人高考报名与录取管理｜模型配置·多语术语
-meta_description: 围绕成人高考报名与录取管理的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合成人高考报名表、照顾加分材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 成人高考多语资料处理：FastGPT模型接入与配置工程指南
+meta_description: 聚焦成人高考报名表与录取名册的多语术语处理，剖析FastGPT语言、向量、重排模型绑定与maxContext、toolChoice制约，给出私有化部署下日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成人高考报名与录取管理, 多语资料与术语处理, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 成人高考报名与录取管理的多语资料与术语处理：模型接入与配置

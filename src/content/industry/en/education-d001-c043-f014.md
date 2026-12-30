@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Training Provider Admissions and 
 slug: /en/industry/education-d001-c043-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Model Setup | Evidence
-meta_description: Training Admissions: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Enrollment Evidence Retrieval
+meta_description: Heterogeneous enrollment document governance, five model role bindings, gateway parameter trade-offs, and log-driven regression verification for FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Consultation Conversion Evidence Retrieval, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Training Provider Admissions and Inquiry Follow-Up: Find Supporting Evidence

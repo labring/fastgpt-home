@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的部署运维与应用交接：引用�
 slug: /zh/industry/education-d010-c013-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜引用溯源·运维交接
-meta_description: 围绕中小学教师培训学分管理的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学分管理：部署运维应用引用溯源
+meta_description: 聚焦学分认定表与参训名单跨表核对，剖析FastGPT引用数组输出机制与quoteMaxToken裁剪权衡，提供日志报文定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 部署运维与应用交接, FastGPT引用溯源, similarity, quoteList
 ---
 
 # 中小学教师培训学分管理的部署运维与应用交接：引用来源与溯源

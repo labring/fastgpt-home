@@ -3,10 +3,11 @@ title: HTTP Integrations for Daily Kindergarten Care Management: Manage Authoriz
 slug: /en/industry/education-d008-c001-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | HTTP | Access
-meta_description: Kindergarten Care: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Kindergarten Care Record Integration
+meta_description: Field conflicts, pagination limits, and auth constraints when FastGPT HTTP nodes move kindergarten care records across systems, with log-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Daily Care Records, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Daily Kindergarten Care Management: Manage Authorized Access and External Services

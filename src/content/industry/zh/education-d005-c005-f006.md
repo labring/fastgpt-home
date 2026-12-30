@@ -3,10 +3,11 @@ title: 幼儿园安全防护与应急演练的资料版本与变更维护：定�
 slug: /zh/industry/education-d005-c005-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园安全防护与应急演练｜任务触发·版本维护
-meta_description: 围绕幼儿园安全防护与应急演练的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合安全隐患排查表、应急预案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园安全防护与：定时工作流实操
+meta_description: 聚焦隐患排查表与演练记录跨表冲突，拆解FastGPT定时触发链路中variables批次幂等与toolChoice直出取舍，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园安全防护与应急演练, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 幼儿园安全防护与应急演练的资料版本与变更维护：定时任务

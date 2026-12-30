@@ -3,10 +3,11 @@ title: Context and Token Budgets for Journal Publication Licensing and Annual Ve
 slug: /en/industry/education-d001-c069-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Context & Tokens | Evidence
-meta_description: Journal Licensing: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context and Token Budgets for License Verification
+meta_description: Field conflicts across license scans and annual verification forms stress FastGPT context assembly. Parameter trade-offs, per-document quote budgets.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing License and Annual Verification Queries, FastGPT Context & Token Budget, messages, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for Journal Publication Licensing and Annual Verification: Find Supporting Evidence

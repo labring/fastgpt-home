@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的资料版本与变更维护：知识库�
 slug: /zh/industry/education-d005-c063-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜知识检索·版本维护
-meta_description: 围绕学术不端举报调查处理的资料版本与变更维护，说明知识库检索与召回的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术不端举报调查处理：资料版本变更知识库召回
+meta_description: 针对举报材料、调查报告等异构单据的版本冲突与脏数据，剖析FastGPT检索链路中searchMode、similarity、limit与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 资料版本与变更维护, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 学术不端举报调查处理的资料版本与变更维护：知识库检索与召回

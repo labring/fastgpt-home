@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c074-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 教育服务投研知识库建设的引用来源与溯源
-meta_description: 教育服务投研知识库建设的引用来源与溯源：教育服务投研知识库建设的引用来源与溯源，涵盖配置与验证建议
-keywords: 教育服务、投研知识库建设与治理、引用来源与溯源
+meta_title: 教育服务投研知识库引用溯源与FastGPT落地实践
+meta_description: 覆盖政策多版本、研报跨页表头、课程师资异构数据冲突，解析FastGPTquoteList、quoteMaxToken与limit权衡，给出空引用阻断、报文核验及回归验证路径。
+keywords: FastGPT, 教育服务, 投研知识库建设与治理, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

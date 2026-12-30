@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for District Teaching Research and Classroom Rev
 slug: /en/industry/education-d003-c012-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Retrieval | Intake
-meta_description: Teaching Reviews: review retrieval for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval for Teaching-Research
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching-Research Q&A with Missing-Field Follow-Up, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for District Teaching Research and Classroom Reviews: Handle Questions and Collect Missing Information

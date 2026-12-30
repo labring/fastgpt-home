@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的多语资料与术语处理：向�
 slug: /zh/industry/education-d009-c006-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜向量索引·多语术语
-meta_description: 围绕幼儿园办园行为与质量自评的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园办园行为与质量自评：多语资料术语向量索引
+meta_description: 聚焦自评报告与督导反馈的跨表冲突，拆解FastGPT分块粒度与多向量映射权衡，给出重建索引窗口期盲区与语义坍缩的日志定位及回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 多语资料与术语处理, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 幼儿园办园行为与质量自评的多语资料与术语处理：向量模型与索引

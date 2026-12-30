@@ -3,10 +3,11 @@ title: HTTP Integrations for Enrollment Changes and Graduation Eligibility: Trac
 slug: /en/industry/education-d006-c021-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | HTTP | Progress
-meta_description: Graduation Eligibility: review HTTP for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Nodes: Academic Audit Integration
+meta_description: FastGPT cross-source field conflicts, non-standard payload parsing, header-only Bearer auth, offset pagination, customUid idempotency, and regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Status Change and Graduation Eligibility Audit, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Enrollment Changes and Graduation Eligibility: Track Progress and Check Statistics

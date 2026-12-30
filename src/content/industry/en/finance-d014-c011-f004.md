@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c011-f004
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Snack Food Financial Report
-meta_description: Vector Models and Indexing for Snack Food Financial Report Analysis
+meta_title: FastGPT Vector Index Guide for Snack Financial Reports
+meta_description: Production FastGPT vector indexing for snack food financial reports covers schema drift, semantic pollution, document queue states, runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Snack Food Financial Report Analysis, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Snack Food Financial Report Analysis

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c058-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小金属收益率的工作流编排
-meta_description: 小金属收益率的工作流编排：小金属收益率的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 小金属、收益率与行情日报播报、工作流编排
+meta_title: 小金属收益率日报的FastGPT工作流编排与口径校验
+meta_description: 围绕现货价、供需报告、政策与矿山披露，拆解FastGPT跨页表头、单位品位冲突及DAG分支、variables契约、交互挂起的排障验证，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 小金属, 收益率与行情日报播报, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c005-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 个护用品营销内容的知识库检索与召回
-meta_description: 个护用品营销内容的知识库检索与召回：个护用品营销内容的知识库检索与召回，涵盖配置与验证建议
-keywords: 个护用品、营销内容与获客、知识库检索与召回
+meta_title: 个护用品营销内容获客：FastGPT知识库召回
+meta_description: 围绕备案文档、供应商白皮书、检测报告与电商评价，解析成分别名、功效冲突、脏数据截断下的FastGPT检索模式、阈值、重排与引用预算权衡及日志排障。
+keywords: FastGPT, 个护用品, 营销内容与获客, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

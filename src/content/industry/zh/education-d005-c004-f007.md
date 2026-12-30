@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的资料版本与变更维护：对话日志�
 slug: /zh/industry/education-d005-c004-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜会话记录·版本维护
-meta_description: 围绕幼儿园家园共育沟通的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园家园共育沟通：资料版本变更对话日志审计
+meta_description: 解析家园联系册与家长反馈表跨单据冲突，拆解FastGPT对话审计接口中chatId、responseChatItemId与total的工程制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 资料版本与变更维护, FastGPT对话日志审计, chatId, total
 ---
 
 # 幼儿园家园共育沟通的资料版本与变更维护：对话日志与审计

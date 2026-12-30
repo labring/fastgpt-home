@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for School Moral Education and Class Teacher Work:
 slug: /en/industry/education-d006-c014-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Tool Calls | Progress
-meta_description: Pastoral Education: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Moral Education Records
+meta_description: Field conflicts across moral education documents, required-parameter locks, dynamic authorization, and sandbox limits in FastGPT tool calling nodes.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Moral Education Records, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for School Moral Education and Class Teacher Work: Track Progress and Check Statistics

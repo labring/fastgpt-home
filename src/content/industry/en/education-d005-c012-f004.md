@@ -3,10 +3,11 @@ title: Vector Models and Indexes for District Teaching Research and Classroom Re
 slug: /en/industry/education-d005-c012-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Vector Indexes | Versions
-meta_description: Teaching Reviews: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Teaching-Research Records
+meta_description: Heterogeneous classroom-observation records in FastGPT: chunk granularity, multi-vector mapping, index rebuild windows, cross-store binding, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching-Research and Classroom-Observation Records, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for District Teaching Research and Classroom Reviews: Maintain Document Versions and Changes

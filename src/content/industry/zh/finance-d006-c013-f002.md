@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c013-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 保险投研知识库建设的上下文与 token
-meta_description: 保险投研知识库建设的上下文与 token：保险投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 保险、投研知识库建设与治理、上下文与 token
+meta_title: 保险投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕保险产品条款、精算报告、监管公告与行业研报的跨表冲突，拆解FastGPT上下文组装、引用Token预算、回复长度参数权衡及日志排障验证。
+keywords: FastGPT, 保险, 投研知识库建设与治理, FastGPT上下文与Token, messages, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

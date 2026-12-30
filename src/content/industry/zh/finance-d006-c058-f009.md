@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c058-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小金属投研知识库建设的引用来源与溯源
-meta_description: 小金属投研知识库建设的引用来源与溯源：小金属投研知识库建设的引用来源与溯源，涵盖配置与验证建议
-keywords: 小金属、投研知识库建设与治理、引用来源与溯源
+meta_title: 小金属投研知识库建设治理：FastGPT引用溯源
+meta_description: 围绕现货价格表、供需报告、政策文件与企业披露报告，治理跨页表头、印章遮挡、口径错位；结合FastGPT quoteList 与 quoteMaxToken 权衡。
+keywords: FastGPT, 小金属, 投研知识库建设与治理, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

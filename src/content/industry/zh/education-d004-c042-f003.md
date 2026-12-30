@@ -3,10 +3,11 @@ title: 企业销售产品培训的材料起草与责任交接：分享与嵌入
 slug: /zh/industry/education-d004-c042-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 企业销售产品培训｜分享嵌入·起草交接
-meta_description: 围绕企业销售产品培训的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合产品手册、销售话术确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业销售培训材料分享嵌入：FastGPT参数权衡与排障
+meta_description: 针对产品手册与销售话术的跨表冲突，剖析FastGPT分享嵌入中shareId、customUid、detail参数对防泄密与QPM的制约，给出日志核验与回归闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业销售产品培训, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 企业销售产品培训的材料起草与责任交接：分享与嵌入

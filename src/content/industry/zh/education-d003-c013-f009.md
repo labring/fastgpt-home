@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的问答受理与缺项补问：工具�
 slug: /zh/industry/education-d003-c013-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜工具调用·缺项补问
-meta_description: 围绕中小学教师培训学分管理的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学：工具调用插件实操
+meta_description: 针对培训通知、学分认定表与参训名单的多源异构冲突，剖析FastGPT工作流工具调用节点中必填主键与追问策略的制约关系，给出插件沙盒额度与鉴权变量引用的排障核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 中小学教师培训学分管理的问答受理与缺项补问：工具调用与插件

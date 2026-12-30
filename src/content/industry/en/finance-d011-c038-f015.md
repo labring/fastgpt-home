@@ -4,11 +4,12 @@ slug: /en/industry/finance-d011-c038-f015
 page_type: Industry scenario page
 article_section: In-App Natural Language Search
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for In-App Natural Language Search
-meta_description: Deployment and Upgrade for In-App Natural Language Search of Historical Query Records
+meta_title: FastGPT Deployment & Upgrades for Natural Language Retrieval
+meta_description: Production-grade FastGPT architecture guide covering cross-table identifier mismatch, private deployment storage topology, version migration validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Natural Language Retrieval of Historical Query Records, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for In-App Natural Language Search of Historical Query Records

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c030-f007
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Cosmetic Industry Research
-meta_description: Workflow Orchestration for Cosmetic Industry Research Report Retrieval and Q&A
+meta_title: FastGPT Workflow Orchestration for Cosmetics Research
+meta_description: Production FastGPT workflow design for cosmetics research retrieval: resolve heterogeneous document conflicts, enforce DAG scheduling rules.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cosmetics Research Report Retrieval, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Cosmetic Industry Research Report Retrieval and Q&A

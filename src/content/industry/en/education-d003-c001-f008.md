@@ -3,10 +3,11 @@ title: Workflow Orchestration for Daily Kindergarten Care Management: Handle Que
 slug: /en/industry/education-d003-c001-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Workflows | Intake
-meta_description: Kindergarten Care: review workflows for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Childcare Q&A Intake
+meta_description: Field conflicts and timestamp skew across childcare records disrupt Q&A intake. FastGPT DAG state machines, variables type contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Childcare Daily-Life Q&A Intake and Missing-Item Follow-Up, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Daily Kindergarten Care Management: Handle Questions and Collect Missing Information

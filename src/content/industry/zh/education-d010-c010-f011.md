@@ -3,10 +3,11 @@ title: 中小学课程表与课后服务排课的部署运维与应用交接：�
 slug: /zh/industry/education-d010-c010-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学课程表与课后服务排课｜部署连接·运维交接
-meta_description: 围绕中小学课程表与课后服务排课的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合总课表、教师任课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学课程表与课：数据库运维实操
+meta_description: 聚焦总课表、教师任课表与课后服务项目表的跨库一致性，剖析FastGPTMONGODB_URI、PG_URL、DB_MAX_LINK参数制约，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学课程表与课后服务排课, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 中小学课程表与课后服务排课的部署运维与应用交接：数据库与运维

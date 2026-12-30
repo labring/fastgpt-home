@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c011-3
 page_type: 行业作业环节页
 article_section: 保险
 is_part_of: FastGPT 技术中心
-meta_title: 保险资产管理的核对投资、估值、集中度及资产负债风险指标：哪一部分能交给系统
-meta_description: 保险资产管理的核对投资、估值、集中度及资产负债风险指标：哪一部分能交给系统：保险资产管理的核对投资、估值、集中度及资产负债风险指标：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 保险资产管理、保险、环节3
+meta_title: FastGPT保险资产管理：核对投资、估工作流编排
+meta_description: 拆解委托合同跨页表头、尽调印章遮挡与交易指令时序错位在FastGPT DAG中的变量契约与分支路由权衡，给出日志级排障与回归核验路径。
+keywords: FastGPT, 保险资产管理, 核对投资、估值、集中度及资产负债风险指标, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

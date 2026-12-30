@@ -3,10 +3,11 @@ title: Citations and Source Traceability for School Timetables and After-School 
 slug: /en/industry/education-d010-c010-f010
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Citations | Operations
-meta_description: School Timetables: review citations for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Timetable Deployments
+meta_description: Field conflicts across master timetables, teacher assignment sheets, and after-school rosters break citation provenance in FastGPT retrieval; covers.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Timetable and After-School Scheduling Deployments, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for School Timetables and After-School Scheduling: Coordinate Operations and Application Handover

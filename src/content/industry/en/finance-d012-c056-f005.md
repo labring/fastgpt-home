@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c056-f005
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Home Goods
-meta_description: Multi-turn Dialogue and Prompt Engineering for Home Goods Marketing Content
+meta_title: FastGPT Architecture Guide: Multi-Turn Home Goods
+meta_description: Production-grade FastGPT architecture guidance for home goods marketing workflows, covering cross-document field conflicts, chatId memory truncation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Architecture Guide, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Home Goods Marketing Content

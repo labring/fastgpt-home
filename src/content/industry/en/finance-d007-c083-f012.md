@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c083-f012
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Water Utility Yield Rate
-meta_description: Model Access and Configuration for Water Utility Yield Rate
+meta_title: FastGPT Water Yield Model Gateway & Field Validation Guide
+meta_description: Production FastGPT architecture for water utility yield reporting: unify SCADA, ledger, scanned project documents, bind model gateway roles, tune context.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Water Utility Yield Reporting, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Water Utility Yield Rate

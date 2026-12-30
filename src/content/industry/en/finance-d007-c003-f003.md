@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c003-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Specialty Chain Profit Yields
-meta_description: Sharing and Embedding for Specialty Chain Profit Yields
+meta_title: FastGPT Share & Embedding Guide for Retail Yield Reporting
+meta_description: Covers FastGPT share & web embed for Retail Chain Yield Reporting, detailing customUid and chatId trade-offs, deployment boundaries, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Retail Chain Yield Reporting, FastGPT Share & Web Embed, customUid, chatId, enterprise RAG
 ---
 
 # Sharing and Embedding for Specialty Chain Profit Yields

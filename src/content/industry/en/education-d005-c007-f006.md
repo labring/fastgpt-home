@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for School Enrollment Records and Status C
 slug: /en/industry/education-d005-c007-f006
 page_type: 行业问题页
 application_area: education
-meta_title: School Enrollment | Automation | Versions
-meta_description: School Enrollment: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Workflows for Student Record Maintenance
+meta_description: Batch instability from cross-system timing gaps and nonstandard document fields, FastGPT scheduled workflow parameters, idempotency checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Record Lifecycle and Change Maintenance, FastGPT Scheduled Workflows, variables, responseData, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for School Enrollment Records and Status Changes: Maintain Document Versions and Changes

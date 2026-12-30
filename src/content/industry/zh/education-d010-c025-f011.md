@@ -3,10 +3,11 @@ title: 研究生培养过程管理的部署运维与应用交接：数据库与�
 slug: /zh/industry/education-d010-c025-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜部署连接·运维交接
-meta_description: 围绕研究生培养过程管理的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生培养过程管理部署运维应用交接：FastGPT数据库运维
+meta_description: 聚焦培养计划、开题报告等单据的跨表冲突与脏数据，剖析FastGPTMONGODB_URI、PG_URL、DB_MAX_LINK等参数在私有化部署中的制约权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 研究生培养过程管理的部署运维与应用交接：数据库与运维

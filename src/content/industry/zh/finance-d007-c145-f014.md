@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c145-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通信设备收益率的表单与交互
-meta_description: 通信设备收益率的表单与交互：通信设备收益率的表单与交互，涵盖配置与验证建议。。。
-keywords: 通信设备、收益率与行情日报播报、表单与交互
+meta_title: 通信设备收益率行情日报播报：FastGPT表单交互编排
+meta_description: 围绕集采公告、白皮书、3GPP标准与运维日志冲突，解析FastGPTformInput挂起恢复、结构化主键收集、下游校验及线上报文排障验证，详解表单与交互参数约束与日志核验路径。
+keywords: FastGPT, 通信设备, 收益率与行情日报播报, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

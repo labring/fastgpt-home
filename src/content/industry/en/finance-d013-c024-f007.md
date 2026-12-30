@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c024-f007
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Agrochemical Financing Daily
-meta_description: Workflow Orchestration for Agrochemical Financing Daily Reports
+meta_title: FastGPT Agrochemical Financing Report Workflow Architecture
+meta_description: Production-grade FastGPT DAG architecture for agrochemical financing daily reports, covering multi-source document reconciliation, node contract.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Agrochemical Financing Daily Reports, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Agrochemical Financing Daily Reports

@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Peer Review Organization: Draft M
 slug: /en/industry/education-d004-c067-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Conversation | Handover
-meta_description: Peer Review: review conversation for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Peer Review Drafting: Multi-Turn Context Control
+meta_description: FastGPT architecture for peer review drafting: cross-document field conflicts, memory-turn truncation, variables key anchoring, customUid handover.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Material Drafting and Responsibility Handover, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Peer Review Organization: Draft Materials and Hand Over Responsibilities

@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的业务依据查询：模型接入与配置
 slug: /zh/industry/education-d001-c066-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜模型配置·依据查询
-meta_description: 围绕学术期刊来稿初审的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊来稿初审模型接入与配置：FastGPT参数权衡与排障
+meta_description: 针对期刊来稿初审中栏目范围判断、作者基金核查与退稿意见生成，剖析FastGPT五类模型绑定、上下文窗口与计费参数制约，并给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 学术期刊来稿初审的业务依据查询：模型接入与配置

@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Vocational School Student Interns
 slug: /en/industry/education-d007-c030-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Conversation | Review
-meta_description: Student Internships: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Internship Anomaly Traceback Architecture
+meta_description: FastGPT field conflicts and dirty data across internship agreements and logs, memory-turn truncation versus variables key pinning, component constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Management, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Vocational School Student Internships: Trace Exceptions and Review Results

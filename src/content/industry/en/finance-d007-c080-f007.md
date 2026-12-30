@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c080-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Apparel and Home Textile Profit
-meta_description: Workflow Orchestration for Apparel and Home Textile Profit Yield
+meta_title: FastGPT Yield Reporting Workflow Architecture Guide
+meta_description: Production-grade FastGPT architecture guide for apparel and home textile yield reporting, covering multi-source document alignment, DAG node contracts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Apparel & Home Textile Yield Reporting, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Apparel and Home Textile Profit Yield

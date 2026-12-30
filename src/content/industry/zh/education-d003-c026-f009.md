@@ -3,10 +3,11 @@ title: 学位授予与证书信息报送的问答受理与缺项补问：工具�
 slug: /zh/industry/education-d003-c026-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 学位授予与证书信息报送｜工具调用·缺项补问
-meta_description: 围绕学位授予与证书信息报送的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合学位申请表、论文评阅书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学位授予与证书信：工具调用插件实操
+meta_description: 针对学位申请表、评阅书、答辩决议与授予信息表的多源冲突，剖析FastGPT工具调用节点中必填主键与追问策略的制约，给出插件沙盒边界与日志排障的工程核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学位授予与证书信息报送, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 学位授予与证书信息报送的问答受理与缺项补问：工具调用与插件

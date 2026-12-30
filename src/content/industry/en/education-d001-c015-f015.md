@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Mental Health Screening and Referrals
 slug: /en/industry/education-d001-c015-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Retrieval | Evidence
-meta_description: Student Mental Health: review retrieval for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Mental Health Referral Evidence
+meta_description: Field conflicts across screening, interview, and referral records, FastGPT multi-path recall parameter trade-offs, private deployment isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening and Referral Evidence, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Mental Health Screening and Referrals: Find Supporting Evidence

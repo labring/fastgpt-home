@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Research Ethics Review: Handle Multilin
 slug: /en/industry/education-d009-c062-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Parsing | Multilingual
-meta_description: Research Ethics: review parsing for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Ethics Review Documents
+meta_description: Parsing failure modes in multilingual ethics review documents, FastGPT three-state indexing constraints, chunk parameter limits, and log-driven regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review Knowledge Bases, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Research Ethics Review: Handle Multilingual Materials and Terminology

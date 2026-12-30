@@ -3,10 +3,11 @@ title: 学术期刊经营合作管理的资料版本与变更维护：对话日�
 slug: /zh/industry/education-d005-c070-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊经营合作管理｜会话记录·版本维护
-meta_description: 围绕学术期刊经营合作管理的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合经营合作协议、广告审查表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术期刊经营合作管理：资料版本变更对话日志审计
+meta_description: 基于FastGPT学术期刊经营合作管理涉及协议、广告审查与发行材料多源核对，对话日志审计需权衡分页参数与主库I/O争抢，通过响应字段还原知识分块快照并定位异常报文。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊经营合作管理, 资料版本与变更维护, FastGPT对话日志审计, detail, chatId
 ---
 
 # 学术期刊经营合作管理的资料版本与变更维护：对话日志与审计

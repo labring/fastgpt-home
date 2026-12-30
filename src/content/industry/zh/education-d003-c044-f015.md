@@ -3,10 +3,11 @@ title: 培训机构教务排课与消课的问答受理与缺项补问：知识�
 slug: /zh/industry/education-d003-c044-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构教务排课与消课｜知识检索·缺项补问
-meta_description: 围绕培训机构教务排课与消课的问答受理与缺项补问，说明知识库检索与召回的配置前提与核对动作，结合课表、消课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT培训机构教务排课与消课：问答受理缺项知识库召回
+meta_description: 聚焦课表、消课记录、调课申请与教师课酬表的多源异构冲突，拆解FastGPT检索链路中searchMode、similarity，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构教务排课与消课, 问答受理与缺项补问, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 培训机构教务排课与消课的问答受理与缺项补问：知识库检索与召回

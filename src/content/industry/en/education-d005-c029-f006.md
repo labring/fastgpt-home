@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Vocational College Curriculum Planning
 slug: /en/industry/education-d005-c029-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Automation | Versions
-meta_description: Vocational Curricula: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Batches for Talent Plan Versions
+meta_description: Field conflicts across heterogeneous plan documents, batch cursor and toolChoice constraints in scheduled FastGPT workflows, responseData verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Talent Development Plans in FastGPT, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Vocational College Curriculum Planning: Maintain Document Versions and Changes

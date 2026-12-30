@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c030-f012
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Cosmetic
-meta_description: Model Integration and Configuration for Cosmetic Intelligent Due Diligence Reports
+meta_title: FastGPT Model Integration and Configuration for Cosmetics
+meta_description: Production-grade FastGPT configuration for cosmetics due diligence: resolve heterogeneous document conflicts, bind model gateway roles, enforce context.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cosmetics Intelligent Due Diligence Reporting, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Cosmetic Intelligent Due Diligence Reports

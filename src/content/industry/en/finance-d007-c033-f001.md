@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c033-f001
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Chemical Fiber
-meta_description: HTTP Interfaces and External Systems for Chemical Fiber Yield Rates
+meta_title: FastGPT HTTP API Integration for Chemical Fiber Yield Rate
+meta_description: Production-grade FastGPT architecture guidance for chemical fiber yield rate workflows, covering multi-source data conflicts, HTTP node boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chemical Fiber Yield Rate Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Chemical Fiber Yield Rates

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c007-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 乳制品财报分析的知识库检索与召回
-meta_description: 乳制品财报分析的知识库检索与召回：乳制品财报分析的知识库检索与召回，涵盖配置与验证建议
-keywords: 乳制品、财报分析与报告生成、知识库检索与召回
+meta_title: 乳制品财报分析报告生成：FastGPT知识库召回
+meta_description: 围绕乳企财报、质检报告、产销与零售监测等异构单据，拆解FastGPT单位混用、时序错位与批次冲突下的检索链路、参数权衡及日志排障验证，详解知识库检索与召回参数约束与日志核验路径。
+keywords: FastGPT, 乳制品, 财报分析与报告生成, FastGPT知识库召回, usingReRank, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

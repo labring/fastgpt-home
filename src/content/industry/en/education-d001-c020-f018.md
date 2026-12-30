@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Grade Entry and Credit Recognition: Fi
 slug: /en/industry/education-d001-c020-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Reranking | Evidence
-meta_description: Grades and Credits: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Retrieval for Grade and Credit Recognition
+meta_description: Covers FastGPT hybrid reranking in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition Retrieval, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Grade Entry and Credit Recognition: Find Supporting Evidence

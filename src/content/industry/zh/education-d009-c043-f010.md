@@ -3,10 +3,11 @@ title: 培训机构招生咨询转化的多语资料与术语处理：引用来�
 slug: /zh/industry/education-d009-c043-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构招生咨询转化｜引用溯源·多语术语
-meta_description: 围绕培训机构招生咨询转化的多语资料与术语处理，说明引用来源与溯源的配置前提与核对动作，结合招生简章、咨询记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 培训机构招生咨询转化多语资料术语处理：FastGPT引用溯源
+meta_description: 拆解招生简章、咨询记录与合同退费条款的多语溯源难题，剖析FastGPTquoteList空数组阻断、quoteMaxToken裁剪与limit配比，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构招生咨询转化, 多语资料与术语处理, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 培训机构招生咨询转化的多语资料与术语处理：引用来源与溯源

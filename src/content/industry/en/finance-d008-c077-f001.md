@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c077-f001
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Smart Due
-meta_description: HTTP Interfaces and External Systems for Smart Due Diligence Reports for Tourist Attractions
+meta_title: HTTP Integration Architecture for FastGPT-Powered Scenic
+meta_description: Production-grade FastGPT HTTP node architecture for scenic area due diligence: covers multi-source data schema conflicts, external system boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, FastGPT-Powered Scenic Area Due Diligence Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Smart Due Diligence Reports for Tourist Attractions

@@ -3,10 +3,11 @@ title: 中小学课程表与课后服务排课的业务依据查询：模型接�
 slug: /zh/industry/education-d001-c010-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学课程表与课后服务排课｜模型配置·依据查询
-meta_description: 围绕中小学课程表与课后服务排课的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合总课表、教师任课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学排课模型接入与配置：FastGPT参数权衡与排障验证
+meta_description: 针对总课表与课后服务项目表的多源冲突，剖析FastGPT五类模型绑定、maxContext与toolChoice约束，以及索引模型更换触发分块重建的工程边界与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学课程表与课后服务排课, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 中小学课程表与课后服务排课的业务依据查询：模型接入与配置

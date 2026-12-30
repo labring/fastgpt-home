@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c113-f014
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Form and Interaction for Baijiu Yield Rates
-meta_description: Form and Interaction for Baijiu Yield Rates
+meta_title: FastGPT Form and Interaction Architecture for Baijiu Yield
+meta_description: Production FastGPT architecture for baijiu yield calculation: form state suspension, cross-document schema conflicts, runtime verification matrix.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Baijiu Yield Calculation Workflows, FastGPT Interactive Form Nodes, formInputResult, userSelect, enterprise RAG
 ---
 
 # Form and Interaction for Baijiu Yield Rates

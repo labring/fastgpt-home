@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的进度记录与统计核对：引用�
 slug: /zh/industry/education-d006-c068-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜引用溯源·进度核对
-meta_description: 围绕期刊三审三校与编校质量的进度记录与统计核对，说明引用来源与溯源的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 期刊三审三校引用溯源：FastGPT参数权衡与排障验证
+meta_description: 针对三审单、校样与付印清样的引用溯源，剖析FastGPTquoteList空数组阻断、quoteMaxToken与limit配比，及私有化集成下的日志定位与回归验证。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 进度记录与统计核对, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 期刊三审三校与编校质量的进度记录与统计核对：引用来源与溯源

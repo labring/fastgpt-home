@@ -3,10 +3,11 @@ title: Context and Token Budgets for Daily Kindergarten Care Management: Compare
 slug: /en/industry/education-d002-c001-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Context & Tokens | Checks
-meta_description: Kindergarten Care: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Budgets for Childcare Record Reconciliation
+meta_description: Heterogeneous childcare documents, OCR noise, and timestamp skew collide with FastGPT context budgets. Parameter constraints, prompt_tokens log checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Childcare Daily-Life Record Reconciliation in FastGPT, FastGPT Context & Token Budget, messages, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for Daily Kindergarten Care Management: Compare Documents and Locate Differences

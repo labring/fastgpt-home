@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c030-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化妆品财报分析的多轮对话与提示词
-meta_description: 化妆品财报分析的多轮对话与提示词：化妆品财报分析的多轮对话与提示词，涵盖配置与验证建议
-keywords: 化妆品、财报分析与报告生成、多轮对话与提示词
+meta_title: 化妆品财报多轮对话提示词与FastGPT单据核对方案
+meta_description: 围绕备案文件、检测报告、电商评论与合规公告的字段冲突，拆解FastGPT记忆截取、变量固化及上下文污染权衡，给出日志核验与回归路径。
+keywords: FastGPT, 化妆品, 财报分析与报告生成, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

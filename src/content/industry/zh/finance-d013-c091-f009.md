@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c091-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 消费建材融资日报的引用来源与溯源
-meta_description: 消费建材融资日报的引用来源与溯源：消费建材融资日报的引用来源与溯源，涵盖配置与验证建议
-keywords: 消费建材、融资日报、引用来源与溯源
+meta_title: 消费建材融资日报：FastGPT引用溯源
+meta_description: 围绕协会周报、企业年报、经销商台账与出厂价通知单，解析型号混写、税口径冲突及政策时效下的FastGPT引用参数权衡、空引用阻断与日志核验方法。
+keywords: FastGPT, 消费建材, 融资日报, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

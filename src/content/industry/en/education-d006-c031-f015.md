@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Modern Apprenticeships and Employer-Sponsore
 slug: /en/industry/education-d006-c031-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Retrieval | Progress
-meta_description: Apprenticeships: review retrieval for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval Architecture for Apprenticeship Records
+meta_description: Field conflicts across school-enterprise agreements, training plans, and mentorship logs distort FastGPT recall; parameter budgets, rerank filtering.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Class Progress Verification, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Modern Apprenticeships and Employer-Sponsored Classes: Track Progress and Check Statistics

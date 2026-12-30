@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Vocational Training Subsidy Appli
 slug: /en/industry/education-d009-c037-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Conversation | Multilingual
-meta_description: Training Subsidies: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Subsidy Claim Architecture Guide
+meta_description: Field conflicts and asynchronous timing across training subsidy documents, FastGPT memory truncation and variable pinning trade-offs, object constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Claims, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Vocational Training Subsidy Applications: Handle Multilingual Materials and Terminology

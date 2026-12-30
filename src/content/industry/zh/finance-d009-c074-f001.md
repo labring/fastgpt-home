@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c074-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 教育服务研报检索的HTTP接口与外部系统
-meta_description: 教育服务研报检索的HTTP接口与外部系统：教育服务研报检索的HTTP接口与外部系统，涵盖配置与验证建议
-keywords: 教育服务、研报检索与问答、HTTP 接口与外部系统
+meta_title: 教育服务研报检索问答：FastGPTHTTP接口集成
+meta_description: 聚焦教育政策多版本、研报跨页表头、课程代码错配与师资扫描件，拆解FastGPT工作流HTTP节点鉴权、变量绑定、分页超时及假成功报文排障。
+keywords: FastGPT, 教育服务, 研报检索与问答, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for National Key Research and Development Applic
 slug: /en/industry/education-d010-c057-f015
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Retrieval | Operations
-meta_description: National R&D Grants: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for R&D Grant Application Handover
+meta_description: Field conflicts across grant application documents and multi-source heterogeneous payloads stress the FastGPT recall chain. Covers searchMode routing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National R&D Program Application Handover, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for National Key Research and Development Applications: Coordinate Operations and Application Handover

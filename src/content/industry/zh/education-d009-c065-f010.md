@@ -3,10 +3,11 @@ title: 实验室危化品采购与台账的多语资料与术语处理：引用�
 slug: /zh/industry/education-d009-c065-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 实验室危化品采购与台账｜引用溯源·多语术语
-meta_description: 围绕实验室危化品采购与台账的多语资料与术语处理，说明引用来源与溯源的配置前提与核对动作，结合危化品采购申请、领用登记确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT实验室危化品采购与台账：多语资料术语引用溯源
+meta_description: 针对危化品采购申请、领用登记与库存台账的多语单据，剖析FastGPT检索节点quoteList输出机制与quoteMaxToken、limit的配比约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 实验室危化品采购与台账, 多语资料与术语处理, FastGPT引用溯源, quoteList, quoteMaxToken
 ---
 
 # 实验室危化品采购与台账的多语资料与术语处理：引用来源与溯源

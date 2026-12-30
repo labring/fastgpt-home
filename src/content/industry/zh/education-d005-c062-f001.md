@@ -3,10 +3,11 @@ title: 科研伦理审查的资料版本与变更维护：HTTP 接口与外部�
 slug: /zh/industry/education-d005-c062-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 科研伦理审查｜接口调用·版本维护
-meta_description: 围绕科研伦理审查的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合伦理审查申请、知情同意书模板确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研伦理审查资料版本变更维护：FastGPTHTTP接口集成
+meta_description: 针对伦理审查申请、知情同意书模板等单据的版本变更与批件有效期跟踪，剖析FastGPT工作流HTTP节点在异构系统集成中的超时权衡、假成功识别与分页幂等，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研伦理审查, 资料版本与变更维护, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 科研伦理审查的资料版本与变更维护：HTTP 接口与外部系统

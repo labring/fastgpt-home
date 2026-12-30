@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Foreign Teacher Recruitment and Cou
 slug: /en/industry/education-d008-c050-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Citations | Access
-meta_description: Foreign Teachers: review citations for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Foreign Teacher Contracts
+meta_description: Covers FastGPT citation traceability in enterprise workloads, detailing similarity constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Teacher Appointments and Course Scheduling, FastGPT Citation Traceability, similarity, quoteList, enterprise RAG
 ---
 
 # Citations and Source Traceability for Foreign Teacher Recruitment and Course Scheduling: Manage Authorized Access and External Services

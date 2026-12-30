@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c048-f013
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Urban Commercial
-meta_description: Knowledge Base Retrieval and Recall for Urban Commercial Bank Marketing Content
+meta_title: FastGPT RAG Retrieval for City Commercial Bank Marketing
+meta_description: Production-grade FastGPT retrieval design for city commercial bank marketing content: non-standard source data conflicts, multi-path recall pipeline.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, City Commercial Bank Marketing Content, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Urban Commercial Bank Marketing Content

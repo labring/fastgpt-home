@@ -4,11 +4,12 @@ slug: /en/compare/read-only-queries-vs-approval-submissions
 page_type: matrix
 source: https://doc.fastgpt.io/guide/build/workflow/nodes/form_input
 source_type: 深度场景内容
-meta_title: Read-Only Lookups vs. Write-Back Approval Workflows
-meta_description: Compare read-only business data lookups with write-back approval workflows: input contracts, confirmation gates, receipt fields, and handoff rules.
+meta_title: FastGPT Read-Only Lookups vs Write-Back Approvals
+meta_description: Compare FastGPT read-only data lookups with write-back approval workflows across formInputResult contracts, selectResult confirmation gates, and receipts.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-matrix-08","article_id":"W22-matrix-08-en","language":"en","content_type":"matrix","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"read-only-queries-vs-approval-submissions","source_file":"决策矩阵-W22/英文/W22-matrix-08-en.md","sha256":"5308fd87917ae0e4dc526de438bbc1f2d91d434e4c43230cd53386498682eb63","meta_title":"Read-Only Lookups vs. Write-Back Approval Workflows","meta_description":"Compare read-only business data lookups with write-back approval workflows: input contracts, confirmation gates, receipt fields, and handoff rules.","paired_zh_sha256":"2fb215cba99ee5542f2a790fc9350595d88c05d588ecb72d491c8323896643c1"},"editorial_notes":["**Source**: \"Read-Only Business Data Lookups vs. Write-Back Approval Workflows: Confirmation and Receipt Matrix\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, read-only lookup workflow, write-back approval workflow, selectResult confirmation, formInputResult, API receipt
 ---
 
 # Read-Only Business Data Lookups vs. Write-Back Approval Workflows: Confirmation and Receipt Matrix

@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Graduate Employment Contracts and
 slug: /en/industry/education-d008-c027-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Conversation | Access
-meta_description: Graduate Destinations: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Employment Verification Architecture
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing messages constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Employment Contract Signing and Graduation Destination, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Graduate Employment Contracts and Destination Statistics: Manage Authorized Access and External Services

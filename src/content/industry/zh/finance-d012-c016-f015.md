@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c016-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光伏营销内容的部署与升级
-meta_description: 光伏营销内容的部署与升级：光伏营销内容的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 光伏、营销内容与获客、部署与升级
+meta_title: 光伏营销内容获客：FastGPT私有部署升级
+meta_description: 围绕光伏研报截图、跨页财报、规格书单位冲突与政策版本错配，拆解FastGPT私有化部署、镜像对齐、迁移顺序及日志核验路径，详解部署与升级参数约束与日志核验路径。
+keywords: FastGPT, 光伏, 营销内容与获客, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

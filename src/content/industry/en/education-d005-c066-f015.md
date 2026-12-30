@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Initial Review of Academic Journal Submissio
 slug: /en/industry/education-d005-c066-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Retrieval | Versions
-meta_description: Journal Submissions: review retrieval for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Journal Triage
+meta_description: Covers FastGPT rag retrieval for Journal Manuscript Triage, detailing searchMode and similarity trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Manuscript Triage, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Initial Review of Academic Journal Submissions: Maintain Document Versions and Changes

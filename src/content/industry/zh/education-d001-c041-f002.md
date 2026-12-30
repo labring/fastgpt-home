@@ -3,10 +3,11 @@ title: 企业合规与安全培训的业务依据查询：上下文与 token
 slug: /zh/industry/education-d001-c041-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜上下文·依据查询
-meta_description: 围绕企业合规与安全培训的业务依据查询，说明上下文与 token的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业合规与安全培：上下文与Token实操
+meta_description: 聚焦合规培训课件与安全规程查询场景，剖析FastGPTmaxContext、quoteMaxToken与maxResponse的预算博弈，给出多源单据核对的日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 业务依据查询, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 企业合规与安全培训的业务依据查询：上下文与 token

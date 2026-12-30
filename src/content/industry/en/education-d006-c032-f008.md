@@ -3,10 +3,11 @@ title: Workflow Orchestration for Technical College Program Management: Track Pr
 slug: /en/industry/education-d006-c032-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Workflows | Progress
-meta_description: Technical Colleges: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Vocational School
+meta_description: FastGPT DAG orchestration for vocational academic records: cross-table field conflicts, variables type contracts, controlled reflow, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational School Academic Records, FastGPT Workflow Orchestration, formInputResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Technical College Program Management: Track Progress and Check Statistics

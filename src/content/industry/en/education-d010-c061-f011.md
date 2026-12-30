@@ -3,10 +3,11 @@ title: Database Connections and Operations for Research Outcome Registration and
 slug: /en/industry/education-d010-c061-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Databases | Operations
-meta_description: Research IP: review databases for operational handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Storage and Runtime for IP Records
+meta_description: Covers FastGPT database & ops in enterprise workloads, detailing MONGODB_URI constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Management, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Research Outcome Registration and Intellectual Property: Coordinate Operations and Application Handover

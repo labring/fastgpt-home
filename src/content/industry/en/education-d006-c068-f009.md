@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Journal Review, Proofreading and Editorial Qua
 slug: /en/industry/education-d006-c068-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Tool Calls | Progress
-meta_description: Journal Editing: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling & Plugins for Journal Three-Stage
+meta_description: FastGPT tool calling for journal three-stage review: parameter semantics, toolChoice constraints, OpenSandbox limits, and negative-sample regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Three-Stage Review and Proofreading Quality, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Journal Review, Proofreading and Editorial Quality: Track Progress and Check Statistics

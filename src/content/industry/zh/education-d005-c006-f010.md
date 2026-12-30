@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的资料版本与变更维护：引�
 slug: /zh/industry/education-d005-c006-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜引用溯源·版本维护
-meta_description: 围绕幼儿园办园行为与质量自评的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园办园质量自评资料溯源与FastGPT引用数组工程实践
+meta_description: 针对自评报告与整改计划中48个考查要点取证难、外部反馈拆解乱，剖析FastGPT引用数组quoteList与quoteMaxToken裁剪的权衡，并给出日志核验与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 资料版本与变更维护, FastGPT引用溯源, quoteList, detail
 ---
 
 # 幼儿园办园行为与质量自评的资料版本与变更维护：引用来源与溯源

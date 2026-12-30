@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c134-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 调味品投研知识库建设的文档解析与分块
-meta_description: 调味品投研知识库建设的文档解析与分块：调味品投研知识库建设的文档解析与分块，涵盖配置与验证建议
-keywords: 调味品、投研知识库建设与治理、文档解析与分块
+meta_title: 调味品投研知识库建设治理：FastGPT文档解析分块
+meta_description: 围绕券商研报、定期报告、协会月报、终端监测与调研纪要，拆解跨页表格、口径冲突与商品别名治理，结合FastGPT三态索引与分块参数权衡给出排障路径。
+keywords: FastGPT, 调味品, 投研知识库建设与治理, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

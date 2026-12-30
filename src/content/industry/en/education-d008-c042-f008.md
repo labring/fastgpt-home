@@ -3,10 +3,11 @@ title: Workflow Orchestration for Corporate Sales and Product Training: Manage A
 slug: /en/industry/education-d008-c042-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Workflows | Access
-meta_description: Sales Training: review workflows for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Sales Training Access
+meta_description: Field contract conflicts, DAG routing stability, node-level authorization checks, and runtime log diagnosis for FastGPT sales training workflows.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Corporate Sales and Product Training: Manage Authorized Access and External Services

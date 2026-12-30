@@ -3,10 +3,11 @@ title: 成人高考报名与录取管理的多语资料与术语处理：文档�
 slug: /zh/industry/education-d009-c055-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 成人高考报名与录取管理｜文档解析·多语术语
-meta_description: 围绕成人高考报名与录取管理的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合成人高考报名表、照顾加分材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT成人高考报名与录：文档解析分块实操
+meta_description: 聚焦成人高考报名表、加分材料与录取名册的跨页表格、扫描印章解析难题，剖析FastGPT分块参数与三态索引机制，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成人高考报名与录取管理, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 成人高考报名与录取管理的多语资料与术语处理：文档解析与分块

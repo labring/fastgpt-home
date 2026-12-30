@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的材料核对与差异定位：文档�
 slug: /zh/industry/education-d002-c049-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜文档解析·材料核对
-meta_description: 围绕国际学生招生与学籍管理的材料核对与差异定位，说明文档解析与分块的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国际学生招生与学：文档解析分块实操
+meta_description: 面向高校国际学生办公室与教务处的落地指南，剖析FastGPT录取通知书、签证申请表、学籍异动表等非标单据的解析分块权衡，详解chunkSize与chunkSplitter参数博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 材料核对与差异定位, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 国际学生招生与学籍管理的材料核对与差异定位：文档解析与分块

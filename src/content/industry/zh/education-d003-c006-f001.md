@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的问答受理与缺项补问：HTTP
 slug: /zh/industry/education-d003-c006-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜接口调用·缺项补问
-meta_description: 围绕幼儿园办园行为与质量自评的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园办园行为与：HTTP接口集成实操
+meta_description: 聚焦自评报告与问题清单的跨表冲突，剖析FastGPT工作流HTTP节点在variables绑定、responseData解析与分页幂等中的参数权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 问答受理与缺项补问, FastGPTHTTP接口集成, responseData, variables
 ---
 
 # 幼儿园办园行为与质量自评的问答受理与缺项补问：HTTP 接口

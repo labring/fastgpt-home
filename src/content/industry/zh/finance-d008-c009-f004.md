@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c009-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 产业园区智能尽调报告的向量模型与索引
-meta_description: 产业园区智能尽调报告的向量模型与索引：产业园区智能尽调报告的向量模型与索引，涵盖配置与验证建议
-keywords: 产业园区、智能尽调报告、向量模型与索引
+meta_title: 产业园区智能尽调报告：FastGPT向量索引
+meta_description: 围绕产业园区智能尽调报告核心单据与跨表冲突，剖析FastGPT在MILVUS_ADDRESS与PG_URL上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 产业园区, 智能尽调报告, FastGPT向量索引, MILVUS_ADDRESS, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

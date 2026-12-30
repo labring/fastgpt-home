@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c115-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 种植业收益率的数据库与运维
-meta_description: 种植业收益率的数据库与运维：种植业收益率的数据库与运维，涵盖配置与验证建议。。。
-keywords: 种植业、收益率与行情日报播报、数据库与运维
+meta_title: 种植业收益率行情日报播报：FastGPT数据库运维
+meta_description: 围绕农情周报、地方报送表、种业年报与期货库存日报，解析跨页表头、单位口径、时间戳错位等脏数据治理，结合FastGPT连接池与向量召回参数权衡及日志排障验证。
+keywords: FastGPT, 种植业, 收益率与行情日报播报, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

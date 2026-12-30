@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Modern Apprenticeships and Employer-Spo
 slug: /en/industry/education-d009-c031-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Parsing | Multilingual
-meta_description: Apprenticeships: review parsing for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Document Chunking for Multilingual Terminology
+meta_description: Engineering guide to FastGPT parsing pipelines and chunk parameters for scanned agreements, cross-page tables, and dual-party evaluations.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Terminology in Modern Apprenticeship and Order-Class, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Modern Apprenticeships and Employer-Sponsored Classes: Handle Multilingual Materials and Terminology

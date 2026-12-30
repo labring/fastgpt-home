@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c018-f008
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Optical Module Intelligent Due
-meta_description: Tool Calling and Plugins for Optical Module Intelligent Due Diligence Reports
+meta_title: FastGPT Tool Calling for Optical Module Due Diligence
+meta_description: Production FastGPT architecture guide for optical module due diligence, covering cross-document field mismatch risks, tool call execution boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Optical Module Due Diligence Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Optical Module Intelligent Due Diligence Reports

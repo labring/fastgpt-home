@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c043-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业地产智能尽调报告的部署与升级
-meta_description: 商业地产智能尽调报告的部署与升级：商业地产智能尽调报告的部署与升级，涵盖配置与验证建议
-keywords: 商业地产、智能尽调报告、部署与升级
+meta_title: 商业地产智能尽调报告：FastGPT私有部署升级
+meta_description: 围绕项目备案、商圈监测、物业台账、租约与运维档案的非标冲突，拆解FastGPT私有化部署、OpenSandbox版本对齐、数据快照及迁移排障验证。
+keywords: FastGPT, 商业地产, 智能尽调报告, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

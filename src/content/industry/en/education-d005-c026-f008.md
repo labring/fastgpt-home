@@ -3,10 +3,11 @@ title: Workflow Orchestration for Degree Awards and Certificate Information Repo
 slug: /en/industry/education-d005-c026-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Workflows | Versions
-meta_description: Degree Certificates: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Degree Conferral Records
+meta_description: Field-level version stamping, DAG suspend-resume contracts, and controlled reflow for degree conferral reporting on FastGPT, with component matrices.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Record Versioning and Change Maintenance, FastGPT Workflow Orchestration, responseData, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Degree Awards and Certificate Information Reporting: Maintain Document Versions and Changes

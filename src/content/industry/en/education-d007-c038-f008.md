@@ -3,10 +3,11 @@ title: Workflow Orchestration for Continuing Education Training Hour Recognition
 slug: /en/industry/education-d007-c038-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Workflows | Review
-meta_description: Continuing Education: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Anomaly Tracing for Hour Recognition
+meta_description: Engineering guide to FastGPT DAG workflows for continuing-education hour anomaly tracing: multi-source document conflicts, state-machine orchestration.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing-Education Hour Anomaly Tracing and Manual Review, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Continuing Education Training Hour Recognition: Trace Exceptions and Review Results

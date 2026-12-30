@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Modern Apprenticeships and Employer-Sponsor
 slug: /en/industry/education-d005-c031-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Vector Indexes | Versions
-meta_description: Apprenticeships: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Modern Apprenticeship
+meta_description: Cross-document field conflicts, chunk parameter trade-offs, index state machines, and log-driven regression verification for FastGPT vector indexing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Class Programs, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for Modern Apprenticeships and Employer-Sponsored Classes: Maintain Document Versions and Changes

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c100-f005
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Property
-meta_description: Multi-turn Dialogue and Prompt Engineering for Property Management Financial Report Analysis
+meta_title: FastGPT Multi-Turn Prompts for Property Management
+meta_description: Production architecture guide for FastGPT property financial report analysis, covering heterogeneous document field mismatches, chatId context truncation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Property Management Financial Report Analysis on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Property Management Financial Report Analysis

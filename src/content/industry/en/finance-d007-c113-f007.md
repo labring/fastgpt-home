@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c113-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Baijiu Rate of Return
-meta_description: Workflow Orchestration for Baijiu Rate of Return
+meta_title: Baijiu Yield Daily Report Workflow Orchestration on FastGPT
+meta_description: Production engineering guide for Baijiu yield daily report workflows on FastGPT, covering cross-source data definition conflicts, visual DAG orchestration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Baijiu Yield Daily Report Workflow Orchestration, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Baijiu Rate of Return

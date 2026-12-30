@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Graduate Employment Contracts and Destination
 slug: /en/industry/education-d010-c027-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Upgrades | Operations
-meta_description: Graduate Destinations: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment and Upgrade Operations for Campus
+meta_description: Production guide for FastGPT v4.18.0 rolling upgrades: OpenSandbox and fastAgent alignment, migration script ordering, MONGODB_URI snapshots.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Campus Employment Agreement and Graduate Destination Statistics, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Graduate Employment Contracts and Destination Statistics: Coordinate Operations and Application Handover

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d015-c072-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 授信申请风控的多轮对话与提示词
-meta_description: 授信申请风控的多轮对话与提示词：授信申请风控的多轮对话与提示词，涵盖配置与验证建议
-keywords: 授信申请、风控与授信材料审核、多轮对话与提示词
+meta_title: 授信申请风控授信材料审核：FastGPT多轮对话编排
+meta_description: 围绕授信申请表、征信报告、银行流水与工商备案的跨页脏数据冲突，拆解FastGPT记忆截取、变量固化与上下文污染权衡，给出日志排障路径。
+keywords: FastGPT, 授信申请, 风控与授信材料审核, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

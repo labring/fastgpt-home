@@ -3,10 +3,11 @@ title: 研究生培养过程管理的进度记录与统计核对：工具调用�
 slug: /zh/industry/education-d006-c025-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜工具调用·进度核对
-meta_description: 围绕研究生培养过程管理的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT研究生培养过程管理：进度记录统计工具调用插件
+meta_description: 聚焦开题中期节点跟踪与培养计划变更审核，剖析FastGPT工具调用节点中toolChoice与functionCall的语义撞车抑制，详解工具调用与插件参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 进度记录与统计核对, FastGPT工具调用插件, functionCall, variables
 ---
 
 # 研究生培养过程管理的进度记录与统计核对：工具调用与插件

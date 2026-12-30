@@ -3,10 +3,11 @@ title: 国家重点研发计划项目申报的业务依据查询：上下文与 
 slug: /zh/industry/education-d001-c057-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 国家重点研发计划项目申报｜上下文·依据查询
-meta_description: 围绕国家重点研发计划项目申报的业务依据查询，说明上下文与 token的配置前提与核对动作，结合项目申报书、预算申报书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国家重点研发计划：上下文与Token实操
+meta_description: 拆解申报书、预算书与指南条款的跨表冲突，剖析FastGPTmaxContext、quoteMaxToken与maxResponse在长单据注入时的预算博弈，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国家重点研发计划项目申报, 业务依据查询, FastGPT上下文与Token, quoteMaxToken, messages
 ---
 
 # 国家重点研发计划项目申报的业务依据查询：上下文与 token

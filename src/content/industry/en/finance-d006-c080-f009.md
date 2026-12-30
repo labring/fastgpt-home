@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c080-f009
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Textile and Home
-meta_description: Citation Source and Traceability for Textile and Home Textile Investment Research Knowledge Base Construction
+meta_title: Citation Traceability Architecture for FastGPT in Apparel
+meta_description: Production-grade FastGPT architecture guide for apparel/home textile research knowledge bases: multi-source field mismatch risks, quoteList output chain.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, FastGPT in Apparel & Home Textile Investment, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Textile and Home Textile Investment Research Knowledge Base Construction

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c024-f009
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Citations and Source Traceability for Agrochemical Products
-meta_description: Citations and Source Traceability for Agrochemical Products Financing Daily Reports
+meta_title: FastGPT Citation Traceability for Agrochemical Financing
+meta_description: Production-grade FastGPT architecture for agrochemical financing reports: heterogeneous document ingestion, quote array execution, parameter tuning.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Agrochemical Financing Daily Reports, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citations and Source Traceability for Agrochemical Products Financing Daily Reports

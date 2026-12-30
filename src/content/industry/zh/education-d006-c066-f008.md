@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的进度记录与统计核对：工作流编排
 slug: /zh/industry/education-d006-c066-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜工作流·进度核对
-meta_description: 围绕学术期刊来稿初审的进度记录与统计核对，说明工作流编排的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊来稿初审工作流编排：FastGPT参数契约与排障
+meta_description: 针对期刊初审多源单据核对与栏目范围判定，剖析FastGPT工作流中variables类型契约、selectResult分支路由与responseData回传的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 进度记录与统计核对, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 学术期刊来稿初审的进度记录与统计核对：工作流编排

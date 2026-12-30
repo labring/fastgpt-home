@@ -3,10 +3,11 @@ title: Sharing and Embedding for School Safety Inspections and Incident Reportin
 slug: /en/industry/education-d004-c016-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Sharing & Embeds | Handover
-meta_description: Campus Safety: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links for School Safety Reporting
+meta_description: Field conflicts across safety inspection, rectification, and incident documents, plus FastGPT shareId, customUid, chatId, and short-redirect constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Incident Reporting, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for School Safety Inspections and Incident Reporting: Draft Materials and Hand Over Responsibilities

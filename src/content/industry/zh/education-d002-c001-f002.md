@@ -3,10 +3,11 @@ title: 幼儿园保育一日生活管理的材料核对与差异定位：上下�
 slug: /zh/industry/education-d002-c001-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园保育一日生活管理｜上下文·材料核对
-meta_description: 围绕幼儿园保育一日生活管理的材料核对与差异定位，说明上下文与 token的配置前提与核对动作，结合一日生活安排表、晨午检记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园保育一日生：上下文与Token实操
+meta_description: 针对保育一日生活安排表、晨午检记录等单据核对，剖析FastGPT的maxContext与quoteMaxToken预算博弈及maxResponse截断风险。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园保育一日生活管理, 材料核对与差异定位, FastGPT上下文与Token, messages, maxContext
 ---
 
 # 幼儿园保育一日生活管理的材料核对与差异定位：上下文 toke

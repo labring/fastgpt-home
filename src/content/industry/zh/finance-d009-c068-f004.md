@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c068-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 投资平台研报检索的向量模型与索引
-meta_description: 投资平台研报检索的向量模型与索引：投资平台研报检索的向量模型与索引，涵盖配置与验证建议
-keywords: 投资平台、研报检索与问答、向量模型与索引
+meta_title: 投资平台研报检索问答：FastGPT向量索引
+meta_description: 围绕研报、财报公告、行业统计与即时点评的跨源口径冲突，拆解 FastGPT 分块、向量库映射、模型切换重建窗口及日志核验路径，详解向量模型与索引参数约束与日志核验路径。
+keywords: FastGPT, 投资平台, 研报检索与问答, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

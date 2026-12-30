@@ -3,10 +3,11 @@ title: Database Connections and Operations for Vocational College Curriculum Pla
 slug: /en/industry/education-d010-c029-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Databases | Operations
-meta_description: Vocational Curricula: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Ops: MongoDB, pgvector, and Pool Tuning
+meta_description: FastGPT cross-store field conflicts, MONGODB_URI and PG_URL isolation, DB_MAX_LINK and vectorRecallConcurrency trade-offs, and backup-consistency troubleshooting.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Program Knowledge Bases, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Vocational College Curriculum Planning: Coordinate Operations and Application Handover

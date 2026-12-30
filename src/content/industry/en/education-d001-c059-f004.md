@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Research Budget Adjustments and Reimburseme
 slug: /en/industry/education-d001-c059-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Vector Indexes | Evidence
-meta_description: Research Finance: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Grant Budget Retrieval
+meta_description: Engineering guide for FastGPT vector indexing of grant budget adjustments and reimbursements: chunking constraints, multi-vector mapping, index rebuild.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Grant Budget Adjustment and Reimbursement Evidence, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Research Budget Adjustments and Reimbursement: Find Supporting Evidence

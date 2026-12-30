@@ -3,10 +3,11 @@ title: 幼儿园保育一日生活管理的多语资料与术语处理：文档�
 slug: /zh/industry/education-d009-c001-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园保育一日生活管理｜文档解析·多语术语
-meta_description: 围绕幼儿园保育一日生活管理的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合一日生活安排表、晨午检记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园保育多语资料解析与分块：FastGPT参数权衡与排障
+meta_description: 聚焦保育一日生活单据的跨页表头与扫描印章解析，剖析FastGPTchunkSize与chunkSplitter切分博弈，结合三态索引与日志核验，给出私有化部署下的工程排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园保育一日生活管理, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 幼儿园保育一日生活管理的多语资料与术语处理：文档解析与分块

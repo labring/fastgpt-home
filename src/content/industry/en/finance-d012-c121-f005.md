@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c121-f005
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Refractory
-meta_description: Multi-turn Dialogue and Prompt Engineering for Refractory Materials Marketing Content
+meta_title: FastGPT Architecture Guide: Multi-Turn Dialogue and Prompt
+meta_description: Production-grade FastGPT architecture guidance for refractory marketing use cases, covering heterogeneous document field conflicts, context assembly.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Refractory Materials Marketing Content, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Refractory Materials Marketing Content

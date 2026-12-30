@@ -3,10 +3,11 @@ title: 高校实验室安全分级分类的异常追溯与人工复核：对话�
 slug: /zh/industry/education-d007-c064-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 高校实验室安全分级分类｜会话记录·异常追溯
-meta_description: 围绕高校实验室安全分级分类的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合实验室分级分类表、危险源清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校实验室安全分：对话日志审计实操
+meta_description: 针对实验室分级分类表与危险源清单跨表冲突，剖析FastGPT对话审计接口的chatId分页与responseChatItemId溯源机制，给出日志库拆分与人工复核的工程验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校实验室安全分级分类, 异常追溯与人工复核, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 高校实验室安全分级分类的异常追溯与人工复核：对话日志与审计

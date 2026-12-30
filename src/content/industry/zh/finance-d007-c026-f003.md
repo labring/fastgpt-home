@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c026-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 出版收益率的分享与嵌入
-meta_description: 出版收益率的分享与嵌入：出版收益率的分享与嵌入，涵盖配置与验证建议。。。。。。。
-keywords: 出版、收益率与行情日报播报、分享与嵌入
+meta_title: 出版收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 围绕行业专著、期刊与内部研究资料的引用冲突、ISBN错配和跨页表头缺失，拆解FastGPT免登录分享、iframe嵌入、QPM限流、引用片段控制与日志排障验证。
+keywords: FastGPT, 出版, 收益率与行情日报播报, FastGPT分享与嵌入, shareId, customUid
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c145-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通信设备营销内容的HTTP 接口与外部系统
-meta_description: 通信设备营销内容的HTTP 接口与外部系统：通信设备营销内容的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 通信设备、营销内容与获客、HTTP 接口与外部系统
+meta_title: 通信设备营销内容获客：FastGPTHTTP接口集成
+meta_description: 聚焦集采公告、3GPP标准、白皮书与运维日志的扫描件、版本冲突及编码错位，拆解FastGPT工作流HTTP节点鉴权、变量绑定、分页幂等与假成功识别的落地权衡。
+keywords: FastGPT, 通信设备, 营销内容与获客, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的资料版本与变更维护：定时任�
 slug: /zh/industry/education-d005-c063-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜任务触发·版本维护
-meta_description: 围绕学术不端举报调查处理的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术不端举报调查处理：资料版本变更定时工作流
+meta_description: 针对举报材料、调查报告、专家鉴定意见与处理决定的多源异构核对，剖析FastGPT定时触发拉起工作流时variables批次游标传递，详解定时任务与自动化参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 资料版本与变更维护, FastGPT定时工作流, variables, responseData
 ---
 
 # 学术不端举报调查处理的资料版本与变更维护：定时任务与自动化

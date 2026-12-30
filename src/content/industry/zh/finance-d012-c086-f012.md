@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c086-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 汽车服务营销内容的模型接入与配置
-meta_description: 汽车服务营销内容的模型接入与配置：汽车服务营销内容的模型接入与配置，涵盖配置与验证建议
-keywords: 汽车服务、营销内容与获客、模型接入与配置
+meta_title: 汽车服务营销内容获客：FastGPT模型接入配置
+meta_description: 围绕主机厂报告、供应链报价、DMS售后日志与协会监测，拆解SKU口径、里程阈值、时序错位下的FastGPT五类模型绑定、参数权衡、私有化部署与日志排障验证。
+keywords: FastGPT, 汽车服务, 营销内容与获客, FastGPT模型接入配置, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

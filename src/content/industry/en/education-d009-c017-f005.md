@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Undergraduate Program Establishme
 slug: /en/industry/education-d009-c017-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Conversation | Multilingual
-meta_description: Undergraduate Programs: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompt Assembly for Program Setup
+meta_description: Field conflicts across program application forms and training plans, memory-turn truncation and variables key pinning in FastGPT, message-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Setup and Dynamic Adjustment, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Undergraduate Program Establishment and Adjustment: Handle Multilingual Materials and Terminology

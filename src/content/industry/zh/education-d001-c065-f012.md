@@ -3,10 +3,11 @@ title: 实验室危化品采购与台账的业务依据查询：文档解析与�
 slug: /zh/industry/education-d001-c065-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 实验室危化品采购与台账｜文档解析·依据查询
-meta_description: 围绕实验室危化品采购与台账的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合危化品采购申请、领用登记确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 实验室危化品台账文档解析与分块：FastGPT参数权衡与排障
+meta_description: 针对危化品采购申请、领用登记与库存台账的跨表冲突，剖析FastGPT文档解析中chunkSize与chunkSplitter的切分博弈、三态索引流转及日志排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 实验室危化品采购与台账, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 实验室危化品采购与台账的业务依据查询：文档解析与分块

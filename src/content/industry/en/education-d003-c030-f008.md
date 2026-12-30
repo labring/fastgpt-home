@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational School Student Internships: Handle 
 slug: /en/industry/education-d003-c030-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Workflows | Intake
-meta_description: Student Internships: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Internship Q&A Intake
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing selectResult constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Internship Q&A Intake and Missing-Field Follow-Up, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational School Student Internships: Handle Questions and Collect Missing Information

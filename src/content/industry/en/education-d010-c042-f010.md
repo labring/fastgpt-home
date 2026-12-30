@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Corporate Sales and Product Trainin
 slug: /en/industry/education-d010-c042-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Citations | Operations
-meta_description: Sales Training: review citations for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Sales Training
+meta_description: Engineering guide for FastGPT citation provenance in sales training: cross-table field conflicts, quoteList output constraints, quoteMaxToken and limit.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training on FastGPT, FastGPT Citation Traceability, similarity, quoteList, enterprise RAG
 ---
 
 # Citations and Source Traceability for Corporate Sales and Product Training: Coordinate Operations and Application Handover

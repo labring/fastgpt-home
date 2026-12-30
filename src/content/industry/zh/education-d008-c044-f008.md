@@ -3,10 +3,11 @@ title: 培训机构教务排课与消课的授权访问与对外服务：工作�
 slug: /zh/industry/education-d008-c044-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构教务排课与消课｜工作流·授权访问
-meta_description: 围绕培训机构教务排课与消课的授权访问与对外服务，说明工作流编排的配置前提与核对动作，结合课表、消课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 培训机构排课消课工作流编排：FastGPT授权访问与对外服务
+meta_description: 聚焦课表、消课记录与调课申请的多源冲突，拆解FastGPT工作流编排中variables类型契约与selectResult分支路由的工程权衡，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构教务排课与消课, 授权访问与对外服务, FastGPT工作流编排, variables, selectResult
 ---
 
 # 培训机构教务排课与消课的授权访问与对外服务：工作流编排

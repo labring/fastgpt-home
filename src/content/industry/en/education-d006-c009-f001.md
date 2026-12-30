@@ -3,10 +3,11 @@ title: HTTP Integrations for Compulsory Education Dropout Prevention: Track Prog
 slug: /en/industry/education-d006-c009-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | HTTP | Progress
-meta_description: Dropout Prevention: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Dropout Prevention Data Reconciliation
+meta_description: Engineering guide for FastGPT HTTP node in dropout prevention: cross-system field conflicts, auth and pagination constraints, component-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout Prevention, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Compulsory Education Dropout Prevention: Track Progress and Check Statistics

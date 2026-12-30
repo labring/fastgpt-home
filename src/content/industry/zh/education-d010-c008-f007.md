@@ -3,10 +3,11 @@ title: 中小学招生入学组织的部署运维与应用交接：对话日志�
 slug: /zh/industry/education-d010-c008-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜会话记录·运维交接
-meta_description: 围绕中小学招生入学组织的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学招生入学对话日志审计：FastGPT部署运维与交接
+meta_description: 聚焦招生方案与录取名单核对，剖析FastGPT对话日志审计接口的chatId分页、total消息计数与MONGODB_URI共库I/O争抢，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 部署运维与应用交接, FastGPT对话日志审计, MONGODB_URI, chatId
 ---
 
 # 中小学招生入学组织的部署运维与应用交接：对话日志与审计

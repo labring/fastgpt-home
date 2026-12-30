@@ -3,10 +3,11 @@ title: 中小学课程表与课后服务排课的多语资料与术语处理：�
 slug: /zh/industry/education-d009-c010-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学课程表与课后服务排课｜知识检索·多语术语
-meta_description: 围绕中小学课程表与课后服务排课的多语资料与术语处理，说明知识库检索与召回的配置前提与核对动作，结合总课表、教师任课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学排课多语资料检索召回：FastGPT参数权衡与排障
+meta_description: 聚焦总课表、教师任课表与课后服务项目表的跨表冲突，拆解FastGPT检索链路中searchMode、similarity、limit与quoteMaxToken的工程制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学课程表与课后服务排课, 多语资料与术语处理, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 中小学课程表与课后服务排课的多语资料与术语处理：检索召回

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d015-c065-f004
 page_type: Industry scenario page
 article_section: Risk Control and Credit Document Review
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Credit Report Risk Control
-meta_description: Vector Models and Indexing for Credit Report Risk Control
+meta_title: FastGPT Vector Indexing for Credit Report Risk Control
+meta_description: Production-grade FastGPT architecture guide for credit report risk control: covers multi-level header parsing conflicts, original text-vector separation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Credit Report Risk Control Workflows, FastGPT Vector Indexing, PG_URL, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Credit Report Risk Control

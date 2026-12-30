@@ -3,10 +3,11 @@ title: 学生处分与申诉处理的材料起草与责任交接：上下文与 
 slug: /zh/industry/education-d004-c023-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 学生处分与申诉处理｜上下文·起草交接
-meta_description: 围绕学生处分与申诉处理的材料起草与责任交接，说明上下文与 token的配置前提与核对动作，结合违纪事实材料、处分决定书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生处分与申诉处：上下文与Token实操
+meta_description: 聚焦违纪事实材料与申诉书起草环节，剖析FastGPTmaxContext、quoteMaxToken与maxResponse在长单据注入时的预算博弈，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生处分与申诉处理, 材料起草与责任交接, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 学生处分与申诉处理的材料起草与责任交接：上下文与 token

@@ -3,10 +3,11 @@ title: HTTP Integrations for Modern Apprenticeships and Employer-Sponsored Class
 slug: /en/industry/education-d003-c031-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | HTTP | Intake
-meta_description: Apprenticeships: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface for Apprenticeship Q&A Intake
+meta_description: Architecture guide for FastGPT HTTP request nodes handling apprenticeship and order-class Q&A intake: cross-source field conflicts, parameter trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Class Q&A Intake, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Modern Apprenticeships and Employer-Sponsored Classes: Handle Questions and Collect Missing Information

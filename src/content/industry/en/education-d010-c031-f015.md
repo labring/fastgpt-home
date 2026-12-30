@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Modern Apprenticeships and Employer-Sponsore
 slug: /en/industry/education-d010-c031-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Retrieval | Operations
-meta_description: Apprenticeships: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for Modern Apprenticeship
+meta_description: Deployment handover for FastGPT retrieval in apprenticeship programs: cross-table field conflicts, multi-route recall parameters, component constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Based Class Management, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Modern Apprenticeships and Employer-Sponsored Classes: Coordinate Operations and Application Handover

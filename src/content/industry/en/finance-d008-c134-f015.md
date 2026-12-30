@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c134-f015
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Condiment Intelligent Due
-meta_description: Deployment and Upgrade for Condiment Intelligent Due Diligence Reports
+meta_title: FastGPT Deployment and Upgrade Guide for Condiment
+meta_description: Production-grade FastGPT architecture guidance for condiment industry due diligence, covering multi-source document conflict resolution, private mirror.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Condiment Industry Intelligent Due Diligence Workflows, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Condiment Intelligent Due Diligence Reports

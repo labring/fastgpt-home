@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Self-Funded Study Abroad Application Servic
 slug: /en/industry/education-d009-c046-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Vector Indexes | Multilingual
-meta_description: Study Abroad Services: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Index Architecture for Multilingual Study
+meta_description: Production FastGPT vector index guidance for multilingual study abroad application documents, covering parameter tradeoffs, state machine rules.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Study Abroad Application Document Processing, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Self-Funded Study Abroad Application Services: Handle Multilingual Materials and Terminology

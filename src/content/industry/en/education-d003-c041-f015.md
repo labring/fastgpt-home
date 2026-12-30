@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Corporate Compliance and Safety Training: Ha
 slug: /en/industry/education-d003-c041-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Retrieval | Intake
-meta_description: Compliance Training: review retrieval for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Compliance Training
+meta_description: Engineering guide for FastGPT retrieval in compliance training Q&A: cross-table conflicts, searchMode trade-offs, similarity and quoteMaxToken budgeting.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance and Safety Training Q&A, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Corporate Compliance and Safety Training: Handle Questions and Collect Missing Information

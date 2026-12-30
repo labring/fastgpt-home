@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的授权访问与对外服务：HTTP 接�
 slug: /zh/industry/education-d008-c051-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜接口调用·授权访问
-meta_description: 围绕普通高考报名资格审核的授权访问与对外服务，说明HTTP 接口与外部系统的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高考报名资格审核HTTP接口：FastGPT授权访问与排障
+meta_description: 聚焦高考报名资格审核中户籍学籍证明、随迁子女材料等单据的HTTP接口对接，剖析FastGPT工作流HTTP节点参数权衡、假成功识别与分页幂等，给出日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 授权访问与对外服务, FastGPTHTTP接口集成, variables, Content-Type
 ---
 
 # 普通高考报名资格审核的授权访问与对外服务：HTTP 接口

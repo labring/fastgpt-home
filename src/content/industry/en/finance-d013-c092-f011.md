@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c092-f011
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Consumer Electronics
-meta_description: Document Parsing and Chunking for Consumer Electronics Financing Daily Reports
+meta_title: FastGPT Document Chunking for Consumer Electronics Financing
+meta_description: Engineering guide for FastGPT document parsing, chunking, and three-state indexing for consumer electronics financing daily reports, covering non-standard.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Consumer Electronics Financing Daily Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Consumer Electronics Financing Daily Reports

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c115-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Crop Farming Profitability
-meta_description: Workflow Orchestration for Crop Farming Profitability
+meta_title: FastGPT Workflow Guide for Crop Yield Margin Calculation
+meta_description: Production FastGPT workflow patterns for crop yield margin calculation, covering heterogeneous agricultural document conflict domains, deterministic DAG.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Crop Yield Margin Calculation, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Crop Farming Profitability

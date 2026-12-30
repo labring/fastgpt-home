@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c121-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 耐火材料收益率的分享与嵌入
-meta_description: 耐火材料收益率的分享与嵌入：耐火材料收益率的分享与嵌入，涵盖配置与验证建议。。。
-keywords: 耐火材料、收益率与行情日报播报、分享与嵌入
+meta_title: 耐火材料收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 围绕耐火材料质检报告、技术手册、工况时序、标准条款与报价单冲突，拆解FastGPT免登录分享、iframe嵌入、SSO回调、引用下载控制、QPM配额及报文排障。
+keywords: FastGPT, 耐火材料, 收益率与行情日报播报, FastGPT分享与嵌入, shareId, customUid
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

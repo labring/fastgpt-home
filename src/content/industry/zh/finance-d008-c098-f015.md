@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c098-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 煤化工智能尽调报告的部署与升级
-meta_description: 煤化工智能尽调报告的部署与升级：煤化工智能尽调报告的部署与升级，涵盖配置与验证建议
-keywords: 煤化工、智能尽调报告、部署与升级
+meta_title: 煤化工智能尽调报告：FastGPT私有部署升级
+meta_description: 围绕可研报告、环评公示、期货报表与能源简报的跨页表头、印章遮挡、口径冲突，拆解FastGPT私有化镜像编排、OpenSandbox与fastAgent升级权衡及迁移排障验证。
+keywords: FastGPT, 煤化工, 智能尽调报告, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

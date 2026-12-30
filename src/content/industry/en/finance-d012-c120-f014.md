@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c120-f014
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Cybersecurity Marketing Content
-meta_description: Forms and Interactions for Cybersecurity Marketing Content
+meta_title: FastGPT Interactive Form Nodes for Cybersecurity Marketing
+meta_description: Production guide for FastGPT form node state suspension, cross-source vulnerability field reconciliation, and runtime validation for cybersecurity.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cybersecurity Marketing Content Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and Interactions for Cybersecurity Marketing Content

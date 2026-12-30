@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Foreign Teacher Recruitment and Course Sched
 slug: /en/industry/education-d003-c050-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Retrieval | Intake
-meta_description: Foreign Teachers: review retrieval for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for Foreign Teacher Appointment
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Teacher Appointment and Course Scheduling Q&A, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Foreign Teacher Recruitment and Course Scheduling: Handle Questions and Collect Missing Information

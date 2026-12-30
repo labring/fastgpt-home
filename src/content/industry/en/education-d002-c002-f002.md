@@ -3,10 +3,11 @@ title: Context and Token Budgets for Kindergarten Play Activity Organization: Co
 slug: /en/industry/education-d002-c002-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Context & Tokens | Checks
-meta_description: Kindergarten Play: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Budgets for Material Reconciliation
+meta_description: Covers FastGPT context & token budget in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Cross-Document Material Reconciliation in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Kindergarten Play Activity Organization: Compare Documents and Locate Differences

@@ -3,10 +3,11 @@ title: Vector Models and Indexes for New Employee Onboarding and Training: Handl
 slug: /en/industry/education-d009-c040-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Vector Indexes | Multilingual
-meta_description: Employee Onboarding: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Onboarding Indexing: Vector Models and Terminology
+meta_description: Onboarding corpora with cross-table field conflicts and multilingual abbreviations: FastGPT chunking, multi-vector mapping, index queue states.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Onboarding Corpus and Terminology Handling, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for New Employee Onboarding and Training: Handle Multilingual Materials and Terminology

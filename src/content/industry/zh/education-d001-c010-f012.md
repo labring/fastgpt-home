@@ -3,10 +3,11 @@ title: 中小学课程表与课后服务排课的业务依据查询：文档解�
 slug: /zh/industry/education-d001-c010-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学课程表与课后服务排课｜文档解析·依据查询
-meta_description: 围绕中小学课程表与课后服务排课的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合总课表、教师任课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学课程表与课：文档解析分块实操
+meta_description: 聚焦总课表、教师任课表与课后服务项目表的跨表冲突与扫描印章脏数据，拆解FastGPTchunkSize与chunkSplitter在跨页表头场景的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学课程表与课后服务排课, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 中小学课程表与课后服务排课的业务依据查询：文档解析与分块

@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational College Skills Competition Organization:
 slug: /en/industry/education-d005-c033-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | HTTP | Versions
-meta_description: Skills Competitions: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node Versioning for Competition Records
+meta_description: FastGPT field-conflict propagation, bearer auth and pagination cursor constraints, version-binding decision matrix, and cursor-drift plus false-success log triage.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Competition Document Versioning and Change Maintenance, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational College Skills Competition Organization: Maintain Document Versions and Changes

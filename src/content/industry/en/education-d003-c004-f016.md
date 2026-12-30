@@ -3,10 +3,11 @@ title: Forms and User Interaction for Kindergarten and Family Communication: Han
 slug: /en/industry/education-d003-c004-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Forms | Intake
-meta_description: Family Communication: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input and Interaction Architecture
+meta_description: FastGPT formInput and userSelect intake design for kindergarten home-school communication: cross-table field conflicts, non-standard payload parsing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication Intake and Missing-Field Fo, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Kindergarten and Family Communication: Handle Questions and Collect Missing Information

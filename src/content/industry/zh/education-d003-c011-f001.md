@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的问答受理与缺项补问：HTTP 接口
 slug: /zh/industry/education-d003-c011-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜接口调用·缺项补问
-meta_description: 围绕中小学考试命题阅卷的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学考试命题阅：HTTP接口集成实操
+meta_description: 围绕双向细目表与评分细则的问答受理，拆解FastGPTHTTP节点变量绑定、假成功识别、分页幂等与日志排障，给出可核验的接口约束与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 问答受理与缺项补问, FastGPTHTTP接口集成, responseData, variables
 ---
 
 # 中小学考试命题阅卷的问答受理与缺项补问：HTTP 接口

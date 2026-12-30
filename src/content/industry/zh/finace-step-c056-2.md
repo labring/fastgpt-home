@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c056-2
 page_type: 行业作业环节页
 article_section: 银行运营与支付
 is_part_of: FastGPT 技术中心
-meta_title: 银行账户开户与客户尽职调查的穿透识别并验证受益所有人及控制关系：哪一部分能交给系统
-meta_description: 银行账户开户与客户尽职调查的穿透识别并验证受益所有人及控制关系：哪一部分能交给系统
-keywords: 银行账户开户与客户尽职调查、银行运营与支付、环节2
+meta_title: FastGPT银行账户开户与客：工作流编排实操
+meta_description: 围绕银行账户开户与客户尽职调查穿透识别并验证受益所有人及控制关系核心单据与跨表冲突，拆解FastGPTselectResult与formInputResult参数权衡与运行日志排障闭环。
+keywords: FastGPT, 银行账户开户与客户尽职调查, 穿透识别并验证受益所有人及控制关系, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

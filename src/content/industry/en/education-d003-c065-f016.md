@@ -3,10 +3,11 @@ title: Forms and User Interaction for Laboratory Hazardous Chemical Purchasing a
 slug: /en/industry/education-d003-c065-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | Forms | Intake
-meta_description: Lab Chemicals: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Intake for Hazardous Chemical Procurement
+meta_description: FastGPT cross-table field conflicts, formInput suspension state, sandbox and master-data validation, and runtime log verification for hazardous chemical.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Hazardous Chemical Procurement and Ledger Reconciliation, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Laboratory Hazardous Chemical Purchasing and Records: Handle Questions and Collect Missing Information

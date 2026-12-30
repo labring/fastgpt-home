@@ -3,10 +3,11 @@ title: HTTP Integrations for Academic Misconduct Reports and Investigations: Tra
 slug: /en/industry/education-d006-c063-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | HTTP | Progress
-meta_description: Research Misconduct: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interfaces for Investigation Progress Records
+meta_description: FastGPT field alignment, HTTP node execution constraints, pagination idempotency, and log-based regression verification for academic misconduct investigation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigation Progress Records and Statistical, FastGPT HTTP API Integration, customUid, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Academic Misconduct Reports and Investigations: Track Progress and Check Statistics

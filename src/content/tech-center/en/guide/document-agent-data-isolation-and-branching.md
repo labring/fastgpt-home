@@ -5,10 +5,11 @@ page_type: hub
 source: https://doc.fastgpt.io/guide/build/workflow/nodes/dataset_search
 source_type: 深度场景内容
 meta_title: Scale One FastGPT Document Agent Across Departments
-meta_description: Learn how to scale one FastGPT document agent across departments with isolated knowledge bases, role-aware retrieval, and audited workflow branches.
+meta_description: Scale a single FastGPT document agent across departments with teamId access boundaries, collection tag retrieval filters, and audited workflow branches.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-hub-02","article_id":"W22-hub-02-en","language":"en","content_type":"hub","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"document-agent-data-isolation-and-branching","source_file":"聚合导航-W22/英文/W22-hub-02-en.md","sha256":"f3250e48d0afff888654b004f1966c630e9a89d34eaca9bf35b62cd291471e53","meta_title":"Scale One FastGPT Document Agent Across Departments","meta_description":"Learn how to scale one FastGPT document agent across departments with isolated knowledge bases, role-aware retrieval, and audited workflow branches.","paired_zh_sha256":"16f096aa88911fc6b12012bacb2015c9a017343f95e5f859b9d741985367e987"},"editorial_notes":["**Source**: \"Scaling a Single Document Agent Across Departments: Data Isolation and Workflow Branching Hub\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, multi-department agent, knowledge base isolation, teamId RBAC, collection tag filter, workflow branching
 ---
 
 # Scaling a Single Document Agent Across Departments: Data Isolation and Workflow Branching Hub

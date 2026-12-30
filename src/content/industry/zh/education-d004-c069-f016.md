@@ -3,10 +3,11 @@ title: 期刊出版许可与年度核验的材料起草与责任交接：表单�
 slug: /zh/industry/education-d004-c069-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊出版许可与年度核验｜表单交互·起草交接
-meta_description: 围绕期刊出版许可与年度核验的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合期刊出版许可证、年度核验表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 期刊出版许可核验表单交互：FastGPT挂起恢复与字段校验
+meta_description: 针对期刊出版许可证与年度核验表跨表冲突，拆解FastGPT表单节点挂起恢复机制、formInputResult传递边界与下游代码沙盒校验链路，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊出版许可与年度核验, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 期刊出版许可与年度核验的材料起草与责任交接：表单与交互

@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的问答受理与缺项补问：知识库�
 slug: /zh/industry/education-d003-c051-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜知识检索·缺项补问
-meta_description: 围绕普通高考报名资格审核的问答受理与缺项补问，说明知识库检索与召回的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高考报名资格审核：问答受理缺项知识库召回
+meta_description: 针对高考报名表与随迁子女材料的多源冲突，剖析FastGPT检索链中searchMode、similarity与quoteMaxToken的制约关系，并给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 问答受理与缺项补问, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 普通高考报名资格审核的问答受理与缺项补问：知识库检索与召回

@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Research Ethics Review: Track Progr
 slug: /en/industry/education-d006-c062-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Citations | Progress
-meta_description: Research Ethics: review citations for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Ethics Review
+meta_description: Engineering guide for FastGPT citation provenance in ethics review: quoteList, similarity, quoteMaxToken, limit, detail, responseData; runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review Workflows, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Research Ethics Review: Track Progress and Check Statistics

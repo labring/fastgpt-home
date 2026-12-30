@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Research Project Task Agreement Signin
 slug: /en/industry/education-d001-c058-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Reranking | Evidence
-meta_description: Research Agreements: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Retrieval & Re-ranking for Grant Task Books
+meta_description: Covers FastGPT hybrid reranking in enterprise workloads, detailing similarity constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grant Task Book Execution Basis Queries, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Research Project Task Agreement Signing: Find Supporting Evidence

@@ -3,10 +3,11 @@ title: HTTP Integrations for School Exam Question Setting and Grading: Trace Exc
 slug: /en/industry/education-d007-c011-f001
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | HTTP | Review
-meta_description: School Exams: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Exam Item Tracing and Review
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Item Tracing and Manual Review, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for School Exam Question Setting and Grading: Trace Exceptions and Review Results

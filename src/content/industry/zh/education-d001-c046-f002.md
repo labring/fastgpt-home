@@ -3,10 +3,11 @@ title: 自费出国留学申请服务的业务依据查询：上下文与 token
 slug: /zh/industry/education-d001-c046-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 自费出国留学申请服务｜上下文·依据查询
-meta_description: 围绕自费出国留学申请服务的业务依据查询，说明上下文与 token的配置前提与核对动作，结合留学服务合同、学校申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自费出国留学申请：上下文与Token实操
+meta_description: 聚焦留学服务合同、学校申请表与个人陈述的跨单据核对，剖析FastGPTmaxContext、quoteMaxToken与maxResponse在长条款注入下的预算博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自费出国留学申请服务, 业务依据查询, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 自费出国留学申请服务的业务依据查询：上下文与 token

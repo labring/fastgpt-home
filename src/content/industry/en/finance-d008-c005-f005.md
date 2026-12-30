@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c005-f005
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Personal
-meta_description: Multi-turn Dialogue and Prompt Engineering for Personal Care Product Intelligent Due Diligence Reports
+meta_title: FastGPT Multi-Turn Orchestration Architecture for Personal
+meta_description: Production-grade FastGPT architecture guidance for personal care due diligence, covering heterogeneous document field mismatch risks, memory truncation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Personal Care Product Due Diligence, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Personal Care Product Intelligent Due Diligence Reports

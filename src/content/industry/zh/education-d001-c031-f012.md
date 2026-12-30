@@ -3,10 +3,11 @@ title: 现代学徒制与订单班管理的业务依据查询：文档解析与�
 slug: /zh/industry/education-d001-c031-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 现代学徒制与订单班管理｜文档解析·依据查询
-meta_description: 围绕现代学徒制与订单班管理的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合校企合作协议、订单班培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT现代学徒制与订单：文档解析分块实操
+meta_description: 针对校企合作协议、订单班培养方案等异构单据，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 现代学徒制与订单班管理, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 现代学徒制与订单班管理的业务依据查询：文档解析与分块

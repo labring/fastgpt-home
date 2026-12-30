@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c056-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 家居用品融资日报的工作流编排
-meta_description: 家居用品融资日报的工作流编排：家居用品融资日报的工作流编排，涵盖配置与验证建议。
-keywords: 家居用品、融资日报、工作流编排
+meta_title: 家居用品融资日报：FastGPT工作流编排
+meta_description: 围绕协会报告、产品手册、销售台账与海关数据单的字段冲突，拆解FastGPT DAG调度、variables契约、人工分支及日志报文核验路径。
+keywords: FastGPT, 家居用品, 融资日报, FastGPT工作流编排, selectResult, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 职业培训补贴申领的资料版本与变更维护：文档解析与�
 slug: /zh/industry/education-d005-c037-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 职业培训补贴申领｜文档解析·版本维护
-meta_description: 围绕职业培训补贴申领的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合培训开班备案、签到记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业培训补贴申领资料版本变更维护：FastGPT文档解析分块
+meta_description: 针对开班备案、签到记录等单据的跨表冲突与扫描印章非标格式，剖析FastGPT分块参数与三态索引机制，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业培训补贴申领, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 职业培训补贴申领的资料版本与变更维护：文档解析与分块

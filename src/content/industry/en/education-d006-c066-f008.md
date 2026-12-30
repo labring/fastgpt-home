@@ -3,10 +3,11 @@ title: Workflow Orchestration for Initial Review of Academic Journal Submissions
 slug: /en/industry/education-d006-c066-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Workflows | Progress
-meta_description: Journal Submissions: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Journal Manuscript Review
+meta_description: Field contract breaks across submission and plagiarism sources, DAG suspension and branch routing determinism, and log-based regression checks for FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Manuscript Initial Review, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Initial Review of Academic Journal Submissions: Track Progress and Check Statistics

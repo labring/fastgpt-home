@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Laboratory Hazardous Chemical Purchasi
 slug: /en/industry/education-d001-c065-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | Reranking | Evidence
-meta_description: Lab Chemicals: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hybrid Retrieval and Reranking for Chemical Ledgers
+meta_description: Covers FastGPT hybrid reranking in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Hazardous Chemical Procurement and Ledger Queries, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Laboratory Hazardous Chemical Purchasing and Records: Find Supporting Evidence

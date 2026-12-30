@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c037-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 卫星通信投研知识库建设的数据库与运维
-meta_description: 卫星通信投研知识库建设的数据库与运维：卫星通信投研知识库建设的数据库与运维，涵盖配置与验证建议
-keywords: 卫星通信、投研知识库建设与治理、数据库与运维
+meta_title: 卫星通信投研知识库建设治理：FastGPT数据库运维
+meta_description: 围绕星历、运营商报告、频段文件与链路测试文档的非标冲突，拆解FastGPT多库连接、向量召回并发、备份一致性及日志排障验证，详解数据库与运维参数约束与日志核验路径。
+keywords: FastGPT, 卫星通信, 投研知识库建设与治理, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c051-3
 page_type: 行业作业环节页
 article_section: 公募基金
 is_part_of: FastGPT 技术中心
-meta_title: 货币市场基金投资与运营的复核估值、收益分配及持有人份额数据：哪一部分能交给系统
-meta_description: 货币市场基金投资与运营的复核估值、收益分配及持有人份额数据：哪一部分能交给系统：货币市场基金投资与运营的复核估值、收益分配及持有人份额数据：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 货币市场基金投资与运营、公募基金、环节3
+meta_title: FastGPT货币市场基金投资与运营：复核估值、收工作流编排
+meta_description: 货币基金复核估值与收益分配工作流面临跨表字段冲突与脏数据，FastGPT以确定性分支路由与variables类型契约约束节点输出，结合日志核验与回归样本闭环定位静默空跑故障。
+keywords: FastGPT, 货币市场基金投资与运营, 复核估值、收益分配及持有人份额数据, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

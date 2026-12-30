@@ -3,10 +3,11 @@ title: Context and Token Budgets for Technical College Program Management: Compa
 slug: /en/industry/education-d002-c032-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Context & Tokens | Checks
-meta_description: Technical Colleges: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context & Token Budget: Enterprise Architecture Guid
+meta_description: Token budget allocation across quoteMaxToken, maxContext, maxResponse, and limit for cross-document academic record verification in FastGPT, with checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Cross-Document Verification in Vocational School Academic Records, FastGPT Context & Token Budget, quoteMaxToken, messages, enterprise RAG
 ---
 
 # Context and Token Budgets for Technical College Program Management: Compare Documents and Locate Differences

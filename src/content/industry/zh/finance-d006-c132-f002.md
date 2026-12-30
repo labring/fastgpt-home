@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c132-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 计算机设备投研知识库建设的上下文与 token
-meta_description: 计算机设备投研知识库建设的上下文与 token：计算机设备投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 计算机设备、投研知识库建设与治理、上下文与 token
+meta_title: FastGPT计算机设备：投研知识库建上下文与Token
+meta_description: 围绕规格书、测试报告、固件日志与标准文件的型号、制程、功耗冲突，拆解FastGPTmaxContext、quoteMaxToken与maxResponse预算博弈。
+keywords: FastGPT, 计算机设备, 投研知识库建设与治理, FastGPT上下文与Token, maxContext, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

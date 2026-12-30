@@ -3,10 +3,11 @@ title: Forms and User Interaction for Degree Awards and Certificate Information 
 slug: /en/industry/education-d008-c026-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Forms | Access
-meta_description: Degree Certificates: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Degree Conferral Reporting
+meta_description: Architecture guide for FastGPT formInput and userSelect nodes in degree conferral reporting: cross-document field conflicts, suspend-resume state machines.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral Form Collection, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Degree Awards and Certificate Information Reporting: Manage Authorized Access and External Services

@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational College Skills Competition Organization:
 slug: /en/industry/education-d007-c033-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | HTTP | Review
-meta_description: Skills Competitions: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node Tracing for Competition Score Audits
+meta_description: Cross-source audit of competition rules and score confirmations via FastGPT HTTP nodes: auth headers, offset pagination, false-success detection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Systems, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational College Skills Competition Organization: Trace Exceptions and Review Results

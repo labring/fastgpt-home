@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c066-f007
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Intelligent Due Diligence
-meta_description: Workflow Orchestration for Intelligent Due Diligence Reports of Building Construction Projects
+meta_title: FastGPT Workflow Orchestration for Building Construction
+meta_description: Production-grade FastGPT architecture for building construction due diligence: raw data boundaries, DAG orchestration, verification baselines.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Building Construction Due Diligence, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Intelligent Due Diligence Reports of Building Construction Projects

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c076-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Cultural and Recreational
-meta_description: Vector Models and Indexing for Cultural and Recreational Goods Marketing Content
+meta_title: FastGPT Vector Indexing for Cultural & Entertainment Product
+meta_description: Production-grade FastGPT architecture guidance for vector indexing of cultural and entertainment product marketing content, covering cross-source data.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cultural & Entertainment Product Marketing Content, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Cultural and Recreational Goods Marketing Content

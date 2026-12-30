@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for School Mental Health Screening an
 slug: /en/industry/education-d008-c015-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Conversation | Access
-meta_description: Student Mental Health: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for K-12 Mental Health Screening
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Mental Health Screening and Referral, FastGPT Multi-Turn Prompts, variables, messages, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for School Mental Health Screening and Referrals: Manage Authorized Access and External Services

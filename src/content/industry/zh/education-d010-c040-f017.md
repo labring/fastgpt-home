@@ -3,10 +3,11 @@ title: 企业新员工入职培训的部署运维与应用交接：部署与升�
 slug: /zh/industry/education-d010-c040-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 企业新员工入职培训｜部署升级·运维交接
-meta_description: 围绕企业新员工入职培训的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合入职培训计划、课程签到表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业新员工入职培训：部署运维应用私有部署升级
+meta_description: 聚焦入职培训计划与试用期评估表跨表冲突，剖析FastGPT私有化升级中MONGODB_URI快照、OpenSandbox镜像对齐与迁移脚本手动触发顺序，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业新员工入职培训, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 企业新员工入职培训的部署运维与应用交接：部署与升级

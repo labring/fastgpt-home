@@ -3,10 +3,11 @@ title: 科研伦理审查的材料起草与责任交接：分享与嵌入
 slug: /zh/industry/education-d004-c062-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 科研伦理审查｜分享嵌入·起草交接
-meta_description: 围绕科研伦理审查的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合伦理审查申请、知情同意书模板确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研伦理审查材料起草责任交接：FastGPT分享与嵌入
+meta_description: 聚焦伦理审查申请与知情同意书模板的跨表冲突，剖析FastGPT分享嵌入中shareId与customUid的权限权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研伦理审查, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 科研伦理审查的材料起草与责任交接：分享与嵌入

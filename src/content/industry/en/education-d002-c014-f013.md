@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for School Moral Education and Class Teach
 slug: /en/industry/education-d002-c014-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Permissions | Checks
-meta_description: Pastoral Education: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Permissions for Student Records Reconciliation
+meta_description: Field conflicts and temporal skew across student records erode reconciliation. FastGPT team isolation, file-level filtering, and pendingLeave handover.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Source Student Records Reconciliation in FastGPT, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for School Moral Education and Class Teacher Work: Compare Documents and Locate Differences

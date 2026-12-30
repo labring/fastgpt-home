@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Vocational College Curriculum Planning: Handle
 slug: /en/industry/education-d003-c029-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Tool Calls | Intake
-meta_description: Vocational Curricula: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calls for Talent-Program Q&A Intake
+meta_description: Cross-table field drift, required-argument locks, toolChoice trade-offs, and OpenSandbox limits in FastGPT Q&A intake, with log checks and regression samples.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Talent-Program Q&A Intake, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Vocational College Curriculum Planning: Handle Questions and Collect Missing Information

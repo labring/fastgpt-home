@@ -3,10 +3,11 @@ title: Forms and User Interaction for College Entrance Exam Application Eligibil
 slug: /en/industry/education-d004-c051-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Forms | Handover
-meta_description: Entrance Exam Eligibility: review forms for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Collection for Eligibility Review Architecture
+meta_description: FastGPT cross-system field conflicts, formInput suspension-resume state machine boundaries, validation node constraints, and log-based diagnosis for examination.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Examination Eligibility Review, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for College Entrance Exam Application Eligibility: Draft Materials and Hand Over Responsibilities

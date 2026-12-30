@@ -3,10 +3,11 @@ title: Context and Token Budgets for School Timetables and After-School Scheduli
 slug: /en/industry/education-d002-c010-f002
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Context & Tokens | Checks
-meta_description: School Timetables: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduling Reconciliation: Context Budgets and Drift
+meta_description: Cross-table field conflicts and timing drift in school scheduling reconciliation on FastGPT: quoteMaxToken, maxContext, and maxResponse budget trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, FastGPT Scheduling Reconciliation, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for School Timetables and After-School Scheduling: Compare Documents and Locate Differences

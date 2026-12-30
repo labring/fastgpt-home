@@ -3,10 +3,11 @@ title: HTTP Integrations for Corporate Sales and Product Training: Maintain Docu
 slug: /en/industry/education-d005-c042-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | HTTP | Versions
-meta_description: Sales Training: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Sales Training Versioning Guide
+meta_description: Field conflicts and timing traps in multi-source sales training docs. FastGPT HTTP node execution boundaries, sync constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Training Material Versioning and Change, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Corporate Sales and Product Training: Maintain Document Versions and Changes

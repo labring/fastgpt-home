@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational School Student Internships: Handle Quest
 slug: /en/industry/education-d003-c030-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | HTTP | Intake
-meta_description: Student Internships: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Internship Q&A Intake Architecture
+meta_description: Architecture guide for FastGPT HTTP request nodes handling vocational internship Q&A intake: cross-source field conflicts, auth headers, pagination limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Q&A Intake and Missing-Field Follow-Up, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational School Student Internships: Handle Questions and Collect Missing Information

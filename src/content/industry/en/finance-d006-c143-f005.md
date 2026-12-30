@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c143-f005
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Software
-meta_description: Multi-turn Dialogue and Prompt Engineering for Software Development Research Knowledge Base Construction
+meta_title: FastGPT Architecture Guide: Multi-Turn Conversational
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing messages constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Software Development Research Knowledge Bases, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Software Development Research Knowledge Base Construction

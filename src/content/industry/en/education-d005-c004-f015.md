@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Kindergarten and Family Communication: Maint
 slug: /en/industry/education-d005-c004-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Retrieval | Versions
-meta_description: Family Communication: review retrieval for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Multi-Version Home-School Records
+meta_description: Field conflicts and retrieval noise in kindergarten home-school documents, FastGPT multi-route recall parameter constraints, private deployment boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication Records, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Kindergarten and Family Communication: Maintain Document Versions and Changes

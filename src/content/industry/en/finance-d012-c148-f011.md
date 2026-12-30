@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c148-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Hotel and Catering
-meta_description: Document Parsing and Chunking for Hotel and Catering Marketing Content
+meta_title: FastGPT Document Parsing for Hospitality Marketing Workflows
+meta_description: Engineering guide for FastGPT document parsing, chunking, and three-state indexing for hospitality marketing knowledge bases, covering unstructured source.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Hospitality Marketing Knowledge Bases, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Hotel and Catering Marketing Content

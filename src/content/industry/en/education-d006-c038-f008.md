@@ -3,10 +3,11 @@ title: Workflow Orchestration for Continuing Education Training Hour Recognition
 slug: /en/industry/education-d006-c038-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Workflows | Progress
-meta_description: Continuing Education: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Credit Verification
+meta_description: FastGPT deterministic DAG orchestration for continuing education credit records: enum variable contracts, node state persistence, HTTP response parsing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing Education Credit Verification, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Continuing Education Training Hour Recognition: Track Progress and Check Statistics

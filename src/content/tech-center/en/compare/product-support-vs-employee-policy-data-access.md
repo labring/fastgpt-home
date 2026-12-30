@@ -4,11 +4,12 @@ slug: /en/compare/product-support-vs-employee-policy-data-access
 page_type: matrix
 source: https://doc.fastgpt.io/guide/dataset/collection_tags
 source_type: 深度场景内容
-meta_title: FastGPT External Support vs Internal Policy Q&A
-meta_description: Compare FastGPT external product support and internal employee policy Q&A across dataset scope, collection tags, workflow retrieval, and permissions.
+meta_title: FastGPT External Support vs Internal Policy Q&A Matrix
+meta_description: Compare FastGPT external product support and internal employee policy Q&A across dataset scope, collection tags, shareId channels, and tmbId permissions.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-matrix-04","article_id":"W22-matrix-04-en","language":"en","content_type":"matrix","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"product-support-vs-employee-policy-data-access","source_file":"决策矩阵-W22/英文/W22-matrix-04-en.md","sha256":"286cbd4d08fa834829574b2273238307ab4599495babb5c364c6c31e8cea5bcb","meta_title":"FastGPT External Support vs Internal Policy Q&A","meta_description":"Compare FastGPT external product support and internal employee policy Q&A across dataset scope, collection tags, workflow retrieval, and permissions.","paired_zh_sha256":"8eab67ae252189d39bbec209ad798aa8f60c0998c1f082221f160ab971e96407"},"editorial_notes":["**Source**: \"External Product Support vs. Internal Employee Policy Q&A: Data Scope and Auth Matrix\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, external product support, internal employee policy Q&A, collection tags, tmbId file permissions, shareId auth
 ---
 
 # External Product Support vs. Internal Employee Policy Q&A: Data Scope and Auth Matrix

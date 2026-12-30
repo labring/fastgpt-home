@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Corporate Sales and Product Train
 slug: /en/industry/education-d009-c042-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Conversation | Multilingual
-meta_description: Sales Training: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Sales Training: Prompt Assembly Controls
+meta_description: Field drift across sales training documents, memory-turn truncation, variables pinning, and customUid identity locking in FastGPT prompt assembly.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Sales Training Corpora and Terminology Handling, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Corporate Sales and Product Training: Handle Multilingual Materials and Terminology

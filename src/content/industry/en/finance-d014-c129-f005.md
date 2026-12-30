@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c129-f005
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Financial
-meta_description: Multi-turn Dialogue and Prompt Engineering for Financial Lease Financial Report Analysis
+meta_title: FastGPT Multi-Turn Prompts for Financial Lease
+meta_description: Production FastGPT architecture guidance for lease financial analysis workflows, covering heterogeneous document conflict resolution, context window.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Financial Lease Financial Statement Analysis, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Financial Lease Financial Report Analysis

@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Exam Question Setting and Grading: Trac
 slug: /en/industry/education-d006-c011-f008
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Workflows | Progress
-meta_description: School Exams: review workflows for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Exam Reconciliation
+meta_description: Field normalization, DAG suspension contracts, and log-based regression for FastGPT workflows reconciling exam item tables, scoring rubrics.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Item-Setting and Scoring Progress Reconciliation, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Exam Question Setting and Grading: Track Progress and Check Statistics

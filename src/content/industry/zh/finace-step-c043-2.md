@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c043-2
 page_type: 行业作业环节页
 article_section: 私募基金
 is_part_of: FastGPT 技术中心
-meta_title: 私募股权与创业投资基金的谈判估值、治理、清算优先等投资条款并完成：哪一部分能交给系统
-meta_description: 私募股权与创业投资基金的谈判估值、治理、清算优先等投资条款并完成：哪一部分能交给系统
-keywords: 私募股权与创业投资基金、私募基金、环节2
+meta_title: FastGPT私募股权与创业投资基金：谈判估值、治工作流编排
+meta_description: 聚焦私募股权基金投资条款谈判与清算优先工作流，拆解FastGPTBP与尽调报告财务口径冲突、协议印章遮挡、估值条款时序错位等脏数据，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 私募股权与创业投资基金, 谈判估值、治理、清算优先等投资条款并完成, FastGPT工作流编排, selectResult, variables
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

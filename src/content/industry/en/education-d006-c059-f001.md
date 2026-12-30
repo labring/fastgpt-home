@@ -3,10 +3,11 @@ title: HTTP Integrations for Research Budget Adjustments and Reimbursement: Trac
 slug: /en/industry/education-d006-c059-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | HTTP | Progress
-meta_description: Research Finance: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Budget Reconciliation Architecture
+meta_description: FastGPT cross-system field conflicts, HTTP node parameter trade-offs, and runtime verification for research budget adjustment and reimbursement reconciliation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Budget Adjustment and Reimbursement Reconciliation, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Research Budget Adjustments and Reimbursement: Track Progress and Check Statistics

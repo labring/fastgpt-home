@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c002-f007
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Professional Services Research
-meta_description: Workflow Orchestration for Professional Services Research Report Retrieval
+meta_title: FastGPT Workflow Orchestration for Research Report Retrieval
+meta_description: Production-grade FastGPT architecture for multi-source research report retrieval, covering unstructured document hierarchy, cross-table metric conflicts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Professional Services Research Report Retrieval, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Professional Services Research Report Retrieval

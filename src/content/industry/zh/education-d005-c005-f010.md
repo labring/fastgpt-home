@@ -3,10 +3,11 @@ title: 幼儿园安全防护与应急演练的资料版本与变更维护：引�
 slug: /zh/industry/education-d005-c005-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园安全防护与应急演练｜引用溯源·版本维护
-meta_description: 围绕幼儿园安全防护与应急演练的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合安全隐患排查表、应急预案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园安全防护与应急演练：资料版本变更引用溯源
+meta_description: 围绕幼儿园安全防护与应急演练资料版本与变更维护核心单据与跨表冲突，剖析FastGPT在quoteList与similarity上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园安全防护与应急演练, 资料版本与变更维护, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 幼儿园安全防护与应急演练的资料版本与变更维护：引用来源与溯源

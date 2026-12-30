@@ -3,10 +3,11 @@ title: 研究生培养过程管理的部署运维与应用交接：对话日志�
 slug: /zh/industry/education-d010-c025-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜会话记录·运维交接
-meta_description: 围绕研究生培养过程管理的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生培养管理对话日志审计：FastGPT部署运维交接
+meta_description: 研究生培养过程管理部署运维交接中，对话日志与审计需应对开题中期节点跟踪、培养计划变更审核等单据痛点。FastGPT对话审计接口按chatId分页拉取消息明细。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 部署运维与应用交接, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 研究生培养过程管理的部署运维与应用交接：对话日志与审计

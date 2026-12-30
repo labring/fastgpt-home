@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c050-f008
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Plastics and Rubber Marketing
-meta_description: Tool Calling and Plugins for Plastics and Rubber Marketing Content
+meta_title: FastGPT Tool Calling & Plugins for Plastics & Rubber
+meta_description: Production FastGPT architecture guide for plastics and rubber marketing workflows: cross-page header parsing, functionCall tool triggering, dynamic auth.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Plastics & Rubber Marketing Content Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Plastics and Rubber Marketing Content

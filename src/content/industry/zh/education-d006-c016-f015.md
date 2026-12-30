@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的进度记录与统计核�
 slug: /zh/industry/education-d006-c016-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜知识检索·进度核对
-meta_description: 围绕学校安全隐患排查与校园事件上报的进度记录与统计核对，说明知识库检索与召回的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校安全隐患排查：知识库召回实操
+meta_description: 围绕学校安全隐患排查与校园事件上报进度记录与统计核对核心单据与跨表冲突，结合searchMode与usingReRank配置约束，拆解FastGPT私有化边界、报文排障与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 进度记录与统计核对, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 学校安全隐患排查与校园事件上报的进度记录与统计核对：检索召回

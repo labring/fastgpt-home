@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c150-f012
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Iron Ore Research
-meta_description: Model Access and Configuration for Iron Ore Research and Investment Knowledge Base Construction
+meta_title: FastGPT Iron Ore Research Knowledge Base Architecture Guide
+meta_description: Production-grade FastGPT configuration for iron ore investment research: resolve non-standard field conflicts, bind model gateway responsibilities.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Iron Ore Investment Research Knowledge Bases, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Iron Ore Research and Investment Knowledge Base Construction

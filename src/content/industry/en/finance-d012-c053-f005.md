@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c053-f005
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Multi-finance Marketing Content: Multi-turn Dialogues
-meta_description: Multi-finance Marketing Content: Multi-turn Dialogues and Prompt Engineering
+meta_title: FastGPT Multi-Turn Prompts for Regulated Financial Marketing
+meta_description: Production-grade FastGPT architecture for regulated financial marketing: context boundaries, prompt assembly, component verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Regulated Financial Marketing Content on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-finance Marketing Content: Multi-turn Dialogues and Prompt Engineering

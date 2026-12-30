@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的问答受理与缺项补问：知识库�
 slug: /zh/industry/education-d003-c030-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜知识检索·缺项补问
-meta_description: 围绕职业学校学生实习管理的问答受理与缺项补问，说明知识库检索与召回的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业学校学生实习管理：问答受理缺项知识库召回
+meta_description: 聚焦实习协议、日志与考核表的多源冲突，拆解FastGPT混合检索中searchMode、similarity与quoteMaxToken的截断权衡，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 问答受理与缺项补问, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 职业学校学生实习管理的问答受理与缺项补问：知识库检索与召回

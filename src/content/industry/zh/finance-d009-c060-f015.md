@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c060-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工程咨询研报检索的部署与升级
-meta_description: 工程咨询研报检索的部署与升级：工程咨询研报检索的部署与升级，涵盖配置与验证建议。
-keywords: 工程咨询、研报检索与问答、部署与升级
+meta_title: 工程咨询研报检索问答：FastGPT私有部署升级
+meta_description: 围绕可研报告、概预算、规范图集与招投标台账的非标冲突，拆解FastGPT私有化部署、镜像对齐、队列锁控制、迁移顺序及日志报文核验方法。
+keywords: FastGPT, 工程咨询, 研报检索与问答, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

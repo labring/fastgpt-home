@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c062-f012
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Advertising
-meta_description: Model Access and Configuration for Advertising and Marketing Financial Report Analysis
+meta_title: FastGPT Model Configuration for Advertising Marketing
+meta_description: This guide covers FastGPT model gateway setup, cross-source data governance, parameter tuning, and runtime verification for advertising marketing financial.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Advertising Marketing Financial Report Analysis, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Advertising and Marketing Financial Report Analysis

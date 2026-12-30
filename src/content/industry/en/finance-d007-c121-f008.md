@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c121-f008
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calls and Plugins for Refractory Material Yield Rates
-meta_description: Tool Calls and Plugins for Refractory Material Yield Rates
+meta_title: FastGPT Tool Calling for Refractory Yield Reporting
+meta_description: Production guide for FastGPT tool calling, plugin boundaries, and runtime verification for refractory yield reporting workflows, covering schema.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Refractory Yield Reporting Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Refractory Material Yield Rates

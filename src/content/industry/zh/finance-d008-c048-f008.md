@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c048-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 城商行智能尽调报告的工具调用与插件
-meta_description: 城商行智能尽调报告的工具调用与插件：城商行智能尽调报告的工具调用与插件，涵盖配置与验证建议
-keywords: 城商行、智能尽调报告、工具调用与插件
+meta_title: 城商行智能尽调报告：FastGPT工具调用插件
+meta_description: 围绕信贷台账、1104报表、征信档案与区域经济月报，拆解FastGPT工具选择、鉴权变量、沙盒插件的参数权衡及日志排障验证，详解工具调用与插件参数约束与日志核验路径。
+keywords: FastGPT, 城商行, 智能尽调报告, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

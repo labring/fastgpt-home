@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c048-1
 page_type: 行业作业环节页
 article_section: 证券交易与服务
 is_part_of: FastGPT 技术中心
-meta_title: 证券期货经营机构私募资产管理计划的把合同投资范围和限制转成可执行控制规则：哪一部分能交给系统
-meta_description: 证券期货经营机构私募资产管理计划的把合同投资范围和限制转成可执行控制规则：哪一部分能交给系统
-keywords: 证券期货经营机构私募资产管理计划、证券交易与服务、环节1
+meta_title: FastGPT证券期货经营机构：工作流编排实操
+meta_description: 拆解资管合同跨页表头与费率单位混用痛点，剖析FastGPT工作流节点变量契约与交互挂起机制，给出日志核验与回归验证路径，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 证券期货经营机构私募资产管理计划, 把合同投资范围和限制转成可执行控制规则, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c142-f007
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for ID Document KYC
-meta_description: Workflow Orchestration for ID Document KYC
+meta_title: FastGPT Workflow Orchestration for Government ID KYC
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing selectResult constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Government ID KYC Verification, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for ID Document KYC

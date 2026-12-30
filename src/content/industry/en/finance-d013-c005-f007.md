@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c005-f007
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Personal Care Products Financing
-meta_description: Workflow Orchestration for Personal Care Products Financing Daily Reports
+meta_title: FastGPT Workflow Orchestration for Personal Care Product
+meta_description: Production-grade FastGPT architecture for personal care financing daily reports, covering multi-source document complexity, DAG orchestration boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Personal Care Product Financing Daily Reports, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Personal Care Products Financing Daily Reports

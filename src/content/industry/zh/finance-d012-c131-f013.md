@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c131-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 装修装饰营销内容的知识库检索与召回
-meta_description: 装修装饰营销内容的知识库检索与召回：装修装饰营销内容的知识库检索与召回，涵盖配置与验证建议
-keywords: 装修装饰、营销内容与获客、知识库检索与召回
+meta_title: 装修装饰营销内容获客：FastGPT知识库召回
+meta_description: 围绕招投标公告、施工日志、报价库、结算台账与验收规范，解析跨页表头、术语混用、条款版本及时间戳错位下的 FastGPT 检索参数权衡、日志定位与回归核验。
+keywords: FastGPT, 装修装饰, 营销内容与获客, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

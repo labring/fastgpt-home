@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c144-f008
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Communications Service
-meta_description: Tool Calling and Plugins for Communications Service Marketing Content
+meta_title: FastGPT Tool Calling & Plugins for Telecom Service Marketing
+meta_description: Production-grade FastGPT architecture guide for telecom marketing content: covers heterogeneous source field contamination, functionCall workflow triggers.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Telecom Service Marketing Content Generation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Communications Service Marketing Content

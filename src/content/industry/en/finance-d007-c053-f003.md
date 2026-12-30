@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c053-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Multi-Financial Yields
-meta_description: Sharing and Embedding for Multi-Financial Yields
+meta_title: FastGPT Multi-Source Financial Yield Sharing and Embedding
+meta_description: Production-grade FastGPT architecture guide for multi-source financial yield workflows, covering heterogeneous data conflicts, share channel boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Source Financial Yield Sharing and Embedding, FastGPT Share & Web Embed, customUid, chatId, enterprise RAG
 ---
 
 # Sharing and Embedding for Multi-Financial Yields

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c030-f008
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Cosmetics Profit Margin
-meta_description: Tool Calling and Plugins for Cosmetics Profit Margin and Market Daily Reports
+meta_title: FastGPT Tool Call Architecture for Cosmetics Yield Analysis
+meta_description: Production FastGPT architecture guide for cosmetics yield workflows: heterogeneous evidence conflict, tool execution boundaries, parameter validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cosmetics Yield Analysis, FastGPT Tool Calling & Plugins, toolChoice, variables, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Cosmetics Profit Margin and Market Daily Reports

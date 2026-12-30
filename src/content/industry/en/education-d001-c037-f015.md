@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational Training Subsidy Applications: Fi
 slug: /en/industry/education-d001-c037-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Retrieval | Evidence
-meta_description: Training Subsidies: review retrieval for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Knowledge Retrieval and Recall for Vocational
+meta_description: Field conflicts across heterogeneous subsidy documents, FastGPT recall parameter trade-offs between exact codes and fuzzy semantics, and packet-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Eligibility Queries, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational Training Subsidy Applications: Find Supporting Evidence

@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的问答受理与缺项补问：�
 slug: /zh/industry/education-d003-c027-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜工作流·缺项补问
-meta_description: 围绕高校就业签约与毕业去向统计的问答受理与缺项补问，说明工作流编排的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校就业签约与毕：工作流编排实操
+meta_description: 拆解就业协议书与去向登记表跨表冲突，用FastGPT工作流编排实现缺项补问，剖析variables类型契约与selectResult分支路由的工程边界及日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 问答受理与缺项补问, FastGPT工作流编排, variables, formInputResult
 ---
 
 # 高校就业签约与毕业去向统计的问答受理与缺项补问：工作流编排

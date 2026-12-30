@@ -3,10 +3,11 @@ title: Forms and User Interaction for Research Outcome Registration and Intellec
 slug: /en/industry/education-d008-c061-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Forms | Access
-meta_description: Research IP: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input Nodes for Research IP Workflows
+meta_description: FastGPT field conflicts, non-standard document parsing, formInput suspension state machines, downstream validation constraints, and troubleshooting for research.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Authorized Access and External Services in Research, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Research Outcome Registration and Intellectual Property: Manage Authorized Access and External Services

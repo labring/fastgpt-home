@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c036-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 半导体财报分析的部署与升级
-meta_description: 半导体财报分析的部署与升级：半导体财报分析的部署与升级，涵盖配置与验证建议。。。
-keywords: 半导体、财报分析与报告生成、部署与升级
+meta_title: 半导体财报分析报告生成：FastGPT私有部署升级
+meta_description: 围绕晶圆厂工艺规范、EDA网表、供需报告与券商研报的混排表头、口径冲突和主体错配，拆解FastGPT私有化部署、镜像对齐、迁移顺序、参数权衡及日志排障验证路径。
+keywords: FastGPT, 半导体, 财报分析与报告生成, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

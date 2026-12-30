@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c123-f010
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Energy Metals Investment
-meta_description: Database and Operations for Energy Metals Investment Research Knowledge Base Construction
+meta_title: FastGPT Database & Ops for Energy Metals Investment Research
+meta_description: FastGPT covers heterogeneous document field conflicts, private deployment storage connection boundaries, production verification matrices, and cross-database time.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Energy Metals Investment Research Knowledge Bases, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for Energy Metals Investment Research Knowledge Base Construction

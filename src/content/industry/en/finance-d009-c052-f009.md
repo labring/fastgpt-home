@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c052-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Conglomerate Research
-meta_description: Citation Sources and Traceability for Conglomerate Research Reports
+meta_title: FastGPT Citation Traceability for Multi-Sector Holding Group
+meta_description: Production architecture guide for FastGPT citation provenance across holding group financials, regulatory filings, and sector research, covering retrieval.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Sector Holding Group Research Report Retrieval, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Conglomerate Research Reports

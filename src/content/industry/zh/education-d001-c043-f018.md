@@ -3,10 +3,11 @@ title: 培训机构招生咨询转化的业务依据查询：重排与混合检�
 slug: /zh/industry/education-d001-c043-f018
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构招生咨询转化｜重排检索·依据查询
-meta_description: 围绕培训机构招生咨询转化的业务依据查询，说明重排与混合检索的配置前提与核对动作，结合招生简章、咨询记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 培训机构招生咨询转化业务依据查询：FastGPT混合检索重排
+meta_description: 聚焦招生简章、咨询记录与合同条款的跨单据核对，剖析FastGPT混合检索与重排参数在私有化部署下的精度延迟权衡，并给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构招生咨询转化, 业务依据查询, FastGPT混合检索重排, similarity, searchMode
 ---
 
 # 培训机构招生咨询转化的业务依据查询：重排与混合检索

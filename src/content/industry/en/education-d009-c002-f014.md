@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Kindergarten Play Activity Organi
 slug: /en/industry/education-d009-c002-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Model Setup | Multilingual
-meta_description: Kindergarten Play: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Gateway for Game-Activity Records
+meta_description: FastGPT model gateway design for kindergarten game-activity records: five model role bindings, context and token budgets, index rebuild rules.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game-Activity Records, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Kindergarten Play Activity Organization: Handle Multilingual Materials and Terminology

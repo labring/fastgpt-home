@@ -3,10 +3,11 @@ title: Forms and User Interaction for Corporate Sales and Product Training: Hand
 slug: /en/industry/education-d003-c042-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Forms | Intake
-meta_description: Sales Training: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Intake for Sales Training
+meta_description: FastGPT form intake for sales training Q&A: cross-document conflicts, formInput and userSelect state machines, downstream validation nodes, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Corporate Sales and Product Training: Handle Questions and Collect Missing Information

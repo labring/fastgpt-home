@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational College Skills Competition Organiza
 slug: /en/industry/education-d005-c033-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Workflows | Versions
-meta_description: Skills Competitions: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Vocational Skills
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Document Versioning and Change, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational College Skills Competition Organization: Maintain Document Versions and Changes

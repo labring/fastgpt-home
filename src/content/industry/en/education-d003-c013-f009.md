@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for School Teacher Training Credits: Handle Questi
 slug: /en/industry/education-d003-c013-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Tool Calls | Intake
-meta_description: Teacher Credits: review tool calls for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Invocation for Credit Inquiry Intake
+meta_description: FastGPT workflow tool nodes for teacher training credit intake: mandatory composite keys, toolChoice follow-up gating, OpenSandbox quotas, and log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training Credit Inquiry Intake, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for School Teacher Training Credits: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Student Discipline and Appeals: Find Supportin
 slug: /en/industry/education-d001-c023-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Workflows | Evidence
-meta_description: Student Appeals: review workflows for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Disciplinary Appeals
+meta_description: FastGPT DAG orchestration for disciplinary appeal evidence retrieval: cross-document field conflicts, variables type contracts, interactive node.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Evidence Retrieval, FastGPT Workflow Orchestration, formInputResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Student Discipline and Appeals: Find Supporting Evidence

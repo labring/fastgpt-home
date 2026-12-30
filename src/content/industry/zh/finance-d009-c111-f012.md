@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c111-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 畜禽养殖研报检索的模型接入与配置
-meta_description: 畜禽养殖研报检索的模型接入与配置：畜禽养殖研报检索的模型接入与配置，涵盖配置与验证建议
-keywords: 畜禽养殖、研报检索与问答、模型接入与配置
+meta_title: 畜禽养殖研报检索问答：FastGPT模型接入配置
+meta_description: 面向存栏台账、疫病日志、饲料出货与协会报表的口径冲突，拆解FastGPT五类模型绑定、上下文预算、工具调用与私有部署权衡，并给出日志排障和回归核验路径。
+keywords: FastGPT, 畜禽养殖, 研报检索与问答, FastGPT模型接入配置, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

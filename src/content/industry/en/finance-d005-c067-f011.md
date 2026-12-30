@@ -4,11 +4,12 @@ slug: /en/industry/finance-d005-c067-f011
 page_type: Industry scenario page
 article_section: Customer Service and Account Enquiries
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Complaint Ticket Customer
-meta_description: Document Parsing and Chunking for Complaint Ticket Customer Service
+meta_title: FastGPT Document Parsing for Insurance Complaint Workflows
+meta_description: Covers FastGPT document chunking in enterprise workloads, detailing indexing constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Insurance Complaint Workflow Customer Service, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Complaint Ticket Customer Service

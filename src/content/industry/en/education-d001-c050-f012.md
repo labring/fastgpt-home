@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Foreign Teacher Recruitment and Course 
 slug: /en/industry/education-d001-c050-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Parsing | Evidence
-meta_description: Foreign Teachers: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing & Chunking for Employment Documents
+meta_description: Engineering guide for FastGPT document parsing and chunking in foreign teacher employment: field conflicts, non-standard layouts, three-state indexing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Teacher Employment and Course Scheduling, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Foreign Teacher Recruitment and Course Scheduling: Find Supporting Evidence

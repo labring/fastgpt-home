@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Kindergarten and Family Communication: 
 slug: /en/industry/education-d009-c004-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Parsing | Multilingual
-meta_description: Family Communication: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Document Chunking for Kindergarten Home-School
+meta_description: Covers FastGPT document chunking in enterprise workloads, detailing indexing constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Kindergarten and Family Communication: Handle Multilingual Materials and Terminology

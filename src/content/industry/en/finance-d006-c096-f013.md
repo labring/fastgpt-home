@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c096-f013
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Coke Investment
-meta_description: Knowledge Base Retrieval and Recall for Coke Investment Research Knowledge Base Construction
+meta_title: FastGPT RAG Retrieval for Coke Investment Research Knowledge
+meta_description: Engineering guide for FastGPT retrieval over coke investment documents: field conflicts, non-standard formats, parameter trade-offs, and runtime log.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coke Investment Research Knowledge Bases, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Coke Investment Research Knowledge Base Construction

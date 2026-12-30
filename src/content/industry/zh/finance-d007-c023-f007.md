@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c023-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 军工电子收益率的工作流编排
-meta_description: 军工电子收益率的工作流编排：军工电子收益率的工作流编排，涵盖配置与验证建议。。。
-keywords: 军工电子、收益率与行情日报播报、工作流编排
+meta_title: 军工电子收益率日报的FastGPT工作流编排实战
+meta_description: 解析国防公告、军工财报、元器件参数与招投标文件的非标冲突，结合FastGPT DAG状态机、variables契约与交互挂起机制，给出私有化集成边界及日志排障回归方法。
+keywords: FastGPT, 军工电子, 收益率与行情日报播报, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

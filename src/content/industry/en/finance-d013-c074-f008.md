@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c074-f008
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Education Service Financing
-meta_description: Tool Calling and Plugins for Education Service Financing Daily Reports
+meta_title: FastGPT Tool Call and Plugin Architecture for Education
+meta_description: Production FastGPT v4.17.3 architecture guide covering heterogeneous education document ingestion, workflow tool nodes, dynamic sandbox auth.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Education Service Financing Daily Reports, FastGPT Tool Calling & Plugins, functionCall, variables, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Education Service Financing Daily Reports

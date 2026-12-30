@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c147-f010
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Paper Manufacturing Yield Rates
-meta_description: Database and Operations for Paper Manufacturing Yield Rates
+meta_title: FastGPT Architecture Guide for Pulp & Paper Yield
+meta_description: Production FastGPT architecture guide for pulp and paper yield analytics, covering heterogeneous document conflict resolution, storage connection pool.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Pulp & Paper Yield Analytics, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for Paper Manufacturing Yield Rates

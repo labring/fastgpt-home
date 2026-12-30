@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c018-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Optical Module Financial
-meta_description: Document Parsing and Chunking for Optical Module Financial Report Analysis
+meta_title: FastGPT Document Chunking for Optical Module Earnings
+meta_description: Production-grade FastGPT architecture guide for optical module earnings analysis, covering multi-source document parsing, chunking trade-offs, index state.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Optical Module Earnings Analysis, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Optical Module Financial Report Analysis

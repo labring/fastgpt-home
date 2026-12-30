@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Technical College Program Management: F
 slug: /en/industry/education-d001-c032-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Parsing | Evidence
-meta_description: Technical Colleges: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Academic Records
+meta_description: Covers FastGPT document chunking for Vocational School Academic Records, detailing indexing constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational School Academic Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Technical College Program Management: Find Supporting Evidence

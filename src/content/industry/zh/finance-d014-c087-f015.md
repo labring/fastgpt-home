@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c087-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 汽车零部件财报分析的部署与升级
-meta_description: 汽车零部件财报分析的部署与升级：汽车零部件财报分析的部署与升级，涵盖配置与验证建议
-keywords: 汽车零部件、财报分析与报告生成、部署与升级
+meta_title: 汽车零部件财报分析报告生成：FastGPT私有部署升级
+meta_description: 围绕主机厂财报、协会报告、厂商公告、专利文档与供应链交易数据，梳理跨页表格、印章扫描件、术语错位和口径冲突下的 FastGPT 私有化部署、镜像升级、参数约束与日志核验方法。
+keywords: FastGPT, 汽车零部件, 财报分析与报告生成, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for School Safety Inspections and I
 slug: /en/industry/education-d005-c016-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Chat Records | Versions
-meta_description: Campus Safety: review chat records for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Log Audit for Safety Record Versions
+meta_description: Auditing FastGPT conversation logs for school safety records: chatId pagination, detail citation snapshots, total semantics, and MONGODB_URI co-tenancy I/O.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Hazard Records, FastGPT Chat Log Auditing, detail, chatId, enterprise RAG
 ---
 
 # Conversation Records and Traceability for School Safety Inspections and Incident Reporting: Maintain Document Versions and Changes

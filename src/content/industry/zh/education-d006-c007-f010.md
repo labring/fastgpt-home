@@ -3,10 +3,11 @@ title: 中小学学籍建立与异动的进度记录与统计核对：引用来�
 slug: /zh/industry/education-d006-c007-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学学籍建立与异动｜引用溯源·进度核对
-meta_description: 围绕中小学学籍建立与异动的进度记录与统计核对，说明引用来源与溯源的配置前提与核对动作，结合学籍档案、转学申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学学籍异动溯源：FastGPT引用数组与参数调优
+meta_description: 针对学籍异动材料核验与系统更新，剖析FastGPT知识库检索中quoteList引用数组、quoteMaxToken裁剪与limit条数的工程权衡，并给出日志级排障与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学学籍建立与异动, 进度记录与统计核对, FastGPT引用溯源, quoteList, detail
 ---
 
 # 中小学学籍建立与异动的进度记录与统计核对：引用来源与溯源

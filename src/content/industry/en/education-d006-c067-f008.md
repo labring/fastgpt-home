@@ -3,10 +3,11 @@ title: Workflow Orchestration for Peer Review Organization: Track Progress and C
 slug: /en/industry/education-d006-c067-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Workflows | Progress
-meta_description: Peer Review: review workflows for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Peer Review Progress
+meta_description: FastGPT DAG orchestration for peer review progress tracking: field-level normalization, deterministic branch routing, statistical reconciliation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Progress Tracking and Statistical Reconciliation, FastGPT Workflow Orchestration, nodeId, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Peer Review Organization: Track Progress and Check Statistics

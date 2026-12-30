@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c148-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 酒店餐饮研报检索的部署与升级
-meta_description: 酒店餐饮研报检索的部署与升级：酒店餐饮研报检索的部署与升级，涵盖配置与验证建议。
-keywords: 酒店餐饮、研报检索与问答、部署与升级
+meta_title: 酒店餐饮研报检索问答：FastGPT私有部署升级
+meta_description: 围绕门店台账、客流报表、供应商报价单与政策文件的非标冲突，拆解FastGPT私有化部署、镜像对齐、迁移顺序及日志排障验证，详解部署与升级参数约束与日志核验路径。
+keywords: FastGPT, 酒店餐饮, 研报检索与问答, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

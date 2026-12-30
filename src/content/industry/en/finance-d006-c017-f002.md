@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c017-f002
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Context and Token for Optical and Optoelectronics
-meta_description: Context and Token for Optical and Optoelectronics Investment Research Knowledge Base Construction
+meta_title: FastGPT Context & Token Budget: Enterprise Architecture Guid
+meta_description: This guide covers context pollution from cross-page tables, screenshot capacity data, and model aliases, FastGPT token budget trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Optoelectronics Investment Research Knowledge Bases, FastGPT Context & Token Budget, messages, maxContext, enterprise RAG
 ---
 
 # Context and Token for Optical and Optoelectronics Investment Research Knowledge Base Construction

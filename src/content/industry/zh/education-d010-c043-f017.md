@@ -3,10 +3,11 @@ title: 培训机构招生咨询转化的部署运维与应用交接：部署与�
 slug: /zh/industry/education-d010-c043-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构招生咨询转化｜部署升级·运维交接
-meta_description: 围绕培训机构招生咨询转化的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合招生简章、咨询记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT培训机构招生咨询转化：部署运维应用私有部署升级
+meta_description: 围绕培训机构招生咨询转化部署运维与应用交接业务单据与跨表冲突，剖析FastGPT在OpenSandbox与fastAgent上的参数权衡，给出运行日志定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构招生咨询转化, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 培训机构招生咨询转化的部署运维与应用交接：部署与升级

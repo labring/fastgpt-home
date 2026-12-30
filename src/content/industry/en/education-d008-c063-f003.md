@@ -3,10 +3,11 @@ title: Sharing and Embedding for Academic Misconduct Reports and Investigations:
 slug: /en/industry/education-d008-c063-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Sharing & Embeds | Access
-meta_description: Research Misconduct: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links for Academic Misconduct Investigations
+meta_description: Engineering guide for FastGPT share links in academic misconduct investigations: field conflicts, auth boundaries, quota constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigation, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Academic Misconduct Reports and Investigations: Manage Authorized Access and External Services

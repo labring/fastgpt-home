@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Peer Review Organization: Handle Multilingua
 slug: /en/industry/education-d009-c067-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Retrieval | Multilingual
-meta_description: Peer Review: review retrieval for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval Architecture for Multilingual Peer Review
+meta_description: Field conflicts and recall noise in peer review knowledge bases, FastGPT multi-path retrieval parameter trade-offs, on-premises integration limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Knowledge Base Retrieval, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Peer Review Organization: Handle Multilingual Materials and Terminology

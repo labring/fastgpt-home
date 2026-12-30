@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c132-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 计算机设备智能尽调报告的文档解析与分块
-meta_description: 计算机设备智能尽调报告的文档解析与分块：计算机设备智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 计算机设备、智能尽调报告、文档解析与分块
+meta_title: 计算机设备智能尽调报告：FastGPT文档解析分块
+meta_description: 围绕原厂规格、第三方测试、固件日志与标准规范，拆解FastGPT型号、制程、功耗冲突在解析分块中的处理，权衡chunkSize与chunkSplitter，并给出三态索引核验和排障方法。
+keywords: FastGPT, 计算机设备, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

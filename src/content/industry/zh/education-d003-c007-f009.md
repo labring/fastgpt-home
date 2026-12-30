@@ -3,10 +3,11 @@ title: 中小学学籍建立与异动的问答受理与缺项补问：工具调�
 slug: /zh/industry/education-d003-c007-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学学籍建立与异动｜工具调用·缺项补问
-meta_description: 围绕中小学学籍建立与异动的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合学籍档案、转学申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学学籍异动问答受理的FastGPT工具调用与插件工程实践
+meta_description: 针对学籍建立与异动中多源单据核验与缺项补问，剖析FastGPT工具调用节点参数约束、必填主键与追问策略的工程权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学学籍建立与异动, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, variables
 ---
 
 # 中小学学籍建立与异动的问答受理与缺项补问：工具调用与插件

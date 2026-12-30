@@ -3,10 +3,11 @@ title: 学生处分与申诉处理的授权访问与对外服务：工作流编�
 slug: /zh/industry/education-d008-c023-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 学生处分与申诉处理｜工作流·授权访问
-meta_description: 围绕学生处分与申诉处理的授权访问与对外服务，说明工作流编排的配置前提与核对动作，结合违纪事实材料、处分决定书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生处分与申诉处理授权访问对外服务：FastGPT工作流编排
+meta_description: 聚焦违纪事实材料与申诉书跨表核对，拆解FastGPT工作流编排中variables类型契约、selectResult分支路由与responseData回写约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生处分与申诉处理, 授权访问与对外服务, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 学生处分与申诉处理的授权访问与对外服务：工作流编排

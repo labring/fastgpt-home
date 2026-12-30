@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c100-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 物业管理研报检索的文档解析与分块
-meta_description: 物业管理研报检索的文档解析与分块：物业管理研报检索的文档解析与分块，涵盖配置与验证建议
-keywords: 物业管理、研报检索与问答、文档解析与分块
+meta_title: 物业管理研报检索问答：FastGPT文档解析分块
+meta_description: 围绕设备巡检、能耗报表、业主反馈、招投标与监管政策文件，拆解跨页表头、印章遮挡、版本并存及编码冲突下的 FastGPT 分块参数权衡、索引状态核验与日志排障。
+keywords: FastGPT, 物业管理, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

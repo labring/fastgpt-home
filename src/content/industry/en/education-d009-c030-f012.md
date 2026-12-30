@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Vocational School Student Internships: 
 slug: /en/industry/education-d009-c030-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Parsing | Multilingual
-meta_description: Student Internships: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Document Chunking for Multilingual Internship
+meta_description: FastGPT parsing pipeline and index state machine for scanned internship agreements, cross-page appraisal tables, and multilingual logs, with chunking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Internship Document Parsing and Chunking, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Vocational School Student Internships: Handle Multilingual Materials and Terminology

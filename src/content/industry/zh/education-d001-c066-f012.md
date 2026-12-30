@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的业务依据查询：文档解析与分块
 slug: /zh/industry/education-d001-c066-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜文档解析·依据查询
-meta_description: 围绕学术期刊来稿初审的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊来稿初审文档解析与分块：FastGPT参数权衡与排障
+meta_description: 针对期刊初审多源单据核对痛点，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的博弈，以及三态索引流转的工程边界与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 学术期刊来稿初审的业务依据查询：文档解析与分块

@@ -3,10 +3,11 @@ title: Sharing and Embedding for Journal Publication Licensing and Annual Verifi
 slug: /en/industry/education-d008-c069-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Sharing & Embeds | Access
-meta_description: Journal Licensing: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Sharing & Embedding for License Verification
+meta_description: FastGPT sharing and embedding for journal license verification: cross-source field conflicts, permission isolation, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing Licenses and Annual Verification, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Journal Publication Licensing and Annual Verification: Manage Authorized Access and External Services

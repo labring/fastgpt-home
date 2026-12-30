@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c105-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 生物制品财报分析的向量模型与索引
-meta_description: 生物制品财报分析的向量模型与索引：生物制品财报分析的向量模型与索引，涵盖配置与验证建议
-keywords: 生物制品、财报分析与报告生成、向量模型与索引
+meta_title: 生物制品财报分析报告生成：FastGPT向量索引
+meta_description: 围绕药审资料、年报、临床试验与药典条款，解析扫描件、跨页表头、编码错位下的分块权衡、索引队列状态与多源排障验证方法，拆解FastGPTMONGODB_URI与PG_URL参数权实操闭环。
+keywords: FastGPT, 生物制品, 财报分析与报告生成, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Initial Review of Academic Journal Submissions
 slug: /en/industry/education-d002-c066-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Workflows | Checks
-meta_description: Journal Submissions: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Manuscript Pre-Screening
+meta_description: FastGPT DAG orchestration for journal pre-screening: heterogeneous document parsing, deterministic routing, variable type contracts, silent empty-run.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Manuscript Pre-Screening, FastGPT Workflow Orchestration, selectResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Initial Review of Academic Journal Submissions: Compare Documents and Locate Differences

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Grade Entry and Credit Recognition: Handle Que
 slug: /en/industry/education-d003-c020-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Tool Calls | Intake
-meta_description: Grades and Credits: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Grade and Credit Q&A Intake
+meta_description: Engineering guide to FastGPT tool calling for grade entry and credit recognition intake: required keys, follow-up prompts, Authorization variables.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition Q&A Intake, FastGPT Tool Calling & Plugins, functionCall, Authorization, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Grade Entry and Credit Recognition: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: Context and Token Budgets for Modern Apprenticeships and Employer-Sponsor
 slug: /en/industry/education-d002-c031-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Context & Tokens | Checks
-meta_description: Apprenticeships: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context & Token Budget for Modern Apprenticeship
+meta_description: Field conflicts and non-standard documents in apprenticeship reconciliation: FastGPT quoteMaxToken, maxContext, and maxResponse budgeting, component-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Class Document Reconciliation in, FastGPT Context & Token Budget, quoteMaxToken, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for Modern Apprenticeships and Employer-Sponsored Classes: Compare Documents and Locate Differences

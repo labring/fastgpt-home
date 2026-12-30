@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for International Student Admissions and Enrollmen
 slug: /en/industry/education-d002-c049-f009
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Tool Calls | Checks
-meta_description: International Students: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for Student Record Reconciliation
+meta_description: Field conflict and non-standard payload handling in FastGPT tool nodes: semantic isolation of tool descriptions, mandatory primary keys, sandbox timeouts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Student Admissions and Enrollment Record Reconciliat, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for International Student Admissions and Enrollment Records: Compare Documents and Locate Differences

@@ -3,10 +3,11 @@ title: 企业自主技能人才评价的授权访问与对外服务：表单与�
 slug: /zh/industry/education-d008-c035-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 企业自主技能人才评价｜表单交互·授权访问
-meta_description: 围绕企业自主技能人才评价的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合企业评价备案表、评价规范确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业自主技能人才评价：授权访问对外表单交互编排
+meta_description: 聚焦企业评价备案表与花名册跨表冲突，拆解FastGPTformInput挂起恢复与formInputResult传递的工程边界，给出代码沙盒校验与日志排障的回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业自主技能人才评价, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 企业自主技能人才评价的授权访问与对外服务：表单与交互

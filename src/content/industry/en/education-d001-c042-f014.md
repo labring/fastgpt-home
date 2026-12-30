@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Corporate Sales and Product Train
 slug: /en/industry/education-d001-c042-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Model Setup | Evidence
-meta_description: Sales Training: review model setup for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Model Access for Sales Training Retrieval
+meta_description: FastGPT model channel binding, vector index rebuild, and retrieval time filtering for sales training evidence queries, with parameter trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training Evidence Retrieval, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Corporate Sales and Product Training: Find Supporting Evidence

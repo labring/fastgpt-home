@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c044-2
 page_type: 行业作业环节页
 article_section: 私募基金
 is_part_of: FastGPT 技术中心
-meta_title: 私募证券投资基金的持续检查仓位、杠杆和基金合同投资限制：哪一部分能交给系统
-meta_description: 私募证券投资基金的持续检查仓位、杠杆和基金合同投资限制：哪一部分能交给系统：私募证券投资基金的持续检查仓位、杠杆和基金合同投资限制：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 私募证券投资基金、私募基金、环节2
+meta_title: FastGPT私募证券投资基金：持续检查仓位工作流编排
+meta_description: 解析基金合同费率冲突、净值表跨页表头与托管持仓时序差，在FastGPT工作流中以variables类型契约与selectResult分支路由实现仓位杠杆核查，并给出日志级排障路径。
+keywords: FastGPT, 私募证券投资基金, 持续检查仓位、杠杆和基金合同投资限制, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

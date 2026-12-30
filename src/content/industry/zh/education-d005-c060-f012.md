@@ -3,10 +3,11 @@ title: 科研项目年度进展与验收的资料版本与变更维护：文档�
 slug: /zh/industry/education-d005-c060-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目年度进展与验收｜文档解析·版本维护
-meta_description: 围绕科研项目年度进展与验收的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合年度进展报告、中期检查材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研验收资料版本维护：FastGPT文档解析与分块工程实践
+meta_description: 针对年度进展报告与验收材料中跨页表格、扫描印章及多源编号冲突，剖析FastGPT解析管线三态流转与chunkSize、chunkSplitter切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目年度进展与验收, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 科研项目年度进展与验收的资料版本与变更维护：文档解析与分块

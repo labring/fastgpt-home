@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c018-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光模块智能尽调报告的部署与升级
-meta_description: 光模块智能尽调报告的部署与升级：光模块智能尽调报告的部署与升级，涵盖配置与验证建议
-keywords: 光模块、智能尽调报告、部署与升级
+meta_title: 光模块智能尽调报告：FastGPT私有部署升级
+meta_description: 聚焦规格书跨页表头、集采公示印章遮挡、研报图表与出货时序错位，拆解FastGPT镜像对齐、OpenSandbox迁移及Mongo与PG快照回滚排障验证。
+keywords: FastGPT, 光模块, 智能尽调报告, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

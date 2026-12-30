@@ -3,10 +3,11 @@ title: Database Connections and Operations for Graduate Education Process Manage
 slug: /en/industry/education-d006-c025-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Databases | Progress
-meta_description: Graduate Education: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Database & Ops for Graduate Program Progress Records
+meta_description: Cross-form field conflicts in graduate program records, FastGPT private deployment limits on MongoDB, pgvector, and Redis, plus a verification matrix.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Program Progress Records and Node Verification, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Graduate Education Process Management: Track Progress and Check Statistics

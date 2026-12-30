@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c124-f012
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Automated Equipment
-meta_description: Model Integration and Configuration for Automated Equipment Yield Reporting
+meta_title: FastGPT Architecture Guide for Equipment Yield RAG Workflows
+meta_description: Production FastGPT architecture guide for automated equipment yield calculation: multi-source document conflict handling, model gateway role binding.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automated Equipment Yield Calculation Workflows, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Automated Equipment Yield Reporting

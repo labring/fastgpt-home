@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for National Key Research and Development A
 slug: /en/industry/education-d005-c057-f012
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Parsing | Versions
-meta_description: National R&D Grants: review parsing for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Grant Submission Archives
+meta_description: Parsing and chunking architecture for grant submissions in FastGPT: cross-page budget tables, stamped scans, three-state indexing, chunkSize constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National Key R&D Program Grant Submissions, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for National Key Research and Development Applications: Maintain Document Versions and Changes

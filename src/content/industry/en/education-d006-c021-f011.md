@@ -3,10 +3,11 @@ title: Database Connections and Operations for Enrollment Changes and Graduation
 slug: /en/industry/education-d006-c021-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Databases | Progress
-meta_description: Graduation Eligibility: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Database & Ops for Academic Status Changes
+meta_description: FastGPT architecture for graduation eligibility audits: cross-table field conflicts, connection pool limits under DB_MAX_LINK, pgvector backup consistency.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Status Changes and Graduation Eligibility Audits, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Enrollment Changes and Graduation Eligibility: Track Progress and Check Statistics

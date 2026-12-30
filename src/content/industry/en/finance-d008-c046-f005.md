@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c046-f005
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Solid Waste
-meta_description: Multi-turn Dialogue and Prompt Engineering for Solid Waste Treatment Intelligent Due Diligence Reports
+meta_title: FastGPT Context Architecture for Solid Waste Due Diligence
+meta_description: Production FastGPT architecture guidance for heterogeneous solid waste due diligence: covers cross-document field conflicts, multi-turn context trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Heterogeneous Solid Waste Due Diligence Workflows, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Solid Waste Treatment Intelligent Due Diligence Reports

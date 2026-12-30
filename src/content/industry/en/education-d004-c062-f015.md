@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Ethics Review: Draft Materials and 
 slug: /en/industry/education-d004-c062-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Retrieval | Handover
-meta_description: Research Ethics: review retrieval for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for Ethics Review Material Drafting
+meta_description: Field misalignment across ethics review forms pollutes recall. FastGPT searchMode, similarity, and quoteMaxToken trade-offs require metadata filtering.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Ethics Review Material Drafting and Responsibility Handover, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Ethics Review: Draft Materials and Hand Over Responsibilities

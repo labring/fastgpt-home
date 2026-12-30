@@ -3,10 +3,11 @@ title: 本科培养方案修订的部署运维与应用交接：数据库与运�
 slug: /zh/industry/education-d010-c018-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 本科培养方案修订｜部署连接·运维交接
-meta_description: 围绕本科培养方案修订的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合培养方案、课程大纲确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科培养方案修订部署运维应用交接：FastGPT数据库运维
+meta_description: 聚焦培养方案修订中课程矩阵与学分结构表对齐痛点，剖析FastGPT私有化部署下MONGODB_URI、PG_URL连接池与跨库备份一致性，给出日志核验与回归验证闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科培养方案修订, 部署运维与应用交接, FastGPT数据库运维, DB_MAX_LINK, vectorRecallConcurrency
 ---
 
 # 本科培养方案修订的部署运维与应用交接：数据库与运维

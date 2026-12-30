@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c045-f004
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Commercial Vehicle Financial
-meta_description: Vector Models and Indexing for Commercial Vehicle Financial Report Analysis
+meta_title: FastGPT Vector Indexing for Commercial Vehicle
+meta_description: Production FastGPT architecture for commercial vehicle financial analysis: multi-source document noise, dual-store indexing trade-offs, queue state.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Vehicle Financial Analysis, FastGPT Vector Indexing, PG_URL, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Commercial Vehicle Financial Report Analysis

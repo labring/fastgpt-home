@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c013-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 保险财报分析的工作流编排
-meta_description: 保险财报分析的工作流编排：保险财报分析的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 保险、财报分析与报告生成、工作流编排
+meta_title: 保险财报分析报告生成：FastGPT工作流编排
+meta_description: 围绕产品条款、精算报告、监管公告与行业统计的跨表字段冲突，拆解FastGPT DAG节点路由、variables契约与交互挂起机制，给出日志报文定位及回归验证方法。
+keywords: FastGPT, 保险, 财报分析与报告生成, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

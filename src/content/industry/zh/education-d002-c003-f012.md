@@ -3,10 +3,11 @@ title: 幼儿园卫生保健与膳食管理的材料核对与差异定位：文�
 slug: /zh/industry/education-d002-c003-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园卫生保健与膳食管理｜文档解析·材料核对
-meta_description: 围绕幼儿园卫生保健与膳食管理的材料核对与差异定位，说明文档解析与分块的配置前提与核对动作，结合膳食食谱、食品留样记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园卫生保健与：文档解析分块实操
+meta_description: 针对膳食食谱、留样记录、消毒台账与健康检查表的跨表核对，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园卫生保健与膳食管理, 材料核对与差异定位, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 幼儿园卫生保健与膳食管理的材料核对与差异定位：文档解析与分块

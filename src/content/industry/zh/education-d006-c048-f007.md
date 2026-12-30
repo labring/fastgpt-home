@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的进度记录与统计核对：�
 slug: /zh/industry/education-d006-c048-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜会话记录·进度核对
-meta_description: 围绕中外合作办学机构设立与年报的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中外合作办学年报审计：FastGPT对话日志分页与溯源核验
+meta_description: 面向中外合作办学设立与年报场景，拆解FastGPT对话日志分页接口的chatId维度、total消息计数与responseChatItemId溯源机制。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 进度记录与统计核对, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 中外合作办学机构设立与年报的进度记录与统计核对：日志审计

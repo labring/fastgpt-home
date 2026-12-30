@@ -3,10 +3,11 @@ title: Forms and User Interaction for School Safety Inspections and Incident Rep
 slug: /en/industry/education-d004-c016-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Forms | Handover
-meta_description: Campus Safety: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Interaction for Safety Hazard Reporting
+meta_description: Covers FastGPT interactive form nodes for School Safety Hazard Reporting, detailing formInput constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Hazard Reporting, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for School Safety Inspections and Incident Reporting: Draft Materials and Hand Over Responsibilities

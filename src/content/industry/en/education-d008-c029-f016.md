@@ -3,10 +3,11 @@ title: Forms and User Interaction for Vocational College Curriculum Planning: Ma
 slug: /en/industry/education-d008-c029-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Forms | Access
-meta_description: Vocational Curricula: review forms for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Nodes for Talent Plan Authorization Flows
+meta_description: Engineering guide to FastGPT formInput suspension, formInputResult propagation, cross-table validation, and runtime log verification for vocational talent.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Talent Development Plans, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Vocational College Curriculum Planning: Manage Authorized Access and External Services

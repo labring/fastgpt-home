@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational College Program Registration: Han
 slug: /en/industry/education-d009-c028-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Retrieval | Multilingual
-meta_description: Vocational Programs: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Route Retrieval for Program Filing Records
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing Knowledge Bases, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational College Program Registration: Handle Multilingual Materials and Terminology

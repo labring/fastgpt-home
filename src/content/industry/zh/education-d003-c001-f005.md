@@ -3,10 +3,11 @@ title: 幼儿园保育一日生活管理的问答受理与缺项补问：多轮�
 slug: /zh/industry/education-d003-c001-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园保育一日生活管理｜多轮对话·缺项补问
-meta_description: 围绕幼儿园保育一日生活管理的问答受理与缺项补问，说明多轮对话与提示词的配置前提与核对动作，结合一日生活安排表、晨午检记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园保育一日生：多轮对话编排实操
+meta_description: 聚焦保育一日生活单据跨表冲突与脏数据，拆解FastGPT记忆轮数、variables主键固化与maxContext边界，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园保育一日生活管理, 问答受理与缺项补问, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 幼儿园保育一日生活管理的问答受理与缺项补问：多轮对话与提示词

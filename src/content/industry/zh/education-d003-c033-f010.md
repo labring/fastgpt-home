@@ -3,10 +3,11 @@ title: 职业院校技能竞赛组织的问答受理与缺项补问：引用来�
 slug: /zh/industry/education-d003-c033-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校技能竞赛组织｜引用溯源·缺项补问
-meta_description: 围绕职业院校技能竞赛组织的问答受理与缺项补问，说明引用来源与溯源的配置前提与核对动作，结合竞赛规程、报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业院校技能竞赛组织问答受理缺项补问：FastGPT引用溯源
+meta_description: 针对竞赛规程、报名表与成绩确认单的跨表冲突，剖析FastGPT检索节点quoteList空数组处理、quoteMaxToken与limit配比，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校技能竞赛组织, 问答受理与缺项补问, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 职业院校技能竞赛组织的问答受理与缺项补问：引用来源与溯源

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c153-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 风电收益率的部署与升级
-meta_description: 风电收益率的部署与升级：风电收益率的部署与升级，涵盖配置与验证建议。。。。。。。
-keywords: 风电、收益率与行情日报播报、部署与升级
+meta_title: 风电收益率行情日报播报：FastGPT私有部署升级
+meta_description: 解析风电白皮书、SCADA日志、气象API与并网调度指标的时序量纲冲突，给出FastGPT私有化部署、OpenSandbox镜像对齐，详解部署与升级参数约束与日志核验路径。
+keywords: FastGPT, 风电, 收益率与行情日报播报, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

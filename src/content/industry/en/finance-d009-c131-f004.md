@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c131-f004
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Construction and Decoration
-meta_description: Vector Models and Indexing for Construction and Decoration Research Report Retrieval
+meta_title: FastGPT Vector Index Guide for Decoration Research Retrieval
+meta_description: Production architecture guide for FastGPT vector retrieval for decoration research reports, covering corpus conflict domains, storage mapping boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Decoration Research Report Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Construction and Decoration Research Report Retrieval

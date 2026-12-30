@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的部署运维与应用交接：工作流编�
 slug: /zh/industry/education-d010-c039-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜工作流·运维交接
-meta_description: 围绕考务组织与违纪处理的部署运维与应用交接，说明工作流编排的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 考务违纪处理工作流编排：FastGPT部署运维与交接实战
+meta_description: 聚焦考务手册、考场记录单与违纪事实记录的多源核对冲突，剖析FastGPT工作流在确定性路由、交互挂起与变量契约上的工程权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 部署运维与应用交接, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 考务组织与违纪处理的部署运维与应用交接：工作流编排

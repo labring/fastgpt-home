@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c126-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航空机场财报分析的向量模型与索引
-meta_description: 航空机场财报分析的向量模型与索引：航空机场财报分析的向量模型与索引，涵盖配置与验证建议
-keywords: 航空机场、财报分析与报告生成、向量模型与索引
+meta_title: 航空机场财报分析报告生成：FastGPT向量索引
+meta_description: 面向航空机场财报分析，解析跨页表头、印章遮挡、三字码映射与时序错位等单据痛点，结合FastGPT分块参数、双库映射与训练队列机制给出索引排障路径。
+keywords: FastGPT, 航空机场, 财报分析与报告生成, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

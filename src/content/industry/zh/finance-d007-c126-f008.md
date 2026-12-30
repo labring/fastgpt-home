@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c126-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航空机场收益率的工具调用与插件
-meta_description: 航空机场收益率的工具调用与插件：航空机场收益率的工具调用与插件，涵盖配置与验证建议
-keywords: 航空机场、收益率与行情日报播报、工具调用与插件
+meta_title: 航空机场收益率行情日报播报：FastGPT工具调用插件
+meta_description: 围绕民航统计报表、机场台账、管制公告与研报口径冲突，拆解 FastGPT 工具节点 functionCall、toolChoice、variables 与沙盒插件的参数权衡。
+keywords: FastGPT, 航空机场, 收益率与行情日报播报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

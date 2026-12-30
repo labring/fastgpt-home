@@ -4,11 +4,12 @@ slug: /en/industry/finance-d005-c008-f007
 page_type: Industry scenario page
 article_section: Customer Service and Account Enquiries
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Trading Rule Customer Service
-meta_description: Workflow Orchestration for Trading Rule Customer Service
+meta_title: FastGPT Workflow Orchestration for Trading Rule Customer
+meta_description: Covers FastGPT workflow orchestration for Trading Rule Customer Service, detailing variables constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Trading Rule Customer Service, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Trading Rule Customer Service

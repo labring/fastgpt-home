@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的异常追溯与人工复核：�
 slug: /zh/industry/education-d007-c048-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜引用溯源·异常追溯
-meta_description: 围绕中外合作办学机构设立与年报的异常追溯与人工复核，说明引用来源与溯源的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中外合作办学机构：引用溯源实操
+meta_description: 面向中外合作办学机构设立与年报的异常追溯场景，拆解设立申请书、合作协议与年报的跨单据字段冲突，剖析FastGPT检索节点quoteList输出，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 异常追溯与人工复核, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 中外合作办学机构设立与年报的异常追溯与人工复核：引用溯源

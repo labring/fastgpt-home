@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Corporate Compliance and Safety
 slug: /en/industry/education-d010-c041-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Chat Records | Operations
-meta_description: Compliance Training: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logging: Compliance Training Deployment
+meta_description: Covers FastGPT chat log auditing in enterprise workloads, detailing chatId constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Compliance and Security Training, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Corporate Compliance and Safety Training: Coordinate Operations and Application Handover

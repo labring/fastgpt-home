@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c113-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Baijiu Financial Report
-meta_description: Document Parsing and Chunking for Baijiu Financial Report Analysis
+meta_title: FastGPT Document Parsing for Baijiu Financial Reports
+meta_description: Engineering guide for FastGPT document parsing, chunking, and three-state indexing for baijiu financial report analysis, covering field conflicts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Baijiu Financial Report Analysis, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Baijiu Financial Report Analysis

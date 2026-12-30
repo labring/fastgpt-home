@@ -4,11 +4,12 @@ slug: /en/industry/finance-d015-c072-f013
 page_type: Industry scenario page
 article_section: Risk Control and Credit Document Review
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Credit Application
-meta_description: Knowledge Base Retrieval and Recall for Credit Application Risk Control
+meta_title: FastGPT Knowledge Base Retrieval for Credit Risk Control
+meta_description: Production-grade FastGPT architecture guide for credit risk control retrieval, covering heterogeneous document noise, hybrid search tuning, on-premises checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Credit Risk Control, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Credit Application Risk Control

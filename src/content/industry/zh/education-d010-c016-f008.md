@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的部署运维与应用交�
 slug: /zh/industry/education-d010-c016-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜工作流·运维交接
-meta_description: 围绕学校安全隐患排查与校园事件上报的部署运维与应用交接，说明工作流编排的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校安全隐患排查：工作流编排实操
+meta_description: 聚焦安全检查表与隐患整改台账的跨表字段冲突，剖析FastGPT工作流编排中variables类型契约与selectResult分支路由的工程权衡，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 部署运维与应用交接, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 学校安全隐患排查与校园事件上报的部署运维与应用交接：工作流编

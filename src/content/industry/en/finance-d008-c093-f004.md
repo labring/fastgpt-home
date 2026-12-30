@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c093-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Game Industry Intelligent
-meta_description: Vector Models and Indexing for Game Industry Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Game Due Diligence Workflows
+meta_description: Covers heterogeneous corpus conflicts, dual-store chunking trade-offs, queue state verification, and production troubleshooting for FastGPT deployments.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Game Intelligent Due Diligence Reports, FastGPT Vector Indexing, PG_URL, indexing, enterprise RAG
 ---
 
 # Vector Models and Indexing for Game Industry Intelligent Due Diligence Reports

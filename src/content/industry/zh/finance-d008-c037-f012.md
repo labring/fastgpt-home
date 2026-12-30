@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c037-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 卫星通信智能尽调报告的模型接入与配置
-meta_description: 卫星通信智能尽调报告的模型接入与配置：卫星通信智能尽调报告的模型接入与配置，涵盖配置与验证建议
-keywords: 卫星通信、智能尽调报告、模型接入与配置
+meta_title: 卫星通信智能尽调报告：FastGPT模型接入配置
+meta_description: 围绕星历、运营商报告、频段文件与链路测试文档的脏数据冲突，拆解FastGPT五类模型绑定、上下文与引用参数权衡、私有部署兼容及日志排障验证。
+keywords: FastGPT, 卫星通信, 智能尽调报告, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

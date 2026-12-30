@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c129-f001
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Financial Lease
-meta_description: HTTP Interfaces and External Systems for Financial Lease Financial Report Analysis
+meta_title: FastGPT HTTP Node Architecture for Financial Lease
+meta_description: Production architecture guide for FastGPT HTTP nodes in financial lease reporting: covers external data conflicts, auth boundaries, field validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Financial Lease Reporting Integrations, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Financial Lease Financial Report Analysis

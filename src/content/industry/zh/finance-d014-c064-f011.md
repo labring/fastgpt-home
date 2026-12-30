@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c064-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 影视院线财报分析的文档解析与分块
-meta_description: 影视院线财报分析的文档解析与分块：影视院线财报分析的文档解析与分块，涵盖配置与验证建议
-keywords: 影视院线、财报分析与报告生成、文档解析与分块
+meta_title: 影视院线财报分析报告生成：FastGPT文档解析分块
+meta_description: 围绕院线日报、票房导出表、排期日志与备案公示，梳理跨页表头、印章遮挡、编码错列及时点错位，结合 FastGPT 分块参数、索引三态与日志核验给出落地方案。
+keywords: FastGPT, 影视院线, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

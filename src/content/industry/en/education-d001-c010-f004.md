@@ -3,10 +3,11 @@ title: Vector Models and Indexes for School Timetables and After-School Scheduli
 slug: /en/industry/education-d001-c010-f004
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Vector Indexes | Evidence
-meta_description: School Timetables: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Retrieval for K-12 Scheduling Workflows
+meta_description: Engineering guide to FastGPT vector indexing, chunking tradeoffs, state machine behavior, and runtime verification for K-12 scheduling knowledge bases.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Scheduling Knowledge Bases, FastGPT Vector Indexing, defaultToken, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for School Timetables and After-School Scheduling: Find Supporting Evidence

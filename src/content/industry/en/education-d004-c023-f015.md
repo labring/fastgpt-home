@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Student Discipline and Appeals: Draft Materi
 slug: /en/industry/education-d004-c023-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Retrieval | Handover
-meta_description: Student Appeals: review retrieval for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval Architecture for Disciplinary Appeals
+meta_description: Field conflicts, hybrid recall tuning, and private deployment boundaries for FastGPT retrieval across disciplinary decisions, appeals, and review opinions.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Records, FastGPT RAG Retrieval, similarity, searchMode, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Student Discipline and Appeals: Draft Materials and Hand Over Responsibilities

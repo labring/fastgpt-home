@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Project Task Agreement Signing: Compa
 slug: /en/industry/education-d002-c058-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Workflows | Checks
-meta_description: Research Agreements: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Task Book Signing
+meta_description: Engineering guide for field-level conflict detection across heterogeneous research project documents using FastGPT DAG orchestration, with type contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Book Signing, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Project Task Agreement Signing: Compare Documents and Locate Differences

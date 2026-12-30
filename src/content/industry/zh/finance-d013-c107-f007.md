@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c107-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电力融资日报的工作流编排
-meta_description: 电力融资日报的工作流编排：电力融资日报的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 电力、融资日报、工作流编排
+meta_title: 电力融资日报：FastGPT工作流编排
+meta_description: 围绕调度日志、交易成交单、运维台账与政策研报，拆解FastGPT DAG编排、variables契约、人工分支及异常报文核验，降低融资日报数据冲突与合规风险。
+keywords: FastGPT, 电力, 融资日报, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: HTTP Integrations for Degree Awards and Certificate Information Reporting
 slug: /en/industry/education-d006-c026-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | HTTP | Progress
-meta_description: Degree Certificates: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes for Degree Conferral Reporting
+meta_description: Field-level constraints, pagination and timeout trade-offs, and log-based verification for degree conferral reporting through FastGPT HTTP request nodes.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral Reporting over FastGPT HTTP Request, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Degree Awards and Certificate Information Reporting: Track Progress and Check Statistics

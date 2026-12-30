@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c148-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Hotel and Catering Revenue Rate
-meta_description: Sharing and Embedding for Hotel and Catering Revenue Rate Data
+meta_title: FastGPT Hotel F&B Yield: Sharing, Embedding, Data Governance
+meta_description: Production architecture guide for FastGPT deployments serving hotel F&B revenue yield workflows: cross-source data alignment, shareId and customUid release.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Hotel F&B Revenue Yield, FastGPT Share & Web Embed, customUid, chatId, enterprise RAG
 ---
 
 # Sharing and Embedding for Hotel and Catering Revenue Rate Data

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c091-f005
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Consumer
-meta_description: Multi-turn Dialogue and Prompt Engineering for Consumer Building Materials Intelligent Due Diligence Reports
+meta_title: FastGPT Multi-Turn Prompts for Consumer Building Materials
+meta_description: Covers FastGPT multi-turn prompts for Consumer Building Materials, detailing messages and chatId trade-offs, deployment boundaries, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Consumer Building Materials Intelligent Due Diligence Workflows, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Consumer Building Materials Intelligent Due Diligence Reports

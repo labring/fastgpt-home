@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的部署运维与应用交接：�
 slug: /zh/industry/education-d010-c027-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜会话记录·运维交接
-meta_description: 围绕高校就业签约与毕业去向统计的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校就业签约与毕：对话日志审计实操
+meta_description: 高校就业签约与毕业去向统计的部署运维与应用交接中，对话日志与审计需应对多源单据核验与报文定位。FastGPT 按 chatId 分页拉取会话明细。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 部署运维与应用交接, FastGPT对话日志审计, chatId, responseChatItemId
 ---
 
 # 高校就业签约与毕业去向统计的部署运维与应用交接：日志审计

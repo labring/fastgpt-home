@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational Training Subsidy Applications: Dr
 slug: /en/industry/education-d004-c037-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Retrieval | Handover
-meta_description: Training Subsidies: review retrieval for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Vocational Subsidy Drafting
+meta_description: FastGPT retrieval architecture for vocational training subsidy drafting: cross-table field conflicts, multi-path recall merging, budget clipping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Application Drafting, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational Training Subsidy Applications: Draft Materials and Hand Over Responsibilities

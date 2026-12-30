@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c115-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 种植业财报分析的工具调用与插件
-meta_description: 种植业财报分析的工具调用与插件：种植业财报分析的工具调用与插件，涵盖配置与验证建议
-keywords: 种植业、财报分析与报告生成、工具调用与插件
+meta_title: 种植业财报分析报告生成：FastGPT工具调用插件
+meta_description: 拆解农情周报跨页表头、扫描报送表、期货库存错位与废止政策召回，说明FastGPT工作流functionCall、必填主键、沙盒插件及鉴权集成的工程权衡与日志核验。
+keywords: FastGPT, 种植业, 财报分析与报告生成, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

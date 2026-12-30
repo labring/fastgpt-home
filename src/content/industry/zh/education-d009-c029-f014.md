@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的多语资料与术语处理：模�
 slug: /zh/industry/education-d009-c029-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜模型配置·多语术语
-meta_description: 围绕职业院校人才培养方案制定的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校人才培养：模型接入配置实操
+meta_description: 聚焦人才培养方案与岗位能力分析表的多语术语处理，拆解FastGPT五类模型绑定、maxContext与toolChoice权衡、向量索引重建边界，并给出日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 多语资料与术语处理, FastGPT模型接入配置, maxContext, quoteMaxToken
 ---
 
 # 职业院校人才培养方案制定的多语资料与术语处理：模型接入与配置

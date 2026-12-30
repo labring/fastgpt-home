@@ -932,7 +932,7 @@ test('HTML CLI does not treat business revision copy as an editorial label', () 
   withFixture(
     {
       'index.html':
-        '<html><head><meta name="description" content="Program Revision: review context &amp; tokens"></head><body><p>Program Revision: review context &amp; tokens</p><script>{"description":"Program Revision: review context &amp; tokens"}</script></body></html>'
+        '<html><head><meta name="description" content="Workflow for curriculum revision: review context &amp; tokens"></head><body><p>Program Revision: review context &amp; tokens</p><script>{"description":"Program Revision: review context &amp; tokens"}</script></body></html>'
     },
     (root) => {
       const result = spawnSync(

@@ -12,7 +12,7 @@ const IO_PREFIXED_LOCALES = getPublishedLocaleCodes('io').filter(
 );
 const PREVIEW_FALLBACK_LOCALES = getPublishedLocaleCodes('preview');
 
-function readObjectKeys(rootDir, relativePath, variableName) {
+function readObjectLiteral(rootDir, relativePath, variableName) {
   const filePath = path.join(rootDir, relativePath);
   const source = fs.readFileSync(filePath, 'utf8');
   const ts = require('typescript');
@@ -35,20 +35,92 @@ function readObjectKeys(rootDir, relativePath, variableName) {
         throw new Error(`${variableName} in ${relativePath} must be an object literal`);
       }
 
-      return initializer.properties.map((property) => {
-        if (!ts.isPropertyAssignment(property)) {
-          throw new Error(`Unsupported property in ${variableName} from ${relativePath}`);
-        }
-        const { name } = property;
-        if (ts.isStringLiteral(name) || ts.isNumericLiteral(name) || ts.isIdentifier(name)) {
-          return name.text;
-        }
-        throw new Error(`Unsupported property name in ${relativePath}`);
-      });
+      return { ts, initializer };
     }
   }
 
   throw new Error(`Missing ${variableName} in ${relativePath}`);
+}
+
+function getPropertyNameText(ts, name, relativePath) {
+  if (ts.isStringLiteral(name) || ts.isNumericLiteral(name) || ts.isIdentifier(name)) {
+    return name.text;
+  }
+  throw new Error(`Unsupported property name in ${relativePath}`);
+}
+
+function readObjectKeys(rootDir, relativePath, variableName) {
+  const { ts, initializer } = readObjectLiteral(rootDir, relativePath, variableName);
+  return initializer.properties.map((property) => {
+    if (!ts.isPropertyAssignment(property)) {
+      throw new Error(`Unsupported property in ${variableName} from ${relativePath}`);
+    }
+    return getPropertyNameText(ts, property.name, relativePath);
+  });
+}
+
+function readLegacyFaqQuestions(rootDir) {
+  const relativePath = 'src/faq/en.ts';
+  const { ts, initializer } = readObjectLiteral(rootDir, relativePath, 'faq');
+  return initializer.properties.map((property) => {
+    if (!ts.isPropertyAssignment(property) || !ts.isObjectLiteralExpression(property.initializer)) {
+      throw new Error(`Unsupported FAQ entry in ${relativePath}`);
+    }
+    const slug = getPropertyNameText(ts, property.name, relativePath);
+    let question = null;
+    for (const field of property.initializer.properties) {
+      if (!ts.isPropertyAssignment(field)) continue;
+      if (getPropertyNameText(ts, field.name, relativePath) !== 'Question') continue;
+      if (
+        ts.isStringLiteral(field.initializer) ||
+        ts.isNoSubstitutionTemplateLiteral(field.initializer)
+      ) {
+        question = field.initializer.text;
+        break;
+      }
+    }
+    if (typeof question !== 'string' || !question.trim()) {
+      throw new Error(`Missing Question for FAQ entry ${slug} in ${relativePath}`);
+    }
+    return { slug, question };
+  });
+}
+
+function normalizeFaqSlugStem(value) {
+  return String(value)
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+function deriveLegacyFiveWordFaqAliases(entries) {
+  const counts = new Map();
+  const candidates = [];
+
+  for (const { slug, question } of entries) {
+    if (typeof slug !== 'string' || !slug || typeof question !== 'string') continue;
+    const words = question.trim().replace(/\?+$/, '').split(/\s+/).filter(Boolean);
+    if (!words.length) continue;
+    const fiveWordKey = words.slice(0, 5).join('-').toLowerCase();
+    if (!fiveWordKey || fiveWordKey.includes('/')) continue;
+    counts.set(fiveWordKey, (counts.get(fiveWordKey) || 0) + 1);
+    candidates.push({ fiveWordKey, slug });
+  }
+
+  const aliases = new Map();
+  for (const { fiveWordKey, slug } of candidates) {
+    if (counts.get(fiveWordKey) !== 1) continue;
+    const normalizedPrefix = normalizeFaqSlugStem(fiveWordKey);
+    const normalizedSlug = slug.toLowerCase();
+    if (
+      !normalizedPrefix ||
+      (normalizedSlug !== normalizedPrefix && !normalizedSlug.startsWith(`${normalizedPrefix}-`))
+    ) {
+      continue;
+    }
+    aliases.set(fiveWordKey, slug);
+  }
+  return aliases;
 }
 
 function getPublishedFaqIds(rootDir) {
@@ -433,6 +505,16 @@ function buildLegacyFaqMaps(rootDir, env = process.env) {
     }
   }
 
+  const derivedLegacyAliases = deriveLegacyFiveWordFaqAliases(readLegacyFaqQuestions(rootDir));
+  for (const [sourceKey, targetSlug] of derivedLegacyAliases) {
+    if (cnPublished.has(targetSlug) && !cnFaqMap.has(sourceKey)) {
+      cnFaqMap.set(sourceKey, `${cnUrl}/faq/${encodeURIComponent(targetSlug)}`);
+    }
+    if (enPublished.has(targetSlug) && !enFaqMap.has(sourceKey)) {
+      enFaqMap.set(sourceKey, `${ioUrl}/faq/${encodeURIComponent(targetSlug)}`);
+    }
+  }
+
   return { cnUrl, ioUrl, cnFaqMap, enFaqMap, cnPublishedPaths, ioPublishedPaths };
 }
 
@@ -532,6 +614,35 @@ function writeCloudflareWorker(
   const legacyRuntimeLogic = noindex
     ? ''
     : `
+    const notFound = async () => {
+      const notFoundUrl = new URL('/404', url);
+      const notFoundAsset = await env.ASSETS.fetch(new Request(notFoundUrl, request));
+      return new Response(notFoundAsset.body, {
+        status: 404,
+        statusText: 'Not Found',
+        headers: notFoundAsset.headers
+      });
+    };
+
+    const decodeLegacyFaqSlug = (rawSlug) => {
+      const strippedSlug = rawSlug.replace(/(?:%3f)+$/i, '');
+      const hasTrailingQuestionMark = strippedSlug !== rawSlug;
+      let decodedSlug = strippedSlug;
+      try {
+        decodedSlug = decodeURIComponent(strippedSlug);
+      } catch {
+        // Preserve the stripped raw slug when percent escapes are malformed.
+      }
+      if (/%2f/i.test(strippedSlug) || decodedSlug.includes('/')) {
+        return null;
+      }
+      return {
+        decodedSlug,
+        slugLower: decodedSlug.toLowerCase(),
+        hasTrailingQuestionMark
+      };
+    };
+
     const zhRootMatch = url.pathname.match(/^\\/zh(?:-(?:cn|hans|sg))?\\/?$/i);
     if (zhRootMatch) {
       const redirectUrl = new URL('/', cnOrigin);
@@ -546,11 +657,14 @@ function writeCloudflareWorker(
         const subPath = '/' + rawRest;
         const zhFaqMatch = subPath.match(/^\\/faq\\/([^/]+)$/i);
         if (zhFaqMatch) {
-          const normalizedSlug = zhFaqMatch[1].replace(/(?:%3f)+$/i, '').toLowerCase();
-          const targetUrl = legacyCnFaqTargets.get(normalizedSlug) || \`\${cnOrigin}/faq\`;
-          const redirectUrl = new URL(targetUrl);
-          redirectUrl.search = url.search;
-          return Response.redirect(redirectUrl, 301);
+          const decoded = decodeLegacyFaqSlug(zhFaqMatch[1]);
+          if (decoded) {
+            const targetUrl = legacyCnFaqTargets.get(decoded.slugLower) || \`\${cnOrigin}/faq\`;
+            const redirectUrl = new URL(targetUrl);
+            redirectUrl.search = url.search;
+            return Response.redirect(redirectUrl, 301);
+          }
+          return notFound();
         }
         if (publishedCnPaths.has(subPath)) {
           const redirectUrl = new URL(subPath, cnOrigin);
@@ -559,29 +673,24 @@ function writeCloudflareWorker(
         }
       }
       // Unpublished /zh* routes return a local 404 rather than chaining 301 -> 404 or serving English copy.
-      const notFoundUrl = new URL('/404', url);
-      const notFoundAsset = await env.ASSETS.fetch(new Request(notFoundUrl, request));
-      return new Response(notFoundAsset.body, {
-        status: 404,
-        statusText: 'Not Found',
-        headers: notFoundAsset.headers
-      });
+      return notFound();
     }
 
     const legacyFaqMatch = url.pathname.match(/^\\/(?:(en|ja)\\/)?faq\\/([^/]+?)\\/?$/i);
     if (legacyFaqMatch) {
       const prefixLocale = legacyFaqMatch[1];
-      const rawSlug = legacyFaqMatch[2];
-      const strippedSlug = rawSlug.replace(/(?:%3f)+$/i, '');
-      const hasTrailingQuestionMark = strippedSlug !== rawSlug;
-      const slugLower = strippedSlug.toLowerCase();
+      const decoded = decodeLegacyFaqSlug(legacyFaqMatch[2]);
+      if (!decoded) {
+        return notFound();
+      }
+      const { decodedSlug, slugLower, hasTrailingQuestionMark } = decoded;
       if (prefixLocale) {
         const targetUrl = legacyEnFaqTargets.get(slugLower) || \`\${ioOrigin}/faq\`;
         const redirectUrl = new URL(targetUrl);
         redirectUrl.search = url.search;
         return Response.redirect(redirectUrl, 301);
       }
-      if (strippedSlug !== slugLower) {
+      if (decodedSlug !== slugLower) {
         const targetUrl = ${defaultFaqTargetsVar}.get(slugLower) || \`\${${defaultFaqOriginVar}}/faq\`;
         const redirectUrl = new URL(targetUrl);
         redirectUrl.search = url.search;
@@ -594,13 +703,7 @@ function writeCloudflareWorker(
           redirectUrl.search = url.search;
           return Response.redirect(redirectUrl, 301);
         }
-        const notFoundUrl = new URL('/404', url);
-        const notFoundAsset = await env.ASSETS.fetch(new Request(notFoundUrl, request));
-        return new Response(notFoundAsset.body, {
-          status: 404,
-          statusText: 'Not Found',
-          headers: notFoundAsset.headers
-        });
+        return notFound();
       }
     }
 
@@ -635,13 +738,7 @@ function writeCloudflareWorker(
           }
         }
       }
-      const notFoundUrl = new URL('/404', url);
-      const notFoundAsset = await env.ASSETS.fetch(new Request(notFoundUrl, request));
-      return new Response(notFoundAsset.body, {
-        status: 404,
-        statusText: 'Not Found',
-        headers: notFoundAsset.headers
-      });
+      return notFound();
     }
 `;
   const fallbackLocalePattern = (noindex ? PREVIEW_FALLBACK_LOCALES : IO_PREFIXED_LOCALES).join('|');
@@ -861,6 +958,7 @@ module.exports = {
   buildLegacyFaqMaps,
   buildPublishedCrossHostPaths,
   buildRedirects,
+  deriveLegacyFiveWordFaqAliases,
   getFaqRedirectProjection,
   getPublishedFaqIds,
   getTechIdentities,

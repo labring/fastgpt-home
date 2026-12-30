@@ -9,6 +9,7 @@ const { spawn, spawnSync } = require('node:child_process');
 const {
   buildLegacyFaqMaps,
   buildRedirects,
+  deriveLegacyFiveWordFaqAliases,
   parseNginxRedirectMap,
   parseWorkerRedirectMap,
   writeCloudflareWorker,
@@ -46,6 +47,120 @@ function httpGet(port, reqPath) {
     req.end();
   });
 }
+
+test('deriveLegacyFiveWordFaqAliases enforces uniqueness, stem prefixing, and authority precedence', () => {
+  const derived = deriveLegacyFiveWordFaqAliases([
+    {
+      slug: 'how-knowledge-bases-help-new-employees-get-up-to-speed-quickly',
+      question: 'How knowledge bases help new employees get up to speed quickly?'
+    },
+    {
+      slug: 'can-ai-analyze-competitors-marketing-strategies',
+      question: "Can AI analyze competitors' marketing strategies?"
+    },
+    {
+      slug: 'how-to-make-knowledge-q-a-more-interesting-with-ai',
+      question: 'How to make knowledge Q&A more interesting with AI?'
+    },
+    {
+      slug: 'what-is-rlhf-reinforcement-learning-from-human-feedback-training',
+      question: 'What is RLHF (Reinforcement Learning from Human Feedback) training?'
+    },
+    {
+      slug: 'how-to-isolate-development-testing-and-production-environments-for-ai-agents',
+      question: 'How to isolate development, testing, and production environments for AI agents?'
+    },
+    {
+      slug: 'how-ai-reduces-doctors-paperwork',
+      question: "How AI reduces doctors' paperwork?"
+    },
+    // Colliding 5-word prefixes must both be excluded.
+    {
+      slug: 'how-teams-adopt-ai-workflows-for-support',
+      question: 'How teams adopt AI workflows for support?'
+    },
+    {
+      slug: 'how-teams-adopt-ai-workflows-for-sales',
+      question: 'How teams adopt AI workflows for sales?'
+    },
+    // Drifted question wording or partial-word boundary must be excluded.
+    {
+      slug: 'what-is-the-biggest-difference',
+      question: 'What is the main difference between AI platforms and legacy tools?'
+    },
+    {
+      slug: 'how-to-use-ai-forecasting-in-retail',
+      question: 'How to use AI for forecasting in retail?'
+    }
+  ]);
+
+  assert.equal(
+    derived.get('how-knowledge-bases-help-new'),
+    'how-knowledge-bases-help-new-employees-get-up-to-speed-quickly'
+  );
+  assert.equal(
+    derived.get("can-ai-analyze-competitors'-marketing"),
+    'can-ai-analyze-competitors-marketing-strategies'
+  );
+  assert.equal(
+    derived.get('how-to-make-knowledge-q&a'),
+    'how-to-make-knowledge-q-a-more-interesting-with-ai'
+  );
+  assert.equal(
+    derived.get('what-is-rlhf-(reinforcement-learning'),
+    'what-is-rlhf-reinforcement-learning-from-human-feedback-training'
+  );
+  assert.equal(
+    derived.get('how-to-isolate-development,-testing,'),
+    'how-to-isolate-development-testing-and-production-environments-for-ai-agents'
+  );
+  assert.equal(
+    derived.get("how-ai-reduces-doctors'-paperwork"),
+    'how-ai-reduces-doctors-paperwork'
+  );
+  assert.equal(derived.has('how-teams-adopt-ai-workflows'), false);
+  assert.equal(derived.has('what-is-the-main-difference'), false);
+  assert.equal(derived.has('how-to-use-ai-for'), false);
+
+  const { cnFaqMap, enFaqMap } = buildLegacyFaqMaps(ROOT);
+  for (const [legacyKey, targetSlug] of [
+    ['how-knowledge-bases-help-new', 'how-knowledge-bases-help-new-employees-get-up-to-speed-quickly'],
+    ['can-ai-transform-customer-suggestions', 'can-ai-transform-customer-suggestions-into-r-d-tasks'],
+    ['is-zero-shot-learning-highly-dependent', 'is-zero-shot-learning-highly-dependent-on-large-models'],
+    ["can-ai-analyze-competitors'-marketing", 'can-ai-analyze-competitors-marketing-strategies'],
+    ["how-ai-improves-teachers'-teaching", 'how-ai-improves-teachers-teaching-experience'],
+    ['how-to-make-knowledge-q&a', 'how-to-make-knowledge-q-a-more-interesting-with-ai'],
+    ["what-problems-can-the-company's", 'what-problems-can-the-company-s-internal-knowledge-base-solve'],
+    ['what-is-rlhf-(reinforcement-learning', 'what-is-rlhf-reinforcement-learning-from-human-feedback-training'],
+    [
+      'how-to-isolate-development,-testing,',
+      'how-to-isolate-development-testing-and-production-environments-for-ai-agents'
+    ]
+  ]) {
+    assert.equal(cnFaqMap.get(legacyKey), `https://fastgpt.cn/faq/${targetSlug}`, `cnFaqMap ${legacyKey}`);
+    assert.equal(enFaqMap.get(legacyKey), `https://fastgpt.io/faq/${targetSlug}`, `enFaqMap ${legacyKey}`);
+  }
+  for (const driftedKey of [
+    'what-is-the-main-difference',
+    'what-is-the-main-challenge',
+    'can-ai-discover-potential-popular',
+    'can-ai-select-the-highly',
+    'can-ai-recommend-recommended-practices',
+    'how-to-well-adapt-ai'
+  ]) {
+    assert.equal(cnFaqMap.has(driftedKey), false, `drifted cnFaqMap ${driftedKey}`);
+    assert.equal(enFaqMap.has(driftedKey), false, `drifted enFaqMap ${driftedKey}`);
+  }
+  // Colliding prefixes with explicit url-alias-authority.json records keep their authoritative target.
+  assert.equal(
+    enFaqMap.get('how-to-make-ai-write'),
+    'https://fastgpt.io/faq/how-to-make-ai-write-attractive-titles'
+  );
+  assert.equal(
+    cnFaqMap.get('how-to-make-ai-write'),
+    'https://fastgpt.cn/faq/how-to-make-ai-write-attractive-titles'
+  );
+});
 
 test('Cloudflare Worker enforces .io/zh* 301s, /wiki 301, and legacy uppercase/prefixed FAQ 301s', async () => {
   const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'fastgpt-p0-worker-'));
@@ -200,7 +315,78 @@ test('Cloudflare Worker enforces .io/zh* 301s, /wiki 301, and legacy uppercase/p
       ['/zh/faq/Non-Existent-Legacy-Slug', 'https://fastgpt.cn/faq'],
       ['/zh/faq/Non-Existent-Legacy-Slug%3F', 'https://fastgpt.cn/faq'],
       ['/zh-hans/faq/Non-Existent-Legacy-Slug%3f', 'https://fastgpt.cn/faq'],
-      ['/faq/Non-Existent-Upper-Slug%3F', 'https://fastgpt.io/faq']
+      ['/faq/Non-Existent-Upper-Slug%3F', 'https://fastgpt.io/faq'],
+      [
+        '/faq/How-knowledge-bases-help-new?utm_source=test',
+        'https://fastgpt.io/faq/how-knowledge-bases-help-new-employees-get-up-to-speed-quickly?utm_source=test'
+      ],
+      [
+        '/zh/faq/Can-AI-transform-customer-suggestions?utm_source=test',
+        'https://fastgpt.cn/faq/can-ai-transform-customer-suggestions-into-r-d-tasks?utm_source=test'
+      ],
+      [
+        '/en/faq/Is-zero-shot-learning-highly-dependent?utm_source=test',
+        'https://fastgpt.io/faq/is-zero-shot-learning-highly-dependent-on-large-models?utm_source=test'
+      ],
+      [
+        "/faq/Can-AI-analyze-competitors'-marketing?utm_source=test",
+        'https://fastgpt.io/faq/can-ai-analyze-competitors-marketing-strategies?utm_source=test'
+      ],
+      [
+        '/faq/Can-AI-analyze-competitors%27-marketing?utm_source=test',
+        'https://fastgpt.io/faq/can-ai-analyze-competitors-marketing-strategies?utm_source=test'
+      ],
+      [
+        "/ja/faq/How-AI-Improves-Teachers'-Teaching?utm_source=test",
+        'https://fastgpt.io/faq/how-ai-improves-teachers-teaching-experience?utm_source=test'
+      ],
+      [
+        '/ja/faq/How-AI-Improves-Teachers%27-Teaching?utm_source=test',
+        'https://fastgpt.io/faq/how-ai-improves-teachers-teaching-experience?utm_source=test'
+      ],
+      [
+        '/zh/faq/How-to-make-knowledge-Q%26A?utm_source=test',
+        'https://fastgpt.cn/faq/how-to-make-knowledge-q-a-more-interesting-with-ai?utm_source=test'
+      ],
+      [
+        '/zh/faq/How-to-make-knowledge-Q%26A%3F?utm_source=test',
+        'https://fastgpt.cn/faq/how-to-make-knowledge-q-a-more-interesting-with-ai?utm_source=test'
+      ],
+      [
+        '/en/faq/How-to-make-knowledge-Q%26A?utm_source=test',
+        'https://fastgpt.io/faq/how-to-make-knowledge-q-a-more-interesting-with-ai?utm_source=test'
+      ],
+      [
+        "/en/faq/What-problems-can-the-company's?utm_source=test",
+        'https://fastgpt.io/faq/what-problems-can-the-company-s-internal-knowledge-base-solve?utm_source=test'
+      ],
+      [
+        '/en/faq/What-problems-can-the-company%27s?utm_source=test',
+        'https://fastgpt.io/faq/what-problems-can-the-company-s-internal-knowledge-base-solve?utm_source=test'
+      ],
+      [
+        '/en/faq/What-problems-can-the-company%27s-internal-knowledge-base-solve?utm_source=test',
+        'https://fastgpt.io/faq/what-problems-can-the-company-s-internal-knowledge-base-solve?utm_source=test'
+      ],
+      [
+        '/faq/What-is-RLHF-(Reinforcement-Learning?utm_source=test',
+        'https://fastgpt.io/faq/what-is-rlhf-reinforcement-learning-from-human-feedback-training?utm_source=test'
+      ],
+      [
+        '/faq/What-is-RLHF-%28Reinforcement-Learning?utm_source=test',
+        'https://fastgpt.io/faq/what-is-rlhf-reinforcement-learning-from-human-feedback-training?utm_source=test'
+      ],
+      [
+        '/faq/How-to-isolate-development,-testing,?utm_source=test',
+        'https://fastgpt.io/faq/how-to-isolate-development-testing-and-production-environments-for-ai-agents?utm_source=test'
+      ],
+      [
+        '/faq/How-to-isolate-development%2C-testing%2C?utm_source=test',
+        'https://fastgpt.io/faq/how-to-isolate-development-testing-and-production-environments-for-ai-agents?utm_source=test'
+      ],
+      ['/faq/What-is-the-main-difference', 'https://fastgpt.io/faq'],
+      ['/en/faq/How-to-%ZZ', 'https://fastgpt.io/faq'],
+      ['/zh/faq/How-to-%ZZ', 'https://fastgpt.cn/faq']
     ];
 
     for (const [reqPath, expectedLocation] of redirectCases) {
@@ -265,13 +451,19 @@ test('Cloudflare Worker enforces .io/zh* 301s, /wiki 301, and legacy uppercase/p
     );
     assert.equal(canonicalFaqRes.status, 200);
 
-    // Lowercase non-existent FAQ (with or without trailing %3F/%3f) must remain real 404.
+    // Lowercase non-existent FAQ (with or without trailing %3F/%3f) and decoded-slash segments must remain real 404.
     for (const missingLowerPath of [
       '/faq/definitely-missing-lower-slug',
       '/faq/definitely-missing-lower-slug%3F',
       '/faq/definitely-missing-lower-slug%3f',
       '/faq/definitely-missing-lower-slug%3F/',
       '/faq/definitely-missing-lower-slug%3F?utm_source=test',
+      '/faq/definitely-missing-lower-slug%2C',
+      '/faq/definitely-missing-lower-slug%27',
+      '/faq/How-to-foo%2Fbar',
+      '/en/faq/How-to-foo%2Fbar',
+      '/zh/faq/How-to-foo%2Fbar',
+      '/ja/faq/How-to-foo%2Fbar',
       '/faq/%3F',
       '/faq/%3f'
     ]) {
@@ -382,6 +574,19 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
       path.join(outDir, 'faq', 'what-does-llm-mean.html'),
       '<h1>Canonical LLM FAQ</h1>'
     );
+    for (const faqSlug of [
+      'how-knowledge-bases-help-new-employees-get-up-to-speed-quickly',
+      'can-ai-transform-customer-suggestions-into-r-d-tasks',
+      'can-ai-analyze-competitors-marketing-strategies',
+      'how-to-make-knowledge-q-a-more-interesting-with-ai',
+      'what-is-rlhf-reinforcement-learning-from-human-feedback-training',
+      'how-to-isolate-development-testing-and-production-environments-for-ai-agents'
+    ]) {
+      fs.writeFileSync(
+        path.join(outDir, 'faq', `${faqSlug}.html`),
+        `<h1>Canonical ${faqSlug}</h1>`
+      );
+    }
 
     const { cnRedirects } = buildRedirects(ROOT);
     const legacyFaqMaps = buildLegacyFaqMaps(ROOT);
@@ -666,7 +871,68 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
       ['/en/faq/Deleted-Historical-Slug', 'https://fastgpt.io/faq'],
       ['/en/faq/Non-Existent-Legacy-Slug%3F', 'https://fastgpt.io/faq'],
       ['/ja/faq/Non-Existent-Legacy-Slug%3F', 'https://fastgpt.io/faq'],
-      ['/faq/Non-Existent-Upper-Slug%3F', 'https://fastgpt.cn/faq']
+      ['/faq/Non-Existent-Upper-Slug%3F', 'https://fastgpt.cn/faq'],
+      [
+        '/faq/How-knowledge-bases-help-new?utm_source=test',
+        'https://fastgpt.cn/faq/how-knowledge-bases-help-new-employees-get-up-to-speed-quickly?utm_source=test'
+      ],
+      [
+        '/zh/faq/Can-AI-transform-customer-suggestions?utm_source=test',
+        'https://fastgpt.cn/faq/can-ai-transform-customer-suggestions-into-r-d-tasks?utm_source=test'
+      ],
+      [
+        '/en/faq/Is-zero-shot-learning-highly-dependent?utm_source=test',
+        'https://fastgpt.io/faq/is-zero-shot-learning-highly-dependent-on-large-models?utm_source=test'
+      ],
+      [
+        "/faq/Can-AI-analyze-competitors'-marketing?utm_source=test",
+        'https://fastgpt.cn/faq/can-ai-analyze-competitors-marketing-strategies?utm_source=test'
+      ],
+      [
+        '/faq/Can-AI-analyze-competitors%27-marketing?utm_source=test',
+        'https://fastgpt.cn/faq/can-ai-analyze-competitors-marketing-strategies?utm_source=test'
+      ],
+      [
+        "/ja/faq/How-AI-Improves-Teachers'-Teaching?utm_source=test",
+        'https://fastgpt.io/faq/how-ai-improves-teachers-teaching-experience?utm_source=test'
+      ],
+      [
+        '/ja/faq/How-AI-Improves-Teachers%27-Teaching?utm_source=test',
+        'https://fastgpt.io/faq/how-ai-improves-teachers-teaching-experience?utm_source=test'
+      ],
+      [
+        '/zh/faq/How-to-make-knowledge-Q%26A?utm_source=test',
+        'https://fastgpt.cn/faq/how-to-make-knowledge-q-a-more-interesting-with-ai?utm_source=test'
+      ],
+      [
+        '/en/faq/How-to-make-knowledge-Q%26A?utm_source=test',
+        'https://fastgpt.io/faq/how-to-make-knowledge-q-a-more-interesting-with-ai?utm_source=test'
+      ],
+      [
+        "/en/faq/What-problems-can-the-company's?utm_source=test",
+        'https://fastgpt.io/faq/what-problems-can-the-company-s-internal-knowledge-base-solve?utm_source=test'
+      ],
+      [
+        '/en/faq/What-problems-can-the-company%27s-internal-knowledge-base-solve?utm_source=test',
+        'https://fastgpt.io/faq/what-problems-can-the-company-s-internal-knowledge-base-solve?utm_source=test'
+      ],
+      [
+        '/faq/What-is-RLHF-(Reinforcement-Learning?utm_source=test',
+        'https://fastgpt.cn/faq/what-is-rlhf-reinforcement-learning-from-human-feedback-training?utm_source=test'
+      ],
+      [
+        '/faq/What-is-RLHF-%28Reinforcement-Learning?utm_source=test',
+        'https://fastgpt.cn/faq/what-is-rlhf-reinforcement-learning-from-human-feedback-training?utm_source=test'
+      ],
+      [
+        '/faq/How-to-isolate-development,-testing,?utm_source=test',
+        'https://fastgpt.cn/faq/how-to-isolate-development-testing-and-production-environments-for-ai-agents?utm_source=test'
+      ],
+      [
+        '/faq/How-to-isolate-development%2C-testing%2C?utm_source=test',
+        'https://fastgpt.cn/faq/how-to-isolate-development-testing-and-production-environments-for-ai-agents?utm_source=test'
+      ],
+      ['/faq/What-is-the-main-difference', 'https://fastgpt.cn/faq']
     ];
     for (const [reqPath, expectedLocation] of nginxRedirectCases) {
       const res = await httpGet(port, reqPath);
@@ -718,6 +984,11 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
       '/faq/definitely-missing-lower-slug%3f',
       '/faq/definitely-missing-lower-slug%3F/',
       '/faq/definitely-missing-lower-slug%3F?utm_source=test',
+      '/faq/definitely-missing-lower-slug%2C',
+      '/faq/definitely-missing-lower-slug%27',
+      '/faq/How-to-foo%2Fbar',
+      '/en/faq/How-to-foo%2Fbar',
+      '/zh/faq/How-to-foo%2Fbar',
       '/faq/%3F',
       '/faq/%3f'
     ]) {

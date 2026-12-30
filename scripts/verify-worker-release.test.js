@@ -367,6 +367,15 @@ test('Generated IO Worker redirects /zh* to fastgpt.cn and limits fallback to pu
   try {
     const projectRoot = path.join(__dirname, '..');
     fs.writeFileSync(path.join(fixture.outDir, 'price.html'), '<h1>Pricing</h1>');
+    fs.mkdirSync(path.join(fixture.outDir, 'faq'), { recursive: true });
+    fs.writeFileSync(
+      path.join(fixture.outDir, 'faq', 'how-to-check-the-number.html'),
+      '<h1>Canonical FAQ</h1>'
+    );
+    fs.writeFileSync(
+      path.join(fixture.outDir, 'faq', 'how-to-check-the-number.txt'),
+      'Canonical FAQ RSC'
+    );
     const { ioRedirects } = buildRedirects(projectRoot);
     const legacyFaqMaps = buildLegacyFaqMaps(projectRoot);
     writeCloudflareWorker(fixture.outDir, ioRedirects, false, { source: 'test' }, legacyFaqMaps);
@@ -530,6 +539,12 @@ test('Generated IO Worker redirects /zh* to fastgpt.cn and limits fallback to pu
       '/faq/definitely-missing-lower-slug%3f',
       '/faq/definitely-missing-lower-slug%3F/',
       '/faq/definitely-missing-lower-slug%2C',
+      '/faq/definitely-missing-lower-slug%2c',
+      '/faq/definitely-missing-lower-slug,',
+      '/faq/definitely-missing-lower-slug&',
+      '/faq/definitely-missing-lower-slug%27',
+      '/faq/definitely-missing-lower-slug%28',
+      '/faq/definitely-missing-lower-slug%zz',
       '/faq/How-to-foo%2Fbar',
       '/en/faq/How-to-foo%2Fbar',
       '/zh/faq/How-to-foo%2Fbar',
@@ -541,6 +556,18 @@ test('Generated IO Worker redirects /zh* to fastgpt.cn and limits fallback to pu
       });
       assert.equal(missingRes.status, 404, `${missingRoute} status`);
       assert.equal(missingRes.headers.get('location'), null, `${missingRoute} location`);
+    }
+
+    for (const [canonicalRoute, expectedBody] of [
+      ['/faq/how-to-check-the-number', '<h1>Canonical FAQ</h1>'],
+      ['/faq/how-to-check-the-number.txt', 'Canonical FAQ RSC']
+    ]) {
+      const canonicalRes = await fetch(`http://127.0.0.1:${port}${canonicalRoute}`, {
+        redirect: 'manual',
+        signal: AbortSignal.timeout(5_000)
+      });
+      assert.equal(canonicalRes.status, 200, `${canonicalRoute} status`);
+      assert.equal(await canonicalRes.text(), expectedBody, `${canonicalRoute} body`);
     }
 
     const fallback = await fetch(`http://127.0.0.1:${port}/ja/price?source=worker-release`, {

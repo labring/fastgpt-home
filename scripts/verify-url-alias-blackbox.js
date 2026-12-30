@@ -522,6 +522,8 @@ async function verifyLegacyFaqRedirects(
     '/faq/definitely-missing-lower-slug%3f',
     '/faq/definitely-missing-lower-slug%3F/',
     '/faq/definitely-missing-lower-slug%2C',
+    '/faq/definitely-missing-lower-slug%2c',
+    '/faq/definitely-missing-lower-slug%27',
     '/faq/How-to-foo%2Fbar'
   ]) {
     const missingFaqResponse = await requestLocal(surface.port, missingFaqRoute);

@@ -102,7 +102,13 @@ function deriveLegacyFiveWordFaqAliases(entries) {
     const words = question.trim().replace(/\?+$/, '').split(/\s+/).filter(Boolean);
     if (!words.length) continue;
     const fiveWordKey = words.slice(0, 5).join('-').toLowerCase();
-    if (!fiveWordKey || fiveWordKey.includes('/')) continue;
+    if (
+      fiveWordKey.includes('/') ||
+      fiveWordKey.includes('?') ||
+      fiveWordKey.startsWith('~')
+    ) {
+      continue;
+    }
     counts.set(fiveWordKey, (counts.get(fiveWordKey) || 0) + 1);
     candidates.push({ fiveWordKey, slug });
   }
@@ -627,14 +633,14 @@ function writeCloudflareWorker(
     const decodeLegacyFaqSlug = (rawSlug) => {
       const strippedSlug = rawSlug.replace(/(?:%3f)+$/i, '');
       const hasTrailingQuestionMark = strippedSlug !== rawSlug;
+      if (/%2f/i.test(strippedSlug)) {
+        return null;
+      }
       let decodedSlug = strippedSlug;
       try {
         decodedSlug = decodeURIComponent(strippedSlug);
       } catch {
         // Preserve the stripped raw slug when percent escapes are malformed.
-      }
-      if (/%2f/i.test(strippedSlug) || decodedSlug.includes('/')) {
-        return null;
       }
       return {
         decodedSlug,
@@ -703,6 +709,9 @@ function writeCloudflareWorker(
           redirectUrl.search = url.search;
           return Response.redirect(redirectUrl, 301);
         }
+        return notFound();
+      }
+      if (encodeURIComponent(decodedSlug) !== legacyFaqMatch[2]) {
         return notFound();
       }
     }

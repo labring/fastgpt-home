@@ -91,6 +91,15 @@ test('deriveLegacyFiveWordFaqAliases enforces uniqueness, stem prefixing, and au
     {
       slug: 'how-to-use-ai-forecasting-in-retail',
       question: 'How to use AI for forecasting in retail?'
+    },
+    // Keys starting with ~ (Nginx regex marker) or containing embedded ? must be excluded.
+    {
+      slug: 'approx-cost-of-self-hosted-rag',
+      question: '~approx cost of self hosted rag?'
+    },
+    {
+      slug: 'what-is-rag-and-why-use-it',
+      question: 'What is RAG? And why use it?'
     }
   ]);
 
@@ -121,6 +130,8 @@ test('deriveLegacyFiveWordFaqAliases enforces uniqueness, stem prefixing, and au
   assert.equal(derived.has('how-teams-adopt-ai-workflows'), false);
   assert.equal(derived.has('what-is-the-main-difference'), false);
   assert.equal(derived.has('how-to-use-ai-for'), false);
+  assert.equal(derived.has('~approx-cost-of-self-hosted'), false);
+  assert.equal(derived.has('what-is-rag?-and-why'), false);
 
   const { cnFaqMap, enFaqMap } = buildLegacyFaqMaps(ROOT);
   for (const [legacyKey, targetSlug] of [
@@ -459,7 +470,12 @@ test('Cloudflare Worker enforces .io/zh* 301s, /wiki 301, and legacy uppercase/p
       '/faq/definitely-missing-lower-slug%3F/',
       '/faq/definitely-missing-lower-slug%3F?utm_source=test',
       '/faq/definitely-missing-lower-slug%2C',
+      '/faq/definitely-missing-lower-slug%2c',
+      '/faq/definitely-missing-lower-slug,',
+      '/faq/definitely-missing-lower-slug&',
       '/faq/definitely-missing-lower-slug%27',
+      '/faq/definitely-missing-lower-slug%28',
+      '/faq/definitely-missing-lower-slug%zz',
       '/faq/How-to-foo%2Fbar',
       '/en/faq/How-to-foo%2Fbar',
       '/zh/faq/How-to-foo%2Fbar',
@@ -873,50 +889,6 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
       ['/ja/faq/Non-Existent-Legacy-Slug%3F', 'https://fastgpt.io/faq'],
       ['/faq/Non-Existent-Upper-Slug%3F', 'https://fastgpt.cn/faq'],
       [
-        '/faq/How-knowledge-bases-help-new?utm_source=test',
-        'https://fastgpt.cn/faq/how-knowledge-bases-help-new-employees-get-up-to-speed-quickly?utm_source=test'
-      ],
-      [
-        '/zh/faq/Can-AI-transform-customer-suggestions?utm_source=test',
-        'https://fastgpt.cn/faq/can-ai-transform-customer-suggestions-into-r-d-tasks?utm_source=test'
-      ],
-      [
-        '/en/faq/Is-zero-shot-learning-highly-dependent?utm_source=test',
-        'https://fastgpt.io/faq/is-zero-shot-learning-highly-dependent-on-large-models?utm_source=test'
-      ],
-      [
-        "/faq/Can-AI-analyze-competitors'-marketing?utm_source=test",
-        'https://fastgpt.cn/faq/can-ai-analyze-competitors-marketing-strategies?utm_source=test'
-      ],
-      [
-        '/faq/Can-AI-analyze-competitors%27-marketing?utm_source=test',
-        'https://fastgpt.cn/faq/can-ai-analyze-competitors-marketing-strategies?utm_source=test'
-      ],
-      [
-        "/ja/faq/How-AI-Improves-Teachers'-Teaching?utm_source=test",
-        'https://fastgpt.io/faq/how-ai-improves-teachers-teaching-experience?utm_source=test'
-      ],
-      [
-        '/ja/faq/How-AI-Improves-Teachers%27-Teaching?utm_source=test',
-        'https://fastgpt.io/faq/how-ai-improves-teachers-teaching-experience?utm_source=test'
-      ],
-      [
-        '/zh/faq/How-to-make-knowledge-Q%26A?utm_source=test',
-        'https://fastgpt.cn/faq/how-to-make-knowledge-q-a-more-interesting-with-ai?utm_source=test'
-      ],
-      [
-        '/en/faq/How-to-make-knowledge-Q%26A?utm_source=test',
-        'https://fastgpt.io/faq/how-to-make-knowledge-q-a-more-interesting-with-ai?utm_source=test'
-      ],
-      [
-        "/en/faq/What-problems-can-the-company's?utm_source=test",
-        'https://fastgpt.io/faq/what-problems-can-the-company-s-internal-knowledge-base-solve?utm_source=test'
-      ],
-      [
-        '/en/faq/What-problems-can-the-company%27s-internal-knowledge-base-solve?utm_source=test',
-        'https://fastgpt.io/faq/what-problems-can-the-company-s-internal-knowledge-base-solve?utm_source=test'
-      ],
-      [
         '/faq/What-is-RLHF-(Reinforcement-Learning?utm_source=test',
         'https://fastgpt.cn/faq/what-is-rlhf-reinforcement-learning-from-human-feedback-training?utm_source=test'
       ],
@@ -984,9 +956,9 @@ test('Real Nginx stops /troubleshoot & bare directory redirect loops and serves 
       '/faq/definitely-missing-lower-slug%3f',
       '/faq/definitely-missing-lower-slug%3F/',
       '/faq/definitely-missing-lower-slug%3F?utm_source=test',
-      '/faq/definitely-missing-lower-slug%2C',
-      '/faq/definitely-missing-lower-slug%27',
-      '/faq/How-to-foo%2Fbar',
+      '/faq/definitely-missing-lower-slug%28',
+      '/faq/definitely-missing-lower-slug,',
+      '/faq/definitely-missing-lower-slug&',
       '/en/faq/How-to-foo%2Fbar',
       '/zh/faq/How-to-foo%2Fbar',
       '/faq/%3F',

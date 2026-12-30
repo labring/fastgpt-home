@@ -375,14 +375,14 @@ async function verifyContainerPublication(surface, outDir) {
     fs.readFileSync(path.join(outDir, 'industry', 'finance-d001-c040-f001.html')),
     'Runtime bytes differ: /industry/finance-d001-c040-f001'
   );
-  await verifyLegacyFaqQuestionMarks(surface, outDir, {
+  await verifyLegacyFaqRedirects(surface, outDir, {
     defaultOrigin: 'https://fastgpt.cn',
     checkSecurityHeaders: true
   });
   console.log('[verify-url-alias-blackbox] container publication, 404 and security headers passed');
 }
 
-async function verifyLegacyFaqQuestionMarks(
+async function verifyLegacyFaqRedirects(
   surface,
   outDir,
   { defaultOrigin, checkSecurityHeaders = false }
@@ -426,6 +426,77 @@ async function verifyLegacyFaqQuestionMarks(
       '/zh/faq/Non-Existent-Legacy-Slug%3F',
       'https://fastgpt.cn/faq',
       defaultOrigin === 'https://fastgpt.cn' ? 'faq.html' : null
+    ],
+    [
+      '/faq/How-knowledge-bases-help-new?utm_source=qa',
+      `${defaultOrigin}/faq/how-knowledge-bases-help-new-employees-get-up-to-speed-quickly?utm_source=qa`,
+      path.join('faq', 'how-knowledge-bases-help-new-employees-get-up-to-speed-quickly.html')
+    ],
+    [
+      '/zh/faq/Can-AI-transform-customer-suggestions?utm_source=qa',
+      'https://fastgpt.cn/faq/can-ai-transform-customer-suggestions-into-r-d-tasks?utm_source=qa',
+      defaultOrigin === 'https://fastgpt.cn'
+        ? path.join('faq', 'can-ai-transform-customer-suggestions-into-r-d-tasks.html')
+        : null
+    ],
+    [
+      '/en/faq/Is-zero-shot-learning-highly-dependent?utm_source=qa',
+      'https://fastgpt.io/faq/is-zero-shot-learning-highly-dependent-on-large-models?utm_source=qa',
+      defaultOrigin === 'https://fastgpt.io'
+        ? path.join('faq', 'is-zero-shot-learning-highly-dependent-on-large-models.html')
+        : null
+    ],
+    [
+      "/faq/Can-AI-analyze-competitors'-marketing?utm_source=qa",
+      `${defaultOrigin}/faq/can-ai-analyze-competitors-marketing-strategies?utm_source=qa`,
+      path.join('faq', 'can-ai-analyze-competitors-marketing-strategies.html')
+    ],
+    [
+      '/faq/Can-AI-analyze-competitors%27-marketing?utm_source=qa',
+      `${defaultOrigin}/faq/can-ai-analyze-competitors-marketing-strategies?utm_source=qa`,
+      path.join('faq', 'can-ai-analyze-competitors-marketing-strategies.html')
+    ],
+    [
+      "/ja/faq/How-AI-Improves-Teachers'-Teaching?utm_source=qa",
+      'https://fastgpt.io/faq/how-ai-improves-teachers-teaching-experience?utm_source=qa',
+      defaultOrigin === 'https://fastgpt.io'
+        ? path.join('faq', 'how-ai-improves-teachers-teaching-experience.html')
+        : null
+    ],
+    [
+      '/ja/faq/How-AI-Improves-Teachers%27-Teaching?utm_source=qa',
+      'https://fastgpt.io/faq/how-ai-improves-teachers-teaching-experience?utm_source=qa',
+      defaultOrigin === 'https://fastgpt.io'
+        ? path.join('faq', 'how-ai-improves-teachers-teaching-experience.html')
+        : null
+    ],
+    [
+      '/zh/faq/How-to-make-knowledge-Q%26A?utm_source=qa',
+      'https://fastgpt.cn/faq/how-to-make-knowledge-q-a-more-interesting-with-ai?utm_source=qa',
+      defaultOrigin === 'https://fastgpt.cn'
+        ? path.join('faq', 'how-to-make-knowledge-q-a-more-interesting-with-ai.html')
+        : null
+    ],
+    [
+      '/en/faq/How-to-make-knowledge-Q%26A?utm_source=qa',
+      'https://fastgpt.io/faq/how-to-make-knowledge-q-a-more-interesting-with-ai?utm_source=qa',
+      defaultOrigin === 'https://fastgpt.io'
+        ? path.join('faq', 'how-to-make-knowledge-q-a-more-interesting-with-ai.html')
+        : null
+    ],
+    [
+      "/en/faq/What-problems-can-the-company's?utm_source=qa",
+      'https://fastgpt.io/faq/what-problems-can-the-company-s-internal-knowledge-base-solve?utm_source=qa',
+      defaultOrigin === 'https://fastgpt.io'
+        ? path.join('faq', 'what-problems-can-the-company-s-internal-knowledge-base-solve.html')
+        : null
+    ],
+    [
+      '/en/faq/What-problems-can-the-company%27s-internal-knowledge-base-solve?utm_source=qa',
+      'https://fastgpt.io/faq/what-problems-can-the-company-s-internal-knowledge-base-solve?utm_source=qa',
+      defaultOrigin === 'https://fastgpt.io'
+        ? path.join('faq', 'what-problems-can-the-company-s-internal-knowledge-base-solve.html')
+        : null
     ]
   ];
   for (const [route, location, file] of cases) {
@@ -449,7 +520,11 @@ async function verifyLegacyFaqQuestionMarks(
   for (const missingFaqRoute of [
     '/faq/definitely-missing-lower-slug%3F',
     '/faq/definitely-missing-lower-slug%3f',
-    '/faq/definitely-missing-lower-slug%3F/'
+    '/faq/definitely-missing-lower-slug%3F/',
+    '/faq/definitely-missing-lower-slug%2C',
+    '/faq/definitely-missing-lower-slug%2c',
+    '/faq/definitely-missing-lower-slug%27',
+    '/faq/How-to-foo%2Fbar'
   ]) {
     const missingFaqResponse = await requestLocal(surface.port, missingFaqRoute);
     assert.equal(missingFaqResponse.status, 404, missingFaqRoute);
@@ -530,7 +605,7 @@ async function main() {
     try {
       const checked = await verifySurface(surface, projection, 'fastgpt.io', true);
       if (!options.slice) {
-        await verifyLegacyFaqQuestionMarks(surface, options.outDir, {
+        await verifyLegacyFaqRedirects(surface, options.outDir, {
           defaultOrigin: 'https://fastgpt.io'
         });
       }

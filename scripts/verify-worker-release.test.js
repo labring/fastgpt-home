@@ -367,6 +367,15 @@ test('Generated IO Worker redirects /zh* to fastgpt.cn and limits fallback to pu
   try {
     const projectRoot = path.join(__dirname, '..');
     fs.writeFileSync(path.join(fixture.outDir, 'price.html'), '<h1>Pricing</h1>');
+    fs.mkdirSync(path.join(fixture.outDir, 'faq'), { recursive: true });
+    fs.writeFileSync(
+      path.join(fixture.outDir, 'faq', 'how-to-check-the-number.html'),
+      '<h1>Canonical FAQ</h1>'
+    );
+    fs.writeFileSync(
+      path.join(fixture.outDir, 'faq', 'how-to-check-the-number.txt'),
+      'Canonical FAQ RSC'
+    );
     const { ioRedirects } = buildRedirects(projectRoot);
     const legacyFaqMaps = buildLegacyFaqMaps(projectRoot);
     writeCloudflareWorker(fixture.outDir, ioRedirects, false, { source: 'test' }, legacyFaqMaps);
@@ -437,7 +446,53 @@ test('Generated IO Worker redirects /zh* to fastgpt.cn and limits fallback to pu
       [
         '/faq/what-does-knowledge-distillation-mean%3f?source=worker-release',
         '/faq/what-does-knowledge-distillation-mean?source=worker-release'
-      ]
+      ],
+      [
+        '/faq/How-knowledge-bases-help-new?source=worker-release',
+        '/faq/how-knowledge-bases-help-new-employees-get-up-to-speed-quickly?source=worker-release'
+      ],
+      [
+        '/en/faq/Is-zero-shot-learning-highly-dependent?source=worker-release',
+        '/faq/is-zero-shot-learning-highly-dependent-on-large-models?source=worker-release'
+      ],
+      [
+        "/faq/Can-AI-analyze-competitors'-marketing?source=worker-release",
+        '/faq/can-ai-analyze-competitors-marketing-strategies?source=worker-release'
+      ],
+      [
+        '/faq/Can-AI-analyze-competitors%27-marketing?source=worker-release',
+        '/faq/can-ai-analyze-competitors-marketing-strategies?source=worker-release'
+      ],
+      [
+        "/ja/faq/How-AI-Improves-Teachers'-Teaching?source=worker-release",
+        '/faq/how-ai-improves-teachers-teaching-experience?source=worker-release'
+      ],
+      [
+        '/ja/faq/How-AI-Improves-Teachers%27-Teaching?source=worker-release',
+        '/faq/how-ai-improves-teachers-teaching-experience?source=worker-release'
+      ],
+      [
+        '/en/faq/How-to-make-knowledge-Q%26A?source=worker-release',
+        '/faq/how-to-make-knowledge-q-a-more-interesting-with-ai?source=worker-release'
+      ],
+      [
+        "/en/faq/What-problems-can-the-company's?source=worker-release",
+        '/faq/what-problems-can-the-company-s-internal-knowledge-base-solve?source=worker-release'
+      ],
+      [
+        '/en/faq/What-problems-can-the-company%27s-internal-knowledge-base-solve?source=worker-release',
+        '/faq/what-problems-can-the-company-s-internal-knowledge-base-solve?source=worker-release'
+      ],
+      [
+        '/faq/What-is-RLHF-%28Reinforcement-Learning?source=worker-release',
+        '/faq/what-is-rlhf-reinforcement-learning-from-human-feedback-training?source=worker-release'
+      ],
+      [
+        '/faq/How-to-isolate-development%2C-testing%2C?source=worker-release',
+        '/faq/how-to-isolate-development-testing-and-production-environments-for-ai-agents?source=worker-release'
+      ],
+      ['/faq/What-is-the-main-difference', '/faq'],
+      ['/en/faq/How-to-%ZZ', '/faq']
     ]) {
       const faqRedirect = await fetch(`http://127.0.0.1:${port}${reqPath}`, {
         redirect: 'manual',
@@ -455,6 +510,14 @@ test('Generated IO Worker redirects /zh* to fastgpt.cn and limits fallback to pu
       [
         '/zh/faq/What-does-LLM-mean%3F?source=worker-release',
         'https://fastgpt.cn/faq/what-does-llm-mean?source=worker-release'
+      ],
+      [
+        '/zh/faq/Can-AI-transform-customer-suggestions?source=worker-release',
+        'https://fastgpt.cn/faq/can-ai-transform-customer-suggestions-into-r-d-tasks?source=worker-release'
+      ],
+      [
+        '/zh/faq/How-to-make-knowledge-Q%26A?source=worker-release',
+        'https://fastgpt.cn/faq/how-to-make-knowledge-q-a-more-interesting-with-ai?source=worker-release'
       ],
       ['/zh/faq/Non-Existent-Legacy-Slug%3F', 'https://fastgpt.cn/faq']
     ]) {
@@ -474,7 +537,18 @@ test('Generated IO Worker redirects /zh* to fastgpt.cn and limits fallback to pu
       '/fr/price?source=worker-release',
       '/faq/definitely-missing-lower-slug%3F',
       '/faq/definitely-missing-lower-slug%3f',
-      '/faq/definitely-missing-lower-slug%3F/'
+      '/faq/definitely-missing-lower-slug%3F/',
+      '/faq/definitely-missing-lower-slug%2C',
+      '/faq/definitely-missing-lower-slug%2c',
+      '/faq/definitely-missing-lower-slug,',
+      '/faq/definitely-missing-lower-slug&',
+      '/faq/definitely-missing-lower-slug%27',
+      '/faq/definitely-missing-lower-slug%28',
+      '/faq/definitely-missing-lower-slug%zz',
+      '/faq/How-to-foo%2Fbar',
+      '/en/faq/How-to-foo%2Fbar',
+      '/zh/faq/How-to-foo%2Fbar',
+      '/ja/faq/How-to-foo%2Fbar'
     ]) {
       const missingRes = await fetch(`http://127.0.0.1:${port}${missingRoute}`, {
         redirect: 'manual',
@@ -482,6 +556,18 @@ test('Generated IO Worker redirects /zh* to fastgpt.cn and limits fallback to pu
       });
       assert.equal(missingRes.status, 404, `${missingRoute} status`);
       assert.equal(missingRes.headers.get('location'), null, `${missingRoute} location`);
+    }
+
+    for (const [canonicalRoute, expectedBody] of [
+      ['/faq/how-to-check-the-number', '<h1>Canonical FAQ</h1>'],
+      ['/faq/how-to-check-the-number.txt', 'Canonical FAQ RSC']
+    ]) {
+      const canonicalRes = await fetch(`http://127.0.0.1:${port}${canonicalRoute}`, {
+        redirect: 'manual',
+        signal: AbortSignal.timeout(5_000)
+      });
+      assert.equal(canonicalRes.status, 200, `${canonicalRoute} status`);
+      assert.equal(await canonicalRes.text(), expectedBody, `${canonicalRoute} body`);
     }
 
     const fallback = await fetch(`http://127.0.0.1:${port}/ja/price?source=worker-release`, {

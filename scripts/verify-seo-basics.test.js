@@ -80,13 +80,11 @@ test('root layout scopes applicable-device to CN and wires optional search engin
 });
 
 test('apple touch icon ships a 180x180 PNG and configures metadata and cache headers', async () => {
-  const iconPath = path.join(ROOT, 'public/apple-touch-icon.png');
-  assert.equal(fs.existsSync(iconPath), true, 'public/apple-touch-icon.png must exist');
-
-  const metadata = await sharp(iconPath).metadata();
+  const metadata = await sharp(path.join(ROOT, 'public/apple-touch-icon.png')).metadata();
   assert.equal(metadata.format, 'png');
   assert.equal(metadata.width, 180);
   assert.equal(metadata.height, 180);
+  assert.equal(metadata.hasAlpha, false);
 
   const siteConfig = read('src/config/site.ts');
   assert.match(siteConfig, /icons:\s*\{[^}]*apple:\s*'\/apple-touch-icon\.png'/);
@@ -95,14 +93,14 @@ test('apple touch icon ships a 180x180 PNG and configures metadata and cache hea
   const headers = read('public/_headers');
   const catchAllMatch = headers.match(/\r?\n\/\*\r?\n/);
   const appleHeaderMatch = headers.match(
-    /\/apple-touch-icon\*\.png\r?\n\s+!\s+Cache-Control\r?\n\s+Cache-Control:\s*public, max-age=86400/
+    /\/apple-touch-icon\.png\r?\n\s+!\s+Cache-Control\r?\n\s+Cache-Control:\s*public, max-age=86400/
   );
   assert.ok(
     appleHeaderMatch,
-    'public/_headers must override Cache-Control for /apple-touch-icon*.png'
+    'public/_headers must override Cache-Control for /apple-touch-icon.png'
   );
   assert.ok(
     catchAllMatch && appleHeaderMatch.index > catchAllMatch.index,
-    '/apple-touch-icon*.png rule must follow /* so ! Cache-Control detaches the HTML policy'
+    '/apple-touch-icon.png rule must follow /* so ! Cache-Control detaches the HTML policy'
   );
 });

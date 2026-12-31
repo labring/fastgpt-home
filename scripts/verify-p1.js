@@ -247,6 +247,26 @@ async function verifyHeroAssets(rootHtml) {
       !rootHtml.includes(`kv-border-stroke-bold-${domain}-zh.png`),
     'Root page references a superseded Hero PNG'
   );
+
+  const expectedHeroVideo = 'https://videos.fastgpt.io/videos/fastgpt-promo-zh-v1-scrubbed.mp4';
+  if (defaultLocale === 'zh' || defaultLocale === 'zh-hant') {
+    assert(
+      rootHtml.includes(expectedHeroVideo),
+      `Chinese root page must embed ${expectedHeroVideo}`
+    );
+  } else {
+    assert(
+      !rootHtml.includes(expectedHeroVideo),
+      'Non-Chinese root page must keep the static hero dashboard image'
+    );
+    const zhHantHtml = resolveHtml('/zh-hant', false);
+    if (zhHantHtml) {
+      assert(
+        zhHantHtml.includes(expectedHeroVideo),
+        `Traditional Chinese homepage must embed ${expectedHeroVideo}`
+      );
+    }
+  }
 }
 
 async function verifySolutionAssets(rootHtml) {

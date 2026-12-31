@@ -3,8 +3,19 @@ import { normalizeLocale } from '@/lib/locales';
 const CDN = 'https://static.step1.dev/tixzae/assets';
 const LOCAL = '/images/home';
 const HERO_LOCAL = '/images/hero';
+export const HERO_VIDEO_ZH = 'https://videos.fastgpt.io/videos/fastgpt-promo-zh-v1-scrubbed.mp4';
 const SOLUTIONS_LOCAL = `${LOCAL}/solutions/sol-i18n`;
 const CASES_LOCAL = `${LOCAL}/cases/cases-i18n`;
+
+/**
+ * Select the Hero showcase promo video for locales with a localized launch film.
+ * Chinese locales (zh / zh-hant) use the Chinese promo video; other locales
+ * return null and keep the static hero dashboard image.
+ */
+export function getHeroVideoAsset(locale: string): string | null {
+  const normalizedLocale = normalizeLocale(locale);
+  return normalizedLocale === 'zh' || normalizedLocale === 'zh-hant' ? HERO_VIDEO_ZH : null;
+}
 
 /**
  * 根据构建目标域名和当前语言选择首页 Hero 主图。
@@ -13,7 +24,9 @@ const CASES_LOCAL = `${LOCAL}/cases/cases-i18n`;
 export function getHeroDashboardAsset(locale: string) {
   const normalizedLocale = normalizeLocale(locale);
   const language = normalizedLocale === 'zh' || normalizedLocale === 'zh-hant' ? 'zh' : 'en';
-  const domain = (process.env.NEXT_PUBLIC_HOME_URL || 'https://fastgpt.io').includes('.cn') ? 'cn' : 'io';
+  const domain = (process.env.NEXT_PUBLIC_HOME_URL || 'https://fastgpt.io').includes('.cn')
+    ? 'cn'
+    : 'io';
 
   return `${HERO_LOCAL}/kv-border-stroke-bold-${domain}-${language}.webp`;
 }

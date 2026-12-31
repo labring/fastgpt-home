@@ -3,10 +3,11 @@ title: 高校招生体检组织的部署运维与应用交接：部署与升级
 slug: /zh/industry/education-d010-c053-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜部署升级·运维交接
-meta_description: 围绕高校招生体检组织的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校招生体检部署升级：FastGPT私有化迁移与单据核对
+meta_description: 聚焦体检表、复检申请与电子档案在多源异构下的字段冲突，拆解FastGPT私有化升级中镜像版本对齐、迁移脚本手动触发与日志排障路径，给出可核验的工程约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 高校招生体检组织的部署运维与应用交接：部署与升级

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c117-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 纺织制造融资日报的知识库检索与召回
-meta_description: 纺织制造融资日报的知识库检索与召回：纺织制造融资日报的知识库检索与召回，涵盖配置与验证建议
-keywords: 纺织制造、融资日报、知识库检索与召回
+meta_title: 纺织制造融资日报：FastGPT知识库召回
+meta_description: 聚焦纺织融资日报中的报关单、协会月报、纺企公告与现货报价，解析跨页表头、编码口径冲突及时间戳错位下的FastGPT检索链路、参数权衡与日志排障验证。
+keywords: FastGPT, 纺织制造, 融资日报, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

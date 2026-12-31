@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c080-f009
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Apparel and Home
-meta_description: Citation Sources and Traceability for Apparel and Home Textiles Intelligent Due Diligence Reports
+meta_title: FastGPT Citation Traceability for Apparel and Home Textile
+meta_description: Covers FastGPT citation traceability for Apparel and Home Textile, detailing quoteList and detail trade-offs, deployment boundaries, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Apparel and Home Textile Intelligent Due Diligence, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Apparel and Home Textiles Intelligent Due Diligence Reports

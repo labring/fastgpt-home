@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Corporate Sales and Product Training: Mainta
 slug: /en/industry/education-d005-c042-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Retrieval | Versions
-meta_description: Sales Training: review retrieval for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for Sales Product Training Knowledge
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sales Product Training Knowledge Retrieval, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Corporate Sales and Product Training: Maintain Document Versions and Changes

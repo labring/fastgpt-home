@@ -3,10 +3,11 @@ title: 本科培养方案修订的多语资料与术语处理：知识库检索�
 slug: /zh/industry/education-d009-c018-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 本科培养方案修订｜知识检索·多语术语
-meta_description: 围绕本科培养方案修订的多语资料与术语处理，说明知识库检索与召回的配置前提与核对动作，结合培养方案、课程大纲确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科培养方案多语术语检索：FastGPT召回参数与排障
+meta_description: 聚焦培养方案修订中课程矩阵与学分结构的多语检索痛点，拆解FastGPTsearchMode、similarity、limit与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科培养方案修订, 多语资料与术语处理, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 本科培养方案修订的多语资料与术语处理：知识库检索与召回

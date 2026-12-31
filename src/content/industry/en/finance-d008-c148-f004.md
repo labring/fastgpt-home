@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c148-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Hotel and Catering
-meta_description: Vector Models and Indexing for Hotel and Catering Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Hospitality Due Diligence
+meta_description: Production guide for FastGPT vector indexing, chunking, and retrieval validation for multi-source hospitality due diligence datasets, covering data drift.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Hospitality Due Diligence Knowledge Bases, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Hotel and Catering Intelligent Due Diligence Reports

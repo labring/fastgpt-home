@@ -4,11 +4,12 @@ slug: /zh/guide/document-ai-upgrades-audit-and-resource-planning
 page_type: hub
 source: https://doc.fastgpt.cn/self-host/upgrading/4-18/4181
 source_type: 深度场景内容
-meta_title: FastGPT企业版升级审计与资源核算入口
-meta_description: 企业私有化部署FastGPT时，维护材料按版本镜像安全权限与业务资料应用编排两条线分流，依据发布说明核对升级标签，依据原始制度文件形成可审计的检索引用与成本栏目。
+meta_title: FastGPT企业文档应用升级、审计权限与资源核算入口
+meta_description: 梳理企业自维护FastGPT文档应用的两条治理主线：按官方发布说明核对v4.18.1与v4.17.8镜像升级与超级管理员审计日志权限，按原始制度形成可审计引用与资源核算。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-hub-06","article_id":"W22-hub-06-zh","language":"zh","content_type":"hub","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"document-ai-upgrades-audit-and-resource-planning","source_file":"聚合导航-W22/中文/W22-hub-06-zh.md","sha256":"b951a315b39abdeb4317ee9cc23f35324823a8f2df389c5ec38297b1ff51c95a","meta_title":"FastGPT企业版升级审计与资源核算入口","meta_description":"企业私有化部署FastGPT时，维护材料按版本镜像安全权限与业务资料应用编排两条线分流，依据发布说明核对升级标签，依据原始制度文件形成可审计的检索引用与成本栏目。"},"editorial_notes":["**来源说明**：本文《自维护企业AI文档应用的版本升级、审计权限与资源核算入口》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 企业版版本升级, 系统审计日志, 私有化资源核算, v4.18.1, 本地知识库运维
 ---
 
 # 自维护企业AI文档应用的版本升级、审计权限与资源核算入口

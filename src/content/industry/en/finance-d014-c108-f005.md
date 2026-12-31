@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c108-f005
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompting for E-commerce Service
-meta_description: Multi-turn Dialogue and Prompting for E-commerce Service Financial Report Analysis
+meta_title: FastGPT Architecture Guide for E-Commerce Financial Report
+meta_description: Production-grade FastGPT architecture guidance for e-commerce financial report analysis, covering multi-source data reconciliation, context boundary.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, E-Commerce Financial Report Analysis, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompting for E-commerce Service Financial Report Analysis

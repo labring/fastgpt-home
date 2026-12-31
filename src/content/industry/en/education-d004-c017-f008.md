@@ -3,10 +3,11 @@ title: Workflow Orchestration for Undergraduate Program Establishment and Adjust
 slug: /en/industry/education-d004-c017-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Workflows | Handover
-meta_description: Undergraduate Programs: review workflows for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Program Setup Materials
+meta_description: Cross-document field conflicts, non-standard report parsing, and FastGPT DAG parameter contracts for academic program setup materials, with runtime.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Program Setup and Dynamic Adjustment, FastGPT Workflow Orchestration, variables, responseData, enterprise RAG
 ---
 
 # Workflow Orchestration for Undergraduate Program Establishment and Adjustment: Draft Materials and Hand Over Responsibilities

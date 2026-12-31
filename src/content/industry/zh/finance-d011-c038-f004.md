@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d011-c038-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 历史查询记录终端内自然语言检索的向量模型与索引
-meta_description: 历史查询记录终端内自然语言检索的向量模型与索引：历史查询记录终端内自然语言检索的向量模型与索引，涵盖配置与验证建议
-keywords: 历史查询记录、终端内自然语言检索、向量模型与索引
+meta_title: 历史查询记录终端内自然语言检索：FastGPT向量索引
+meta_description: 围绕会话检索日志、查看内容记录与操作流水，拆解session_id冲突、时序错位、产品别名及嵌套JSON脏数据，说明FastGPT分块、多向量映射与重建窗口权衡。
+keywords: FastGPT, 历史查询记录, 终端内自然语言检索, FastGPT向量索引, MONGODB_URI, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for New Employee Onboarding and Tra
 slug: /en/industry/education-d005-c040-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Chat Records | Versions
-meta_description: Employee Onboarding: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Onboarding Training Versions
+meta_description: FastGPT field conflicts across onboarding training records, chatId-paginated audit retrieval, shared MONGODB_URI I/O contention, and pre-release regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Training Document Versions and Change Maintenance, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for New Employee Onboarding and Training: Maintain Document Versions and Changes

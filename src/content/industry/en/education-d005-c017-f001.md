@@ -3,10 +3,11 @@ title: HTTP Integrations for Undergraduate Program Establishment and Adjustment:
 slug: /en/industry/education-d005-c017-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | HTTP | Versions
-meta_description: Undergraduate Programs: review HTTP for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Node: Program Catalog Integration Architecture
+meta_description: FastGPT HTTP node architecture for academic program provisioning: cross-table field conflicts, bearer auth, offset pagination, idempotent dedup.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Program Provisioning, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Undergraduate Program Establishment and Adjustment: Maintain Document Versions and Changes

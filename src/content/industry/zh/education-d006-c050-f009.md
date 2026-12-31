@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的进度记录与统计核对：工具�
 slug: /zh/industry/education-d006-c050-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜工具调用·进度核对
-meta_description: 围绕外籍教师聘任与课程安排的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT外籍教师聘任与课：工具调用插件实操
+meta_description: 聚焦外籍教师聘任与课程安排中多源异构单据核对痛点，剖析FastGPT工具调用节点参数约束与插件沙盒边界，给出日志定位与回归验证的工程化路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 进度记录与统计核对, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 外籍教师聘任与课程安排的进度记录与统计核对：工具调用与插件

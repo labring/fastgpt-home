@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c148-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Hotel and Catering Revenue Yield
-meta_description: Workflow Orchestration for Hotel and Catering Revenue Yield
+meta_title: FastGPT Hotel F&B Yield Workflow Architecture Guide
+meta_description: Production FastGPT orchestration for hotel F&B yield reporting: resolve cross-system ledger conflicts, enforce DAG node contracts, validate field-level checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Hotel F&B Yield Workflow Orchestration, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Hotel and Catering Revenue Yield

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c083-f005
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Water
-meta_description: Multi-turn Dialogue and Prompt Engineering for Water Utility Financing Daily Reports
+meta_title: FastGPT Multi-Turn Orchestration for Water Utility
+meta_description: Production FastGPT orchestration for water utility financing daily reports: heterogeneous SCADA, ledger, and document conflict handling, memory and context.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Water Utility Financing Daily Report Reconciliation, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Water Utility Financing Daily Reports

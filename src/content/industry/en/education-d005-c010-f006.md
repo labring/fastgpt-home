@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for School Timetables and After-School Sch
 slug: /en/industry/education-d005-c010-f006
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Automation | Versions
-meta_description: School Timetables: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Tasks for Timetable Versioning
+meta_description: FastGPT scheduled task architecture for cross-source timetable conflicts: workflow triggers, tool termination nodes, idempotent batch cursors.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Versioned Timetable and After-School Service Scheduling, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for School Timetables and After-School Scheduling: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for College Admissions and Application Placement
 slug: /en/industry/education-d001-c052-f015
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Retrieval | Evidence
-meta_description: College Admissions: review retrieval for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Admissions Filing Basis Queries
+meta_description: Field conflicts across enrollment plans and charters erode recall granularity. FastGPT multi-channel retrieval, reranking, and quote budgets require.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Filing Basis Queries, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for College Admissions and Application Placement: Find Supporting Evidence

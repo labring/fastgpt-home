@@ -9,6 +9,7 @@ meta_description: Learn how to govern app-scoped FastGPT API keys across departm
 delivery_metadata: {"source_front_matter":{"task_id":"W23-deep-01","article_id":"W23-deep-01-en","language":"en","content_type":"deep","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"multi-department-app-api-key-billing-and-rotation","source_file":"深度内容-W23/英文/W23-deep-01-en.md","sha256":"e734a09f84f9e4fdd32cdfb6e628f195a789e41413972e71cbdb29ce480e894e","meta_title":"FastGPT App API Key Governance and Rotation Guide","meta_description":"Learn how to govern app-scoped FastGPT API keys across departments, filter usage accurately, preserve customer identity, and rotate keys without downtime.","paired_zh_sha256":"aea2f11ab1467a0db5ce06f11df8610c369174374e525e6f8208adfb45d1b3b2","suggested_path":"/guide/multi-department-app-api-key-billing-and-rotation","length":"1851","length_unit":"en_words"},"editorial_notes":["**Source**: \"Governing App-Scoped API Keys Across Shared FastGPT Instances: Department Usage Filtering and Zero-Downtime Rotation\" is compiled and verified against FastGPT v4.18.3 official documentation as of 2026-12-21; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, app-scoped API key, multi-department quota, usage billing filter, zero-downtime key rotation, AI agent governance
 ---
 
 # Governing App-Scoped API Keys Across Shared FastGPT Instances: Department Usage Filtering and Zero-Downtime Rotation

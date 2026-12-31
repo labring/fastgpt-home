@@ -3,10 +3,11 @@ title: 学籍异动与毕业资格审核的部署运维与应用交接：知识�
 slug: /zh/industry/education-d010-c021-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 学籍异动与毕业资格审核｜知识检索·运维交接
-meta_description: 围绕学籍异动与毕业资格审核的部署运维与应用交接，说明知识库检索与召回的配置前提与核对动作，结合休复学申请、转专业申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学籍异动与毕业资格审核：部署运维应用知识库召回
+meta_description: 聚焦休复学、转专业与毕业审核单据的检索召回部署，剖析FastGPTsearchMode、similarity与quoteMaxToken参数权衡，给出日志报文定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学籍异动与毕业资格审核, 部署运维与应用交接, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 学籍异动与毕业资格审核的部署运维与应用交接：知识库检索与召回

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Corporate Sales and Product Training: Compar
 slug: /en/industry/education-d002-c042-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Retrieval | Checks
-meta_description: Sales Training: review retrieval for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for Enterprise Sales Training Material
+meta_description: Field conflict and recall noise in multi-source sales training documents, FastGPT retrieval chain parameter trade-offs, component-level engineering checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Training Material Verification and Discrepancy, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Corporate Sales and Product Training: Compare Documents and Locate Differences

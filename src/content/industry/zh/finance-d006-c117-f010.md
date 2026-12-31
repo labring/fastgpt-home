@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c117-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 纺织制造投研知识库建设的数据库与运维
-meta_description: 纺织制造投研知识库建设的数据库与运维：纺织制造投研知识库建设的数据库与运维，涵盖配置与验证建议
-keywords: 纺织制造、投研知识库建设与治理、数据库与运维
+meta_title: 纺织制造投研知识库建设治理：FastGPT数据库运维
+meta_description: 围绕纺织协会月报、海关报关单、纺企公告与原料报价单，拆解FastGPT跨页表头、编码口径冲突及时间戳错位下的MongoDB、pgvector与Redis连接池权衡、备份一致性和日志排障。
+keywords: FastGPT, 纺织制造, 投研知识库建设与治理, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

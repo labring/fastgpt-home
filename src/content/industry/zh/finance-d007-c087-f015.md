@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c087-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 汽车零部件收益率的部署与升级
-meta_description: 汽车零部件收益率的部署与升级：汽车零部件收益率的部署与升级，涵盖配置与验证建议。
-keywords: 汽车零部件、收益率与行情日报播报、部署与升级
+meta_title: 汽车零部件收益率行情日报播报：FastGPT私有部署升级
+meta_description: 围绕主机厂财报、协会报告、厂商公告、专利与供应链单据的口径冲突，拆解FastGPT私有化镜像编排、参数对齐、手动迁移与日志排障验证路径。
+keywords: FastGPT, 汽车零部件, 收益率与行情日报播报, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

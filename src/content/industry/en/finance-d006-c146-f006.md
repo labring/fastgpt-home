@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c146-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for General Equipment
-meta_description: Conversation Logging and Auditing for General Equipment Investment Research Knowledge Base Construction
+meta_title: FastGPT Chat Log Auditing for General Equipment Investment
+meta_description: Covers FastGPT chat log auditing in enterprise workloads, detailing chatId constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, General Equipment Investment Research Knowledge Bases, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for General Equipment Investment Research Knowledge Base Construction

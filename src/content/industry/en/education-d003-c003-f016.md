@@ -3,10 +3,11 @@ title: Forms and User Interaction for Kindergarten Healthcare and Meal Managemen
 slug: /en/industry/education-d003-c003-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Forms | Intake
-meta_description: Child Health and Meals: review forms for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Handling for Kindergarten Health & Meal
+meta_description: Production FastGPT architecture guide for kindergarten health and meal management form intake, covering cross-table data conflicts, formInput state machine.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health & Meal Management Q&A, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Kindergarten Healthcare and Meal Management: Handle Questions and Collect Missing Information

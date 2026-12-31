@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c144-f009
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Citing Sources and Traceability for Telecommunications
-meta_description: Citing Sources and Traceability for Telecommunications Services Financial Report Analysis
+meta_title: FastGPT Citation Traceability for Telecom Service
+meta_description: Production engineering guide for FastGPT citation traceability in telecom financial report RAG: covers heterogeneous field conflicts, retrieval parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Telecom Service Financial Report Analysis, FastGPT Citation Traceability, detail, responseData, enterprise RAG
 ---
 
 # Citing Sources and Traceability for Telecommunications Services Financial Report Analysis

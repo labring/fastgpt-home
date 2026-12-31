@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Training Provider Admissions and In
 slug: /en/industry/education-d009-c043-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Citations | Multilingual
-meta_description: Training Admissions: review citations for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Traceability for Multilingual Enrollment
+meta_description: Engineering guide for FastGPT retrieval nodes handling multilingual enrollment data: quoteList, quoteMaxToken, limit, detail, and responseData constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Enrollment Inquiry Conversion, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Training Provider Admissions and Inquiry Follow-Up: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: 本科培养方案修订的资料版本与变更维护：文档解析与�
 slug: /zh/industry/education-d005-c018-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 本科培养方案修订｜文档解析·版本维护
-meta_description: 围绕本科培养方案修订的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合培养方案、课程大纲确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科培养方案修订资料版本变更维护：FastGPT文档解析分块
+meta_description: 聚焦培养方案修订中课程矩阵与学分结构表的解析分块难题，剖析FastGPT的chunkSize与chunkSplitter权衡、三态索引流转及私有化集成边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科培养方案修订, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 本科培养方案修订的资料版本与变更维护：文档解析与分块

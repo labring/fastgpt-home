@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Self-Funded Study Abroad Applicatio
 slug: /en/industry/education-d006-c046-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Citations | Progress
-meta_description: Study Abroad Services: review citations for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Study Abroad Workflows
+meta_description: Covers FastGPT citation traceability in enterprise workloads, detailing quoteList constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Funded Study Abroad Application Services, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Self-Funded Study Abroad Application Services: Track Progress and Check Statistics

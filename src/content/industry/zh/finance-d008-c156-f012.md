@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c156-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 黑色家电智能尽调报告的模型接入与配置
-meta_description: 黑色家电智能尽调报告的模型接入与配置：黑色家电智能尽调报告的模型接入与配置，涵盖配置与验证建议
-keywords: 黑色家电、智能尽调报告、模型接入与配置
+meta_title: 黑色家电智能尽调报告：FastGPT模型接入配置
+meta_description: 围绕技术白皮书、行情日报、专利文献与电商榜单，拆解跨页表头、型号映射、时序错位下的FastGPT五类模型绑定、参数权衡及日志回归验证。
+keywords: FastGPT, 黑色家电, 智能尽调报告, FastGPT模型接入配置, quoteMaxToken, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c028-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 动力煤收益率的对话日志与审计
-meta_description: 动力煤收益率的对话日志与审计：动力煤收益率的对话日志与审计，涵盖配置与验证建议。
-keywords: 动力煤、收益率与行情日报播报、对话日志与审计
+meta_title: 动力煤收益率行情日报播报：FastGPT对话日志审计
+meta_description: 围绕秦皇岛现货报价、供需平衡表、港口库存与交割结算单的口径冲突，拆解FastGPT对话审计分页、引用快照还原及日志库共库I/O权衡，给出报文核验与回归路径。
+keywords: FastGPT, 动力煤, 收益率与行情日报播报, FastGPT对话日志审计, chatId, pageSize
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

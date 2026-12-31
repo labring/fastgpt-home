@@ -3,10 +3,11 @@ title: Vector Models and Indexes for College Admissions and Application Placemen
 slug: /en/industry/education-d009-c052-f004
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Vector Indexes | Multilingual
-meta_description: College Admissions: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Admissions Data
+meta_description: Cross-table field conflicts in admissions plans and filing rules disrupt vector recall; FastGPT indexing queues, state transitions, and regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Lingual Admissions Data and Terminology Processing, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for College Admissions and Application Placement: Handle Multilingual Materials and Terminology

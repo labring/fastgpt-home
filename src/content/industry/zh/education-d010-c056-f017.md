@@ -3,10 +3,11 @@ title: 教师资格考试与认定的部署运维与应用交接：部署与升�
 slug: /zh/industry/education-d010-c056-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜部署升级·运维交接
-meta_description: 围绕教师资格考试与认定的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 教师资格认定系统部署升级：FastGPT参数对齐与迁移排障
+meta_description: 针对教师资格认定多源单据核验与私有化升级，剖析FastGPT主服务、Pro、插件及OpenSandbox版本对齐、MONGODB_URI快照回滚与迁移任务手动触发顺序。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 教师资格考试与认定的部署运维与应用交接：部署与升级

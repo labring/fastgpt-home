@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的资料版本与变更维护：定时任�
 slug: /zh/industry/education-d005-c022-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜任务触发·版本维护
-meta_description: 围绕学生奖助贷与困难认定的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生奖助贷与困难认定：资料版本变更定时工作流
+meta_description: 聚焦家庭经济困难认定表、贷款回执与公示名单的跨系统版本冲突，拆解FastGPT定时触发链路中variables批次游标、toolChoice直出取舍与nodeId日志定位。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 学生奖助贷与困难认定的资料版本与变更维护：定时任务与自动化

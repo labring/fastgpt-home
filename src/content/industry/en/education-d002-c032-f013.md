@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Technical College Program Management: 
 slug: /en/industry/education-d002-c032-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Permissions | Checks
-meta_description: Technical Colleges: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RBAC Data Isolation for Vocational School Academic
+meta_description: Cross-source field conflicts across enrollment, teaching plans, training logs, and graduation audits, with FastGPT teamId and tmbId file-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational School Academic Records, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Technical College Program Management: Compare Documents and Locate Differences

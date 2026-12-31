@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c039-1
 page_type: 行业作业环节页
 article_section: 公募基金
 is_part_of: FastGPT 技术中心
-meta_title: 混合基金多资产配置与运营的确定并调整跨资产配置及风险预算：哪一部分能交给系统
-meta_description: 混合基金多资产配置与运营的确定并调整跨资产配置及风险预算：哪一部分能交给系统：混合基金多资产配置与运营的确定并调整跨资产配置及风险预算：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 混合基金多资产配置与运营、公募基金、环节1
+meta_title: FastGPT混合基金多资产配：工作流编排实操
+meta_description: 拆解资产比例监控表跨页表头、投决记录与估值系统时序错位等单据冲突，给出FastGPT工作流在确定性路由、variables类型契约与交互节点挂起恢复上的工程边界及日志排障路径。
+keywords: FastGPT, 混合基金多资产配置与运营, 确定并调整跨资产配置及风险预算, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

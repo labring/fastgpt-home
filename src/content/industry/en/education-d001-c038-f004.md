@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Continuing Education Training Hour Recognit
 slug: /en/industry/education-d001-c038-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Vector Indexes | Evidence
-meta_description: Continuing Education: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Credit Evidence Retrieval
+meta_description: Field-span chunking, multi-vector mapping, and index-state verification for cross-source continuing-education credit evidence in FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing-Education Credit Evidence Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Continuing Education Training Hour Recognition: Find Supporting Evidence

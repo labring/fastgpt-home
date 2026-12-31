@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Undergraduate Curriculum Planning: Main
 slug: /en/industry/education-d005-c018-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Parsing | Versions
-meta_description: Program Revision: review parsing for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Curriculum Revisions
+meta_description: Heterogeneous curriculum documents, cross-page tables, and merged cells stress FastGPT parsing. Chunk parameters, three-state indexing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Artifacts, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Undergraduate Curriculum Planning: Maintain Document Versions and Changes

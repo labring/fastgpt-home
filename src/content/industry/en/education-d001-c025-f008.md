@@ -3,10 +3,11 @@ title: Workflow Orchestration for Graduate Education Process Management: Find Su
 slug: /en/industry/education-d001-c025-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Workflows | Evidence
-meta_description: Graduate Education: review workflows for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Graduate Training Queries
+meta_description: Cross-source document field conflicts in graduate training workflows, FastGPT DAG suspension and variables type contracts, node constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Process Management, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Graduate Education Process Management: Find Supporting Evidence

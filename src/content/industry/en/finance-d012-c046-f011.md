@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c046-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Solid Waste Management
-meta_description: Document Parsing and Chunking for Solid Waste Management Marketing Content
+meta_title: FastGPT Document Parsing for Solid Waste Marketing Content
+meta_description: FastGPT covers layout pollution, cross-table metric conflicts, three-state indexing, chunk parameter boundaries, and runtime verification for solid waste marketing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Solid Waste Marketing Content on FastGPT, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Solid Waste Management Marketing Content

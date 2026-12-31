@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Student Discipline and Appeals: Handle Questio
 slug: /en/industry/education-d003-c023-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Tool Calls | Intake
-meta_description: Student Appeals: review tool calls for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Calling for Disciplinary Appeal Intake
+meta_description: Engineering guide for FastGPT tool calling in student disciplinary appeal intake: cross-document field conflicts, functionCall parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Q&A Intake, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Student Discipline and Appeals: Handle Questions and Collect Missing Information

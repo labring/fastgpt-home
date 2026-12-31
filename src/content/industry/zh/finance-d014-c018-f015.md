@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c018-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光模块财报分析的部署与升级
-meta_description: 光模块财报分析的部署与升级：光模块财报分析的部署与升级，涵盖配置与验证建议。。。
-keywords: 光模块、财报分析与报告生成、部署与升级
+meta_title: 光模块财报分析报告生成：FastGPT私有部署升级
+meta_description: 围绕规格书跨页表头、集采公示印章遮挡、研报图表嵌入与出货时序错位，拆解FastGPT私有化镜像编排、数据存储依赖、沙盒收敛及历史租约迁移的排障核验路径。
+keywords: FastGPT, 光模块, 财报分析与报告生成, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

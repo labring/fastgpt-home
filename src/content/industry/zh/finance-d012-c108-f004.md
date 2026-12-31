@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c108-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电商服务营销内容的向量模型与索引
-meta_description: 电商服务营销内容的向量模型与索引：电商服务营销内容的向量模型与索引，涵盖配置与验证建议
-keywords: 电商服务、营销内容与获客、向量模型与索引
+meta_title: 电商服务营销内容获客：FastGPT向量索引
+meta_description: 面向金融保险电商服务营销场景，解析交易流水、SKU报表、评价文本与竞品周报的字段冲突，说明FastGPT分块参数、向量库映射及索引重建盲区的核验路径。
+keywords: FastGPT, 电商服务, 营销内容与获客, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

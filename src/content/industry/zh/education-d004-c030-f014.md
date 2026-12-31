@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的材料起草与责任交接：模型接�
 slug: /zh/industry/education-d004-c030-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜模型配置·起草交接
-meta_description: 围绕职业学校学生实习管理的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业学校学生实习管理：材料起草责任模型接入配置
+meta_description: 聚焦实习协议、计划、日志与考核表跨源核对，剖析FastGPT语言与向量模型绑定、上下文窗口与计费核算的工程权衡，并给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 职业学校学生实习管理的材料起草与责任交接：模型接入与配置

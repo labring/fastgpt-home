@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Exam Question Setting and Grading: Find
 slug: /en/industry/education-d001-c011-f008
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Workflows | Evidence
-meta_description: School Exams: review workflows for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Exam Reference Queries
+meta_description: FastGPT cross-source field conflicts in item blueprints and scoring rubrics, DAG state-machine routing stability, node-level type contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Examination Item-Setting and Scoring Reference Queries, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Exam Question Setting and Grading: Find Supporting Evidence

@@ -3,10 +3,11 @@ title: 幼儿园安全防护与应急演练的授权访问与对外服务：多�
 slug: /zh/industry/education-d008-c005-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园安全防护与应急演练｜多轮对话·授权访问
-meta_description: 围绕幼儿园安全防护与应急演练的授权访问与对外服务，说明多轮对话与提示词的配置前提与核对动作，结合安全隐患排查表、应急预案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园安全防护与：多轮对话编排实操
+meta_description: 针对幼儿园安全排查与演练记录的多轮对话，剖析FastGPT记忆轮数截取与上下文污染的权衡，用variables固化隐患编号，并给出日志排障与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园安全防护与应急演练, 授权访问与对外服务, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 幼儿园安全防护与应急演练的授权访问与对外服务：多轮对话

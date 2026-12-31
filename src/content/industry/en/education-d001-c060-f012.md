@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Research Project Annual Progress and Ac
 slug: /en/industry/education-d001-c060-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Parsing | Evidence
-meta_description: Research Progress: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Chunking for Project Acceptance Evidence Chains
+meta_description: Engineering guide to FastGPT parsing and chunking for annual progress and acceptance evidence: cross-page tables, scanned seals, clause numbering.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Project Progress and Acceptance Evidence Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Research Project Annual Progress and Acceptance: Find Supporting Evidence

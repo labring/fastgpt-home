@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c112-f004
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for White Goods Investment
-meta_description: Vector Models and Indexing for White Goods Investment Research Knowledge Base Construction
+meta_title: FastGPT Vector Indexing for White Goods Investment Research
+meta_description: Production architecture guide for FastGPT vector indexing, covering heterogeneous document semantic damage, dual-store mapping, chunking tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, White Goods Investment Research Knowledge Bases, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for White Goods Investment Research Knowledge Base Construction

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c028-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 动力煤融资日报的模型接入与配置
-meta_description: 动力煤融资日报的模型接入与配置：动力煤融资日报的模型接入与配置，涵盖配置与验证建议
-keywords: 动力煤、融资日报、模型接入与配置
+meta_title: 动力煤融资日报：FastGPT模型接入配置
+meta_description: 围绕秦皇岛现货报价、港口库存、供需平衡及交割结算单据，拆解跨页表头、口径冲突与时间戳错位，结合FastGPT网关五类模型绑定、参数权衡与日志回归验证。
+keywords: FastGPT, 动力煤, 融资日报, FastGPT模型接入配置, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

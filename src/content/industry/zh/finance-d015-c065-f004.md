@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d015-c065-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 征信报告风控的向量模型与索引
-meta_description: 征信报告风控的向量模型与索引：征信报告风控的向量模型与索引，涵盖配置与验证建议。
-keywords: 征信报告、风控与授信材料审核、向量模型与索引
+meta_title: 征信报告风控授信材料审核：FastGPT向量索引
+meta_description: 围绕央行与百行征信报告、信贷明细及查询记录的跨页表头、印章遮挡、单位混用和时序错位，拆解FastGPT分块粒度、向量索引同步与私有化边界，并给出日志核验路径。
+keywords: FastGPT, 征信报告, 风控与授信材料审核, FastGPT向量索引, PG_URL, MONGODB_URI
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

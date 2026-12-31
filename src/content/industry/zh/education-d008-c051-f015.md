@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的授权访问与对外服务：知识库�
 slug: /zh/industry/education-d008-c051-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜知识检索·授权访问
-meta_description: 围绕普通高考报名资格审核的授权访问与对外服务，说明知识库检索与召回的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高考报名资格审核：授权访问对外知识库召回
+meta_description: 聚焦高考报名资格审核中户籍学籍证明与随迁子女材料的多源核对痛点，剖析FastGPT检索链路中searchMode、similarity，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 授权访问与对外服务, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 普通高考报名资格审核的授权访问与对外服务：知识库检索与召回

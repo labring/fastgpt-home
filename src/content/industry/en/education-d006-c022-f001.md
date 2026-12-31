@@ -3,10 +3,11 @@ title: HTTP Integrations for Student Awards, Financial Aid and Hardship Assessme
 slug: /en/industry/education-d006-c022-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | HTTP | Progress
-meta_description: Student Financial Aid: review HTTP for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Nodes for Aid Reconciliation
+meta_description: Architecture guide for FastGPT HTTP request nodes reconciling student aid, hardship determination, and loan receipts across heterogeneous systems.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Financial Aid Reconciliation, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Student Awards, Financial Aid and Hardship Assessment: Track Progress and Check Statistics

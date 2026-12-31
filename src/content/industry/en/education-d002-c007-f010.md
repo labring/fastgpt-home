@@ -3,10 +3,11 @@ title: Citations and Source Traceability for School Enrollment Records and Statu
 slug: /en/industry/education-d002-c007-f010
 page_type: 行业问题页
 application_area: education
-meta_title: School Enrollment | Citations | Checks
-meta_description: School Enrollment: review citations for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Student Status Records
+meta_description: FastGPT field conflicts across student status documents, quoteList provenance under quoteMaxToken and limit constraints, empty-citation blocking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Status Records in FastGPT, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for School Enrollment Records and Status Changes: Compare Documents and Locate Differences

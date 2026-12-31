@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Research Ethics Review: Trace E
 slug: /en/industry/education-d007-c062-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Chat Records | Review
-meta_description: Research Ethics: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Ethics Review Traceability
+meta_description: Engineering guide to FastGPT conversation audit pagination, chatId message accounting, detail citation snapshots, and MONGODB_URI log-store isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Ethics Review Anomaly Tracing and Manual Re-Review, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Research Ethics Review: Trace Exceptions and Review Results

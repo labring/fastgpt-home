@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d010-c139-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 资质符合性竞价的部署与升级
-meta_description: 资质符合性竞价的部署与升级：资质符合性竞价的部署与升级，涵盖配置与验证建议。。。
-keywords: 资质符合性、竞价与投标报告、部署与升级
+meta_title: 资质符合性竞价投标报告：FastGPT私有部署升级
+meta_description: 围绕招标公告、资质证书与符合性报告的跨页表头、印章遮挡、期限冲突等脏数据，拆解FastGPT私有化部署、镜像对齐、数据迁移与日志核验路径。
+keywords: FastGPT, 资质符合性, 竞价与投标报告, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

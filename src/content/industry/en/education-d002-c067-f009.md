@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Peer Review Organization: Compare Documents an
 slug: /en/industry/education-d002-c067-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Tool Calls | Checks
-meta_description: Peer Review: review tool calls for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Calling for Peer Review Reconciliation
+meta_description: Field conflicts and non-standard attachments in peer review reconciliation, FastGPT tool-calling chains, sandbox quotas, and log-driven regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Material Reconciliation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Peer Review Organization: Compare Documents and Locate Differences

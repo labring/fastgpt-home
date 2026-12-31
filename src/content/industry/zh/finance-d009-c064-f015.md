@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c064-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 影视院线研报检索的部署与升级
-meta_description: 影视院线研报检索的部署与升级：影视院线研报检索的部署与升级，涵盖配置与验证建议。
-keywords: 影视院线、研报检索与问答、部署与升级
+meta_title: 影视院线研报检索问答：FastGPT私有部署升级
+meta_description: 围绕院线运营报表、票房导出表、排期日志与备案公示，梳理跨页表头、编码错列、时点错位等治理要点，说明 FastGPT 私有化部署、参数权衡、版本迁移与日志核验方法。
+keywords: FastGPT, 影视院线, 研报检索与问答, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

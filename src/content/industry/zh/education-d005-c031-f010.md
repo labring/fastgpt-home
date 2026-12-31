@@ -3,10 +3,11 @@ title: 现代学徒制与订单班管理的资料版本与变更维护：引用�
 slug: /zh/industry/education-d005-c031-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 现代学徒制与订单班管理｜引用溯源·版本维护
-meta_description: 围绕现代学徒制与订单班管理的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合校企合作协议、订单班培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 现代学徒制订单班资料版本溯源与FastGPT引用机制
+meta_description: 针对校企合作协议、培养方案等单据的版本冲突与脏数据，剖析FastGPT检索节点quoteList与quoteMaxToken的工程权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 现代学徒制与订单班管理, 资料版本与变更维护, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 现代学徒制与订单班管理的资料版本与变更维护：引用来源与溯源

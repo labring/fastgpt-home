@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Grade Entry and Credit Recognition: Com
 slug: /en/industry/education-d002-c020-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Parsing | Checks
-meta_description: Grades and Credits: review parsing for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Document Chunking for Transcript Ingestion
+meta_description: FastGPT parsing and chunking for transcripts, makeup exams, and credit recognition: chunkSize trade-offs, three-state indexing, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Transcript Ingestion and Credit Recognition, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Grade Entry and Credit Recognition: Compare Documents and Locate Differences

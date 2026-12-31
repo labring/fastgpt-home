@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c136-f013
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Precious Metal
-meta_description: Knowledge Base Retrieval and Recall for Precious Metal Financing Daily Reports
+meta_title: FastGPT Retrieval for Precious Metals Daily Reports
+meta_description: Production FastGPT retrieval architecture for precious metals financing daily reports, covering heterogeneous document conflicts, hybrid search parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Precious Metals Financing Daily Reports, FastGPT RAG Retrieval, usingReRank, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Precious Metal Financing Daily Reports

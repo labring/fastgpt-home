@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的多语资料与术语处理：向量�
 slug: /zh/industry/education-d009-c054-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜向量索引·多语术语
-meta_description: 围绕自学考试考籍与毕业审核的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自学考试考籍与毕业审核：多语资料术语向量索引
+meta_description: 针对自考考籍毕业审核中课程替代、免考规则与多语术语的核对冲突，剖析FastGPT向量模型与索引在分块粒度、多向量映射及重建窗口期的工程权衡，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 多语资料与术语处理, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 自学考试考籍与毕业审核的多语资料与术语处理：向量模型与索引

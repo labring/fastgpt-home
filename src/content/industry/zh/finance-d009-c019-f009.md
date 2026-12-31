@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c019-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 免税研报检索的引用来源与溯源
-meta_description: 免税研报检索的引用来源与溯源：免税研报检索的引用来源与溯源，涵盖配置与验证建议。
-keywords: 免税、研报检索与问答、引用来源与溯源
+meta_title: 免税研报检索问答：FastGPT引用溯源
+meta_description: 围绕海关监管报表、离岛免税门店台账、政策文件与品牌SKU清单的字段冲突，解析FastGPTquoteList、quoteMaxToken、limit等参数权衡及溯源排障验证方法。
+keywords: FastGPT, 免税, 研报检索与问答, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

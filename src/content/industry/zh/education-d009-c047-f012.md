@@ -3,10 +3,11 @@ title: 留学行前培训与境外安全提醒的多语资料与术语处理：�
 slug: /zh/industry/education-d009-c047-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 留学行前培训与境外安全提醒｜文档解析·多语术语
-meta_description: 围绕留学行前培训与境外安全提醒的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合行前培训课件、安全提示清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT留学行前培训与境：文档解析分块实操
+meta_description: 针对行前培训课件与安全清单的跨页表格、扫描印章等非标结构，剖析FastGPT分块参数chunkSize与chunkSplitter的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 留学行前培训与境外安全提醒, 多语资料与术语处理, FastGPT文档解析分块, chunkSplitter, chunkSize
 ---
 
 # 留学行前培训与境外安全提醒的多语资料与术语处理：文档分块

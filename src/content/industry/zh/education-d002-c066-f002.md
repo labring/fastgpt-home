@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的材料核对与差异定位：上下文与 tok
 slug: /zh/industry/education-d002-c066-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜上下文·材料核对
-meta_description: 围绕学术期刊来稿初审的材料核对与差异定位，说明上下文与 token的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术期刊来稿初审：上下文与Token实操
+meta_description: 针对期刊初审多源单据核对，剖析FastGPT的maxContext、quoteMaxToken与maxResponse在长稿件与查重报告注入时的预算博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 材料核对与差异定位, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 学术期刊来稿初审的材料核对与差异定位：上下文与 token

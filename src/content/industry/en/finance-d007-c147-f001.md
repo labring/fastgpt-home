@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c147-f001
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Paper
-meta_description: HTTP Interfaces and External Systems for Paper Manufacturing Yield Rate and Market Daily Reports
+meta_title: FastGPT HTTP Node Guide for Pulp Yield Data Pipelines
+meta_description: Production FastGPT HTTP node architecture for pulp yield pipelines, covering OCR conflicts, Bearer auth, field constraints, payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Pulp Yield Data Ingestion, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Paper Manufacturing Yield Rate and Market Daily Reports

@@ -3,10 +3,11 @@ title: Forms and User Interaction for Foreign Teacher Recruitment and Course Sch
 slug: /en/industry/education-d008-c050-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Forms | Access
-meta_description: Foreign Teachers: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input Nodes for Appointment Authorization
+meta_description: FastGPT field conflicts across contracts and work permits, formInput suspend-resume state machines, downstream validation constraints, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Teacher Appointment and Course Scheduling Authorization, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Foreign Teacher Recruitment and Course Scheduling: Manage Authorized Access and External Services

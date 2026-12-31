@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Kindergarten Operations and Quality
 slug: /en/industry/education-d006-c006-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Citations | Progress
-meta_description: Kindergarten Quality: review citations for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Self-Assessment Audits
+meta_description: FastGPT field conflicts across self-assessment and supervision records, quoteList and quoteMaxToken trade-offs, provenance chain checks, and runtime diagnosis.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment Workflows, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Kindergarten Operations and Quality Self-Assessment: Track Progress and Check Statistics

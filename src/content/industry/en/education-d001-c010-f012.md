@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for School Timetables and After-School Sche
 slug: /en/industry/education-d001-c010-f012
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Parsing | Evidence
-meta_description: School Timetables: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Document Chunking for Timetable and After-School
+meta_description: Covers FastGPT document chunking in enterprise workloads, detailing indexing constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Timetable and After-School Service Scheduling Evidence Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for School Timetables and After-School Scheduling: Find Supporting Evidence

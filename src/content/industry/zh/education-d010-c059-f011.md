@@ -3,10 +3,11 @@ title: 科研经费预算调整与报销的部署运维与应用交接：数据�
 slug: /zh/industry/education-d010-c059-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 科研经费预算调整与报销｜部署连接·运维交接
-meta_description: 围绕科研经费预算调整与报销的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合预算调整申请、报销单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研经费预算调整与报销：部署运维应用数据库运维
+meta_description: 聚焦预算调整申请与报销单跨表核对痛点，剖析FastGPT私有化部署中MONGODB_URI与PG_URL的备份一致性、DB_MAX_LINK连接池耗尽风险及日志定位方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研经费预算调整与报销, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 科研经费预算调整与报销的部署运维与应用交接：数据库与运维

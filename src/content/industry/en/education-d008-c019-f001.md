@@ -3,10 +3,11 @@ title: HTTP Integrations for Course Selection, Timetables and Classroom Allocati
 slug: /en/industry/education-d008-c019-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | HTTP | Access
-meta_description: Course Scheduling: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Course Scheduling Integration Guide
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Classroom Resource Allocation, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Course Selection, Timetables and Classroom Allocation: Manage Authorized Access and External Services

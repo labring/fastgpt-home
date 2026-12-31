@@ -3,10 +3,11 @@ title: 高校招生体检组织的异常追溯与人工复核：工作流编排
 slug: /zh/industry/education-d007-c053-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜工作流·异常追溯
-meta_description: 围绕高校招生体检组织的异常追溯与人工复核，说明工作流编排的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校招生体检组织异常追溯人工复核：FastGPT工作流编排
+meta_description: 聚焦体检表与复检申请跨系统冲突，剖析FastGPT工作流编排中状态机挂起、变量契约与分支路由的工程权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 异常追溯与人工复核, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 高校招生体检组织的异常追溯与人工复核：工作流编排

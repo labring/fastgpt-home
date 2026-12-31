@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c111-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Livestock and Poultry
-meta_description: Document Parsing and Chunking for Livestock and Poultry Farming Marketing Content
+meta_title: FastGPT Parsing & Chunking for Livestock Marketing Docs
+meta_description: FastGPT engineering guide covering livestock document parsing, chunk boundary trade-offs, state machine behavior, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Livestock and Poultry Marketing Content, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Livestock and Poultry Farming Marketing Content

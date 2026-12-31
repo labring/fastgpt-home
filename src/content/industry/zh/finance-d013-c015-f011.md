@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c015-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 储能融资日报的文档解析与分块
-meta_description: 储能融资日报的文档解析与分块：储能融资日报的文档解析与分块，涵盖配置与验证建议。
-keywords: 储能、融资日报、文档解析与分块
+meta_title: 储能融资日报：FastGPT文档解析分块
+meta_description: 围绕电芯测试报告、运维日志、可研与政策文件，拆解跨页表格、单位基准冲突及废止条款，结合FastGPT三态索引与chunkSize权衡给出排障验证方法。
+keywords: FastGPT, 储能, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

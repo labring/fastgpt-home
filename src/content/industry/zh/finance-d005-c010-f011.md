@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d005-c010-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 产品咨询客户服务的文档解析与分块
-meta_description: 产品咨询客户服务的文档解析与分块：产品咨询客户服务的文档解析与分块，涵盖配置与验证建议
-keywords: 产品咨询、客户服务与账户咨询、文档解析与分块
+meta_title: 金融产品咨询文档解析分块与FastGPT检索治理
+meta_description: 围绕产品条款、销售规则、备案存档与咨询记录，治理风险等级、门槛、期限、收益等跨源冲突，结合FastGPT解析状态、chunkSize与chunkSplitter权衡。
+keywords: FastGPT, 产品咨询, 客户服务与账户咨询, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Sharing and Embedding for Student Awards, Financial Aid and Hardship Asse
 slug: /en/industry/education-d008-c022-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Sharing & Embeds | Access
-meta_description: Student Financial Aid: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links for Student Aid Verification
+meta_description: Field conflicts across heterogeneous aid documents, share-link auth boundaries, QPM quotas, and runtime log verification for FastGPT publishing channels.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid, Grants, Loans, and Hardship Determination, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Student Awards, Financial Aid and Hardship Assessment: Manage Authorized Access and External Services

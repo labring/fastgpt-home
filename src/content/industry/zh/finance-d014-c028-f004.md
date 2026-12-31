@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c028-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 动力煤财报分析的向量模型与索引
-meta_description: 动力煤财报分析的向量模型与索引：动力煤财报分析的向量模型与索引，涵盖配置与验证建议
-keywords: 动力煤、财报分析与报告生成、向量模型与索引
+meta_title: 动力煤财报分析报告生成：FastGPT向量索引
+meta_description: 聚焦秦皇岛现货报价、港口库存、供需平衡与交割结算单据，拆解跨页表头、口径冲突和时序错位下的FastGPT分块、向量索引权衡及日志核验路径。
+keywords: FastGPT, 动力煤, 财报分析与报告生成, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

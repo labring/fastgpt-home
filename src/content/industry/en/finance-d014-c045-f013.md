@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c045-f013
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Commercial Vehicle
-meta_description: Knowledge Base Retrieval and Recall for Commercial Vehicle Financial Report Analysis
+meta_title: FastGPT RAG Retrieval for Commercial Vehicle
+meta_description: Production-grade FastGPT retrieval design for commercial vehicle financial reports, covering multi-document schema conflicts, multi-path recall pipelines.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Vehicle Financial Report Analysis, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Commercial Vehicle Financial Report Analysis

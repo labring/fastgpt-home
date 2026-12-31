@@ -3,10 +3,11 @@ title: Workflow Orchestration for Student Awards, Financial Aid and Hardship Ass
 slug: /en/industry/education-d003-c022-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Workflows | Intake
-meta_description: Student Financial Aid: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Student Aid Intake
+meta_description: Field conflicts across heterogeneous aid documents, FastGPT DAG suspension and variable contracts, node-level constraints for missing-field follow-up.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid, Loan, and Hardship Determination Intake, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Student Awards, Financial Aid and Hardship Assessment: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Graduate Education Process Management:
 slug: /en/industry/education-d002-c025-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Permissions | Checks
-meta_description: Graduate Education: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RBAC Data Isolation for Graduate Training Process
+meta_description: FastGPT file-level authorization for graduate training reconciliation: teamId/tmbId isolation, pendingLeave handover, and log-based verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Process Management, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Graduate Education Process Management: Compare Documents and Locate Differences

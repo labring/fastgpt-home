@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Ethics Review: Handle Questions and
 slug: /en/industry/education-d003-c062-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Retrieval | Intake
-meta_description: Research Ethics: review retrieval for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for Ethics Review
+meta_description: Engineering guide for ethics review Q&A retrieval in FastGPT: cross-form field conflicts, chunk granularity, multi-route recall parameters, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Ethics Review Q&A, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Ethics Review: Handle Questions and Collect Missing Information

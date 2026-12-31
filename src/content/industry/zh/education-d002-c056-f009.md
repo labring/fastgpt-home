@@ -3,10 +3,11 @@ title: 教师资格考试与认定的材料核对与差异定位：工具调用�
 slug: /zh/industry/education-d002-c056-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜工具调用·材料核对
-meta_description: 围绕教师资格考试与认定的材料核对与差异定位，说明工具调用与插件的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 教师资格认定材料核验：FastGPT工具调用与插件工程实践
+meta_description: 聚焦教师资格认定多源单据核验，剖析FastGPT工具调用节点参数约束与插件沙盒边界，给出跨表冲突定位与日志排障的工程化路径，详解工具调用与插件参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 材料核对与差异定位, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 教师资格考试与认定的材料核对与差异定位：工具调用与插件

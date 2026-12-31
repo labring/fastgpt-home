@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c003-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Specialized Chain
-meta_description: Vector Models and Indexing for Specialized Chain Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Chain Retail Due Diligence
+meta_description: Engineering guide for FastGPT vector indexing covering heterogeneous chain document failure modes, dual-store mapping tradeoffs, pre-launch verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chain Retail Due Diligence Workflows on FastGPT, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Specialized Chain Intelligent Due Diligence Reports

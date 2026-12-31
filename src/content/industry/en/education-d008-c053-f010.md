@@ -3,10 +3,11 @@ title: Citations and Source Traceability for College Admissions Health Examinati
 slug: /en/industry/education-d008-c053-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Citations | Access
-meta_description: Admissions Health Exams: review citations for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Traceability for Authorized Access
+meta_description: FastGPT cross-source field conflicts, heterogeneous document timing skew, quoteList empty-array blocking, quoteMaxToken truncation, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Authorized Access and External Services in University, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for College Admissions Health Examination Organization: Manage Authorized Access and External Services

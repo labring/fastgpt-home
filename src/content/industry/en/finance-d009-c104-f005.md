@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c104-f005
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Conversation and Prompt Configuration for Glass
-meta_description: Multi-turn Conversation and Prompt Configuration for Glass Industry Research Report Retrieval: covering configuration and validation guidance.
+meta_title: FastGPT Multi-Turn Prompts for Glass Industry Research
+meta_description: Production FastGPT architecture for glass industry research retrieval, covering heterogeneous document field conflicts, multi-turn context tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Glass Industry Research Search on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Conversation and Prompt Configuration for Glass Industry Research Report Retrieval

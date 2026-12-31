@@ -3,10 +3,11 @@ title: Workflow Orchestration for Corporate Compliance and Safety Training: Draf
 slug: /en/industry/education-d004-c041-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Workflows | Handover
-meta_description: Compliance Training: review workflows for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Compliance Training
+meta_description: FastGPT field conflicts and dirty-data propagation across heterogeneous compliance documents, DAG state-machine parameter contracts, component judgment conditions.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Compliance and Safety Training Material Drafting, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Corporate Compliance and Safety Training: Draft Materials and Hand Over Responsibilities

@@ -3,10 +3,11 @@ title: 国家重点研发计划项目申报的业务依据查询：模型接入�
 slug: /zh/industry/education-d001-c057-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 国家重点研发计划项目申报｜模型配置·依据查询
-meta_description: 围绕国家重点研发计划项目申报的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合项目申报书、预算申报书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国家重点研发计划：模型接入配置实操
+meta_description: 聚焦项目申报书与指南核对痛点，拆解FastGPT五类模型绑定、上下文窗口与计费参数权衡，给出私有化部署下的排障与回归验证路径，详解模型接入与配置参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国家重点研发计划项目申报, 业务依据查询, FastGPT模型接入配置, pricing.tiers, pricing.unitPrice
 ---
 
 # 国家重点研发计划项目申报的业务依据查询：模型接入与配置

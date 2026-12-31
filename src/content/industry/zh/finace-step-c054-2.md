@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c054-2
 page_type: 行业作业环节页
 article_section: 其他非银金融
 is_part_of: FastGPT 技术中心
-meta_title: 金融租赁的核验租赁物真实存在、适格、权属和采购价格：哪一部分能交给系统
-meta_description: 金融租赁的核验租赁物真实存在、适格、权属和采购价格：哪一部分能交给系统：金融租赁的核验租赁物真实存在、适格、权属和采购价格：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 金融租赁、其他非银金融、环节2
+meta_title: 金融租赁租赁物核验工作流：单据冲突与FastGPT编排边界
+meta_description: 拆解租赁物清单、采购合同与发票的字段冲突及扫描件脏数据，剖析FastGPT工作流中variables契约、selectResult分支与responseData回写的工程权衡。
+keywords: FastGPT, 金融租赁, 核验租赁物真实存在、适格、权属和采购价格, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

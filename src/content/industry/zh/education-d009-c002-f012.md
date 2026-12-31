@@ -3,10 +3,11 @@ title: 幼儿园游戏活动组织的多语资料与术语处理：文档解析�
 slug: /zh/industry/education-d009-c002-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园游戏活动组织｜文档解析·多语术语
-meta_description: 围绕幼儿园游戏活动组织的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合游戏观察记录、区域活动计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园游戏活动组织：多语资料术语文档解析分块
+meta_description: 针对游戏观察记录、区域活动计划等单据，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的切分博弈，详解文档解析与分块参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园游戏活动组织, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 幼儿园游戏活动组织的多语资料与术语处理：文档解析与分块

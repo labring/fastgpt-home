@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的材料起草与责任交接：�
 slug: /zh/industry/education-d004-c027-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜分享嵌入·起草交接
-meta_description: 围绕高校就业签约与毕业去向统计的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校就业签约材料分享嵌入：FastGPT参数权衡与排障
+meta_description: 聚焦就业协议书与去向登记表跨表冲突，剖析FastGPT分享链接的shareId、customUid与detail暴露边界，给出QPM限流与SSO回调的日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 材料起草与责任交接, FastGPT分享与嵌入, shareId, detail
 ---
 
 # 高校就业签约与毕业去向统计的材料起草与责任交接：分享与嵌入

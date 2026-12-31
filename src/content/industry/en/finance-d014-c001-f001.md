@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c001-f001
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for IT Services
-meta_description: HTTP Interfaces and External Systems for IT Services Financial Report Analysis
+meta_title: FastGPT HTTP API Integration for IT Service Financial Report
+meta_description: Production-grade FastGPT architecture guide covering multi-source IT research data conflicts, server-side HTTP node execution, authentication boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, IT Service Financial Report Analysis, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for IT Services Financial Report Analysis

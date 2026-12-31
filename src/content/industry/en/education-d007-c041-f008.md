@@ -3,10 +3,11 @@ title: Workflow Orchestration for Corporate Compliance and Safety Training: Trac
 slug: /en/industry/education-d007-c041-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Workflows | Review
-meta_description: Compliance Training: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Enterprise Compliance
+meta_description: Field conflicts across compliance training documents, DAG routing contracts, node-level constraints, and log-driven regression for FastGPT exception.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Compliance and Safety Training, FastGPT Workflow Orchestration, responseData, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Corporate Compliance and Safety Training: Trace Exceptions and Review Results

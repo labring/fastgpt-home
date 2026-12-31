@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational College Program Registration: Track Prog
 slug: /en/industry/education-d006-c028-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | HTTP | Progress
-meta_description: Vocational Programs: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface Architecture for Vocational Program
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing Progress Records and Statistical, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational College Program Registration: Track Progress and Check Statistics

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c080-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 服装家纺财报分析的文档解析与分块
-meta_description: 服装家纺财报分析的文档解析与分块：服装家纺财报分析的文档解析与分块，涵盖配置与验证建议
-keywords: 服装家纺、财报分析与报告生成、文档解析与分块
+meta_title: 服装家纺财报分析报告生成：FastGPT文档解析分块
+meta_description: 围绕行业月报、供应链台账、POS日报、报价单与报关单，梳理跨页表头、印章遮挡、编码冲突和时序错位下的FastGPT解析分块、索引状态核验及日志排障方法。
+keywords: FastGPT, 服装家纺, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

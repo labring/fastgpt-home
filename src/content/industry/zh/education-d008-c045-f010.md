@@ -3,10 +3,11 @@ title: 校外培训合规备案与处罚应对的授权访问与对外服务：�
 slug: /zh/industry/education-d008-c045-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 校外培训合规备案与处罚应对｜引用溯源·授权访问
-meta_description: 围绕校外培训合规备案与处罚应对的授权访问与对外服务，说明引用来源与溯源的配置前提与核对动作，结合办学许可证、课程备案材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 校外培训合规备案引用溯源：FastGPT授权访问与处罚应对
+meta_description: 聚焦办学许可证与整改报告跨表冲突，拆解FastGPT引用数组输出与参数配比，给出日志定位与回归验证的工程排障路径，给出quoteList与similarity工程约束与报文核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 校外培训合规备案与处罚应对, 授权访问与对外服务, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 校外培训合规备案与处罚应对的授权访问与对外服务：引用溯源

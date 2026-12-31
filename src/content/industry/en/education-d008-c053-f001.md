@@ -3,10 +3,11 @@ title: HTTP Integrations for College Admissions Health Examination Organization:
 slug: /en/industry/education-d008-c053-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | HTTP | Access
-meta_description: Admissions Health Exams: review HTTP for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP API Integration for University Admissions
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Admissions Physical Examination Workflows, FastGPT HTTP API Integration, variables, Authorization, enterprise RAG
 ---
 
 # HTTP Integrations for College Admissions Health Examination Organization: Manage Authorized Access and External Services

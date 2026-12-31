@@ -3,10 +3,11 @@ title: HTTP Integrations for School Moral Education and Class Teacher Work: Hand
 slug: /en/industry/education-d003-c014-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | HTTP | Intake
-meta_description: Pastoral Education: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes for Moral Education Q&A Intake
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Moral Education Records and Homeroom Teacher Q&A, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for School Moral Education and Class Teacher Work: Handle Questions and Collect Missing Information

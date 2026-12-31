@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Degree Awards and Certificate Informat
 slug: /en/industry/education-d005-c026-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Automation | Versions
-meta_description: Degree Certificates: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Workflows for Degree Conferral
+meta_description: Engineering guide for FastGPT scheduled triggers in degree conferral batch reporting: field conflict handling, tool termination with toolChoice.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral and Certificate Data, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Degree Awards and Certificate Information Reporting: Maintain Document Versions and Changes

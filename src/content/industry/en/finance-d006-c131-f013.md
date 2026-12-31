@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c131-f013
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Decoration
-meta_description: Knowledge Base Retrieval and Recall for Decoration and Fit-Out Investment Research Knowledge Base Construction
+meta_title: FastGPT Retrieval Tuning for Decoration Investment Research
+meta_description: Production FastGPT retrieval architecture for decoration fit-out research: heterogeneous source conflicts, multi-path recall parameters, field-level checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Decoration and Fit-Out Investment Research Knowledge Bases, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Decoration and Fit-Out Investment Research Knowledge Base Construction

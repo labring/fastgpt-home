@@ -3,10 +3,11 @@ title: 企业合规与安全培训的问答受理与缺项补问：引用来源�
 slug: /zh/industry/education-d003-c041-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜引用溯源·缺项补问
-meta_description: 围绕企业合规与安全培训的问答受理与缺项补问，说明引用来源与溯源的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业合规与安全培训问答受理缺项补问：FastGPT引用溯源
+meta_description: 聚焦合规培训课件、安全规程与考试记录的多源冲突，拆解FastGPT检索节点quoteList空数组、quoteMaxToken裁剪与limit配比。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 问答受理与缺项补问, FastGPT引用溯源, similarity, quoteList
 ---
 
 # 企业合规与安全培训的问答受理与缺项补问：引用来源与溯源

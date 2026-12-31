@@ -3,10 +3,11 @@ title: HTTP Integrations for Pre-Departure Training and Overseas Safety: Trace E
 slug: /en/industry/education-d007-c047-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | HTTP | Review
-meta_description: Study Abroad Safety: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes: Traceability and Review Architecture
+meta_description: Engineering guide for FastGPT HTTP request nodes in pre-departure training and overseas safety traceability: variable binding, auth boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training and Overseas Safety Traceability, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Pre-Departure Training and Overseas Safety: Trace Exceptions and Review Results

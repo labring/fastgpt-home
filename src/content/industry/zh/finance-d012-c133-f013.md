@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c133-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 证券营销内容的知识库检索与召回
-meta_description: 证券营销内容的知识库检索与召回：证券营销内容的知识库检索与召回，涵盖配置与验证建议
-keywords: 证券、营销内容与获客、知识库检索与召回
+meta_title: 证券营销内容获客：FastGPT知识库召回
+meta_description: 围绕定期报告、临时公告、券商研报、监管文件与实时行情，解析跨表字段冲突、时序错位及非标表格对召回的影响，结合FastGPT检索参数权衡与日志排障验证。
+keywords: FastGPT, 证券, 营销内容与获客, FastGPT知识库召回, usingReRank, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

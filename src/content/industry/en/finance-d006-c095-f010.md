@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c095-f010
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for District Heating Investment
-meta_description: Database and Operations for District Heating Investment Research Knowledge Base Construction
+meta_title: FastGPT District Heating Knowledge Base: Storage & Ops Guide
+meta_description: Production FastGPT architecture guidance for district heating research knowledge bases: unstructured document governance, containerized storage boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, District Heating Research Knowledge Bases, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for District Heating Investment Research Knowledge Base Construction

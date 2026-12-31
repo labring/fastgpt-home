@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c084-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水处理投研知识库建设的引用来源与溯源
-meta_description: 水处理投研知识库建设的引用来源与溯源：水处理投研知识库建设的引用来源与溯源，涵盖配置与验证建议
-keywords: 水处理、投研知识库建设与治理、引用来源与溯源
+meta_title: 水处理投研知识库建设治理：FastGPT引用溯源
+meta_description: 面向水质监测日报、水务台账、可研报告与标准文本，解析跨表口径冲突下的FastGPT引用数组、裁剪参数权衡及空引用阻断排障方法，详解引用来源与溯源参数约束与日志核验路径。
+keywords: FastGPT, 水处理, 投研知识库建设与治理, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

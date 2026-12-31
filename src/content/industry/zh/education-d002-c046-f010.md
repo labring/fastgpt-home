@@ -3,10 +3,11 @@ title: 自费出国留学申请服务的材料核对与差异定位：引用来�
 slug: /zh/industry/education-d002-c046-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 自费出国留学申请服务｜引用溯源·材料核对
-meta_description: 围绕自费出国留学申请服务的材料核对与差异定位，说明引用来源与溯源的配置前提与核对动作，结合留学服务合同、学校申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 留学申请材料核对溯源：FastGPT引用数组与参数调优
+meta_description: 针对留学合同、个人陈述与签证清单的跨源核对，剖析FastGPT检索节点quoteList输出机制与quoteMaxToken、limit的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自费出国留学申请服务, 材料核对与差异定位, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 自费出国留学申请服务的材料核对与差异定位：引用来源与溯源

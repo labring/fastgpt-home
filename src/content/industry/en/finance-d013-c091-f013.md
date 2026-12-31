@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c091-f013
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Consumer Building
-meta_description: Knowledge Base Retrieval and Recall for Consumer Building Materials Financing Daily Reports
+meta_title: FastGPT RAG Retrieval for Consumer Building Materials
+meta_description: Production guide for FastGPT retrieval in consumer building materials financing workflows: covers multi-source document field misalignment risks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Consumer Building Materials Financing Daily Reports, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Consumer Building Materials Financing Daily Reports

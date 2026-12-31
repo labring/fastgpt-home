@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c028-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Steam Coal Yield Data
-meta_description: Sharing and Embedding for Steam Coal Yield Data
+meta_title: FastGPT Sharing and Embedding Architecture for Thermal
+meta_description: Production-grade FastGPT guide covering cross-table data conflicts, access control boundaries, runtime verification, and troubleshooting for thermal coal.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Thermal Coal Yield Reporting Workflows, FastGPT Share & Web Embed, customUid, chatId, enterprise RAG
 ---
 
 # Sharing and Embedding for Steam Coal Yield Data

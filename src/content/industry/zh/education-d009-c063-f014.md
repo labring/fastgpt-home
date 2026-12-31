@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的多语资料与术语处理：模型接�
 slug: /zh/industry/education-d009-c063-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜模型配置·多语术语
-meta_description: 围绕学术不端举报调查处理的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术不端举报调查处理：多语资料术语模型接入配置
+meta_description: 针对举报材料与调查报告的多语术语处理，剖析FastGPT五类模型绑定、向量索引重建与私有化vLLM并发瓶颈，结合日志报文定位配置失效与回归验证。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 多语资料与术语处理, FastGPT模型接入配置, quoteMaxToken, maxContext
 ---
 
 # 学术不端举报调查处理的多语资料与术语处理：模型接入与配置

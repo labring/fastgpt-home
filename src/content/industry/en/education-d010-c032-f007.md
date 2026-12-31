@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Technical College Program Manag
 slug: /en/industry/education-d010-c032-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Chat Records | Operations
-meta_description: Technical Colleges: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Chat Log Auditing for Vocational School Academic
+meta_description: Engineering guide for FastGPT conversation audit APIs in vocational school deployments: chatId pagination, detail toggles, MONGODB_URI log contention.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational School Academic Management, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Technical College Program Management: Coordinate Operations and Application Handover

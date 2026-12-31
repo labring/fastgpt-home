@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c150-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 铁矿石智能尽调报告的多轮对话与提示词
-meta_description: 铁矿石智能尽调报告的多轮对话与提示词：铁矿石智能尽调报告的多轮对话与提示词，涵盖配置与验证建议
-keywords: 铁矿石、智能尽调报告、多轮对话与提示词
+meta_title: 铁矿石智能尽调报告：FastGPT多轮对话编排
+meta_description: 聚焦现货日报、供需周报、航运日志与持仓报告的跨表口径冲突，拆解FastGPT记忆截取、变量固化与上下文污染权衡，给出日志排障与回归核验路径。
+keywords: FastGPT, 铁矿石, 智能尽调报告, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

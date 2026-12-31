@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Adult College Entrance Applicatio
 slug: /en/industry/education-d009-c055-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Conversation | Multilingual
-meta_description: Adult Admissions: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue for Exam Records
+meta_description: Field conflicts across registration, bonus-point, admission, and recheck documents contaminate multi-turn verification. FastGPT memory truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Education Exam Registration and Admission Records, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Adult College Entrance Applications and Admissions: Handle Multilingual Materials and Terminology

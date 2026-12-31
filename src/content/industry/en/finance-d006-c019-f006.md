@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c019-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Duty-Free Investment
-meta_description: Conversation Logs and Auditing for Duty-Free Investment Research Knowledge Base Construction
+meta_title: FastGPT Audit Logging for Duty-Free Research Knowledge Bases
+meta_description: Production-grade FastGPT architecture guide for offshore duty-free investment research knowledge bases, covering heterogeneous regulatory field conflicts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Offshore Duty-Free Investment Research Knowledge Bases, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Duty-Free Investment Research Knowledge Base Construction

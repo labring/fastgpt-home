@@ -3,10 +3,11 @@ title: Forms and User Interaction for Kindergarten Healthcare and Meal Managemen
 slug: /en/industry/education-d007-c003-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Forms | Review
-meta_description: Child Health and Meals: review forms for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Input Nodes for Health Ledger Traceability
+meta_description: Cross-table field conflicts in meal sampling and health ledgers, FastGPT formInput suspension semantics, downstream validation constraints, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Meal Traceability, FastGPT Interactive Form Nodes, formInputResult, formInput, enterprise RAG
 ---
 
 # Forms and User Interaction for Kindergarten Healthcare and Meal Management: Trace Exceptions and Review Results

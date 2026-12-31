@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c064-f005
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompting for Film and Theater
-meta_description: Multi-turn Dialogue and Prompting for Film and Theater Industry Research Report Retrieval
+meta_title: FastGPT Multi-Turn Prompts for Film Exhibition Market
+meta_description: Production guidance for FastGPT multi-turn orchestration in film exhibition research: mitigate cross-source field misalignment, temporal drift.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Film Exhibition Market Research Retrieval on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompting for Film and Theater Industry Research Report Retrieval

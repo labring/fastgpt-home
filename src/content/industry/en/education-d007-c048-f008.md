@@ -3,10 +3,11 @@ title: Workflow Orchestration for Sino-Foreign Education Establishment and Annua
 slug: /en/industry/education-d007-c048-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Workflows | Review
-meta_description: Joint Education: review workflows for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Anomaly Traceability
+meta_description: Engineering guide for FastGPT workflows tracing anomalies across establishment applications and annual reports: DAG state machines, variables type.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Anomaly Traceability and Manual Review in Sino-Foreign, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Sino-Foreign Education Establishment and Annual Reports: Trace Exceptions and Review Results

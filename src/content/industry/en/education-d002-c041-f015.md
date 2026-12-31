@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Corporate Compliance and Safety Training: Co
 slug: /en/industry/education-d002-c041-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Retrieval | Checks
-meta_description: Compliance Training: review retrieval for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Compliance Training Reconciliation
+meta_description: Field misalignment and deprecated-clause noise across training records: FastGPT searchMode, similarity, limit, quoteMaxToken, and usingReRank trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Compliance and Safety Training Material Reconciliation, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Corporate Compliance and Safety Training: Compare Documents and Locate Differences

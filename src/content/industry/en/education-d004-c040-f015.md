@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for New Employee Onboarding and Training: Draft 
 slug: /en/industry/education-d004-c040-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Retrieval | Handover
-meta_description: Employee Onboarding: review retrieval for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Onboarding Retrieval Architecture Guide
+meta_description: Field conflicts and retrieval noise in onboarding documents, FastGPT recall chain parameters and private deployment boundaries, object constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Onboarding Material Drafting and Responsibility Handover, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for New Employee Onboarding and Training: Draft Materials and Hand Over Responsibilities

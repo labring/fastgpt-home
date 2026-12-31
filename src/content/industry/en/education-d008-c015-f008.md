@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Mental Health Screening and Referrals: 
 slug: /en/industry/education-d008-c015-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Workflows | Access
-meta_description: Student Mental Health: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for School Mental Health
+meta_description: Engineering guide for FastGPT workflow orchestration in school mental health screening: multi-source data conflicts, DAG state machine constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening, FastGPT Workflow Orchestration, formInputResult, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Mental Health Screening and Referrals: Manage Authorized Access and External Services

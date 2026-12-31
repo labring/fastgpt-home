@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的资料版本与变更维护：文档解�
 slug: /zh/industry/education-d005-c051-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜文档解析·版本维护
-meta_description: 围绕普通高考报名资格审核的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高考报名资格审核：资料版本变更文档解析分块
+meta_description: 聚焦高考报名资格审核中户籍学籍证明、随迁子女材料等非标单据的解析分块难题，剖析FastGPTchunkSize与chunkSplitter在跨页表格与扫描印章PDF中的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 普通高考报名资格审核的资料版本与变更维护：文档解析与分块

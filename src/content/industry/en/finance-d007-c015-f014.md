@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c015-f014
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Energy Storage Yield Daily
-meta_description: Forms and Interactions for Energy Storage Yield Daily Reports
+meta_title: FastGPT Architecture Guide: Form Interaction and State
+meta_description: Production FastGPT architecture for energy storage yield calculation: cross-source data conflict mitigation, form state machine boundaries, runtime field.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Energy Storage Yield Calculation Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and Interactions for Energy Storage Yield Daily Reports

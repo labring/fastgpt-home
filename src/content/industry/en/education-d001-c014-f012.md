@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for School Moral Education and Class Teache
 slug: /en/industry/education-d001-c014-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Parsing | Evidence
-meta_description: Pastoral Education: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Moral Education Records
+meta_description: Engineering guide to FastGPT parsing states, chunkSplitter and chunkSize trade-offs, trainingType rebuild scope, and runtime verification for checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Moral Education and Homeroom Business Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for School Moral Education and Class Teacher Work: Find Supporting Evidence

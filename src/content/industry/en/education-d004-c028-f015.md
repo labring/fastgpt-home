@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational College Program Registration: Dra
 slug: /en/industry/education-d004-c028-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Retrieval | Handover
-meta_description: Vocational Programs: review retrieval for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Program Filing Dossiers
+meta_description: Cross-source field conflicts, multi-path recall, and budget clipping in FastGPT knowledge base retrieval for vocational program filing, with parameter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing Dossiers, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational College Program Registration: Draft Materials and Hand Over Responsibilities

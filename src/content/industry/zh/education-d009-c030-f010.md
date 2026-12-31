@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的多语资料与术语处理：引用来�
 slug: /zh/industry/education-d009-c030-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜引用溯源·多语术语
-meta_description: 围绕职业学校学生实习管理的多语资料与术语处理，说明引用来源与溯源的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业学校实习管理多语术语溯源与FastGPT引用机制
+meta_description: 针对实习协议、日志与考核表的多语术语处理，剖析FastGPT引用数组输出与参数权衡，给出日志报文定位与回归验证方法，确保结论可回指原文。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 多语资料与术语处理, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 职业学校学生实习管理的多语资料与术语处理：引用来源与溯源

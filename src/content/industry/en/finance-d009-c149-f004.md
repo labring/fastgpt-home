@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c149-f004
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Steel Trade Research Report
-meta_description: Vector Models and Indexing for Steel Trade Research Report Retrieval
+meta_title: FastGPT Vector Indexing for Steel Trade Research Retrieval
+meta_description: Production engineering guide for FastGPT steel trade retrieval: resolve data definition conflicts, configure dual-store indexing, validate chunk boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Steel Trade Research Report Retrieval, FastGPT Vector Indexing, indexing, indexed, enterprise RAG
 ---
 
 # Vector Models and Indexing for Steel Trade Research Report Retrieval

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c127-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航空装备财报分析的向量模型与索引
-meta_description: 航空装备财报分析的向量模型与索引：航空装备财报分析的向量模型与索引，涵盖配置与验证建议
-keywords: 航空装备、财报分析与报告生成、向量模型与索引
+meta_title: 航空装备财报分析报告生成：FastGPT向量索引
+meta_description: 围绕主机厂年报、型号节点公告、军工研报与航材报价单，解析FastGPT跨页表头、单位混用、印章遮挡与时间戳错位下的分块粒度、多向量映射权衡及日志核验路径。
+keywords: FastGPT, 航空装备, 财报分析与报告生成, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

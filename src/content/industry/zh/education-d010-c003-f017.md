@@ -3,10 +3,11 @@ title: 幼儿园卫生保健与膳食管理的部署运维与应用交接：部�
 slug: /zh/industry/education-d010-c003-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园卫生保健与膳食管理｜部署升级·运维交接
-meta_description: 围绕幼儿园卫生保健与膳食管理的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合膳食食谱、食品留样记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园卫生保健与：私有部署升级实操
+meta_description: 聚焦膳食食谱、留样与消毒台账跨表冲突，拆解FastGPT私有化升级中MONGODB_URI快照、OpenSandbox收敛与迁移脚本手动触发顺序，给出日志报文定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园卫生保健与膳食管理, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 幼儿园卫生保健与膳食管理的部署运维与应用交接：部署与升级

@@ -3,10 +3,11 @@ title: 中小学学籍建立与异动的进度记录与统计核对：知识库�
 slug: /zh/industry/education-d006-c007-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学学籍建立与异动｜知识检索·进度核对
-meta_description: 围绕中小学学籍建立与异动的进度记录与统计核对，说明知识库检索与召回的配置前提与核对动作，结合学籍档案、转学申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学学籍异动知识库检索与召回：FastGPT参数调优与排障
+meta_description: 聚焦学籍档案、转学申请等单据的跨表冲突与脏数据，拆解FastGPT多路召回中searchMode、similarity、limit与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学学籍建立与异动, 进度记录与统计核对, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 中小学学籍建立与异动的进度记录与统计核对：知识库检索与召回

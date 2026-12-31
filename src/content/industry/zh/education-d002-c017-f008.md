@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的材料核对与差异定位：工作�
 slug: /zh/industry/education-d002-c017-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜工作流·材料核对
-meta_description: 围绕本科专业设置与动态调整的材料核对与差异定位，说明工作流编排的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT本科专业设置与动态调整：材料核对差异工作流编排
+meta_description: 面向高校教务处与专业负责人的落地指南：拆解FastGPT专业设置申请表与培养方案跨表字段冲突，结合variables与selectResult配置约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 材料核对与差异定位, FastGPT工作流编排, variables, selectResult
 ---
 
 # 本科专业设置与动态调整的材料核对与差异定位：工作流编排

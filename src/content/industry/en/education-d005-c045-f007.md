@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Off-Campus Training Registratio
 slug: /en/industry/education-d005-c045-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Chat Records | Versions
-meta_description: Training Compliance: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Compliance Filing
+meta_description: Architecture guide for FastGPT conversation log auditing: paginated OpenAPI retrieval, citation snapshot fidelity, shared MongoDB I/O trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Filing and Penalty Response, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Off-Campus Training Registration and Compliance: Maintain Document Versions and Changes

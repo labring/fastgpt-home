@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c066-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexes for Intelligent Due Diligence
-meta_description: Vector Models and Indexes for Intelligent Due Diligence Reports of Building Construction Projects
+meta_title: FastGPT Vector Indexing Architecture for Building
+meta_description: Production FastGPT architecture guide for building construction due diligence: evidence conflict handling, index sync tradeoffs, launch verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Building Construction Due Diligence Evidence, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for Intelligent Due Diligence Reports of Building Construction Projects

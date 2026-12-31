@@ -3,10 +3,11 @@ title: Workflow Orchestration for College Entrance Exam Application Eligibility:
 slug: /en/industry/education-d001-c051-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Workflows | Evidence
-meta_description: Entrance Exam Eligibility: review workflows for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Exam Qualification Audits
+meta_description: FastGPT DAG orchestration for exam qualification audits: cross-document field conflicts, deterministic branching, parameter contracts, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Examination Qualification Audits, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for College Entrance Exam Application Eligibility: Find Supporting Evidence

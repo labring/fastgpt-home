@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for School Timetables and After-Sch
 slug: /en/industry/education-d010-c010-f007
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Chat Records | Operations
-meta_description: School Timetables: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Log Auditing for Timetable Deployments
+meta_description: Cross-source reconciliation of timetable and after-school service records, FastGPT audit API parameter constraints, log-store I/O contention.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Timetable and After-School Scheduling Deployments, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for School Timetables and After-School Scheduling: Coordinate Operations and Application Handover

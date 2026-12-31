@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c146-f015
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of General Equipment Marketing
-meta_description: Deployment and Upgrade of General Equipment Marketing Content
+meta_title: FastGPT Deployment and Upgrade Guide for General Equipment
+meta_description: Production-grade FastGPT architecture guidance for equipment marketing RAG, covering multi-source data normalization, private mirror orchestration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, General Equipment Marketing Content Workflows, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade of General Equipment Marketing Content

@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for School Safety Inspections and Incident
 slug: /en/industry/education-d001-c016-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Reranking | Evidence
-meta_description: Campus Safety: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hybrid Reranking for School Safety Hazard
+meta_description: Field conflicts across safety checklists, hazard ledgers, incident reports, and drill records degrade coarse vector recall. FastGPT hybrid retrieval.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Hazard Investigation and Campus Incident, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for School Safety Inspections and Incident Reporting: Find Supporting Evidence

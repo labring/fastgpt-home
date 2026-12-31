@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c066-f008
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Building Construction Project
-meta_description: Tool Calling and Plugins for Building Construction Project Yield Rates
+meta_title: FastGPT Tool Calling and Plugin Architecture for Building
+meta_description: Production-grade FastGPT architecture for building construction yield rate workflows, covering document conflict handling, tool orchestration, MCP auth.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Building Construction Yield Rate Calculation Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Building Construction Project Yield Rates

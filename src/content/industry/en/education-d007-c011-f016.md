@@ -3,10 +3,11 @@ title: Forms and User Interaction for School Exam Question Setting and Grading: 
 slug: /en/industry/education-d007-c011-f016
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Forms | Review
-meta_description: School Exams: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms for Exam Traceability: Architecture Guide
+meta_description: FastGPT formInput and userSelect nodes for exam traceability: cross-table field conflicts, suspension-resume key drift, downstream validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Exam Authoring and Grading, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for School Exam Question Setting and Grading: Trace Exceptions and Review Results

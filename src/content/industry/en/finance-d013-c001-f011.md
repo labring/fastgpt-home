@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c001-f011
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for IT Services Financing
-meta_description: Document Parsing and Chunking for IT Services Financing Daily Reports
+meta_title: FastGPT Parsing and Chunking for Financing Daily Reports
+meta_description: FastGPT heterogeneous financing documents demand table restoration, clause binding, and strict parsed to indexed state control to prevent recall gaps and version.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, IT Service Financing Daily Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for IT Services Financing Daily Reports

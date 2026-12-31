@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c122-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Dialog Logs and Auditing for Joint-Stock Bank Yield Rate
-meta_description: Dialog Logs and Auditing for Joint-Stock Bank Yield Rate Data
+meta_title: FastGPT Audit Architecture for Bank Yield Dialogue Logs
+meta_description: Covers FastGPT chat log auditing in enterprise workloads, detailing chatId constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Joint-Stock Bank Yield Dialogue Workflows on FastGPT, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Dialog Logs and Auditing for Joint-Stock Bank Yield Rate Data

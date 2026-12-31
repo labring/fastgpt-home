@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Ethics Review: Handle Multilingual Ma
 slug: /en/industry/education-d009-c062-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Workflows | Multilingual
-meta_description: Research Ethics: review workflows for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Ethics Review Workflow Architecture Guide
+meta_description: Field-level validation, variables type contracts, and DAG reachability checks for FastGPT ethics review orchestration, with log-based troubleshooting.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Ethics Review Materials and Terminology Processing, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Ethics Review: Handle Multilingual Materials and Terminology

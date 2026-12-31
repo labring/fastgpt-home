@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Daily Kindergarten Care Management: Fi
 slug: /en/industry/education-d001-c001-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Reranking | Evidence
-meta_description: Kindergarten Care: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hybrid Retrieval & Re-ranking for Childcare Records
+meta_description: Engineering guide for FastGPT hybrid retrieval and Cross-Encoder re-ranking in childcare document queries: field conflicts, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Childcare Daily Life Management, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Daily Kindergarten Care Management: Find Supporting Evidence

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c120-f001
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Cybersecurity
-meta_description: HTTP Interfaces and External Systems for Cybersecurity Research Report Retrieval
+meta_title: FastGPT HTTP Node Guide for Cybersecurity Research Retrieval
+meta_description: Production-grade FastGPT HTTP node architecture for cybersecurity research retrieval: covers heterogeneous vulnerability feed reconciliation, outbound call.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cybersecurity Research Retrieval on FastGPT, FastGPT HTTP API Integration, variables, customUid, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Cybersecurity Research Report Retrieval

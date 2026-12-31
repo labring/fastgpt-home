@@ -4,11 +4,12 @@ slug: /en/industry/finance-d005-c008-f005
 page_type: Industry scenario page
 article_section: Customer Service and Account Enquiries
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Trading Rule
-meta_description: Multi-turn Dialogue and Prompt Engineering for Trading Rule Customer Service
+meta_title: FastGPT Trading Rule CS: Multi-Turn Context & Prompt Guide
+meta_description: Production architecture guide for FastGPT trading rule customer service: covers heterogeneous rule document context risks, memory truncation and prompt.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Trading Rule Customer Service on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Trading Rule Customer Service

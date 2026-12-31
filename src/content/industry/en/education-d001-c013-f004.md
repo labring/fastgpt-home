@@ -3,10 +3,11 @@ title: Vector Models and Indexes for School Teacher Training Credits: Find Suppo
 slug: /en/industry/education-d001-c013-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Vector Indexes | Evidence
-meta_description: Teacher Credits: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Teacher Training
+meta_description: Covers FastGPT vector indexing for Teacher Training, detailing defaultToken and indexing trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training, FastGPT Vector Indexing, defaultToken, indexing, enterprise RAG
 ---
 
 # Vector Models and Indexes for School Teacher Training Credits: Find Supporting Evidence

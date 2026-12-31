@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Pre-Departure Training and Overseas Saf
 slug: /en/industry/education-d001-c047-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Parsing | Evidence
-meta_description: Study Abroad Safety: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Safety Advisory Retrieval
+meta_description: Engineering guide to FastGPT document parsing and chunking for pre-departure training and overseas safety records: cross-table field conflicts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training and Overseas Safety Advisory Evidence, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Pre-Departure Training and Overseas Safety: Find Supporting Evidence

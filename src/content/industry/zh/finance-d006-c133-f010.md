@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c133-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 证券投研知识库建设的数据库与运维
-meta_description: 证券投研知识库建设的数据库与运维：证券投研知识库建设的数据库与运维，涵盖配置与验证建议
-keywords: 证券、投研知识库建设与治理、数据库与运维
+meta_title: 证券投研知识库建设治理：FastGPT数据库运维
+meta_description: 围绕定期报告、临时公告、券商研报、监管文件与实时行情，拆解FastGPTMongoDB、pgvector与Redis连接池权衡、持久化备份及日志排障验证。
+keywords: FastGPT, 证券, 投研知识库建设与治理, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

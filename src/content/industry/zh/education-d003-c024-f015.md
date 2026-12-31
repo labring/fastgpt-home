@@ -3,10 +3,11 @@ title: 研究生招生复试录取的问答受理与缺项补问：知识库检�
 slug: /zh/industry/education-d003-c024-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生招生复试录取｜知识检索·缺项补问
-meta_description: 围绕研究生招生复试录取的问答受理与缺项补问，说明知识库检索与召回的配置前提与核对动作，结合复试方案、考生成绩表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生招生复试录取问答受理缺项补问：FastGPT知识库召回
+meta_description: 围绕研究生招生复试录取问答受理与缺项补问核心单据与跨表冲突，剖析FastGPT在searchMode与similarity上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生招生复试录取, 问答受理与缺项补问, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 研究生招生复试录取的问答受理与缺项补问：知识库检索与召回

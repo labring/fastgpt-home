@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Research Ethics Review: Handle Mu
 slug: /en/industry/education-d009-c062-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Conversation | Multilingual
-meta_description: Research Ethics: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Ethics Review: Prompt Assembly with Structured Keys
+meta_description: Engineering guide for FastGPT prompt assembly in multilingual ethics review: structured key anchoring, memory turn truncation, variables scoping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Ethics Review, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Research Ethics Review: Handle Multilingual Materials and Terminology

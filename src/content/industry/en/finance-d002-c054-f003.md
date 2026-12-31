@@ -4,11 +4,12 @@ slug: /en/industry/finance-d002-c054-f003
 page_type: Industry scenario page
 article_section: Unified AI Platform and Multi-App Orchestration
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Multi-App Routing Unified AI
-meta_description: Sharing and Embedding for Multi-App Routing Unified AI Platform
+meta_title: FastGPT Multi-Application Share and Embedding
+meta_description: Production-grade FastGPT architecture guide covering cross-source routing consistency, channel execution boundaries, release verification matrices.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Application Share and Embedding Architecture, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Multi-App Routing Unified AI Platform

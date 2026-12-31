@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的问答受理与缺项补问：多轮对话�
 slug: /zh/industry/education-d003-c011-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜多轮对话·缺项补问
-meta_description: 围绕中小学考试命题阅卷的问答受理与缺项补问，说明多轮对话与提示词的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学考试命题阅卷：问答受理缺项多轮对话编排
+meta_description: 聚焦双向细目表与评分细则的跨表冲突，拆解FastGPT记忆轮数、chatId与variables在缺项补问中的制约，给出日志定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 问答受理与缺项补问, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 中小学考试命题阅卷的问答受理与缺项补问：多轮对话与提示词

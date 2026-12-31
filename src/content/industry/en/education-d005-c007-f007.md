@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for School Enrollment Records and S
 slug: /en/industry/education-d005-c007-f007
 page_type: 行业问题页
 application_area: education
-meta_title: School Enrollment | Chat Records | Versions
-meta_description: School Enrollment: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Student Status Records
+meta_description: Field conflicts and version drift in student status documents, FastGPT audit log pagination, log store isolation, and runtime verification of chatId.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Status Records, FastGPT Chat Log Auditing, chatId, responseChatItemId, enterprise RAG
 ---
 
 # Conversation Records and Traceability for School Enrollment Records and Status Changes: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: 企业合规与安全培训的业务依据查询：重排与混合检索
 slug: /zh/industry/education-d001-c041-f018
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜重排检索·依据查询
-meta_description: 围绕企业合规与安全培训的业务依据查询，说明重排与混合检索的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业合规与安全培训业务依据查询：FastGPT混合检索重排
+meta_description: 针对合规培训课件、安全规程与考试记录的多源异构单据，剖析FastGPT混合检索与Cross-Encoder重排的工程权衡，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 业务依据查询, FastGPT混合检索重排, searchMode, similarity
 ---
 
 # 企业合规与安全培训的业务依据查询：重排与混合检索

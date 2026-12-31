@@ -3,10 +3,11 @@ title: HTTP Integrations for School Safety Inspections and Incident Reporting: M
 slug: /en/industry/education-d008-c016-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | HTTP | Access
-meta_description: Campus Safety: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP API Integration for School Safety Hazard
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Hazard Inspection and Campus Incident, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for School Safety Inspections and Incident Reporting: Manage Authorized Access and External Services

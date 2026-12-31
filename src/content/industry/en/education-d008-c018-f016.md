@@ -3,10 +3,11 @@ title: Forms and User Interaction for Undergraduate Curriculum Planning: Manage 
 slug: /en/industry/education-d008-c018-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Forms | Access
-meta_description: Program Revision: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Curriculum Revision Workflows
+meta_description: Cross-table field conflicts in curriculum revision receipts, FastGPT formInput suspend-resume state machines, validation node constraints, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Undergraduate Curriculum Planning: Manage Authorized Access and External Services

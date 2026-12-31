@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Safety Inspections and Incident Reporti
 slug: /en/industry/education-d009-c016-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Workflows | Multilingual
-meta_description: Campus Safety: review workflows for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Multilingual Safety
+meta_description: Field conflicts and non-standard formats in school safety workflows demand explicit type contracts and deterministic routing. FastGPT DAG state machines.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Safety Hazard and Campus Incident Reporting, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Safety Inspections and Incident Reporting: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Graduate Admissions Interviews and Sele
 slug: /en/industry/education-d005-c024-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Parsing | Versions
-meta_description: Graduate Admissions: review parsing for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Document Parsing & Chunking for Admissions Data
+meta_description: Engineering guide for parsing heterogeneous admissions documents with FastGPT: chunking constraints, index state machine, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Retest and Admission Data, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Graduate Admissions Interviews and Selection: Maintain Document Versions and Changes

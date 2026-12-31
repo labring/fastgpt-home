@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for School Enrollment Records and Status Changes: 
 slug: /en/industry/education-d002-c007-f009
 page_type: 行业问题页
 application_area: education
-meta_title: School Enrollment | Tool Calls | Checks
-meta_description: School Enrollment: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calls for Student Record Reconciliation
+meta_description: Covers FastGPT tool calling & plugins in enterprise workloads, detailing functionCall constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Record Material Reconciliation and Discrepancy Localization, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for School Enrollment Records and Status Changes: Compare Documents and Locate Differences

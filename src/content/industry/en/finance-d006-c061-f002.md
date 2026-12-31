@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c061-f002
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Context and Token for Construction Machinery Investment
-meta_description: Context and Token for Construction Machinery Investment Research Knowledge Base Construction
+meta_title: FastGPT Context & Token Budget for Construction Machinery
+meta_description: Covers cross-document identity conflicts, FastGPT context parameter tradeoffs, field-level token constraints, and runtime troubleshooting for construction.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Construction Machinery Investment Research Knowledge Bases on, FastGPT Context & Token Budget, maxContext, messages, enterprise RAG
 ---
 
 # Context and Token for Construction Machinery Investment Research Knowledge Base Construction

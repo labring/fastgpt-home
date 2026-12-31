@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d003-c141-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 身份与时效保险理赔初审的HTTP 接口与外部系统
-meta_description: 身份与时效保险理赔初审的HTTP 接口与外部系统：身份与时效保险理赔初审的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 身份与时效、保险理赔初审、HTTP 接口与外部系统
+meta_title: 身份与时效保险理赔初审：FastGPTHTTP接口集成
+meta_description: 聚焦理赔申请书、身份核验报告、时效台账与保单出险记录的跨表冲突，拆解FastGPT工作流HTTP节点鉴权、变量绑定、超时权衡、假成功识别及报文排障验证。
+keywords: FastGPT, 身份与时效, 保险理赔初审, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

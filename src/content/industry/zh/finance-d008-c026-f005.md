@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c026-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 出版智能尽调报告的多轮对话与提示词
-meta_description: 出版智能尽调报告的多轮对话与提示词：出版智能尽调报告的多轮对话与提示词，涵盖配置与验证建议
-keywords: 出版、智能尽调报告、多轮对话与提示词
+meta_title: 出版智能尽调报告：FastGPT多轮对话编排
+meta_description: 围绕出版专著、期刊与内部研究资料的ISBN错配、跨页表头及结论冲突，拆解FastGPT记忆轮数、变量固化与上下文污染的权衡及日志核验路径。
+keywords: FastGPT, 出版, 智能尽调报告, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

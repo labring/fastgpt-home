@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c018-f007
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Optical Module Financial Report
-meta_description: Workflow Orchestration for Optical Module Financial Report Analysis
+meta_title: FastGPT Workflow Orchestration for Optical Module Earnings
+meta_description: Production FastGPT workflow design for optical module earnings analysis, covering heterogeneous document field conflicts, DAG scheduling contracts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Optical Module Earnings Analysis, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Optical Module Financial Report Analysis

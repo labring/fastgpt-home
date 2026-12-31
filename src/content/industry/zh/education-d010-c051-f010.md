@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的部署运维与应用交接：引用来�
 slug: /zh/industry/education-d010-c051-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜引用溯源·运维交接
-meta_description: 围绕普通高考报名资格审核的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高考报名资格审核部署运维：引用溯源与FastGPT参数调优
+meta_description: 聚焦高考报名资格审核多源单据核对，剖析FastGPT检索节点quoteList空数组与quoteMaxToken裁剪的工程权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 部署运维与应用交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 普通高考报名资格审核的部署运维与应用交接：引用来源与溯源

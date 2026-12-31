@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的业务依据查询：引用来源与溯源
 slug: /zh/industry/education-d001-c066-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜引用溯源·依据查询
-meta_description: 围绕学术期刊来稿初审的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊来稿初审业务依据查询：FastGPT引用溯源
+meta_description: 针对期刊初审中栏目范围、作者基金核查与退稿送审意见，剖析FastGPT检索节点quoteList空数组、quoteMaxToken裁剪与limit配比，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 学术期刊来稿初审的业务依据查询：引用来源与溯源

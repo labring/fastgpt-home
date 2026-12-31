@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c045-f009
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Commercial Vehicle
-meta_description: Citation Sources and Traceability for Commercial Vehicle Financing Daily Reports
+meta_title: FastGPT Citation Traceability for Commercial Vehicle
+meta_description: Resolve cross-source field conflicts, configure FastGPT retrieval parameters, validate citation chains, and troubleshoot traceability failures.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Vehicle Financing Daily Reports, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Commercial Vehicle Financing Daily Reports

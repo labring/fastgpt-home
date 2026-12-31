@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Kindergarten and Family Communication: Trace
 slug: /en/industry/education-d007-c004-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Retrieval | Review
-meta_description: Family Communication: review retrieval for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Tracing for Kindergarten Records
+meta_description: Cross-source field conflicts, searchMode routing, quoteMaxToken budgeting, and log-driven regression verification for FastGPT knowledge-base retrieval.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication Knowledge Bases, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Kindergarten and Family Communication: Trace Exceptions and Review Results

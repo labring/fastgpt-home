@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Journal Review, Proofreading and Editorial Q
 slug: /en/industry/education-d001-c068-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Retrieval | Evidence
-meta_description: Journal Editing: review retrieval for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval Architecture for Editorial Compliance
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Three-Stage Review and Editorial Quality Compliance, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Journal Review, Proofreading and Editorial Quality: Find Supporting Evidence

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c006-f011
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Traditional Chinese
-meta_description: Document Parsing and Chunking for Traditional Chinese Medicine Financing Daily Reports
+meta_title: FastGPT Document Parsing for TCM Financing Daily Reports
+meta_description: Covers heterogeneous TCM document parsing, FastGPT server-side pipeline trade-offs, three-state indexing, field-level verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Traditional Chinese Medicine Financing Daily Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Traditional Chinese Medicine Financing Daily Reports

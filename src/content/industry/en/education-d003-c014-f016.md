@@ -3,10 +3,11 @@ title: Forms and User Interaction for School Moral Education and Class Teacher W
 slug: /en/industry/education-d003-c014-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Forms | Intake
-meta_description: Pastoral Education: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Intake for Moral Education
+meta_description: Heterogeneous moral education documents, FastGPT formInput suspension and resume state machines, downstream validation constraints, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Moral Education Q&A, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for School Moral Education and Class Teacher Work: Handle Questions and Collect Missing Information

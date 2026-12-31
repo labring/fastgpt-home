@@ -5,10 +5,11 @@ page_type: hub
 source: https://doc.fastgpt.io/openapi/dataset
 source_type: 深度场景内容
 meta_title: FastGPT SDK, OpenAPI, Dataset Polling and Resume
-meta_description: Use FastGPT official SDKs and OpenAPI correctly for dataset uploads, training polling, interactive workflow resume, and OpenAI-compatible client migration.
+meta_description: Learn how FastGPT official SDKs, dataset upload polling, interactive resume, and OpenAI-compatible client migration work with key authentication checks.
 delivery_metadata: {"source_front_matter":{"task_id":"W23-hub-01","article_id":"W23-hub-01-en","language":"en","content_type":"hub","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"sdk-upload-poll-indexed-and-openai-compatibility-hub","source_file":"聚合导航-W23/英文/W23-hub-01-en.md","sha256":"e1188cd5dbc27baac1cafbd6d491f6a2eca9d9b65ed9826a368d63e341453dc6","meta_title":"FastGPT SDK, OpenAPI, Dataset Polling and Resume","meta_description":"Use FastGPT official SDKs and OpenAPI correctly for dataset uploads, training polling, interactive workflow resume, and OpenAI-compatible client migration.","paired_zh_sha256":"a273921f89832eb6349ba5c9a7701905eb0bb726728b02e68989b95b99bcdbad","suggested_path":"/api/sdk-upload-poll-indexed-and-openai-compatibility-hub","length":"1223","length_unit":"en_words"},"editorial_notes":["**Source**: \"FastGPT Official SDK and OpenAPI Hub: Dataset Upload Polling, Interactive Resume, and OpenAI SDK Migration\" is compiled and verified against FastGPT v4.18.3 official documentation as of 2026-12-21; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, official SDK, OpenAPI integration, dataset upload polling, slowestTrainingStatus, OpenAI SDK migration
 ---
 
 # FastGPT Official SDK and OpenAPI Hub: Dataset Upload Polling, Interactive Resume, and OpenAI SDK Migration

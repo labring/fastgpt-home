@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c094-f011
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Refining Financing Daily
-meta_description: Document Parsing and Chunking for Refining Financing Daily Reports
+meta_title: FastGPT Parsing and Chunking for Refining Finance Reports
+meta_description: Heterogeneous refining documents demand strict FastGPT chunking, state-machine control, and metadata tracing to prevent recall gaps and cross-table.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Refining Finance Daily Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Refining Financing Daily Reports

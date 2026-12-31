@@ -3,10 +3,11 @@ title: 继续教育学时认定的业务依据查询：模型接入与配置
 slug: /zh/industry/education-d001-c038-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 继续教育学时认定｜模型配置·依据查询
-meta_description: 围绕继续教育学时认定的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合课程备案表、学习证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 继续教育学时认定业务依据查询：FastGPT模型接入配置
+meta_description: 聚焦课程备案表与学时认定表的跨表冲突，剖析FastGPT五类模型绑定与maxContext、toolChoice等参数权衡，给出日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 继续教育学时认定, 业务依据查询, FastGPT模型接入配置, maxContext, quoteMaxToken
 ---
 
 # 继续教育学时认定的业务依据查询：模型接入与配置

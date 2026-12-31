@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational School Student Internships: Compa
 slug: /en/industry/education-d002-c030-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Retrieval | Checks
-meta_description: Student Internships: review retrieval for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for Vocational Internship Knowledge
+meta_description: FastGPT retrieval design for internship agreements, appraisals, and inspection logs: searchMode routing, similarity thresholds, quoteMaxToken budgeting.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Knowledge Bases, FastGPT RAG Retrieval, limit, searchMode, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational School Student Internships: Compare Documents and Locate Differences

@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Continuing Education Training Hour Reco
 slug: /en/industry/education-d005-c038-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Parsing | Versions
-meta_description: Continuing Education: review parsing for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Credit Records
+meta_description: Field conflicts in cross-page headers and stamped scans, FastGPT parsed/indexing/indexed state flow, chunkSize and chunkSplitter trade-offs, and log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing-Education Credit Verification, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Continuing Education Training Hour Recognition: Maintain Document Versions and Changes

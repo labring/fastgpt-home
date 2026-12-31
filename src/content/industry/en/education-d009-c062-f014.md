@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Research Ethics Review: Handle Mu
 slug: /en/industry/education-d009-c062-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Model Setup | Multilingual
-meta_description: Research Ethics: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Ethics Review Documents
+meta_description: Covers FastGPT model configuration in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Research Ethics Review, FastGPT Model Configuration, maxContext, pricing.tiers, enterprise RAG
 ---
 
 # Model Integration and Configuration for Research Ethics Review: Handle Multilingual Materials and Terminology

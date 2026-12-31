@@ -3,10 +3,11 @@ title: Citations and Source Traceability for University Laboratory Safety Classi
 slug: /en/industry/education-d005-c064-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Citations | Versions
-meta_description: Lab Safety Categories: review citations for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Lab Safety Records
+meta_description: Cross-source field conflicts, quoteList and quoteMaxToken clipping limits, document-identifier version mapping, and regression checks for FastGPT retrieval.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Laboratory Safety Classification Records, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for University Laboratory Safety Classification: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: 幼儿园保育一日生活管理的部署运维与应用交接：部署�
 slug: /zh/industry/education-d010-c001-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园保育一日生活管理｜部署升级·运维交接
-meta_description: 围绕幼儿园保育一日生活管理的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合一日生活安排表、晨午检记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园保育一日生：私有部署升级实操
+meta_description: 围绕幼儿园保育一日生活管理部署运维与应用交接核心单据与跨表冲突，剖析FastGPT在OpenSandbox与fastAgent上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园保育一日生活管理, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 幼儿园保育一日生活管理的部署运维与应用交接：部署与升级

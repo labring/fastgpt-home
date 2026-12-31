@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c123-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Energy Metal Yields
-meta_description: Conversation Logs and Auditing for Energy Metal Yields
+meta_title: FastGPT Energy Metals Audit: Logs, Evidence, Runtime Checks
+meta_description: Production architecture guide for FastGPT v4.17.3–v4.18.0 energy metals yield audit: evidence chain conflicts, pagination parameters, storage trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Energy Metals Yield Audit, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Energy Metal Yields

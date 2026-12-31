@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的异常追溯与人工复核：对话日志�
 slug: /zh/industry/education-d007-c004-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜会话记录·异常追溯
-meta_description: 围绕幼儿园家园共育沟通的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园家园共育沟通：异常追溯人工对话日志审计
+meta_description: 聚焦家园联系册与家长反馈表的多源冲突，拆解FastGPT对话审计接口的chatId分页、total消息计量与detail引用快照机制，给出日志库拆分与排障核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 异常追溯与人工复核, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 幼儿园家园共育沟通的异常追溯与人工复核：对话日志与审计

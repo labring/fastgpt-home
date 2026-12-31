@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Research Project Task Agreement Sig
 slug: /en/industry/education-d008-c058-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Citations | Access
-meta_description: Research Agreements: review citations for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Research Task Agreements
+meta_description: Engineering guide to FastGPT citation arrays for research task agreements: cross-table field conflicts, quoteList and quoteMaxToken tuning, detail marker.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Agreements, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for Research Project Task Agreement Signing: Manage Authorized Access and External Services

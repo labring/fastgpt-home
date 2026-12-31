@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c098-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 煤化工智能尽调报告的模型接入与配置
-meta_description: 煤化工智能尽调报告的模型接入与配置：煤化工智能尽调报告的模型接入与配置，涵盖配置与验证建议
-keywords: 煤化工、智能尽调报告、模型接入与配置
+meta_title: 煤化工智能尽调报告：FastGPT模型接入配置
+meta_description: 围绕可研、环评、期货报表与能源简报的跨页表头、印章遮挡、口径冲突，剖析FastGPT在indexed与maxContext上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 煤化工, 智能尽调报告, FastGPT模型接入配置, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

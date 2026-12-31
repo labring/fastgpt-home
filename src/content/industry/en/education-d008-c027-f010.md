@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Graduate Employment Contracts and D
 slug: /en/industry/education-d008-c027-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Citations | Access
-meta_description: Graduate Destinations: review citations for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Employment Statistics
+meta_description: Field conflicts across heterogeneous employment documents, FastGPT retrieval node citation arrays, parameter trade-offs, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Authorized Access and External Services in University, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for Graduate Employment Contracts and Destination Statistics: Manage Authorized Access and External Services

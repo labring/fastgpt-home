@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c087-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 汽车零部件财报分析的向量模型与索引
-meta_description: 汽车零部件财报分析的向量模型与索引：汽车零部件财报分析的向量模型与索引，涵盖配置与验证建议
-keywords: 汽车零部件、财报分析与报告生成、向量模型与索引
+meta_title: 汽车零部件财报分析报告生成：FastGPT向量索引
+meta_description: 围绕主机厂财报、协会报告、厂商公告、专利与供应链单据，拆解跨页表头、印章扫描件、术语别名和口径冲突下的 FastGPT 分块、向量索引、队列状态与日志核验方法。
+keywords: FastGPT, 汽车零部件, 财报分析与报告生成, FastGPT向量索引, PG_URL, defaultToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

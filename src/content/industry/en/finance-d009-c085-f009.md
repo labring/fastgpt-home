@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c085-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Cement Industry
-meta_description: Citation Source and Traceability for Cement Industry Research Reports
+meta_title: FastGPT Citation Traceability for Cement Research Report
+meta_description: Production-grade FastGPT architecture guide for cement research retrieval, covering multi-source schema drift, citation array output controls, field-level checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cement Research Report Retrieval, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Cement Industry Research Reports

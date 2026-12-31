@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c115-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Crop Farming Yield
-meta_description: Conversation Logging and Auditing for Crop Farming Yield Metrics
+meta_title: FastGPT Audit Log Architecture for Crop Revenue Workflows
+meta_description: Covers FastGPT chat log auditing for Crop Yield Revenue Workflows, detailing chatId and detail trade-offs, deployment boundaries, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Crop Yield Revenue Workflows, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Crop Farming Yield Metrics

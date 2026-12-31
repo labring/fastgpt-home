@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c099-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 燃气研报检索的知识库检索与召回
-meta_description: 燃气研报检索的知识库检索与召回：燃气研报检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 燃气、研报检索与问答、知识库检索与召回
+meta_title: 燃气研报检索问答：FastGPT知识库召回
+meta_description: 围绕燃气财报、管网台账、气源价格与政策文件，解析跨页表头、术语缩写、时间口径冲突下的FastGPT检索链路、参数裁剪与日志回归方法。
+keywords: FastGPT, 燃气, 研报检索与问答, FastGPT知识库召回, usingReRank, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

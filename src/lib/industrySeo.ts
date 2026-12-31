@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 
+import { siteConfig } from '@/config/site';
 import {
   INDUSTRY_LOCALES,
   getIndustryPath,
@@ -66,6 +67,12 @@ export function getIndustryArticleMetadata(
     description: article.metaDescription,
     ...(article.keywords.length ? { keywords: article.keywords } : {}),
     alternates: getIndustryAlternates(article),
+    twitter: {
+      ...siteConfig.twitter,
+      card: 'summary_large_image',
+      title: article.metaTitle,
+      description: article.metaDescription
+    },
     robots: robotsIndex ? { index: true, follow: true } : { index: false, follow: true },
     openGraph: {
       type: 'article',

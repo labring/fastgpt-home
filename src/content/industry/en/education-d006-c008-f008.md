@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Admissions and Enrollment Organization:
 slug: /en/industry/education-d006-c008-f008
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Workflows | Progress
-meta_description: School Admissions: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Enrollment Verification
+meta_description: FastGPT DAG orchestration for enrollment verification: heterogeneous payload conflicts, variables type contracts, deterministic branch routing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Progress Records and Statistical Verification, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Admissions and Enrollment Organization: Track Progress and Check Statistics

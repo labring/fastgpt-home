@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c066-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Residential Construction
-meta_description: Document Parsing and Chunking for Residential Construction Project Marketing Content
+meta_title: FastGPT Document Chunking for Building Construction
+meta_description: Production guide for FastGPT document parsing, chunking, and index state management for building construction marketing knowledge bases.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Building Construction Engineering Marketing Knowledge Bases, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Residential Construction Project Marketing Content

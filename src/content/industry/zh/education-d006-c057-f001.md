@@ -3,10 +3,11 @@ title: 国家重点研发计划项目申报的进度记录与统计核对：HTTP
 slug: /zh/industry/education-d006-c057-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 国家重点研发计划项目申报｜接口调用·进度核对
-meta_description: 围绕国家重点研发计划项目申报的进度记录与统计核对，说明HTTP 接口与外部系统的配置前提与核对动作，结合项目申报书、预算申报书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国家重点研发计划：HTTP接口集成实操
+meta_description: 聚焦国家重点研发计划申报中进度记录与统计核对的HTTP接口集成，剖析跨单据字段冲突、FastGPT工作流参数权衡与假成功识别，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国家重点研发计划项目申报, 进度记录与统计核对, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 国家重点研发计划项目申报的进度记录与统计核对：HTTP 接口

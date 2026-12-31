@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c053-2
 page_type: 行业作业环节页
 article_section: 公募基金
 is_part_of: FastGPT 技术中心
-meta_title: 跨境基金投资与运营（QDII）的逐笔核对境内外托管、交易、现金和外汇数据：哪一部分能交给系统
-meta_description: 跨境基金投资与运营（QDII）的逐笔核对境内外托管、交易、现金和外汇数据：哪一部分能交给系统
-keywords: 跨境基金投资与运营（QDII）、公募基金、环节2
+meta_title: FastGPT跨境基金投资与运：工作流编排实操
+meta_description: 跨境估值表多币种表头断裂、托管对账单日期格式混用、外汇确认书印章遮挡，FastGPT工作流以确定性分支与交互挂起处理，并防御variables类型契约失配与日志核验。
+keywords: FastGPT, 跨境基金投资与运营（QDII）, 逐笔核对境内外托管、交易、现金和外汇数据, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

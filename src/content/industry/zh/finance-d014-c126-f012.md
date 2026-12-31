@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c126-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航空机场财报分析的模型接入与配置
-meta_description: 航空机场财报分析的模型接入与配置：航空机场财报分析的模型接入与配置，涵盖配置与验证建议
-keywords: 航空机场、财报分析与报告生成、模型接入与配置
+meta_title: 航空机场财报分析报告生成：FastGPT模型接入配置
+meta_description: 面向航空机场财报分析，梳理民航统计报表、机场台账、管制公告与研报的跨表口径冲突，说明FastGPT五类模型绑定、上下文与引用参数权衡、私有部署边界及日志回归验证方法。
+keywords: FastGPT, 航空机场, 财报分析与报告生成, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

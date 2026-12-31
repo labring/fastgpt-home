@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c119-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 综合服务收益率的数据库与运维
-meta_description: 综合服务收益率的数据库与运维：综合服务收益率的数据库与运维，涵盖配置与验证建议。
-keywords: 综合服务、收益率与行情日报播报、数据库与运维
+meta_title: 综合服务收益率行情日报播报：FastGPT数据库运维
+meta_description: 围绕券商研报、监管文件、上市公司公告与行业导出表的跨页表格、版本冲突、口径差异，拆解FastGPT私有部署连接池、向量召回并发与备份一致性排障验证。
+keywords: FastGPT, 综合服务, 收益率与行情日报播报, FastGPT数据库运维, DB_MAX_LINK, vectorRecallConcurrency
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Forms and User Interaction for Modern Apprenticeships and Employer-Sponso
 slug: /en/industry/education-d004-c031-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Forms | Handover
-meta_description: Apprenticeships: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Interactive Form Nodes for Modern Apprenticeship
+meta_description: FastGPT formInput suspension, formInputResult validation, and cross-table consistency for apprenticeship order-class management. Covers parameter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Class Management, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Modern Apprenticeships and Employer-Sponsored Classes: Draft Materials and Hand Over Responsibilities

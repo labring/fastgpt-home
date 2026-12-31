@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c098-f015
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Coal Chemical Yield and Market
-meta_description: Deployment and Upgrade for Coal Chemical Yield and Market Daily Reporting
+meta_title: FastGPT Deployment Guide for Coal Chemical Yield Reporting
+meta_description: Production-grade FastGPT architecture guidance for coal chemical yield reporting, covering cross-document field alignment, storage connection.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coal Chemical Yield Reporting Workflows, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Coal Chemical Yield and Market Daily Reporting

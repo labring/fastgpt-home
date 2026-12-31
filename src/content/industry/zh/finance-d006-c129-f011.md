@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c129-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 融资租赁投研知识库建设的文档解析与分块
-meta_description: 融资租赁投研知识库建设的文档解析与分块：融资租赁投研知识库建设的文档解析与分块，涵盖配置与验证建议
-keywords: 融资租赁、投研知识库建设与治理、文档解析与分块
+meta_title: 融资租赁投研知识库建设治理：FastGPT文档解析分块
+meta_description: 面向租金现金流表、估值报告与监管公示文件，梳理跨页表头、印章遮挡、条款并存等解析难题，结合FastGPT分块参数权衡与三态索引日志核验方法。
+keywords: FastGPT, 融资租赁, 投研知识库建设与治理, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

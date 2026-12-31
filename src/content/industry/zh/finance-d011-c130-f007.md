@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d011-c130-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 行情数据终端内自然语言检索的工作流编排
-meta_description: 行情数据终端内自然语言检索的工作流编排：行情数据终端内自然语言检索的工作流编排，涵盖配置与验证建议
-keywords: 行情数据、终端内自然语言检索、工作流编排
+meta_title: 行情数据终端内自然语言检索：FastGPT工作流编排
+meta_description: 面向交易所快照、分时成交、历史K线与盘后报表的字段错位、时间戳混用及复权口径冲突，拆解FastGPT工作流分支路由、variables契约与交互挂起机制。
+keywords: FastGPT, 行情数据, 终端内自然语言检索, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

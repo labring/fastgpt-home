@@ -3,10 +3,11 @@ title: Model Integration and Configuration for School Safety Inspections and Inc
 slug: /en/industry/education-d001-c016-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Model Setup | Evidence
-meta_description: Campus Safety: review model setup for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Model Configuration for School Safety Hazard
+meta_description: Engineering guide for FastGPT model integration in school safety: cross-source field conflicts, parameter trade-offs, channel binding checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Hazard Inspection and Campus Incident, FastGPT Model Configuration, maxContext, toolChoice, enterprise RAG
 ---
 
 # Model Integration and Configuration for School Safety Inspections and Incident Reporting: Find Supporting Evidence

@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Professional Qualification Exam Applic
 slug: /en/industry/education-d002-c036-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Permissions | Checks
-meta_description: Professional Exams: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Knowledge Base Isolation and Verification
+meta_description: Field-level conflicts across registration forms and degree proofs, FastGPT team and file-level permission enforcement, and log-driven verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Audit Workflows, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Professional Qualification Exam Applications: Compare Documents and Locate Differences

@@ -3,10 +3,11 @@ title: 校外培训合规备案与处罚应对的部署运维与应用交接：�
 slug: /zh/industry/education-d010-c045-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 校外培训合规备案与处罚应对｜部署连接·运维交接
-meta_description: 围绕校外培训合规备案与处罚应对的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合办学许可证、课程备案材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT校外培训合规备案：数据库运维实操
+meta_description: 聚焦办学许可证与课程备案材料跨表冲突，剖析FastGPTMONGODB_URI与PG_URL分离部署下DB_MAX_LINK连接池耗尽与备份脱节风险，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 校外培训合规备案与处罚应对, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 校外培训合规备案与处罚应对的部署运维与应用交接：数据库与运维

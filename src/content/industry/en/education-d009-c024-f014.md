@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Graduate Admissions Interviews an
 slug: /en/industry/education-d009-c024-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Model Setup | Multilingual
-meta_description: Graduate Admissions: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Admissions Data
+meta_description: Engineering guide for FastGPT model gateway configuration in graduate admissions: source-timestamp binding, five model roles, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Source Admissions Data, FastGPT Model Configuration, quoteMaxToken, maxContext, enterprise RAG
 ---
 
 # Model Integration and Configuration for Graduate Admissions Interviews and Selection: Handle Multilingual Materials and Terminology

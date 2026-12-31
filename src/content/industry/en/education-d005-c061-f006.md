@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Research Outcome Registration and Inte
 slug: /en/industry/education-d005-c061-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Automation | Versions
-meta_description: Research IP: review automation for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Scheduled Pipelines for IP Version Maintenance
+meta_description: Engineering guide to FastGPT scheduled workflows for research output registration: batch cursors, ownership field validation, tool termination.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Version Maintenance, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Research Outcome Registration and Intellectual Property: Maintain Document Versions and Changes

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c144-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Telecom Service
-meta_description: Conversation Logs and Auditing for Telecom Service Investment Research Knowledge Base Construction
+meta_title: FastGPT Conversation Audit Architecture for Telecom Research
+meta_description: Production-grade FastGPT design for telecom research knowledge bases: multi-source field conflict mitigation, paginated audit retrieval, storage isolation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Telecom Research Knowledge Bases, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Telecom Service Investment Research Knowledge Base Construction

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Academic Misconduct Reports and Investigations
 slug: /en/industry/education-d010-c063-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Workflows | Operations
-meta_description: Research Misconduct: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Misconduct Investigation Workflow Architecture
+meta_description: FastGPT field conflicts across heterogeneous misconduct case documents, deterministic DAG branch routing, node-level parameter contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigation, FastGPT Workflow Orchestration, variables, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Academic Misconduct Reports and Investigations: Coordinate Operations and Application Handover

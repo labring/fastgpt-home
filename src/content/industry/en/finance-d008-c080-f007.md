@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c080-f007
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Apparel and Home Textile
-meta_description: Workflow Orchestration for Apparel and Home Textile Intelligent Due Diligence Reports
+meta_title: FastGPT Workflow Orchestration for Apparel & Home Textile
+meta_description: Production-grade FastGPT architecture guide for apparel/home textile due diligence: multi-source field alignment, DAG orchestration, branch constraints.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Apparel & Home Textile Intelligent Due Diligence, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Apparel and Home Textile Intelligent Due Diligence Reports

@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Enterprise Employee Skills Assess
 slug: /en/industry/education-d004-c035-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Conversation | Handover
-meta_description: Employee Skills: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue for Enterprise skills Evaluation
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing messages constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Autonomous skills Talent Evaluation, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Enterprise Employee Skills Assessment: Draft Materials and Hand Over Responsibilities

@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Sino-Foreign Education Establishment a
 slug: /en/industry/education-d002-c048-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Permissions | Checks
-meta_description: Joint Education: review permissions for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Permission Isolation for Filing Verification
+meta_description: Cross-document field conflicts and non-standard materials break coarse verification. FastGPT teamId and tmbId isolation, file-level filtering.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Filing and Annual Report, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Sino-Foreign Education Establishment and Annual Reports: Compare Documents and Locate Differences

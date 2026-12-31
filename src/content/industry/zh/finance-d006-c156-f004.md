@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c156-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 黑色家电投研知识库建设的向量模型与索引
-meta_description: 黑色家电投研知识库建设的向量模型与索引：黑色家电投研知识库建设的向量模型与索引，涵盖配置与验证建议
-keywords: 黑色家电、投研知识库建设与治理、向量模型与索引
+meta_title: 黑色家电投研知识库建设治理：FastGPT向量索引
+meta_description: 面向电视、冰洗等黑色家电投研场景，拆解跨页参数表、印章遮挡、能效新旧标并存等脏数据在分块向量化中的翻车点，结合FastGPT训练队列与索引状态给出参数权衡、日志排障与回归核验方法。
+keywords: FastGPT, 黑色家电, 投研知识库建设与治理, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d010-c139-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 资质符合性竞价的HTTP 接口与外部系统
-meta_description: 资质符合性竞价的HTTP 接口与外部系统：资质符合性竞价的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 资质符合性、竞价与投标报告、HTTP 接口与外部系统
+meta_title: 资质符合性竞价投标报告：FastGPTHTTP接口集成
+meta_description: 围绕招标公告、资质证书、监管库与竞价报告的跨源冲突，拆解FastGPT工作流HTTP节点鉴权、变量绑定、超时分页及报文排障验证，详解HTTP 接口与外部系统参数约束与日志核验路径。
+keywords: FastGPT, 资质符合性, 竞价与投标报告, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

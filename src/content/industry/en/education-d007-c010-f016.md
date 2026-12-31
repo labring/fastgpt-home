@@ -3,10 +3,11 @@ title: Forms and User Interaction for School Timetables and After-School Schedul
 slug: /en/industry/education-d007-c010-f016
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Forms | Review
-meta_description: School Timetables: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Timetable Anomaly Tracing
+meta_description: Field normalization and primary-key alignment across timetable, teaching assignment, and after-school service records, with FastGPT formInput suspension.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Timetables and After-School Service Scheduling, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for School Timetables and After-School Scheduling: Trace Exceptions and Review Results

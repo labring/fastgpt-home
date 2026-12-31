@@ -3,10 +3,11 @@ title: Model Integration and Configuration for New Employee Onboarding and Train
 slug: /en/industry/education-d009-c040-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Model Setup | Multilingual
-meta_description: Employee Onboarding: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Multilingual Onboarding
+meta_description: Field conflicts across onboarding documents, five-class model binding, channel mapping rules, and log-driven regression checks for FastGPT retrieval.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Onboarding Corpora, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for New Employee Onboarding and Training: Handle Multilingual Materials and Terminology

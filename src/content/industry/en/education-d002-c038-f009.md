@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Continuing Education Training Hour Recognition
 slug: /en/industry/education-d002-c038-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Tool Calls | Checks
-meta_description: Continuing Education: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calls for Credit Material Verification
+meta_description: Cross-document field conflicts and timing skew across four record types, FastGPT tool-call boundaries, parameter constraints, and log-level fault.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing Education Credit Recognition, FastGPT Tool Calling & Plugins, toolChoice, variables, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Continuing Education Training Hour Recognition: Compare Documents and Locate Differences

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c018-f013
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Optical Module
-meta_description: Knowledge Base Retrieval and Recall for Optical Module Intelligent Due Diligence Reports
+meta_title: FastGPT RAG Retrieval for Intelligent Optical Module
+meta_description: Production FastGPT retrieval architecture for optical module due diligence, covering heterogeneous source parsing, RRF hybrid recall, rerank tuning.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Intelligent Optical Module Due Diligence Reporting, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Optical Module Intelligent Due Diligence Reports

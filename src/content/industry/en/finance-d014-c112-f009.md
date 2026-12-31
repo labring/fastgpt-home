@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c112-f009
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for White Goods Financial
-meta_description: Citation Source and Traceability for White Goods Financial Report Analysis
+meta_title: FastGPT Citation Traceability for White Goods
+meta_description: Production guide for FastGPT citation traceability across white goods financial reports, e-commerce SKU streams, offline distribution records.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, White Goods Financial Report Analysis, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for White Goods Financial Report Analysis

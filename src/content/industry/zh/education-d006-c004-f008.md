@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的进度记录与统计核对：工作流编�
 slug: /zh/industry/education-d006-c004-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜工作流·进度核对
-meta_description: 围绕幼儿园家园共育沟通的进度记录与统计核对，说明工作流编排的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园家园共育沟通进度记录统计核对：FastGPT工作流编排
+meta_description: 聚焦家园联系册与家长反馈表的多源异构核对，拆解FastGPT工作流中variables类型契约、selectResult分支路由与responseData回写校验的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 进度记录与统计核对, FastGPT工作流编排, selectResult, variables
 ---
 
 # 幼儿园家园共育沟通的进度记录与统计核对：工作流编排

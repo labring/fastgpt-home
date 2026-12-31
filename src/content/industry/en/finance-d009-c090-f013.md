@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c090-f013
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Paint and Ink
-meta_description: Knowledge Base Retrieval and Recall for Paint and Ink Research Reports
+meta_title: FastGPT Knowledge Base Retrieval Architecture for Coatings
+meta_description: Production-grade FastGPT retrieval design for coatings and ink research reports: covers dirty document structure, multi-path recall, parameter trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coatings and Ink Research Report Queries, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Paint and Ink Research Reports

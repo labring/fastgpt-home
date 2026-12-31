@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c006-f005
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Traditional
-meta_description: Multi-turn Dialogue and Prompt Engineering for Traditional Chinese Medicine Financing Daily Reports
+meta_title: FastGPT Multi-Turn Prompts for TCM Financing Daily Reports
+meta_description: Production-grade FastGPT architecture guide for TCM financing daily reports, covering cross-page pharmacopeia table conflicts, memory truncation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, TCM Financing Daily Reports on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Traditional Chinese Medicine Financing Daily Reports

@@ -3,10 +3,11 @@ title: HTTP Integrations for Research Project Task Agreement Signing: Trace Exce
 slug: /en/industry/education-d007-c058-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | HTTP | Review
-meta_description: Research Agreements: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes: Task-Book Signing Traceability
+meta_description: Architecture guide for FastGPT HTTP nodes handling task-book signing: cross-source field conflicts, auth header binding, responseData false-success.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Task-Book Signing, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Research Project Task Agreement Signing: Trace Exceptions and Review Results

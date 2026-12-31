@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c006-f012
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Traditional Chinese
-meta_description: Model Access and Configuration for Traditional Chinese Medicine Intelligent Due Diligence Reports
+meta_title: FastGPT Model Configuration for TCM Due Diligence Workflows
+meta_description: Production-grade FastGPT architecture guide for TCM due diligence report generation, covering non-standard document conflict boundaries, model gateway.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Intelligent Due Diligence Reporting in Traditional Chinese, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Traditional Chinese Medicine Intelligent Due Diligence Reports

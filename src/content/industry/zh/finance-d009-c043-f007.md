@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c043-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业地产研报检索的工作流编排
-meta_description: 商业地产研报检索的工作流编排：商业地产研报检索的工作流编排，涵盖配置与验证建议。
-keywords: 商业地产、研报检索与问答、工作流编排
+meta_title: 商业地产研报检索问答：FastGPT工作流编排
+meta_description: 围绕项目备案、商圈监测、物业台账、招商租约与运维档案，拆解FastGPT DAG编排、variables契约、交互分支及日志报文排障，控制面积、租户与租金口径风险。
+keywords: FastGPT, 商业地产, 研报检索与问答, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

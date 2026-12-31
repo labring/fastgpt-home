@@ -3,10 +3,11 @@ title: 幼儿园安全防护与应急演练的多语资料与术语处理：引�
 slug: /zh/industry/education-d009-c005-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园安全防护与应急演练｜引用溯源·多语术语
-meta_description: 围绕幼儿园安全防护与应急演练的多语资料与术语处理，说明引用来源与溯源的配置前提与核对动作，结合安全隐患排查表、应急预案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园安全防护多语溯源：FastGPT引用数组与参数配比工程
+meta_description: 针对幼儿园安全隐患排查表、应急预案与演练记录的多语术语处理，剖析FastGPT检索节点quoteList输出与quoteMaxToken、limit，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园安全防护与应急演练, 多语资料与术语处理, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 幼儿园安全防护与应急演练的多语资料与术语处理：引用来源与溯源

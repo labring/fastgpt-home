@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的进度记录与统计核对：对话日�
 slug: /zh/industry/education-d006-c014-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜会话记录·进度核对
-meta_description: 围绕学校德育与班主任工作的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校德育与班主任工作：进度记录统计对话日志审计
+meta_description: 聚焦德育单据与家校沟通记录，剖析FastGPT对话日志接口的chatId分页与total计量陷阱，给出共库I/O争抢拆库决策及responseChatItemId溯源核验的排障。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 进度记录与统计核对, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 学校德育与班主任工作的进度记录与统计核对：对话日志与审计

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c083-f008
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Water Utility Financial Report
-meta_description: Tool Calling and Plugins for Water Utility Financial Report Analysis
+meta_title: FastGPT Tool Calling & Plugins for Water Utility
+meta_description: Production FastGPT architecture guide for water utility financial report analysis, covering heterogeneous data conflict resolution, functionCall trigger.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Water Utility Financial Report Analysis, FastGPT Tool Calling & Plugins, functionCall, Authorization, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Water Utility Financial Report Analysis

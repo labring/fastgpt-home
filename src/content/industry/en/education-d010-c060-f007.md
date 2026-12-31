@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Research Project Annual Progres
 slug: /en/industry/education-d010-c060-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Chat Records | Operations
-meta_description: Research Progress: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Research Project Acceptance
+meta_description: Engineering guide for FastGPT conversation audit logs in research project acceptance: cross-table field conflicts, chatId pagination, log DB isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Research Progress and Acceptance, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Research Project Annual Progress and Acceptance: Coordinate Operations and Application Handover

@@ -3,10 +3,11 @@ title: Context and Token Budgets for Peer Review Organization: Compare Documents
 slug: /en/industry/education-d002-c067-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Context & Tokens | Checks
-meta_description: Peer Review: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context & Token Budget for Peer Review Document
+meta_description: Field conflicts and temporal drift across review documents erode FastGPT context assembly; token budget allocation, parameter constraints, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Document Reconciliation in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Peer Review Organization: Compare Documents and Locate Differences

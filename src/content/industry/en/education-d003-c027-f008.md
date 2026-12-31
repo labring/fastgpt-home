@@ -3,10 +3,11 @@ title: Workflow Orchestration for Graduate Employment Contracts and Destination 
 slug: /en/industry/education-d003-c027-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Workflows | Intake
-meta_description: Graduate Destinations: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Employment Intake
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Employment Contract and Destination Statistics Intake, FastGPT Workflow Orchestration, variables, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Graduate Employment Contracts and Destination Statistics: Handle Questions and Collect Missing Information

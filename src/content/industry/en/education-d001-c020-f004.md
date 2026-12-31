@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Grade Entry and Credit Recognition: Find Su
 slug: /en/industry/education-d001-c020-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Vector Indexes | Evidence
-meta_description: Grades and Credits: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Grade and Credit Records
+meta_description: Cross-source field conflicts, chunk granularity, and index state transitions govern FastGPT retrieval accuracy for grade transcripts and credit recognition.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Grade Entry and Credit Recognition: Find Supporting Evidence

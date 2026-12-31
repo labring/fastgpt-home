@@ -3,10 +3,11 @@ title: 期刊出版许可与年度核验的多语资料与术语处理：知识�
 slug: /zh/industry/education-d009-c069-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊出版许可与年度核验｜知识检索·多语术语
-meta_description: 围绕期刊出版许可与年度核验的多语资料与术语处理，说明知识库检索与召回的配置前提与核对动作，结合期刊出版许可证、年度核验表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊出版许可与年度核验：多语资料术语知识库召回
+meta_description: 聚焦许可证与核验表跨单据冲突，拆解FastGPT混合检索中searchMode、similarity与quoteMaxToken的制约关系，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊出版许可与年度核验, 多语资料与术语处理, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 期刊出版许可与年度核验的多语资料与术语处理：知识库检索与召回

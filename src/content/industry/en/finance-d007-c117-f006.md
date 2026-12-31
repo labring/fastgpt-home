@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c117-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Dialogue Logs and Auditing for Textile Manufacturing Yield
-meta_description: Dialogue Logs and Auditing for Textile Manufacturing Yield Rates
+meta_title: FastGPT Audit Guide for Textile Yield Reporting
+meta_description: Production FastGPT logging, pagination, retrieval traceability, MongoDB isolation, and runtime verification for textile manufacturing yield reporting.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Textile Manufacturing Yield Reporting, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Dialogue Logs and Auditing for Textile Manufacturing Yield Rates

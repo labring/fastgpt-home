@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Continuing Education Training H
 slug: /en/industry/education-d006-c038-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Chat Records | Progress
-meta_description: Continuing Education: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Chat Log Auditing for Continuing-Education Credit
+meta_description: Field conflicts across credit documents, FastGPT conversation audit pagination limits, knowledge snapshot recovery, and regression checks for rejected.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing-Education Credit Audit, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Continuing Education Training Hour Recognition: Track Progress and Check Statistics

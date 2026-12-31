@@ -4,11 +4,12 @@ slug: /en/industry/finance-d010-c063-f009
 page_type: Industry scenario page
 article_section: Bidding and Tender Reports
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Failed Bid Item
-meta_description: Citation Sources and Traceability for Failed Bid Item Bidding
+meta_title: FastGPT Citation Traceability for Cancelled Bid Tender
+meta_description: Production FastGPT architecture for cancelled bid tender reference provenance, covering heterogeneous document conflicts, retrieval parameter tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cancelled Bid Tender Reference Provenance and, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Failed Bid Item Bidding

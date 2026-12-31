@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c079-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 普钢收益率的多轮对话与提示词
-meta_description: 普钢收益率的多轮对话与提示词：普钢收益率的多轮对话与提示词，涵盖配置与验证建议。
-keywords: 普钢、收益率与行情日报播报、多轮对话与提示词
+meta_title: 普钢收益率行情日报播报：FastGPT多轮对话编排
+meta_description: 围绕交易所行情、协会供需报告、钢厂台账与贸易商报价单，解析规格错配、跨页表头、时序错位等脏数据，结合FastGPT记忆截取、变量固化与日志核验给出排障路径。
+keywords: FastGPT, 普钢, 收益率与行情日报播报, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

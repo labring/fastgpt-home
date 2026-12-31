@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Corporate Sales and Product Tra
 slug: /en/industry/education-d007-c042-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Chat Records | Review
-meta_description: Sales Training: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Chat Log Auditing for Enterprise Sales Product
+meta_description: Audit FastGPT sales training conversations via chatId pagination: message-count vs session boundaries, detail snapshot tracing, MONGODB_URI log isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Corporate Sales and Product Training: Trace Exceptions and Review Results

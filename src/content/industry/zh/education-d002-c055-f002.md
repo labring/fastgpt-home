@@ -3,10 +3,11 @@ title: 成人高考报名与录取管理的材料核对与差异定位：上下�
 slug: /zh/industry/education-d002-c055-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 成人高考报名与录取管理｜上下文·材料核对
-meta_description: 围绕成人高考报名与录取管理的材料核对与差异定位，说明上下文与 token的配置前提与核对动作，结合成人高考报名表、照顾加分材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT成人高考报名与录：上下文与Token实操
+meta_description: 面向成招报名表、加分材料与录取名册的跨表核对，拆解FastGPTmaxContext、quoteMaxToken与maxResponse的预算博弈，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成人高考报名与录取管理, 材料核对与差异定位, FastGPT上下文与Token, quoteMaxToken, messages
 ---
 
 # 成人高考报名与录取管理的材料核对与差异定位：上下文 toke

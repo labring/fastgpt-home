@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c002-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Professional Services
-meta_description: Conversation Logs and Auditing for Professional Services Yield Rates
+meta_title: FastGPT Conversation Audit for Yield Reporting Workflows
+meta_description: Production-grade FastGPT v4.17.3–v4.18.0 architecture guide for audit-grade conversation logging, pagination, retrieval traceability, MongoDB storage.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Professional Services Yield Reporting, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Professional Services Yield Rates

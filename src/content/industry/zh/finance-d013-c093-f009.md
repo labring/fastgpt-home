@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c093-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 游戏融资日报的引用来源与溯源
-meta_description: 游戏融资日报的引用来源与溯源：游戏融资日报的引用来源与溯源，涵盖配置与验证建议。
-keywords: 游戏、融资日报、引用来源与溯源
+meta_title: 游戏融资日报引用来源与溯源的FastGPT落地机制
+meta_description: 围绕版号公示、财报、渠道流水、社区舆情与研报的口径冲突，拆解FastGPTquoteList引用链路、token裁剪与条数配比，并给出空引用阻断及日志核验方法。
+keywords: FastGPT, 游戏, 融资日报, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

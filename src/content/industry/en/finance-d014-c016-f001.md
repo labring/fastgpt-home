@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c016-f001
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Photovoltaic
-meta_description: HTTP Interfaces and External Systems for Photovoltaic Financial Report Analysis
+meta_title: FastGPT HTTP Node Guide for PV Financial Report Workflows
+meta_description: Production architecture guide for FastGPT HTTP nodes integrating heterogeneous PV research reports, financial filings, and monitoring feeds, covering field.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Heterogeneous Photovoltaic Financial Report Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Photovoltaic Financial Report Analysis

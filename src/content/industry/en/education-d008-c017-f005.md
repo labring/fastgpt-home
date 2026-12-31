@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Undergraduate Program Establishme
 slug: /en/industry/education-d008-c017-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Conversation | Access
-meta_description: Undergraduate Programs: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Program Review Architecture
+meta_description: Engineering guide for FastGPT multi-turn dialogue in program configuration review: chatId identity locking, variables key pinning, context window trimming.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Configuration and Dynamic Adjustment, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Undergraduate Program Establishment and Adjustment: Manage Authorized Access and External Services

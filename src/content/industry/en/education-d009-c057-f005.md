@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for National Key Research and Develop
 slug: /en/industry/education-d009-c057-f005
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Conversation | Multilingual
-meta_description: National R&D Grants: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Review for R&D Grant Submissions
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing messages constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Materials and Terminology in National Key, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for National Key Research and Development Applications: Handle Multilingual Materials and Terminology

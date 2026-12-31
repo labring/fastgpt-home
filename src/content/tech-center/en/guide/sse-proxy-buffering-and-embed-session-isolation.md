@@ -9,6 +9,7 @@ meta_description: Troubleshoot FastGPT SSE buffering, visitor isolation, iframe 
 delivery_metadata: {"source_front_matter":{"task_id":"W23-hub-02","article_id":"W23-hub-02-en","language":"en","content_type":"hub","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"sse-proxy-buffering-and-embed-session-isolation","source_file":"聚合导航-W23/英文/W23-hub-02-en.md","sha256":"34524d4a62bcc2c6f78324017729c7288517b9fa683ca406f045c33980581081","meta_title":"FastGPT Streaming and Web Embed Troubleshooting Guide","meta_description":"Troubleshoot FastGPT SSE buffering, visitor isolation, iframe security, local model connectivity, and workflow parameter errors with version checks.","paired_zh_sha256":"6cc96a390109c6c23e39072b5ec234a557daa612a2b4ccef500c926eca66f9a9","suggested_path":"/troubleshoot/sse-proxy-buffering-and-embed-session-isolation","length":"1159","length_unit":"en_words"},"editorial_notes":["**Source**: \"FastGPT Streaming and Web Embed Troubleshooting Hub: Fixing Proxy SSE Buffering, Visitor Session Isolation, and Error Layers\" is compiled and verified against FastGPT v4.18.3 official documentation as of 2026-12-21; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, SSE streaming troubleshooting, Nginx proxy buffering, web embed session isolation, chatId isolation, error layering
 ---
 
 # FastGPT Streaming and Web Embed Troubleshooting Hub: Fixing Proxy SSE Buffering, Visitor Session Isolation, and Error Layers

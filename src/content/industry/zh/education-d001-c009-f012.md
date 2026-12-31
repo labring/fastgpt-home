@@ -3,10 +3,11 @@ title: 义务教育控辍保学的业务依据查询：文档解析与分块
 slug: /zh/industry/education-d001-c009-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 义务教育控辍保学｜文档解析·依据查询
-meta_description: 围绕义务教育控辍保学的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合辍学风险台账、劝返记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 控辍保学业务依据查询：FastGPT文档解析与分块工程实践
+meta_description: 聚焦辍学风险台账与劝返记录的非标解析，拆解FastGPTchunkSize与chunkSplitter在跨页表头与扫描印章PDF中的切分博弈，详解文档解析与分块参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 义务教育控辍保学, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 义务教育控辍保学的业务依据查询：文档解析与分块

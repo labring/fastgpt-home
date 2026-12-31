@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c129-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 融资租赁财报分析的部署与升级
-meta_description: 融资租赁财报分析的部署与升级：融资租赁财报分析的部署与升级，涵盖配置与验证建议。
-keywords: 融资租赁、财报分析与报告生成、部署与升级
+meta_title: 融资租赁财报分析报告生成：FastGPT私有部署升级
+meta_description: 围绕租金现金流表、估值报告与监管公示文件的跨页错列、印章遮挡及条款并存问题，梳理FastGPT私有化镜像编排、参数权衡、迁移顺序与日志排障验证路径。
+keywords: FastGPT, 融资租赁, 财报分析与报告生成, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

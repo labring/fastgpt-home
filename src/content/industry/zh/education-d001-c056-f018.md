@@ -3,10 +3,11 @@ title: 教师资格考试与认定的业务依据查询：重排与混合检索
 slug: /zh/industry/education-d001-c056-f018
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜重排检索·依据查询
-meta_description: 围绕教师资格考试与认定的业务依据查询，说明重排与混合检索的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 教师资格考试与认定业务依据查询：FastGPT混合检索重排
+meta_description: 围绕教师资格考试与认定业务依据查询核心单据与跨表冲突，剖析FastGPT在searchMode与similarity上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 业务依据查询, FastGPT混合检索重排, searchMode, similarity
 ---
 
 # 教师资格考试与认定的业务依据查询：重排与混合检索

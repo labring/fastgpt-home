@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Training Provider Admissions and Inquiry Fo
 slug: /en/industry/education-d009-c043-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Vector Indexes | Multilingual
-meta_description: Training Admissions: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Enrollment Document Pipelines
+meta_description: Field conflicts and vector distortion in enrollment documents, FastGPT index queue and pgvector mapping constraints, plus log-driven verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Enrollment Document Processing in FastGPT, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Training Provider Admissions and Inquiry Follow-Up: Handle Multilingual Materials and Terminology

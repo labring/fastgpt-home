@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c112-f001
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for White Goods Profit
-meta_description: HTTP Interfaces and External Systems for White Goods Profit Margins
+meta_title: FastGPT HTTP API Integration for White Goods Yield Reporting
+meta_description: Covers multi-source field conflicts, FastGPT workflow HTTP node boundaries, field constraints, and fault diagnosis for production white goods yield.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, White Goods Yield Reporting, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for White Goods Profit Margins

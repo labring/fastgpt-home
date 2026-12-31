@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的问答受理与缺项补问：工具调用�
 slug: /zh/industry/education-d003-c004-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜工具调用·缺项补问
-meta_description: 围绕幼儿园家园共育沟通的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园家园共育沟通：问答受理缺项工具调用插件
+meta_description: 围绕幼儿园家园共育沟通问答受理与缺项补问核心单据与跨表冲突，剖析FastGPT在functionCall与toolChoice上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 幼儿园家园共育沟通的问答受理与缺项补问：工具调用与插件

@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Research Project Annual Progress 
 slug: /en/industry/education-d001-c060-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Model Setup | Evidence
-meta_description: Research Progress: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Research Acceptance Queries
+meta_description: FastGPT model gateway configuration for annual progress and acceptance evidence queries: channel isolation, context and token trade-offs, index rebuild.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Research Project Progress and Acceptance Evidence, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Research Project Annual Progress and Acceptance: Find Supporting Evidence

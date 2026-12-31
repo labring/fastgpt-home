@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c079-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 普钢营销内容的向量模型与索引
-meta_description: 普钢营销内容的向量模型与索引：普钢营销内容的向量模型与索引，涵盖配置与验证建议。
-keywords: 普钢、营销内容与获客、向量模型与索引
+meta_title: 普钢营销内容获客：FastGPT向量索引
+meta_description: 围绕交易所日报、协会供需报告、钢厂台账与贸易商报价单，拆解跨页表头、规格牌号、单位口径冲突下的FastGPT分块、向量索引、模型切换盲区及日志核验方法。
+keywords: FastGPT, 普钢, 营销内容与获客, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational Training Subsidy Applications: Ha
 slug: /en/industry/education-d003-c037-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Retrieval | Intake
-meta_description: Training Subsidies: review retrieval for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Subsidy Q&A Intake
+meta_description: Heterogeneous document conflicts, multi-path recall tuning, and quoteList truncation controls for FastGPT-based vocational training subsidy intake.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Q&A Intake, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational Training Subsidy Applications: Handle Questions and Collect Missing Information

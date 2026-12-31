@@ -3,10 +3,11 @@ title: Workflow Orchestration for University Laboratory Safety Classification: H
 slug: /en/industry/education-d009-c064-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Workflows | Multilingual
-meta_description: Lab Safety Categories: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Lab Safety Classification
+meta_description: FastGPT field conflicts, non-standard report parsing, DAG interaction state persistence, variables type contracts, and runtime log verification for multi-language.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Language Laboratory Safety Classification, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for University Laboratory Safety Classification: Handle Multilingual Materials and Terminology

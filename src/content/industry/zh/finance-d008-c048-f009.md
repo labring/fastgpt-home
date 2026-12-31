@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c048-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 城商行智能尽调报告的引用来源与溯源
-meta_description: 城商行智能尽调报告的引用来源与溯源：城商行智能尽调报告的引用来源与溯源，涵盖配置与验证建议
-keywords: 城商行、智能尽调报告、引用来源与溯源
+meta_title: 城商行智能尽调报告：FastGPT引用溯源
+meta_description: 围绕信贷台账、1104报表、区域经济月报、征信档案与同业研报，拆解跨页表头、口径冲突、单位混用及废止条款下的FastGPT引用参数权衡、空引用阻断与报文核验。
+keywords: FastGPT, 城商行, 智能尽调报告, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

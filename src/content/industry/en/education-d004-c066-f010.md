@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Initial Review of Academic Journal 
 slug: /en/industry/education-d004-c066-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Citations | Handover
-meta_description: Journal Submissions: review citations for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Journal Triage
+meta_description: FastGPT retrieval nodes output quoteList arrays with document IDs and scores; quoteMaxToken and limit govern chunk trimming and citation count. Empty.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, FastGPT for Journal Manuscript Triage, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Initial Review of Academic Journal Submissions: Draft Materials and Hand Over Responsibilities

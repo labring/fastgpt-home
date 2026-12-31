@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c047-f015
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of Investment Research Knowledge
-meta_description: Deployment and Upgrade of Investment Research Knowledge Base Construction for Large State-owned Commercial Banks
+meta_title: FastGPT Deployment and Upgrade Architecture for Tier-1
+meta_description: Production-grade FastGPT architecture guidance for regulated tier-1 bank investment research deployments, covering multi-source document version control.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Tier-1 Bank Investment Research Knowledge Bases, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade of Investment Research Knowledge Base Construction for Large State-owned Commercial Banks

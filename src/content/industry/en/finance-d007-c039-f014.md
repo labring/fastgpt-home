@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c039-f014
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Form and Interaction for Kitchen and Bath Appliance Yield
-meta_description: Form and Interaction for Kitchen and Bath Appliance Yield Rate
+meta_title: FastGPT Form Nodes for Appliance Yield Calculation
+meta_description: Production FastGPT architecture guide for kitchen and bathroom appliance yield calculation, covering multi-source field conflict risks, form node.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Kitchen and Bathroom Appliance Yield Calculation, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Form and Interaction for Kitchen and Bath Appliance Yield Rate

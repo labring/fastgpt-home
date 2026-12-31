@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c057-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小家电营销内容的文档解析与分块
-meta_description: 小家电营销内容的文档解析与分块：小家电营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 小家电、营销内容与获客、文档解析与分块
+meta_title: 小家电营销内容获客：FastGPT文档解析分块
+meta_description: 围绕产品参数、电商销售、检测认证、协会监测与券商投研五类单据，梳理跨页表格、印章遮挡、SKU错位等解析风险，结合FastGPT分块参数权衡与三态索引日志核验给出落地路径。
+keywords: FastGPT, 小家电, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for School Mental Health Screening an
 slug: /en/industry/education-d009-c015-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Conversation | Multilingual
-meta_description: Student Mental Health: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue for K-12 Mental Health Screening
+meta_description: Engineering guide for FastGPT multi-turn dialogue in K-12 mental health screening: cross-document field conflicts, memory truncation trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Mental Health Screening and Referral, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for School Mental Health Screening and Referrals: Handle Multilingual Materials and Terminology

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c112-f001
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for White Goods
-meta_description: HTTP Interfaces and External Systems for White Goods Marketing Content
+meta_title: FastGPT HTTP API Integration for White Goods Marketing
+meta_description: Production-grade FastGPT architecture guide covering multi-source white goods marketing data conflict resolution, HTTP node boundary enforcement.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, White Goods Marketing Content Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for White Goods Marketing Content

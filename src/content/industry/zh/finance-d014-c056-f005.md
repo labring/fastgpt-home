@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c056-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 家居用品财报分析的多轮对话与提示词
-meta_description: 家居用品财报分析的多轮对话与提示词：家居用品财报分析的多轮对话与提示词，涵盖配置与验证建议
-keywords: 家居用品、财报分析与报告生成、多轮对话与提示词
+meta_title: 家居用品财报分析报告生成：FastGPT多轮对话编排
+meta_description: 围绕SKU编码、材质多语言、海关时序等跨单据冲突，拆解FastGPT记忆截取、variables固化与上下文污染权衡，给出日志报文核验及回归路径。
+keywords: FastGPT, 家居用品, 财报分析与报告生成, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的异常追溯与人工复核：对话日�
 slug: /zh/industry/education-d007-c051-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜会话记录·异常追溯
-meta_description: 围绕普通高考报名资格审核的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高考报名资格审核：异常追溯人工对话日志审计
+meta_description: 聚焦高考报名资格审核中户籍学籍跨表冲突与特殊考生材料非标痛点，剖析FastGPT对话审计接口的chatId分页，拆解chatId与pageSize参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 异常追溯与人工复核, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 普通高考报名资格审核的异常追溯与人工复核：对话日志与审计

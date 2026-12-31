@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c133-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 证券营销内容的多轮对话与提示词
-meta_description: 证券营销内容的多轮对话与提示词：证券营销内容的多轮对话与提示词，涵盖配置与验证建议
-keywords: 证券、营销内容与获客、多轮对话与提示词
+meta_title: 证券营销内容获客：FastGPT多轮对话编排
+meta_description: 拆解定期报告、临时公告、券商研报与实时行情的跨表字段冲突，结合FastGPTchatId、variables、maxContext权衡记忆污染，给出日志报文核验与回归路径。
+keywords: FastGPT, 证券, 营销内容与获客, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

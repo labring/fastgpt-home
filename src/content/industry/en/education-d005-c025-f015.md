@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Graduate Education Process Management: Maint
 slug: /en/industry/education-d005-c025-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Retrieval | Versions
-meta_description: Graduate Education: review retrieval for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for Graduate Program Records Retrieval
+meta_description: Hybrid retrieval design for graduate program records in FastGPT: searchMode, similarity, limit, usingReRank, quoteMaxToken, quoteList, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Program Records Retrieval, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Graduate Education Process Management: Maintain Document Versions and Changes

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c084-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水处理财报分析的知识库检索与召回
-meta_description: 水处理财报分析的知识库检索与召回：水处理财报分析的知识库检索与召回，涵盖配置与验证建议
-keywords: 水处理、财报分析与报告生成、知识库检索与召回
+meta_title: 水处理财报分析报告生成：FastGPT知识库召回
+meta_description: 围绕水质监测日报、运营台账、可研报告与标准文本，解析多源实体冲突下FastGPT检索链路参数权衡、私有化边界及日志排障验证，详解知识库检索与召回参数约束与日志核验路径。
+keywords: FastGPT, 水处理, 财报分析与报告生成, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

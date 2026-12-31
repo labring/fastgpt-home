@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c108-f008
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for E-commerce Service Research
-meta_description: Tool Calling and Plugins for E-commerce Service Research Report Retrieval
+meta_title: FastGPT E-Commerce Research Retrieval: Tool Call
+meta_description: Production architecture guide for FastGPT e-commerce research retrieval: covers heterogeneous field conflict resolution, tool call execution boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, E-Commerce Research Retrieval, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for E-commerce Service Research Report Retrieval

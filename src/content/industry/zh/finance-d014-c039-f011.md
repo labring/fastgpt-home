@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c039-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 厨卫电器财报分析的文档解析与分块
-meta_description: 厨卫电器财报分析的文档解析与分块：厨卫电器财报分析的文档解析与分块，涵盖配置与验证建议
-keywords: 厨卫电器、财报分析与报告生成、文档解析与分块
+meta_title: 厨卫电器财报分析报告生成：FastGPT文档解析分块
+meta_description: 围绕整机说明书、电商详情页、能效检测报告与元器件规格书，梳理跨页表格、印章扫描、型号版本冲突下的FastGPT解析链路、分块参数权衡及日志核验方法。
+keywords: FastGPT, 厨卫电器, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

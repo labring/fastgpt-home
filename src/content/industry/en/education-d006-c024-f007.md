@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Graduate Admissions Interviews 
 slug: /en/industry/education-d006-c024-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Chat Records | Progress
-meta_description: Graduate Admissions: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Admissions Verification
+meta_description: Cross-source verification of graduate admissions records using FastGPT conversation logs: chatId pagination, detail provenance, MONGODB_URI log-store.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Verification, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Graduate Admissions Interviews and Selection: Track Progress and Check Statistics

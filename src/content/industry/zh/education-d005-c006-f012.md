@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的资料版本与变更维护：文�
 slug: /zh/industry/education-d005-c006-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜文档解析·版本维护
-meta_description: 围绕幼儿园办园行为与质量自评的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园办园行为与：文档解析分块实操
+meta_description: 聚焦自评报告与整改计划的多源异构单据，剖析FastGPT跨页表格与扫描印章PDF在chunkSize与chunkSplitter间的切分博弈，详解文档解析与分块参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 幼儿园办园行为与质量自评的资料版本与变更维护：文档解析与分块

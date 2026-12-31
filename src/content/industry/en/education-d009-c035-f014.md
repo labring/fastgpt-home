@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Enterprise Employee Skills Assess
 slug: /en/industry/education-d009-c035-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Model Setup | Multilingual
-meta_description: Employee Skills: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Multilingual skills Evaluation
+meta_description: FastGPT model gateway binds five model roles for enterprise skills evaluation. Covers context window limits, function calling compatibility, index rebuild.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual skills Evaluation Data and Terminology Processing, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Enterprise Employee Skills Assessment: Handle Multilingual Materials and Terminology

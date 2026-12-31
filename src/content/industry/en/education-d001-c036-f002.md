@@ -3,10 +3,11 @@ title: Context and Token Budgets for Professional Qualification Exam Application
 slug: /en/industry/education-d001-c036-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Context & Tokens | Evidence
-meta_description: Professional Exams: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Assembly for Exam Audit Evidence Retrieval
+meta_description: Cross-document field conflicts and non-standard OCR payloads constrain FastGPT context assembly. Token budget allocation, truncation boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration Audit Evidence Retrie, FastGPT Context & Token Budget, messages, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Professional Qualification Exam Applications: Find Supporting Evidence

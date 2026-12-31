@@ -3,10 +3,11 @@ title: Forms and User Interaction for Research Project Task Agreement Signing: T
 slug: /en/industry/education-d007-c058-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Forms | Review
-meta_description: Research Agreements: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Task Agreement Forms: Conflict Tracing and Review
+meta_description: Covers FastGPT interactive form nodes in enterprise workloads, detailing formInput constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Agreements, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Research Project Task Agreement Signing: Trace Exceptions and Review Results

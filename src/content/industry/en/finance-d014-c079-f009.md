@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c079-f009
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Carbon Steel
-meta_description: Citation Sources and Traceability for Carbon Steel Financial Report Analysis
+meta_title: FastGPT Citation Traceability for Plain Steel
+meta_description: Production architecture guide for FastGPT citation handling in plain steel financial analysis: heterogeneous source risks, retrieval parameter tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Plain Steel Financial Analysis Workflows, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Carbon Steel Financial Report Analysis

@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Academic Journal Business Partnerships:
 slug: /en/industry/education-d002-c070-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Parsing | Checks
-meta_description: Journal Partnerships: review parsing for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Document Chunking for Cross-Table Field Conflict
+meta_description: Engineering guide for FastGPT document parsing and chunking in journal business cooperation reconciliation: chunkSize and chunkSplitter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Cross-Table Field Conflict Resolution in Journal Business, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Academic Journal Business Partnerships: Compare Documents and Locate Differences

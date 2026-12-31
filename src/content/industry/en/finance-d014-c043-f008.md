@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c043-f008
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Commercial Real Estate
-meta_description: Tool Calling and Plugins for Commercial Real Estate Financial Report Analysis
+meta_title: FastGPT Tool Calling & Plugins for Commercial Real Estate
+meta_description: Production-grade FastGPT architecture guide for commercial real estate financial analysis, covering heterogeneous field conflicts, functionCall decision.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Real Estate Financial Statement Analysis, FastGPT Tool Calling & Plugins, functionCall, Authorization, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Commercial Real Estate Financial Report Analysis

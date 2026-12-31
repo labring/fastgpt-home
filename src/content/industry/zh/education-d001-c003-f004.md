@@ -3,10 +3,11 @@ title: 幼儿园卫生保健与膳食管理的业务依据查询：向量模型�
 slug: /zh/industry/education-d001-c003-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园卫生保健与膳食管理｜向量索引·依据查询
-meta_description: 围绕幼儿园卫生保健与膳食管理的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合膳食食谱、食品留样记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园卫生保健与膳食管理业务依据查询：FastGPT向量索引
+meta_description: 面向幼儿园保健医与后勤主任，剖析膳食食谱、留样记录与健康检查表在FastGPT向量索引中的分块粒度、多向量映射与重建盲区，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园卫生保健与膳食管理, 业务依据查询, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 幼儿园卫生保健与膳食管理的业务依据查询：向量模型与索引

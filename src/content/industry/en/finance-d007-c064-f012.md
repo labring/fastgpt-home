@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c064-f012
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Film Theater Daily
-meta_description: Model Access and Configuration for Film Theater Daily Revenue Yield and Market Reporting
+meta_title: FastGPT Integration and Configuration for Cinema Box
+meta_description: Production FastGPT architecture guidance for cinema box office yield reporting, covering heterogeneous data field conflict boundaries, server-side model.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cinema Box Office Yield Reporting Workflows, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Film Theater Daily Revenue Yield and Market Reporting

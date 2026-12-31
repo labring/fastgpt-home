@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c020-f012
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Ordnance Equipment
-meta_description: Model Access and Configuration for Ordnance Equipment Marketing Content
+meta_title: FastGPT Model Integration for Defense Marketing Content
+meta_description: Production-grade FastGPT architecture guide for defense equipment marketing content: resolves non-standard cross-document field conflicts, binds model.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Defense Equipment Marketing Content, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Ordnance Equipment Marketing Content

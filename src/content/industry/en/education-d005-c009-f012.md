@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Compulsory Education Dropout Prevention
 slug: /en/industry/education-d005-c009-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Parsing | Versions
-meta_description: Dropout Prevention: review parsing for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Dropout-Prevention Records
+meta_description: FastGPT parsing pipeline states, chunkSize and chunkSplitter constraints, and log-level verification for cross-page tables, stamped scans, and stale parsed.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout-Prevention Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Compulsory Education Dropout Prevention: Maintain Document Versions and Changes

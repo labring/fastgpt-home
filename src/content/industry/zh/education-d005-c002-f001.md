@@ -3,10 +3,11 @@ title: 幼儿园游戏活动组织的资料版本与变更维护：HTTP 接口
 slug: /zh/industry/education-d005-c002-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园游戏活动组织｜接口调用·版本维护
-meta_description: 围绕幼儿园游戏活动组织的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合游戏观察记录、区域活动计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园游戏活动组：HTTP接口集成实操
+meta_description: 聚焦游戏观察记录与区域活动计划的版本变更维护，剖析FastGPTHTTP接口在跨系统同步中的超时权衡、假成功识别与分页幂等，结合日志定位与回归验证。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园游戏活动组织, 资料版本与变更维护, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 幼儿园游戏活动组织的资料版本与变更维护：HTTP 接口

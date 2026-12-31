@@ -3,10 +3,11 @@ title: Workflow Orchestration for Student Discipline and Appeals: Trace Exceptio
 slug: /en/industry/education-d007-c023-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Workflows | Review
-meta_description: Student Appeals: review workflows for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Disciplinary Appeals
+meta_description: Cross-document conflict propagation, DAG suspend-resume semantics, variable type contracts, and log-driven regression verification for FastGPT disciplinary.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Anomaly Tracing and Manual Review in Student, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Student Discipline and Appeals: Trace Exceptions and Review Results

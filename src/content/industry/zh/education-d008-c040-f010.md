@@ -3,10 +3,11 @@ title: 企业新员工入职培训的授权访问与对外服务：引用来源�
 slug: /zh/industry/education-d008-c040-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 企业新员工入职培训｜引用溯源·授权访问
-meta_description: 围绕企业新员工入职培训的授权访问与对外服务，说明引用来源与溯源的配置前提与核对动作，结合入职培训计划、课程签到表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业入职培训引用溯源：FastGPT参数权衡与排障验证
+meta_description: 入职培训多源单据核对中，FastGPT检索节点输出quoteList引用数组，需权衡quoteMaxToken与limit配比，结合detail参数核验角标映射。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业新员工入职培训, 授权访问与对外服务, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 企业新员工入职培训的授权访问与对外服务：引用来源与溯源

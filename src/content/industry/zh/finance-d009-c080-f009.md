@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c080-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 服装家纺研报检索的引用来源与溯源
-meta_description: 服装家纺研报检索的引用来源与溯源：服装家纺研报检索的引用来源与溯源，涵盖配置与验证建议
-keywords: 服装家纺、研报检索与问答、引用来源与溯源
+meta_title: 服装家纺研报检索问答：FastGPT引用溯源
+meta_description: 聚焦协会报告、POS日报、供应链台账、报价单与报关单冲突，拆解FastGPT引用裁剪、条数、阈值及空引用阻断的排障验证方法，详解引用来源与溯源参数约束与日志核验路径。
+keywords: FastGPT, 服装家纺, 研报检索与问答, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

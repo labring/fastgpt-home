@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c031-f005
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Chemical
-meta_description: Multi-turn Dialogue and Prompt Engineering for Chemical Pharmaceutical Financing Daily Reports
+meta_title: FastGPT Multi-Turn Orchestration for Cross-Source
+meta_description: Production architecture guide for FastGPT multi-turn chat workflows processing pharma financing daily reports, covering cross-source document conflicts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cross-Source Pharmaceutical Due Diligence Workflows, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Chemical Pharmaceutical Financing Daily Reports

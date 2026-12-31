@@ -3,10 +3,11 @@ title: Forms and User Interaction for Kindergarten Operations and Quality Self-A
 slug: /en/industry/education-d004-c006-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Forms | Handover
-meta_description: Kindergarten Quality: review forms for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Nodes for Kindergarten Self-Assessment Handover
+meta_description: FastGPT formInput and userSelect architecture for kindergarten self-assessment: cross-table field conflicts, parameter trade-offs, validation matrices.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment Material Handover, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Kindergarten Operations and Quality Self-Assessment: Draft Materials and Hand Over Responsibilities

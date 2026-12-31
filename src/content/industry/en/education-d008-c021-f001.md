@@ -3,10 +3,11 @@ title: HTTP Integrations for Enrollment Changes and Graduation Eligibility: Mana
 slug: /en/industry/education-d008-c021-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | HTTP | Access
-meta_description: Graduation Eligibility: review HTTP for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Interfaces for Graduation Review
+meta_description: Cross-source field conflicts, HTTP node parameter binding, false-success detection, and runtime log verification for FastGPT workflows serving student.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Status Changes and Graduation Eligibility Review, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Enrollment Changes and Graduation Eligibility: Manage Authorized Access and External Services

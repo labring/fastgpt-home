@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c084-f004
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Water Treatment Financing
-meta_description: Vector Models and Indexing for Water Treatment Financing Daily Reports
+meta_title: FastGPT Vector Indexing for Water Treatment Financing Daily
+meta_description: Production FastGPT architecture guide for water treatment financing reports: heterogeneous document ingestion, token-based chunking, vector-main database.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Water Treatment Financing Daily Reports, FastGPT Vector Indexing, defaultToken, maxToken, enterprise RAG
 ---
 
 # Vector Models and Indexing for Water Treatment Financing Daily Reports

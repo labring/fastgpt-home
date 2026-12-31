@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Off-Campus Training Registration and Complianc
 slug: /en/industry/education-d003-c045-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Tool Calls | Intake
-meta_description: Training Compliance: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Compliance Q&A Intake
+meta_description: Field conflicts across license and course filings, tool-calling routing under required keys, sandbox limits, and log-based regression for FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Q&A Intake and Missing-Field Follow-Up, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Off-Campus Training Registration and Compliance: Handle Questions and Collect Missing Information

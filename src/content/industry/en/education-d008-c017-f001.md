@@ -3,10 +3,11 @@ title: HTTP Integrations for Undergraduate Program Establishment and Adjustment:
 slug: /en/industry/education-d008-c017-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | HTTP | Access
-meta_description: Undergraduate Programs: review HTTP for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Interface Architecture for Program Setup
+meta_description: Architecture guide for FastGPT HTTP nodes handling program setup forms, cross-table field conflicts, external catalog authentication, pagination integrity.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Setup and Dynamic Adjustment, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Undergraduate Program Establishment and Adjustment: Manage Authorized Access and External Services

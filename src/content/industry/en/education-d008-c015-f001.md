@@ -3,10 +3,11 @@ title: HTTP Integrations for School Mental Health Screening and Referrals: Manag
 slug: /en/industry/education-d008-c015-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | HTTP | Access
-meta_description: Student Mental Health: review HTTP for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Interfaces for Screening and Referral
+meta_description: FastGPT field conflicts and timing skew across heterogeneous screening systems, HTTP node variable binding and Bearer auth boundaries, engineering judgment.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening and Referral, FastGPT HTTP API Integration, responseData, chatId, enterprise RAG
 ---
 
 # HTTP Integrations for School Mental Health Screening and Referrals: Manage Authorized Access and External Services

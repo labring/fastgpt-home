@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c147-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 造纸融资日报的HTTP 接口与外部系统
-meta_description: 造纸融资日报的HTTP 接口与外部系统：造纸融资日报的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 造纸、融资日报、HTTP 接口与外部系统
+meta_title: 造纸融资日报：FastGPTHTTP接口集成
+meta_description: 围绕木浆报价、行业报告、财报与环保政策文件，解析扫描件跨页表头、口径冲突及假成功响应，结合FastGPT工作流HTTP节点鉴权、变量绑定与日志排障方法。
+keywords: FastGPT, 造纸, 融资日报, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 企业销售产品培训的授权访问与对外服务：引用来源与�
 slug: /zh/industry/education-d008-c042-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 企业销售产品培训｜引用溯源·授权访问
-meta_description: 围绕企业销售产品培训的授权访问与对外服务，说明引用来源与溯源的配置前提与核对动作，结合产品手册、销售话术确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业销售产品培训引用溯源：FastGPT参数权衡与排障
+meta_description: 聚焦销售培训多源单据冲突与脏数据，剖析FastGPT引用数组输出、quoteMaxToken与limit配比及空引用阻断，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业销售产品培训, 授权访问与对外服务, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 企业销售产品培训的授权访问与对外服务：引用来源与溯源

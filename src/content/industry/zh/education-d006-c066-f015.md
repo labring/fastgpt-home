@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的进度记录与统计核对：知识库检索�
 slug: /zh/industry/education-d006-c066-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜知识检索·进度核对
-meta_description: 围绕学术期刊来稿初审的进度记录与统计核对，说明知识库检索与召回的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊来稿初审进度记录统计核对：FastGPT知识库召回
+meta_description: 针对期刊来稿初审中栏目范围判定与基金信息核查，剖析FastGPT知识库多路检索在searchMode、similarity与quoteMaxToken间的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 进度记录与统计核对, FastGPT知识库召回, similarity, searchMode
 ---
 
 # 学术期刊来稿初审的进度记录与统计核对：知识库检索与召回

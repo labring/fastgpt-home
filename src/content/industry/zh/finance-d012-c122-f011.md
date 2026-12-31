@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c122-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 股份制银行营销内容的文档解析与分块
-meta_description: 股份制银行营销内容的文档解析与分块：股份制银行营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 股份制银行、营销内容与获客、文档解析与分块
+meta_title: 股份制银行营销内容获客：FastGPT文档解析分块
+meta_description: 覆盖研报、监管文件、行情表与同业报告的跨页表头、印章遮挡、版本冲突等解析难题，拆解FastGPT分块参数权衡、三态索引边界及日志排障验证路径。
+keywords: FastGPT, 股份制银行, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for College Admissions Health Examination Organi
 slug: /en/industry/education-d010-c053-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Retrieval | Operations
-meta_description: Admissions Health Exams: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Knowledge Base Retrieval and Recall for University
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Admissions Physical Examination Operations, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for College Admissions Health Examination Organization: Coordinate Operations and Application Handover

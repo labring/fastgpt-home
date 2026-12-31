@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c102-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 特钢收益率的分享与嵌入
-meta_description: 特钢收益率的分享与嵌入：特钢收益率的分享与嵌入，涵盖配置与验证建议。。。。。。。
-keywords: 特钢、收益率与行情日报播报、分享与嵌入
+meta_title: 特钢收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 围绕生产报表、质检报告、牌号标准库与现货报价单的字段错位，说明FastGPT免登录分享、SSO回调、QPM配额、引用暴露和短链预览的权衡及日志核验。
+keywords: FastGPT, 特钢, 收益率与行情日报播报, FastGPT分享与嵌入, shareId, customUid
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

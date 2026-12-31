@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的业务依据查询：引用来源与溯源
 slug: /zh/industry/education-d001-c004-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜引用溯源·依据查询
-meta_description: 围绕幼儿园家园共育沟通的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园家园共育沟通引用溯源：FastGPT参数权衡与排障
+meta_description: 针对家长会记录与反馈表的多源冲突，剖析FastGPT引用数组输出机制中quoteMaxToken与limit的配比约束，给出空引用阻断与日志核验的工程路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 幼儿园家园共育沟通的业务依据查询：引用来源与溯源

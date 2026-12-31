@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c022-2
 page_type: 行业作业环节页
 article_section: 银行信贷
 is_part_of: FastGPT 技术中心
-meta_title: 国际贸易融资的核验贸易背景、货物流转、交易对手：哪一部分能交给系统
-meta_description: 国际贸易融资的核验贸易背景、货物流转、交易对手：哪一部分能交给系统：国际贸易融资的核验贸易背景、货物流转、交易对手：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 国际贸易融资、银行信贷、环节2
+meta_title: 国际贸易融资单据核验工作流：FastGPT编排与参数权衡
+meta_description: 聚焦信用证、提单、发票等单据的跨表冲突与OCR脏数据，剖析FastGPT工作流中variables类型契约，拆解variables与selectResult参数权衡与运行日志排障闭环。
+keywords: FastGPT, 国际贸易融资, 核验贸易背景、货物流转、交易对手, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

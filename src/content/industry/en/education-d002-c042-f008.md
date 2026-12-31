@@ -3,10 +3,11 @@ title: Workflow Orchestration for Corporate Sales and Product Training: Compare 
 slug: /en/industry/education-d002-c042-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Workflows | Checks
-meta_description: Sales Training: review workflows for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Enterprise Sales
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing responseData constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training Material Reconciliation and, FastGPT Workflow Orchestration, responseData, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Corporate Sales and Product Training: Compare Documents and Locate Differences

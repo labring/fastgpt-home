@@ -4,11 +4,12 @@ slug: /en/industry/finance-d011-c071-f004
 page_type: Industry scenario page
 article_section: In-App Natural Language Search
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for In-App Natural Language
-meta_description: Vector Models and Indexing for In-App Natural Language Retrieval of Indicator Calibration
+meta_title: FastGPT Vector Indexing for Metric Definition Retrieval
+meta_description: Covers FastGPT vector indexing in enterprise workloads, detailing MONGODB_URI constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Natural-Language Retrieval of Metric Definition Specifications, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for In-App Natural Language Retrieval of Indicator Calibration

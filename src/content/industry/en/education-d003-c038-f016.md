@@ -3,10 +3,11 @@ title: Forms and User Interaction for Continuing Education Training Hour Recogni
 slug: /en/industry/education-d003-c038-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Forms | Intake
-meta_description: Continuing Education: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input and User Select for Credit Recognition
+meta_description: FastGPT formInput and userSelect nodes reconcile cross-source fields, enforce sandbox validation, and verify master data for continuing education credit.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing Education Credit Recognition, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Continuing Education Training Hour Recognition: Handle Questions and Collect Missing Information

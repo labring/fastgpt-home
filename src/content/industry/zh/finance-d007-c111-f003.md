@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c111-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 畜禽养殖收益率的分享与嵌入
-meta_description: 畜禽养殖收益率的分享与嵌入：畜禽养殖收益率的分享与嵌入，涵盖配置与验证建议。。。
-keywords: 畜禽养殖、收益率与行情日报播报、分享与嵌入
+meta_title: 畜禽养殖收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 围绕协会监测表、畜牧统计报表、饲料出货、养殖台账与疫病日志的口径冲突，说明FastGPT分享链路、shareId限流、customUid校验及引用下载边界的排障验证。
+keywords: FastGPT, 畜禽养殖, 收益率与行情日报播报, FastGPT分享与嵌入, shareId, customUid
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 学位授予与证书信息报送的业务依据查询：引用来源与�
 slug: /zh/industry/education-d001-c026-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 学位授予与证书信息报送｜引用溯源·依据查询
-meta_description: 围绕学位授予与证书信息报送的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合学位申请表、论文评阅书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学位授予与证书信息报送业务依据查询：FastGPT引用溯源
+meta_description: 针对学位申请表、评阅书、答辩决议与授予信息表的跨表核对，剖析FastGPT引用数组输出机制中quoteMaxToken与limit的配比约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学位授予与证书信息报送, 业务依据查询, FastGPT引用溯源, quoteMaxToken, quoteList
 ---
 
 # 学位授予与证书信息报送的业务依据查询：引用来源与溯源

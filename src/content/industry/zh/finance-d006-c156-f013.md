@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c156-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 黑色家电投研知识库建设的知识库检索与召回
-meta_description: 黑色家电投研知识库建设的知识库检索与召回：黑色家电投研知识库建设的知识库检索与召回，涵盖配置与验证建议
-keywords: 黑色家电、投研知识库建设与治理、知识库检索与召回
+meta_title: 黑色家电投研知识库建设治理：FastGPT知识库召回
+meta_description: 聚焦电视等黑色家电白皮书、行情日报、专利与电商榜单，拆解跨页表头、型号别名、能效版本冲突下的FastGPT混合检索、重排阈值与引用预算权衡及日志核验。
+keywords: FastGPT, 黑色家电, 投研知识库建设与治理, FastGPT知识库召回, usingReRank, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

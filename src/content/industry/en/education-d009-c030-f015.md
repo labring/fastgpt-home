@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational School Student Internships: Handl
 slug: /en/industry/education-d009-c030-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Retrieval | Multilingual
-meta_description: Student Internships: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Internship Document Retrieval Architecture
+meta_description: FastGPT field conflicts across internship agreements and assessment forms, multi-path retrieval parameter constraints, and log-driven regression verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, FastGPT Knowledge Bases, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational School Student Internships: Handle Multilingual Materials and Terminology

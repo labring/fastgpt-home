@@ -3,10 +3,11 @@ title: HTTP Integrations for School Mental Health Screening and Referrals: Trace
 slug: /en/industry/education-d007-c015-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | HTTP | Review
-meta_description: Student Mental Health: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Tracing for Mental Health Referral
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Anomaly Tracing and Manual Review in School, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for School Mental Health Screening and Referrals: Trace Exceptions and Review Results

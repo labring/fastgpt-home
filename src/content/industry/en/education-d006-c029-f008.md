@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational College Curriculum Planning: Track 
 slug: /en/industry/education-d006-c029-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Workflows | Progress
-meta_description: Vocational Curricula: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Talent Development Plan
+meta_description: Engineering guide for FastGPT DAG orchestration in vocational talent plans: field conflicts, version locking, node-level validation, and silent empty-run.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Talent Development Plan Progress Tracking and Statistical, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational College Curriculum Planning: Track Progress and Check Statistics

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Project Annual Progress and Acceptanc
 slug: /en/industry/education-d006-c060-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Workflows | Progress
-meta_description: Research Progress: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Annual Progress
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Progress and Acceptance Verification, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Project Annual Progress and Acceptance: Track Progress and Check Statistics

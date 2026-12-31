@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c007-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 乳制品营销内容的工作流编排
-meta_description: 乳制品营销内容的工作流编排：乳制品营销内容的工作流编排，涵盖配置与验证建议。。。
-keywords: 乳制品、营销内容与获客、工作流编排
+meta_title: 乳制品投研营销内容的FastGPT工作流编排实战
+meta_description: 基于FastGPT围绕产销月报、季度财报、质检报告与零售监测，梳理单位混用、批次错位等脏数据在DAG工作流中的路由权衡、variables契约及日志排障验证。
+keywords: FastGPT, 乳制品, 营销内容与获客, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

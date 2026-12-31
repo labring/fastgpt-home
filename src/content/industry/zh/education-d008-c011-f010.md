@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的授权访问与对外服务：引用来源�
 slug: /zh/industry/education-d008-c011-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜引用溯源·授权访问
-meta_description: 围绕中小学考试命题阅卷的授权访问与对外服务，说明引用来源与溯源的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学命题阅卷溯源：FastGPT引用数组与评分细则核验
+meta_description: 聚焦双向细目表与评分细则的引用溯源，剖析FastGPTquoteList空数组阻断、quoteMaxToken截断与limit配比，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 授权访问与对外服务, FastGPT引用溯源, quoteList, quoteMaxToken
 ---
 
 # 中小学考试命题阅卷的授权访问与对外服务：引用来源与溯源

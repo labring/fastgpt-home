@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的材料核对与差异定位：文�
 slug: /zh/industry/education-d002-c015-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜文档解析·材料核对
-meta_description: 围绕中小学心理健康筛查与转介的材料核对与差异定位，说明文档解析与分块的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学心理健康筛：文档解析分块实操
+meta_description: 面向心理筛查方案、访谈记录与转介单的跨单据核对，剖析FastGPT扫描印章PDF与跨页表头在chunkSplitter与chunkSize间的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 材料核对与差异定位, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 中小学心理健康筛查与转介的材料核对与差异定位：文档解析与分块

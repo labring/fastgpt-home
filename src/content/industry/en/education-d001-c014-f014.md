@@ -3,10 +3,11 @@ title: Model Integration and Configuration for School Moral Education and Class 
 slug: /en/industry/education-d001-c014-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Model Setup | Evidence
-meta_description: Pastoral Education: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for School Moral Education
+meta_description: Covers FastGPT model configuration in enterprise workloads, detailing quoteMaxToken constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Moral Education and Homeroom Workload Evidence, FastGPT Model Configuration, quoteMaxToken, maxContext, enterprise RAG
 ---
 
 # Model Integration and Configuration for School Moral Education and Class Teacher Work: Find Supporting Evidence

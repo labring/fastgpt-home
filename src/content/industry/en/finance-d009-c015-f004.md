@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c015-f004
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Energy Storage Research
-meta_description: Vector Models and Indexing for Energy Storage Research Report Retrieval
+meta_title: FastGPT Vector Indexing for Energy Storage Research
+meta_description: Production FastGPT architecture for energy storage research retrieval: field conflict mitigation, chunking tradeoffs, multi-vector mapping, training queue.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Energy Storage Research Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Energy Storage Research Report Retrieval

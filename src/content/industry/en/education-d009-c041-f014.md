@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Corporate Compliance and Safety T
 slug: /en/industry/education-d009-c041-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Model Setup | Multilingual
-meta_description: Compliance Training: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration: Compliance Training Architecture
+meta_description: FastGPT field conflicts across compliance courseware and exam records, five model-role bindings, context window and tool-call trade-offs, index rebuild gating.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Compliance and Safety Training, FastGPT Model Configuration, pricing.tiers, pricing.unitPrice, enterprise RAG
 ---
 
 # Model Integration and Configuration for Corporate Compliance and Safety Training: Handle Multilingual Materials and Terminology

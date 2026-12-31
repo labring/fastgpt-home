@@ -3,10 +3,11 @@ title: Forms and User Interaction for Undergraduate Program Establishment and Ad
 slug: /en/industry/education-d008-c017-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Forms | Access
-meta_description: Undergraduate Programs: review forms for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Forms for Program Setup Workflows
+meta_description: Field-level anchoring for program application forms and training plans in FastGPT workflows: formInput suspension, master-data checks, version drift.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Setup and Dynamic Adjustment, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Undergraduate Program Establishment and Adjustment: Manage Authorized Access and External Services

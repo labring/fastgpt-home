@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的异常追溯与人工复核：知识库�
 slug: /zh/industry/education-d007-c063-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜知识检索·异常追溯
-meta_description: 围绕学术不端举报调查处理的异常追溯与人工复核，说明知识库检索与召回的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术不端举报调查处理：异常追溯人工知识库召回
+meta_description: 针对举报材料与调查报告的跨单据冲突，剖析FastGPT多路检索中searchMode、similarity与quoteMaxToken的工程权衡，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 异常追溯与人工复核, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 学术不端举报调查处理的异常追溯与人工复核：知识库检索与召回

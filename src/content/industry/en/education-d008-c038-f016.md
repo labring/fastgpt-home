@@ -3,10 +3,11 @@ title: Forms and User Interaction for Continuing Education Training Hour Recogni
 slug: /en/industry/education-d008-c038-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Forms | Access
-meta_description: Continuing Education: review forms for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Nodes for Credit Authorization Workflows
+meta_description: Architecture guide for FastGPT formInput suspension, formInputResult validation boundaries, cross-source field conflicts, and log-based regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing Education Credit Authorization and External Services, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Continuing Education Training Hour Recognition: Manage Authorized Access and External Services

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c066-f014
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Construction Engineering
-meta_description: Forms and Interactions for Construction Engineering Marketing Content
+meta_title: FastGPT Interactive Form Nodes for Building Construction
+meta_description: Production-grade FastGPT architecture guide for building construction marketing intake, covering form state suspension, cross-document consistency checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Building Construction Engineering Marketing Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and Interactions for Construction Engineering Marketing Content

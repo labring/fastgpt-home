@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c004-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Specialized Equipment
-meta_description: Vector Models and Indexing for Specialized Equipment Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Specialized Equipment
+meta_description: Production guide for FastGPT vector indexing covering multi-source document field misalignment, index synchronization boundaries, engineering verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Specialized Equipment Intelligent Due Diligence Reports, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Specialized Equipment Intelligent Due Diligence Reports

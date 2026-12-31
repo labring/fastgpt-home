@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的材料起草与责任交接：多轮对�
 slug: /zh/industry/education-d004-c063-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜多轮对话·起草交接
-meta_description: 围绕学术不端举报调查处理的材料起草与责任交接，说明多轮对话与提示词的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术不端举报调查处理：材料起草责任多轮对话编排
+meta_description: 剖析举报材料、调查报告等异构单据在多轮对话中的字段冲突与上下文污染，详解FastGPT记忆轮数与全局变量固化主键的取舍，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 材料起草与责任交接, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 学术不端举报调查处理的材料起草与责任交接：多轮对话与提示词

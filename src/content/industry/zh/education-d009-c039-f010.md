@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的多语资料与术语处理：引用来源�
 slug: /zh/industry/education-d009-c039-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜引用溯源·多语术语
-meta_description: 围绕考务组织与违纪处理的多语资料与术语处理，说明引用来源与溯源的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 考务违纪多语溯源：FastGPT引用数组与参数裁剪工程
+meta_description: 聚焦考务手册与违纪记录单的跨源核对，拆解FastGPT检索节点quoteList输出、quoteMaxToken裁剪与limit配比，给出空引用阻断与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 多语资料与术语处理, FastGPT引用溯源, quoteList, quoteMaxToken
 ---
 
 # 考务组织与违纪处理的多语资料与术语处理：引用来源与溯源

@@ -3,10 +3,11 @@ title: 国家重点研发计划项目申报的材料起草与责任交接：表�
 slug: /zh/industry/education-d004-c057-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 国家重点研发计划项目申报｜表单交互·起草交接
-meta_description: 围绕国家重点研发计划项目申报的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合项目申报书、预算申报书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 国家重点研发计划申报表单交互：FastGPT挂起恢复与校验
+meta_description: 聚焦项目申报书与预算书跨表冲突，解析FastGPTformInput挂起恢复、formInputResult传递与下游代码沙盒校验的工程权衡，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国家重点研发计划项目申报, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 国家重点研发计划项目申报的材料起草与责任交接：表单与交互

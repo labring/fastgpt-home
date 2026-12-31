@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c104-f009
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Glass Industry
-meta_description: Citation Source and Traceability for Glass Industry Research Knowledge Base
+meta_title: FastGPT Citation Traceability for Glass Investment Research
+meta_description: Production architecture guide for FastGPT glass research knowledge bases: resolve heterogeneous source conflicts, configure quoteList citation controls.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Glass Investment Research Knowledge Bases, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citation Source and Traceability for Glass Industry Research Knowledge Base

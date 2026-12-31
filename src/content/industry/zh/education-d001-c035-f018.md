@@ -3,10 +3,11 @@ title: 企业自主技能人才评价的业务依据查询：重排与混合检�
 slug: /zh/industry/education-d001-c035-f018
 page_type: 行业问题页
 application_area: education
-meta_title: 企业自主技能人才评价｜重排检索·依据查询
-meta_description: 围绕企业自主技能人才评价的业务依据查询，说明重排与混合检索的配置前提与核对动作，结合企业评价备案表、评价规范确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业自主技能人才评价业务依据查询：FastGPT混合检索重排
+meta_description: 针对企业评价备案表与岗位等级体系的多源异构冲突，剖析FastGPT混合检索合并层与Cross-Encoder重排的精度延迟权衡，给出参数边界与日志排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业自主技能人才评价, 业务依据查询, FastGPT混合检索重排, similarity, limit
 ---
 
 # 企业自主技能人才评价的业务依据查询：重排与混合检索

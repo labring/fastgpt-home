@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten Safety and Emergency Drills: Trac
 slug: /en/industry/education-d006-c005-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Workflows | Progress
-meta_description: Kindergarten Safety: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Safety Drill Records
+meta_description: FastGPT DAG orchestration for kindergarten safety and drill records: cross-source field conflicts, variables type contracts, branch suspension.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety and Drill Records, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten Safety and Emergency Drills: Track Progress and Check Statistics

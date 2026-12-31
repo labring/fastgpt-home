@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c057-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小家电研报检索的向量模型与索引
-meta_description: 小家电研报检索的向量模型与索引：小家电研报检索的向量模型与索引，涵盖配置与验证建议
-keywords: 小家电、研报检索与问答、向量模型与索引
+meta_title: 小家电研报检索问答：FastGPT向量索引
+meta_description: 围绕小家电产品参数、电商销售、检测认证、协会监测与券商研报，解析跨表型号口径冲突、FastGPT分块与向量索引权衡、模型切换盲区及日志回归核验路径。
+keywords: FastGPT, 小家电, 研报检索与问答, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

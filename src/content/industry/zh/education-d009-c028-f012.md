@@ -3,10 +3,11 @@ title: 职业院校专业设置备案的多语资料与术语处理：文档解�
 slug: /zh/industry/education-d009-c028-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校专业设置备案｜文档解析·多语术语
-meta_description: 围绕职业院校专业设置备案的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合专业设置备案表、人才需求论证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校专业设置备案：多语资料术语文档解析分块
+meta_description: 针对专业设置备案表跨页表头与扫描印章PDF，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校专业设置备案, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 职业院校专业设置备案的多语资料与术语处理：文档解析与分块

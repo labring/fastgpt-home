@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c126-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Airport and Airfield
-meta_description: Conversation Logging and Auditing for Airport and Airfield Revenue Yield and Daily Market Briefings
+meta_title: FastGPT Conversation Log and Audit Architecture
+meta_description: Production-grade FastGPT architecture guide for aviation airport yield reporting: covers heterogeneous data field conflicts, paginated conversation audit.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Aviation Airport Yield Reporting, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Airport and Airfield Revenue Yield and Daily Market Briefings

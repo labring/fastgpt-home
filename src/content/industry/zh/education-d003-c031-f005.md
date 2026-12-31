@@ -3,10 +3,11 @@ title: 现代学徒制与订单班管理的问答受理与缺项补问：多轮�
 slug: /zh/industry/education-d003-c031-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 现代学徒制与订单班管理｜多轮对话·缺项补问
-meta_description: 围绕现代学徒制与订单班管理的问答受理与缺项补问，说明多轮对话与提示词的配置前提与核对动作，结合校企合作协议、订单班培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT现代学徒制与订单：多轮对话编排实操
+meta_description: 拆解校企合作协议与订单班培养方案跨表冲突，用FastGPT记忆轮数截取与variables固化批次主键，规避上下文污染，附日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 现代学徒制与订单班管理, 问答受理与缺项补问, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 现代学徒制与订单班管理的问答受理与缺项补问：多轮对话与提示词

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c126-f015
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Aviation Airport Marketing
-meta_description: Deployment and Upgrade for Aviation Airport Marketing Content
+meta_title: FastGPT Aviation Marketing Deployment & Upgrade Guide
+meta_description: Production FastGPT architecture for aviation airport marketing: resolve multi-source data conflicts, orchestrate private mirror stacks, validate migration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Aviation Airport Marketing Content, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Aviation Airport Marketing Content

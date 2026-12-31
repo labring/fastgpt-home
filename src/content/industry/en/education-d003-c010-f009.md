@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for School Timetables and After-School Scheduling:
 slug: /en/industry/education-d003-c010-f009
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Tool Calls | Intake
-meta_description: School Timetables: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling: Timetable Q&A Slot Elicitation
+meta_description: FastGPT cross-source key conflicts, mandatory semester and campus elicitation, toolChoice disambiguation, OpenSandbox timeout bounds, and log-driven regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Timetable and After-School Scheduling Q&A, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for School Timetables and After-School Scheduling: Handle Questions and Collect Missing Information

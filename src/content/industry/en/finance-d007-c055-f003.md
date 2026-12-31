@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c055-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Air Pollution Control Revenue Data
-meta_description: Sharing and Embedding for Air Pollution Control Revenue Data: covering configuration and validation guidance.
+meta_title: FastGPT Sharing and Embedding for Air Governance Yield
+meta_description: Production guide for FastGPT share/embed channels, identity controls, evidence-layer conflicts, and runtime verification for air governance yield reporting.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Air Governance Yield Reporting, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Air Pollution Control Revenue Data

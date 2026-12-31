@@ -3,10 +3,11 @@ title: 教师资格考试与认定的多语资料与术语处理：引用来源�
 slug: /zh/industry/education-d009-c056-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜引用溯源·多语术语
-meta_description: 围绕教师资格考试与认定的多语资料与术语处理，说明引用来源与溯源的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 教师资格认定多语资料溯源：FastGPT引用数组与参数权衡
+meta_description: 针对教师资格认定中笔试面试成绩、普通话证书与体检表的多源核验，剖析FastGPT检索节点quoteList引用数组输出机制，详解引用来源与溯源参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 多语资料与术语处理, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 教师资格考试与认定的多语资料与术语处理：引用来源与溯源

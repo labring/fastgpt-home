@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的资料版本与变更维护：引用�
 slug: /zh/industry/education-d005-c017-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜引用溯源·版本维护
-meta_description: 围绕本科专业设置与动态调整的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科专业设置资料溯源：FastGPT引用数组与变更维护工程
+meta_description: 围绕本科专业设置与动态调整资料版本与变更维护核心单据与跨表冲突，剖析FastGPT在quoteList与quoteMaxToken上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 资料版本与变更维护, FastGPT引用溯源, quoteList, quoteMaxToken
 ---
 
 # 本科专业设置与动态调整的资料版本与变更维护：引用来源与溯源

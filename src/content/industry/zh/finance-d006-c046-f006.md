@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c046-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 固废处理投研知识库建设的对话日志与审计
-meta_description: 固废处理投研知识库建设的对话日志与审计：固废处理投研知识库建设的对话日志与审计，涵盖配置与验证建议
-keywords: 固废处理、投研知识库建设与治理、对话日志与审计
+meta_title: 固废处理投研知识库建设治理：FastGPT对话日志审计
+meta_description: 围绕监测报表、运营日志、环评批复与设备参数的口径冲突，拆解FastGPT对话记录分页、引用快照还原及日志库拆分的工程权衡与回归核验。
+keywords: FastGPT, 固废处理, 投研知识库建设与治理, FastGPT对话日志审计, chatId, pageSize
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c113-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 白酒投研知识库建设的对话日志与审计
-meta_description: 白酒投研知识库建设的对话日志与审计：白酒投研知识库建设的对话日志与审计，涵盖配置与验证建议
-keywords: 白酒、投研知识库建设与治理、对话日志与审计
+meta_title: 白酒投研知识库对话日志审计与FastGPT落地
+meta_description: 围绕券商研报、酒企财报、经销商周度库存与品鉴记录的口径冲突，拆解FastGPT对话日志分页、引用快照还原及共库I/O权衡，并给出报文级排障核验路径。
+keywords: FastGPT, 白酒, 投研知识库建设与治理, FastGPT对话日志审计, chatId, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

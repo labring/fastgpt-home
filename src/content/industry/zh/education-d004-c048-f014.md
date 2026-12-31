@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的材料起草与责任交接：�
 slug: /zh/industry/education-d004-c048-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜模型配置·起草交接
-meta_description: 围绕中外合作办学机构设立与年报的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中外合作办学机构：模型接入配置实操
+meta_description: 聚焦设立申请书与年报材料起草，剖析外方资质核验、协议条款冲突与异构数据源痛点，详解FastGPT语言、向量、重排模型职责绑定及maxContext，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 中外合作办学机构设立与年报的材料起草与责任交接：模型配置

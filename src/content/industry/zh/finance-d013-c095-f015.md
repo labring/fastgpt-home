@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c095-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 热力融资日报的部署与升级
-meta_description: 热力融资日报的部署与升级：热力融资日报的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 热力、融资日报、部署与升级
+meta_title: 热力融资日报多源单据治理与FastGPT私有化部署升级
+meta_description: 围绕SCADA报表、能耗结算、监管台账与缴费记录，解析跨表口径冲突、私有化镜像编排、版本迁移顺序及日志报文核验方法，拆解FastGPTMONGODB_URI与PG_URL参数权实操闭环。
+keywords: FastGPT, 热力, 融资日报, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 学位授予与证书信息报送的问答受理与缺项补问：HTTP �
 slug: /zh/industry/education-d003-c026-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 学位授予与证书信息报送｜接口调用·缺项补问
-meta_description: 围绕学位授予与证书信息报送的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合学位申请表、论文评阅书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学位授予与证书信：HTTP接口集成实操
+meta_description: 围绕学位授予与证书信息报送问答受理与缺项补问核心单据与跨表冲突，剖析FastGPT在responseData与variables上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学位授予与证书信息报送, 问答受理与缺项补问, FastGPTHTTP接口集成, responseData, variables
 ---
 
 # 学位授予与证书信息报送的问答受理与缺项补问：HTTP 接口

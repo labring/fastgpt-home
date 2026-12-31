@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Off-Campus Training Registration and Co
 slug: /en/industry/education-d001-c045-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Parsing | Evidence
-meta_description: Training Compliance: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Document Chunking for Compliance Evidence Retrieval
+meta_description: Covers FastGPT document chunking in enterprise workloads, detailing indexing constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Evidence Retrieval in Off-Campus Training, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Off-Campus Training Registration and Compliance: Find Supporting Evidence

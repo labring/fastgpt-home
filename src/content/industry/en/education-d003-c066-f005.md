@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Initial Review of Academic Journa
 slug: /en/industry/education-d003-c066-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Conversation | Intake
-meta_description: Journal Submissions: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Journal Intake: Context Assembly and Follow-Up
+meta_description: FastGPT intake triage for journal submissions: heterogeneous document field conflicts, memory truncation, variables key pinning, maxContext budgeting.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Submissions, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Initial Review of Academic Journal Submissions: Handle Questions and Collect Missing Information

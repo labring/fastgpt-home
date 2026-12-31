@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的授权访问与对外服务：分享与�
 slug: /zh/industry/education-d008-c022-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜分享嵌入·授权访问
-meta_description: 围绕学生奖助贷与困难认定的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生奖助贷与困难认定：授权访问对外分享与嵌入
+meta_description: 聚焦家庭经济困难认定表与贷款回执的跨系统核验，拆解FastGPT分享链接的shareId、customUid与detail暴露边界，给出QPM限流与SSO回调的排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 学生奖助贷与困难认定的授权访问与对外服务：分享与嵌入

@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的业务依据查询：模型接入与配�
 slug: /zh/industry/education-d001-c051-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜模型配置·依据查询
-meta_description: 围绕普通高考报名资格审核的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高考报名资格审核模型接入配置：FastGPT参数与排障
+meta_description: 面向高考报名资格审核，剖析户籍学籍跨表冲突与异构时序差，详解FastGPT五类模型绑定、maxContext与toolChoice权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 普通高考报名资格审核的业务依据查询：模型接入与配置

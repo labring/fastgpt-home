@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Graduate Education Process Management: Coordi
 slug: /en/industry/education-d010-c025-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Upgrades | Operations
-meta_description: Graduate Education: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment & Upgrades for Graduate Training Process
+meta_description: Field-level conflicts in graduate training data amplify during FastGPT upgrades. Covers OpenSandbox alignment, migration ordering, queue leases.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Process Management on FastGPT, FastGPT Deployment & Upgrades, MONGODB_URI, REDIS_URL, enterprise RAG
 ---
 
 # Deployment and Upgrades for Graduate Education Process Management: Coordinate Operations and Application Handover

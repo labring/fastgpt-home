@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c045-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Commercial Vehicle
-meta_description: Citation Source and Traceability for Commercial Vehicle Research Reports
+meta_title: FastGPT Citation Traceability for Commercial Vehicle
+meta_description: Covers FastGPT citation traceability for Commercial Vehicle Research Q&A, detailing quoteList constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Vehicle Research Q&A, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Commercial Vehicle Research Reports

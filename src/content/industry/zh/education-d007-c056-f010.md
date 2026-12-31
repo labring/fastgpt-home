@@ -3,10 +3,11 @@ title: 教师资格考试与认定的异常追溯与人工复核：引用来源�
 slug: /zh/industry/education-d007-c056-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜引用溯源·异常追溯
-meta_description: 围绕教师资格考试与认定的异常追溯与人工复核，说明引用来源与溯源的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 教师资格考试与认定异常追溯人工复核：FastGPT引用溯源
+meta_description: 针对教师资格认定多源单据核验，剖析FastGPT引用数组quoteList与quoteMaxToken的工程权衡，给出日志定位与回归验证方法，确保认定结论可回指原文。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 异常追溯与人工复核, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 教师资格考试与认定的异常追溯与人工复核：引用来源与溯源

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c096-f015
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Coke Intelligent Due Diligence
-meta_description: Deployment and Upgrade for Coke Intelligent Due Diligence Reports
+meta_title: Deployment and Upgrade Architecture for the FastGPT Coke
+meta_description: Production architecture guidance for FastGPT coke due diligence deployments, covering non-standard document field conflicts, private cluster stateful.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Deployment and Upgrade Architecture for the, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Coke Intelligent Due Diligence Reports

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for New Employee Onboarding and Training: Track 
 slug: /en/industry/education-d006-c040-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Retrieval | Progress
-meta_description: Employee Onboarding: review retrieval for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Onboarding Training Reconciliation
+meta_description: Field conflicts across onboarding training documents, FastGPT multi-route recall constraints under private deployment, parameter verification for retrieval.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Training Progress Records and Statistical Reconciliation, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for New Employee Onboarding and Training: Track Progress and Check Statistics

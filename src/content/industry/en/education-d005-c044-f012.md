@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Training Provider Scheduling and Lesson
 slug: /en/industry/education-d005-c044-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Parsing | Versions
-meta_description: Training Schedules: review parsing for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing & Chunking for Academic Scheduling Records
+meta_description: Covers FastGPT document chunking in enterprise workloads, detailing indexing constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling and Attendance Deduction Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Training Provider Scheduling and Lesson Records: Maintain Document Versions and Changes

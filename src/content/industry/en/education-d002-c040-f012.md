@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for New Employee Onboarding and Training: C
 slug: /en/industry/education-d002-c040-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Parsing | Checks
-meta_description: Employee Onboarding: review parsing for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Chunking for Onboarding Document Reconciliation
+meta_description: Covers FastGPT document chunking for Onboarding Material Reconciliation, detailing indexing constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Material Reconciliation, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for New Employee Onboarding and Training: Compare Documents and Locate Differences

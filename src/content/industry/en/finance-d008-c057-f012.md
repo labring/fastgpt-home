@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c057-f012
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Small Home Appliance
-meta_description: Model Access and Configuration for Small Home Appliance Intelligent Due Diligence Reports
+meta_title: FastGPT Small-Appliance Due Diligence Architecture Guide
+meta_description: Production FastGPT architecture for small-appliance due diligence reports: evidence alignment, model gateway constraints, launch matrix.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Small-Appliance Due Diligence Report Generation, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Small Home Appliance Intelligent Due Diligence Reports

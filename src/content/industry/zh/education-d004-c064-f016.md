@@ -3,10 +3,11 @@ title: 高校实验室安全分级分类的材料起草与责任交接：表单�
 slug: /zh/industry/education-d004-c064-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 高校实验室安全分级分类｜表单交互·起草交接
-meta_description: 围绕高校实验室安全分级分类的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合实验室分级分类表、危险源清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校实验室安全分：表单交互编排实操
+meta_description: 聚焦实验室分级分类表与责任书交接，剖析FastGPTformInput节点暂停恢复机制与formInputResult传递约束，给出跨表冲突定位与日志核验方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校实验室安全分级分类, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 高校实验室安全分级分类的材料起草与责任交接：表单与交互

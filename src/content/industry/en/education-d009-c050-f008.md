@@ -3,10 +3,11 @@ title: Workflow Orchestration for Foreign Teacher Recruitment and Course Schedul
 slug: /en/industry/education-d009-c050-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Workflows | Multilingual
-meta_description: Foreign Teachers: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Faculty Appointment
+meta_description: Cross-document field conflicts, DAG suspension and variables type contracts, node-level verification, and silent no-op diagnosis in FastGPT v4.18.0.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Faculty Appointment and Course Scheduling, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Foreign Teacher Recruitment and Course Scheduling: Handle Multilingual Materials and Terminology

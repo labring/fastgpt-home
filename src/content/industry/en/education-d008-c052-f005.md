@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for College Admissions and Applicatio
 slug: /en/industry/education-d008-c052-f005
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Conversation | Access
-meta_description: College Admissions: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Admissions Filing Architecture
+meta_description: Cross-table field conflicts in admissions filing, FastGPT memory-window truncation, variables key pinning, maxContext sizing, and log-based regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Filing, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for College Admissions and Application Placement: Manage Authorized Access and External Services

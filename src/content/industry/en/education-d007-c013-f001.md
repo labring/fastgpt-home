@@ -3,10 +3,11 @@ title: HTTP Integrations for School Teacher Training Credits: Trace Exceptions a
 slug: /en/industry/education-d007-c013-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | HTTP | Review
-meta_description: Teacher Credits: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP API Integration for K-12 Teacher Training
+meta_description: FastGPT cross-source field conflicts, HTTP node auth and pagination limits, component-level verification conditions, and log-driven regression testing for teacher.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Teacher Training, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for School Teacher Training Credits: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: 同行评议组织的业务依据查询：文档解析与分块
 slug: /zh/industry/education-d001-c067-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜文档解析·依据查询
-meta_description: 围绕同行评议组织的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议业务依据查询：FastGPT文档解析与分块工程实践
+meta_description: 针对审稿邀请、专家意见等异构单据，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的切分博弈，以及parsed至indexed三态流转的排障核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 同行评议组织的业务依据查询：文档解析与分块

@@ -3,10 +3,11 @@ title: Sharing and Embedding for Research Outcome Registration and Intellectual 
 slug: /en/industry/education-d004-c061-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Sharing & Embeds | Handover
-meta_description: Research IP: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share & Embed: IP Material Drafting Security
+meta_description: Covers FastGPT share & web embed in enterprise workloads, detailing shareId constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Management, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Research Outcome Registration and Intellectual Property: Draft Materials and Hand Over Responsibilities

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c090-f001
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Paint and Ink
-meta_description: HTTP Interfaces and External Systems for Paint and Ink Financing Daily Reports
+meta_title: FastGPT HTTP Integration Architecture for Coatings & Inks
+meta_description: Production-grade FastGPT HTTP node architecture for coatings and inks financing daily reports, covering heterogeneous document reconciliation, on-premises checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coatings & Inks Financing Daily Reports, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Paint and Ink Financing Daily Reports

@@ -3,10 +3,11 @@ title: 科研项目年度进展与验收的进度记录与统计核对：工作�
 slug: /zh/industry/education-d006-c060-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目年度进展与验收｜工作流·进度核对
-meta_description: 围绕科研项目年度进展与验收的进度记录与统计核对，说明工作流编排的配置前提与核对动作，结合年度进展报告、中期检查材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目年度进展与验收：进度记录统计工作流编排
+meta_description: 科研年度进展与验收涉及多源异构单据，FastGPT工作流编排需处理变量契约与分支路由稳定性。本文剖析成果证据汇总、经费绩效核对中的工程约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目年度进展与验收, 进度记录与统计核对, FastGPT工作流编排, variables, selectResult
 ---
 
 # 科研项目年度进展与验收的进度记录与统计核对：工作流编排

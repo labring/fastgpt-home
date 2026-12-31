@@ -3,10 +3,11 @@ title: Workflow Orchestration for Technical College Program Management: Manage A
 slug: /en/industry/education-d008-c032-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Workflows | Access
-meta_description: Technical Colleges: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT DAG Workflows for Academic Records and Services
+meta_description: FastGPT DAG orchestration for technical college academic records: cross-source reconciliation, variable type contracts, branch routing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Technical College Academic Management, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Technical College Program Management: Manage Authorized Access and External Services

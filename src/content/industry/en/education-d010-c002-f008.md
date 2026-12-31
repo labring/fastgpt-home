@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten Play Activity Organization: Coord
 slug: /en/industry/education-d010-c002-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Workflows | Operations
-meta_description: Kindergarten Play: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Kindergarten Game
+meta_description: Field conflicts, non-standard payload parsing, DAG execution constraints, variable contracts, and runtime regression verification for FastGPT workflow.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game Activity Handover, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten Play Activity Organization: Coordinate Operations and Application Handover

@@ -3,10 +3,11 @@ title: 中小学招生入学组织的多语资料与术语处理：知识库检�
 slug: /zh/industry/education-d009-c008-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜知识检索·多语术语
-meta_description: 围绕中小学招生入学组织的多语资料与术语处理，说明知识库检索与召回的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学招生多语资料检索召回：FastGPT参数调优与排障
+meta_description: 聚焦招生方案与录取名单的多语术语检索，剖析FastGPTsearchMode与similarity的误杀风险、limit与quoteMaxToken的截断平衡，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 多语资料与术语处理, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 中小学招生入学组织的多语资料与术语处理：知识库检索与召回

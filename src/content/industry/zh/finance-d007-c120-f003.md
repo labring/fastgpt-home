@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c120-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 网络安全收益率的分享与嵌入
-meta_description: 网络安全收益率的分享与嵌入：网络安全收益率的分享与嵌入，涵盖配置与验证建议。。。
-keywords: 网络安全、收益率与行情日报播报、分享与嵌入
+meta_title: 网络安全收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 围绕CVE漏洞条目、威胁情报告警与主机配置报告的跨源字段冲突，拆解FastGPT分享入口的过期限流、SSO回调、引用暴露与QPM配额权衡及报文级排障路径。
+keywords: FastGPT, 网络安全, 收益率与行情日报播报, FastGPT分享与嵌入, shareId, customUid
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

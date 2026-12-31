@@ -3,10 +3,11 @@ title: HTTP Integrations for Research Project Task Agreement Signing: Track Prog
 slug: /en/industry/education-d006-c058-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | HTTP | Progress
-meta_description: Research Agreements: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node for Task Book Signing: Architecture Guide
+meta_description: Engineering guide for FastGPT HTTP nodes in research task book signing: cross-table field conflicts, private deployment boundaries, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Book Signing, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Research Project Task Agreement Signing: Track Progress and Check Statistics

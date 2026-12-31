@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c140-f007
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Funding Source KYC
-meta_description: Workflow Orchestration for Funding Source KYC
+meta_title: FastGPT Source-of-Funds KYC Workflow Architecture Guide
+meta_description: Production-grade FastGPT architecture for source-of-funds KYC: covers heterogeneous document parsing, cross-document conflict resolution, DAG orchestration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Source-of-Funds KYC Verification, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Funding Source KYC

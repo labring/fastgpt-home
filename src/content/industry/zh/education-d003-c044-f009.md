@@ -3,10 +3,11 @@ title: 培训机构教务排课与消课的问答受理与缺项补问：工具�
 slug: /zh/industry/education-d003-c044-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构教务排课与消课｜工具调用·缺项补问
-meta_description: 围绕培训机构教务排课与消课的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合课表、消课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT培训机构教务排课：工具调用插件实操
+meta_description: 聚焦课表、消课记录与调课申请跨表冲突，拆解FastGPT工具调用节点中必填主键与追问策略的制约，结合日志报文定位误触发与脑补参数，给出回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构教务排课与消课, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 培训机构教务排课与消课的问答受理与缺项补问：工具调用与插件

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c104-f009
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Glass Industry
-meta_description: Citation Sources and Traceability for Glass Industry Financial Report Analysis
+meta_title: FastGPT Citation Architecture for Glass Earnings Analysis
+meta_description: Covers FastGPT citation traceability for Glass Earnings Analysis, detailing quoteList and detail trade-offs, deployment boundaries, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Glass Earnings Analysis, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Glass Industry Financial Report Analysis

@@ -3,10 +3,11 @@ title: 高校招生体检组织的部署运维与应用交接：数据库与运�
 slug: /zh/industry/education-d010-c053-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜部署连接·运维交接
-meta_description: 围绕高校招生体检组织的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校招生体检数据库运维与FastGPT参数调优实战
+meta_description: 聚焦体检表、复检申请与电子档案的跨库一致性难题，拆解FastGPTMONGODB_URI、PG_URL与DB_MAX_LINK的连接池制约，给出容器卷挂载与备份时间点对齐的排障核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 高校招生体检组织的部署运维与应用交接：数据库与运维

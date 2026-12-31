@@ -3,10 +3,11 @@ title: 校外培训合规备案与处罚应对的授权访问与对外服务：�
 slug: /zh/industry/education-d008-c045-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 校外培训合规备案与处罚应对｜表单交互·授权访问
-meta_description: 围绕校外培训合规备案与处罚应对的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合办学许可证、课程备案材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 校外培训合规备案表单交互：FastGPT授权访问与处罚应对
+meta_description: 围绕校外培训合规备案与处罚应对非标单据与跨表冲突，拆解FastGPT在表单与交互中的formInput与formInputResult参数边界、内网权限控制及运行日志回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 校外培训合规备案与处罚应对, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 校外培训合规备案与处罚应对的授权访问与对外服务：表单与交互

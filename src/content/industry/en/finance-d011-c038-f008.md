@@ -4,11 +4,12 @@ slug: /en/industry/finance-d011-c038-f008
 page_type: Industry scenario page
 article_section: In-App Natural Language Search
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugin for In-Terminal Natural Language
-meta_description: Tool Calling and Plugin for In-Terminal Natural Language Search of Historical Query Records
+meta_title: FastGPT Tool Calling & Plugins for Natural Language
+meta_description: Production guide for FastGPT historical query retrieval, covering cross-table key conflicts, tool call boundaries, runtime verification matrices.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Natural Language Retrieval of Historical Query Records, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugin for In-Terminal Natural Language Search of Historical Query Records

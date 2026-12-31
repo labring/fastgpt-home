@@ -3,10 +3,11 @@ title: HTTP Integrations for Kindergarten Safety and Emergency Drills: Handle Qu
 slug: /en/industry/education-d003-c005-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | HTTP | Intake
-meta_description: Kindergarten Safety: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Safety Q&A Reconciliation
+meta_description: Covers FastGPT http api integration for Kindergarten Safety Q&A, detailing responseData constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Q&A, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Kindergarten Safety and Emergency Drills: Handle Questions and Collect Missing Information

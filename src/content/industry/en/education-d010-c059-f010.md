@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Research Budget Adjustments and Rei
 slug: /en/industry/education-d010-c059-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Citations | Operations
-meta_description: Research Finance: review citations for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Traceability for Budget Adjustment
+meta_description: Engineering guide for FastGPT citation provenance in budget adjustment and reimbursement workflows: field conflicts, quoteList output constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Budget Adjustment and Reimbursement, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for Research Budget Adjustments and Reimbursement: Coordinate Operations and Application Handover

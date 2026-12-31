@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c090-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 涂料油墨营销内容的知识库检索与召回
-meta_description: 涂料油墨营销内容的知识库检索与召回：涂料油墨营销内容的知识库检索与召回，涵盖配置与验证建议
-keywords: 涂料油墨、营销内容与获客、知识库检索与召回
+meta_title: 涂料油墨营销内容获客：FastGPT知识库召回
+meta_description: 围绕报价单、检测报告、财报与合规标准的跨页表头、印章遮挡、术语混用和时序错位，拆解FastGPT混合检索、重排阈值与引用预算权衡及日志排障。
+keywords: FastGPT, 涂料油墨, 营销内容与获客, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

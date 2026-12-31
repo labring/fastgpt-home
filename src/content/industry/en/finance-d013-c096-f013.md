@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c096-f013
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Coke Financing
-meta_description: Knowledge Base Retrieval and Recall for Coke Financing Daily Reports
+meta_title: FastGPT Knowledge Base Retrieval for Coke Financing Daily
+meta_description: Production-grade FastGPT retrieval guidance for coke financing daily reports: heterogeneous document conflict mitigation, RRF merged multi-recall pipeline.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coke Financing Daily Reports, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Coke Financing Daily Reports

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c129-f015
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Financial Lease Yield Reporting
-meta_description: Deployment and Upgrade for Financial Lease Yield Reporting
+meta_title: FastGPT Deployment and Upgrade Guide for Financial Leasing
+meta_description: Production-grade FastGPT architecture guidance for financial leasing yield calculation, covering heterogeneous document field conflicts, private cluster.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Financial Leasing Yield Calculation Workflows, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Financial Lease Yield Reporting

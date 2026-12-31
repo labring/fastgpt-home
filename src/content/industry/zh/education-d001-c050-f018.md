@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的业务依据查询：重排与混合�
 slug: /zh/industry/education-d001-c050-f018
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜重排检索·依据查询
-meta_description: 围绕外籍教师聘任与课程安排的业务依据查询，说明重排与混合检索的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT外籍教师聘任与课：混合检索重排实操
+meta_description: 聚焦外籍教师聘任与课程安排中合同、许可、课表与评教的多源异构核对，拆解FastGPT混合检索与重排参数权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 业务依据查询, FastGPT混合检索重排, searchMode, similarity
 ---
 
 # 外籍教师聘任与课程安排的业务依据查询：重排与混合检索

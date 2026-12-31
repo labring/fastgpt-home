@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c005-f009
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Provenance for Personal Care Products
-meta_description: Citation Sources and Provenance for Personal Care Products Financial Report Analysis
+meta_title: FastGPT Citation Traceability for Personal Care Product
+meta_description: Engineering guide for FastGPT citation traceability in personal care financial analysis, covering evidence source risks, retrieval parameter tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Personal Care Product Financial Report Analysis, FastGPT Citation Traceability, detail, responseData, enterprise RAG
 ---
 
 # Citation Sources and Provenance for Personal Care Products Financial Report Analysis

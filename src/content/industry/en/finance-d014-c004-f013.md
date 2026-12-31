@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c004-f013
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Specialized
-meta_description: Knowledge Base Retrieval and Recall for Specialized Equipment Financial Report Analysis
+meta_title: FastGPT RAG Retrieval for Specialized Equipment
+meta_description: Production-grade FastGPT retrieval design for specialized equipment financial analysis, covering multi-source document field drift, multi-path recall.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Specialized Equipment Financial Report Analysis, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Specialized Equipment Financial Report Analysis

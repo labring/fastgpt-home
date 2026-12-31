@@ -3,10 +3,11 @@ title: HTTP Integrations for Research Ethics Review: Track Progress and Check St
 slug: /en/industry/education-d006-c062-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | HTTP | Progress
-meta_description: Research Ethics: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node for Ethics Review Integration
+meta_description: Field conflicts and non-standard payload parsing across ethics review systems, FastGPT HTTP node variable binding and auth boundaries, batch status.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Ethics Review Progress Tracking and Statistical Reconciliation, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Research Ethics Review: Track Progress and Check Statistics

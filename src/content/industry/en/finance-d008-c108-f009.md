@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c108-f009
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for E-commerce Service
-meta_description: Citation Sources and Traceability for E-commerce Service Intelligent Due Diligence Reports
+meta_title: FastGPT Citation Provenance for E-Commerce Due Diligence
+meta_description: Engineering guide to citation traceability, retrieval parameter tuning, and runtime verification for FastGPT-powered e-commerce due diligence report.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, E-Commerce Due Diligence Reports in FastGPT, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for E-commerce Service Intelligent Due Diligence Reports

@@ -3,10 +3,11 @@ title: 中小学学籍建立与异动的部署运维与应用交接：数据库�
 slug: /zh/industry/education-d010-c007-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学学籍建立与异动｜部署连接·运维交接
-meta_description: 围绕中小学学籍建立与异动的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合学籍档案、转学申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学学籍建立与异动：部署运维应用数据库运维
+meta_description: 聚焦学籍档案、转学申请等单据的跨库核对痛点，剖析FastGPTMONGODB_URI、PG_URL、DB_MAX_LINK在私有化部署中的连接池耗尽与备份脱节风险。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学学籍建立与异动, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 中小学学籍建立与异动的部署运维与应用交接：数据库与运维

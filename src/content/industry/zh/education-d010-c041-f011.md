@@ -3,10 +3,11 @@ title: 企业合规与安全培训的部署运维与应用交接：数据库与�
 slug: /zh/industry/education-d010-c041-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜部署连接·运维交接
-meta_description: 围绕企业合规与安全培训的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业合规与安全培训部署运维应用交接：FastGPT数据库运维
+meta_description: 聚焦合规培训课件、考试记录与整改通知的跨库运维，剖析FastGPTMONGODB_URI与PG_URL连接池耗尽、日志共库膨胀及备份时序脱节，给出参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 企业合规与安全培训的部署运维与应用交接：数据库与运维

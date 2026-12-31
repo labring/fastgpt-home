@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c003-1
 page_type: 行业作业环节页
 article_section: 证券投行
 is_part_of: FastGPT 技术中心
-meta_title: 上市公司再融资的核对前次募集资金用途及历史公告：哪一部分能交给系统
-meta_description: 上市公司再融资的核对前次募集资金用途及历史公告：哪一部分能交给系统：上市公司再融资的核对前次募集资金用途及历史公告：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 上市公司再融资、证券投行、环节1
+meta_title: 再融资募集资金核对工作流编排与FastGPT参数边界
+meta_description: 拆解募集说明书跨页表头与专户流水时序错位，用FastGPT工作流编排实现确定性路由与变量契约防御，附日志报文排障路径，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 上市公司再融资, 核对前次募集资金用途及历史公告, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

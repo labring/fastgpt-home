@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d010-c063-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 废标项竞价的工具调用与插件
-meta_description: 废标项竞价的工具调用与插件：废标项竞价的工具调用与插件，涵盖配置与验证建议。。。
-keywords: 废标项、竞价与投标报告、工具调用与插件
+meta_title: 废标项竞价投标报告：FastGPT工具调用插件
+meta_description: 围绕废标公示、原招标公告与重新招标计划的编号错配、多轮归并和时间错位，拆解FastGPT工作流工具节点、必填参数、动态鉴权、沙盒插件权衡及日志回归方法。
+keywords: FastGPT, 废标项, 竞价与投标报告, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

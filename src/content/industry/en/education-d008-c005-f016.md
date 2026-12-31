@@ -3,10 +3,11 @@ title: Forms and User Interaction for Kindergarten Safety and Emergency Drills: 
 slug: /en/industry/education-d008-c005-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Forms | Access
-meta_description: Kindergarten Safety: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Interactive Form Nodes for Kindergarten Safety
+meta_description: Cross-table field conflicts, formInput and userSelect trade-offs, idempotent session resume, and timestamp skew verification for FastGPT safety inspection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Inspections and Emergency Drills, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Kindergarten Safety and Emergency Drills: Manage Authorized Access and External Services

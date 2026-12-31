@@ -3,10 +3,11 @@ title: HTTP Integrations for College Admissions Health Examination Organization:
 slug: /en/industry/education-d007-c053-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | HTTP | Review
-meta_description: Admissions Health Exams: review HTTP for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Nodes for Admissions Physical Exam Traceability
+meta_description: Field conflicts across hospital, school, and provincial systems, FastGPT HTTP node parameter constraints, cursor idempotency, false-success detection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Physical Examination Traceability and Manual Review, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for College Admissions Health Examination Organization: Trace Exceptions and Review Results

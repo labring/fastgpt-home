@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c003-f005
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Conversation and Prompt Engineering
-meta_description: Multi-turn Conversation and Prompt Engineering for Professional Chain Store Financing Daily Reports
+meta_title: FastGPT Context Engineering for Chain Retail Financing
+meta_description: Production FastGPT context design for chain retail financing daily reports: resolve multi-source field conflicts, timestamp drift, memory truncation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chain Retail Financing Daily Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Conversation and Prompt Engineering for Professional Chain Store Financing Daily Reports

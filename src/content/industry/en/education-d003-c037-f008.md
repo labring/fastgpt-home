@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational Training Subsidy Applications: Hand
 slug: /en/industry/education-d003-c037-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Workflows | Intake
-meta_description: Training Subsidies: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Subsidy Intake
+meta_description: Cross-system document conflicts, DAG suspend-resume semantics, variables type contracts, and log-driven regression checks for FastGPT subsidy intake.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Intake and Missing-Item Follow-Up, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational Training Subsidy Applications: Handle Questions and Collect Missing Information

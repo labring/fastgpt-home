@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for College Entrance Exam Application Eligi
 slug: /en/industry/education-d009-c051-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Parsing | Multilingual
-meta_description: Entrance Exam Eligibility: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Gaokao Eligibility Review
+meta_description: Covers FastGPT document chunking in enterprise workloads, detailing indexing constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National College Entrance Examination Registration Eligibility Rev, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for College Entrance Exam Application Eligibility: Handle Multilingual Materials and Terminology

@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c037-2
 page_type: 行业作业环节页
 article_section: 银行信贷
 is_part_of: FastGPT 技术中心
-meta_title: 流动资金贷款的逐笔核验合同发票及贷款用途：哪一部分能交给系统
-meta_description: 流动资金贷款的逐笔核验合同发票及贷款用途：哪一部分能交给系统：流动资金贷款的逐笔核验合同发票及贷款用途：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 流动资金贷款、银行信贷、环节2
+meta_title: FastGPT流动资金贷款：逐笔核验合同工作流编排
+meta_description: 针对财报跨页表头、流水印章遮挡、合同发票金额单位混用等非标单据，拆解FastGPT工作流中variables类型契约与selectResult分支路由的工程权衡。
+keywords: FastGPT, 流动资金贷款, 逐笔核验合同发票及贷款用途, FastGPT工作流编排, responseData, variables
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

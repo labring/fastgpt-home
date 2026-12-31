@@ -3,10 +3,11 @@ title: Workflow Orchestration for Corporate Compliance and Safety Training: Hand
 slug: /en/industry/education-d009-c041-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Workflows | Multilingual
-meta_description: Compliance Training: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Compliance Training
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Compliance and Safety Training, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Corporate Compliance and Safety Training: Handle Multilingual Materials and Terminology

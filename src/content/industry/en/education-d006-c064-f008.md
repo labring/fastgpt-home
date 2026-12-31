@@ -3,10 +3,11 @@ title: Workflow Orchestration for University Laboratory Safety Classification: T
 slug: /en/industry/education-d006-c064-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Workflows | Progress
-meta_description: Lab Safety Categories: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Lab Safety Classification
+meta_description: FastGPT cross-table field conflicts, DAG branch state machines, node parameter contracts, and runtime log verification for laboratory safety classification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Safety Classification Records, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for University Laboratory Safety Classification: Track Progress and Check Statistics

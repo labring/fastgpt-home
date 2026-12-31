@@ -3,10 +3,11 @@ title: 技工院校学制教育管理的多语资料与术语处理：多轮对�
 slug: /zh/industry/education-d009-c032-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 技工院校学制教育管理｜多轮对话·多语术语
-meta_description: 围绕技工院校学制教育管理的多语资料与术语处理，说明多轮对话与提示词的配置前提与核对动作，结合学籍注册表、教学计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT技工院校学制教育管理：多语资料术语多轮对话编排
+meta_description: 针对学籍注册表、教学计划与技能训练记录的多语术语核对，剖析FastGPT记忆轮数截取与variables固化主键的权衡，给出日志报文定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 技工院校学制教育管理, 多语资料与术语处理, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 技工院校学制教育管理的多语资料与术语处理：多轮对话与提示词

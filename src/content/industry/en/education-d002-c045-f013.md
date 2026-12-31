@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Off-Campus Training Registration and C
 slug: /en/industry/education-d002-c045-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Permissions | Checks
-meta_description: Training Compliance: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Permission Isolation for Compliance Verification
+meta_description: Field conflicts and timing skew across regulatory and internal systems break compliance checks. FastGPT isolates tenants by teamId and filters retrieval.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Material Verification in FastGPT, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Off-Campus Training Registration and Compliance: Compare Documents and Locate Differences

@@ -3,10 +3,11 @@ title: HTTP Integrations for Training Provider Admissions and Inquiry Follow-Up:
 slug: /en/industry/education-d006-c043-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | HTTP | Progress
-meta_description: Training Admissions: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes: Enrollment Reconciliation Architecture
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Consultation Reconciliation, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Training Provider Admissions and Inquiry Follow-Up: Track Progress and Check Statistics

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Outcome Registration and Intellectu
 slug: /en/industry/education-d010-c061-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Retrieval | Operations
-meta_description: Research IP: review retrieval for operational handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for Research Output Registration
+meta_description: Field conflicts across patent, contract, and copyright records drive retrieval noise. FastGPT hybrid search, RRF fusion, rerank weighting.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Management, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Outcome Registration and Intellectual Property: Coordinate Operations and Application Handover

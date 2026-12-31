@@ -3,10 +3,11 @@ title: 职业技能等级认定社会评价的进度记录与统计核对：检�
 slug: /zh/industry/education-d006-c034-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 职业技能等级认定社会评价｜知识检索·进度核对
-meta_description: 围绕职业技能等级认定社会评价的进度记录与统计核对，说明知识库检索与召回的配置前提与核对动作，结合评价实施方案、考生报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业技能等级认定：知识库召回实操
+meta_description: 针对评价实施方案、报名表、派遣表与证书上报表的跨表字段冲突，剖析FastGPT多路检索中searchMode、similarity，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业技能等级认定社会评价, 进度记录与统计核对, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 职业技能等级认定社会评价的进度记录与统计核对：检索召回

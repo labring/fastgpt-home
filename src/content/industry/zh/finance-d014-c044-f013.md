@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c044-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业物业财报分析的知识库检索与召回
-meta_description: 商业物业财报分析的知识库检索与召回：商业物业财报分析的知识库检索与召回，涵盖配置与验证建议
-keywords: 商业物业、财报分析与报告生成、知识库检索与召回
+meta_title: 商业物业财报分析报告生成：FastGPT知识库召回
+meta_description: 围绕租赁合同、租金台账、运维日志与商圈调研，解析扫描件、跨页表头、编码冲突和时序错位下的 FastGPT 检索参数权衡、私有化边界及报文排障验证。
+keywords: FastGPT, 商业物业, 财报分析与报告生成, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

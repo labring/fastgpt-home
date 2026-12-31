@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c082-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水产养殖投研知识库建设的对话日志与审计
-meta_description: 水产养殖投研知识库建设的对话日志与审计：水产养殖投研知识库建设的对话日志与审计，涵盖配置与验证建议
-keywords: 水产养殖、投研知识库建设与治理、对话日志与审计
+meta_title: 水产养殖投研知识库建设治理：FastGPT对话日志审计
+meta_description: 围绕监测记录、投喂日志、苗种繁育与病害档案，解析单位口径、时序错位和标准版本冲突下的FastGPT对话审计链路、分页参数权衡及故障回归方法。
+keywords: FastGPT, 水产养殖, 投研知识库建设与治理, FastGPT对话日志审计, chatId, pageSize
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

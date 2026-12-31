@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Public Vocational Skills Level Assessme
 slug: /en/industry/education-d001-c034-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Parsing | Evidence
-meta_description: Skills Certification: review parsing for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Evaluation Evidence
+meta_description: Engineering guide to FastGPT document parsing, chunkSplitter and chunkSize tuning, and parsed-to-indexed state transitions for vocational evaluation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Evaluation Evidence Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Public Vocational Skills Level Assessment: Find Supporting Evidence

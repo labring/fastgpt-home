@@ -3,10 +3,11 @@ title: 教师资格考试与认定的材料起草与责任交接：工作流编�
 slug: /zh/industry/education-d004-c056-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜工作流·起草交接
-meta_description: 围绕教师资格考试与认定的材料起草与责任交接，说明工作流编排的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 教师资格考试与认定材料起草责任交接：FastGPT工作流编排
+meta_description: 聚焦教师资格认定中笔试面试成绩、普通话证书与体检表的多源核验，剖析FastGPT工作流在确定性路由与交互挂起中的参数契约，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 材料起草与责任交接, FastGPT工作流编排, formInputResult, selectResult
 ---
 
 # 教师资格考试与认定的材料起草与责任交接：工作流编排

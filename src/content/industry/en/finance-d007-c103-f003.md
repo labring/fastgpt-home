@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c103-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Environmental Monitoring Yield
-meta_description: Sharing and Embedding for Environmental Monitoring Yield Data
+meta_title: FastGPT Sharing and Embedding Architecture
+meta_description: Production FastGPT architecture guide covering pre-ingest data reconciliation, authenticated sharing boundaries, release verification matrices.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Environmental Monitoring Yield Reporting, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Environmental Monitoring Yield Data

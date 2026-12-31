@@ -3,10 +3,11 @@ title: Context and Token Budgets for Graduate Education Process Management: Find
 slug: /en/industry/education-d001-c025-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Context & Tokens | Evidence
-meta_description: Graduate Education: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context and Token Budgeting for Program Records
+meta_description: FastGPT heterogeneous graduate program documents, token budget allocation across maxContext, quoteMaxToken, and maxResponse, plus log-based verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Program Records Retrieval in FastGPT, FastGPT Context & Token Budget, maxContext, messages, enterprise RAG
 ---
 
 # Context and Token Budgets for Graduate Education Process Management: Find Supporting Evidence

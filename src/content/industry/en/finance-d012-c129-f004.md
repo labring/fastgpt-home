@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c129-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Financial Leasing Marketing
-meta_description: Vector Models and Indexing for Financial Leasing Marketing Content
+meta_title: FastGPT Vector Indexing for Financial Leasing Marketing
+meta_description: Covers FastGPT vector indexing for Financial Leasing Marketing Content, detailing MONGODB_URI constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Financial Leasing Marketing Content, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Financial Leasing Marketing Content

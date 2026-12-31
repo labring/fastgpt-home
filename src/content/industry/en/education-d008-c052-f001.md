@@ -3,10 +3,11 @@ title: HTTP Integrations for College Admissions and Application Placement: Manag
 slug: /en/industry/education-d008-c052-f001
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | HTTP | Access
-meta_description: College Admissions: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP API Integration for Admissions Filing Workflows
+meta_description: Architecture guide for FastGPT HTTP request nodes in admissions filing: cross-source payload conflicts, Authorization and Content-Type boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Filing Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for College Admissions and Application Placement: Manage Authorized Access and External Services

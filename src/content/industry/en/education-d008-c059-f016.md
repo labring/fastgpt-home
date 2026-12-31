@@ -3,10 +3,11 @@ title: Forms and User Interaction for Research Budget Adjustments and Reimbursem
 slug: /en/industry/education-d008-c059-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Forms | Access
-meta_description: Research Finance: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms for Budget Adjustment and Reimbursement
+meta_description: FastGPT formInput suspension and resume, downstream validation boundaries, field constraint matrix, and log-based triage for budget adjustment.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Budget Adjustment and Reimbursement, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Research Budget Adjustments and Reimbursement: Manage Authorized Access and External Services

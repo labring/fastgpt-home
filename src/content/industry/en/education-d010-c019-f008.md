@@ -3,10 +3,11 @@ title: Workflow Orchestration for Course Selection, Timetables and Classroom All
 slug: /en/industry/education-d010-c019-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Workflows | Operations
-meta_description: Course Scheduling: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Course Scheduling Workflow Architecture Guide
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing selectResult constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Classroom Resource Dispatch, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Course Selection, Timetables and Classroom Allocation: Coordinate Operations and Application Handover

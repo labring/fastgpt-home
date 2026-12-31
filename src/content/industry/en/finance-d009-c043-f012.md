@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c043-f012
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Commercial Real
-meta_description: Model Integration and Configuration for Commercial Real Estate Research Report Retrieval
+meta_title: FastGPT Model Configuration for Commercial Real Estate
+meta_description: Production FastGPT architecture guide for commercial real estate research retrieval: covers heterogeneous document conflict domains, model gateway routing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Real Estate Research Report Retrieval, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Commercial Real Estate Research Report Retrieval

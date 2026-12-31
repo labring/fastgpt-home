@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c039-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Kitchen and Bath
-meta_description: Citation Source and Traceability for Kitchen and Bath Appliance Research Reports
+meta_title: Citation Provenance and Traceability for FastGPT Kitchen
+meta_description: Production architecture guide for FastGPT citation provenance in kitchen and bath appliance research, covering multi-source document conflict risks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, FastGPT Kitchen and Bath Appliance Research Retrieval, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Kitchen and Bath Appliance Research Reports

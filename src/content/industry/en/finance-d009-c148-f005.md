@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c148-f005
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Conversation and Prompt Engineering for Hotel
-meta_description: Multi-turn Conversation and Prompt Engineering for Hotel and Catering Industry Research Report Retrieval
+meta_title: FastGPT Multi-Turn Prompts for Hotel and Catering Research
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing chatId constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Hotel and Catering Research Report Retrieval, FastGPT Multi-Turn Prompts, chatId, messages, enterprise RAG
 ---
 
 # Multi-turn Conversation and Prompt Engineering for Hotel and Catering Industry Research Report Retrieval

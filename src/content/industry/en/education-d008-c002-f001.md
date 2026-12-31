@@ -3,10 +3,11 @@ title: HTTP Integrations for Kindergarten Play Activity Organization: Manage Aut
 slug: /en/industry/education-d008-c002-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | HTTP | Access
-meta_description: Kindergarten Play: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes: Kindergarten Activity System Integration
+meta_description: Field-level constraints for FastGPT HTTP request nodes integrating kindergarten game-activity records with external evaluation systems, covering auth.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game-Activity Systems, FastGPT HTTP API Integration, variables, Authorization, enterprise RAG
 ---
 
 # HTTP Integrations for Kindergarten Play Activity Organization: Manage Authorized Access and External Services

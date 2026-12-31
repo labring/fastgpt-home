@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c095-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 热力收益率的工作流编排
-meta_description: 热力收益率的工作流编排：热力收益率的工作流编排，涵盖配置与验证建议。。。。。。。
-keywords: 热力、收益率与行情日报播报、工作流编排
+meta_title: 热力收益率行情日报播报：FastGPT工作流编排
+meta_description: 围绕管网SCADA、能耗结算、监管台账与缴费记录，拆解热力收益率日报在FastGPT DAG中的变量契约、人工分支、沙盒校验及日志排障方法。
+keywords: FastGPT, 热力, 收益率与行情日报播报, FastGPT工作流编排, selectResult, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

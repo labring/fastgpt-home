@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的异常追溯与人工�
 slug: /zh/industry/education-d007-c036-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜引用溯源·异常追溯
-meta_description: 围绕专业技术人员职业资格考试报名审核的异常追溯与人工复核，说明引用来源与溯源的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：引用溯源实操
+meta_description: 针对报名表、学历证明与工作年限证明的多源冲突，剖析FastGPT引用数组输出层与角标渲染机制，权衡quoteMaxToken与limit配比。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 异常追溯与人工复核, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 专业技术人员职业资格考试报名审核的异常追溯与人工复核：引用溯

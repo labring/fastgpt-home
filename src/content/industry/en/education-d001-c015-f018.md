@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for School Mental Health Screening and Ref
 slug: /en/industry/education-d001-c015-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Reranking | Evidence
-meta_description: Student Mental Health: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Reranking for School Mental Health Screening
+meta_description: Field conflicts across screening plans, interview notes, and referral forms degrade vector-only recall. FastGPT hybrid search, Cross-Encoder reranking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening Referral Evidence Queries, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for School Mental Health Screening and Referrals: Find Supporting Evidence

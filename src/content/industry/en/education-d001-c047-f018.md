@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Pre-Departure Training and Overseas Sa
 slug: /en/industry/education-d001-c047-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Reranking | Evidence
-meta_description: Study Abroad Safety: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Retrieval and Rerank Architecture Guide
+meta_description: Field conflicts and non-standard document formats in pre-departure training records, FastGPT hybrid retrieval with Cross-Encoder reranking trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training and Overseas Safety Advisory Evidence, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Pre-Departure Training and Overseas Safety: Find Supporting Evidence

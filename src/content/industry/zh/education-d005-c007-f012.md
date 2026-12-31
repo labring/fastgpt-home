@@ -3,10 +3,11 @@ title: 中小学学籍建立与异动的资料版本与变更维护：文档解�
 slug: /zh/industry/education-d005-c007-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学学籍建立与异动｜文档解析·版本维护
-meta_description: 围绕中小学学籍建立与异动的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合学籍档案、转学申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学学籍建立与异动：资料版本变更文档解析分块
+meta_description: 针对学籍档案、转学申请等非标单据，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的切分博弈，结合三态索引流转与重建边界，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学学籍建立与异动, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 中小学学籍建立与异动的资料版本与变更维护：文档解析与分块

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Academic Misconduct Reports and Investigations
 slug: /en/industry/education-d006-c063-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Workflows | Progress
-meta_description: Research Misconduct: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Misconduct Case Records
+meta_description: Field normalization, DAG state persistence, and variable contracts for misconduct investigation workflows in FastGPT, with log-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigation Progress Records and Statistical, FastGPT Workflow Orchestration, formInputResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Academic Misconduct Reports and Investigations: Track Progress and Check Statistics

@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的业务依据查询：上下文与 tok
 slug: /zh/industry/education-d001-c054-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜上下文·依据查询
-meta_description: 围绕自学考试考籍与毕业审核的业务依据查询，说明上下文与 token的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自学考试考籍与毕：上下文与Token实操
+meta_description: 聚焦自考考籍与毕业审核中课程替代、免考规则、实践论文成绩的多源单据核对，剖析FastGPT的maxContext，详解上下文与 token参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 业务依据查询, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 自学考试考籍与毕业审核的业务依据查询：上下文与 token

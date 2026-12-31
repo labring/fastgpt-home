@@ -3,10 +3,11 @@ title: 学生处分与申诉处理的业务依据查询：引用来源与溯源
 slug: /zh/industry/education-d001-c023-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 学生处分与申诉处理｜引用溯源·依据查询
-meta_description: 围绕学生处分与申诉处理的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合违纪事实材料、处分决定书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生处分申诉业务依据查询的引用溯源与FastGPT参数调优
+meta_description: 聚焦违纪事实材料与处分决定书的多源核对，剖析FastGPTquoteList空数组阻断、quoteMaxToken与limit配比及detail溯源映射，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生处分与申诉处理, 业务依据查询, FastGPT引用溯源, similarity, quoteList
 ---
 
 # 学生处分与申诉处理的业务依据查询：引用来源与溯源

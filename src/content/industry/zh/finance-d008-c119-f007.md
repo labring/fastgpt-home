@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c119-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 综合服务智能尽调报告的工作流编排
-meta_description: 综合服务智能尽调报告的工作流编排：综合服务智能尽调报告的工作流编排，涵盖配置与验证建议
-keywords: 综合服务、智能尽调报告、工作流编排
+meta_title: 综合服务智能尽调报告：FastGPT工作流编排
+meta_description: 围绕券商研报、定期报告、监管文件与行业导出表，拆解跨页表格、版本废止、口径冲突处理，说明FastGPT DAG状态契约、交互挂起与日志回归方法。
+keywords: FastGPT, 综合服务, 智能尽调报告, FastGPT工作流编排, selectResult, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

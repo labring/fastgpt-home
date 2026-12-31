@@ -3,10 +3,11 @@ title: 职业院校技能竞赛组织的问答受理与缺项补问：知识库�
 slug: /zh/industry/education-d003-c033-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校技能竞赛组织｜知识检索·缺项补问
-meta_description: 围绕职业院校技能竞赛组织的问答受理与缺项补问，说明知识库检索与召回的配置前提与核对动作，结合竞赛规程、报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校技能竞赛组织：问答受理缺项知识库召回
+meta_description: 聚焦竞赛规程与报名表跨表冲突、扫描印章与废止条款脏数据，拆解FastGPT多路召回中searchMode、similarity，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校技能竞赛组织, 问答受理与缺项补问, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 职业院校技能竞赛组织的问答受理与缺项补问：知识库检索与召回

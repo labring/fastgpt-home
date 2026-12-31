@@ -3,10 +3,11 @@ title: 义务教育控辍保学的进度记录与统计核对：对话日志与�
 slug: /zh/industry/education-d006-c009-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 义务教育控辍保学｜会话记录·进度核对
-meta_description: 围绕义务教育控辍保学的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合辍学风险台账、劝返记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 控辍保学对话日志审计：FastGPT分页与溯源核验
+meta_description: 围绕义务教育控辍保学进度记录与统计核对核心单据与跨表冲突，剖析FastGPT在chatId与pageSize上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 义务教育控辍保学, 进度记录与统计核对, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 义务教育控辍保学的进度记录与统计核对：对话日志与审计

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Project Task Agreement Signing: Mai
 slug: /en/industry/education-d005-c058-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Retrieval | Versions
-meta_description: Research Agreements: review retrieval for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Task Book Signing: Versioned Docs
+meta_description: Engineering guide for FastGPT knowledge base retrieval in research task book signing: heterogeneous document conflicts, multi-channel recall trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Book Signing, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Project Task Agreement Signing: Maintain Document Versions and Changes

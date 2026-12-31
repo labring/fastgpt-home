@@ -3,10 +3,11 @@ title: Forms and User Interaction for Undergraduate Curriculum Planning: Handle 
 slug: /en/industry/education-d003-c018-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Forms | Intake
-meta_description: Program Revision: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Intake for Curriculum Revision
+meta_description: Engineering guide to FastGPT formInput and userSelect nodes for curriculum revision intake: cross-table field conflicts, suspension state machines.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Undergraduate Curriculum Planning: Handle Questions and Collect Missing Information

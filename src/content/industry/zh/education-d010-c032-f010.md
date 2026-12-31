@@ -3,10 +3,11 @@ title: 技工院校学制教育管理的部署运维与应用交接：引用来�
 slug: /zh/industry/education-d010-c032-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 技工院校学制教育管理｜引用溯源·运维交接
-meta_description: 围绕技工院校学制教育管理的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合学籍注册表、教学计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 技工院校学制教育管理部署运维应用交接：FastGPT引用溯源
+meta_description: 针对学籍注册表与技能训练记录跨表核对，剖析FastGPT检索节点quoteList空数组与quoteMaxToken截断的工程权衡，给出日志报文核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 技工院校学制教育管理, 部署运维与应用交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 技工院校学制教育管理的部署运维与应用交接：引用来源与溯源

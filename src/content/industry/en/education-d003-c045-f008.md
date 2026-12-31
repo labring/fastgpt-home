@@ -3,10 +3,11 @@ title: Workflow Orchestration for Off-Campus Training Registration and Complianc
 slug: /en/industry/education-d003-c045-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Workflows | Intake
-meta_description: Training Compliance: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Compliance Q&A Intake and Follow-Up Orchestration
+meta_description: Field-level conflict anchoring, variables type contracts, suspended interaction nodes, and controlled reflow verification for FastGPT compliance Q&A intake.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Q&A Intake and Missing-Field Follow-Up, FastGPT Workflow Orchestration, formInputResult, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Off-Campus Training Registration and Compliance: Handle Questions and Collect Missing Information

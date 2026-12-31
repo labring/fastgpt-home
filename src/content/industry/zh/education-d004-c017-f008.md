@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的材料起草与责任交接：工作�
 slug: /zh/industry/education-d004-c017-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜工作流·起草交接
-meta_description: 围绕本科专业设置与动态调整的材料起草与责任交接，说明工作流编排的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科专业设置材料起草工作流编排与FastGPT参数权衡
+meta_description: 聚焦专业设置申请表与培养方案修订的跨单据冲突，剖析FastGPT工作流编排中variables类型契约与selectResult分支路由的工程边界，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 材料起草与责任交接, FastGPT工作流编排, variables, responseData
 ---
 
 # 本科专业设置与动态调整的材料起草与责任交接：工作流编排

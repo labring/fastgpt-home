@@ -3,10 +3,11 @@ title: 科研经费预算调整与报销的资料版本与变更维护：知识�
 slug: /zh/industry/education-d005-c059-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 科研经费预算调整与报销｜知识检索·版本维护
-meta_description: 围绕科研经费预算调整与报销的资料版本与变更维护，说明知识库检索与召回的配置前提与核对动作，结合预算调整申请、报销单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研经费预算调整与报销：资料版本变更知识库召回
+meta_description: 拆解预算调整申请、报销单与合同发票跨表冲突，围绕FastGPTsearchMode、similarity、limit与quoteMaxToken的裁剪权衡，给出召回日志定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研经费预算调整与报销, 资料版本与变更维护, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 科研经费预算调整与报销的资料版本与变更维护：知识库检索与召回

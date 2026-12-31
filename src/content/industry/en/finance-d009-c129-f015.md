@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c129-f015
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Financial Leasing Research
-meta_description: Deployment and Upgrade for Financial Leasing Research Report Retrieval
+meta_title: FastGPT Deployment and Upgrade Guide for Financial Leasing
+meta_description: Production-grade FastGPT architecture guide for financial leasing research retrieval, covering cross-source field conflict boundaries, private deployment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Financial Leasing Research Retrieval, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Financial Leasing Research Report Retrieval

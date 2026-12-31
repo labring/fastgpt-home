@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的资料版本与变更维护：文档�
 slug: /zh/industry/education-d005-c050-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜文档解析·版本维护
-meta_description: 围绕外籍教师聘任与课程安排的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 外籍教师聘任资料解析与分块：FastGPT版本维护实战
+meta_description: 聚焦外籍教师聘任合同、工作许可与课程表的多源异构解析难题，剖析FastGPT分块参数与三态索引机制，给出跨页表格与扫描印章的切分权衡及日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 外籍教师聘任与课程安排的资料版本与变更维护：文档解析与分块

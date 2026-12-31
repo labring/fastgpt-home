@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c016-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光伏研报检索的知识库检索与召回
-meta_description: 光伏研报检索的知识库检索与召回：光伏研报检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 光伏、研报检索与问答、知识库检索与召回
+meta_title: 光伏研报检索问答：FastGPT知识库召回
+meta_description: 聚焦券商研报、财报、组件规格书、政策文件与电站监测数据，拆解PDF图表、跨页表格、型号单位冲突下FastGPT混合检索、重排阈值与引用预算权衡及日志排障。
+keywords: FastGPT, 光伏, 研报检索与问答, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

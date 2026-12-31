@@ -3,10 +3,11 @@ title: 科研成果登记与知识产权管理的部署运维与应用交接：�
 slug: /zh/industry/education-d010-c061-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 科研成果登记与知识产权管理｜会话记录·运维交接
-meta_description: 围绕科研成果登记与知识产权管理的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合成果登记表、专利交底书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研成果登记与知：对话日志审计实操
+meta_description: 针对成果登记表与专利交底书跨源冲突，剖析FastGPT对话审计接口chatId分页、detail引用快照与total消息计数的工程权衡，给出日志库共库争抢与分页漏读的排障核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研成果登记与知识产权管理, 部署运维与应用交接, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 科研成果登记与知识产权管理的部署运维与应用交接：日志审计

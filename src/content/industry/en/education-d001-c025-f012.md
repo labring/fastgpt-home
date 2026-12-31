@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Graduate Education Process Management: 
 slug: /en/industry/education-d001-c025-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Parsing | Evidence
-meta_description: Graduate Education: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Document Chunking for Graduate Program Process
+meta_description: Engineering guide to FastGPT document parsing and chunking for graduate program process management: cross-page table conflicts, non-standard formats.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Program Process Management, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Graduate Education Process Management: Find Supporting Evidence

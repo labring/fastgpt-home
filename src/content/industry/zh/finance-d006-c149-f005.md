@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c149-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 钢铁贸易投研知识库建设的多轮对话与提示词
-meta_description: 钢铁贸易投研知识库建设的多轮对话与提示词：钢铁贸易投研知识库建设的多轮对话与提示词，涵盖配置与验证建议
-keywords: 钢铁贸易、投研知识库建设与治理、多轮对话与提示词
+meta_title: 钢铁贸易投研知识库建设治理：FastGPT多轮对话编排
+meta_description: 围绕钢厂出厂价、港口现货、协会报告、海运运价与ERP成交记录，拆解口径冲突、FastGPT记忆截取与变量固化权衡，并给出日志核验与回归方法。
+keywords: FastGPT, 钢铁贸易, 投研知识库建设与治理, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: HTTP Integrations for Training Provider Scheduling and Lesson Records: Ha
 slug: /en/industry/education-d003-c044-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | HTTP | Intake
-meta_description: Training Schedules: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Scheduling Q&A Intake Architecture
+meta_description: Field conflicts across schedules, deduction records, and transfer requests break FastGPT Q&A intake. HTTP node auth, offset paging, customUid idempotency.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Attendance Deduction Q&A Intake, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Training Provider Scheduling and Lesson Records: Handle Questions and Collect Missing Information

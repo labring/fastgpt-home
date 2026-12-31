@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c059-f015
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Industrial Metals Investment
-meta_description: Deployment and Upgrade for Industrial Metals Investment Research Knowledge Base
+meta_title: FastGPT Deployment and Upgrade Guide for Industrial Metals
+meta_description: Production FastGPT architecture for industrial metals research: resolve data schema mismatches, configure private cluster state stores, validate upgrade.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Metals Investment Research Knowledge Bases, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Industrial Metals Investment Research Knowledge Base

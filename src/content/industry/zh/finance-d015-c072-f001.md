@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d015-c072-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 授信申请风控的HTTP 接口与外部系统
-meta_description: 授信申请风控的HTTP 接口与外部系统：授信申请风控的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 授信申请、风控与授信材料审核、HTTP 接口与外部系统
+meta_title: 授信申请风控授信材料审核：FastGPTHTTP接口集成
+meta_description: 围绕授信申请表、征信报告、流水与资产证明，拆解跨页扫描件、身份编码冲突及时间戳错位，说明FastGPT HTTP节点鉴权、变量绑定、假成功识别与排障验证。
+keywords: FastGPT, 授信申请, 风控与授信材料审核, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

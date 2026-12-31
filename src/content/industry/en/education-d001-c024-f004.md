@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Graduate Admissions Interviews and Selectio
 slug: /en/industry/education-d001-c024-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Vector Indexes | Evidence
-meta_description: Graduate Admissions: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Admissions Evidence Retrieval
+meta_description: Cross-document field conflicts in admissions records impose rigid index granularity constraints on FastGPT chunking, pgvector mapping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Evidence Retrieval in FastGPT, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Graduate Admissions Interviews and Selection: Find Supporting Evidence

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c144-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通信服务融资日报的文档解析与分块
-meta_description: 通信服务融资日报的文档解析与分块：通信服务融资日报的文档解析与分块，涵盖配置与验证建议
-keywords: 通信服务、融资日报、文档解析与分块
+meta_title: 通信服务融资日报：FastGPT文档解析分块
+meta_description: 围绕运营商财报、频谱公告、基站日志与通信标准，拆解跨页表头、口径冲突和版本并存问题，结合 FastGPT 分块参数、索引状态与日志核验给出落地方案。
+keywords: FastGPT, 通信服务, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

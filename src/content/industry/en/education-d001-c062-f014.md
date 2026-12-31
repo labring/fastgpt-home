@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Research Ethics Review: Find Supp
 slug: /en/industry/education-d001-c062-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Model Setup | Evidence
-meta_description: Research Ethics: review model setup for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Model Configuration for Research Ethics Review
+meta_description: Field alignment, five-role model binding, and parameter constraints for ethics review queries in FastGPT, with channel checks, index rebuilds.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review Evidence Queries, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Research Ethics Review: Find Supporting Evidence

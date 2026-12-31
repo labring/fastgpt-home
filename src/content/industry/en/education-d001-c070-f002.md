@@ -3,10 +3,11 @@ title: Context and Token Budgets for Academic Journal Business Partnerships: Fin
 slug: /en/industry/education-d001-c070-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Context & Tokens | Evidence
-meta_description: Journal Partnerships: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context and Token Budgeting for Journal Operations
+meta_description: FastGPT token budget allocation across maxContext, quoteMaxToken, and maxResponse for cross-document journal operations retrieval, with truncation diagnostics.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Cross-Document Business Basis Retrieval in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Academic Journal Business Partnerships: Find Supporting Evidence

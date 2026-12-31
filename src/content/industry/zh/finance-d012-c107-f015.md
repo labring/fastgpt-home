@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c107-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电力营销内容的部署与升级
-meta_description: 电力营销内容的部署与升级：电力营销内容的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 电力、营销内容与获客、部署与升级
+meta_title: 电力营销内容获客：FastGPT私有部署升级
+meta_description: 围绕调度日志、交易成交单、运维台账与政策研报的异构冲突，拆解FastGPT私有化镜像编排、存储连接、沙盒收敛及历史迁移的顺序控制与回滚核验。
+keywords: FastGPT, 电力, 营销内容与获客, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

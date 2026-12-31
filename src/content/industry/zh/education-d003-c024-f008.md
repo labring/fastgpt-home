@@ -3,10 +3,11 @@ title: 研究生招生复试录取的问答受理与缺项补问：工作流编�
 slug: /zh/industry/education-d003-c024-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生招生复试录取｜工作流·缺项补问
-meta_description: 围绕研究生招生复试录取的问答受理与缺项补问，说明工作流编排的配置前提与核对动作，结合复试方案、考生成绩表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生复试录取问答补问工作流编排与FastGPT参数契约
+meta_description: 解析复试方案、成绩表与调剂名单的跨表冲突，用FastGPT工作流引擎实现缺项补问的确定性路由，并给出variables类型契约与日志排障的工程验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生招生复试录取, 问答受理与缺项补问, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 研究生招生复试录取的问答受理与缺项补问：工作流编排

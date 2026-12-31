@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c122-f008
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Joint-Stock Bank Financing
-meta_description: Tool Calling and Plugins for Joint-Stock Bank Financing Daily Reports
+meta_title: FastGPT Tool Call Architecture for Corporate Banking Daily
+meta_description: Production FastGPT tool call architecture for corporate banking financing reports: multi-source data conflicts, functionCall boundaries, dynamic auth.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Corporate Banking Daily Financing Reports, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Joint-Stock Bank Financing Daily Reports

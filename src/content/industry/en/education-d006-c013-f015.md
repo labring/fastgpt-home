@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Teacher Training Credits: Track Progr
 slug: /en/industry/education-d006-c013-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Retrieval | Progress
-meta_description: Teacher Credits: review retrieval for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval Architecture for Credit Verification
+meta_description: Field conflicts, hybrid recall, rerank budgets, and log-driven regression for FastGPT knowledge-base retrieval in teacher credit verification workflows.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Credit Verification, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Teacher Training Credits: Track Progress and Check Statistics

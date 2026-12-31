@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c001-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: IT 服务营销内容的模型接入与配置
-meta_description: IT 服务营销内容的模型接入与配置：IT 服务营销内容的模型接入与配置，涵盖配置与验证建议
-keywords: IT 服务、营销内容与获客、模型接入与配置
+meta_title: IT 服务营销内容获客：FastGPT模型接入配置
+meta_description: 面向金融保险IT服务营销场景，拆解多源技术文档、运维日志与监管条款的字段冲突，厘清FastGPT五类模型绑定、上下文配额与向量重建权衡，给出日志排障路径。
+keywords: FastGPT, IT 服务, 营销内容与获客, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

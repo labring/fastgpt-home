@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c111-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 畜禽养殖收益率的部署与升级
-meta_description: 畜禽养殖收益率的部署与升级：畜禽养殖收益率的部署与升级，涵盖配置与验证建议。。。
-keywords: 畜禽养殖、收益率与行情日报播报、部署与升级
+meta_title: 畜禽养殖收益率行情日报播报：FastGPT私有部署升级
+meta_description: 面向养殖行情日报、存栏出栏与饲料出货多源核对，梳理FastGPT私有化部署、镜像对齐、手动迁移、队列锁风险及日志报文排障验证路径。
+keywords: FastGPT, 畜禽养殖, 收益率与行情日报播报, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

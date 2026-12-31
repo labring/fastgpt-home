@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c131-f005
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Configuration
-meta_description: Multi-turn Dialogue and Prompt Configuration for Construction and Decoration Investment Research Knowledge Base Building
+meta_title: FastGPT Architecture for Decoration Research Knowledge
+meta_description: Production FastGPT architecture guidance for decoration research workflows, covering multi-turn context boundaries, retrieval integrity for heterogeneous checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Decoration Research Knowledge Bases, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Configuration for Construction and Decoration Investment Research Knowledge Base Building

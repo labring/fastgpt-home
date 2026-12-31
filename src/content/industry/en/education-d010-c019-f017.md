@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Course Selection, Timetables and Classroom Al
 slug: /en/industry/education-d010-c019-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Upgrades | Operations
-meta_description: Course Scheduling: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Private Cluster Upgrade Operations: Image
+meta_description: Production guide for FastGPT private cluster upgrades: aligning OpenSandbox and fastAgent images, snapshotting MONGODB_URI and PG_URL, ordering migration.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Private Cluster Upgrade Operations, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Course Selection, Timetables and Classroom Allocation: Coordinate Operations and Application Handover

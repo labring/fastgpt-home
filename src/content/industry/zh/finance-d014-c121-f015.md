@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c121-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 耐火材料财报分析的部署与升级
-meta_description: 耐火材料财报分析的部署与升级：耐火材料财报分析的部署与升级，涵盖配置与验证建议。
-keywords: 耐火材料、财报分析与报告生成、部署与升级
+meta_title: 耐火材料财报分析报告生成：FastGPT私有部署升级
+meta_description: 围绕质检报告跨页表头、牌号别名、工况时序与标准版本冲突，梳理FastGPT私有化镜像编排、数据存储依赖、沙盒与队列锁权衡及迁移回滚核验。
+keywords: FastGPT, 耐火材料, 财报分析与报告生成, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

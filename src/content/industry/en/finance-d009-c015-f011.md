@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c015-f011
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Energy Storage Research
-meta_description: Document Parsing and Chunking for Energy Storage Research Report Retrieval
+meta_title: FastGPT Parsing and Chunking for Energy Storage RAG
+meta_description: Production FastGPT architecture guide for energy storage research retrieval: covers multi-source document parsing, three-state indexing, chunk parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Energy Storage Research Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Energy Storage Research Report Retrieval

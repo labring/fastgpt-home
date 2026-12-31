@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c059-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工业金属融资日报的部署与升级
-meta_description: 工业金属融资日报的部署与升级：工业金属融资日报的部署与升级，涵盖配置与验证建议。
-keywords: 工业金属、融资日报、部署与升级
+meta_title: 工业金属融资日报：FastGPT私有部署升级
+meta_description: 聚焦期货行情、现货日报、矿山公告与协会供需报告的品级口径冲突，拆解FastGPT私有化镜像编排、OpenSandbox收敛及停机迁移顺序，结合日志报文核验与回滚预案。
+keywords: FastGPT, 工业金属, 融资日报, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

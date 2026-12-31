@@ -3,10 +3,11 @@ title: Sharing and Embedding for Undergraduate Curriculum Planning: Draft Materi
 slug: /en/industry/education-d004-c018-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Sharing & Embeds | Handover
-meta_description: Program Revision: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share-Link Authorization for Curriculum Revision
+meta_description: FastGPT field-level conflicts across curriculum matrices and credit tables, shareId and customUid authorization boundaries, detail-level citation exposure.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, FastGPT Curriculum Revision Workflows, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Undergraduate Curriculum Planning: Draft Materials and Hand Over Responsibilities

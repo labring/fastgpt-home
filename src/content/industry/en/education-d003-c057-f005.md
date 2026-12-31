@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for National Key Research and Develop
 slug: /en/industry/education-d003-c057-f005
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Conversation | Intake
-meta_description: National R&D Grants: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Intake for R&D Grant Applications
+meta_description: Cross-form conflicts and heterogeneous timing in grant intake, FastGPT context assembly via variables and memory truncation, component constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National Key R&D Program Applications, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for National Key Research and Development Applications: Handle Questions and Collect Missing Information

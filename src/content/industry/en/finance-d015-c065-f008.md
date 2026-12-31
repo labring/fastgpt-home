@@ -4,11 +4,12 @@ slug: /en/industry/finance-d015-c065-f008
 page_type: Industry scenario page
 article_section: Risk Control and Credit Document Review
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Credit Report Risk Control
-meta_description: Tool Calling and Plugins for Credit Report Risk Control
+meta_title: FastGPT Tool Calling and Plugin Architecture for Credit
+meta_description: Covers FastGPT tool calling & plugins for Credit Report Risk Control, detailing functionCall constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Credit Report Risk Control, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Credit Report Risk Control

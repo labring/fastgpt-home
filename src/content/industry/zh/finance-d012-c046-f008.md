@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c046-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 固废处理营销内容的工具调用与插件
-meta_description: 固废处理营销内容的工具调用与插件：固废处理营销内容的工具调用与插件，涵盖配置与验证建议
-keywords: 固废处理、营销内容与获客、工具调用与插件
+meta_title: 固废处理营销内容获客：FastGPT工具调用插件
+meta_description: 拆解监测报表、运营日志、环评批复与设备参数的跨表冲突，说明FastGPT工具描述、必填主键、沙盒额度与鉴权变量的权衡，并给出报文级排障与回归验证方法。
+keywords: FastGPT, 固废处理, 营销内容与获客, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Academic Misconduct Reports and Investigati
 slug: /en/industry/education-d001-c063-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Vector Indexes | Evidence
-meta_description: Research Misconduct: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Investigation Records
+meta_description: Covers FastGPT vector indexing in enterprise workloads, detailing indexed constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigation Records, FastGPT Vector Indexing, indexed, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for Academic Misconduct Reports and Investigations: Find Supporting Evidence

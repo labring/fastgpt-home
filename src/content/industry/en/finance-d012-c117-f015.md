@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c117-f015
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of Marketing Content for Textile
-meta_description: Deployment and Upgrade of Marketing Content for Textile Manufacturing
+meta_title: FastGPT Deployment Guide for Textile Marketing Content
+meta_description: Production-grade FastGPT architecture for textile manufacturing marketing: resolve dirty multi-source document parsing, align private cluster version.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Textile Manufacturing Marketing Content, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade of Marketing Content for Textile Manufacturing

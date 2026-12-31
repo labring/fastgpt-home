@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的业务依据查询：上下文与 token
 slug: /zh/industry/education-d001-c022-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜上下文·依据查询
-meta_description: 围绕学生奖助贷与困难认定的业务依据查询，说明上下文与 token的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生奖助贷与困难：上下文与Token实操
+meta_description: 聚焦家庭经济困难认定表、贷款回执与公示名单的多源核对，拆解FastGPTmaxContext、quoteMaxToken与maxResponse在长单据注入下的预算博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 业务依据查询, FastGPT上下文与Token, maxContext, messages
 ---
 
 # 学生奖助贷与困难认定的业务依据查询：上下文与 token

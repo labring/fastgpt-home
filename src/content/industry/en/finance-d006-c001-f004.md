@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c001-f004
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for IT Service Investment
-meta_description: Vector Models and Indexing for IT Service Investment Research Knowledge Base Construction
+meta_title: FastGPT Vector Indexing for IT Service Research Knowledge
+meta_description: Covers heterogeneous research document field conflicts, FastGPT dual-store mapping, chunk parameter constraints, observable verification objects.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, IT Service Research Knowledge Bases, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for IT Service Investment Research Knowledge Base Construction

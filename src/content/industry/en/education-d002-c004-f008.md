@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten and Family Communication: Compare
 slug: /en/industry/education-d002-c004-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Workflows | Checks
-meta_description: Family Communication: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow: Home-School Material Reconciliation
+meta_description: Field conflicts and dirty-data propagation across multi-source kindergarten records, FastGPT DAG variable contracts, interactive branch routing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Co-Education Material Reconciliation, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten and Family Communication: Compare Documents and Locate Differences

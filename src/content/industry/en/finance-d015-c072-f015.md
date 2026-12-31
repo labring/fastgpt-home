@@ -4,11 +4,12 @@ slug: /en/industry/finance-d015-c072-f015
 page_type: Industry scenario page
 article_section: Risk Control and Credit Document Review
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Credit Application Risk Control
-meta_description: Deployment and Upgrade for Credit Application Risk Control
+meta_title: FastGPT Deployment and Upgrade Guide for Credit
+meta_description: Production-grade FastGPT architecture guidance for credit risk control deployments, covering multi-document field governance, private cluster.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Credit Application Risk Control Workflows, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Credit Application Risk Control

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c119-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 综合服务研报检索的多轮对话与提示词
-meta_description: 综合服务研报检索的多轮对话与提示词：综合服务研报检索的多轮对话与提示词，涵盖配置与验证建议
-keywords: 综合服务、研报检索与问答、多轮对话与提示词
+meta_title: 综合服务研报检索问答：FastGPT多轮对话编排
+meta_description: 围绕券商研报、监管文件与定期报告跨页表格、版本冲突及评级别名问题，拆解FastGPT记忆截取、变量固化与上下文污染权衡，给出日志排障路径。
+keywords: FastGPT, 综合服务, 研报检索与问答, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

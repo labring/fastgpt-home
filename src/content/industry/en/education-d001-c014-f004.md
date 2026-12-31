@@ -3,10 +3,11 @@ title: Vector Models and Indexes for School Moral Education and Class Teacher Wo
 slug: /en/industry/education-d001-c014-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Vector Indexes | Evidence
-meta_description: Pastoral Education: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Moral Education Records
+meta_description: Field conflicts and non-standard formats in moral education documents stress FastGPT chunking, multi-vector mapping, and index rebuild windows; runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Moral Education Records and Homeroom Teacher, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for School Moral Education and Class Teacher Work: Find Supporting Evidence

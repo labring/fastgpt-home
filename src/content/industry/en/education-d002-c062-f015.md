@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Ethics Review: Compare Documents an
 slug: /en/industry/education-d002-c062-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Retrieval | Checks
-meta_description: Research Ethics: review retrieval for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval and Recall for Research Ethics Review
+meta_description: Engineering guide for FastGPT retrieval in research ethics review: multi-source document conflicts, hybrid recall trade-offs, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Ethics Review: Compare Documents and Locate Differences

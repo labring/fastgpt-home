@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c031-f007
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Chemical Pharmaceutical
-meta_description: Workflow Orchestration for Chemical Pharmaceutical Marketing Content
+meta_title: FastGPT Workflow Orchestration for Chemical Pharmaceutical
+meta_description: Production FastGPT architecture for pharma marketing content: resolve CSR, patent, pharmacopoeia conflicts, enforce DAG contracts, and run runtime.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chemical Pharmaceutical Marketing Content, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Chemical Pharmaceutical Marketing Content

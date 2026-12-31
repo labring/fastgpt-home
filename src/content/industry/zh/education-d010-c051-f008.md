@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的部署运维与应用交接：工作流�
 slug: /zh/industry/education-d010-c051-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜工作流·运维交接
-meta_description: 围绕普通高考报名资格审核的部署运维与应用交接，说明工作流编排的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高考报名资格审核：部署运维应用工作流编排
+meta_description: 围绕普通高考报名资格审核非标单据与跨表冲突，拆解FastGPT在工作流编排中的selectResult与formInputResult参数边界、内网权限控制及运行日志回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 部署运维与应用交接, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 普通高考报名资格审核的部署运维与应用交接：工作流编排

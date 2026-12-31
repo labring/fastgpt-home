@@ -3,10 +3,11 @@ title: Workflow Orchestration for Professional Qualification Exam Applications: 
 slug: /en/industry/education-d008-c036-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Workflows | Access
-meta_description: Professional Exams: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Architecture for Exam Registration Review
+meta_description: FastGPT DAG workflow design for qualification exam review: cross-document field conflicts, variables type contracts, interactive node suspension.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration Review, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Professional Qualification Exam Applications: Manage Authorized Access and External Services

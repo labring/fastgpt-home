@@ -3,10 +3,11 @@ title: 自费出国留学申请服务的资料版本与变更维护：向量模�
 slug: /zh/industry/education-d005-c046-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 自费出国留学申请服务｜向量索引·版本维护
-meta_description: 围绕自费出国留学申请服务的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合留学服务合同、学校申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 自费出国留学申请服务资料版本变更维护：FastGPT向量索引
+meta_description: 聚焦留学申请服务中合同、个人陈述与签证清单的版本变更维护，剖析FastGPT向量索引在defaultToken粒度、多向量映射与重建窗口期的工程权衡，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自费出国留学申请服务, 资料版本与变更维护, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 自费出国留学申请服务的资料版本与变更维护：向量模型与索引

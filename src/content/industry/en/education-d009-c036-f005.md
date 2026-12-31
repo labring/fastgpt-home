@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Professional Qualification Exam A
 slug: /en/industry/education-d009-c036-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Conversation | Multilingual
-meta_description: Professional Exams: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Exam Registration Review Architecture
+meta_description: Cross-document verification for exam registration review on FastGPT: chatId batch isolation, variables primary-key pinning, memory truncation limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration Review, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Professional Qualification Exam Applications: Handle Multilingual Materials and Terminology

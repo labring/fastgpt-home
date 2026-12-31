@@ -3,10 +3,11 @@ title: Vector Models and Indexes for College Admissions and Application Placemen
 slug: /en/industry/education-d005-c052-f004
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Vector Indexes | Versions
-meta_description: College Admissions: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Index Versioning for Admissions Filing
+meta_description: Field conflicts across admissions plan and filing rule tables constrain chunk granularity, multi-vector mapping, and index rebuild windows in FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Filing Records, FastGPT Vector Indexing, defaultToken, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for College Admissions and Application Placement: Maintain Document Versions and Changes

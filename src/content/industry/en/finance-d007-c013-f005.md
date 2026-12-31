@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c013-f005
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Insurance
-meta_description: Multi-turn Dialogue and Prompt Engineering for Insurance Yield Rates
+meta_title: FastGPT Architecture for Insurance Yield Calculation
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing chatId constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Insurance Yield Calculation Multi-Turn Conversations, FastGPT Multi-Turn Prompts, chatId, messages, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Insurance Yield Rates

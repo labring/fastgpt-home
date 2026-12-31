@@ -4,11 +4,12 @@ slug: /en/guide/daily-briefings-contract-review-template-writing
 page_type: hub
 source: https://doc.fastgpt.io/guide/build/workflow/nodes/http
 source_type: 深度场景内容
-meta_title: Document Automation Hub for Briefings and Contracts
-meta_description: Explore FastGPT workflows for scheduled reports, contract clause review, template drafting, document validation, translation, FAQ generation, and grading.
+meta_title: FastGPT Workflow Hub for Briefings & Contract Review
+meta_description: Automate daily briefings, contract clause reviews, and template drafting in FastGPT using scheduled HTTP data pulls and quoteList policy comparisons.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-hub-08","article_id":"W22-hub-08-en","language":"en","content_type":"hub","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"daily-briefings-contract-review-template-writing","source_file":"聚合导航-W22/英文/W22-hub-08-en.md","sha256":"ed35b257e3f9ac461f6bc91086f9359a5db61858f5e3590bc582c1ecede3a0fe","meta_title":"Document Automation Hub for Briefings and Contracts","meta_description":"Explore FastGPT workflows for scheduled reports, contract clause review, template drafting, document validation, translation, FAQ generation, and grading.","paired_zh_sha256":"ec00149aa85f5b0ca207cae484a8910727a6f8b9a78915cd526ccc9a0c57b44d"},"editorial_notes":["**Source**: \"Document Automation Hub for Daily Briefings, Contract Review, and Template Drafting\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, document automation hub, daily briefing workflow, contract review AI, template drafting, scheduled workflows
 ---
 
 # Document Automation Hub for Daily Briefings, Contract Review, and Template Drafting

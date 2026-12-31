@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c002-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专业服务研报检索的知识库检索与召回
-meta_description: 专业服务研报检索的知识库检索与召回：专业服务研报检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 专业服务、研报检索与问答、知识库检索与召回
+meta_title: 专业服务研报检索问答：FastGPT知识库召回
+meta_description: 覆盖研报PDF、监管条款、公告财报、调研纪要与数据库导出表的解析冲突，说明FastGPT混合检索、重排、相似度与引用预算权衡，并给出日志排障和回归核验方法。
+keywords: FastGPT, 专业服务, 研报检索与问答, FastGPT知识库召回, usingReRank, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Academic Misconduct Reports and Investigations
 slug: /en/industry/education-d008-c063-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Workflows | Access
-meta_description: Research Misconduct: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Misconduct Case Handling
+meta_description: FastGPT DAG orchestration for academic misconduct cases: cross-document field contracts, variables and selectResult routing, responseData redaction.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigation, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Academic Misconduct Reports and Investigations: Manage Authorized Access and External Services

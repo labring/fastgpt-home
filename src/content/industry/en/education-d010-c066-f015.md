@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Initial Review of Academic Journal Submissio
 slug: /en/industry/education-d010-c066-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Retrieval | Operations
-meta_description: Journal Submissions: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Journal Screening: Ops Architecture
+meta_description: Production guide to FastGPT retrieval for journal initial screening: heterogeneous submission fields, hybrid recall tuning, private deployment boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Initial Screening, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Initial Review of Academic Journal Submissions: Coordinate Operations and Application Handover

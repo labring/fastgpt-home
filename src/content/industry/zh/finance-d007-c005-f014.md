@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c005-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 个护用品收益率的表单与交互
-meta_description: 个护用品收益率的表单与交互：个护用品收益率的表单与交互，涵盖配置与验证建议。。。
-keywords: 个护用品、收益率与行情日报播报、表单与交互
+meta_title: 个护用品收益率行情日报播报：FastGPT表单交互编排
+meta_description: 围绕备案文档、供应商白皮书、电商评价与检测报告的成分别名、印章遮挡、单位冲突，拆解FastGPT表单挂起恢复、结果对象传递及下游正则与主数据查验权衡。
+keywords: FastGPT, 个护用品, 收益率与行情日报播报, FastGPT表单交互编排, formInputResult, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

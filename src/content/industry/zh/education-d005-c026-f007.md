@@ -3,10 +3,11 @@ title: 学位授予与证书信息报送的资料版本与变更维护：对话�
 slug: /zh/industry/education-d005-c026-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 学位授予与证书信息报送｜会话记录·版本维护
-meta_description: 围绕学位授予与证书信息报送的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合学位申请表、论文评阅书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学位授予与证书信：对话日志审计实操
+meta_description: 学位申请表与答辩决议跨源核对易生版本漂移，FastGPT对话审计接口以chatId分页拉取消息明细，total计量条目非会话数，detail控制引用快照。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学位授予与证书信息报送, 资料版本与变更维护, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 学位授予与证书信息报送的资料版本与变更维护：对话日志与审计

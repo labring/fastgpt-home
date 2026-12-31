@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c001-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: IT 服务财报分析的向量模型与索引
-meta_description: IT 服务财报分析的向量模型与索引：IT 服务财报分析的向量模型与索引，涵盖配置与验证建议
-keywords: IT 服务、财报分析与报告生成、向量模型与索引
+meta_title: IT 服务财报分析报告生成：FastGPT向量索引
+meta_description: 围绕IT厂商文档、运维日志、季报与评测报告，拆解FastGPT多源字段口径冲突、分块与多向量召回权衡、模型切换窗口期盲区及日志报文回归核验，详解向量模型与索引参数约束与日志核验路径。
+keywords: FastGPT, IT 服务, 财报分析与报告生成, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

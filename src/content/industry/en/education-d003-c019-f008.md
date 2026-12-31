@@ -3,10 +3,11 @@ title: Workflow Orchestration for Course Selection, Timetables and Classroom All
 slug: /en/industry/education-d003-c019-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Workflows | Intake
-meta_description: Course Scheduling: review workflows for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Course Scheduling
+meta_description: Field-level reconciliation of cross-college course conflicts and classroom capacity ledgers in FastGPT DAG workflows, covering variables type contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling Q&A Intake and Missing-Field Follow-Up, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Course Selection, Timetables and Classroom Allocation: Handle Questions and Collect Missing Information

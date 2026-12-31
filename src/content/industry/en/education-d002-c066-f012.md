@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Initial Review of Academic Journal Subm
 slug: /en/industry/education-d002-c066-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Parsing | Checks
-meta_description: Journal Submissions: review parsing for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Journal Triage
+meta_description: Engineering guide to FastGPT document parsing, chunkSize and chunkSplitter tuning, and index state transitions for heterogeneous journal submission.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Submission Triage, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Initial Review of Academic Journal Submissions: Compare Documents and Locate Differences

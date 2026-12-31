@@ -3,10 +3,11 @@ title: Forms and User Interaction for Technical College Program Management: Trac
 slug: /en/industry/education-d007-c032-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Forms | Review
-meta_description: Technical Colleges: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Interactive Form Nodes for Vocational School
+meta_description: FastGPT form nodes for vocational school academic management: cross-table field conflicts, formInput and userSelect trade-offs, validation constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational School Academic Management, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Technical College Program Management: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Grade Entry and Credit Recognition: Track Prog
 slug: /en/industry/education-d006-c020-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Tool Calls | Progress
-meta_description: Grades and Credits: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for Grade and Credit Verification
+meta_description: Engineering guide to FastGPT tool invocation and plugins for grade entry and credit recognition: field conflicts, parameter constraints, sandbox limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition Pipelines, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Grade Entry and Credit Recognition: Track Progress and Check Statistics

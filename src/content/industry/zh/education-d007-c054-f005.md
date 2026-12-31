@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的异常追溯与人工复核：多轮�
 slug: /zh/industry/education-d007-c054-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜多轮对话·异常追溯
-meta_description: 围绕自学考试考籍与毕业审核的异常追溯与人工复核，说明多轮对话与提示词的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自学考试考籍与毕：多轮对话编排实操
+meta_description: 针对自考考籍档案、课程合格证与毕业申请表的多源核对，剖析FastGPT记忆轮数截取与variables固化主键的权衡，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 异常追溯与人工复核, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 自学考试考籍与毕业审核的异常追溯与人工复核：多轮对话与提示词

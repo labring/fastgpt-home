@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c029-f013
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Packaging
-meta_description: Knowledge Base Retrieval and Recall for Packaging and Printing Financing Daily Reports
+meta_title: FastGPT Knowledge Base Retrieval for Packaging & Printing
+meta_description: Production-grade FastGPT retrieval design for packaging printing financing daily reports: resolves heterogeneous ERP, procurement, and compliance data.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Packaging & Printing Financing Daily Reports, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Packaging and Printing Financing Daily Reports

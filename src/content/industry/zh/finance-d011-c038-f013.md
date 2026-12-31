@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d011-c038-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 历史查询记录终端内自然语言检索的知识库检索与召回
-meta_description: 历史查询记录终端内自然语言检索的知识库检索与召回：历史查询记录终端内自然语言检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 历史查询记录、终端内自然语言检索、知识库检索与召回
+meta_title: 历史查询记录终端内自然语言检索：FastGPT知识库召回
+meta_description: 围绕会话检索日志、查看记录与操作流水的字段错位，拆解FastGPT混合检索、重排阈值、引用预算的参数权衡，并给出报文核验与回归排障路径。
+keywords: FastGPT, 历史查询记录, 终端内自然语言检索, FastGPT知识库召回, searchMode, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

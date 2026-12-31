@@ -3,10 +3,11 @@ title: 企业销售产品培训的业务依据查询：工作流编排
 slug: /zh/industry/education-d001-c042-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 企业销售产品培训｜工作流·依据查询
-meta_description: 围绕企业销售产品培训的业务依据查询，讲清工作流编排的输入、输出与结果传递，结合产品手册、销售话术确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业销售产品培训业务依据查询：FastGPT工作流编排
+meta_description: 解析销售产品培训中产品手册、话术、课表与题库的跨表冲突，阐述FastGPT工作流编排的variables类型契约，拆解variables与nodeId参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业销售产品培训, 业务依据查询, FastGPT工作流编排, variables, nodeId
 ---
 
 # 企业销售产品培训的业务依据查询：工作流编排

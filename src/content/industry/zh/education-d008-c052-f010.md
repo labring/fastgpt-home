@@ -3,10 +3,11 @@ title: 普通高校招生录取投档的授权访问与对外服务：引用来�
 slug: /zh/industry/education-d008-c052-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高校招生录取投档｜引用溯源·授权访问
-meta_description: 围绕普通高校招生录取投档的授权访问与对外服务，说明引用来源与溯源的配置前提与核对动作，结合招生计划、投档规则确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 普通高校招生录取投档授权访问对外服务：FastGPT引用溯源
+meta_description: 面向省级招考院与高校招办，剖析投档录取中计划、志愿、章程多源单据的引用溯源难题，详解FastGPT检索节点quoteList与quoteMaxToken的裁剪权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高校招生录取投档, 授权访问与对外服务, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 普通高校招生录取投档的授权访问与对外服务：引用来源与溯源

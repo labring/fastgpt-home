@@ -3,10 +3,11 @@ title: Database Connections and Operations for Kindergarten Operations and Quali
 slug: /en/industry/education-d006-c006-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Databases | Progress
-meta_description: Kindergarten Quality: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Data and Operations for Kindergarten
+meta_description: FastGPT deployment guide for kindergarten self-assessment records: cross-table field conflicts, MONGODB_URI and PG_URL pool quotas, backup point.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Kindergarten Operations and Quality Self-Assessment: Track Progress and Check Statistics

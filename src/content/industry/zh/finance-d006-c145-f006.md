@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c145-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通信设备投研知识库建设的对话日志与审计
-meta_description: 通信设备投研知识库建设的对话日志与审计：通信设备投研知识库建设的对话日志与审计，涵盖配置与验证建议
-keywords: 通信设备、投研知识库建设与治理、对话日志与审计
+meta_title: 通信设备投研知识库建设治理：FastGPT对话日志审计
+meta_description: 面向集采公告、白皮书、3GPP标准与运维日志的异构冲突，拆解FastGPT对话审计接口分页、溯源快照与MongoDB共库取舍，给出字段核验和线上排障路径。
+keywords: FastGPT, 通信设备, 投研知识库建设与治理, FastGPT对话日志审计, chatId, total
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

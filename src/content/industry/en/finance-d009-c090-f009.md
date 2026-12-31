@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c090-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Paint and Ink Industry
-meta_description: Citation Source and Traceability for Paint and Ink Industry Research Reports
+meta_title: FastGPT Citation Traceability for Coatings and Ink Research
+meta_description: Engineering guide for FastGPT citation provenance across heterogeneous coatings and ink research documents, covering field conflict resolution, quote array.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coatings and Ink Research Report Retrieval, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citation Source and Traceability for Paint and Ink Industry Research Reports

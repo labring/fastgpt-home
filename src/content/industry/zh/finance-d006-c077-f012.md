@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c077-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 旅游景区投研知识库建设的模型接入与配置
-meta_description: 旅游景区投研知识库建设的模型接入与配置：旅游景区投研知识库建设的模型接入与配置，涵盖配置与验证建议
-keywords: 旅游景区、投研知识库建设与治理、模型接入与配置
+meta_title: 旅游景区投研知识库建设治理：FastGPT模型接入配置
+meta_description: 围绕景区运营日报、客流月报、OTA点评与政策公告，拆解FastGPT五类模型绑定、上下文与引用参数权衡、向量重建及日志排障验证方法。
+keywords: FastGPT, 旅游景区, 投研知识库建设与治理, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

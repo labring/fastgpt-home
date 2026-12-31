@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for School Moral Education and Class 
 slug: /en/industry/education-d008-c014-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Conversation | Access
-meta_description: Pastoral Education: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Moral Education Access Architecture
+meta_description: Field conflicts across moral education records erode multi-turn verification. FastGPT chatId, variables, maxContext, and customUid constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Moral Education and Homeroom Work, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for School Moral Education and Class Teacher Work: Manage Authorized Access and External Services

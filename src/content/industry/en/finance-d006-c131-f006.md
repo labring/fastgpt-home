@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c131-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Construction
-meta_description: Conversation Logs and Auditing for Construction and Decoration Investment Research Knowledge Base Construction
+meta_title: FastGPT Chat Log Auditing for Renovation & Decoration
+meta_description: Production-grade FastGPT audit architecture for renovation research knowledge bases, covering multi-source document field conflicts, paginated conversation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Renovation & Decoration Investment Research Knowledge Bases, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Construction and Decoration Investment Research Knowledge Base Construction

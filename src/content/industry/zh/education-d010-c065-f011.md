@@ -3,10 +3,11 @@ title: 实验室危化品采购与台账的部署运维与应用交接：数据�
 slug: /zh/industry/education-d010-c065-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 实验室危化品采购与台账｜部署连接·运维交接
-meta_description: 围绕实验室危化品采购与台账的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合危化品采购申请、领用登记确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 实验室危化品台账数据库运维与FastGPT参数调优指南
+meta_description: 聚焦危化品采购申请、领用登记与废弃物联单的跨表冲突，剖析FastGPTMONGODB_URI与PG_URL连接池耗尽风险，给出容器卷备份一致性核验与日志报文排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 实验室危化品采购与台账, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 实验室危化品采购与台账的部署运维与应用交接：数据库与运维

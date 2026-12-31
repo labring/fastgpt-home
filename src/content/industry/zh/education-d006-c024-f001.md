@@ -3,10 +3,11 @@ title: 研究生招生复试录取的进度记录与统计核对：HTTP 接口
 slug: /zh/industry/education-d006-c024-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生招生复试录取｜接口调用·进度核对
-meta_description: 围绕研究生招生复试录取的进度记录与统计核对，说明HTTP 接口与外部系统的配置前提与核对动作，结合复试方案、考生成绩表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT研究生招生复试录：HTTP接口集成实操
+meta_description: 聚焦复试方案、成绩表与调剂名单的跨系统核对，剖析FastGPTHTTP节点变量绑定、假成功识别与分页幂等，给出日志定位与回归验证路径，详解HTTP 接口与外部系统参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生招生复试录取, 进度记录与统计核对, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 研究生招生复试录取的进度记录与统计核对：HTTP 接口

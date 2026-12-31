@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的材料起草与责任交接：�
 slug: /zh/industry/education-d004-c048-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜工作流·起草交接
-meta_description: 围绕中外合作办学机构设立与年报的材料起草与责任交接，说明工作流编排的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中外合作办学机构：工作流编排实操
+meta_description: 聚焦设立申请书与年报材料起草，剖析跨表字段冲突与异构数据源痛点，详解FastGPT工作流编排中variables类型契约，详解工作流编排参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 材料起草与责任交接, FastGPT工作流编排, responseData, variables
 ---
 
 # 中外合作办学机构设立与年报的材料起草与责任交接：工作流编排

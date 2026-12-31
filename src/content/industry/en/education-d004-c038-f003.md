@@ -3,10 +3,11 @@ title: Sharing and Embedding for Continuing Education Training Hour Recognition:
 slug: /en/industry/education-d004-c038-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Sharing & Embeds | Handover
-meta_description: Continuing Education: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links and Embed Callbacks for Credit Evidence
+meta_description: Covers FastGPT share & web embed for Continuing-Education Credit Evidence, detailing shareId constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing-Education Credit Evidence, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Continuing Education Training Hour Recognition: Draft Materials and Hand Over Responsibilities

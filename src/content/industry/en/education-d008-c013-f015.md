@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Teacher Training Credits: Manage Auth
 slug: /en/industry/education-d008-c013-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Retrieval | Access
-meta_description: Teacher Credits: review retrieval for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for Teacher Training Credit Management
+meta_description: FastGPT field conflicts across training documents, hybrid searchMode tuning, similarity and quoteMaxToken budget trade-offs, and log-driven regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training Credit Management, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Teacher Training Credits: Manage Authorized Access and External Services

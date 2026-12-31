@@ -3,10 +3,11 @@ title: Context and Token Budgets for Vocational School Student Internships: Draf
 slug: /en/industry/education-d004-c030-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Context & Tokens | Handover
-meta_description: Student Internships: review context & tokens for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Token Budgeting for Internship Handover
+meta_description: FastGPT context budgeting for internship handover materials: cross-source field conflicts, maxContext and quoteMaxToken trade-offs, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Handover Materials in FastGPT, FastGPT Context & Token Budget, maxContext, messages, enterprise RAG
 ---
 
 # Context and Token Budgets for Vocational School Student Internships: Draft Materials and Hand Over Responsibilities

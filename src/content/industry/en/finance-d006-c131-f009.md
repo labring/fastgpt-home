@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c131-f009
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Construction
-meta_description: Citation Source and Traceability for Construction and Decoration Investment Research Knowledge Base Construction
+meta_title: Citation Provenance and Traceability for FastGPT-Powered
+meta_description: Covers FastGPT citation traceability in enterprise workloads, detailing quoteList constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, FastGPT-Powered Decoration and Renovation Investment Research Know, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Construction and Decoration Investment Research Knowledge Base Construction

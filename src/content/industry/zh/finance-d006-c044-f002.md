@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c044-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业物业投研知识库建设的上下文与 token
-meta_description: 商业物业投研知识库建设的上下文与 token：商业物业投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 商业物业、投研知识库建设与治理、上下文与 token
+meta_title: 商业物业投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕租赁合同、租金台账、运维日志与商圈调研，解析扫描件、跨页条款、编码冲突和时序错位下的FastGPT上下文组装、引用预算、回复长度及日志核验方法。
+keywords: FastGPT, 商业物业, 投研知识库建设与治理, FastGPT上下文与Token, messages, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

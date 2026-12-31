@@ -3,10 +3,11 @@ title: 国家重点研发计划项目申报的材料核对与差异定位：上�
 slug: /zh/industry/education-d002-c057-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 国家重点研发计划项目申报｜上下文·材料核对
-meta_description: 围绕国家重点研发计划项目申报的材料核对与差异定位，说明上下文与 token的配置前提与核对动作，结合项目申报书、预算申报书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国家重点研发计划：上下文与Token实操
+meta_description: 针对项目申报书、预算书与合作协议的跨单据核对，剖析FastGPT中maxContext、quoteMaxToken与maxResponse的预算博弈，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国家重点研发计划项目申报, 材料核对与差异定位, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 国家重点研发计划项目申报的材料核对与差异定位：上下文 tok

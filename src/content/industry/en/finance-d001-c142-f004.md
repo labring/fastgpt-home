@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c142-f004
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for ID Document KYC
-meta_description: Vector Models and Indexing for ID Document KYC
+meta_title: FastGPT Vector Indexing for ID Document KYC Workflows
+meta_description: Covers heterogeneous field conflicts across ID images, public security verification payloads, and registration forms, FastGPT retrieval trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, ID Document KYC Workflows, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for ID Document KYC

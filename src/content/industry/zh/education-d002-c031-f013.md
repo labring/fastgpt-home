@@ -3,10 +3,11 @@ title: 现代学徒制与订单班管理的材料核对与差异定位：权限�
 slug: /zh/industry/education-d002-c031-f013
 page_type: 行业问题页
 application_area: education
-meta_title: 现代学徒制与订单班管理｜文件权限·材料核对
-meta_description: 围绕现代学徒制与订单班管理的材料核对与差异定位，说明权限与数据隔离的配置前提与核对动作，结合校企合作协议、订单班培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT现代学徒制与订单：权限数据隔离实操
+meta_description: 聚焦校企合作协议、培养方案与双导师记录跨表冲突，剖析FastGPT团队空间与文件级鉴权在免登录窗口的边界，给出日志报文排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 现代学徒制与订单班管理, 材料核对与差异定位, FastGPT权限数据隔离, teamId, tmbId
 ---
 
 # 现代学徒制与订单班管理的材料核对与差异定位：权限与数据隔离

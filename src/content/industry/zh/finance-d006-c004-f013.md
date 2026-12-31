@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c004-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专用设备投研知识库建设的知识库检索与召回
-meta_description: 专用设备投研知识库建设的知识库检索与召回：专用设备投研知识库建设的知识库检索与召回，涵盖配置与验证建议
-keywords: 专用设备、投研知识库建设与治理、知识库检索与召回
+meta_title: 专用设备投研知识库建设治理：FastGPT知识库召回
+meta_description: 围绕厂商白皮书、监管检测报告、第三方测试报告与协会标准，解析跨页表头、印章遮挡、型号别名、废止条款和时间戳错位下的 FastGPT 检索链路、参数权衡及日志回归方法。
+keywords: FastGPT, 专用设备, 投研知识库建设与治理, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

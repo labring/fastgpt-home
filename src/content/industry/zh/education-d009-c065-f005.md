@@ -3,10 +3,11 @@ title: 实验室危化品采购与台账的多语资料与术语处理：多轮�
 slug: /zh/industry/education-d009-c065-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 实验室危化品采购与台账｜多轮对话·多语术语
-meta_description: 围绕实验室危化品采购与台账的多语资料与术语处理，说明多轮对话与提示词的配置前提与核对动作，结合危化品采购申请、领用登记确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT实验室危化品采购：多轮对话编排实操
+meta_description: 高校危化品采购申请、领用登记与库存台账跨表核对时，多语术语与历史废止条款易致账实不符。FastGPT记忆轮数截取与variables固化批次号，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 实验室危化品采购与台账, 多语资料与术语处理, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 实验室危化品采购与台账的多语资料与术语处理：多轮对话与提示词

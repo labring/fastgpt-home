@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Off-Campus Training Registration and Complia
 slug: /en/industry/education-d007-c045-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Retrieval | Review
-meta_description: Training Compliance: review retrieval for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Retrieval for Compliance Record Tracing
+meta_description: Field conflicts across heterogeneous compliance documents, FastGPT hybrid retrieval parameter constraints, and log-driven regression for recall anomalies.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Off-Campus Training Compliance Records, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Off-Campus Training Registration and Compliance: Trace Exceptions and Review Results

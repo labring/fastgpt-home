@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c047-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 国有大行收益率的多轮对话与提示词
-meta_description: 国有大行收益率的多轮对话与提示词：国有大行收益率的多轮对话与提示词，涵盖配置与验证建议
-keywords: 国有大行、收益率与行情日报播报、多轮对话与提示词
+meta_title: 国有大行收益率行情日报播报：FastGPT多轮对话编排
+meta_description: 围绕行内研报、监管文件、同业披露表与宏观指标库，解析FastGPT记忆轮数截取、variables固化主键的上下文污染权衡及日志排障路径。
+keywords: FastGPT, 国有大行, 收益率与行情日报播报, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

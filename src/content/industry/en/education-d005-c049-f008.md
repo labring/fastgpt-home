@@ -3,10 +3,11 @@ title: Workflow Orchestration for International Student Admissions and Enrollmen
 slug: /en/industry/education-d005-c049-f008
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Workflows | Versions
-meta_description: International Students: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Versioning for Student Records
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing selectResult constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Document Versioning and Change Maintenance in International, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for International Student Admissions and Enrollment Records: Maintain Document Versions and Changes

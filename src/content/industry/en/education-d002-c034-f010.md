@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Public Vocational Skills Level Asse
 slug: /en/industry/education-d002-c034-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Citations | Checks
-meta_description: Skills Certification: review citations for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Traceability for Vocational skills
+meta_description: Engineering guide to FastGPT quoteList provenance for vocational evaluation material reconciliation: quoteMaxToken truncation, similarity thresholds.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Evaluation Material Reconciliation, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for Public Vocational Skills Level Assessment: Compare Documents and Locate Differences

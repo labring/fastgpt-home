@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的资料版本与变更维护：文档解析�
 slug: /zh/industry/education-d005-c039-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜文档解析·版本维护
-meta_description: 围绕考务组织与违纪处理的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT考务组织与违纪处理：资料版本变更文档解析分块
+meta_description: 聚焦考务手册与违纪记录单的跨页表格、扫描印章解析难题，拆解FastGPTchunkSize与chunkSplitter在表头数值行间的切分博弈，结合三态索引流转与日志报文核验。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 考务组织与违纪处理的资料版本与变更维护：文档解析与分块

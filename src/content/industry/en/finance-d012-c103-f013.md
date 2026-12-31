@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c103-f013
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Environmental
-meta_description: Knowledge Base Retrieval and Recall for Environmental Monitoring Marketing Content
+meta_title: FastGPT Knowledge Base Retrieval for Environmental
+meta_description: Production FastGPT retrieval design for environmental monitoring marketing content, covering heterogeneous document handling, multi-path recall tuning.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Environmental Monitoring Marketing Content, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Environmental Monitoring Marketing Content

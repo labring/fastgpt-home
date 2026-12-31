@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Self-Study Exam Records and Graduation Review:
 slug: /en/industry/education-d003-c054-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Tool Calls | Intake
-meta_description: Self-Study Exams: review tool calls for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Invocation for Exam Record Audit
+meta_description: Architecture guide for FastGPT tool invocation in graduation audit Q&A: parameter constraints, sandbox limits, and runtime verification for exam record.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Study Exam Record and Graduation Audit Q&A, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Self-Study Exam Records and Graduation Review: Handle Questions and Collect Missing Information

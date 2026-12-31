@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Research Budget Adjustments and Reimbu
 slug: /en/industry/education-d001-c059-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Reranking | Evidence
-meta_description: Research Finance: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hybrid Reranking for Research Grant Budget
+meta_description: Field conflicts and non-standard receipts degrade grant evidence retrieval. FastGPT hybrid recall, Cross-Encoder reranking, and quoteMaxToken truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Grant Budget Adjustment and Reimbursement Evidence, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Research Budget Adjustments and Reimbursement: Find Supporting Evidence

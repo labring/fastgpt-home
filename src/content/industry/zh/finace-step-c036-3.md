@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c036-3
 page_type: 行业作业环节页
 article_section: 信托
 is_part_of: FastGPT 技术中心
-meta_title: 标准化证券投资类资产管理信托的核对托管、持仓、估值、风险和投资者披露：哪一部分能交给系统
-meta_description: 标准化证券投资类资产管理信托的核对托管、持仓、估值、风险和投资者披露：哪一部分能交给系统
-keywords: 标准化证券投资类资产管理信托、信托、环节3
+meta_title: FastGPT标准化证券投资类：工作流编排实操
+meta_description: 解析估值表跨页表头与交易指令单位混写等单据冲突，拆解FastGPT工作流在确定性路由与交互挂起中的参数契约，给出日志级排障与回归验证路径。
+keywords: FastGPT, 标准化证券投资类资产管理信托, 核对托管、持仓、估值、风险和投资者披露, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

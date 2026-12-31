@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c047-f010
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Investment Research Knowledge
-meta_description: Database and Operations for Investment Research Knowledge Base Construction
+meta_title: FastGPT Database & Ops for State-Owned Bank Investment
+meta_description: Production architecture guidance for FastGPT deployments in state-owned bank investment research use cases, covering dirty regulatory data handling.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, State-Owned Bank Investment Research Knowledge Bases Built, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for Investment Research Knowledge Base Construction

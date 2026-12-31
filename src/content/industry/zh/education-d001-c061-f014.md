@@ -3,10 +3,11 @@ title: 科研成果登记与知识产权管理的业务依据查询：模型接�
 slug: /zh/industry/education-d001-c061-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 科研成果登记与知识产权管理｜模型配置·依据查询
-meta_description: 围绕科研成果登记与知识产权管理的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合成果登记表、专利交底书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研成果登记与知：模型接入配置实操
+meta_description: 高校成果登记与专利交底查询中，多源单据权属字段冲突与扫描件非标格式频发。FastGPT五类模型绑定下，语言模型上下文窗口与向量索引重建的工程权衡，及日志排障核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研成果登记与知识产权管理, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 科研成果登记与知识产权管理的业务依据查询：模型接入与配置

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c092-f009
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Consumer Electronics
-meta_description: Citation Source and Traceability for Consumer Electronics Investment Research Knowledge Bases
+meta_title: FastGPT Citation Traceability for Consumer Electronics
+meta_description: Engineering guide for FastGPT citation integrity, covering field misalignment risks, quoteList output boundaries, runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Consumer Electronics Investment Research Knowledge Bases, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Consumer Electronics Investment Research Knowledge Bases

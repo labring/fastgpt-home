@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c066-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 房建工程研报检索的文档解析与分块
-meta_description: 房建工程研报检索的文档解析与分块：房建工程研报检索的文档解析与分块，涵盖配置与验证建议
-keywords: 房建工程、研报检索与问答、文档解析与分块
+meta_title: 房建工程研报检索问答：FastGPT文档解析分块
+meta_description: 围绕施工图、工程量清单、招投标与结算资料，处理跨页表头、印章遮挡、版本冲突和时序错位，结合FastGPT分块参数、索引状态与日志核验建立可回归的解析链路。
+keywords: FastGPT, 房建工程, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

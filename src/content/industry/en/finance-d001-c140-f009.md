@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c140-f009
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Source Citation and Traceability for Funding Source KYC
-meta_description: Source Citation and Traceability for Funding Source KYC
+meta_title: FastGPT Citation Traceability for Funds-Source KYC
+meta_description: Production architecture guidance for FastGPT funds-source KYC retrieval, covering dirty document risks, quoteList traceability, parameter trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Funds-Source KYC Workflows, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Source Citation and Traceability for Funding Source KYC

@@ -3,10 +3,11 @@ title: Forms and User Interaction for Modern Apprenticeships and Employer-Sponso
 slug: /en/industry/education-d007-c031-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Forms | Review
-meta_description: Apprenticeships: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms for Apprenticeship Exception Tracing
+meta_description: Field conflicts across school-enterprise agreements and mentoring records, FastGPT formInput and userSelect trade-offs, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Class Management, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Modern Apprenticeships and Employer-Sponsored Classes: Trace Exceptions and Review Results

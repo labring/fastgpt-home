@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Vocational College Curriculum Planning: Mai
 slug: /en/industry/education-d005-c029-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Vector Indexes | Versions
-meta_description: Vocational Curricula: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Index Maintenance for Versioned Talent Plans
+meta_description: Engineering guide for FastGPT vector indexing of versioned talent development plans: cross-document field conflicts, training queue boundaries, index state.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Versioned Talent Development Plan Indexing, FastGPT Vector Indexing, defaultToken, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for Vocational College Curriculum Planning: Maintain Document Versions and Changes

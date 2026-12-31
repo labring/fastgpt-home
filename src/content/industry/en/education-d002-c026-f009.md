@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Degree Awards and Certificate Information Repo
 slug: /en/industry/education-d002-c026-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Tool Calls | Checks
-meta_description: Degree Certificates: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calls for Degree Conferral Verification
+meta_description: Field conflict resolution and drift localization across heterogeneous degree conferral records using FastGPT tool calls, sandboxed OCR plugins.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Cross-Source Degree Conferral Verification with Tool, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Degree Awards and Certificate Information Reporting: Compare Documents and Locate Differences

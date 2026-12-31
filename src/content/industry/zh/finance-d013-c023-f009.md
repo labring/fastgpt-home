@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c023-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 军工电子融资日报的引用来源与溯源
-meta_description: 军工电子融资日报的引用来源与溯源：军工电子融资日报的引用来源与溯源，涵盖配置与验证建议
-keywords: 军工电子、融资日报、引用来源与溯源
+meta_title: 军工电子融资日报：FastGPT引用溯源
+meta_description: 解析国防科工局公告、军工集团财报、元器件参数与招投标文件的跨源冲突，结合FastGPT引用裁剪、条数配比及空引用阻断，给出日志核验与回归路径。
+keywords: FastGPT, 军工电子, 融资日报, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

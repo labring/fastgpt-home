@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c122-f001
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Joint-Stock Bank
-meta_description: HTTP Interfaces and External Systems for Joint-Stock Bank Yield Rates
+meta_title: FastGPT HTTP Node Architecture for Joint-Stock Bank Yield
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Joint-Stock Bank Yield Reporting Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Joint-Stock Bank Yield Rates

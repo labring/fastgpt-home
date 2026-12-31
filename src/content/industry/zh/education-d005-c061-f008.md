@@ -3,10 +3,11 @@ title: 科研成果登记与知识产权管理的资料版本与变更维护：�
 slug: /zh/industry/education-d005-c061-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 科研成果登记与知识产权管理｜工作流·版本维护
-meta_description: 围绕科研成果登记与知识产权管理的资料版本与变更维护，说明工作流编排的配置前提与核对动作，结合成果登记表、专利交底书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研成果登记与知：工作流编排实操
+meta_description: 聚焦成果登记表、专利交底书等单据的权属冲突与版本维护，剖析FastGPT工作流编排中variables类型契约，详解工作流编排参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研成果登记与知识产权管理, 资料版本与变更维护, FastGPT工作流编排, variables, formInputResult
 ---
 
 # 科研成果登记与知识产权管理的资料版本与变更维护：工作流编排

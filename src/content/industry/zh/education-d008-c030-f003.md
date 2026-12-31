@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的授权访问与对外服务：分享与�
 slug: /zh/industry/education-d008-c030-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜分享嵌入·授权访问
-meta_description: 围绕职业学校学生实习管理的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业学校实习管理分享嵌入：FastGPT授权访问与单据防泄密
+meta_description: 实习协议与日志跨表核对易错，FastGPT分享嵌入需权衡免登录便利与底稿防泄密，用shareId与customUid约束QPM及原文暴露，结合日志报文定位异常。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 职业学校学生实习管理的授权访问与对外服务：分享与嵌入

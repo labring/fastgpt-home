@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c036-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 半导体投研知识库建设的上下文与 token
-meta_description: 半导体投研知识库建设的上下文与 token：半导体投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 半导体、投研知识库建设与治理、上下文与 token
+meta_title: 半导体投研知识库建设治理：FastGPT上下文与Token
+meta_description: 聚焦工艺规范、EDA网表、供需报告与券商研报的混排、口径、主体冲突，拆解FastGPT引用预算、历史消息与回复长度的截断权衡及日志回归方法。
+keywords: FastGPT, 半导体, 投研知识库建设与治理, FastGPT上下文与Token, messages, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

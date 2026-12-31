@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Vocational College Curriculum Pla
 slug: /en/industry/education-d001-c029-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Model Setup | Evidence
-meta_description: Vocational Curricula: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Access for Talent-Training Programs
+meta_description: Field conflicts across scanned enterprise surveys, course standards, and practice plans; FastGPT model-role binding, context-window limits, index rebuilds.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Talent-Training Program Authoring, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Vocational College Curriculum Planning: Find Supporting Evidence

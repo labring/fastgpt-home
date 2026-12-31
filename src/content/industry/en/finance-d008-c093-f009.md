@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c093-f009
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Cited Sources and Traceability for Game Intelligence Due
-meta_description: Cited Sources and Traceability for Game Intelligence Due Diligence Reports
+meta_title: FastGPT Citation Traceability for Game Due Diligence
+meta_description: FastGPT citation architecture for game due diligence: cross-source field conflicts, quote array traceability, parameter trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Game Due Diligence Reports, FastGPT Citation Traceability, detail, responseData, enterprise RAG
 ---
 
 # Cited Sources and Traceability for Game Intelligence Due Diligence Reports

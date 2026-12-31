@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Vocational College Skills Competition Organ
 slug: /en/industry/education-d001-c033-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Vector Indexes | Evidence
-meta_description: Skills Competitions: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Competition Rule Retrieval
+meta_description: Chunking, multi-vector mapping, and index state verification in FastGPT for cross-page rule tables, heterogeneous scoring fields.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Compliance Retrieval, FastGPT Vector Indexing, defaultToken, maxToken, enterprise RAG
 ---
 
 # Vector Models and Indexes for Vocational College Skills Competition Organization: Find Supporting Evidence

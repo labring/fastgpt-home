@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Enterprise Employee Skills Assessme
 slug: /en/industry/education-d010-c035-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Citations | Operations
-meta_description: Employee Skills: review citations for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Skills Evaluation
+meta_description: FastGPT cross-table field conflicts, quoteList provenance, quoteMaxToken trimming, similarity filtering, and runtime verification for enterprise skills evaluation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Skills Evaluation, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Enterprise Employee Skills Assessment: Coordinate Operations and Application Handover

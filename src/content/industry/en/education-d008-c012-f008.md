@@ -3,10 +3,11 @@ title: Workflow Orchestration for District Teaching Research and Classroom Revie
 slug: /en/industry/education-d008-c012-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Workflows | Access
-meta_description: Teaching Reviews: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Teaching-Research Records
+meta_description: FastGPT field conflicts across teaching-research documents, DAG suspension and variable type contracts, node-level engineering checks, and log-based regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching-Research Workflows in FastGPT, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for District Teaching Research and Classroom Reviews: Manage Authorized Access and External Services

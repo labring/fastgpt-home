@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c124-f011
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Automated Equipment
-meta_description: Document Parsing and Chunking for Automated Equipment Research Report Retrieval
+meta_title: FastGPT Document Chunking for Industrial Equipment Research
+meta_description: Production guide for FastGPT document parsing, chunking, and index state handling for industrial equipment research workflows. Covers non-standard data.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Equipment Research Retrieval on FastGPT, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Automated Equipment Research Report Retrieval

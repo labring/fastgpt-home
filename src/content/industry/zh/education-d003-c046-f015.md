@@ -3,10 +3,11 @@ title: 自费出国留学申请服务的问答受理与缺项补问：知识库�
 slug: /zh/industry/education-d003-c046-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 自费出国留学申请服务｜知识检索·缺项补问
-meta_description: 围绕自费出国留学申请服务的问答受理与缺项补问，说明知识库检索与召回的配置前提与核对动作，结合留学服务合同、学校申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自费出国留学申请服务：问答受理缺项知识库召回
+meta_description: 面向留学中介顾问与文书老师，拆解FastGPT学校申请表、个人陈述与签证材料清单在知识库检索召回中的字段冲突与脏数据，给出searchMode、similarity。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自费出国留学申请服务, 问答受理与缺项补问, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 自费出国留学申请服务的问答受理与缺项补问：知识库检索与召回

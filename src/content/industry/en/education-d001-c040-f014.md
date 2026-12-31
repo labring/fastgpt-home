@@ -3,10 +3,11 @@ title: Model Integration and Configuration for New Employee Onboarding and Train
 slug: /en/industry/education-d001-c040-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Model Setup | Evidence
-meta_description: Employee Onboarding: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Configuration for Onboarding Training Evidence
+meta_description: Field conflicts across onboarding documents, five model role bindings, gateway parameter constraints, and log-driven regression verification for FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Training Evidence Retrieval, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for New Employee Onboarding and Training: Find Supporting Evidence

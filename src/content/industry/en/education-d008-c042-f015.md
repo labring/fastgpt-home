@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Corporate Sales and Product Training: Manage
 slug: /en/industry/education-d008-c042-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Retrieval | Access
-meta_description: Sales Training: review retrieval for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for Enterprise Sales Product Training
+meta_description: FastGPT retrieval architecture for sales product training: cross-source field conflicts, multi-route recall with RRF and re-ranking, tenant isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Corporate Sales and Product Training: Manage Authorized Access and External Services

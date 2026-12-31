@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的授权访问与对外服务：�
 slug: /zh/industry/education-d008-c027-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜分享嵌入·授权访问
-meta_description: 围绕高校就业签约与毕业去向统计的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校就业签约与毕：分享与嵌入实操
+meta_description: 聚焦就业协议书与去向登记表的多源核验痛点，拆解FastGPT分享链接的shareId、customUid与QPM配额制约，给出免登录嵌入下敏感底稿防泄密的日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 高校就业签约与毕业去向统计的授权访问与对外服务：分享与嵌入

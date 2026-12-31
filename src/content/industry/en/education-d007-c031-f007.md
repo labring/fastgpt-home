@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Modern Apprenticeships and Empl
 slug: /en/industry/education-d007-c031-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Chat Records | Review
-meta_description: Apprenticeships: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Trails for Apprenticeship Review
+meta_description: Cross-table field conflicts, chatId pagination limits, and dedicated log-store isolation for FastGPT audit trails, with field-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Class Programs, FastGPT Chat Log Auditing, chatId, total, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Modern Apprenticeships and Employer-Sponsored Classes: Trace Exceptions and Review Results

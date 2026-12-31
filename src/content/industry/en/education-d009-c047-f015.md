@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Pre-Departure Training and Overseas Safety: 
 slug: /en/industry/education-d009-c047-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Retrieval | Multilingual
-meta_description: Study Abroad Safety: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multilingual Pre-Departure Retrieval Architecture
+meta_description: FastGPT retrieval design for multilingual pre-departure documents: cross-table conflicts, terminology gaps, multi-path recall merging, budget trimming.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Pre-Departure Document Retrieval and Recall, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Pre-Departure Training and Overseas Safety: Handle Multilingual Materials and Terminology

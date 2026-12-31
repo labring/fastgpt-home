@@ -3,10 +3,11 @@ title: HTTP Integrations for Off-Campus Training Registration and Compliance: Ha
 slug: /en/industry/education-d003-c045-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | HTTP | Intake
-meta_description: Training Compliance: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Q&A Intake and Missing-Item Follow-Up
+meta_description: FastGPT workflow design for training compliance Q&A intake: HTTP node parameter trade-offs, cross-document reconciliation, false-success detection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Off-Campus Training Compliance Filing, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Off-Campus Training Registration and Compliance: Handle Questions and Collect Missing Information

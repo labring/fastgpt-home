@@ -3,10 +3,11 @@ title: 研究生培养过程管理的业务依据查询：模型接入与配置
 slug: /zh/industry/education-d001-c025-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜模型配置·依据查询
-meta_description: 围绕研究生培养过程管理的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生培养过程管理业务依据查询：FastGPT模型接入配置
+meta_description: 聚焦培养计划、开题报告与中期考核表的跨单据核对，剖析FastGPT五类模型绑定与maxContext、toolChoice参数权衡，给出私有化部署排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 研究生培养过程管理的业务依据查询：模型接入与配置

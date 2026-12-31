@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的异常追溯与人工复核：表单与交�
 slug: /zh/industry/education-d007-c011-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜表单交互·异常追溯
-meta_description: 围绕中小学考试命题阅卷的异常追溯与人工复核，说明表单与交互的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学命题阅卷异常追溯表单交互与FastGPT工作流挂起恢复
+meta_description: 聚焦双向细目表与评分细则跨表冲突，拆解FastGPTformInput挂起恢复与formInputResult传递边界，给出代码沙盒校验与日志报文核验的工程排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 异常追溯与人工复核, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 中小学考试命题阅卷的异常追溯与人工复核：表单与交互

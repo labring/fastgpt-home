@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c087-f012
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Auto Parts Yield Rate
-meta_description: Model Access and Configuration for Auto Parts Yield Rate Daily Reporting
+meta_title: FastGPT Architecture Guide: Automotive Component Yield
+meta_description: Covers FastGPT model configuration for Architecture Guide, detailing maxContext and maxTokens trade-offs, deployment boundaries, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Architecture Guide, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Auto Parts Yield Rate Daily Reporting

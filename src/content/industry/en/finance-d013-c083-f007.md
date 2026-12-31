@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c083-f007
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Water Utility Financing Daily
-meta_description: Workflow Orchestration for Water Utility Financing Daily Reports
+meta_title: FastGPT Workflow Orchestration for Water Utility Financing
+meta_description: Production architecture for FastGPT water financing daily workflows, covering heterogeneous SCADA and project document conflict handling, DAG scheduling.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Water Utility Financing Daily Report Workflow, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Water Utility Financing Daily Reports

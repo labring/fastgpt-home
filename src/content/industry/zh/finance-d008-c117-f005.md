@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c117-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 纺织制造智能尽调报告的多轮对话与提示词
-meta_description: 纺织制造智能尽调报告的多轮对话与提示词：纺织制造智能尽调报告的多轮对话与提示词，涵盖配置与验证建议
-keywords: 纺织制造、智能尽调报告、多轮对话与提示词
+meta_title: 纺织制造智能尽调报告：FastGPT多轮对话编排
+meta_description: 拆解报关单跨页表头、协会月报错位、纺企公告库存口径冲突等脏数据，结合FastGPTchatId记忆截取、variables主键固化与maxContext权衡，给出日志排障与回归核验路径。
+keywords: FastGPT, 纺织制造, 智能尽调报告, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

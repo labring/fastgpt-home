@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c020-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 兵器装备收益率的工具调用与插件
-meta_description: 兵器装备收益率的工具调用与插件：兵器装备收益率的工具调用与插件，涵盖配置与验证建议
-keywords: 兵器装备、收益率与行情日报播报、工具调用与插件
+meta_title: 兵器装备收益率行情日报播报：FastGPT工具调用插件
+meta_description: 围绕军工年报、定型公报与招标公告的型号错配、跨页表头和废止条款问题，拆解FastGPT工具调用链路、必填参数约束、动态鉴权与沙盒边界，并给出日志排障和回归核验方法。
+keywords: FastGPT, 兵器装备, 收益率与行情日报播报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

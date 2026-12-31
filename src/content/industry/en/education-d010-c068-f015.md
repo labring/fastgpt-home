@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Journal Review, Proofreading and Editorial Q
 slug: /en/industry/education-d010-c068-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Retrieval | Operations
-meta_description: Journal Editing: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Journal Review and Editorial Quality
+meta_description: Field conflicts across review sheets and proofs, multi-route recall parameter trade-offs in FastGPT, and log-level verification for production handover.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Three-Stage Review and Editorial Quality Operations, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Journal Review, Proofreading and Editorial Quality: Coordinate Operations and Application Handover

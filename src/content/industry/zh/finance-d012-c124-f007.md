@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c124-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 自动化设备营销内容的工作流编排
-meta_description: 自动化设备营销内容的工作流编排：自动化设备营销内容的工作流编排，涵盖配置与验证建议
-keywords: 自动化设备、营销内容与获客、工作流编排
+meta_title: 自动化设备营销内容获客：FastGPT工作流编排
+meta_description: 面向设备投研与供应链金融场景，拆解产品手册、专利、标准、报价及研报的跨页脏数据治理，说明FastGPT DAG状态契约、交互挂起与日志回归排障方法。
+keywords: FastGPT, 自动化设备, 营销内容与获客, FastGPT工作流编排, selectResult, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的业务依据查询：模型接入与�
 slug: /zh/industry/education-d001-c017-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜模型配置·依据查询
-meta_description: 围绕本科专业设置与动态调整的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT本科专业设置与动：模型接入配置实操
+meta_description: 聚焦专业设置申请表与专家论证意见的多源核对，拆解FastGPT五类模型绑定与参数权衡，给出私有化部署下日志排障与回归验证路径，详解模型接入与配置参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 业务依据查询, FastGPT模型接入配置, maxContext, quoteMaxToken
 ---
 
 # 本科专业设置与动态调整的业务依据查询：模型接入与配置

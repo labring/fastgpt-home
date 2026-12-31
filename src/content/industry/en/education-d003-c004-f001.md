@@ -3,10 +3,11 @@ title: HTTP Integrations for Kindergarten and Family Communication: Handle Quest
 slug: /en/industry/education-d003-c004-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | HTTP | Intake
-meta_description: Family Communication: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Q&A Intake and Missing-Item Follow-Up
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing responseData constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Kindergarten and Family Communication: Handle Questions and Collect Missing Information

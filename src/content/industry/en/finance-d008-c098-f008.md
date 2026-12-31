@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c098-f008
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Coal Chemical Industry
-meta_description: Tool Calling and Plugins for Coal Chemical Industry Intelligent Due Diligence Reports
+meta_title: FastGPT Tool Calling and Plugin Architecture for Coal
+meta_description: Production FastGPT architecture guide for coal chemical due diligence: covers heterogeneous document field drift, functionCall tool routing, dynamic auth.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coal Chemical Industry Intelligent Due Diligence, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Coal Chemical Industry Intelligent Due Diligence Reports

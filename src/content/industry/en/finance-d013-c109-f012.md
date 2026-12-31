@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c109-f012
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Electronic Component
-meta_description: Model Access and Configuration for Electronic Component Financing Daily Reports
+meta_title: FastGPT Model Integration and Configuration for Electronic
+meta_description: Production-grade FastGPT architecture for electronic component financing daily reports: resolve cross-datasheet field conflicts, bind model roles.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Electronic Component Financing Daily Reports, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Electronic Component Financing Daily Reports

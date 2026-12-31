@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c059-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工业金属融资日报的HTTP 接口与外部系统
-meta_description: 工业金属融资日报的HTTP 接口与外部系统：工业金属融资日报的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 工业金属、融资日报、HTTP 接口与外部系统
+meta_title: 工业金属融资日报：FastGPTHTTP接口集成
+meta_description: 聚焦期货行情、现货日报、协会供需报告与矿企公告，拆解FastGPT品级口径错位、跨页脏数据及HTTP假成功、超时分页、鉴权幂等等集成难题。
+keywords: FastGPT, 工业金属, 融资日报, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

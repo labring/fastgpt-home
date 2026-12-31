@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c127-f005
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Aerospace
-meta_description: Multi-turn Dialogue and Prompt Engineering for Aerospace Equipment Financing Daily Reports
+meta_title: FastGPT Multi-Turn Context Architecture for Aviation
+meta_description: Engineering guide to FastGPT multi-turn context, prompt assembly, and runtime verification for aviation equipment financing daily reports.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Aviation Equipment Financing Daily Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Aerospace Equipment Financing Daily Reports

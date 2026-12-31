@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c104-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 玻璃智能尽调报告的文档解析与分块
-meta_description: 玻璃智能尽调报告的文档解析与分块：玻璃智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 玻璃、智能尽调报告、文档解析与分块
+meta_title: 玻璃智能尽调报告：FastGPT文档解析分块
+meta_description: 聚焦浮法玻璃产能表、价格日报、光伏研报与订单表的跨页表头、单位冲突、印章遮挡及口径错位，拆解FastGPT分块参数权衡、三态索引链路与日志排障验证。
+keywords: FastGPT, 玻璃, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

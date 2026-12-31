@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c111-f015
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of Livestock and Poultry Breeding
-meta_description: Deployment and Upgrade of Livestock and Poultry Breeding Research Report Retrieval
+meta_title: FastGPT Deployment and Upgrade for Livestock Research
+meta_description: Production-grade FastGPT architecture guide for livestock research retrieval, covering data normalization, private cluster upgrades, runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Livestock Research Report Retrieval, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade of Livestock and Poultry Breeding Research Report Retrieval

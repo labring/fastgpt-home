@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c011-f008
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Snack Food Intelligent Due
-meta_description: Tool Calling and Plugins for Snack Food Intelligent Due Diligence Reports
+meta_title: FastGPT Tool Calling & Plugins for Multi-Source Snack Food
+meta_description: Production-grade FastGPT architecture guide covering non-standard multi-source due diligence document parsing, tool trigger chains, dynamic authentication.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Source Snack Food Due Diligence Reporting, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Snack Food Intelligent Due Diligence Reports

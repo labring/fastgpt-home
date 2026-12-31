@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c122-f011
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Joint-Stock Bank
-meta_description: Document Parsing and Chunking for Joint-Stock Bank Intelligent Due Diligence Reports
+meta_title: FastGPT Document Chunking for Smart Due Diligence Reports
+meta_description: Production FastGPT architecture guide for joint-stock bank due diligence: multi-source document parsing, chunk parameter tradeoffs, state validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Smart Due Diligence Reports in Joint-Stock Commercial, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Joint-Stock Bank Intelligent Due Diligence Reports

@@ -3,10 +3,11 @@ title: 中小学学籍建立与异动的材料核对与差异定位：文档解�
 slug: /zh/industry/education-d002-c007-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学学籍建立与异动｜文档解析·材料核对
-meta_description: 围绕中小学学籍建立与异动的材料核对与差异定位，说明文档解析与分块的配置前提与核对动作，结合学籍档案、转学申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学学籍建立与异动：材料核对差异文档解析分块
+meta_description: 聚焦学籍档案、转学申请等单据的跨表冲突与扫描印章非标格式，拆解FastGPT分块参数与三态索引的制约关系，给出日志定位与回归验证的工程路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学学籍建立与异动, 材料核对与差异定位, FastGPT文档解析分块, trainingType, indexing
 ---
 
 # 中小学学籍建立与异动的材料核对与差异定位：文档解析与分块

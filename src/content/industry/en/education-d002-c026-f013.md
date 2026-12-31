@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Degree Awards and Certificate Informat
 slug: /en/industry/education-d002-c026-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Permissions | Checks
-meta_description: Degree Certificates: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RBAC Data Isolation for Degree Material
+meta_description: FastGPT field conflicts across heterogeneous degree documents, team-space isolation via teamId and tmbId, file-level filtering boundaries, and log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Material Reconciliation and Discrepancy Localization, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Degree Awards and Certificate Information Reporting: Compare Documents and Locate Differences

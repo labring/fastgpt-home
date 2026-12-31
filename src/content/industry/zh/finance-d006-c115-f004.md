@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c115-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 种植业投研知识库建设的向量模型与索引
-meta_description: 种植业投研知识库建设的向量模型与索引：种植业投研知识库建设的向量模型与索引，涵盖配置与验证建议
-keywords: 种植业、投研知识库建设与治理、向量模型与索引
+meta_title: 种植业投研知识库建设治理：FastGPT向量索引
+meta_description: 针对农情周报跨页表头、地方报送扫描件、种业年报品种名混用与期货库存时间戳错位，拆解FastGPT分块参数与向量库连接边界，给出日志定位与回归核验路径。
+keywords: FastGPT, 种植业, 投研知识库建设与治理, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Training Provider Scheduling and Lesson Record
 slug: /en/industry/education-d006-c044-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Workflows | Progress
-meta_description: Training Schedules: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Scheduling Reconciliation
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing responseData constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling and Lesson-Consumption Reconciliation, FastGPT Workflow Orchestration, responseData, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Training Provider Scheduling and Lesson Records: Track Progress and Check Statistics

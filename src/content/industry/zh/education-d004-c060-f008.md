@@ -3,10 +3,11 @@ title: 科研项目年度进展与验收的材料起草与责任交接：工作�
 slug: /zh/industry/education-d004-c060-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目年度进展与验收｜工作流·起草交接
-meta_description: 围绕科研项目年度进展与验收的材料起草与责任交接，说明工作流编排的配置前提与核对动作，结合年度进展报告、中期检查材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目年度进展与验收：材料起草责任工作流编排
+meta_description: 聚焦年度进展报告与验收材料起草，剖析多源异构单据核对痛点，拆解FastGPT工作流节点参数契约与交互挂起机制，给出日志定位与回归验证的工程路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目年度进展与验收, 材料起草与责任交接, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 科研项目年度进展与验收的材料起草与责任交接：工作流编排

@@ -3,10 +3,11 @@ title: HTTP Integrations for College Admissions Health Examination Organization:
 slug: /en/industry/education-d003-c053-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | HTTP | Intake
-meta_description: Admissions Health Exams: review HTTP for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Node: Medical Exam Q&A Integration
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Medical Examination Q&A, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for College Admissions Health Examination Organization: Handle Questions and Collect Missing Information

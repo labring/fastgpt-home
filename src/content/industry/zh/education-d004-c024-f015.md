@@ -3,10 +3,11 @@ title: 研究生招生复试录取的材料起草与责任交接：知识库检�
 slug: /zh/industry/education-d004-c024-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生招生复试录取｜知识检索·起草交接
-meta_description: 围绕研究生招生复试录取的材料起草与责任交接，说明知识库检索与召回的配置前提与核对动作，结合复试方案、考生成绩表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生招生复试录取材料起草责任交接：FastGPT知识库召回
+meta_description: 复试方案与拟录取公示跨表核验易因扫描印章、历史条款与异构时序差翻车。拆解FastGPT多路召回中searchMode、similarity，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生招生复试录取, 材料起草与责任交接, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 研究生招生复试录取的材料起草与责任交接：知识库检索与召回

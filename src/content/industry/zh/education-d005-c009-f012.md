@@ -3,10 +3,11 @@ title: 义务教育控辍保学的资料版本与变更维护：文档解析与�
 slug: /zh/industry/education-d005-c009-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 义务教育控辍保学｜文档解析·版本维护
-meta_description: 围绕义务教育控辍保学的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合辍学风险台账、劝返记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 义务教育控辍保学资料版本变更维护：FastGPT文档解析分块
+meta_description: 聚焦辍学风险台账与劝返记录的多源异构痛点，拆解FastGPT分块参数与三态索引在私有化部署中的制约，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 义务教育控辍保学, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 义务教育控辍保学的资料版本与变更维护：文档解析与分块

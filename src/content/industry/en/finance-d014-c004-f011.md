@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c004-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Specialized Equipment
-meta_description: Document Parsing and Chunking for Specialized Equipment Financial Report Analysis
+meta_title: FastGPT Document Chunking for Specialized Equipment
+meta_description: Production FastGPT architecture guide for specialized equipment financial analysis: multi-source evidence parsing, three-state indexing, chunk boundary.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Specialized Equipment Financial Analysis, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Specialized Equipment Financial Report Analysis

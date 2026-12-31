@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c011-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 休闲食品融资日报的知识库检索与召回
-meta_description: 休闲食品融资日报的知识库检索与召回：休闲食品融资日报的知识库检索与召回，涵盖配置与验证建议
-keywords: 休闲食品、融资日报、知识库检索与召回
+meta_title: 休闲食品融资日报：FastGPT知识库召回
+meta_description: 围绕产销报告、报价表、电商脱敏数据与上市公司公告，解析SKU错配、口径冲突和时序错位下的FastGPT检索链路、参数裁剪及日志回归方法。
+keywords: FastGPT, 休闲食品, 融资日报, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

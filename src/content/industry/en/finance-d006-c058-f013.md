@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c058-f013
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Minor Metals
-meta_description: Knowledge Base Retrieval and Recall for Minor Metals Investment Research Knowledge Base Construction
+meta_title: FastGPT Retrieval and Recall for Minor Metals Investment
+meta_description: Production FastGPT retrieval design for minor metals investment research, covering heterogeneous data conflicts, hybrid recall execution boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Minor Metals Investment Research Knowledge Bases, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Minor Metals Investment Research Knowledge Base Construction

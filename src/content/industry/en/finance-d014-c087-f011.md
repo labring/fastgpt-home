@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c087-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Automotive Parts
-meta_description: Document Parsing and Chunking for Automotive Parts Financial Report Analysis
+meta_title: FastGPT Document Chunking for Automotive Component Earnings
+meta_description: Covers cross-page table parsing, seal-obscured scan handling, patent term alignment, FastGPT index state machine boundaries, and runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automotive Component Earnings Report Analysis, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Automotive Parts Financial Report Analysis

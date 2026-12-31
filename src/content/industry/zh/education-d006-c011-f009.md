@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的进度记录与统计核对：工具调用�
 slug: /zh/industry/education-d006-c011-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜工具调用·进度核对
-meta_description: 围绕中小学考试命题阅卷的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学考试命题阅卷：进度记录统计工具调用插件
+meta_description: 聚焦双向细目表与评分细则的跨单据核对，剖析FastGPT工具描述语义撞车抑制、必填主键双锁追问策略及OpenSandbox沙盒额度边界，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 进度记录与统计核对, FastGPT工具调用插件, functionCall, variables
 ---
 
 # 中小学考试命题阅卷的进度记录与统计核对：工具调用与插件

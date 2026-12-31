@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的资料版本与变更维护：文档解�
 slug: /zh/industry/education-d005-c030-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜文档解析·版本维护
-meta_description: 围绕职业学校学生实习管理的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业学校学生实习管理：资料版本变更文档解析分块
+meta_description: 聚焦实习协议扫描印章、跨页表格与日志定位字段，剖析分块切分器与分块长度在FastGPT三态流转中的制约，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 资料版本与变更维护, FastGPT文档解析分块, chunkSize, indexing
 ---
 
 # 职业学校学生实习管理的资料版本与变更维护：文档解析与分块

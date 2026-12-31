@@ -3,10 +3,11 @@ title: 科研项目年度进展与验收的进度记录与统计核对：工具�
 slug: /zh/industry/education-d006-c060-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目年度进展与验收｜工具调用·进度核对
-meta_description: 围绕科研项目年度进展与验收的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合年度进展报告、中期检查材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目年度进展：工具调用插件实操
+meta_description: 聚焦年度进展报告与成果清单的跨表核对，拆解FastGPT工具调用节点中toolChoice与functionCall的语义约束，详解工具调用与插件参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目年度进展与验收, 进度记录与统计核对, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 科研项目年度进展与验收的进度记录与统计核对：工具调用与插件

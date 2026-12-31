@@ -4,11 +4,12 @@ slug: /en/industry/finance-d010-c116-f008
 page_type: Industry scenario page
 article_section: Bidding and Tender Reports
 is_part_of: FastGPT Tech Center
-meta_title: Tool Call and Plugin for Competitor Quote Bidding
-meta_description: Tool Call and Plugin for Competitor Quote Bidding and Tender Reports
+meta_title: FastGPT Tool Calling and Plugin Architecture
+meta_description: Production FastGPT architecture for competitive bid workflows: resolve cross-source key conflicts, govern functionCall routing, enforce field constraints.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Competitive Bid Pricing Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Call and Plugin for Competitor Quote Bidding and Tender Reports

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d010-c116-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 竞对报价竞价的知识库检索与召回
-meta_description: 竞对报价竞价的知识库检索与召回：竞对报价竞价的知识库检索与召回，涵盖配置与验证建议
-keywords: 竞对报价、竞价与投标报告、知识库检索与召回
+meta_title: 竞对报价竞价投标报告：FastGPT知识库召回
+meta_description: 拆解招投标公告PDF、第三方接口与内部报价系统的字段错配、口径冲突，讲清FastGPT混合检索、重排与引用预算的权衡及日志核验路径。
+keywords: FastGPT, 竞对报价, 竞价与投标报告, FastGPT知识库召回, usingReRank, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

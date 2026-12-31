@@ -3,10 +3,11 @@ title: 中小学招生入学组织的材料核对与差异定位：权限与数�
 slug: /zh/industry/education-d002-c008-f013
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜文件权限·材料核对
-meta_description: 围绕中小学招生入学组织的材料核对与差异定位，说明权限与数据隔离的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学招生材料核对与差异定位：FastGPT权限隔离工程实践
+meta_description: 聚焦招生方案与录取名单跨表冲突，剖析FastGPT团队空间teamId/tmbId文件级鉴权与免登录窗口安全红线，给出日志报文排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 材料核对与差异定位, FastGPT权限数据隔离, teamId, tmbId
 ---
 
 # 中小学招生入学组织的材料核对与差异定位：权限与数据隔离

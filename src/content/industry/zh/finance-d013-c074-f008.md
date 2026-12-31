@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c074-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 教育服务融资日报的工具调用与插件
-meta_description: 教育服务融资日报的工具调用与插件：教育服务融资日报的工具调用与插件，涵盖配置与验证建议
-keywords: 教育服务、融资日报、工具调用与插件
+meta_title: 教育服务融资日报：FastGPT工具调用插件
+meta_description: 围绕政策文件、研报、运营报表与师资材料的多版本冲突，拆解FastGPT工作流工具调用、functionCall触发、动态鉴权与沙盒插件的参数权衡及日志排障验证。
+keywords: FastGPT, 教育服务, 融资日报, FastGPT工具调用插件, functionCall, variables
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

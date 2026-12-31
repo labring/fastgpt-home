@@ -3,10 +3,11 @@ title: 培训机构招生咨询转化的部署运维与应用交接：对话日�
 slug: /zh/industry/education-d010-c043-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构招生咨询转化｜会话记录·运维交接
-meta_description: 围绕培训机构招生咨询转化的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合招生简章、咨询记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT培训机构招生咨询转化：部署运维应用对话日志审计
+meta_description: 聚焦招生咨询多源单据冲突与脏数据，拆解FastGPT对话审计接口分页拉取、消息计量与引用溯源参数权衡，给出日志库拆分决策与线上故障报文定位核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构招生咨询转化, 部署运维与应用交接, FastGPT对话日志审计, chatId, responseChatItemId
 ---
 
 # 培训机构招生咨询转化的部署运维与应用交接：对话日志与审计

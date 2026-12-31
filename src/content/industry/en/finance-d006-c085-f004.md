@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c085-f004
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Cement Investment Research
-meta_description: Vector Models and Indexing for Cement Investment Research Knowledge Base Construction
+meta_title: FastGPT Vector Index Guide for Cement Investment Research
+meta_description: Production FastGPT architecture guide for cement research knowledge bases, covering noisy document parsing, dual-store index sync, parameter trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cement Investment Research Knowledge Bases, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Cement Investment Research Knowledge Base Construction

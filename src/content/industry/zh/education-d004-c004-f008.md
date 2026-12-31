@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的材料起草与责任交接：工作流编�
 slug: /zh/industry/education-d004-c004-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜工作流·起草交接
-meta_description: 围绕幼儿园家园共育沟通的材料起草与责任交接，说明工作流编排的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园家园共育沟通材料起草责任交接：FastGPT工作流编排
+meta_description: 聚焦家园联系册与家长反馈表的多源异构痛点，剖析FastGPT工作流编排中variables类型契约与selectResult分支路由的工程权衡，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 材料起草与责任交接, FastGPT工作流编排, responseData, selectResult
 ---
 
 # 幼儿园家园共育沟通的材料起草与责任交接：工作流编排

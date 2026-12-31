@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c004-2
 page_type: 行业作业环节页
 article_section: 证券投行
 is_part_of: FastGPT 技术中心
-meta_title: 上市公司并购重组财务顾问的复核估值、交易作价及业绩承诺假设：哪一部分能交给系统
-meta_description: 上市公司并购重组财务顾问的复核估值、交易作价及业绩承诺假设：哪一部分能交给系统：上市公司并购重组财务顾问的复核估值、交易作价及业绩承诺假设：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 上市公司并购重组财务顾问、证券投行、环节2
+meta_title: FastGPT上市公司并购重组：工作流编排实操
+meta_description: 拆解重组报告书跨页表头、评估报告印章遮挡与业绩承诺公式错位，用FastGPT的variables契约与selectResult分支路由做确定性核对，附日志排障与回归验证路径。
+keywords: FastGPT, 上市公司并购重组财务顾问, 复核估值、交易作价及业绩承诺假设, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

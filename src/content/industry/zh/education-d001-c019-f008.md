@@ -3,10 +3,11 @@ title: 选课排课与教室资源调度的业务依据查询：工作流编排
 slug: /zh/industry/education-d001-c019-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 选课排课与教室资源调度｜工作流·依据查询
-meta_description: 围绕选课排课与教室资源调度的业务依据查询，说明工作流编排的配置前提与核对动作，结合开课计划、排课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 选课排课与教室资源调度业务依据查询：FastGPT工作流编排
+meta_description: 聚焦开课计划、排课表与教室借用单的跨表冲突，剖析FastGPT工作流节点间variables契约与selectResult分支路由的稳定性边界，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 选课排课与教室资源调度, 业务依据查询, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 选课排课与教室资源调度的业务依据查询：工作流编排

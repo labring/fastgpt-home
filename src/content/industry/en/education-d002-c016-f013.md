@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for School Safety Inspections and Incident
 slug: /en/industry/education-d002-c016-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Permissions | Checks
-meta_description: Campus Safety: review permissions for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RBAC Data Isolation for Campus Safety Hazard
+meta_description: Covers FastGPT rbac data isolation in enterprise workloads, detailing teamId constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Campus Safety Hazard Material Reconciliation and Incident, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for School Safety Inspections and Incident Reporting: Compare Documents and Locate Differences

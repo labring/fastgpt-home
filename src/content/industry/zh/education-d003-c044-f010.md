@@ -3,10 +3,11 @@ title: 培训机构教务排课与消课的问答受理与缺项补问：引用�
 slug: /zh/industry/education-d003-c044-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构教务排课与消课｜引用溯源·缺项补问
-meta_description: 围绕培训机构教务排课与消课的问答受理与缺项补问，说明引用来源与溯源的配置前提与核对动作，结合课表、消课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT培训机构教务排课与消课：问答受理缺项引用溯源
+meta_description: 针对课表、消课记录与调课申请的多源冲突，拆解FastGPT检索节点quoteList输出、quoteMaxToken裁剪与limit配比，给出空引用阻断与日志核验的落地路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构教务排课与消课, 问答受理与缺项补问, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 培训机构教务排课与消课的问答受理与缺项补问：引用来源与溯源

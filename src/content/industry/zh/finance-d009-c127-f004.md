@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c127-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航空装备研报检索的向量模型与索引
-meta_description: 航空装备研报检索的向量模型与索引：航空装备研报检索的向量模型与索引，涵盖配置与验证建议
-keywords: 航空装备、研报检索与问答、向量模型与索引
+meta_title: 航空装备研报检索问答：FastGPT向量索引
+meta_description: 围绕主机厂年报、型号节点公告、军工研报与航材报价单的跨页表头、单位混用及型号别名问题，拆解FastGPTMILVUS_ADDRESS与PG_URL参数权衡与运行日志排障闭环。
+keywords: FastGPT, 航空装备, 研报检索与问答, FastGPT向量索引, MILVUS_ADDRESS, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

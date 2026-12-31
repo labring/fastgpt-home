@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Vocational College Skills Competition Organ
 slug: /en/industry/education-d009-c033-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Vector Indexes | Multilingual
-meta_description: Skills Competitions: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Models and Indexing for Competition Documents
+meta_description: Field alignment across competition regulations and registration forms constrains chunking granularity. FastGPT vector models, multi-vector mapping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competitions, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Vocational College Skills Competition Organization: Handle Multilingual Materials and Terminology

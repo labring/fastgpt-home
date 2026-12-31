@@ -3,10 +3,11 @@ title: 自费出国留学申请服务的部署运维与应用交接：知识库�
 slug: /zh/industry/education-d010-c046-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 自费出国留学申请服务｜知识检索·运维交接
-meta_description: 围绕自费出国留学申请服务的部署运维与应用交接，说明知识库检索与召回的配置前提与核对动作，结合留学服务合同、学校申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自费出国留学申请服务：部署运维应用知识库召回
+meta_description: 聚焦留学申请单据非标痛点，拆解FastGPT检索链路中searchMode、similarity、limit与quoteMaxToken的工程权衡，给出日志核验与回归验证闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自费出国留学申请服务, 部署运维与应用交接, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 自费出国留学申请服务的部署运维与应用交接：知识库检索与召回

@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c038-3
 page_type: 行业作业环节页
 article_section: 银行运营与支付
 is_part_of: FastGPT 技术中心
-meta_title: 消费者权益保护与投诉处理的跟踪重复投诉、重大投诉和整改闭环：哪一部分能交给系统
-meta_description: 消费者权益保护与投诉处理的跟踪重复投诉、重大投诉和整改闭环：哪一部分能交给系统：消费者权益保护与投诉处理的跟踪重复投诉、重大投诉和整改闭环：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 消费者权益保护与投诉处理、银行运营与支付、环节3
+meta_title: FastGPT消费者权益保护与：工作流编排实操
+meta_description: 拆解投诉工单、销售留痕与监管转办材料的字段冲突与版本错位，用FastGPT的variables契约与selectResult分支约束实现可审计的重复投诉跟踪与整改闭环。
+keywords: FastGPT, 消费者权益保护与投诉处理, 跟踪重复投诉、重大投诉和整改闭环, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

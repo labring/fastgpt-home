@@ -3,10 +3,11 @@ title: 区县教研活动与听评课的部署运维与应用交接：知识库�
 slug: /zh/industry/education-d010-c012-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 区县教研活动与听评课｜知识检索·运维交接
-meta_description: 围绕区县教研活动与听评课的部署运维与应用交接，说明知识库检索与召回的配置前提与核对动作，结合教研活动通知、听课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT区县教研活动与听评课：部署运维应用知识库召回
+meta_description: 聚焦教研活动通知、听课记录与评课纪要的跨表冲突，剖析FastGPTsearchMode、similarity、limit与quoteMaxToken的工程权衡，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 区县教研活动与听评课, 部署运维与应用交接, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 区县教研活动与听评课的部署运维与应用交接：知识库检索与召回

@@ -3,10 +3,11 @@ title: Database Connections and Operations for Public Vocational Skills Level As
 slug: /en/industry/education-d010-c034-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Databases | Operations
-meta_description: Skills Certification: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Evaluation Deployment: Database and Runtime Handover
+meta_description: FastGPT field conflicts and timing skew in evaluation records, connection pool and vector index trade-offs under DB_MAX_LINK, plus log-driven verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Evaluation, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Public Vocational Skills Level Assessment: Coordinate Operations and Application Handover

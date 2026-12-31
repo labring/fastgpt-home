@@ -3,10 +3,11 @@ title: Workflow Orchestration for National Key Research and Development Applicat
 slug: /en/industry/education-d001-c057-f008
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Workflows | Evidence
-meta_description: National R&D Grants: review workflows for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Business Basis Queries
+meta_description: FastGPT DAG orchestration for cross-document verification in national R&D proposals: state machine constraints, variable contracts, node-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Business Basis Queries in National Key R&D, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for National Key Research and Development Applications: Find Supporting Evidence

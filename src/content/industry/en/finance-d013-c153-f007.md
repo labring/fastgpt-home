@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c153-f007
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Wind Power Financing Daily
-meta_description: Workflow Orchestration for Wind Power Financing Daily Reports
+meta_title: FastGPT Workflow Orchestration for Wind Energy Financing
+meta_description: Production FastGPT DAG architecture for multi-source wind energy financing daily reports: covers cross-source schema drift, time alignment, branch state.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Wind Energy Financing Daily Reports, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Wind Power Financing Daily Reports

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d004-c073-f009
 page_type: Industry scenario page
 article_section: Compliance and Internal Policy Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Operating Procedure
-meta_description: Citation Sources and Traceability for Operating Procedure Compliance
+meta_title: FastGPT Citation Provenance for SOP Compliance
+meta_description: Engineering guide for FastGPT citation traceability, covering multi-source policy document governance, retrieval parameter boundaries, component-level checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, SOP-Compliant FastGPT Deployments, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Operating Procedure Compliance

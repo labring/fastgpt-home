@@ -3,10 +3,11 @@ title: 企业销售产品培训的资料版本与变更维护：HTTP 接口
 slug: /zh/industry/education-d005-c042-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 企业销售产品培训｜接口调用·版本维护
-meta_description: 围绕企业销售产品培训的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合产品手册、销售话术确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业销售产品培训：资料版本变更HTTP接口集成
+meta_description: 聚焦产品手册、销售话术与渠道课表的版本变更维护，剖析FastGPT工作流HTTP节点在Authorization鉴权，详解HTTP 接口与外部系统参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业销售产品培训, 资料版本与变更维护, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 企业销售产品培训的资料版本与变更维护：HTTP 接口

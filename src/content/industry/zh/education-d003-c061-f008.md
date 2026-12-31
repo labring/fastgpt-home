@@ -3,10 +3,11 @@ title: 科研成果登记与知识产权管理的问答受理与缺项补问：�
 slug: /zh/industry/education-d003-c061-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 科研成果登记与知识产权管理｜工作流·缺项补问
-meta_description: 围绕科研成果登记与知识产权管理的问答受理与缺项补问，说明工作流编排的配置前提与核对动作，结合成果登记表、专利交底书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研成果登记与知：工作流编排实操
+meta_description: 针对成果登记表与专利交底书的跨表冲突与脏数据，剖析FastGPT工作流中variables类型契约与selectResult分支路由的工程权衡，并给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研成果登记与知识产权管理, 问答受理与缺项补问, FastGPT工作流编排, variables, selectResult
 ---
 
 # 科研成果登记与知识产权管理的问答受理与缺项补问：工作流编排

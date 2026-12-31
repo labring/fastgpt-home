@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c062-f014
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Advertising and Marketing Content
-meta_description: Forms and Interactions for Advertising and Marketing Content
+meta_title: FastGPT Interactive Form Nodes for FastGPT in Financial Ad
+meta_description: Production-grade FastGPT architecture guide for financial ad marketing workflows, covering cross-platform data schema mismatch, form state machine design.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, FastGPT in Financial Ad Marketing Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and Interactions for Advertising and Marketing Content

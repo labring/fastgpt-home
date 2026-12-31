@@ -3,10 +3,11 @@ title: Workflow Orchestration for Graduate Employment Contracts and Destination 
 slug: /en/industry/education-d006-c027-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Workflows | Progress
-meta_description: Graduate Destinations: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Employment Statistics
+meta_description: FastGPT DAG orchestration for graduate employment statistics: cross-source field conflict governance, variables type contracts, suspended session routing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Employment Contract Signing and Destination Statistics, FastGPT Workflow Orchestration, formInputResult, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Graduate Employment Contracts and Destination Statistics: Track Progress and Check Statistics

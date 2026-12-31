@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c026-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 出版营销内容的向量模型与索引
-meta_description: 出版营销内容的向量模型与索引：出版营销内容的向量模型与索引，涵盖配置与验证建议。
-keywords: 出版、营销内容与获客、向量模型与索引
+meta_title: 出版营销内容获客：FastGPT向量索引
+meta_description: 围绕专著、期刊、公开投研物与内部资料，解析ISBN错配、跨页表头、结论冲突等脏数据治理，FastGPT分块参数、向量库映射、模型切换盲区及日志排障验证。
+keywords: FastGPT, 出版, 营销内容与获客, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

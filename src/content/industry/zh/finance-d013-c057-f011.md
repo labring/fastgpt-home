@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c057-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小家电融资日报的文档解析与分块
-meta_description: 小家电融资日报的文档解析与分块：小家电融资日报的文档解析与分块，涵盖配置与验证建议
-keywords: 小家电、融资日报、文档解析与分块
+meta_title: 小家电融资日报：FastGPT文档解析分块
+meta_description: 围绕产品参数、电商销售、检测认证、协会监测与券商研报，处理跨页表头、印章遮挡、SKU错位和口径冲突，结合FastGPT分块参数、索引状态与日志核验形成落地方案。
+keywords: FastGPT, 小家电, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

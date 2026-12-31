@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c031-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化学制药财报分析的文档解析与分块
-meta_description: 化学制药财报分析的文档解析与分块：化学制药财报分析的文档解析与分块，涵盖配置与验证建议
-keywords: 化学制药、财报分析与报告生成、文档解析与分块
+meta_title: 化学制药财报分析报告生成：FastGPT文档解析分块
+meta_description: 聚焦CSR、10-K/20-F、专利权利要求与药典各论，拆解FastGPT跨页表头、印章遮挡、条款并存及多源状态冲突，说明chunkSize，详解文档解析与分块参数约束与日志核验路径。
+keywords: FastGPT, 化学制药, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

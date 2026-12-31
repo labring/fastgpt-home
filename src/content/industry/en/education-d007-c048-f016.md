@@ -3,10 +3,11 @@ title: Forms and User Interaction for Sino-Foreign Education Establishment and A
 slug: /en/industry/education-d007-c048-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Forms | Review
-meta_description: Joint Education: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Filing Anomaly Tracing
+meta_description: Covers FastGPT interactive form nodes in enterprise workloads, detailing formInput constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Cross-Document Anomaly Tracing and Manual Review in, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Sino-Foreign Education Establishment and Annual Reports: Trace Exceptions and Review Results

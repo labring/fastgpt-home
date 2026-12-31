@@ -3,10 +3,11 @@ title: Workflow Orchestration for Student Discipline and Appeals: Draft Material
 slug: /en/industry/education-d004-c023-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Workflows | Handover
-meta_description: Student Appeals: review workflows for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Disciplinary Appeals
+meta_description: Engineering guide for FastGPT DAG orchestration in student disciplinary workflows: field normalization, parameter contracts, branch routing, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Document Drafting, FastGPT Workflow Orchestration, formInputResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Student Discipline and Appeals: Draft Materials and Hand Over Responsibilities

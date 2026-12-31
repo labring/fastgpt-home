@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Training Provider Scheduling and Lesson Rec
 slug: /en/industry/education-d001-c044-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Vector Indexes | Evidence
-meta_description: Training Schedules: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Course Scheduling Records
+meta_description: Cross-table field conflicts, chunk token bounds, multi-vector mapping, and index queue verification for FastGPT retrieval over scheduling and attendance.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling and Attendance Reconciliation, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Training Provider Scheduling and Lesson Records: Find Supporting Evidence

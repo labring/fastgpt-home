@@ -4,11 +4,12 @@ slug: /en/industry/finance-d002-c054-f015
 page_type: Industry scenario page
 article_section: Unified AI Platform and Multi-App Orchestration
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of Multi-App Routing Unified AI
-meta_description: Deployment and Upgrade of Multi-App Routing Unified AI Platform
+meta_title: FastGPT Routing Deployment, Upgrade & Verification Guide
+meta_description: FastGPT covers multi-source routing field conflicts, private image dependency boundaries, release verification, and cross-version migration troubleshooting.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Deployment and Upgrade Architecture for the, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade of Multi-App Routing Unified AI Platform

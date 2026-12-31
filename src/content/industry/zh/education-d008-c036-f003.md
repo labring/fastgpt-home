@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的授权访问与对外�
 slug: /zh/industry/education-d008-c036-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜分享嵌入·授权访问
-meta_description: 围绕专业技术人员职业资格考试报名审核的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：分享与嵌入实操
+meta_description: 聚焦报名表、学历证明与工作年限证明的跨源核对，剖析FastGPT分享链接中shareId、customUid与detail暴露的权衡，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 专业技术人员职业资格考试报名审核的授权访问与对外服务：分享与

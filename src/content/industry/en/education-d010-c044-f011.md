@@ -3,10 +3,11 @@ title: Database Connections and Operations for Training Provider Scheduling and 
 slug: /en/industry/education-d010-c044-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Databases | Operations
-meta_description: Training Schedules: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment for Academic Scheduling and Attendance
+meta_description: Cross-table field conflicts, heterogeneous timing skew, FastGPT storage connection parameters, cross-database backup consistency, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling and Attendance Reconciliation, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Training Provider Scheduling and Lesson Records: Coordinate Operations and Application Handover

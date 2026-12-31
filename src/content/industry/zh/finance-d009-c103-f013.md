@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c103-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 环境监测研报检索的知识库检索与召回
-meta_description: 环境监测研报检索的知识库检索与召回：环境监测研报检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 环境监测、研报检索与问答、知识库检索与召回
+meta_title: 环境监测研报检索问答：FastGPT知识库召回
+meta_description: 面向环评报告、传感器记录、遥感影像与排放台账，解析 FastGPT 混合检索、重排阈值及引用预算权衡，结合日志报文完成排障回归，详解知识库检索与召回参数约束与日志核验路径。
+keywords: FastGPT, 环境监测, 研报检索与问答, FastGPT知识库召回, usingReRank, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

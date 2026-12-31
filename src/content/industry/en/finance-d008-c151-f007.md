@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c151-f007
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Railway and Highway Intelligent
-meta_description: Workflow Orchestration for Railway and Highway Intelligent Due Diligence Reports
+meta_title: FastGPT Workflow Orchestration for Railway and Highway
+meta_description: Production-grade FastGPT workflow architecture for multi-source railway and highway due diligence, covering cross-page table extraction, policy timeliness.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Railway and Highway Intelligent Due Diligence Reporting, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Railway and Highway Intelligent Due Diligence Reports

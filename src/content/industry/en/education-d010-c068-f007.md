@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Journal Review, Proofreading an
 slug: /en/industry/education-d010-c068-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Chat Records | Operations
-meta_description: Journal Editing: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Chat Log Auditing for Three-Stage Editorial Review
+meta_description: Covers FastGPT chat log auditing in enterprise workloads, detailing chatId constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Three-Stage Editorial Review and Proofreading Quality Control, FastGPT Chat Log Auditing, chatId, responseChatItemId, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Journal Review, Proofreading and Editorial Quality: Coordinate Operations and Application Handover

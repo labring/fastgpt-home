@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Research Ethics Review: Maintain Document V
 slug: /en/industry/education-d005-c062-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Vector Indexes | Versions
-meta_description: Research Ethics: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Index Versioning for Research Ethics Review
+meta_description: FastGPT v4.18.0 architecture guide for ethics review document versioning, vector index state flows, parameter constraints, and runtime verification checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review Document Workflows, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Research Ethics Review: Maintain Document Versions and Changes

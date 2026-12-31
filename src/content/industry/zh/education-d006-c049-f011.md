@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的进度记录与统计核对：数据�
 slug: /zh/industry/education-d006-c049-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜部署连接·进度核对
-meta_description: 围绕国际学生招生与学籍管理的进度记录与统计核对，说明数据库与运维的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 国际学生招生学籍管理数据库运维与FastGPT参数调优
+meta_description: 聚焦国际学生招生学籍管理中的护照签证、录取通知书与学籍异动表核对，剖析FastGPT私有化部署下MONGODB_URI与PG_URL的存储拆分，详解数据库与运维参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 进度记录与统计核对, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 国际学生招生与学籍管理的进度记录与统计核对：数据库与运维

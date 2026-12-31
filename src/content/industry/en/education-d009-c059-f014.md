@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Research Budget Adjustments and R
 slug: /en/industry/education-d009-c059-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Model Setup | Multilingual
-meta_description: Research Finance: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Grant Budget Reconciliation
+meta_description: Field-level conflicts, non-standard receipts, and model routing constraints for FastGPT deployments reconciling grant budget adjustments with reimbursement.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Source Grant Budget Adjustment and Reimbursement Reconciliat, FastGPT Model Configuration, maxContext, pricing.tiers, enterprise RAG
 ---
 
 # Model Integration and Configuration for Research Budget Adjustments and Reimbursement: Handle Multilingual Materials and Terminology

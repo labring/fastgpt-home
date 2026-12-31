@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的异常追溯与人工复核：表�
 slug: /zh/industry/education-d007-c006-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜表单交互·异常追溯
-meta_description: 围绕幼儿园办园行为与质量自评的异常追溯与人工复核，说明表单与交互的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园办园行为与：表单交互编排实操
+meta_description: 聚焦幼儿园自评报告与问题清单的跨表冲突，剖析FastGPT表单节点formInput与formInputResult的校验边界，给出代码沙盒与HTTP查验的排障路径及回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 异常追溯与人工复核, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 幼儿园办园行为与质量自评的异常追溯与人工复核：表单与交互

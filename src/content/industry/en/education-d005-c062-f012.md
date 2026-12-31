@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Research Ethics Review: Maintain Docume
 slug: /en/industry/education-d005-c062-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Parsing | Versions
-meta_description: Research Ethics: review parsing for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Ethics Review Document Chunking and Index States
+meta_description: Heterogeneous ethics review documents demand precise chunking and index-state control in FastGPT. Covers cross-page tables, scanned approvals.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Research Ethics Review: Maintain Document Versions and Changes

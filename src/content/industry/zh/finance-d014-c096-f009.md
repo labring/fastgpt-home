@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c096-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 焦炭财报分析的引用来源与溯源
-meta_description: 焦炭财报分析的引用来源与溯源：焦炭财报分析的引用来源与溯源，涵盖配置与验证建议。
-keywords: 焦炭、财报分析与报告生成、引用来源与溯源
+meta_title: 焦炭财报分析报告生成：FastGPT引用溯源
+meta_description: 围绕焦炭交割结算单、港口报价单、钢厂采购台账与协会调研表，解析跨页表头、印章遮挡、品级口径和时间戳错位下的FastGPT引用参数权衡、空引用阻断及日志核验。
+keywords: FastGPT, 焦炭, 财报分析与报告生成, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

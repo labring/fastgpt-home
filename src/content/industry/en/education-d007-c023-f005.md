@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Student Discipline and Appeals: T
 slug: /en/industry/education-d007-c023-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Conversation | Review
-meta_description: Student Appeals: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Student Disciplinary
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing messages constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Processing, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Student Discipline and Appeals: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten Healthcare and Meal Management: F
 slug: /en/industry/education-d001-c003-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Workflows | Evidence
-meta_description: Child Health and Meals: review workflows for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Kindergarten Health
+meta_description: Field-level contract design for FastGPT DAG workflows over kindergarten meal-retention, disinfection, and health ledgers: variable typing, branch routing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Meal-Management Evidence Queries, FastGPT Workflow Orchestration, formInputResult, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten Healthcare and Meal Management: Find Supporting Evidence

@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的进度记录与统计核对：工具调�
 slug: /zh/industry/education-d006-c051-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜工具调用·进度核对
-meta_description: 围绕普通高考报名资格审核的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高考报名资格审核：进度记录统计工具调用插件
+meta_description: 聚焦高考报名表、户籍学籍证明等单据的跨表冲突与脏数据，剖析FastGPT工具调用节点中functionCall触发、toolChoice约束与OpenSandbox沙盒边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 进度记录与统计核对, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 普通高考报名资格审核的进度记录与统计核对：工具调用与插件

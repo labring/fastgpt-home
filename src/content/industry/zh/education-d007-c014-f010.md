@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的异常追溯与人工复核：引用来�
 slug: /zh/industry/education-d007-c014-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜引用溯源·异常追溯
-meta_description: 围绕学校德育与班主任工作的异常追溯与人工复核，说明引用来源与溯源的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学校德育与班主任工作异常追溯人工复核：FastGPT引用溯源
+meta_description: 针对德育处与班主任单据跨表冲突与脏数据，剖析FastGPT检索节点quoteList与quoteMaxToken权衡，给出引用为空阻断与日志核验的工程路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 异常追溯与人工复核, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 学校德育与班主任工作的异常追溯与人工复核：引用来源与溯源

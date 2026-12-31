@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c083-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水务智能尽调报告的部署与升级
-meta_description: 水务智能尽调报告的部署与升级：水务智能尽调报告的部署与升级，涵盖配置与验证建议。
-keywords: 水务、智能尽调报告、部署与升级
+meta_title: 水务智能尽调报告：FastGPT私有部署升级
+meta_description: 面向SCADA调度记录、供水台账、月报与招投标文件的字段冲突治理，拆解FastGPT私有化镜像编排、OpenSandbox与fastAgent升级约束、迁移顺序及日志回归验证方法。
+keywords: FastGPT, 水务, 智能尽调报告, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

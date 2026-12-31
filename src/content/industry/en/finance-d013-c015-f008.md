@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c015-f008
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Energy Storage Financing Daily
-meta_description: Tool Calling and Plugins for Energy Storage Financing Daily Reports
+meta_title: FastGPT Tool Calling and Plugin Architecture for Energy
+meta_description: Field conflict resolution, tool node trigger chains, private deployment auth boundaries, and runtime verification for FastGPT energy storage financing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Energy Storage Financing Daily Reports, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Energy Storage Financing Daily Reports

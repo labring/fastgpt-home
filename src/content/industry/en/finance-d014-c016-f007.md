@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c016-f007
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Photovoltaic Financial Report
-meta_description: Workflow Orchestration for Photovoltaic Financial Report Analysis
+meta_title: FastGPT PV Financial Report Workflow Architecture Guide
+meta_description: Production FastGPT workflow design for photovoltaic financial report analysis, covering cross-document field mismatch risks, DAG orchestration boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Photovoltaic Financial Report Analysis, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Photovoltaic Financial Report Analysis

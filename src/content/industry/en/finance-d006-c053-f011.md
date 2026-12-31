@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c053-f011
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Multi-Financial
-meta_description: Document Parsing and Chunking for Multi-Financial Investment Research Knowledge Base Construction
+meta_title: FastGPT Document Chunking: Enterprise Architecture Guide
+meta_description: Production engineering guide for FastGPT document parsing, chunking, and three-state indexing for regulatory filings, research reports.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Source Financial Research Knowledge Bases, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Multi-Financial Investment Research Knowledge Base Construction

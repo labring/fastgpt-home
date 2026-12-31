@@ -3,10 +3,11 @@ title: 高校招生体检组织的部署运维与应用交接：对话日志与�
 slug: /zh/industry/education-d010-c053-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜会话记录·运维交接
-meta_description: 围绕高校招生体检组织的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校招生体检组织部署运维应用交接：FastGPT对话日志审计
+meta_description: 高校招生体检电子档案与复检异议场景下，FastGPT对话审计接口按chatId分页拉取消息明细，total计量消息条目，有别于会话数，详解对话日志与审计参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 部署运维与应用交接, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 高校招生体检组织的部署运维与应用交接：对话日志与审计

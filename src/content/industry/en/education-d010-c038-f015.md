@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Continuing Education Training Hour Recogniti
 slug: /en/industry/education-d010-c038-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Retrieval | Operations
-meta_description: Continuing Education: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: Deploying and Operating FastGPT for Continuing Education
+meta_description: Covers FastGPT rag retrieval for Continuing Education Credit Validation, detailing searchMode constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing Education Credit Validation, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Continuing Education Training Hour Recognition: Coordinate Operations and Application Handover

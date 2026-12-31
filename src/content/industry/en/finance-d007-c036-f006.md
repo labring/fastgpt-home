@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c036-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Semiconductor Yield and Market Daily Report Conversation
-meta_description: Semiconductor Yield and Market Daily Report Conversation Logs and Auditing
+meta_title: FastGPT Audit Architecture for Semiconductor Yield
+meta_description: Covers FastGPT chat log auditing for Semiconductor Yield Intelligence, detailing chatId and detail trade-offs, deployment boundaries, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Semiconductor Yield Intelligence, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Semiconductor Yield and Market Daily Report Conversation Logs and Auditing

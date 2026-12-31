@@ -3,10 +3,11 @@ title: 高校招生体检组织的业务依据查询：工作流编排
 slug: /zh/industry/education-d001-c053-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜工作流·依据查询
-meta_description: 高校招生体检组织的业务依据查询落实工作流编排，核对体检表与复检申请的记录、状态与验证动作。高校招生体检组织的业务依据查询落实工作流编排，核对体检表与复检申请的记录、状态与验证动。
+meta_title: 高校招生体检工作流编排：业务依据查询与FastGPT参数约束
+meta_description: 聚焦体检表、复检申请与受限专业告知的跨表冲突，剖析FastGPT工作流中variables类型契约、selectResult分支路由与responseData回写机制。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 业务依据查询, FastGPT工作流编排, selectResult, variables
 ---
 
 # 高校招生体检组织的业务依据查询：工作流编排

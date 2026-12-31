@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c155-f013
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Feed Industry
-meta_description: Knowledge Base Retrieval and Recall for Feed Industry Research Reports
+meta_title: FastGPT Retrieval Design for Feed Research Report Workflows
+meta_description: Production-grade FastGPT retrieval architecture for feed research reports, covering heterogeneous document field conflicts, multi-path recall tuning.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Feed Industry Research Report Workflows, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Feed Industry Research Reports

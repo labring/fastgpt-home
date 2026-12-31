@@ -3,10 +3,11 @@ title: Forms and User Interaction for Kindergarten Healthcare and Meal Managemen
 slug: /en/industry/education-d004-c003-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Forms | Handover
-meta_description: Child Health and Meals: review forms for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Input Suspension, Cross-Table Field
+meta_description: Covers FastGPT interactive form nodes in enterprise workloads, detailing formInput constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Meal Records, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Kindergarten Healthcare and Meal Management: Draft Materials and Hand Over Responsibilities

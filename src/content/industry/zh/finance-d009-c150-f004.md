@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c150-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 铁矿石研报检索的向量模型与索引
-meta_description: 铁矿石研报检索的向量模型与索引：铁矿石研报检索的向量模型与索引，涵盖配置与验证建议
-keywords: 铁矿石、研报检索与问答、向量模型与索引
+meta_title: 铁矿石研报检索问答：FastGPT向量索引
+meta_description: 面向现货日报、供需周报、航运日志与持仓报告，解析FastGPT铁矿石研报检索中的脏数据治理、分块参数权衡、向量索引同步及故障回归验证方法，详解向量模型与索引参数约束与日志核验路径。
+keywords: FastGPT, 铁矿石, 研报检索与问答, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

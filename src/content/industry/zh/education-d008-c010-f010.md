@@ -3,10 +3,11 @@ title: 中小学课程表与课后服务排课的授权访问与对外服务：�
 slug: /zh/industry/education-d008-c010-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学课程表与课后服务排课｜引用溯源·授权访问
-meta_description: 围绕中小学课程表与课后服务排课的授权访问与对外服务，说明引用来源与溯源的配置前提与核对动作，结合总课表、教师任课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学课程表与课：引用溯源实操
+meta_description: 剖析总课表与课后服务单据的跨表冲突，详解FastGPT引用数组中quoteMaxToken与limit的配比权衡，给出空引用阻断与日志核验的工程路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学课程表与课后服务排课, 授权访问与对外服务, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 中小学课程表与课后服务排课的授权访问与对外服务：引用溯源

@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的部署运维与应用交接：对话�
 slug: /zh/industry/education-d010-c050-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜会话记录·运维交接
-meta_description: 围绕外籍教师聘任与课程安排的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT外籍教师聘任与课：对话日志审计实操
+meta_description: 聚焦外籍教师聘任与课程安排场景，拆解聘任合同、工作许可与课程表跨单据核对痛点，详解FastGPT对话日志接口分页参数与审计溯源机制，给出私有化部署与排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 部署运维与应用交接, FastGPT对话日志审计, chatId, total
 ---
 
 # 外籍教师聘任与课程安排的部署运维与应用交接：对话日志与审计

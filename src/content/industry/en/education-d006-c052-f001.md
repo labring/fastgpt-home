@@ -3,10 +3,11 @@ title: HTTP Integrations for College Admissions and Application Placement: Track
 slug: /en/industry/education-d006-c052-f001
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | HTTP | Progress
-meta_description: College Admissions: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Integration: Admissions Filing Reconciliation
+meta_description: FastGPT workflow HTTP nodes for provincial admissions filing: cross-document field conflicts, Authorization and pagination constraints, field-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Filing Progress Records and Statistical Reconciliation, FastGPT HTTP API Integration, responseData, customUid, enterprise RAG
 ---
 
 # HTTP Integrations for College Admissions and Application Placement: Track Progress and Check Statistics

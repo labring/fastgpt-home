@@ -3,10 +3,11 @@ title: Workflow Orchestration for Professional Qualification Exam Applications: 
 slug: /en/industry/education-d006-c036-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Workflows | Progress
-meta_description: Professional Exams: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Architecture for Exam Registration Review
+meta_description: Field normalization, DAG parameter contracts, and runtime log verification for FastGPT workflows auditing professional qualification exam registration.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration Review, FastGPT Workflow Orchestration, variables, responseData, enterprise RAG
 ---
 
 # Workflow Orchestration for Professional Qualification Exam Applications: Track Progress and Check Statistics

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c043-f009
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Commercial Real
-meta_description: Citation Sources and Traceability for Commercial Real Estate Intelligent Due Diligence Reports
+meta_title: FastGPT Citation Traceability for Commercial Real Estate
+meta_description: Production engineering guide for FastGPT citation traceability in commercial real estate due diligence: covers heterogeneous credential field conflicts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Real Estate Intelligent Due Diligence Reports, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Commercial Real Estate Intelligent Due Diligence Reports

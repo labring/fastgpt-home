@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Enrollment Changes and Graduation Eligibili
 slug: /en/industry/education-d001-c021-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Vector Indexes | Evidence
-meta_description: Graduation Eligibility: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Indexing for Academic Records and Graduation Audit
+meta_description: Heterogeneous academic records stress FastGPT chunking and multi-vector mapping. Covers defaultToken and maxToken trade-offs, parsed and indexed queue.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Status Change and Graduation Eligibility Review, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Enrollment Changes and Graduation Eligibility: Find Supporting Evidence

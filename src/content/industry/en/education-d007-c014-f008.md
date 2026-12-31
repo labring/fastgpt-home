@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Moral Education and Class Teacher Work:
 slug: /en/industry/education-d007-c014-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Workflows | Review
-meta_description: Pastoral Education: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Moral Education Anomaly
+meta_description: Cross-table field conflicts and timestamp misalignment in moral education records, FastGPT DAG variable contracts and branch routing, plus log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Moral Education Anomaly Tracing and Manual Review, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Moral Education and Class Teacher Work: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Ethics Review: Manage Authorized Ac
 slug: /en/industry/education-d008-c062-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Retrieval | Access
-meta_description: Research Ethics: review retrieval for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for Research Ethics Review Knowledge
+meta_description: Field conflicts and retrieval noise in ethics review documents, FastGPT multi-route recall parameters, per-object engineering constraints, and log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review Knowledge Bases, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Ethics Review: Manage Authorized Access and External Services

@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Student Discipline and Appeals: Find Su
 slug: /en/industry/education-d001-c023-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Parsing | Evidence
-meta_description: Student Appeals: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing & Chunking for Disciplinary Appeals
+meta_description: FastGPT document parsing and chunking for student disciplinary appeals: non-standard PDFs, scanned seals, cross-page tables, chunkSize and chunkSplitter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Case Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Student Discipline and Appeals: Find Supporting Evidence

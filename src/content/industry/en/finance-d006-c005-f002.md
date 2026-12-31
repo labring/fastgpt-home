@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c005-f002
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Context and Token Management for Personal Care Product
-meta_description: Context and Token Management for Personal Care Product Research Knowledge Base Construction
+meta_title: FastGPT Context & Token Governance for Personal Care RAG
+meta_description: Production-grade FastGPT architecture guidance for personal care RAG knowledge bases, covering heterogeneous document context pollution, application-level checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Personal Care RAG Knowledge Bases on FastGPT, FastGPT Context & Token Budget, maxContext, messages, enterprise RAG
 ---
 
 # Context and Token Management for Personal Care Product Research Knowledge Base Construction

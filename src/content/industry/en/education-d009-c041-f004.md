@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Corporate Compliance and Safety Training: H
 slug: /en/industry/education-d009-c041-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Vector Indexes | Multilingual
-meta_description: Compliance Training: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Compliance Indexing: Multilingual Terms and Vectors
+meta_description: Cross-table field conflicts and multilingual term collapse in compliance training corpora, FastGPT index queue and vector mapping constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Compliance Training on FastGPT, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Corporate Compliance and Safety Training: Handle Multilingual Materials and Terminology

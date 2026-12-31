@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Training Provider Scheduling and Le
 slug: /en/industry/education-d007-c044-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Citations | Review
-meta_description: Training Schedules: review citations for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Reference Provenance for Schedule Auditing
+meta_description: Engineering guide for FastGPT retrieval nodes in training-institution schedule auditing: quoteList output constraints, quoteMaxToken vs limit trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Schedule and Attendance Anomaly Auditing in Training, FastGPT Citation Traceability, quoteList, limit, enterprise RAG
 ---
 
 # Citations and Source Traceability for Training Provider Scheduling and Lesson Records: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的材料核对与差异定位：�
 slug: /zh/industry/education-d002-c048-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜文档解析·材料核对
-meta_description: 围绕中外合作办学机构设立与年报的材料核对与差异定位，说明文档解析与分块的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中外合作办学机构：文档解析分块实操
+meta_description: 针对设立申请书、合作协议等非标单据，剖析FastGPT分块参数chunkSize与chunkSplitter的切分博弈，结合三态索引流转与日志报文定位差异，提供工程化核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 材料核对与差异定位, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 中外合作办学机构设立与年报的材料核对与差异定位：文档分块

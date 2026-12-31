@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c146-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通用设备收益率的数据库与运维
-meta_description: 通用设备收益率的数据库与运维：通用设备收益率的数据库与运维，涵盖配置与验证建议。
-keywords: 通用设备、收益率与行情日报播报、数据库与运维
+meta_title: 通用设备收益率行情日报播报：FastGPT数据库运维
+meta_description: 聚焦设备型号、功率单位、扫描报价与跨页行业报告，拆解FastGPT多库连接池、向量召回并发及备份一致性权衡，给出日志报文核验与回归路径。
+keywords: FastGPT, 通用设备, 收益率与行情日报播报, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c024-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 农化制品财报分析的工作流编排
-meta_description: 农化制品财报分析的工作流编排：农化制品财报分析的工作流编排，涵盖配置与验证建议。
-keywords: 农化制品、财报分析与报告生成、工作流编排
+meta_title: 农化制品财报分析报告生成：FastGPT工作流编排
+meta_description: 围绕上市农化企业财报、协会月报、专利文档与田间试验数据，拆解跨页表格、单位口径、证号冲突下的FastGPT DAG编排、variables契约、人工分支与日志排障验证。
+keywords: FastGPT, 农化制品, 财报分析与报告生成, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

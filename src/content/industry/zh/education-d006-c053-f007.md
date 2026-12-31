@@ -3,10 +3,11 @@ title: 高校招生体检组织的进度记录与统计核对：对话日志与�
 slug: /zh/industry/education-d006-c053-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜会话记录·进度核对
-meta_description: 围绕高校招生体检组织的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校招生体检组织进度记录统计核对：FastGPT对话日志审计
+meta_description: 聚焦体检表、复检申请与受限专业告知的跨系统核对，剖析FastGPT对话审计接口按chatId分页拉取消息明细时total计量，给出chatId与pageSize工程约束与报文核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 进度记录与统计核对, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 高校招生体检组织的进度记录与统计核对：对话日志与审计

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c091-f001
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Consumer Building
-meta_description: HTTP Interfaces and External Systems for Consumer Building Materials Intelligent Due Diligence Reports
+meta_title: FastGPT HTTP API Integration for Consumer Building Materials
+meta_description: Production-grade FastGPT workflow architecture for consumer building materials due diligence: covers heterogeneous document parsing, HTTP node boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Consumer Building Materials Due Diligence Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Consumer Building Materials Intelligent Due Diligence Reports

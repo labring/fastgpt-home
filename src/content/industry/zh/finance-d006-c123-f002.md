@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c123-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 能源金属投研知识库建设的上下文与 token
-meta_description: 能源金属投研知识库建设的上下文与 token：能源金属投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 能源金属、投研知识库建设与治理、上下文与 token
+meta_title: 能源金属投研知识库建设治理：FastGPT上下文与Token
+meta_description: 面向碳酸锂等能源金属投研场景，拆解FastGPT跨页报价表、印章财报、废止标准与时序错位单据的上下文注入风险，厘清maxContext、quoteMaxToken与回复长度参数的预算博弈。
+keywords: FastGPT, 能源金属, 投研知识库建设与治理, FastGPT上下文与Token, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d004-c073-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 操作规程合规的知识库检索与召回
-meta_description: 操作规程合规的知识库检索与召回：操作规程合规的知识库检索与召回，涵盖配置与验证建议
-keywords: 操作规程、合规与内部制度问答、知识库检索与召回
+meta_title: 操作规程合规内部制度问答：FastGPT知识库召回
+meta_description: 面向制度手册、操作规程、违规处置条款与变更通知单，解析文号、生效日期、岗位映射及条款引用冲突，结合FastGPT混合检索、重排与引用预算控制，给出日志核验和回归方法。
+keywords: FastGPT, 操作规程, 合规与内部制度问答, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

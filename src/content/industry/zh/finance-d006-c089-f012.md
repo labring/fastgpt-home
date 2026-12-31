@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c089-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 油气开采投研知识库建设的模型接入与配置
-meta_description: 油气开采投研知识库建设的模型接入与配置：油气开采投研知识库建设的模型接入与配置，涵盖配置与验证建议
-keywords: 油气开采、投研知识库建设与治理、模型接入与配置
+meta_title: 油气开采投研知识库建设治理：FastGPT模型接入配置
+meta_description: 围绕钻井日志、地质报告、传感器流与生产台账冲突，拆解FastGPT五类模型绑定、上下文参数权衡、向量重建及网关日志排障验证，详解模型接入与配置参数约束与日志核验路径。
+keywords: FastGPT, 油气开采, 投研知识库建设与治理, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

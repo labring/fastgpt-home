@@ -3,10 +3,11 @@ title: Citations and Source Traceability for College Admissions and Application 
 slug: /en/industry/education-d002-c052-f010
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Citations | Checks
-meta_description: College Admissions: review citations for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Traceability for Provincial Admissions
+meta_description: Covers FastGPT citation traceability in enterprise workloads, detailing quoteList constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Provincial Admissions Filing Workflows, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for College Admissions and Application Placement: Compare Documents and Locate Differences

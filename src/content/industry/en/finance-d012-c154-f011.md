@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c154-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Jewelry Marketing Content
-meta_description: Document Parsing and Chunking for Jewelry Marketing Content
+meta_title: FastGPT Document Chunking for Jewelry Marketing Content
+meta_description: Production-grade FastGPT guidance for jewelry marketing document parsing, chunking, three-state indexing, cross-page table handling.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Jewelry Marketing Content in FastGPT, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Jewelry Marketing Content

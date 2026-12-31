@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c034-3
 page_type: 行业作业环节页
 article_section: 信托
 is_part_of: FastGPT 技术中心
-meta_title: 慈善信托的编制备案、事务财务报告：哪一部分能交给系统
-meta_description: 慈善信托的编制备案、事务财务报告：哪一部分能交给系统：慈善信托的编制备案、事务财务报告：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 慈善信托、信托、环节3
+meta_title: 慈善信托编制备案、事务财务报告：FastGPT工作流编排
+meta_description: 慈善信托备案文件多级表头与印章遮挡、项目拨款金额单位混用、财务报告时序错位，FastGPT工作流以variables类型契约与selectResult分支路由防御静默空跑。
+keywords: FastGPT, 慈善信托, 编制备案、事务财务报告, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

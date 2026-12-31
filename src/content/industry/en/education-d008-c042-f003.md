@@ -3,10 +3,11 @@ title: Sharing and Embedding for Corporate Sales and Product Training: Manage Au
 slug: /en/industry/education-d008-c042-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Sharing & Embeds | Access
-meta_description: Sales Training: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Sharing and Embedding Architecture Guide
+meta_description: Field conflicts and dirty data propagation across sales playbooks and product manuals, FastGPT share and embed execution paths, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Corporate Sales and Product Training: Manage Authorized Access and External Services

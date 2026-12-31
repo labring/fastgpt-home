@@ -4,11 +4,12 @@ slug: /en/industry/finance-d010-c070-f012
 page_type: Industry scenario page
 article_section: Bidding and Tender Reports
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Tender Announcement
-meta_description: Model Access and Configuration for Tender Announcement Bidding
+meta_title: FastGPT Model Integration and Configuration for Tender
+meta_description: Production-grade FastGPT architecture guide for tender announcement parsing, covering unstructured multi-source data conflicts, model gateway parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Tender Announcement Parsing Workflows, FastGPT Model Configuration, quoteMaxToken, maxContext, enterprise RAG
 ---
 
 # Model Access and Configuration for Tender Announcement Bidding

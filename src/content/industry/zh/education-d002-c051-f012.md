@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的材料核对与差异定位：文档解�
 slug: /zh/industry/education-d002-c051-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜文档解析·材料核对
-meta_description: 围绕普通高考报名资格审核的材料核对与差异定位，说明文档解析与分块的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高考报名资格审核：材料核对差异文档解析分块
+meta_description: 聚焦高考报名表与户籍学籍证明的跨表冲突，剖析FastGPT的chunkSize与chunkSplitter切分博弈及三态索引流转，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 材料核对与差异定位, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 普通高考报名资格审核的材料核对与差异定位：文档解析与分块

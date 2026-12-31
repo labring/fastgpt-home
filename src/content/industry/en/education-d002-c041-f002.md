@@ -3,10 +3,11 @@ title: Context and Token Budgets for Corporate Compliance and Safety Training: C
 slug: /en/industry/education-d002-c041-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Context & Tokens | Checks
-meta_description: Compliance Training: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Token Budgets for Compliance Material Verification
+meta_description: Token budgeting for FastGPT compliance material verification: heterogeneous source conflicts, quoteMaxToken and maxResponse trade-offs, log-based drift.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Compliance Material Verification in FastGPT, FastGPT Context & Token Budget, maxContext, messages, enterprise RAG
 ---
 
 # Context and Token Budgets for Corporate Compliance and Safety Training: Compare Documents and Locate Differences

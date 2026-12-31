@@ -3,10 +3,11 @@ title: 职业技能等级认定社会评价的部署运维与应用交接：部�
 slug: /zh/industry/education-d010-c034-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 职业技能等级认定社会评价｜部署升级·运维交接
-meta_description: 围绕职业技能等级认定社会评价的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合评价实施方案、考生报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业技能等级认定：私有部署升级实操
+meta_description: 聚焦评价实施方案与证书数据上报表的跨表冲突，剖析FastGPT私有化升级中MONGODB_URI与PG_URL快照回滚、OpenSandbox版本对齐及迁移任务手动触发顺序。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业技能等级认定社会评价, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 职业技能等级认定社会评价的部署运维与应用交接：部署与升级

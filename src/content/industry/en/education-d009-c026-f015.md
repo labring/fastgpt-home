@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Degree Awards and Certificate Information Re
 slug: /en/industry/education-d009-c026-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Retrieval | Multilingual
-meta_description: Degree Certificates: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Degree Conferral Records
+meta_description: Field conflicts, OCR seal noise, and deprecated multilingual terms degrade recall in degree conferral knowledge bases. FastGPT multi-channel retrieval.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral and Certificate Reporting Knowledge Bases, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Degree Awards and Certificate Information Reporting: Handle Multilingual Materials and Terminology

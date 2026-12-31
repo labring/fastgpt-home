@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c006-f012
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Traditional Chinese
-meta_description: Model Access and Configuration for Traditional Chinese Medicine Yield Rates
+meta_title: FastGPT TCM Yield Rate Model Architecture & Deployment Guide
+meta_description: Production-grade FastGPT architecture guide for TCM yield rate workflows, covering cross-page field misalignment, model channel binding, index rebuild.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, TCM Yield Rate Model Integration and Configuration, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Traditional Chinese Medicine Yield Rates

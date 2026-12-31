@@ -3,10 +3,11 @@ title: Database Connections and Operations for Student Discipline and Appeals: T
 slug: /en/industry/education-d006-c023-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Databases | Progress
-meta_description: Student Appeals: review databases for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Database & Ops for Disciplinary Case and Appeal
+meta_description: FastGPT deployment guide for disciplinary case and appeal progress records: cross-table field conflicts, MongoDB and pgvector trade-offs, connection pool.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Disciplinary Case and Appeal Progress Records, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Student Discipline and Appeals: Track Progress and Check Statistics

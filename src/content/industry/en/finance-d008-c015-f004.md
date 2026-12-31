@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c015-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Energy Storage Intelligent
-meta_description: Vector Models and Indexing for Energy Storage Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Index Guide: Energy Storage Due Diligence
+meta_description: Production FastGPT architecture for energy storage due diligence: dirty document structure, chunking trade-offs, index queue state.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Energy Storage Intelligent Due Diligence Reports, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Energy Storage Intelligent Due Diligence Reports

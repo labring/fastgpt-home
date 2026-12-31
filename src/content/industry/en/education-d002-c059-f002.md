@@ -3,10 +3,11 @@ title: Context and Token Budgets for Research Budget Adjustments and Reimburseme
 slug: /en/industry/education-d002-c059-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Context & Tokens | Checks
-meta_description: Research Finance: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Token Budgeting for Grant Reconciliation
+meta_description: Field conflicts across scanned budget forms and reimbursement records expose truncation faults in FastGPT context assembly, governed by maxContext.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Grant Budget Adjustment and Reimbursement Reconciliation, FastGPT Context & Token Budget, messages, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for Research Budget Adjustments and Reimbursement: Compare Documents and Locate Differences

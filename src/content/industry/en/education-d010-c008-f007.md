@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for School Admissions and Enrollmen
 slug: /en/industry/education-d010-c008-f007
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Chat Records | Operations
-meta_description: School Admissions: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Logging and Audit for Enrollment
+meta_description: FastGPT enrollment audit architecture: chatId pagination limits, detail traceability, log store isolation from MONGODB_URI, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Operations, FastGPT Chat Log Auditing, MONGODB_URI, chatId, enterprise RAG
 ---
 
 # Conversation Records and Traceability for School Admissions and Enrollment Organization: Coordinate Operations and Application Handover

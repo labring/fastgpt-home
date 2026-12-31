@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c001-3
 page_type: 行业作业环节页
 article_section: 公募基金
 is_part_of: FastGPT 技术中心
-meta_title: ETF 投资与运营的持续核查一级申赎、二级价格、持仓：哪一部分能交给系统
-meta_description: ETF 投资与运营的持续核查一级申赎、二级价格、持仓：哪一部分能交给系统：ETF 投资与运营的持续核查一级申赎、二级价格、持仓：哪一部分能交给系统，涵盖配置与验证建议
-keywords: ETF 投资与运营、公募基金、环节3
+meta_title: FastGPTETF 投资与运营：持续核查一级工作流编排
+meta_description: 拆解ETF持续核查中PCF、申赎文件与持仓估值的跨表冲突，剖析FastGPT工作流在确定性路由与交互挂起下的参数契约，给出日志级排障与回归验证路径。
+keywords: FastGPT, ETF 投资与运营, 持续核查一级申赎、二级价格、持仓, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

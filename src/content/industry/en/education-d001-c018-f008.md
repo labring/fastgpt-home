@@ -3,10 +3,11 @@ title: Workflow Orchestration for Undergraduate Curriculum Planning: Find Suppor
 slug: /en/industry/education-d001-c018-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Workflows | Evidence
-meta_description: Program Revision: review workflows for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Curriculum Revision
+meta_description: Cross-table field conflicts and non-standard document parsing in curriculum revision queries. FastGPT DAG routing, variable contracts, node constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Evidence Queries, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Undergraduate Curriculum Planning: Find Supporting Evidence

@@ -3,10 +3,11 @@ title: 职业院校技能竞赛组织的材料起草与责任交接：引用来�
 slug: /zh/industry/education-d004-c033-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校技能竞赛组织｜引用溯源·起草交接
-meta_description: 围绕职业院校技能竞赛组织的材料起草与责任交接，说明引用来源与溯源的配置前提与核对动作，结合竞赛规程、报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业院校技能竞赛材料溯源：FastGPT引用数组与参数权衡
+meta_description: 聚焦竞赛规程、成绩确认单等单据的引用溯源痛点，剖析FastGPTquoteList空数组阻断、quoteMaxToken与limit配比及detail参数核验，给出日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校技能竞赛组织, 材料起草与责任交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 职业院校技能竞赛组织的材料起草与责任交接：引用来源与溯源

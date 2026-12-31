@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的业务依据查询：工作流编排
 slug: /zh/industry/education-d001-c066-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜工作流·依据查询
-meta_description: 围绕学术期刊来稿初审的业务依据查询，说明工作流编排的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊来稿初审业务依据查询：FastGPT工作流编排
+meta_description: 拆解投稿稿件、查重报告与栏目范围核对中的脏数据冲突，剖析FastGPT工作流在确定性路由与交互挂起上的参数制约，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 业务依据查询, FastGPT工作流编排, variables, formInputResult
 ---
 
 # 学术期刊来稿初审的业务依据查询：工作流编排

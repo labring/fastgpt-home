@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for College Admissions and Application Plac
 slug: /en/industry/education-d005-c052-f012
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Parsing | Versions
-meta_description: College Admissions: review parsing for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Admissions Filing Records
+meta_description: Cross-page tables, stamped PDFs, and index-state stalls in admissions filing corpora: FastGPT chunking parameters, parsing paths, and log-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Filing Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for College Admissions and Application Placement: Maintain Document Versions and Changes

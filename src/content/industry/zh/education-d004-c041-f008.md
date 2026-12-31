@@ -3,10 +3,11 @@ title: 企业合规与安全培训的材料起草与责任交接：工作流编�
 slug: /zh/industry/education-d004-c041-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜工作流·起草交接
-meta_description: 围绕企业合规与安全培训的材料起草与责任交接，说明工作流编排的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业合规与安全培训材料起草责任交接：FastGPT工作流编排
+meta_description: 聚焦合规培训课件与安全操作规程起草，剖析法规清单、事故案例库与岗位风险清单的字段冲突，详解FastGPT工作流节点参数约束与私有化集成边界，给出日志级排障与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 材料起草与责任交接, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 企业合规与安全培训的材料起草与责任交接：工作流编排

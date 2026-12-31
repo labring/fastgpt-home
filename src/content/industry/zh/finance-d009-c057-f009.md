@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c057-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小家电研报检索的引用来源与溯源
-meta_description: 小家电研报检索的引用来源与溯源：小家电研报检索的引用来源与溯源，涵盖配置与验证建议
-keywords: 小家电、研报检索与问答、引用来源与溯源
+meta_title: 小家电研报检索问答：FastGPT引用溯源
+meta_description: 围绕产品参数、电商销售、检测认证、协会监测与券商研报冲突，解析FastGPTquoteList溯源链路、quoteMaxToken与limit配比及空引用阻断排障。
+keywords: FastGPT, 小家电, 研报检索与问答, FastGPT引用溯源, detail, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

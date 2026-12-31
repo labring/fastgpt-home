@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Vocational School Student Interns
 slug: /en/industry/education-d004-c030-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Model Setup | Handover
-meta_description: Student Internships: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Access for Internship Document Drafting
+meta_description: Covers FastGPT model configuration for Vocational Internship Management, detailing maxContext constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Management, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Vocational School Student Internships: Draft Materials and Hand Over Responsibilities

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c047-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 国有大行智能尽调报告的HTTP 接口与外部系统
-meta_description: 国有大行智能尽调报告的HTTP 接口与外部系统：国有大行智能尽调报告的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 国有大行、智能尽调报告、HTTP 接口与外部系统
+meta_title: 国有大行智能尽调报告：FastGPTHTTP接口集成
+meta_description: 围绕监管文件、行内研报、同业披露与宏观指标四类单据，解析跨版本口径冲突、FastGPT工作流HTTP节点鉴权、分页幂等权衡及日志报文排障验证路径。
+keywords: FastGPT, 国有大行, 智能尽调报告, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Ethics Review: Trace Exceptions and R
 slug: /en/industry/education-d007-c062-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Workflows | Review
-meta_description: Research Ethics: review workflows for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Research Ethics Review
+meta_description: FastGPT field conflicts across ethics applications and approval letters, DAG parameter contracts, suspended interaction nodes, and log-based regression paths.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Ethics Review: Trace Exceptions and Review Results

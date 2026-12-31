@@ -3,10 +3,11 @@ title: Workflow Orchestration for Academic Journal Business Partnerships: Handle
 slug: /en/industry/education-d009-c070-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Workflows | Multilingual
-meta_description: Journal Partnerships: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Journal Operations
+meta_description: Field-level contracts, deterministic routing, and log-based regression for FastGPT workflows handling cross-source journal agreements, ad review forms.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Journal Operations and Terminology Governance, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Academic Journal Business Partnerships: Handle Multilingual Materials and Terminology

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c155-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 饲料营销内容的多轮对话与提示词
-meta_description: 饲料营销内容的多轮对话与提示词：饲料营销内容的多轮对话与提示词，涵盖配置与验证建议
-keywords: 饲料、营销内容与获客、多轮对话与提示词
+meta_title: 饲料营销内容获客：FastGPT多轮对话编排
+meta_description: 聚焦玉米豆粕行情、协会月报与上市饲企财报的口径冲突，拆解FastGPT记忆截取、变量固化与上下文污染权衡，给出日志排障与回归验证路径。
+keywords: FastGPT, 饲料, 营销内容与获客, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

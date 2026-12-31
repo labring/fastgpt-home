@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的多语资料与术语处理：文档�
 slug: /zh/industry/education-d009-c013-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜文档解析·多语术语
-meta_description: 围绕中小学教师培训学分管理的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学：文档解析分块实操
+meta_description: 聚焦培训通知与学分认定表跨页表头、扫描印章等非标结构，剖析FastGPTchunkSize与chunkSplitter切分博弈及三态索引流转，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 中小学教师培训学分管理的多语资料与术语处理：文档解析与分块

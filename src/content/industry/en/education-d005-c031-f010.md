@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Modern Apprenticeships and Employer
 slug: /en/industry/education-d005-c031-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Citations | Versions
-meta_description: Apprenticeships: review citations for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Traceability for Modern Apprenticeship
+meta_description: Engineering guide for versioned document traceability in FastGPT: cross-table field conflicts, non-standard formats, quoteList and similarity constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Based Class Management, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Modern Apprenticeships and Employer-Sponsored Classes: Maintain Document Versions and Changes

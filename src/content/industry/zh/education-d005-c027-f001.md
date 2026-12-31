@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的资料版本与变更维护：H
 slug: /zh/industry/education-d005-c027-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜接口调用·版本维护
-meta_description: 围绕高校就业签约与毕业去向统计的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校就业签约与毕：HTTP接口集成实操
+meta_description: 聚焦就业协议书、毕业去向登记表等单据的版本维护，剖析FastGPT HTTP节点参数权衡与假成功识别，提供日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 资料版本与变更维护, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 高校就业签约与毕业去向统计的资料版本与变更维护：HTTP 接

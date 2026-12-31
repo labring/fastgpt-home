@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Pre-Departure Training and Overse
 slug: /en/industry/education-d008-c047-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Conversation | Access
-meta_description: Study Abroad Safety: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue for Pre-Departure Training
+meta_description: Cross-table field conflicts, memory-turn truncation, variables primary-key pinning, and log-level regression verification for FastGPT multi-turn dialogue.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training and Overseas Safety Advisories, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Pre-Departure Training and Overseas Safety: Manage Authorized Access and External Services

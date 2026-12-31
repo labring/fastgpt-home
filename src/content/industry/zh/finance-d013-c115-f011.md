@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c115-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 种植业融资日报的文档解析与分块
-meta_description: 种植业融资日报的文档解析与分块：种植业融资日报的文档解析与分块，涵盖配置与验证建议
-keywords: 种植业、融资日报、文档解析与分块
+meta_title: 种植业融资日报：FastGPT文档解析分块
+meta_description: 聚焦农情周报、面积单产报送表、种业年报与交割库库存日报，拆解跨页表头、扫描件、口径错位及废止条款下的 FastGPT 分块参数权衡、索引状态核验与排障方法。
+keywords: FastGPT, 种植业, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

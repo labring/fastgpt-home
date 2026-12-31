@@ -3,10 +3,11 @@ title: Forms and User Interaction for Off-Campus Training Registration and Compl
 slug: /en/industry/education-d007-c045-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Forms | Review
-meta_description: Training Compliance: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes: Compliance Exception Traceability
+meta_description: FastGPT form node architecture for compliance filing: formInput suspension semantics, formInputResult validation boundaries, variables injection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Filing and Penalty Response, FastGPT Interactive Form Nodes, formInputResult, formInput, enterprise RAG
 ---
 
 # Forms and User Interaction for Off-Campus Training Registration and Compliance: Trace Exceptions and Review Results

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c103-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 环境监测投研知识库建设的上下文与 token
-meta_description: 环境监测投研知识库建设的上下文与 token：环境监测投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 环境监测、投研知识库建设与治理、上下文与 token
+meta_title: 环境监测投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕传感器时序、遥感影像、环评扫描件与排放台账，拆解FastGPT多源字段冲突下的检索引用预算、历史消息挤占、回复截断及日志回归验证方法，详解上下文与 token参数约束与日志核验路径。
+keywords: FastGPT, 环境监测, 投研知识库建设与治理, FastGPT上下文与Token, messages, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Forms and User Interaction for Graduate Admissions Interviews and Selecti
 slug: /en/industry/education-d007-c024-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Forms | Review
-meta_description: Graduate Admissions: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Admissions Anomaly Traceability
+meta_description: Field-level traceability for graduate admissions: FastGPT formInput state machine, cross-table conflicts, validation constraints, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Re-examination, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Graduate Admissions Interviews and Selection: Trace Exceptions and Review Results

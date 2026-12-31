@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Research Outcome Registration a
 slug: /en/industry/education-d010-c061-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Chat Records | Operations
-meta_description: Research IP: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Log Audit for Research Output and IP Management
+meta_description: Field-conflict constraints, chatId pagination limits, detail snapshot binding, and MongoDB I/O contention in FastGPT log audit for research output.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Management on, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Research Outcome Registration and Intellectual Property: Coordinate Operations and Application Handover

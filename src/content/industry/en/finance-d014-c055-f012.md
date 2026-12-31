@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c055-f012
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Air Pollution
-meta_description: Model Integration and Configuration for Air Pollution Control Financial Report Analysis
+meta_title: FastGPT Architecture Guide for Atmospheric Governance
+meta_description: Production-grade FastGPT architecture for atmospheric governance financial report analysis, covering heterogeneous data ingestion, model gateway routing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Atmospheric Governance Financial Report Analysis, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Air Pollution Control Financial Report Analysis

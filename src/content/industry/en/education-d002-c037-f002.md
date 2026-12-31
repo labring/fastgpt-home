@@ -3,10 +3,11 @@ title: Context and Token Budgets for Vocational Training Subsidy Applications: C
 slug: /en/industry/education-d002-c037-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Context & Tokens | Checks
-meta_description: Training Subsidies: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Token Budgets for Subsidy Claim Verification
+meta_description: Field-level reconciliation of vocational training subsidy documents in FastGPT: how maxContext, quoteMaxToken, and maxResponse truncate cross-document.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Claim Verification in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Vocational Training Subsidy Applications: Compare Documents and Locate Differences

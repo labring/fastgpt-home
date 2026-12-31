@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Research Project Task Agreement Signin
 slug: /en/industry/education-d005-c058-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Automation | Versions
-meta_description: Research Agreements: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Task Book Versioning: Scheduled Jobs and Automation
+meta_description: Field conflicts and dirty-data propagation across task book documents, FastGPT scheduler and tool-termination constraints, per-node verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Book Versioning and Change, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Research Project Task Agreement Signing: Maintain Document Versions and Changes

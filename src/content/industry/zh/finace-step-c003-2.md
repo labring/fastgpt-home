@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c003-2
 page_type: 行业作业环节页
 article_section: 证券投行
 is_part_of: FastGPT 技术中心
-meta_title: 上市公司再融资的论证本次募投项目、融资规模和效益假设：哪一部分能交给系统
-meta_description: 上市公司再融资的论证本次募投项目、融资规模和效益假设：哪一部分能交给系统：上市公司再融资的论证本次募投项目、融资规模和效益假设：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 上市公司再融资、证券投行、环节2
+meta_title: FastGPT上市公司再融资：论证本次募投工作流编排
+meta_description: 拆解募集说明书跨页表头、专户流水时序错位等单据痛点，剖析FastGPT工作流中variables类型契约与selectResult分支路由的工程权衡，给出日志核验与回归验证路径。
+keywords: FastGPT, 上市公司再融资, 论证本次募投项目、融资规模和效益假设, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

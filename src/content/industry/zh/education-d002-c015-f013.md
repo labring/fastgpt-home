@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的材料核对与差异定位：权�
 slug: /zh/industry/education-d002-c015-f013
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜文件权限·材料核对
-meta_description: 围绕中小学心理健康筛查与转介的材料核对与差异定位，说明权限与数据隔离的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学心理健康筛：权限数据隔离实操
+meta_description: 围绕中小学心理健康筛查与转介材料核对与差异定位核心单据与跨表冲突，剖析FastGPT在teamId与tmbId上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 材料核对与差异定位, FastGPT权限数据隔离, teamId, tmbId
 ---
 
 # 中小学心理健康筛查与转介的材料核对与差异定位：权限与数据隔离

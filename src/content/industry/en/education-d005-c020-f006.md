@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Grade Entry and Credit Recognition: Ma
 slug: /en/industry/education-d005-c020-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Automation | Versions
-meta_description: Grades and Credits: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Grade Ingestion and Credit Recognition Architecture
+meta_description: Architecture guide for FastGPT grade ingestion and credit recognition: cross-source field conflicts, scheduled trigger idempotency, tool termination.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Ingestion and Credit Recognition, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Grade Entry and Credit Recognition: Maintain Document Versions and Changes

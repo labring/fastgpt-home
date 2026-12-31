@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Kindergarten Play Activity Organi
 slug: /en/industry/education-d009-c002-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Conversation | Multilingual
-meta_description: Kindergarten Play: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Context Anchoring for Cross-Table Records
+meta_description: Covers FastGPT multi-turn prompts for Kindergarten Game-Activity Records, detailing messages constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game-Activity Records, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Kindergarten Play Activity Organization: Handle Multilingual Materials and Terminology

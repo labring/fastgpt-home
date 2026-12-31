@@ -3,10 +3,11 @@ title: 选课排课与教室资源调度的多语资料与术语处理：多轮�
 slug: /zh/industry/education-d009-c019-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 选课排课与教室资源调度｜多轮对话·多语术语
-meta_description: 围绕选课排课与教室资源调度的多语资料与术语处理，说明多轮对话与提示词的配置前提与核对动作，结合开课计划、排课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT选课排课与教室资：多轮对话编排实操
+meta_description: 排课选课多语术语处理中，跨学院冲突与教室台账异构易致多轮指代消解失真。FastGPT 以 variables 固化批次主键、控制记忆轮数与 maxContext 截断。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 选课排课与教室资源调度, 多语资料与术语处理, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 选课排课与教室资源调度的多语资料与术语处理：多轮对话与提示词

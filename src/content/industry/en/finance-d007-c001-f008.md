@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c001-f008
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calls and Plugins for IT Service Revenue and Market
-meta_description: Tool Calls and Plugins for IT Service Revenue and Market Daily Reports
+meta_title: FastGPT Tool Calling for IT Service Yield Reporting
+meta_description: Production-grade FastGPT architecture guide for IT service yield workflows, covering heterogeneous document ingestion, functionCall routing, dynamic auth.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, IT Service Yield Reporting, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for IT Service Revenue and Market Daily Reports

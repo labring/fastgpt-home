@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Professional Qualification Exam App
 slug: /en/industry/education-d007-c036-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Citations | Review
-meta_description: Professional Exams: review citations for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Traceability for Exam Registration Audits
+meta_description: Field conflicts across registration forms, degree proofs, and work certificates break citation traceability in FastGPT workflows. Covers quoteList output.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration Audits, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Professional Qualification Exam Applications: Trace Exceptions and Review Results

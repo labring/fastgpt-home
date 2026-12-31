@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c032-f013
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Chemical Raw
-meta_description: Knowledge Base Retrieval and Recall for Chemical Raw Material Marketing Content
+meta_title: FastGPT Retrieval for Chemical Marketing Knowledge Bases
+meta_description: Production FastGPT retrieval design for chemical raw material marketing: multi-source field conflicts, hybrid RRF reranking, permission boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chemical Raw Material Marketing Knowledge Bases, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Chemical Raw Material Marketing Content

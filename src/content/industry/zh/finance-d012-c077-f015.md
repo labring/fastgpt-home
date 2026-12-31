@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c077-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 旅游景区营销内容的部署与升级
-meta_description: 旅游景区营销内容的部署与升级：旅游景区营销内容的部署与升级，涵盖配置与验证建议。
-keywords: 旅游景区、营销内容与获客、部署与升级
+meta_title: 旅游景区营销内容获客：FastGPT私有部署升级
+meta_description: 围绕景区日报、客流月报、OTA点评、维护日志与政策公告，治理承载量口径、景区编码、时段冲突和废止条款，落地FastGPT私有化部署、版本对齐、迁移顺序与日志回归验证。
+keywords: FastGPT, 旅游景区, 营销内容与获客, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

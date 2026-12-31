@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Corporate Sales and Product Train
 slug: /en/industry/education-d007-c042-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Conversation | Review
-meta_description: Sales Training: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Exception Traceability for Sales Training
+meta_description: FastGPT multi-turn dialog traceability for sales product training: cross-table field conflicts, memory truncation, variables pinning.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Corporate Sales and Product Training: Trace Exceptions and Review Results

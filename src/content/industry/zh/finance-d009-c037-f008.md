@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c037-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 卫星通信研报检索的工具调用与插件
-meta_description: 卫星通信研报检索的工具调用与插件：卫星通信研报检索的工具调用与插件，涵盖配置与验证建议
-keywords: 卫星通信、研报检索与问答、工具调用与插件
+meta_title: 卫星通信研报检索问答：FastGPT工具调用插件
+meta_description: 围绕星历、运营商报告、频段文件与链路测试单据的脏数据冲突，拆解FastGPT工具节点触发、必填约束、动态鉴权与沙盒边界，并给出日志核验和回归方法。
+keywords: FastGPT, 卫星通信, 研报检索与问答, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

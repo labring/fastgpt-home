@@ -3,10 +3,11 @@ title: 义务教育控辍保学的业务依据查询：上下文与 token
 slug: /zh/industry/education-d001-c009-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 义务教育控辍保学｜上下文·依据查询
-meta_description: 围绕义务教育控辍保学的业务依据查询，说明上下文与 token的配置前提与核对动作，结合辍学风险台账、劝返记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT义务教育控辍保学：上下文与Token实操
+meta_description: 围绕义务教育控辍保学业务依据查询核心单据与跨表冲突，剖析FastGPT在maxContext与quoteMaxToken上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 义务教育控辍保学, 业务依据查询, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 义务教育控辍保学的业务依据查询：上下文与 token

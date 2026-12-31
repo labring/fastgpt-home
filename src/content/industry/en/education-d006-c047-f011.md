@@ -3,10 +3,11 @@ title: Database Connections and Operations for Pre-Departure Training and Overse
 slug: /en/industry/education-d006-c047-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Databases | Progress
-meta_description: Study Abroad Safety: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Storage and Ops for Training Progress Records
+meta_description: Field conflicts across heterogeneous pre-departure documents, FastGPT storage connection trade-offs under concurrent training and retrieval load.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training Progress Records and Overseas Safety, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Pre-Departure Training and Overseas Safety: Track Progress and Check Statistics

@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Kindergarten Healthcare and Meal Ma
 slug: /en/industry/education-d003-c003-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Citations | Intake
-meta_description: Child Health and Meals: review citations for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Health QA Workflows
+meta_description: FastGPT cross-table field conflicts in meal-sampling and health ledgers, quoteList empty-array blocking, quoteMaxToken and limit trade-offs, and runtime provenance.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Meal-Management QA, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citations and Source Traceability for Kindergarten Healthcare and Meal Management: Handle Questions and Collect Missing Information

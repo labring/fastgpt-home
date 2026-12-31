@@ -3,10 +3,11 @@ title: 职业培训补贴申领的业务依据查询：模型接入与配置
 slug: /zh/industry/education-d001-c037-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 职业培训补贴申领｜模型配置·依据查询
-meta_description: 围绕职业培训补贴申领的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合培训开班备案、签到记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业培训补贴申领业务依据查询：FastGPT模型接入配置
+meta_description: 聚焦开班备案、签到记录与补贴目录的跨表冲突，拆解FastGPT五类模型绑定与maxContext、toolChoice等参数制约，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业培训补贴申领, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 职业培训补贴申领的业务依据查询：模型接入与配置

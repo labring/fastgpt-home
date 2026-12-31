@@ -3,10 +3,11 @@ title: 区县教研活动与听评课的多语资料与术语处理：文档解�
 slug: /zh/industry/education-d009-c012-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 区县教研活动与听评课｜文档解析·多语术语
-meta_description: 围绕区县教研活动与听评课的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合教研活动通知、听课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT区县教研活动与听评课：多语资料术语文档解析分块
+meta_description: 针对教研通知、听课记录等单据的跨页表头与扫描印章痛点，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 区县教研活动与听评课, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 区县教研活动与听评课的多语资料与术语处理：文档解析与分块

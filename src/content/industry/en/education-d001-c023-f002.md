@@ -3,10 +3,11 @@ title: Context and Token Budgets for Student Discipline and Appeals: Find Suppor
 slug: /en/industry/education-d001-c023-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Context & Tokens | Evidence
-meta_description: Student Appeals: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Token Budgeting for Disciplinary Appeal Retrieval
+meta_description: Covers FastGPT context & token budget in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Disciplinary and Appeal Evidence Retrieval in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Student Discipline and Appeals: Find Supporting Evidence

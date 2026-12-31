@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Ethics Review: Handle Multilingual 
 slug: /en/industry/education-d009-c062-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Retrieval | Multilingual
-meta_description: Research Ethics: review retrieval for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval for Multilingual Ethics Review Documents
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Ethics Review Knowledge Retrieval, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Ethics Review: Handle Multilingual Materials and Terminology

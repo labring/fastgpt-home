@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的多语资料与术语处理：�
 slug: /zh/industry/education-d009-c027-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜文档解析·多语术语
-meta_description: 围绕高校就业签约与毕业去向统计的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校就业签约与毕：文档解析分块实操
+meta_description: 针对就业协议书、毕业去向登记表等非标单据，剖析FastGPT分块参数与索引三态流转的制约关系，给出跨页表格、扫描印章PDF的切分边界与排障核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 高校就业签约与毕业去向统计的多语资料与术语处理：文档分块

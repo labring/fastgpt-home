@@ -3,10 +3,11 @@ title: Workflow Orchestration for Enterprise Employee Skills Assessment: Track P
 slug: /en/industry/education-d006-c035-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Workflows | Progress
-meta_description: Employee Skills: review workflows for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for skills Evaluation
+meta_description: FastGPT workflow orchestration for enterprise skills evaluation: cross-table field conflicts, DAG state machine trade-offs, statistical verification nodes.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Autonomous skills Talent Evaluation, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Enterprise Employee Skills Assessment: Track Progress and Check Statistics

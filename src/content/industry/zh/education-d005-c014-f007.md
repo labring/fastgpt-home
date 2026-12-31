@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的资料版本与变更维护：对话日�
 slug: /zh/industry/education-d005-c014-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜会话记录·版本维护
-meta_description: 围绕学校德育与班主任工作的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学校德育资料版本审计：FastGPT对话日志与变更溯源
+meta_description: 德育与班主任单据版本维护中，跨表字段冲突与异构时序差易致材料失真。FastGPT对话审计接口以chatId分页拉取消息明细，total计量消息条目，有别于会话数。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 资料版本与变更维护, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 学校德育与班主任工作的资料版本与变更维护：对话日志与审计

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Course Selection, Timetables and Classroom A
 slug: /en/industry/education-d008-c019-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Retrieval | Access
-meta_description: Course Scheduling: review retrieval for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Course Scheduling: Auth & Recall
+meta_description: Engineering guide for FastGPT retrieval in course scheduling: field conflicts, multi-path recall parameters, authorization filtering.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Classroom Resource Authorization, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Course Selection, Timetables and Classroom Allocation: Manage Authorized Access and External Services

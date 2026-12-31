@@ -3,10 +3,11 @@ title: Citations and Source Traceability for College Admissions and Application 
 slug: /en/industry/education-d007-c052-f010
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Citations | Review
-meta_description: College Admissions: review citations for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Admission Filing Review
+meta_description: Field-level conflicts across enrollment plans and filing rules, FastGPT quoteList and similarity boundaries in private deployments, and log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Admission Filing Anomaly Review, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for College Admissions and Application Placement: Trace Exceptions and Review Results

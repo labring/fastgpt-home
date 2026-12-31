@@ -3,10 +3,11 @@ title: Context and Token Budgets for Graduate Education Process Management: Comp
 slug: /en/industry/education-d002-c025-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Context & Tokens | Checks
-meta_description: Graduate Education: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context & Token Budget for Graduate Program Material
+meta_description: Field conflicts and non-standard formats across graduate program documents stress context assembly. FastGPT token budgeting, truncation behavior.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Program Material Verification in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Graduate Education Process Management: Compare Documents and Locate Differences

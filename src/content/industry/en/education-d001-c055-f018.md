@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Adult College Entrance Applications an
 slug: /en/industry/education-d001-c055-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Reranking | Evidence
-meta_description: Adult Admissions: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hybrid Reranking for Adult Education Enrollment
+meta_description: Cross-document field conflicts in adult education enrollment records, FastGPT hybrid retrieval candidate merging, Cross-Encoder reranking latency.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Education Enrollment Evidence Queries, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Adult College Entrance Applications and Admissions: Find Supporting Evidence

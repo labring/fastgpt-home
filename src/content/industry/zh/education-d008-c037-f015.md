@@ -3,10 +3,11 @@ title: 职业培训补贴申领的授权访问与对外服务：知识库检索�
 slug: /zh/industry/education-d008-c037-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 职业培训补贴申领｜知识检索·授权访问
-meta_description: 围绕职业培训补贴申领的授权访问与对外服务，说明知识库检索与召回的配置前提与核对动作，结合培训开班备案、签到记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业培训补贴申领授权访问对外服务：FastGPT知识库召回
+meta_description: 聚焦补贴申领多源单据核验痛点，拆解FastGPT检索链路中searchMode、similarity与quoteMaxToken的权衡，给出日志定位与回归验证的工程方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业培训补贴申领, 授权访问与对外服务, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 职业培训补贴申领的授权访问与对外服务：知识库检索与召回

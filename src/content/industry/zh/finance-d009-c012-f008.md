@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c012-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 住宅开发研报检索的工具调用与插件
-meta_description: 住宅开发研报检索的工具调用与插件：住宅开发研报检索的工具调用与插件，涵盖配置与验证建议
-keywords: 住宅开发、研报检索与问答、工具调用与插件
+meta_title: 住宅开发研报检索问答：FastGPT工具调用插件
+meta_description: 围绕土地公告、规划文件、施工日志与备案数据冲突，拆解FastGPT工具调用参数权衡、插件鉴权沙盒边界及日志排障验证路径，详解工具调用与插件参数约束与日志核验路径。
+keywords: FastGPT, 住宅开发, 研报检索与问答, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

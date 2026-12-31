@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c107-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电力研报检索的文档解析与分块
-meta_description: 电力研报检索的文档解析与分块：电力研报检索的文档解析与分块，涵盖配置与验证建议。
-keywords: 电力、研报检索与问答、文档解析与分块
+meta_title: 电力研报检索问答：FastGPT文档解析分块
+meta_description: 覆盖调度日志、交易成交单、运维台账与政策研报，解析跨页表格、印章遮挡、条款时效和时序错位，权衡FastGPT分块参数并给出索引排障方法。
+keywords: FastGPT, 电力, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

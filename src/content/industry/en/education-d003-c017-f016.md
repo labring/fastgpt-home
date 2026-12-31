@@ -3,10 +3,11 @@ title: Forms and User Interaction for Undergraduate Program Establishment and Ad
 slug: /en/industry/education-d003-c017-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Forms | Intake
-meta_description: Undergraduate Programs: review forms for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Interactive Form Nodes for Undergraduate Program
+meta_description: FastGPT formInput intake for program setup: cross-table conflicts, non-standard OCR, downstream validation, session suspension recovery.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Setup and Dynamic Adjustment, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Undergraduate Program Establishment and Adjustment: Handle Questions and Collect Missing Information

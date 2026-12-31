@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Professional Qualification Exam Applications: 
 slug: /en/industry/education-d006-c036-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Tool Calls | Progress
-meta_description: Professional Exams: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Audit Statistics Reconciliation
+meta_description: Field conflicts across registration documents, tool-calling constraints for required keys and semantic isolation, and runtime verification of FastGPT audit.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Registration Audit Statistics Reconciliation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Professional Qualification Exam Applications: Track Progress and Check Statistics

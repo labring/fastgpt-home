@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Timetables and After-School Schedulin
 slug: /en/industry/education-d007-c010-f015
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Retrieval | Review
-meta_description: School Timetables: review retrieval for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for Timetable Anomaly Tracing
+meta_description: Field conflicts across heterogeneous scheduling documents, FastGPT multi-route retrieval parameters, dataset isolation for on-premises deployments.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Timetable and After-School Service Scheduling Anomaly Tracing, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Timetables and After-School Scheduling: Trace Exceptions and Review Results

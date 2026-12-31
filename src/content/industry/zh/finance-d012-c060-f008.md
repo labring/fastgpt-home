@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c060-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工程咨询营销内容的工具调用与插件
-meta_description: 工程咨询营销内容的工具调用与插件：工程咨询营销内容的工具调用与插件，涵盖配置与验证建议
-keywords: 工程咨询、营销内容与获客、工具调用与插件
+meta_title: 工程咨询营销内容获客：FastGPT工具调用插件
+meta_description: 围绕可研估算、概预算、招投标台账与施工日志冲突，拆解 FastGPT 工具描述、必填主键、鉴权变量、沙盒额度的权衡及日志回归方法。
+keywords: FastGPT, 工程咨询, 营销内容与获客, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

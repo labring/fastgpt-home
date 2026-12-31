@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational College Curriculum Planning: Mainta
 slug: /en/industry/education-d005-c029-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Workflows | Versions
-meta_description: Vocational Curricula: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Versioned Talent Plans
+meta_description: Field conflicts and version timing skew across heterogeneous academic documents, FastGPT DAG variable contracts, branch routing determinism.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Versioned Talent Development Plans, FastGPT Workflow Orchestration, formInputResult, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational College Curriculum Planning: Maintain Document Versions and Changes

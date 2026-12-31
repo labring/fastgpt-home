@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Project Task Agreement Signing: Trace
 slug: /en/industry/education-d007-c058-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Workflows | Review
-meta_description: Research Agreements: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Anomaly Traceability
+meta_description: FastGPT workflow orchestration for research task agreements: field-level contracts, DAG state persistence, deterministic routing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Anomaly Traceability and Manual Review in Research, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Project Task Agreement Signing: Trace Exceptions and Review Results

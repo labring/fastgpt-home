@@ -3,10 +3,11 @@ title: Forms and User Interaction for Continuing Education Training Hour Recogni
 slug: /en/industry/education-d004-c038-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Forms | Handover
-meta_description: Continuing Education: review forms for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Interaction: Credit Certification Architecture
+meta_description: FastGPT form nodes for continuing education credit certification: cross-table field conflicts, OCR parsing, session suspension, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing Education Credit Certification, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Continuing Education Training Hour Recognition: Draft Materials and Hand Over Responsibilities

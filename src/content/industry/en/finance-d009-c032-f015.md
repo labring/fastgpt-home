@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c032-f015
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Chemical Raw Material Research
-meta_description: Deployment and Upgrade for Chemical Raw Material Research Report Retrieval
+meta_title: FastGPT Architecture Guide for Chemical Research Retrieval
+meta_description: Production FastGPT architecture for chemical raw material research retrieval, covering multi-source document field conflicts, private deployment state.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chemical Raw Material Research Retrieval, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Chemical Raw Material Research Report Retrieval

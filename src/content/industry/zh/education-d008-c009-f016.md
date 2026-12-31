@@ -3,10 +3,11 @@ title: 义务教育控辍保学的授权访问与对外服务：表单与交互
 slug: /zh/industry/education-d008-c009-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 义务教育控辍保学｜表单交互·授权访问
-meta_description: 围绕义务教育控辍保学的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合辍学风险台账、劝返记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 控辍保学表单交互：FastGPT授权访问与劝返台账核验
+meta_description: 聚焦辍学风险台账与劝返记录跨表冲突，拆解FastGPTformInput挂起恢复与formInputResult传递边界，给出正则校验、主数据查验及日志排障的工程化核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 义务教育控辍保学, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 义务教育控辍保学的授权访问与对外服务：表单与交互

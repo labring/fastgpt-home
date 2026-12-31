@@ -3,10 +3,11 @@ title: Workflow Orchestration for National Key Research and Development Applicat
 slug: /en/industry/education-d003-c057-f008
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Workflows | Intake
-meta_description: National R&D Grants: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for R&D Application
+meta_description: Field conflicts and dirty data in multi-source R&D applications demand deterministic FastGPT DAG routing, typed node contracts, and log-based regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Q&A Acceptance and Missing-Item Follow-Up in National, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for National Key Research and Development Applications: Handle Questions and Collect Missing Information

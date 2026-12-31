@@ -3,10 +3,11 @@ title: 国家重点研发计划项目申报的进度记录与统计核对：数�
 slug: /zh/industry/education-d006-c057-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 国家重点研发计划项目申报｜部署连接·进度核对
-meta_description: 围绕国家重点研发计划项目申报的进度记录与统计核对，说明数据库与运维的配置前提与核对动作，结合项目申报书、预算申报书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国家重点研发计划：数据库运维实操
+meta_description: 针对国家重点研发计划申报中多源异构单据核对与进度统计，剖析FastGPT在私有化部署下MONGODB_URI、PG_URL、DB_MAX_LINK等参数的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国家重点研发计划项目申报, 进度记录与统计核对, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 国家重点研发计划项目申报的进度记录与统计核对：数据库与运维

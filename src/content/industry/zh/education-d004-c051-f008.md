@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的材料起草与责任交接：工作流�
 slug: /zh/industry/education-d004-c051-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜工作流·起草交接
-meta_description: 围绕普通高考报名资格审核的材料起草与责任交接，说明工作流编排的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高考报名资格审核：材料起草责任工作流编排
+meta_description: 聚焦高考报名表与户籍学籍证明的跨表冲突，剖析FastGPT工作流编排中variables类型契约与selectResult分支路由的工程权衡，给出日志报文定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 材料起草与责任交接, FastGPT工作流编排, formInputResult, variables
 ---
 
 # 普通高考报名资格审核的材料起草与责任交接：工作流编排

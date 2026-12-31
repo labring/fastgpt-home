@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c154-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding of Jewelry Yield Data
-meta_description: Sharing and Embedding of Jewelry Yield Data
+meta_title: FastGPT Sharing and Embedding Architecture for Jewelry
+meta_description: Production-grade FastGPT guidance for jewelry yield reporting: multi-source data conflict boundaries, shareId/customUid/chatId parameter trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Jewelry Yield Reporting, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding of Jewelry Yield Data

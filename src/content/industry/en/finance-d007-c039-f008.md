@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c039-f008
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Kitchen & Bathroom Appliance
-meta_description: Tool Calling and Plugins for Kitchen & Bathroom Appliance Yield and Market Daily Reporting
+meta_title: FastGPT Tool Call and Plugin Architecture for Kitchen
+meta_description: Production FastGPT architecture guide covering multi-source kitchen and bathroom appliance data drift, functionCall tool routing, dynamic authentication.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Kitchen and Bathroom Appliance Yield Rate Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Kitchen & Bathroom Appliance Yield and Market Daily Reporting

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c062-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 广告营销研报检索的多轮对话与提示词
-meta_description: 广告营销研报检索的多轮对话与提示词：广告营销研报检索的多轮对话与提示词，涵盖配置与验证建议
-keywords: 广告营销、研报检索与问答、多轮对话与提示词
+meta_title: 广告营销研报检索问答：FastGPT多轮对话编排
+meta_description: 基于FastGPT拆解投放报表、监测API、竞品素材库与平台规则的字段口径冲突，说明chatId记忆截取、variables固化主键的权衡及日志排障验证路径。
+keywords: FastGPT, 广告营销, 研报检索与问答, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

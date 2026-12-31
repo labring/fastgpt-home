@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c055-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Air Governance Revenue Yields
-meta_description: Workflow Orchestration for Air Governance Revenue Yields
+meta_title: FastGPT Architecture Guide: Air Governance Yield Workflows
+meta_description: Covers FastGPT workflow orchestration for Air Governance Yield Reporting, detailing variables constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Air Governance Yield Reporting, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Air Governance Revenue Yields

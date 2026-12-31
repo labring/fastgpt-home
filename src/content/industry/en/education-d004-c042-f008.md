@@ -3,10 +3,11 @@ title: Workflow Orchestration for Corporate Sales and Product Training: Draft Ma
 slug: /en/industry/education-d004-c042-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Workflows | Handover
-meta_description: Sales Training: review workflows for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Sales Training Handover
+meta_description: FastGPT DAG workflows coordinate sales training material drafting and responsibility handover. Field conflicts, variable contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training Material Drafting and, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Corporate Sales and Product Training: Draft Materials and Hand Over Responsibilities

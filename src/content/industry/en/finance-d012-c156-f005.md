@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c156-f005
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompting for Black Home Appliance
-meta_description: Multi-turn Dialogue and Prompting for Black Home Appliance Marketing Content
+meta_title: FastGPT Black Appliance Multi-Turn Prompt Architecture Guide
+meta_description: Production FastGPT architecture guide for black appliance marketing workflows, covering cross-page parameter mismatches, time-series market data conflicts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Black Appliance Marketing Content, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompting for Black Home Appliance Marketing Content

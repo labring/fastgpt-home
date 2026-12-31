@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Kindergarten and Family Communication: Compare
 slug: /en/industry/education-d002-c004-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Tool Calls | Checks
-meta_description: Family Communication: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Record Reconciliation
+meta_description: FastGPT tool calling and plugin sandbox constraints for reconciling kindergarten home-school records: required primary keys, dynamic Authorization.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication Record Reconciliation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Kindergarten and Family Communication: Compare Documents and Locate Differences

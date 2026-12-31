@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Teacher Qualification Exams and Cer
 slug: /en/industry/education-d008-c056-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Citations | Access
-meta_description: Teacher Qualifications: review citations for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Traceability for Teacher Certification
+meta_description: Engineering guide for FastGPT citation arrays in teacher certification: multi-source document conflicts, quoteList parameter constraints, component-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Exams, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for Teacher Qualification Exams and Certification: Manage Authorized Access and External Services

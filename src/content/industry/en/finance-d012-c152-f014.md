@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c152-f014
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Footwear Marketing Content
-meta_description: Forms and Interactions for Footwear Marketing Content
+meta_title: FastGPT Form Architecture for Footwear Marketing Workflows
+meta_description: Production FastGPT form and interaction architecture for footwear marketing lead workflows, covering field alignment gaps, form suspension and recovery.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Footwear Marketing Lead Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and Interactions for Footwear Marketing Content

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d004-c022-f013
 page_type: Industry scenario page
 article_section: Compliance and Internal Policy Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Internal Policy
-meta_description: Knowledge Base Retrieval and Recall for Internal Policy Compliance
+meta_title: FastGPT Knowledge Base Retrieval for Internal Compliance
+meta_description: Production architecture guide for FastGPT compliance knowledge base retrieval, covering schema drift from mixed document sources, multi-path retrieval.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Internal Compliance Policy Governance, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Internal Policy Compliance

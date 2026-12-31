@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的资料版本与变更维护：文档解�
 slug: /zh/industry/education-d005-c063-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜文档解析·版本维护
-meta_description: 围绕学术不端举报调查处理的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术不端举报调查处理：资料版本变更文档解析分块
+meta_description: 针对举报材料、调查报告等异构单据，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的切分博弈，以及parsed到indexed三态流转的排障核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 资料版本与变更维护, FastGPT文档解析分块, trainingType, indexed
 ---
 
 # 学术不端举报调查处理的资料版本与变更维护：文档解析与分块

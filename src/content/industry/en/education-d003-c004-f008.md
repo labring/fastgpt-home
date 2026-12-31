@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten and Family Communication: Handle 
 slug: /en/industry/education-d003-c004-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Workflows | Intake
-meta_description: Family Communication: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Home-School Q&A Intake
+meta_description: Field-level contracts, DAG suspend/resume semantics, and runtime verification for FastGPT workflows handling cross-form conflicts, missing-item follow-up.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication, FastGPT Workflow Orchestration, variables, responseData, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten and Family Communication: Handle Questions and Collect Missing Information

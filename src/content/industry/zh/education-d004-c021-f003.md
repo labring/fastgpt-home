@@ -3,10 +3,11 @@ title: 学籍异动与毕业资格审核的材料起草与责任交接：分享�
 slug: /zh/industry/education-d004-c021-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 学籍异动与毕业资格审核｜分享嵌入·起草交接
-meta_description: 围绕学籍异动与毕业资格审核的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合休复学申请、转专业申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学籍异动与毕业资格审核：材料起草责任分享与嵌入
+meta_description: 聚焦休复学与毕业审核清单跨表冲突，拆解FastGPT分享嵌入的shareId与customUid鉴权边界、QPM配额保护及日志排障路径，给出可核验的工程约束与回归动作。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学籍异动与毕业资格审核, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 学籍异动与毕业资格审核的材料起草与责任交接：分享与嵌入

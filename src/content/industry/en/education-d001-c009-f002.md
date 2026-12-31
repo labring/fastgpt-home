@@ -3,10 +3,11 @@ title: Context and Token Budgets for Compulsory Education Dropout Prevention: Fi
 slug: /en/industry/education-d001-c009-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Context & Tokens | Evidence
-meta_description: Dropout Prevention: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context & Token Budget for Compulsory Education
+meta_description: Field conflicts and time skew across dropout-prevention records erode FastGPT context assembly. quoteMaxToken, maxContext, and maxResponse truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout-Prevention Evidence Queries, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Compulsory Education Dropout Prevention: Find Supporting Evidence

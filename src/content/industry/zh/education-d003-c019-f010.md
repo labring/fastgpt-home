@@ -3,10 +3,11 @@ title: 选课排课与教室资源调度的问答受理与缺项补问：引用�
 slug: /zh/industry/education-d003-c019-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 选课排课与教室资源调度｜引用溯源·缺项补问
-meta_description: 围绕选课排课与教室资源调度的问答受理与缺项补问，说明引用来源与溯源的配置前提与核对动作，结合开课计划、排课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 选课排课问答溯源：FastGPT引用数组与缺项补问工程
+meta_description: 针对选课排课与教室调度中跨学院冲突、容量匹配等脏数据，剖析FastGPT检索节点quoteList引用数组与quoteMaxToken裁剪的制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 选课排课与教室资源调度, 问答受理与缺项补问, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 选课排课与教室资源调度的问答受理与缺项补问：引用来源与溯源

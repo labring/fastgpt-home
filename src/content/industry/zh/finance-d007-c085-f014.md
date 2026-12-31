@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c085-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水泥收益率的表单与交互
-meta_description: 水泥收益率的表单与交互：水泥收益率的表单与交互，涵盖配置与验证建议。。。。。。。
-keywords: 水泥、收益率与行情日报播报、表单与交互
+meta_title: 水泥收益率行情日报播报：FastGPT表单交互编排
+meta_description: 围绕水泥月度简报、财报、区域价格与政策文件，解析跨页表头、口径冲突和废止条款，结合 FastGPT 表单节点状态机、下游校验及日志回归方法。
+keywords: FastGPT, 水泥, 收益率与行情日报播报, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

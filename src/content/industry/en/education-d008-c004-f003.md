@@ -3,10 +3,11 @@ title: Sharing and Embedding for Kindergarten and Family Communication: Manage A
 slug: /en/industry/education-d008-c004-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Sharing & Embeds | Access
-meta_description: Family Communication: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links: Auth Boundaries and QPM Limits
+meta_description: FastGPT share links for home-school communication: cross-source field conflicts, auth boundaries, QPM quotas, parameter constraints, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication, FastGPT Share & Web Embed, detail, shareId, enterprise RAG
 ---
 
 # Sharing and Embedding for Kindergarten and Family Communication: Manage Authorized Access and External Services

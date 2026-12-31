@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational College Skills Competition Organiza
 slug: /en/industry/education-d007-c033-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Workflows | Review
-meta_description: Skills Competitions: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Anomaly Traceability
+meta_description: FastGPT DAG orchestration for cross-source field conflicts, variables type contracts, interactive node suspension, and pre-launch regression in vocational.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Anomaly Traceability and Manual Review in Vocational, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational College Skills Competition Organization: Trace Exceptions and Review Results

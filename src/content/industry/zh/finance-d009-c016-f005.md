@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c016-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光伏研报检索的多轮对话与提示词
-meta_description: 光伏研报检索的多轮对话与提示词：光伏研报检索的多轮对话与提示词，涵盖配置与验证建议
-keywords: 光伏、研报检索与问答、多轮对话与提示词
+meta_title: 光伏研报多轮对话检索与FastGPT提示词工程实践
+meta_description: 聚焦券商研报、财报、规格书、政策文件与电站监测报表的跨源冲突，拆解FastGPT记忆截取、变量固化与提示词装配权衡，并给出日志核验和回归验证方法。
+keywords: FastGPT, 光伏, 研报检索与问答, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

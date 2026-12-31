@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的授权访问与对外服务：多�
 slug: /zh/industry/education-d008-c006-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜多轮对话·授权访问
-meta_description: 围绕幼儿园办园行为与质量自评的授权访问与对外服务，说明多轮对话与提示词的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园办园质量自评多轮对话：FastGPT记忆轮数与变量固化
+meta_description: 围绕幼儿园办园行为与质量自评授权访问与对外服务核心单据与跨表冲突，剖析FastGPT在chatId与messages上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 授权访问与对外服务, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 幼儿园办园行为与质量自评的授权访问与对外服务：多轮对话

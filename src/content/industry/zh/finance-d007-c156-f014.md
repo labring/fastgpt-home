@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c156-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 黑色家电收益率的表单与交互
-meta_description: 黑色家电收益率的表单与交互：黑色家电收益率的表单与交互，涵盖配置与验证建议。。。
-keywords: 黑色家电、收益率与行情日报播报、表单与交互
+meta_title: 黑色家电收益率行情日报播报：FastGPT表单交互编排
+meta_description: 围绕白皮书、行情日报、专利库与电商榜单的型号、日期、能效冲突，拆解 FastGPT 表单节点挂起恢复、结果对象传递、必填校验边界及日志回归方法。
+keywords: FastGPT, 黑色家电, 收益率与行情日报播报, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

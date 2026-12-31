@@ -3,10 +3,11 @@ title: 企业新员工入职培训的问答受理与缺项补问：引用来源�
 slug: /zh/industry/education-d003-c040-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 企业新员工入职培训｜引用溯源·缺项补问
-meta_description: 围绕企业新员工入职培训的问答受理与缺项补问，说明引用来源与溯源的配置前提与核对动作，结合入职培训计划、课程签到表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业新员工入职培训问答受理缺项补问：FastGPT引用溯源
+meta_description: 拆解入职培训计划、签到表与岗位说明书的跨表冲突，剖析FastGPT检索节点quoteList空数组与quoteMaxToken裁剪的权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业新员工入职培训, 问答受理与缺项补问, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 企业新员工入职培训的问答受理与缺项补问：引用来源与溯源

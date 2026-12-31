@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的材料起草与责任交接：分享与嵌入
 slug: /zh/industry/education-d004-c066-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜分享嵌入·起草交接
-meta_description: 围绕学术期刊来稿初审的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊来稿初审材料起草责任交接：FastGPT分享与嵌入
+meta_description: 针对期刊来稿初审中稿件、作者信息表、查重报告与初审意见的跨单据冲突，剖析FastGPT分享嵌入的shareId、customUid、detail参数权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 学术期刊来稿初审的材料起草与责任交接：分享与嵌入

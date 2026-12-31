@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Graduate Admissions Interviews and Selection
 slug: /en/industry/education-d009-c024-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Retrieval | Multilingual
-meta_description: Graduate Admissions: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Admissions Document Sets
+meta_description: Field-level conflicts across admissions forms erode recall granularity. FastGPT hybrid retrieval, similarity thresholds, quoteMaxToken budgets.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Document Graduate Admissions Records, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Graduate Admissions Interviews and Selection: Handle Multilingual Materials and Terminology

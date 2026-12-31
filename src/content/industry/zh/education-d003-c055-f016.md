@@ -3,10 +3,11 @@ title: 成人高考报名与录取管理的问答受理与缺项补问：表单�
 slug: /zh/industry/education-d003-c055-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 成人高考报名与录取管理｜表单交互·缺项补问
-meta_description: 围绕成人高考报名与录取管理的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合成人高考报名表、照顾加分材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT成人高考报名与录：表单交互编排实操
+meta_description: 成人高考报名表与录取名册跨表冲突下，用FastGPT表单输入节点挂起会话，结合formInputResult与代码沙盒校验，定位缺项补问与学籍注册失败根因。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成人高考报名与录取管理, 问答受理与缺项补问, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 成人高考报名与录取管理的问答受理与缺项补问：表单与交互

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d003-c138-f013
 page_type: Industry scenario page
 article_section: Insurance Claim First-Level Review
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Expense Statement
-meta_description: Knowledge Base Retrieval and Recall for Expense Statement Insurance Claim Initial Review
+meta_title: FastGPT Retrieval Design for Insurance Claims Initial Review
+meta_description: Production FastGPT retrieval architecture for insurance claims initial review, covering multi-source fee document conflict handling, multi-path recall.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Insurance Claims Initial Review, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Expense Statement Insurance Claim Initial Review

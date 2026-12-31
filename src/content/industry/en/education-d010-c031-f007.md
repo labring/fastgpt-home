@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Modern Apprenticeships and Empl
 slug: /en/industry/education-d010-c031-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Chat Records | Operations
-meta_description: Apprenticeships: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Chat Log Auditing for Modern Apprenticeship
+meta_description: Engineering guide to FastGPT conversation log auditing for apprenticeship and order-class deployments: heterogeneous document fields, pagination limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Class Program Management, FastGPT Chat Log Auditing, detail, chatId, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Modern Apprenticeships and Employer-Sponsored Classes: Coordinate Operations and Application Handover

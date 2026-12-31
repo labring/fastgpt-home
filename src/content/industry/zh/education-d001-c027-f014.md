@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的业务依据查询：模型接�
 slug: /zh/industry/education-d001-c027-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜模型配置·依据查询
-meta_description: 围绕高校就业签约与毕业去向统计的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校就业签约与毕：模型接入配置实操
+meta_description: 围绕高校就业签约与毕业去向统计业务依据查询核心单据与跨表冲突，剖析FastGPT在maxContext与maxTokens上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 高校就业签约与毕业去向统计的业务依据查询：模型接入与配置

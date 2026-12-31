@@ -3,10 +3,11 @@ title: 企业合规与安全培训的进度记录与统计核对：工作流编�
 slug: /zh/industry/education-d006-c041-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜工作流·进度核对
-meta_description: 围绕企业合规与安全培训的进度记录与统计核对，说明工作流编排的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业合规与安全培训进度记录统计核对：FastGPT工作流编排
+meta_description: 聚焦合规培训课件、考试记录与整改通知的跨表核对，拆解FastGPT工作流中variables类型契约、selectResult分支路由与responseData回写约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 进度记录与统计核对, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 企业合规与安全培训的进度记录与统计核对：工作流编排

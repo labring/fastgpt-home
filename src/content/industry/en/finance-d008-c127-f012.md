@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c127-f012
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Aerospace Equipment
-meta_description: Model Access and Configuration for Aerospace Equipment Intelligent Due Diligence Reports
+meta_title: FastGPT Model Configuration for Aviation Equipment
+meta_description: Production-grade FastGPT architecture guidance for aviation equipment due diligence, covering cross-source field conflict resolution, model gateway.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Aviation Equipment Intelligent Due Diligence Reports, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Aerospace Equipment Intelligent Due Diligence Reports

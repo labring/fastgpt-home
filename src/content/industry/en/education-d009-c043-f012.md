@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Training Provider Admissions and Inquir
 slug: /en/industry/education-d009-c043-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Parsing | Multilingual
-meta_description: Training Admissions: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Document Chunking for Multilingual Enrollment
+meta_description: Enrollment document parsing in FastGPT: cross-page tables, stamped PDFs, clause chunking, chunkSize and chunkSplitter trade-offs, parsed-to-indexed state.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Enrollment Document Parsing and Chunking, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Training Provider Admissions and Inquiry Follow-Up: Handle Multilingual Materials and Terminology

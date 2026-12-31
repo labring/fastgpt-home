@@ -3,10 +3,11 @@ title: 中小学课程表与课后服务排课的资料版本与变更维护：�
 slug: /zh/industry/education-d005-c010-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学课程表与课后服务排课｜工作流·版本维护
-meta_description: 围绕中小学课程表与课后服务排课的资料版本与变更维护，说明工作流编排的配置前提与核对动作，结合总课表、教师任课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学排课资料版本维护：FastGPT工作流编排与冲突消解
+meta_description: 聚焦总课表、教师任课表与课后服务项目表的版本变更维护，剖析FastGPT工作流在DAG分支路由、variables类型契约与交互挂起恢复中的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学课程表与课后服务排课, 资料版本与变更维护, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 中小学课程表与课后服务排课的资料版本与变更维护：工作流编排

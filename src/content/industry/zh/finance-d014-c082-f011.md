@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c082-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水产养殖财报分析的文档解析与分块
-meta_description: 水产养殖财报分析的文档解析与分块：水产养殖财报分析的文档解析与分块，涵盖配置与验证建议
-keywords: 水产养殖、财报分析与报告生成、文档解析与分块
+meta_title: 水产养殖财报分析报告生成：FastGPT文档解析分块
+meta_description: 围绕监测记录、投喂日志、繁育记录、病害档案与标准条款，梳理跨页表格、单位混用、时序错位和废止条款的解析分块策略，结合 FastGPT 参数权衡、索引状态与日志核验给出排障路径。
+keywords: FastGPT, 水产养殖, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

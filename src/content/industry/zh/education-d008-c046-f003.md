@@ -3,10 +3,11 @@ title: 自费出国留学申请服务的授权访问与对外服务：分享与�
 slug: /zh/industry/education-d008-c046-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 自费出国留学申请服务｜分享嵌入·授权访问
-meta_description: 围绕自费出国留学申请服务的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合留学服务合同、学校申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 留学申请服务授权分享与嵌入：FastGPT发布渠道参数与排障
+meta_description: 聚焦留学合同、申请表与签证材料清单的跨源核对，拆解FastGPT分享链接的shareId、customUid与detail暴露控制。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自费出国留学申请服务, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 自费出国留学申请服务的授权访问与对外服务：分享与嵌入

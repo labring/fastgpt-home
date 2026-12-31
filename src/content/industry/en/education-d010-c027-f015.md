@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Graduate Employment Contracts and Destinatio
 slug: /en/industry/education-d010-c027-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Retrieval | Operations
-meta_description: Graduate Destinations: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for Employment Statistics
+meta_description: Field conflicts, searchMode and quoteMaxToken trade-offs, metadata filtering, and log-level verification for FastGPT retrieval recall in employment.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Employment Contract and Graduate Destination Statistics, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Graduate Employment Contracts and Destination Statistics: Coordinate Operations and Application Handover

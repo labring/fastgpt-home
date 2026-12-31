@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d015-c065-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 征信报告风控的工具调用与插件
-meta_description: 征信报告风控的工具调用与插件：征信报告风控的工具调用与插件，涵盖配置与验证建议。
-keywords: 征信报告、风控与授信材料审核、工具调用与插件
+meta_title: 征信报告风控授信材料审核：FastGPT工具调用插件
+meta_description: 围绕央行与百行征信报告、信贷明细及查询记录的跨页表头、印章遮挡和口径冲突，拆解FastGPT工具调用参数权衡、沙盒边界与日志排障验证。
+keywords: FastGPT, 征信报告, 风控与授信材料审核, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

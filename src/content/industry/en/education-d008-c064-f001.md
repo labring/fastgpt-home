@@ -3,10 +3,11 @@ title: HTTP Integrations for University Laboratory Safety Classification: Manage
 slug: /en/industry/education-d008-c064-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | HTTP | Access
-meta_description: Lab Safety Categories: review HTTP for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Node for Lab Safety Classification Writeback
+meta_description: Engineering guide for FastGPT HTTP request nodes writing laboratory safety classification data to campus systems: bearer auth, payload contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Laboratory Safety Classification, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for University Laboratory Safety Classification: Manage Authorized Access and External Services

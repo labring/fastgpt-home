@@ -4,11 +4,12 @@ slug: /zh/guide/first-document-agent-and-coze-migration
 page_type: hub
 source: https://doc.fastgpt.cn/developers/coze-migration
 source_type: 深度场景内容
-meta_title: 企业文档智能体搭建与Coze旧版迁移导航
-meta_description: 面向企业首项文档智能体搭建，按认知、搭建、验证分流，给出两类业务材料的字段约定、处理路径、输出栏目，并收口火山引擎旧版Coze清退前迁移高频问答。
+meta_title: FastGPT企业文档智能体搭建与Coze迁移导航
+meta_description: 面向FastGPT企业首项文档智能体搭建，按认知选型、知识库与工作流搭建、接口验收分流，并收口火山引擎旧版Coze清退前迁入cloud.fastgpt.cn的核对要点。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-hub-01","article_id":"W22-hub-01-zh","language":"zh","content_type":"hub","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"first-document-agent-and-coze-migration","source_file":"聚合导航-W22/中文/W22-hub-01-zh.md","sha256":"c73046af40fdb42cde73ff88c358cc52288cd0fd044fbef25b0568081ba8f8a0","meta_title":"企业文档智能体搭建与Coze旧版迁移导航","meta_description":"面向企业首项文档智能体搭建，按认知、搭建、验证分流，给出两类业务材料的字段约定、处理路径、输出栏目，并收口火山引擎旧版Coze清退前迁移高频问答。"},"editorial_notes":["**来源说明**：本文《企业首项文档智能体搭建与Coze旧版清退前迁移收口导航入口》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 企业文档智能体, AI智能体搭建, 工作流迁移, RAG知识库, 私有化选型
 ---
 
 # 企业首项文档智能体搭建与Coze旧版清退前迁移收口导航入口

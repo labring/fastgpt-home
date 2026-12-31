@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for College Admissions Health Examination O
 slug: /en/industry/education-d005-c053-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Parsing | Versions
-meta_description: Admissions Health Exams: review parsing for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Document Chunking for University Admissions Medical
+meta_description: Covers cross-page table parsing, scanned stamp PDF handling, FastGPT index state machine constraints, and production recall verification for medical records.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Admissions Medical Examination Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for College Admissions Health Examination Organization: Maintain Document Versions and Changes

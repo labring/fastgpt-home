@@ -3,10 +3,11 @@ title: Workflow Orchestration for Student Awards, Financial Aid and Hardship Ass
 slug: /en/industry/education-d004-c022-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Workflows | Handover
-meta_description: Student Financial Aid: review workflows for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Student Aid Documents
+meta_description: Field conflict resolution, parameter contracts, and log-based verification for FastGPT workflows handling hardship determination, loan receipts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid, Loan, and Hardship Determination Documents, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Student Awards, Financial Aid and Hardship Assessment: Draft Materials and Hand Over Responsibilities

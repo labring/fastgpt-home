@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d004-c073-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 操作规程合规的HTTP 接口与外部系统
-meta_description: 操作规程合规的HTTP 接口与外部系统：操作规程合规的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 操作规程、合规与内部制度问答、HTTP 接口与外部系统
+meta_title: 操作规程合规内部制度问答：FastGPTHTTP接口集成
+meta_description: 围绕制度手册、变更通知单与违规处置附件，拆解文号、生效日期、岗位映射冲突，说明FastGPT工作流HTTP节点鉴权、变量绑定、分页超时权衡及报文排障验证。
+keywords: FastGPT, 操作规程, 合规与内部制度问答, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

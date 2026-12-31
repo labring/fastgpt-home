@@ -3,10 +3,11 @@ title: Vector Models and Indexes for School Safety Inspections and Incident Repo
 slug: /en/industry/education-d009-c016-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Vector Indexes | Multilingual
-meta_description: Campus Safety: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Multilingual Safety Records
+meta_description: Engineering guide for FastGPT vector indexing of school safety hazard records: cross-table field conflicts, multilingual term recall, index state machine.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Safety Hazard Records and Campus Incident, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for School Safety Inspections and Incident Reporting: Handle Multilingual Materials and Terminology

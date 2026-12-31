@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c097-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Metallurgical Coal
-meta_description: Document Parsing and Chunking for Metallurgical Coal Financial Report Analysis
+meta_title: FastGPT Coking Coal Report Parsing and Chunking Architecture
+meta_description: Engineering guide for coking coal document parsing and chunking on FastGPT, covering non-standard table structures, state machine constraints.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coking Coal Financial Report Parsing and, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Metallurgical Coal Financial Report Analysis

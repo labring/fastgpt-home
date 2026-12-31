@@ -3,10 +3,11 @@ title: 科研项目年度进展与验收的进度记录与统计核对：知识�
 slug: /zh/industry/education-d006-c060-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目年度进展与验收｜知识检索·进度核对
-meta_description: 围绕科研项目年度进展与验收的进度记录与统计核对，说明知识库检索与召回的配置前提与核对动作，结合年度进展报告、中期检查材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目年度进展与验收：进度记录统计知识库召回
+meta_description: 针对年度进展报告与验收材料中技术指标证据、成果标注编号、经费绩效的多源核对，剖析FastGPT检索链路中searchMode、similarity，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目年度进展与验收, 进度记录与统计核对, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 科研项目年度进展与验收的进度记录与统计核对：知识库检索与召回

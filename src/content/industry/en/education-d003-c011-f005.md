@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for School Exam Question Setting and 
 slug: /en/industry/education-d003-c011-f005
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Conversation | Intake
-meta_description: School Exams: review conversation for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Multi-Turn Prompts for K-12 Exam Authoring
+meta_description: Architecture guide for FastGPT multi-turn exam authoring and grading QA: cross-document field conflicts, variables key pinning, memory-turn limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Exam Authoring and Grading, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for School Exam Question Setting and Grading: Handle Questions and Collect Missing Information

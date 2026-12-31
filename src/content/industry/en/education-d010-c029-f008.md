@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational College Curriculum Planning: Coordi
 slug: /en/industry/education-d010-c029-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Workflows | Operations
-meta_description: Vocational Curricula: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Talent Plan Deployment
+meta_description: Engineering guide for FastGPT workflow orchestration in talent development plans: field validation, DAG state management, node contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Talent Development Plan Deployment and Handover, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational College Curriculum Planning: Coordinate Operations and Application Handover

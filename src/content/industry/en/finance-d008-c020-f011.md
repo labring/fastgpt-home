@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c020-f011
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Ordnance Equipment
-meta_description: Document Parsing and Chunking for Ordnance Equipment Intelligent Due Diligence Reports
+meta_title: FastGPT Document Chunking for Defense Equipment Intelligence
+meta_description: Engineering guide for FastGPT document parsing, chunking, and index state management for multi-source defense equipment due diligence, covering cross-table.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Defense Equipment Intelligence Due Diligence Workflows on, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Ordnance Equipment Intelligent Due Diligence Reports

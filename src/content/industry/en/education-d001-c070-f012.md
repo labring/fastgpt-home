@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Academic Journal Business Partnerships:
 slug: /en/industry/education-d001-c070-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Parsing | Evidence
-meta_description: Journal Partnerships: review parsing for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Document Chunking for Business-Basis Retrieval
+meta_description: Heterogeneous cooperative-operation documents break naive chunking. Covers FastGPT parsed-to-indexed state flow, chunkSize and chunkSplitter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Business-Basis Retrieval in Journal Cooperative-Operation Manageme, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Academic Journal Business Partnerships: Find Supporting Evidence

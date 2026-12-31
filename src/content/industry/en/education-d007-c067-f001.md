@@ -3,10 +3,11 @@ title: HTTP Integrations for Peer Review Organization: Trace Exceptions and Revi
 slug: /en/industry/education-d007-c067-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | HTTP | Review
-meta_description: Peer Review: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Peer Review Anomaly Tracing
+meta_description: Field conflicts and non-standard payload parsing across submission and review systems, FastGPT HTTP node parameter constraints, component-level trace.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Organizations, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Peer Review Organization: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Degree Awards and Certificate Inf
 slug: /en/industry/education-d001-c026-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Model Setup | Evidence
-meta_description: Degree Certificates: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Degree Conferral Queries
+meta_description: Heterogeneous degree documents demand strict model role separation, context and token tuning, and index rebuilds. This guide details FastGPT gateway.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral and Certificate Reporting Compliance Queries, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Degree Awards and Certificate Information Reporting: Find Supporting Evidence

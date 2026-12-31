@@ -3,10 +3,11 @@ title: 学生处分与申诉处理的资料版本与变更维护：文档解析�
 slug: /zh/industry/education-d005-c023-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 学生处分与申诉处理｜文档解析·版本维护
-meta_description: 围绕学生处分与申诉处理的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合违纪事实材料、处分决定书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生处分与申诉处理：资料版本变更文档解析分块
+meta_description: 聚焦违纪事实材料、处分决定书与申诉书的跨页表头、扫描印章与条款编号冲突，拆解FastGPTchunkSize与chunkSplitter切分博弈、三态索引流转边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生处分与申诉处理, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 学生处分与申诉处理的资料版本与变更维护：文档解析与分块

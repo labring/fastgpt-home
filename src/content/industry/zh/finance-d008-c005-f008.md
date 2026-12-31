@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c005-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 个护用品智能尽调报告的工具调用与插件
-meta_description: 个护用品智能尽调报告的工具调用与插件：个护用品智能尽调报告的工具调用与插件，涵盖配置与验证建议
-keywords: 个护用品、智能尽调报告、工具调用与插件
+meta_title: 个护用品智能尽调报告：FastGPT工具调用插件
+meta_description: 围绕备案文档、供应商白皮书、电商评价与检测报告，拆解成分别名、功效冲突、单位换算及印章遮挡下的FastGPT工具链路、必填参数权衡与日志排障验证。
+keywords: FastGPT, 个护用品, 智能尽调报告, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 科研项目任务书签订的进度记录与统计核对：工作流编�
 slug: /zh/industry/education-d006-c058-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜工作流·进度核对
-meta_description: 围绕科研项目任务书签订的进度记录与统计核对，说明工作流编排的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研项目任务书签订进度记录统计核对：FastGPT工作流编排
+meta_description: 针对科研项目任务书签订中课题分解表与预算书字段冲突、签章时序差等痛点，剖析FastGPT工作流编排的变量契约与分支路由权衡，提供日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 进度记录与统计核对, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 科研项目任务书签订的进度记录与统计核对：工作流编排

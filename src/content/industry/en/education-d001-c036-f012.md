@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Professional Qualification Exam Applica
 slug: /en/industry/education-d001-c036-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Parsing | Evidence
-meta_description: Professional Exams: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Chunking Guide for Exam Admission Review Workflows
+meta_description: Covers heterogeneous document parsing, state machine constraints, chunk parameter tuning, and runtime verification for FastGPT exam review deployments.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Admission Review, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Professional Qualification Exam Applications: Find Supporting Evidence

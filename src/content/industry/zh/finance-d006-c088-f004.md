@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c088-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 油服工程投研知识库建设的向量模型与索引
-meta_description: 油服工程投研知识库建设的向量模型与索引：油服工程投研知识库建设的向量模型与索引，涵盖配置与验证建议
-keywords: 油服工程、投研知识库建设与治理、向量模型与索引
+meta_title: 油服工程投研知识库建设治理：FastGPT向量索引
+meta_description: 面向油服工程投研知识库，拆解FastGPT钻井压裂文档与传感器数据在向量模型与索引环节的字段冲突、分块粒度权衡与索引状态流转，给出日志报文级排障与回归验证路径。
+keywords: FastGPT, 油服工程, 投研知识库建设与治理, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

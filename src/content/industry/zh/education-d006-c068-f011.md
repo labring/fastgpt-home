@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的进度记录与统计核对：数据�
 slug: /zh/industry/education-d006-c068-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜部署连接·进度核对
-meta_description: 围绕期刊三审三校与编校质量的进度记录与统计核对，说明数据库与运维的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊三审三校与编校质量：进度记录统计数据库运维
+meta_description: 聚焦三审单、校样与付印清样的跨库核对痛点，拆解FastGPTMONGODB_URI、PG_URL与DB_MAX_LINK的连接池权衡，给出日志报文定位与备份一致性回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 进度记录与统计核对, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 期刊三审三校与编校质量的进度记录与统计核对：数据库与运维

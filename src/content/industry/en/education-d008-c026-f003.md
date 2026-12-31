@@ -3,10 +3,11 @@ title: Sharing and Embedding for Degree Awards and Certificate Information Repor
 slug: /en/industry/education-d008-c026-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Sharing & Embeds | Access
-meta_description: Degree Certificates: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Sharing & Embedding for Degree Data Reporting
+meta_description: Engineering guide for FastGPT share and embed links in degree conferral reporting: shareId, customUid, detail, short-redirect constraints, QPM limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral and Certificate Reporting, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Degree Awards and Certificate Information Reporting: Manage Authorized Access and External Services

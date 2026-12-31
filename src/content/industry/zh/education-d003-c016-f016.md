@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的问答受理与缺项补�
 slug: /zh/industry/education-d003-c016-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜表单交互·缺项补问
-meta_description: 围绕学校安全隐患排查与校园事件上报的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校安全隐患排查：表单交互编排实操
+meta_description: 聚焦安全检查表、隐患整改台账与突发事件报告的多源单据冲突，剖析FastGPT表单输入节点挂起恢复机制与formInputResult传递边界，给出正则校验与主数据查验的排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 问答受理与缺项补问, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 学校安全隐患排查与校园事件上报的问答受理与缺项补问：表单交互

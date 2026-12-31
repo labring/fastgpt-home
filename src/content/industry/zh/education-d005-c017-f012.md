@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的资料版本与变更维护：文档�
 slug: /zh/industry/education-d005-c017-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜文档解析·版本维护
-meta_description: 围绕本科专业设置与动态调整的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT本科专业设置与动：文档解析分块实操
+meta_description: 聚焦专业设置申请表与人才培养方案等单据的跨页表头、扫描印章解析难题，剖析FastGPT分块参数与三态索引的制约关系，给出日志核验与回归验证的排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 本科专业设置与动态调整的资料版本与变更维护：文档解析与分块

@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Self-Study Exam Records and Gradu
 slug: /en/industry/education-d009-c054-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Model Setup | Multilingual
-meta_description: Self-Study Exams: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Exam Record Audits
+meta_description: FastGPT model gateway binding for self-taught exam record audits: context budgets, tool-call validation, index rebuild triggers, and log-level regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Self-Taught Examination Records and Graduation Audit, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Self-Study Exam Records and Graduation Review: Handle Multilingual Materials and Terminology

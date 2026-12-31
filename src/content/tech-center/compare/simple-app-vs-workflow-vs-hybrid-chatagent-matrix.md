@@ -9,6 +9,7 @@ meta_description: 对照FastGPT简易对话应用、确定性工作流、独立C
 delivery_metadata: {"source_front_matter":{"task_id":"W23-matrix-01","article_id":"W23-matrix-01-zh","language":"zh","content_type":"matrix","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"simple-app-vs-workflow-vs-hybrid-chatagent-matrix","source_file":"决策矩阵-W23/中文/W23-matrix-01-zh.md","sha256":"fb0291c6749486cf567bf8f5dfe07d6d1577315706867ce15dd144ed928ab820","meta_title":"FastGPT简易应用工作流与ChatAgent混用对照","meta_description":"对照FastGPT简易对话应用、确定性工作流、独立ChatAgent子应用及循环并行节点的适用条件、升级路径、状态边界与维护责任，覆盖FAQ到查单退款与批量合同提取。","suggested_path":"/compare/simple-app-vs-workflow-vs-hybrid-chatagent-matrix","length":"1669","length_unit":"叙述汉字"},"editorial_notes":["**来源说明**：本文《FastGPT简易对话应用、确定性工作流与ChatAgent子应用混用的演进路径对照》依据 FastGPT v4.18.3 对应官方文档及官方发布资料于 2026-12-21 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, 简易对话应用, 确定性工作流, ChatAgent子应用, 智能体架构选型, 可视化工作流
 ---
 
 # FastGPT简易对话应用、确定性工作流与ChatAgent子应用混用的演进路径对照

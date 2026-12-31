@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c105-f007
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Biologics Intelligent Due
-meta_description: Workflow Orchestration for Biologics Intelligent Due Diligence Reports
+meta_title: FastGPT Workflow Orchestration: Enterprise Architecture Guid
+meta_description: Production FastGPT architecture for biopharma due diligence: cross-source field mismatch mitigation, DAG execution boundaries, evidence validation matrix.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Biopharmaceutical Intelligent Due Diligence Reporting, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Biologics Intelligent Due Diligence Reports

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c104-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 玻璃融资日报的工作流编排
-meta_description: 玻璃融资日报的工作流编排：玻璃融资日报的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 玻璃、融资日报、工作流编排
+meta_title: 玻璃融资日报：FastGPT工作流编排
+meta_description: 围绕浮法玻璃产能、行情日报、光伏研报与下游订单，拆解FastGPT DAG编排、variables契约、人工分支及日志排障验证方法。
+keywords: FastGPT, 玻璃, 融资日报, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c123-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 能源金属投研知识库建设的文档解析与分块
-meta_description: 能源金属投研知识库建设的文档解析与分块：能源金属投研知识库建设的文档解析与分块，涵盖配置与验证建议
-keywords: 能源金属、投研知识库建设与治理、文档解析与分块
+meta_title: 能源金属投研知识库建设治理：FastGPT文档解析分块
+meta_description: 聚焦碳酸锂报价表跨页表头、财报印章遮挡与多源时序冲突，拆解FastGPT分块参数权衡、三态索引流转及日志核验路径，拆解parsed与indexing参数权衡与运行日志排障闭环。
+keywords: FastGPT, 能源金属, 投研知识库建设与治理, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

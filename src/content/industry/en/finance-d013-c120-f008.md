@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c120-f008
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Cybersecurity Financing Daily
-meta_description: Tool Calling and Plugins for Cybersecurity Financing Daily Reports
+meta_title: FastGPT Tool Calling for Cybersecurity Financing Reports
+meta_description: Production FastGPT architecture guide for cybersecurity financing daily reports: covers heterogeneous vulnerability field reconciliation, tool calling.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cybersecurity Financing Daily Reports, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Cybersecurity Financing Daily Reports

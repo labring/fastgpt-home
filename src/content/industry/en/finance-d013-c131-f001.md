@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c131-f001
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Decoration
-meta_description: HTTP Interfaces and External Systems for Decoration and Renovation Financing Daily Reports
+meta_title: FastGPT HTTP Integration Architecture for Renovation
+meta_description: Production-grade FastGPT HTTP integration guide for renovation financing daily reports, covering heterogeneous source data boundaries, server-side call.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Renovation Financing Daily Reports, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Decoration and Renovation Financing Daily Reports

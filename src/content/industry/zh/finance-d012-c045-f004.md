@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c045-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商用车营销内容的向量模型与索引
-meta_description: 商用车营销内容的向量模型与索引：商用车营销内容的向量模型与索引，涵盖配置与验证建议
-keywords: 商用车、营销内容与获客、向量模型与索引
+meta_title: 商用车营销内容获客：FastGPT向量索引
+meta_description: 围绕工信部公告、协会统计、白皮书、上牌溯源与TMS台账，拆解跨页表头、口径冲突、废止条款及模型切换窗口期，给出FastGPT分块、向量库映射与日志核验路径。
+keywords: FastGPT, 商用车, 营销内容与获客, FastGPT向量索引, PG_URL, MONGODB_URI
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

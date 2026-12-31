@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c111-f005
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Livestock
-meta_description: Multi-turn Dialogue and Prompt Engineering for Livestock and Poultry Farming Profitability
+meta_title: FastGPT Livestock Yield Dialogue & Prompt Architecture Guide
+meta_description: Production FastGPT deployment guidance for livestock yield calculation, covering cross-source data conflict mitigation, context window tuning, structured checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Livestock Yield Multi-Turn Dialogue and Prompt Orchestration, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Livestock and Poultry Farming Profitability

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Sino-Foreign Education Establishment and Annua
 slug: /en/industry/education-d005-c048-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Workflows | Versions
-meta_description: Joint Education: review workflows for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Sino-Foreign
+meta_description: Field conflicts and version drift across establishment and annual report documents, FastGPT DAG state-machine constraints, node parameter verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Sino-Foreign Education Establishment and Annual Reports: Maintain Document Versions and Changes

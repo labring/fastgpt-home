@@ -3,10 +3,11 @@ title: HTTP Integrations for Exam Organization and Misconduct Handling: Trace Ex
 slug: /en/industry/education-d007-c039-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | HTTP | Review
-meta_description: Exam Administration: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface for Exam Misconduct Traceability
+meta_description: Architecture guide for FastGPT HTTP request nodes tracing exam misconduct: cross-source field conflicts, auth header constraints, offset pagination.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Misconduct Traceability and Manual Review, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Exam Organization and Misconduct Handling: Trace Exceptions and Review Results

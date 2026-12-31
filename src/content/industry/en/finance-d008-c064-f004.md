@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c064-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Film Theater Intelligent Due
-meta_description: Vector Models and Indexing for Film Theater Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Film Exhibition Due Diligence
+meta_description: Covers field misalignment, chunking trade-offs, queue state synchronization, and runtime verification for FastGPT deployments processing film exhibition.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Film Exhibition Due Diligence Workflows, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Film Theater Intelligent Due Diligence Reports

@@ -3,10 +3,11 @@ title: 区县教研活动与听评课的部署运维与应用交接：对话日�
 slug: /zh/industry/education-d010-c012-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 区县教研活动与听评课｜会话记录·运维交接
-meta_description: 围绕区县教研活动与听评课的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合教研活动通知、听课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 区县教研听评课对话日志审计：FastGPT部署运维与应用交接
+meta_description: 聚焦听评课单据跨校评课与改进建议落地，剖析FastGPT对话审计接口的chatId分页、total消息计数与responseChatItemId溯源，给出日志库拆分与排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 区县教研活动与听评课, 部署运维与应用交接, FastGPT对话日志审计, chatId, total
 ---
 
 # 区县教研活动与听评课的部署运维与应用交接：对话日志与审计

@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的进度记录与统计核对：检�
 slug: /zh/industry/education-d006-c006-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜知识检索·进度核对
-meta_description: 围绕幼儿园办园行为与质量自评的进度记录与统计核对，说明知识库检索与召回的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园办园行为与：知识库召回实操
+meta_description: 针对办园自评48要点取证与整改项拆分，剖析FastGPT多路召回中searchMode、similarity与quoteMaxToken的权衡，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 进度记录与统计核对, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 幼儿园办园行为与质量自评的进度记录与统计核对：检索召回

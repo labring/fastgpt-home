@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c042-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 品牌代运营财报分析的知识库检索与召回
-meta_description: 品牌代运营财报分析的知识库检索与召回：品牌代运营财报分析的知识库检索与召回，涵盖配置与验证建议
-keywords: 品牌代运营、财报分析与报告生成、知识库检索与召回
+meta_title: 品牌代运营财报分析报告生成：FastGPT知识库召回
+meta_description: 围绕电商交易报表、社媒互动数据、月度品牌报表与平台规则版本，解析多级表头、跨页错位、时区偏移及口径冲突下的FastGPT检索参数权衡、日志排障与回归核验。
+keywords: FastGPT, 品牌代运营, 财报分析与报告生成, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

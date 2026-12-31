@@ -3,10 +3,11 @@ title: Forms and User Interaction for Self-Funded Study Abroad Application Servi
 slug: /en/industry/education-d008-c046-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Forms | Access
-meta_description: Study Abroad Services: review forms for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Input for Study Abroad: Validation and Recovery
+meta_description: Engineering guide for FastGPT formInput nodes in study abroad workflows: multi-source field conflicts, suspension state machine, downstream validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Study Abroad Application Services, FastGPT Interactive Form Nodes, formInputResult, variables, enterprise RAG
 ---
 
 # Forms and User Interaction for Self-Funded Study Abroad Application Services: Manage Authorized Access and External Services

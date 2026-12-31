@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的资料版本与变更维护：知识库�
 slug: /zh/industry/education-d005-c022-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜知识检索·版本维护
-meta_description: 围绕学生奖助贷与困难认定的资料版本与变更维护，说明知识库检索与召回的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生奖助贷与困难认定：资料版本变更知识库召回
+meta_description: 针对困难认定表、贷款回执等异构单据的版本冲突，剖析FastGPT多路检索中searchMode、similarity、limit与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 资料版本与变更维护, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 学生奖助贷与困难认定的资料版本与变更维护：知识库检索与召回

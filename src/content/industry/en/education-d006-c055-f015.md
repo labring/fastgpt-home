@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Adult College Entrance Applications and Admi
 slug: /en/industry/education-d006-c055-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Retrieval | Progress
-meta_description: Adult Admissions: review retrieval for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval and Recall for Adult Higher Education
+meta_description: Field conflicts across enrollment, bonus-eligibility, and admission rosters degrade FastGPT recall. Covers searchMode routing, similarity and limit.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Higher Education Enrollment and Admission Records, FastGPT RAG Retrieval, similarity, limit, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Adult College Entrance Applications and Admissions: Track Progress and Check Statistics

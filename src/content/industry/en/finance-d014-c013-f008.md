@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c013-f008
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Insurance Financial Report
-meta_description: Tool Calling and Plugins for Insurance Financial Report Analysis
+meta_title: FastGPT Tool Orchestration and Plugin Architecture
+meta_description: Production-grade FastGPT architecture guide for insurance financial report analysis, covering cross-source field conflict mitigation, functionCall workflow.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Insurance Financial Report Analysis, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Insurance Financial Report Analysis

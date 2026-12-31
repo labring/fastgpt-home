@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c043-f009
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Commercial Real
-meta_description: Citation Sources and Traceability for Commercial Real Estate Financing Daily Reports
+meta_title: FastGPT Citation Traceability for Commercial Real Estate
+meta_description: Engineering guide for FastGPT citation provenance in commercial real estate financing reports, covering heterogeneous source conflicts, quoteList parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Real Estate Financing Daily Reports, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Commercial Real Estate Financing Daily Reports

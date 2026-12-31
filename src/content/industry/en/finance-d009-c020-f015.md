@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c020-f015
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Ordnance Equipment Research
-meta_description: Deployment and Upgrade for Ordnance Equipment Research Report Retrieval
+meta_title: FastGPT Defense Report Retrieval Deployment & Upgrade Guide
+meta_description: Production FastGPT architecture guide for defense research report retrieval: covers cross-page document conflict domains, air-gapped cluster orchestration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Defense Equipment Research Report Retrieval on FastGPT, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Ordnance Equipment Research Report Retrieval

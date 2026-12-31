@@ -3,10 +3,11 @@ title: Forms and User Interaction for Course Selection, Timetables and Classroom
 slug: /en/industry/education-d008-c019-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Forms | Access
-meta_description: Course Scheduling: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Interactive Form Nodes for Course Scheduling
+meta_description: FastGPT formInput state machine, downstream master data validation, and session timeout handling for course scheduling and classroom allocation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Classroom Resource Allocation, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Course Selection, Timetables and Classroom Allocation: Manage Authorized Access and External Services

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c134-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 调味品投研知识库建设的部署与升级
-meta_description: 调味品投研知识库建设的部署与升级：调味品投研知识库建设的部署与升级，涵盖配置与验证建议
-keywords: 调味品、投研知识库建设与治理、部署与升级
+meta_title: 调味品投研知识库建设治理：FastGPT私有部署升级
+meta_description: 覆盖券商研报、定期报告、协会月报、终端监测与调研纪要，解析FastGPT跨页表格、口径错位及版本迁移中的队列锁、私服镜像与快照回滚。
+keywords: FastGPT, 调味品, 投研知识库建设与治理, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

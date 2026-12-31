@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten Play Activity Organization: Handl
 slug: /en/industry/education-d003-c002-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Workflows | Intake
-meta_description: Kindergarten Play: review workflows for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Kindergarten Q&A Intake
+meta_description: Field contracts, branch routing, and runtime verification for FastGPT DAG workflows handling kindergarten game activity Q&A intake, missing-item follow-up.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game Activity Q&A Intake and Missing-Item, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten Play Activity Organization: Handle Questions and Collect Missing Information

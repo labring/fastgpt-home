@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Undergraduate Curriculum Planni
 slug: /en/industry/education-d005-c018-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Chat Records | Versions
-meta_description: Program Revision: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Audit for Curriculum Revisions
+meta_description: Field conflicts across curriculum documents, FastGPT chat log pagination semantics, citation snapshot tracing, and regression checks for version drift.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Knowledge Bases, FastGPT Chat Log Auditing, chatId, total, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Undergraduate Curriculum Planning: Maintain Document Versions and Changes

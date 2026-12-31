@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Kindergarten Operations and Quali
 slug: /en/industry/education-d009-c006-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Model Setup | Multilingual
-meta_description: Kindergarten Quality: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Kindergarten Self-Assessment
+meta_description: Field conflicts across self-assessment reports and inspection feedback constrain FastGPT model binding, multilingual terminology mapping, index rebuilds.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Kindergarten Operations and Quality Self-Assessment: Handle Multilingual Materials and Terminology

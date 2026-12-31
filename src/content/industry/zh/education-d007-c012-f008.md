@@ -3,10 +3,11 @@ title: 区县教研活动与听评课的异常追溯与人工复核：工作流�
 slug: /zh/industry/education-d007-c012-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 区县教研活动与听评课｜工作流·异常追溯
-meta_description: 围绕区县教研活动与听评课的异常追溯与人工复核，说明工作流编排的配置前提与核对动作，结合教研活动通知、听课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT区县教研活动与听评课：异常追溯人工工作流编排
+meta_description: 聚焦听评课记录与评课纪要跨表冲突，拆解FastGPT工作流中variables类型契约、交互节点挂起恢复与分支路由稳定性，给出日志报文定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 区县教研活动与听评课, 异常追溯与人工复核, FastGPT工作流编排, variables, selectResult
 ---
 
 # 区县教研活动与听评课的异常追溯与人工复核：工作流编排

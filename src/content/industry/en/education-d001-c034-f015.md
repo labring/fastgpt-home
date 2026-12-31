@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Public Vocational Skills Level Assessment: F
 slug: /en/industry/education-d001-c034-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Retrieval | Evidence
-meta_description: Skills Certification: review retrieval for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Evaluation Records
+meta_description: Field conflicts and retrieval noise across heterogeneous evaluation documents, FastGPT multi-path recall trade-offs, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Evaluation Records, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Public Vocational Skills Level Assessment: Find Supporting Evidence

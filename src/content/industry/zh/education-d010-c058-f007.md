@@ -3,10 +3,11 @@ title: 科研项目任务书签订的部署运维与应用交接：对话日志�
 slug: /zh/industry/education-d010-c058-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜会话记录·运维交接
-meta_description: 围绕科研项目任务书签订的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研任务书签订期对话审计：FastGPT日志分页与溯源核验
+meta_description: 科研项目任务书签订阶段，对话日志审计需应对多源单据核对与印章扫描件非标结构。FastGPT以chatId分页拉取消息，total计量条目，有别于会话数，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 部署运维与应用交接, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 科研项目任务书签订的部署运维与应用交接：对话日志与审计

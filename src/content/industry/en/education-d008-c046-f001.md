@@ -3,10 +3,11 @@ title: HTTP Integrations for Self-Funded Study Abroad Application Services: Mana
 slug: /en/industry/education-d008-c046-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | HTTP | Access
-meta_description: Study Abroad Services: review HTTP for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP API Integration for Study Abroad Application
+meta_description: Field conflicts and dirty data across study abroad application systems, FastGPT HTTP node parameter constraints, verification matrix, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Study Abroad Application Services, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Self-Funded Study Abroad Application Services: Manage Authorized Access and External Services

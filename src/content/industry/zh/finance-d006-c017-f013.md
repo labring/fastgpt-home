@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c017-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光学光电子投研知识库建设的知识库检索与召回
-meta_description: 光学光电子投研知识库建设的知识库检索与召回：光学光电子投研知识库建设的知识库检索与召回，涵盖配置与验证建议
-keywords: 光学光电子、投研知识库建设与治理、知识库检索与召回
+meta_title: 光学光电子投研知识库建设治理：FastGPT知识库召回
+meta_description: 围绕协会报告、企业简报、产能公示、新品参数与专利公报，解析跨页表头、单位币种、型号主体冲突下的 FastGPT 混合检索、重排、阈值与引用预算权衡及日志核验。
+keywords: FastGPT, 光学光电子, 投研知识库建设与治理, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

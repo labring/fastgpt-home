@@ -3,10 +3,11 @@ title: Workflow Orchestration for District Teaching Research and Classroom Revie
 slug: /en/industry/education-d003-c012-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Workflows | Intake
-meta_description: Teaching Reviews: review workflows for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Teaching Research
+meta_description: FastGPT workflow orchestration for district teaching research: cross-document field conflicts, dirty data propagation, interactive node suspension.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Q&A Intake and Missing-Field Follow-Up in District, FastGPT Workflow Orchestration, nodeId, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for District Teaching Research and Classroom Reviews: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: Vector Models and Indexes for University Laboratory Safety Classification
 slug: /en/industry/education-d001-c064-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Vector Indexes | Evidence
-meta_description: Lab Safety Categories: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Lab Safety Retrieval: Vector Index Architecture
+meta_description: Cross-source field conflicts, chunking trade-offs with defaultToken and maxToken, index state backlogs, and regression checks for FastGPT lab safety.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Safety Classification, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for University Laboratory Safety Classification: Find Supporting Evidence

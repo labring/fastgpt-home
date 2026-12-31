@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c079-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 普钢智能尽调报告的引用来源与溯源
-meta_description: 普钢智能尽调报告的引用来源与溯源：普钢智能尽调报告的引用来源与溯源，涵盖配置与验证建议
-keywords: 普钢、智能尽调报告、引用来源与溯源
+meta_title: 普钢智能尽调报告：FastGPT引用溯源
+meta_description: 围绕交易所行情、协会供需报告、钢厂台账与贸易商报价单，解析跨页表头、印章遮挡、时序错位和口径冲突下的FastGPT引用链路、参数权衡及报文核验。
+keywords: FastGPT, 普钢, 智能尽调报告, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

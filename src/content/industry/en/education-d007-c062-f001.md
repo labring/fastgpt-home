@@ -3,10 +3,11 @@ title: HTTP Integrations for Research Ethics Review: Trace Exceptions and Review
 slug: /en/industry/education-d007-c062-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | HTTP | Review
-meta_description: Research Ethics: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Ethics Review Traceability Architecture
+meta_description: Field conflicts and non-standard payloads in ethics review traceability, FastGPT HTTP node auth and pagination constraints, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Ethics Review Anomaly Traceability and Manual Re-Review, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Research Ethics Review: Trace Exceptions and Review Results

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c064-f007
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Film and Theater Chain Financing
-meta_description: Workflow Orchestration for Film and Theater Chain Financing Daily Reports
+meta_title: FastGPT Workflow Guide for Film Exhibition Financing Reports
+meta_description: Production FastGPT architecture guide for film exhibition daily financing reports: heterogeneous source conflicts, DAG orchestration, node contracts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Film Exhibition Daily Financing Reports, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Film and Theater Chain Financing Daily Reports

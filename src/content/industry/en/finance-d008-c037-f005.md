@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c037-f005
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Satellite
-meta_description: Multi-turn Dialogue and Prompt Engineering for Satellite Communications Intelligent Due Diligence Reports
+meta_title: FastGPT Multi-Turn Prompts for Satellite Communications
+meta_description: Production FastGPT architecture for satellite comms due diligence: resolve heterogeneous data conflicts, tune memory window tradeoffs, enforce field-level checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Satellite Communications Due Diligence Workflows on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Satellite Communications Intelligent Due Diligence Reports

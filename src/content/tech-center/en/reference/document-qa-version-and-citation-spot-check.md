@@ -4,11 +4,12 @@ slug: /en/reference/document-qa-version-and-citation-spot-check
 page_type: baseline
 source: https://doc.fastgpt.io/guide/build/workflow/nodes/dataset_search
 source_type: 深度场景内容
-meta_title: Document Q&A Version, Citation, and Spot-Check Record
-meta_description: Record enterprise document Q&A input versions, workflow citation fields, chunk-reader checks, and manual review conclusions with a reusable six-row table.
+meta_title: FastGPT Document Q&A Citation & Spot-Check Record
+meta_description: Record enterprise document Q&A input file versions, quoteList citation excerpts, chunk-reader checks, and manual review conclusions in FastGPT deployments.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-baseline-01","article_id":"W22-baseline-01-en","language":"en","content_type":"baseline","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"document-qa-version-and-citation-spot-check","source_file":"基准数据页-W22/英文/W22-baseline-01-en.md","sha256":"487ebe8f74b19f24ae84de12eb74264209d5bbedc0ddb8ad90d480f5f8203208","meta_title":"Document Q&A Version, Citation, and Spot-Check Record","meta_description":"Record enterprise document Q&A input versions, workflow citation fields, chunk-reader checks, and manual review conclusions with a reusable six-row table.","paired_zh_sha256":"95a4ffede22ff62bcb661e8ce3192128f08ff2c9247666a878d115d614986ff8"},"editorial_notes":["**Source**: \"Enterprise Document Q&A Input Version, Citation Excerpt, and Manual Spot-Check Record\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, document Q&A spot-check, dataset version record, quoteList citation audit, chunk reader verification, RAG acceptance
 ---
 
 # Enterprise Document Q&A Input Version, Citation Excerpt, and Manual Spot-Check Record

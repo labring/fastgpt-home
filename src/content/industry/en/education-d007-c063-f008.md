@@ -3,10 +3,11 @@ title: Workflow Orchestration for Academic Misconduct Reports and Investigations
 slug: /en/industry/education-d007-c063-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Workflows | Review
-meta_description: Research Misconduct: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Academic Misconduct
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing formInputResult constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigation, FastGPT Workflow Orchestration, formInputResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Academic Misconduct Reports and Investigations: Trace Exceptions and Review Results

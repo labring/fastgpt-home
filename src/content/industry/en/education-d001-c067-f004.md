@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Peer Review Organization: Find Supporting E
 slug: /en/industry/education-d001-c067-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Vector Indexes | Evidence
-meta_description: Peer Review: review vector indexes for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Vector Indexing for Peer Review Evidence Queries
+meta_description: Covers FastGPT vector indexing in enterprise workloads, detailing MONGODB_URI constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Evidence Retrieval in FastGPT, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Peer Review Organization: Find Supporting Evidence

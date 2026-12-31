@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c033-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化纤收益率的工具调用与插件
-meta_description: 化纤收益率的工具调用与插件：化纤收益率的工具调用与插件，涵盖配置与验证建议。。。
-keywords: 化纤、收益率与行情日报播报、工具调用与插件
+meta_title: 化纤收益率行情日报播报：FastGPT工具调用插件
+meta_description: 围绕化纤现货报价、协会产能、研报长文本与ERP库存CSV，拆解FastGPT工具调用参数权衡、鉴权边界及多源核对排障验证路径，详解工具调用与插件参数约束与日志核验路径。
+keywords: FastGPT, 化纤, 收益率与行情日报播报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

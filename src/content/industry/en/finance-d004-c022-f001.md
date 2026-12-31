@@ -4,11 +4,12 @@ slug: /en/industry/finance-d004-c022-f001
 page_type: Industry scenario page
 article_section: Compliance and Internal Policy Q&A
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Internal Policy
-meta_description: HTTP Interfaces and External Systems for Internal Policy Compliance
+meta_title: FastGPT Architecture Guide: Compliant Internal Policy HTTP
+meta_description: Production-grade FastGPT architecture guidance for internal policy Q&A: covers heterogeneous document drift, HTTP node auth boundaries, field validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Architecture Guide, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Internal Policy Compliance

@@ -3,10 +3,11 @@ title: 幼儿园卫生保健与膳食管理的业务依据查询：知识库检�
 slug: /zh/industry/education-d001-c003-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园卫生保健与膳食管理｜知识检索·依据查询
-meta_description: 围绕幼儿园卫生保健与膳食管理的业务依据查询，说明知识库检索与召回的配置前提与核对动作，结合膳食食谱、食品留样记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园卫生保健与：知识库召回实操
+meta_description: 面向幼儿园保健医与后勤主任，剖析FastGPT膳食食谱、留样记录、消毒台账等单据检索中searchMode、similarity、limit与quoteMaxToken的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园卫生保健与膳食管理, 业务依据查询, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 幼儿园卫生保健与膳食管理的业务依据查询：知识库检索与召回

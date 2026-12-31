@@ -3,10 +3,11 @@ title: Sharing and Embedding for School Teacher Training Credits: Manage Authori
 slug: /en/industry/education-d008-c013-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Sharing & Embeds | Access
-meta_description: Teacher Credits: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Sharing and Embedding for Credit Management
+meta_description: FastGPT share and embed architecture for teacher credit records: shareId and customUid identity binding, QPM quota limits, short-redirect metadata.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training Credit Management, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for School Teacher Training Credits: Manage Authorized Access and External Services

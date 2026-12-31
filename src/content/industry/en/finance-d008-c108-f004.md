@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c108-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for E-commerce Service
-meta_description: Vector Models and Indexing for E-commerce Service Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing for E-Commerce Due Diligence Report
+meta_description: Covers unstructured e-commerce document fragmentation risks, FastGPT storage boundary rules, pre-index field validation, and post-deployment diagnostics.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, E-Commerce Due Diligence Report Generation, FastGPT Vector Indexing, MONGODB_URI, MILVUS_ADDRESS, enterprise RAG
 ---
 
 # Vector Models and Indexing for E-commerce Service Intelligent Due Diligence Reports

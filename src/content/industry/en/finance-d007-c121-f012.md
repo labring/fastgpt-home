@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c121-f012
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Refractory Material
-meta_description: Model Access and Configuration for Refractory Material Yield Rates
+meta_title: FastGPT Refractory Yield Rate Model Integration Guide
+meta_description: Production-grade FastGPT architecture guide for refractory material yield rate workflows, covering cross-document data mismatch, model gateway constraints.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Refractory Material Yield Rate Model Integration, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Refractory Material Yield Rates

@@ -3,10 +3,11 @@ title: 高校招生体检组织的异常追溯与人工复核：多轮对话与�
 slug: /zh/industry/education-d007-c053-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜多轮对话·异常追溯
-meta_description: 围绕高校招生体检组织的异常追溯与人工复核，说明多轮对话与提示词的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校招生体检组织异常追溯人工复核：FastGPT多轮对话编排
+meta_description: 体检表跨表字段冲突与异构时序差导致多轮核对链路误判，FastGPT通过variables固化体检批次号与复检流水号，权衡记忆轮数与上下文污染，附日志级排障与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 异常追溯与人工复核, FastGPT多轮对话编排, messages, variables
 ---
 
 # 高校招生体检组织的异常追溯与人工复核：多轮对话与提示词

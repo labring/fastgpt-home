@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的资料版本与变更维护：向�
 slug: /zh/industry/education-d005-c006-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜向量索引·版本维护
-meta_description: 围绕幼儿园办园行为与质量自评的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园办园行为与质量自评：资料版本变更向量索引
+meta_description: 聚焦自评报告与整改计划多源异构单据，拆解FastGPT分块粒度与多向量映射的召回权衡，剖析重建索引窗口期盲区与语义坍缩排障路径，给出可核验的工程约束与日志定位方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 资料版本与变更维护, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 幼儿园办园行为与质量自评的资料版本与变更维护：向量模型与索引

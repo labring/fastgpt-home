@@ -3,10 +3,11 @@ title: 研究生培养过程管理的异常追溯与人工复核：引用来源�
 slug: /zh/industry/education-d007-c025-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜引用溯源·异常追溯
-meta_description: 围绕研究生培养过程管理的异常追溯与人工复核，说明引用来源与溯源的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生培养异常追溯与人工复核：FastGPT引用溯源参数权衡
+meta_description: 针对培养计划变更、开题中期节点跟踪中的跨表冲突与脏数据，剖析FastGPT检索节点quoteList输出机制与quoteMaxToken、limit，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 异常追溯与人工复核, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 研究生培养过程管理的异常追溯与人工复核：引用来源与溯源

@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的资料版本与变更维护：向量模�
 slug: /zh/industry/education-d005-c014-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜向量索引·版本维护
-meta_description: 围绕学校德育与班主任工作的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学校德育与班主任工作资料版本变更维护：FastGPT向量索引
+meta_description: 聚焦主题班会方案、家访记录等德育单据的版本变更，剖析FastGPT分块参数与索引重建窗口期盲区，给出日志级排障与回归验证路径，详解向量模型与索引参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 资料版本与变更维护, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 学校德育与班主任工作的资料版本与变更维护：向量模型与索引

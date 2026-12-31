@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational College Program Registration: Track
 slug: /en/industry/education-d006-c028-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Workflows | Progress
-meta_description: Vocational Programs: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Filing Reconciliation
+meta_description: Cross-document field conflicts, DAG suspension semantics, variable contracts, and log-level verification for FastGPT workflows reconciling vocational.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing, FastGPT Workflow Orchestration, responseData, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational College Program Registration: Track Progress and Check Statistics

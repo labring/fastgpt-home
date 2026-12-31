@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c031-f004
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Chemical Pharmaceutical
-meta_description: Vector Models and Indexing for Chemical Pharmaceutical Financial Report Analysis
+meta_title: FastGPT Vector Indexing for Pharma Earnings Analysis
+meta_description: Heterogeneous pharma documents demand precise chunking and state-aware indexing in FastGPT to avoid recall gaps during model switches and abbreviation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Pharmaceutical Earnings Report Analysis, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Chemical Pharmaceutical Financial Report Analysis

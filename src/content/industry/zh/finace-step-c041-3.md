@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c041-3
 page_type: 行业作业环节页
 article_section: 银行运营与支付
 is_part_of: FastGPT 技术中心
-meta_title: 监管统计与数据报送的复核报表、解释重大变动并完成审批报送：哪一部分能交给系统
-meta_description: 监管统计与数据报送的复核报表、解释重大变动并完成审批报送：哪一部分能交给系统：监管统计与数据报送的复核报表、解释重大变动并完成审批报送：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 监管统计与数据报送、银行运营与支付、环节3
+meta_title: FastGPT监管统计与数据报送：复核报表、解工作流编排
+meta_description: 拆解1104与EAST报表跨页表头、印章遮挡、口径废止等脏数据在FastGPT工作流中的路由权衡，给出variables契约，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 监管统计与数据报送, 复核报表、解释重大变动并完成审批报送, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

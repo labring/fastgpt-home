@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c107-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电力财报分析的工具调用与插件
-meta_description: 电力财报分析的工具调用与插件：电力财报分析的工具调用与插件，涵盖配置与验证建议。
-keywords: 电力、财报分析与报告生成、工具调用与插件
+meta_title: 电力财报分析报告生成：FastGPT工具调用插件
+meta_description: 围绕调度日志、交易成交单、运维台账与政策研报，拆解多源字段冲突、FastGPT工具参数权衡、沙盒鉴权边界及报文级排障验证路径，详解工具调用与插件参数约束与日志核验路径。
+keywords: FastGPT, 电力, 财报分析与报告生成, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

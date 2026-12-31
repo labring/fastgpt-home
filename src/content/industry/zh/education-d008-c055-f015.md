@@ -3,10 +3,11 @@ title: 成人高考报名与录取管理的授权访问与对外服务：知识�
 slug: /zh/industry/education-d008-c055-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 成人高考报名与录取管理｜知识检索·授权访问
-meta_description: 围绕成人高考报名与录取管理的授权访问与对外服务，说明知识库检索与召回的配置前提与核对动作，结合成人高考报名表、照顾加分材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT成人高考报名与录取管理：授权访问对外知识库召回
+meta_description: 成人高考报名表与录取名册跨表核对常遇扫描件与历史条款冲突，FastGPT多路检索需权衡searchMode与similarity，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成人高考报名与录取管理, 授权访问与对外服务, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 成人高考报名与录取管理的授权访问与对外服务：知识库检索与召回

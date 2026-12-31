@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d004-c073-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 操作规程合规的工作流编排
-meta_description: 操作规程合规的工作流编排：操作规程合规的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 操作规程、合规与内部制度问答、工作流编排
+meta_title: 操作规程合规内部制度问答：FastGPT工作流编排
+meta_description: 围绕制度手册、变更通知单与违规处置附件，解析文号、生效日期、岗位映射及条款引用冲突，结合FastGPT DAG状态契约、交互挂起与日志回归给出落地方案。
+keywords: FastGPT, 操作规程, 合规与内部制度问答, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

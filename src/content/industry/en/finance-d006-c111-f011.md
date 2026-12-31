@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c111-f011
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Livestock and Poultry
-meta_description: Document Parsing and Chunking for Livestock and Poultry Farming Investment Research Knowledge Base Construction
+meta_title: FastGPT Document Chunking for Livestock Farming Research
+meta_description: Production guide for FastGPT document parsing, chunking parameters, three-state indexing, and cross-document anomaly verification for livestock farming.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Livestock Farming Research Knowledge Bases, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Livestock and Poultry Farming Investment Research Knowledge Base Construction

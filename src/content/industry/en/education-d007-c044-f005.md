@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Training Provider Scheduling and 
 slug: /en/industry/education-d007-c044-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Conversation | Review
-meta_description: Training Schedules: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT for Academic Scheduling and Lesson Reconciliation
+meta_description: FastGPT architecture for academic scheduling reconciliation: multi-source field conflicts, memory truncation, variables key pinning, context pollution.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling and Lesson Reconciliation, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Training Provider Scheduling and Lesson Records: Trace Exceptions and Review Results

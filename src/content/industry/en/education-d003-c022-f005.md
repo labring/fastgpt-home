@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Student Awards, Financial Aid and
 slug: /en/industry/education-d003-c022-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Conversation | Intake
-meta_description: Student Financial Aid: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Aid Intake Architecture
+meta_description: Cross-document field conflicts, memory-window truncation, and variables key pinning in FastGPT multi-turn student aid intake, with component constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid, Scholarship, and Loan Applications, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Student Awards, Financial Aid and Hardship Assessment: Handle Questions and Collect Missing Information

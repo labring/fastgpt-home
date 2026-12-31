@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Research Budget Adjustments and Reimbur
 slug: /en/industry/education-d001-c059-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Parsing | Evidence
-meta_description: Research Finance: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Document Chunking for Research Grant Budget
+meta_description: Heterogeneous fields in grant documents cause parsing distortion. FastGPTs three-state indexing and chunk parameter constraints require careful tuning.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Grant Budget Adjustment and Reimbursement Evidence, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Research Budget Adjustments and Reimbursement: Find Supporting Evidence

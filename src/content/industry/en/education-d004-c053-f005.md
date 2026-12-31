@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for College Admissions Health Examina
 slug: /en/industry/education-d004-c053-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Conversation | Handover
-meta_description: Admissions Health Exams: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Admissions Medical Dossier Architecture Guide
+meta_description: Architecture guide for FastGPT-based admissions medical-examination dossier drafting: cross-table field conflicts, memory-window truncation, variables key.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Medical-Examination Dossier Drafting and Responsibility, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for College Admissions Health Examination Organization: Draft Materials and Hand Over Responsibilities

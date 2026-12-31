@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c154-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 饰品财报分析的文档解析与分块
-meta_description: 饰品财报分析的文档解析与分块：饰品财报分析的文档解析与分块，涵盖配置与验证建议。
-keywords: 饰品、财报分析与报告生成、文档解析与分块
+meta_title: 饰品财报分析报告生成：FastGPT文档解析分块
+meta_description: 针对饰品行业财报分析中的多源单据解析与分块，剖析FastGPT供应商报价单单位混用、专利跨页表头错位等痛点，结合parsed与indexing配置约束。
+keywords: FastGPT, 饰品, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

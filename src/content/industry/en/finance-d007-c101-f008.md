@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c101-f008
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Logistics Yield Rate
-meta_description: Tool Calling and Plugins for Logistics Yield Rate
+meta_title: FastGPT Tool Calling Guide for Logistics Yield Workflows
+meta_description: Production-grade FastGPT architecture guide for logistics yield calculation, covering heterogeneous data field conflicts, functionCall execution chains.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Logistics Yield Calculation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Logistics Yield Rate

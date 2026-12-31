@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c043-f001
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Commercial Real
-meta_description: HTTP Interfaces and External Systems for Commercial Real Estate Intelligent Due Diligence Reports
+meta_title: FastGPT HTTP API Integration for Commercial Real Estate
+meta_description: Production-grade FastGPT HTTP node and OpenAPI gateway guidance for commercial real estate due diligence, covering non-standard document payloads.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Real Estate Due Diligence Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Commercial Real Estate Intelligent Due Diligence Reports

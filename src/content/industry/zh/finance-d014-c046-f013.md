@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c046-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 固废处理财报分析的知识库检索与召回
-meta_description: 固废处理财报分析的知识库检索与召回：固废处理财报分析的知识库检索与召回，涵盖配置与验证建议
-keywords: 固废处理、财报分析与报告生成、知识库检索与召回
+meta_title: 固废处理财报分析报告生成：FastGPT知识库召回
+meta_description: 聚焦监测报表、运营日志、环评批复与设备参数的跨表口径冲突，拆解FastGPT混合检索、重排阈值及引用预算权衡，并给出日志报文排障与回归核验路径。
+keywords: FastGPT, 固废处理, 财报分析与报告生成, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

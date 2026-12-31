@@ -3,10 +3,11 @@ title: HTTP Integrations for Journal Review, Proofreading and Editorial Quality:
 slug: /en/industry/education-d006-c068-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | HTTP | Progress
-meta_description: Journal Editing: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Review Progress Telemetry Architecture
+meta_description: Field-level conflict handling, parameter constraints, and log verification for FastGPT HTTP request nodes pulling journal review and proofreading progress.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Review and Proofreading Progress Telemetry, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Journal Review, Proofreading and Editorial Quality: Track Progress and Check Statistics

@@ -3,10 +3,11 @@ title: Forms and User Interaction for Academic Misconduct Reports and Investigat
 slug: /en/industry/education-d008-c063-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Forms | Access
-meta_description: Research Misconduct: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms for Misconduct Intake Workflows
+meta_description: Field conflicts in heterogeneous misconduct intake documents, FastGPT formInput suspension state machines, downstream validation constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigation Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Academic Misconduct Reports and Investigations: Manage Authorized Access and External Services

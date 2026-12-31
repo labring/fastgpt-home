@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c044-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业物业投研知识库建设的多轮对话与提示词
-meta_description: 商业物业投研知识库建设的多轮对话与提示词：商业物业投研知识库建设的多轮对话与提示词，涵盖配置与验证建议
-keywords: 商业物业、投研知识库建设与治理、多轮对话与提示词
+meta_title: 商业物业投研知识库建设治理：FastGPT多轮对话编排
+meta_description: 围绕租赁合同扫描件、租金台账、运维日志与商圈调研的跨表冲突，拆解FastGPT记忆截取、变量固化及上下文污染的参数权衡与日志核验路径。
+keywords: FastGPT, 商业物业, 投研知识库建设与治理, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

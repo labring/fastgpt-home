@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c107-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Power Industry Yield Data
-meta_description: Sharing and Embedding for Power Industry Yield Data: covering configuration and validation guidance.
+meta_title: FastGPT Architecture Guide: Power Yield Report Sharing
+meta_description: Production-grade FastGPT architecture guidance for power yield report deployment, covering cross-source draft conflict resolution, shareId access control.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Architecture Guide, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Power Industry Yield Data

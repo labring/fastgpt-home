@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的资料版本与变更�
 slug: /zh/industry/education-d005-c036-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜文档解析·版本维护
-meta_description: 围绕专业技术人员职业资格考试报名审核的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：文档解析分块实操
+meta_description: 聚焦报名表与学历证明跨表冲突、扫描印章PDF非标结构，拆解FastGPT的chunkSize与chunkSplitter切分博弈及三态索引流转，给出日志报文排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 专业技术人员职业资格考试报名审核的资料版本与变更维护：文档分

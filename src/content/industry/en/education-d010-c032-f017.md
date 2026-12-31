@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Technical College Program Management: Coordin
 slug: /en/industry/education-d010-c032-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Upgrades | Operations
-meta_description: Technical Colleges: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment and Upgrade Architecture for Vocational
+meta_description: FastGPT deployment guide covering cross-table field conflicts in student records, OpenSandbox and fastAgent version alignment, migration ordering.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Education Records, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Technical College Program Management: Coordinate Operations and Application Handover

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c006-f011
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Traditional Chinese
-meta_description: Document Parsing and Chunking for Traditional Chinese Medicine Intelligent Due Diligence Reports
+meta_title: FastGPT Document Chunking for TCM Intelligent Due Diligence
+meta_description: FastGPT parsing and chunking for TCM due diligence: pharmacopoeia multi-level headers, obsolete processing clauses, chunkSplitter tuning.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, TCM Intelligent Due Diligence Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Traditional Chinese Medicine Intelligent Due Diligence Reports

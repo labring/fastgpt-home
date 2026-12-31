@@ -3,10 +3,11 @@ title: HTTP Integrations for District Teaching Research and Classroom Reviews: H
 slug: /en/industry/education-d003-c012-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | HTTP | Intake
-meta_description: Teaching Reviews: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Intake: Teaching-Research Q&A Admission
+meta_description: Field conflicts across teaching-research notices and observation records, FastGPT HTTP node auth and variable binding, pagination limits, idempotency keys.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching-Research Q&A, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for District Teaching Research and Classroom Reviews: Handle Questions and Collect Missing Information

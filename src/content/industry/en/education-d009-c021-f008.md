@@ -3,10 +3,11 @@ title: Workflow Orchestration for Enrollment Changes and Graduation Eligibility:
 slug: /en/industry/education-d009-c021-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Workflows | Multilingual
-meta_description: Graduation Eligibility: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Graduation Audit
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Source Data and Terminology in Student Status, FastGPT Workflow Orchestration, variables, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Enrollment Changes and Graduation Eligibility: Handle Multilingual Materials and Terminology

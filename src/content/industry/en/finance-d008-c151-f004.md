@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c151-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Railway and Highway
-meta_description: Vector Models and Indexing for Railway and Highway Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Railway Highway Due Diligence
+meta_description: Production architecture guide for FastGPT vector indexing across heterogeneous railway and highway due diligence datasets, covering chunking tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Railway and Highway Due Diligence Workflows in, FastGPT Vector Indexing, PG_URL, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Railway and Highway Intelligent Due Diligence Reports

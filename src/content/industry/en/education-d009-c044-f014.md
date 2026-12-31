@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Training Provider Scheduling and 
 slug: /en/industry/education-d009-c044-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Model Setup | Multilingual
-meta_description: Training Schedules: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Academic Scheduling Data
+meta_description: Architecture guide for binding language, vector, and rerank models to timetable, attendance, and payroll records in FastGPT, covering parameter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Source Academic Scheduling and Attendance Reconciliation, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Training Provider Scheduling and Lesson Records: Handle Multilingual Materials and Terminology

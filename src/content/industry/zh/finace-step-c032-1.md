@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c032-1
 page_type: 行业作业环节页
 article_section: 银行信贷
 is_part_of: FastGPT 技术中心
-meta_title: 应收账款及供应链融资的将合同、订单、发票、交付和回款逐项勾稽：哪一部分能交给系统
-meta_description: 应收账款及供应链融资的将合同、订单、发票、交付和回款逐项勾稽：哪一部分能交给系统
-keywords: 应收账款及供应链融资、银行信贷、环节1
+meta_title: 应收账款供应链融资单据勾稽工作流编排与FastGPT参数边界
+meta_description: 拆解合同订单发票交付回款勾稽中扫描印章、跨页表头与异构时序冲突，剖析FastGPT的variables类型契约，给出variables与selectResult工程约束与报文核验路径。
+keywords: FastGPT, 应收账款及供应链融资, 将合同、订单、发票、交付和回款逐项勾稽, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

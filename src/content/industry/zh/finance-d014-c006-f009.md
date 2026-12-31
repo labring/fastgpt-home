@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c006-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 中药财报分析的引用来源与溯源
-meta_description: 中药财报分析的引用来源与溯源：中药财报分析的引用来源与溯源，涵盖配置与验证建议。
-keywords: 中药、财报分析与报告生成、引用来源与溯源
+meta_title: 中药财报分析引用来源与溯源的FastGPT落地方案
+meta_description: 围绕药典标准、炮制规范、临床指南、检测报告与溯源档案，解析FastGPT跨单据名称剂量冲突、quoteMaxToken与limit权衡及空引用阻断排障。
+keywords: FastGPT, 中药, 财报分析与报告生成, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

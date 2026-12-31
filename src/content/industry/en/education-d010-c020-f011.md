@@ -3,10 +3,11 @@ title: Database Connections and Operations for Grade Entry and Credit Recognitio
 slug: /en/industry/education-d010-c020-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Databases | Operations
-meta_description: Grades and Credits: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment Operations and Application Handoff
+meta_description: Production FastGPT architecture guide for grade entry and credit recognition workflows, covering database parameter tradeoffs, cross-table field conflict.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Grade Entry and Credit Recognition: Coordinate Operations and Application Handover

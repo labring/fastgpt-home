@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Degree Awards and Certificate Informati
 slug: /en/industry/education-d009-c026-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Parsing | Multilingual
-meta_description: Degree Certificates: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Degree Conferral Records
+meta_description: Engineering guide to FastGPT parsing and chunking for degree conferral records: cross-page tables, scanned seals, parsed/indexing/indexed state.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Degree Conferral and Certificate Reporting Records, FastGPT Document Chunking, indexing, chunkSplitter, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Degree Awards and Certificate Information Reporting: Handle Multilingual Materials and Terminology

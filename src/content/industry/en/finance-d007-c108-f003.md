@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c108-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for E-commerce Service Revenue Rates
-meta_description: Sharing and Embedding for E-commerce Service Revenue Rates
+meta_title: FastGPT Sharing & Embedding for E-commerce Margin Reports
+meta_description: Production FastGPT architecture guide for e-commerce margin report sharing, covering cross-source data reconciliation, shareId/customUid access boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, E-commerce Margin Reporting, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for E-commerce Service Revenue Rates

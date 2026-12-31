@@ -3,10 +3,11 @@ title: 本科培养方案修订的异常追溯与人工复核：HTTP 接口
 slug: /zh/industry/education-d007-c018-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 本科培养方案修订｜接口调用·异常追溯
-meta_description: 围绕本科培养方案修订的异常追溯与人工复核，说明HTTP 接口与外部系统的配置前提与核对动作，结合培养方案、课程大纲确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT本科培养方案修订：异常追溯人工HTTP接口集成
+meta_description: 聚焦培养方案修订中课程矩阵对齐、学分结构冲突与新旧方案适用范围的异常追溯，剖析FastGPT工作流HTTP节点在Authorization鉴权，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科培养方案修订, 异常追溯与人工复核, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 本科培养方案修订的异常追溯与人工复核：HTTP 接口

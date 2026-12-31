@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Research Ethics Review: Find Supportin
 slug: /en/industry/education-d001-c062-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Reranking | Evidence
-meta_description: Research Ethics: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hybrid Retrieval and Re-Ranking for Ethics Review
+meta_description: Field conflicts across heterogeneous ethics documents break single-channel recall. FastGPT hybrid merge, Cross-Encoder re-ranking, and log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review Evidence Lookup, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Research Ethics Review: Find Supporting Evidence

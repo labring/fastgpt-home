@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c020-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 兵器装备研报检索的工具调用与插件
-meta_description: 兵器装备研报检索的工具调用与插件：兵器装备研报检索的工具调用与插件，涵盖配置与验证建议
-keywords: 兵器装备、研报检索与问答、工具调用与插件
+meta_title: 兵器装备研报检索问答：FastGPT工具调用插件
+meta_description: 围绕军工年报、定型公报与招标公告的型号错配、表格错位和废止条款问题，拆解FastGPT工作流工具调用、MCP鉴权、沙盒插件的参数权衡与日志排障验证。
+keywords: FastGPT, 兵器装备, 研报检索与问答, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

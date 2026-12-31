@@ -3,10 +3,11 @@ title: 现代学徒制与订单班管理的授权访问与对外服务：HTTP �
 slug: /zh/industry/education-d008-c031-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 现代学徒制与订单班管理｜接口调用·授权访问
-meta_description: 围绕现代学徒制与订单班管理的授权访问与对外服务，说明HTTP 接口与外部系统的配置前提与核对动作，结合校企合作协议、订单班培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT现代学徒制与订单：HTTP接口集成实操
+meta_description: 聚焦校企合作协议、师傅带徒记录等单据的跨系统核对痛点，剖析FastGPT工作流HTTP节点在Authorization鉴权、分页拉取与假成功识别中的参数权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 现代学徒制与订单班管理, 授权访问与对外服务, FastGPTHTTP接口集成, variables, Content-Type
 ---
 
 # 现代学徒制与订单班管理的授权访问与对外服务：HTTP 接口

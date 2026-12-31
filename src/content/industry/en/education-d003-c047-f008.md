@@ -3,10 +3,11 @@ title: Workflow Orchestration for Pre-Departure Training and Overseas Safety: Ha
 slug: /en/industry/education-d003-c047-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Workflows | Intake
-meta_description: Study Abroad Safety: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Pre-Departure
+meta_description: FastGPT DAG orchestration for pre-departure training Q&A: multi-source document conflicts, variables type contracts, missing-field follow-up branches.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training and Overseas Safety Q&A, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Pre-Departure Training and Overseas Safety: Handle Questions and Collect Missing Information

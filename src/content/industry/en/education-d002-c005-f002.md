@@ -3,10 +3,11 @@ title: Context and Token Budgets for Kindergarten Safety and Emergency Drills: C
 slug: /en/industry/education-d002-c005-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Context & Tokens | Checks
-meta_description: Kindergarten Safety: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Budgets for Material Reconciliation
+meta_description: Covers FastGPT context & token budget in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, FastGPT Material Reconciliation Workflows, FastGPT Context & Token Budget, maxContext, messages, enterprise RAG
 ---
 
 # Context and Token Budgets for Kindergarten Safety and Emergency Drills: Compare Documents and Locate Differences

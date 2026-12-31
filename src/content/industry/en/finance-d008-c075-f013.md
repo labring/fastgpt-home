@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c075-f013
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Vehicle Intelligent
-meta_description: Knowledge Base Retrieval and Recall for Vehicle Intelligent Due Diligence Reports
+meta_title: FastGPT Vehicle Due Diligence Retrieval Architecture Guide
+meta_description: Production-grade FastGPT retrieval architecture for vehicle due diligence: multi-source document structure, parameter tuning, permission boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Vehicle Due Diligence, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Vehicle Intelligent Due Diligence Reports

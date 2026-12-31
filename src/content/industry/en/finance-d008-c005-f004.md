@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c005-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Personal Care Product Smart
-meta_description: Vector Models and Indexing for Personal Care Product Smart Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Personal Care Due Diligence
+meta_description: Production FastGPT architecture guidance for personal care due diligence: covers field fragmentation across heterogeneous documents, MongoDB-pgvector index.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Personal Care Product Due Diligence Workflows, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Personal Care Product Smart Due Diligence Reports

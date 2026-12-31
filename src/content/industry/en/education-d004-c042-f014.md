@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Corporate Sales and Product Train
 slug: /en/industry/education-d004-c042-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Model Setup | Handover
-meta_description: Sales Training: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Sales Training Pipelines
+meta_description: Field conflicts in multi-source sales documents, five model role bindings, channel constraints, and log-driven regression checks for FastGPT drafting.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Training Material Drafting and Responsibility, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Corporate Sales and Product Training: Draft Materials and Hand Over Responsibilities

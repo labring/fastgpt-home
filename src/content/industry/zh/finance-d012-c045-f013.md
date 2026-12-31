@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c045-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商用车营销内容的知识库检索与召回
-meta_description: 商用车营销内容的知识库检索与召回：商用车营销内容的知识库检索与召回，涵盖配置与验证建议
-keywords: 商用车、营销内容与获客、知识库检索与召回
+meta_title: 商用车营销内容获客：FastGPT知识库召回
+meta_description: 围绕工信部公告、协会月报、白皮书、上牌与TMS台账，解析PDF跨页表头、术语别名、VIN与时序错位下的FastGPT检索链路、参数权衡及日志回归方法。
+keywords: FastGPT, 商用车, 营销内容与获客, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Vocational College Skills Competition Organiza
 slug: /en/industry/education-d003-c033-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Tool Calls | Intake
-meta_description: Skills Competitions: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for Competition Q&A Workflows
+meta_description: FastGPT tool invocation design for vocational competition Q&A: mandatory primary keys, tool description disambiguation, OpenSandbox limits, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Q&A, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Vocational College Skills Competition Organization: Handle Questions and Collect Missing Information

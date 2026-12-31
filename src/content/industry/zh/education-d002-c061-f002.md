@@ -3,10 +3,11 @@ title: 科研成果登记与知识产权管理的材料核对与差异定位：�
 slug: /zh/industry/education-d002-c061-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 科研成果登记与知识产权管理｜上下文·材料核对
-meta_description: 围绕科研成果登记与知识产权管理的材料核对与差异定位，说明上下文与 token的配置前提与核对动作，结合成果登记表、专利交底书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研成果登记与知：上下文与Token实操
+meta_description: 面向成果登记表、专利交底书与转化合同的跨单据核对，拆解FastGPTmaxContext、quoteMaxToken与maxResponse的预算分配，给出日志核验与回归排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研成果登记与知识产权管理, 材料核对与差异定位, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 科研成果登记与知识产权管理的材料核对与差异定位：上下文 to

@@ -3,10 +3,11 @@ title: 校外培训合规备案与处罚应对的材料起草与责任交接：�
 slug: /zh/industry/education-d004-c045-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 校外培训合规备案与处罚应对｜多轮对话·起草交接
-meta_description: 围绕校外培训合规备案与处罚应对的材料起草与责任交接，说明多轮对话与提示词的配置前提与核对动作，结合办学许可证、课程备案材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT校外培训合规备案：多轮对话编排实操
+meta_description: 针对办学许可证、课程备案、收费公示与整改报告的多轮核对，剖析FastGPT记忆轮数截取与variables主键固化在处罚应对中的工程边界，并给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 校外培训合规备案与处罚应对, 材料起草与责任交接, FastGPT多轮对话编排, messages, chatId
 ---
 
 # 校外培训合规备案与处罚应对的材料起草与责任交接：多轮对话

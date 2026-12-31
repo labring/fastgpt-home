@@ -3,10 +3,11 @@ title: Database Connections and Operations for Peer Review Organization: Coordin
 slug: /en/industry/education-d010-c067-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Databases | Operations
-meta_description: Peer Review: review databases for operational handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Deployment Operations for Peer Review Platforms
+meta_description: FastGPT peer review deployment guide covering cross-database field conflicts, connection pool quotas, vector recall concurrency, and cross-store backup.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Platforms, FastGPT Database & Ops, PG_URL, MONGODB_URI, enterprise RAG
 ---
 
 # Database Connections and Operations for Peer Review Organization: Coordinate Operations and Application Handover

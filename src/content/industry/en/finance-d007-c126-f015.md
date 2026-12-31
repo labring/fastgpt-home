@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c126-f015
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Airport Aviation Revenue Yield
-meta_description: Deployment and Upgrade for Airport Aviation Revenue Yield
+meta_title: FastGPT Airport Yield Deployment and Upgrade Guide
+meta_description: Private-cluster FastGPT upgrades for airport yield reporting: heterogeneous civil aviation ledgers, OpenSandbox and fastAgent migration boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Airport Yield Reporting, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Airport Aviation Revenue Yield

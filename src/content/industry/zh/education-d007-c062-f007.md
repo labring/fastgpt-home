@@ -3,10 +3,11 @@ title: 科研伦理审查的异常追溯与人工复核：对话日志与审计
 slug: /zh/industry/education-d007-c062-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 科研伦理审查｜会话记录·异常追溯
-meta_description: 围绕科研伦理审查的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合伦理审查申请、知情同意书模板确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研伦理审查异常追溯人工复核：FastGPT对话日志审计
+meta_description: 科研伦理审查中知情同意书与批件变更的追溯难题，拆解FastGPT对话审计接口的chatId分页、total消息计数与responseChatItemId溯源快照。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研伦理审查, 异常追溯与人工复核, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 科研伦理审查的异常追溯与人工复核：对话日志与审计

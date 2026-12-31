@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for School Safety Inspections and Inc
 slug: /en/industry/education-d009-c016-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Conversation | Multilingual
-meta_description: Campus Safety: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue for School Safety Records
+meta_description: Engineering guide for FastGPT multi-turn dialogue in school safety: field conflicts, non-standard reports, memory window trade-offs, variables keying.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Materials and Terminology in School Hazard, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for School Safety Inspections and Incident Reporting: Handle Multilingual Materials and Terminology

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c062-f009
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Advertising
-meta_description: Citation Sources and Traceability for Advertising and Marketing Intelligent Due Diligence Reports
+meta_title: FastGPT Citation Traceability for Advertising Due Diligence
+meta_description: Production architecture guide for FastGPT citation traceability in advertising due diligence, covering multi-source data conflicts, quoteList parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, FastGPT-Powered Advertising Due Diligence Reports, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Advertising and Marketing Intelligent Due Diligence Reports

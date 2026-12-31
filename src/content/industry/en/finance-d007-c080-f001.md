@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c080-f001
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Apparel and Home
-meta_description: HTTP Interfaces and External Systems for Apparel and Home Textile Yields
+meta_title: FastGPT HTTP Node Architecture for Apparel Yield Reporting
+meta_description: Production-grade FastGPT workflow design for apparel and home textile yield reporting: multi-source data conflict boundaries, HTTP node integration rules.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Apparel & Home Textile Yield Reporting, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Apparel and Home Textile Yields

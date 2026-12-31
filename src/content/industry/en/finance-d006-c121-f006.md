@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c121-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Dialogue Logging and Audit for Refractory Material
-meta_description: Dialogue Logging and Audit for Refractory Material Investment Research Knowledge Base Construction
+meta_title: FastGPT Audit Log Architecture for Refractory Materials
+meta_description: Production-grade FastGPT v4.17.3–v4.18.0 audit log architecture for refractory research knowledge bases, covering heterogeneous document conflict risks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Refractory Materials Research Knowledge Bases, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Dialogue Logging and Audit for Refractory Material Investment Research Knowledge Base Construction

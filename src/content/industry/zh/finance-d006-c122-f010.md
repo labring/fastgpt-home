@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c122-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 股份制银行投研知识库建设的数据库与运维
-meta_description: 股份制银行投研知识库建设的数据库与运维：股份制银行投研知识库建设的数据库与运维，涵盖配置与验证建议
-keywords: 股份制银行、投研知识库建设与治理、数据库与运维
+meta_title: 股份制银行投研知识库建设治理：FastGPT数据库运维
+meta_description: 围绕研报、监管文件、同业报告与行情数据，解析FastGPT多级表头、印章遮挡、条款版本冲突下的MongoDB、pgvector存储分工，DB_MAX_LINK连接池权衡及日志排障验证路径。
+keywords: FastGPT, 股份制银行, 投研知识库建设与治理, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

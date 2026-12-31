@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的问答受理与缺项补问：�
 slug: /zh/industry/education-d003-c027-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜表单交互·缺项补问
-meta_description: 围绕高校就业签约与毕业去向统计的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校就业签约表单交互：FastGPT缺项补问与核验链路
+meta_description: 针对就业协议书与去向登记表的多源冲突，拆解FastGPT表单节点挂起恢复机制、必填校验边界与下游代码沙盒核验路径，给出日志级排障与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 问答受理与缺项补问, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 高校就业签约与毕业去向统计的问答受理与缺项补问：表单与交互

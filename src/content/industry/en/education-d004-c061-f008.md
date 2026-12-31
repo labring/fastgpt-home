@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Outcome Registration and Intellectual
 slug: /en/industry/education-d004-c061-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Workflows | Handover
-meta_description: Research IP: review workflows for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for IP Management
+meta_description: FastGPT DAG workflows for research output registration and IP management: cross-source field conflicts, node parameter trade-offs, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Management, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Outcome Registration and Intellectual Property: Draft Materials and Hand Over Responsibilities

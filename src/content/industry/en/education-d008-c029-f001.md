@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational College Curriculum Planning: Manage Auth
 slug: /en/industry/education-d008-c029-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | HTTP | Access
-meta_description: Vocational Curricula: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface Architecture for Talent Plan Systems
+meta_description: Field conflicts, transaction boundaries, and runtime verification for FastGPT HTTP request nodes integrating vocational talent development plans.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Talent Development Plans, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational College Curriculum Planning: Manage Authorized Access and External Services

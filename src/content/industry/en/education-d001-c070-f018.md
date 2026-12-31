@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Academic Journal Business Partnerships
 slug: /en/industry/education-d001-c070-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Reranking | Evidence
-meta_description: Journal Partnerships: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Retrieval and Reranking Architecture Guide
+meta_description: Covers FastGPT hybrid reranking in enterprise workloads, detailing similarity constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Business-Basis Queries in Academic Journal Cooperation Management, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Academic Journal Business Partnerships: Find Supporting Evidence

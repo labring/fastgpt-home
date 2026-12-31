@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Training Provider Admissions an
 slug: /en/industry/education-d006-c043-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Chat Records | Progress
-meta_description: Training Admissions: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Enrollment Consultation Traceability
+meta_description: Field-level audit of enrollment consultation on FastGPT: pagination constraints, log DB isolation, detail snapshots, and regression checks for traceability.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Consultation Pipelines on FastGPT, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Training Provider Admissions and Inquiry Follow-Up: Track Progress and Check Statistics

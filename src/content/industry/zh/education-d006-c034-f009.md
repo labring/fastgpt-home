@@ -3,10 +3,11 @@ title: 职业技能等级认定社会评价的进度记录与统计核对：工�
 slug: /zh/industry/education-d006-c034-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 职业技能等级认定社会评价｜工具调用·进度核对
-meta_description: 围绕职业技能等级认定社会评价的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合评价实施方案、考生报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业技能等级认定：工具调用插件实操
+meta_description: 面向社会培训评价组织的进度记录与统计核对场景，剖析评价实施方案、报名表与证书数据上报表的多源异构冲突，详解FastGPT工具调用节点中toolChoice，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业技能等级认定社会评价, 进度记录与统计核对, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 职业技能等级认定社会评价的进度记录与统计核对：工具调用与插件

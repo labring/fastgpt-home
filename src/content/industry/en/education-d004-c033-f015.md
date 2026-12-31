@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational College Skills Competition Organi
 slug: /en/industry/education-d004-c033-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Retrieval | Handover
-meta_description: Skills Competitions: review retrieval for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Competition Records
+meta_description: Field conflicts across competition regulations and score sheets, FastGPT retrieval parameter trade-offs, and log-based verification for recall gaps.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Documentation, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational College Skills Competition Organization: Draft Materials and Hand Over Responsibilities

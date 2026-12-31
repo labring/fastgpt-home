@@ -3,10 +3,11 @@ title: Workflow Orchestration for University Laboratory Safety Classification: H
 slug: /en/industry/education-d003-c064-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Workflows | Intake
-meta_description: Lab Safety Categories: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Lab Safety Grading Q&A Workflow Architecture
+meta_description: FastGPT workflow design for lab safety grading Q&A: cross-table field conflicts, interactive node suspension, variable type contracts, branch routing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Safety Grading Q&A, FastGPT Workflow Orchestration, formInputResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for University Laboratory Safety Classification: Handle Questions and Collect Missing Information

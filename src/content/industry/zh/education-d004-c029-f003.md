@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的材料起草与责任交接：分�
 slug: /zh/industry/education-d004-c029-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜分享嵌入·起草交接
-meta_description: 围绕职业院校人才培养方案制定的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校人才培养：分享与嵌入实操
+meta_description: 聚焦人才培养方案、课程标准与岗位能力分析表的跨表冲突，拆解FastGPT分享链接与嵌入的shareId、customUid、chatId参数制约，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 职业院校人才培养方案制定的材料起草与责任交接：分享与嵌入

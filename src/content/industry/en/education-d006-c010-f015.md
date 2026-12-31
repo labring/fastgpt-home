@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Timetables and After-School Schedulin
 slug: /en/industry/education-d006-c010-f015
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Retrieval | Progress
-meta_description: School Timetables: review retrieval for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Tuning for K-12 Schedule Reconciliation
+meta_description: Production FastGPT architecture guidance for cross-source K-12 schedule retrieval, covering data conflict failure modes, parameter tradeoffs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Master Schedule and After-School Program Cross-Source, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Timetables and After-School Scheduling: Track Progress and Check Statistics

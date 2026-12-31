@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c128-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航运港口研报检索的部署与升级
-meta_description: 航运港口研报检索的部署与升级：航运港口研报检索的部署与升级，涵盖配置与验证建议。
-keywords: 航运港口、研报检索与问答、部署与升级
+meta_title: 航运港口研报检索问答：FastGPT私有部署升级
+meta_description: 面向港口台账、船期API、海关舱单、水文报表与政策公告，解析跨页表头、口径冲突和时序错位下的FastGPT私有化部署、镜像对齐、迁移顺序及日志排障验证。
+keywords: FastGPT, 航运港口, 研报检索与问答, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

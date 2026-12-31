@@ -3,10 +3,11 @@ title: Forms and User Interaction for Training Provider Scheduling and Lesson Re
 slug: /en/industry/education-d008-c044-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Forms | Access
-meta_description: Training Schedules: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Scheduling and Attendance Deduction
+meta_description: Covers FastGPT interactive form nodes in enterprise workloads, detailing formInput constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling and Attendance Deduction Authorization, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Training Provider Scheduling and Lesson Records: Manage Authorized Access and External Services

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c113-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 白酒投研知识库建设的多轮对话与提示词
-meta_description: 白酒投研知识库建设的多轮对话与提示词：白酒投研知识库建设的多轮对话与提示词，涵盖配置与验证建议
-keywords: 白酒、投研知识库建设与治理、多轮对话与提示词
+meta_title: 白酒投研知识库建设治理：FastGPT多轮对话编排
+meta_description: 围绕券商研报、酒企财报、经销商周度库存与品鉴记录的口径冲突，拆解FastGPT记忆截取、变量固化与上下文污染治理，并给出日志排障路径。
+keywords: FastGPT, 白酒, 投研知识库建设与治理, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

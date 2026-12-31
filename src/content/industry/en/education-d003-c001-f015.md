@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Daily Kindergarten Care Management: Handle Q
 slug: /en/industry/education-d003-c001-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Retrieval | Intake
-meta_description: Kindergarten Care: review retrieval for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval for Childcare Q&A: Recall Tuning
+meta_description: Covers FastGPT rag retrieval for Kindergarten Childcare Daily-Life Q&A, detailing similarity constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Childcare Daily-Life Q&A, FastGPT RAG Retrieval, similarity, quoteMaxToken, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Daily Kindergarten Care Management: Handle Questions and Collect Missing Information

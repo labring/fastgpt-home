@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的异常追溯与人工复核：多轮�
 slug: /zh/industry/education-d007-c049-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜多轮对话·异常追溯
-meta_description: 围绕国际学生招生与学籍管理的异常追溯与人工复核，说明多轮对话与提示词的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国际学生招生与学：多轮对话编排实操
+meta_description: 聚焦国际学生招生与学籍管理异常追溯，剖析护照签证、录取通知书、学籍异动表跨单据冲突与脏数据，详解FastGPT记忆轮数截取与variables主键固化权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 异常追溯与人工复核, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 国际学生招生与学籍管理的异常追溯与人工复核：多轮对话与提示词

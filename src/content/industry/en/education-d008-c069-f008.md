@@ -3,10 +3,11 @@ title: Workflow Orchestration for Journal Publication Licensing and Annual Verif
 slug: /en/industry/education-d008-c069-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Workflows | Access
-meta_description: Journal Licensing: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Journal Publishing
+meta_description: Field contracts, DAG state machines, and runtime verification for FastGPT workflows serving journal license and annual verification data across authorized.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing Licenses and Annual Verification, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Journal Publication Licensing and Annual Verification: Manage Authorized Access and External Services

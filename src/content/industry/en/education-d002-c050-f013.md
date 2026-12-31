@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Foreign Teacher Recruitment and Course
 slug: /en/industry/education-d002-c050-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Permissions | Checks
-meta_description: Foreign Teachers: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RBAC Data Isolation for Foreign Faculty Appointment
+meta_description: Field conflicts and heterogeneous timing across appointment, work permit, and course records require FastGPT teamId and tmbId file-level authorization.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Faculty Appointment and Course Scheduling, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Foreign Teacher Recruitment and Course Scheduling: Compare Documents and Locate Differences

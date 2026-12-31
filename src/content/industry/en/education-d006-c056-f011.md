@@ -3,10 +3,11 @@ title: Database Connections and Operations for Teacher Qualification Exams and C
 slug: /en/industry/education-d006-c056-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Databases | Progress
-meta_description: Teacher Qualifications: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Database & Ops for Cross-System Credential
+meta_description: Engineering guide for cross-system credential verification on FastGPT: field conflicts, storage connection trade-offs, component constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Cross-System Credential Verification, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Teacher Qualification Exams and Certification: Track Progress and Check Statistics

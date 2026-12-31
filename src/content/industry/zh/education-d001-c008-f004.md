@@ -3,10 +3,11 @@ title: 中小学招生入学组织的业务依据查询：向量模型与索引
 slug: /zh/industry/education-d001-c008-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜向量索引·依据查询
-meta_description: 围绕中小学招生入学组织的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学招生入学组织业务依据查询：FastGPT向量索引
+meta_description: 聚焦招生方案、报名材料与录取名单的跨表冲突，拆解FastGPT分块粒度、索引重建窗口与稠密向量语义坍缩，给出日志定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 业务依据查询, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 中小学招生入学组织的业务依据查询：向量模型与索引

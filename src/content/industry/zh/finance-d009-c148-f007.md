@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c148-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 酒店餐饮研报检索的工作流编排
-meta_description: 酒店餐饮研报检索的工作流编排：酒店餐饮研报检索的工作流编排，涵盖配置与验证建议。
-keywords: 酒店餐饮、研报检索与问答、工作流编排
+meta_title: 酒店餐饮研报检索问答：FastGPT工作流编排
+meta_description: 围绕门店台账、客流报表、供应商报价单与政策文件，拆解 FastGPT DAG 编排、交互挂起、variables 契约、确定性路由及日志回归核验方法。
+keywords: FastGPT, 酒店餐饮, 研报检索与问答, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

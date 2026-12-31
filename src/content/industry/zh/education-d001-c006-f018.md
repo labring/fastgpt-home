@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的业务依据查询：重排与混�
 slug: /zh/industry/education-d001-c006-f018
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜重排检索·依据查询
-meta_description: 围绕幼儿园办园行为与质量自评的业务依据查询，说明重排与混合检索的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园办园行为与：混合检索重排实操
+meta_description: 针对幼儿园自评报告与督导反馈的多源异构单据，剖析FastGPT混合检索合并候选集后启用usingReRank的精度与延迟权衡，给出参数约束与日志排障核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 业务依据查询, FastGPT混合检索重排, similarity, searchMode
 ---
 
 # 幼儿园办园行为与质量自评的业务依据查询：重排与混合检索

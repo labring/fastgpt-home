@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c101-f015
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Logistics Yield Rate Deployment and Upgrade
-meta_description: Logistics Yield Rate Deployment and Upgrade
+meta_title: FastGPT Deployment and Upgrade Guide for Logistics Yield
+meta_description: Production-grade FastGPT architecture guide covering logistics data contract alignment, v4.18.0 dependency convergence, component verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Logistics Yield Analytics Workloads, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Logistics Yield Rate Deployment and Upgrade

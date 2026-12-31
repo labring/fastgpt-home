@@ -3,10 +3,11 @@ title: Workflow Orchestration for Public Vocational Skills Level Assessment: Tra
 slug: /en/industry/education-d007-c034-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Workflows | Review
-meta_description: Skills Certification: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Anomaly Tracing
+meta_description: Engineering guide to FastGPT DAG orchestration for vocational certification anomaly tracing: cross-table field conflicts, variable contracts, review gates.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Anomaly Tracing and Manual Review in Vocational, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Public Vocational Skills Level Assessment: Trace Exceptions and Review Results

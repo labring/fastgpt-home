@@ -3,10 +3,11 @@ title: 中小学招生入学组织的资料版本与变更维护：文档解析�
 slug: /zh/industry/education-d005-c008-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜文档解析·版本维护
-meta_description: 围绕中小学招生入学组织的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学招生入学组织：资料版本变更文档解析分块
+meta_description: 聚焦招生方案、录取名单等单据的跨页表格与扫描印章解析，剖析FastGPTchunkSize与chunkSplitter切分博弈，拆解parsed与indexing参数权衡与运行实操闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 中小学招生入学组织的资料版本与变更维护：文档解析与分块

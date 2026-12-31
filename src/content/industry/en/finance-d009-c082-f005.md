@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c082-f005
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Aquaculture
-meta_description: Multi-turn Dialogue and Prompt Engineering for Aquaculture Research Report Retrieval
+meta_title: FastGPT Aquaculture Retrieval Architecture Guide
+meta_description: Production FastGPT architecture guide for aquaculture research Q&A, covering heterogeneous document conflict mitigation, multi-turn context trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Aquaculture Research Q&A, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Aquaculture Research Report Retrieval

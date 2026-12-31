@@ -3,10 +3,11 @@ title: 职业技能等级认定社会评价的资料版本与变更维护：引�
 slug: /zh/industry/education-d005-c034-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 职业技能等级认定社会评价｜引用溯源·版本维护
-meta_description: 围绕职业技能等级认定社会评价的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合评价实施方案、考生报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业技能等级认定资料溯源：FastGPT引用数组与参数权衡
+meta_description: 聚焦评价实施方案与证书上报的跨表冲突，拆解FastGPTquoteList空数组阻断、quoteMaxToken与limit配比及detail日志核验，给出私有化集成边界与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业技能等级认定社会评价, 资料版本与变更维护, FastGPT引用溯源, quoteList, detail
 ---
 
 # 职业技能等级认定社会评价的资料版本与变更维护：引用来源与溯源

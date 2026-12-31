@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Self-Study Exam Records and Graduation 
 slug: /en/industry/education-d005-c054-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Parsing | Versions
-meta_description: Self-Study Exams: review parsing for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Graduation Audit Records
+meta_description: Engineering guide to FastGPT parsing states, chunkSize and chunkSplitter trade-offs, and runtime verification for heterogeneous examination records.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Taught Examination Records and Graduation Audit, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Self-Study Exam Records and Graduation Review: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: Forms and User Interaction for Initial Review of Academic Journal Submiss
 slug: /en/industry/education-d004-c066-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Forms | Handover
-meta_description: Journal Submissions: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input for Journal Screening: Architecture Guide
+meta_description: Covers FastGPT interactive form nodes for Journal Initial Screening, detailing formInput constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Initial Screening, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Initial Review of Academic Journal Submissions: Draft Materials and Hand Over Responsibilities

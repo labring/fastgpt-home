@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的授权访问与对外服务：表单与�
 slug: /zh/industry/education-d008-c022-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜表单交互·授权访问
-meta_description: 围绕学生奖助贷与困难认定的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生奖助贷困难认定表单交互：FastGPT挂起恢复与跨表核验
+meta_description: 聚焦家庭经济困难认定表与贷款回执的跨表冲突，拆解FastGPT表单节点挂起恢复机制与formInputResult传递边界，给出正则校验、主数据查验与日志排障的工程路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 学生奖助贷与困难认定的授权访问与对外服务：表单与交互

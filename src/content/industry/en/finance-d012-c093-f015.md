@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c093-f015
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of Game Marketing Content
-meta_description: Deployment and Upgrade of Game Marketing Content
+meta_title: FastGPT Deployment and Upgrade Guide for Game Marketing
+meta_description: Production-grade FastGPT architecture guidance for game research marketing workloads, covering heterogeneous document conflicts, offline mirror.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Game Marketing Research Workloads, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade of Game Marketing Content

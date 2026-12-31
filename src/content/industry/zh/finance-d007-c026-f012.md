@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c026-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 出版收益率的模型接入与配置
-meta_description: 出版收益率的模型接入与配置：出版收益率的模型接入与配置，涵盖配置与验证建议。。。
-keywords: 出版、收益率与行情日报播报、模型接入与配置
+meta_title: 出版收益率行情日报播报：FastGPT模型接入配置
+meta_description: 基于FastGPT围绕专著、期刊、公开投研出版物与内部研究资料，治理ISBN错配、跨页表头和结论冲突，落实五类模型绑定、上下文参数权衡、计费核算及日志回归验证。
+keywords: FastGPT, 出版, 收益率与行情日报播报, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

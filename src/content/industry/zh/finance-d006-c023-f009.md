@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c023-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 军工电子投研知识库建设的引用来源与溯源
-meta_description: 军工电子投研知识库建设的引用来源与溯源：军工电子投研知识库建设的引用来源与溯源，涵盖配置与验证建议
-keywords: 军工电子、投研知识库建设与治理、引用来源与溯源
+meta_title: 军工电子投研知识库建设治理：FastGPT引用溯源
+meta_description: 解析军工公告、财报、元器件参数与招投标文件的多源冲突，结合FastGPT引用数组、裁剪参数与空结果阻断，给出溯源链路核验与线上排障方法。
+keywords: FastGPT, 军工电子, 投研知识库建设与治理, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

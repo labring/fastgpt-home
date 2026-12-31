@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c082-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水产养殖收益率的部署与升级
-meta_description: 水产养殖收益率的部署与升级：水产养殖收益率的部署与升级，涵盖配置与验证建议。。。
-keywords: 水产养殖、收益率与行情日报播报、部署与升级
+meta_title: 水产养殖收益率行情日报播报：FastGPT私有部署升级
+meta_description: 围绕水质监测、投喂日志、苗种繁育与病害档案的字段冲突与时序错位，拆解FastGPT私有化镜像编排、数据存储参数权衡、手动迁移顺序及上线回归排障路径。
+keywords: FastGPT, 水产养殖, 收益率与行情日报播报, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

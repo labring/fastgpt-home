@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c093-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 游戏财报分析的HTTP 接口与外部系统
-meta_description: 游戏财报分析的HTTP 接口与外部系统：游戏财报分析的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 游戏、财报分析与报告生成、HTTP 接口与外部系统
+meta_title: 游戏财报分析报告生成：FastGPTHTTP接口集成
+meta_description: 围绕版号公示、财报、渠道流水、社区舆情与研报接口，拆解扫描件、收入口径、时序错位等冲突，说明FastGPT HTTP节点鉴权、变量绑定、超时与分页权衡及报文排障验证。
+keywords: FastGPT, 游戏, 财报分析与报告生成, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

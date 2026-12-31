@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Admissions and Enrollment Organization:
 slug: /en/industry/education-d003-c008-f008
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Workflows | Intake
-meta_description: School Admissions: review workflows for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Admissions Workflow: Q&A Intake and Follow-Up
+meta_description: FastGPT DAG orchestration for school admissions Q&A intake: cross-table field conflicts, non-standard payload parsing, branch exit contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Admissions Q&A Intake and Missing-Field Follow-Up, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Admissions and Enrollment Organization: Handle Questions and Collect Missing Information

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c075-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 整车营销内容的工具调用与插件
-meta_description: 整车营销内容的工具调用与插件：整车营销内容的工具调用与插件，涵盖配置与验证建议。
-keywords: 整车、营销内容与获客、工具调用与插件
+meta_title: 整车营销内容获客：FastGPT工具调用插件
+meta_description: 围绕工信部公告、车企公告、测试报告与财报，拆解FastGPT跨页表头、续航口径冲突、销量口径差异下的工具描述、必填主键、鉴权变量与沙盒额度权衡及日志排障。
+keywords: FastGPT, 整车, 营销内容与获客, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

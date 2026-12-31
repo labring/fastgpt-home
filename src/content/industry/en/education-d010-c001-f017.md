@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Daily Kindergarten Care Management: Coordinat
 slug: /en/industry/education-d010-c001-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Upgrades | Operations
-meta_description: Kindergarten Care: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment Baselines for Childcare Operations
+meta_description: Field-level migration validation, sandbox image alignment, and training-lease lock recovery for FastGPT private deployments in kindergarten daily care.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Daily Care Management, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Daily Kindergarten Care Management: Coordinate Operations and Application Handover

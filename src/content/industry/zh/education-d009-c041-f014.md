@@ -3,10 +3,11 @@ title: 企业合规与安全培训的多语资料与术语处理：模型接入�
 slug: /zh/industry/education-d009-c041-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜模型配置·多语术语
-meta_description: 围绕企业合规与安全培训的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业合规与安全培训：多语资料术语模型接入配置
+meta_description: 聚焦合规培训课件与考试记录跨表冲突，剖析FastGPT五类模型绑定、maxContext与toolChoice权衡，给出私有化部署下日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 多语资料与术语处理, FastGPT模型接入配置, pricing.tiers, pricing.unitPrice
 ---
 
 # 企业合规与安全培训的多语资料与术语处理：模型接入与配置

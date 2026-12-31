@@ -3,10 +3,11 @@ title: Sharing and Embedding for Research Outcome Registration and Intellectual 
 slug: /en/industry/education-d008-c061-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Sharing & Embeds | Access
-meta_description: Research IP: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links for Research IP: Auth Boundaries & QPM
+meta_description: Architecture guide for FastGPT share links in research output registration and IP management: non-standard field conflicts, auth boundaries, QPM quotas.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Management, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Research Outcome Registration and Intellectual Property: Manage Authorized Access and External Services

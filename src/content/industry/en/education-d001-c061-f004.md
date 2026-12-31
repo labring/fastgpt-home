@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Research Outcome Registration and Intellect
 slug: /en/industry/education-d001-c061-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Vector Indexes | Evidence
-meta_description: Research IP: review vector indexes for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Vector Indexing for IP Evidence Retrieval
+meta_description: Engineering guide for FastGPT vector indexing in research output registration: cross-table field conflicts, token parameter constraints, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Evidence Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Research Outcome Registration and Intellectual Property: Find Supporting Evidence

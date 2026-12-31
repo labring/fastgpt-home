@@ -3,10 +3,11 @@ title: Workflow Orchestration for Sino-Foreign Education Establishment and Annua
 slug: /en/industry/education-d008-c048-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Workflows | Access
-meta_description: Joint Education: review workflows for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Sino-Foreign Cooperative
+meta_description: Field-level conflicts and timing mismatches in Sino-foreign education institution authorization. FastGPT DAG state machine, variables contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Institutions, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Sino-Foreign Education Establishment and Annual Reports: Manage Authorized Access and External Services

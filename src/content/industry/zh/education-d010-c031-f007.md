@@ -3,10 +3,11 @@ title: 现代学徒制与订单班管理的部署运维与应用交接：对话�
 slug: /zh/industry/education-d010-c031-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 现代学徒制与订单班管理｜会话记录·运维交接
-meta_description: 围绕现代学徒制与订单班管理的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合校企合作协议、订单班培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT现代学徒制与订单：对话日志审计实操
+meta_description: 聚焦校企合作协议与师傅带徒记录的多源核对，剖析FastGPT对话审计接口的chatId分页与responseChatItemId溯源机制，给出日志库拆分与排障验证的工程路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 现代学徒制与订单班管理, 部署运维与应用交接, FastGPT对话日志审计, detail, chatId
 ---
 
 # 现代学徒制与订单班管理的部署运维与应用交接：对话日志与审计

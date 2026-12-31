@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的部署运维与应用交接：部署与�
 slug: /zh/industry/education-d010-c063-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜部署升级·运维交接
-meta_description: 围绕学术不端举报调查处理的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术不端举报调查处理：部署运维应用私有部署升级
+meta_description: 面向高校学风办与学术委员会，剖析举报材料、调查报告等异构单据在FastGPT私有化部署升级中的迁移锁冲突、沙盒镜像收敛与日志核验路径，给出可回滚的工程判定条件。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 学术不端举报调查处理的部署运维与应用交接：部署与升级

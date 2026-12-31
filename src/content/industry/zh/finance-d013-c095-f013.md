@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c095-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 热力融资日报的知识库检索与召回
-meta_description: 热力融资日报的知识库检索与召回：热力融资日报的知识库检索与召回，涵盖配置与验证建议
-keywords: 热力、融资日报、知识库检索与召回
+meta_title: 热力融资日报：FastGPT知识库召回
+meta_description: 面向管网SCADA、能耗结算、监管台账与缴费记录的口径冲突，拆解FastGPT混合检索、重排阈值及引用预算权衡，并用日志与负向样本完成回归核验。
+keywords: FastGPT, 热力, 融资日报, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

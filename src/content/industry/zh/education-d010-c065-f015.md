@@ -3,10 +3,11 @@ title: 实验室危化品采购与台账的部署运维与应用交接：知识�
 slug: /zh/industry/education-d010-c065-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 实验室危化品采购与台账｜知识检索·运维交接
-meta_description: 围绕实验室危化品采购与台账的部署运维与应用交接，说明知识库检索与召回的配置前提与核对动作，结合危化品采购申请、领用登记确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT实验室危化品采购与台账：部署运维应用知识库召回
+meta_description: 聚焦危化品采购申请、领用登记与库存台账的多源单据检索，剖析FastGPT混合检索参数权衡与日志排障路径，保障账实核对与安全迎检，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 实验室危化品采购与台账, 部署运维与应用交接, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 实验室危化品采购与台账的部署运维与应用交接：知识库检索与召回

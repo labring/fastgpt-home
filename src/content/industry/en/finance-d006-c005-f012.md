@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c005-f012
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Personal Care Product
-meta_description: Model Access and Configuration for Personal Care Product Investment Research Knowledge Base Construction
+meta_title: FastGPT Architecture Guide for Personal Care Product
+meta_description: Production FastGPT configuration for personal care product research knowledge bases: model gateway binding, context budget tuning, index rebuild rules.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Personal Care Product Research Knowledge Base Model, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Personal Care Product Investment Research Knowledge Base Construction

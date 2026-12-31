@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Kindergarten Safety and Emergency Drills: Hand
 slug: /en/industry/education-d003-c005-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Tool Calls | Intake
-meta_description: Kindergarten Safety: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Safety Inspection
+meta_description: FastGPT tool calling for kindergarten safety Q&A: required-argument enforcement, toolChoice locking, plugin sandbox quotas, and log-based verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Inspection and Drill Q&A, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Kindergarten Safety and Emergency Drills: Handle Questions and Collect Missing Information

@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c057-1
 page_type: 行业作业环节页
 article_section: 信托
 is_part_of: FastGPT 技术中心
-meta_title: 非标债权、股权及项目投资类资产管理信托的穿透核查融资主体/项目、资产权属：哪一部分能交给系统
-meta_description: 非标债权、股权及项目投资类资产管理信托的穿透核查融资主体/项目、资产权属：哪一部分能交给系统
-keywords: 非标债权、股权及项目投资类资产管理信托、信托、环节1
+meta_title: 非标信托穿透核查工作流编排：FastGPT参数边界与排障
+meta_description: 针对尽调报告跨页表头、担保函印章遮挡与投后流水时序错位，拆解FastGPT工作流中variables类型契约，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 非标债权、股权及项目投资类资产管理信托, 穿透核查融资主体/项目、资产权属, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

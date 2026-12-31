@@ -3,10 +3,11 @@ title: HTTP Integrations for Adult College Entrance Applications and Admissions:
 slug: /en/industry/education-d006-c055-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | HTTP | Progress
-meta_description: Adult Admissions: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Integration: Enrollment Admission Management
+meta_description: FastGPT HTTP node integration for adult education enrollment: field conflicts, execution trade-offs, pagination and idempotency checks, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Education Enrollment and Admission Management, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Adult College Entrance Applications and Admissions: Track Progress and Check Statistics

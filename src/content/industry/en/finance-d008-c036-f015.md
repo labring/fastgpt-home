@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c036-f015
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Semiconductor Intelligent Due
-meta_description: Deployment and Upgrade for Semiconductor Intelligent Due Diligence Reports
+meta_title: FastGPT Semiconductor Due Diligence Deployment and Upgrade
+meta_description: Production-grade FastGPT architecture for semiconductor due diligence: resolve heterogeneous document conflicts, align version boundaries, run verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Semiconductor Due Diligence Deployment and Upgrade, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Semiconductor Intelligent Due Diligence Reports

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c146-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通用设备收益率的对话日志与审计
-meta_description: 通用设备收益率的对话日志与审计：通用设备收益率的对话日志与审计，涵盖配置与验证建议
-keywords: 通用设备、收益率与行情日报播报、对话日志与审计
+meta_title: 通用设备收益率行情日报播报：FastGPT对话日志审计
+meta_description: 围绕设备文档、运维日志、专利与报价单的型号单位冲突，说明FastGPT按chatId分页审计、引用快照还原及MongoDB共库取舍，并给出报文核验与回归方法。
+keywords: FastGPT, 通用设备, 收益率与行情日报播报, FastGPT对话日志审计, chatId, pageSize
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

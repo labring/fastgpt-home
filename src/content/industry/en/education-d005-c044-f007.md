@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Training Provider Scheduling an
 slug: /en/industry/education-d005-c044-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Chat Records | Versions
-meta_description: Training Schedules: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Scheduling and Consumption Records
+meta_description: Engineering guide to FastGPT conversation log pagination, citation snapshot recovery, and audit verification for scheduling and lesson-consumption record.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Lesson Consumption Records, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Training Provider Scheduling and Lesson Records: Maintain Document Versions and Changes

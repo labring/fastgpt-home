@@ -3,10 +3,11 @@ title: Workflow Orchestration for Compulsory Education Dropout Prevention: Track
 slug: /en/industry/education-d006-c009-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Workflows | Progress
-meta_description: Dropout Prevention: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Dropout-Prevention Workflow Architecture Guide
+meta_description: FastGPT field conflicts across student, attendance, and grid ledgers, DAG variables type contracts, node parameter constraints, and log-level regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout Prevention, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Compulsory Education Dropout Prevention: Track Progress and Check Statistics

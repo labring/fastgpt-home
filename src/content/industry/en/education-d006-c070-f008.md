@@ -3,10 +3,11 @@ title: Workflow Orchestration for Academic Journal Business Partnerships: Track 
 slug: /en/industry/education-d006-c070-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Workflows | Progress
-meta_description: Journal Partnerships: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Journal Operating
+meta_description: FastGPT DAG orchestration for journal cooperation management: cross-source field conflicts, branch routing with variable contracts, node-level constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Operating Cooperation Management, FastGPT Workflow Orchestration, formInputResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Academic Journal Business Partnerships: Track Progress and Check Statistics

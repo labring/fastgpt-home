@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c023-f013
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Military Electronic
-meta_description: Knowledge Base Retrieval and Recall for Military Electronic Research Report Search
+meta_title: FastGPT Knowledge Base Retrieval for Military Electronics
+meta_description: Production FastGPT retrieval design for military electronics research: resolve OCR field conflicts, tune multi-path recall, reranking, quote budgets.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Military Electronics Research, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Military Electronic Research Report Search

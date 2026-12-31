@@ -3,10 +3,11 @@ title: 企业合规与安全培训的资料版本与变更维护：对话日志�
 slug: /zh/industry/education-d005-c041-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜会话记录·版本维护
-meta_description: 围绕企业合规与安全培训的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业合规与安全培训：资料版本变更对话日志审计
+meta_description: 聚焦合规培训课件与考试记录跨表冲突，拆解FastGPT对话审计接口分页与溯源参数制约，给出日志报文定位与回归验证路径，拆解chatId与pageSize参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 资料版本与变更维护, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 企业合规与安全培训的资料版本与变更维护：对话日志与审计

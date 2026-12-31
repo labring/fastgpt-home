@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c046-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 固废处理融资日报的知识库检索与召回
-meta_description: 固废处理融资日报的知识库检索与召回：固废处理融资日报的知识库检索与召回，涵盖配置与验证建议
-keywords: 固废处理、融资日报、知识库检索与召回
+meta_title: 固废处理融资日报：FastGPT知识库召回
+meta_description: 解析监测报表、运营日志、环评批复与设备参数文档的跨页扫描、口径冲突及废止标准风险，结合FastGPT检索模式、相似度阈值与引用预算权衡，给出日志排障与回归验证路径。
+keywords: FastGPT, 固废处理, 融资日报, FastGPT知识库召回, usingReRank, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Kindergarten and Family Communica
 slug: /en/industry/education-d003-c004-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Conversation | Intake
-meta_description: Family Communication: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Intake for Home-School
+meta_description: Cross-document field conflicts, memory truncation, variables key pinning, and log-driven regression verification for FastGPT multi-turn kindergarten.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Kindergarten and Family Communication: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: 继续教育学时认定的业务依据查询：向量模型与索引
 slug: /zh/industry/education-d001-c038-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 继续教育学时认定｜向量索引·依据查询
-meta_description: 围绕继续教育学时认定的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合课程备案表、学习证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 继续教育学时认定业务依据查询：FastGPT向量索引
+meta_description: 聚焦课程备案表与学时认定表跨源核对，剖析FastGPT分块粒度、多向量映射与索引重建窗口期盲区，给出日志级排障与回归验证路径，详解向量模型与索引参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 继续教育学时认定, 业务依据查询, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 继续教育学时认定的业务依据查询：向量模型与索引

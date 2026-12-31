@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c019-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Duty-Free Marketing Content
-meta_description: Vector Models and Indexing for Duty-Free Marketing Content
+meta_title: FastGPT Vector Indexing for Duty-Free Marketing Retrieval
+meta_description: Production architecture guide for FastGPT vector retrieval over duty-free marketing content, covering unstructured field conflicts, storage consistency.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Duty-Free Marketing Content Retrieval, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Duty-Free Marketing Content

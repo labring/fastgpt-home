@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Peer Review Organization: Manage 
 slug: /en/industry/education-d008-c067-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Conversation | Access
-meta_description: Peer Review: review conversation for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Peer Review: Multi-Turn Dialogue and Prompt Assembly
+meta_description: Peer review document chains under FastGPT: cross-table field conflicts, variables primary-key pinning, memory-window truncation, maxContext budgeting.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Organizations, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Peer Review Organization: Manage Authorized Access and External Services

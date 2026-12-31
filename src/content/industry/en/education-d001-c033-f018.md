@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Vocational College Skills Competition 
 slug: /en/industry/education-d001-c033-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Reranking | Evidence
-meta_description: Skills Competitions: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Retrieval and Reranking Architecture Guide
+meta_description: FastGPT field conflicts and OCR noise across competition regulations, scoring sheets, and registration forms demand hybrid recall, Cross-Encoder reranking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Compliance Queries, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Vocational College Skills Competition Organization: Find Supporting Evidence

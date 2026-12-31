@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Enrollment Changes and Graduation
 slug: /en/industry/education-d001-c021-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Model Setup | Evidence
-meta_description: Graduation Eligibility: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Academic Audits
+meta_description: Cross-source field conflicts and model misbinding in academic status and graduation audits. FastGPT model gateway constraints, parameter fidelity.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Status Change and Graduation Eligibility Audit, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Enrollment Changes and Graduation Eligibility: Find Supporting Evidence

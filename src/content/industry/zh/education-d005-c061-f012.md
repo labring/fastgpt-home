@@ -3,10 +3,11 @@ title: 科研成果登记与知识产权管理的资料版本与变更维护：�
 slug: /zh/industry/education-d005-c061-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 科研成果登记与知识产权管理｜文档解析·版本维护
-meta_description: 围绕科研成果登记与知识产权管理的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合成果登记表、专利交底书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研成果登记与知：文档解析分块实操
+meta_description: 针对成果登记表、专利交底书等非标单据，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的制约关系，结合三态索引流转与日志核验。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研成果登记与知识产权管理, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 科研成果登记与知识产权管理的资料版本与变更维护：文档分块

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Kindergarten Healthcare and Meal Management: C
 slug: /en/industry/education-d002-c003-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Tool Calls | Checks
-meta_description: Child Health and Meals: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling: Ledger Reconciliation Architecture
+meta_description: Field-level conflicts across meal samples, purchase receipts, and health ledgers, plus FastGPT tool-calling constraints, sandbox quotas.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Meal-Plan Reconciliation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Kindergarten Healthcare and Meal Management: Compare Documents and Locate Differences

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c103-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 环境监测收益率的工具调用与插件
-meta_description: 环境监测收益率的工具调用与插件：环境监测收益率的工具调用与插件，涵盖配置与验证建议
-keywords: 环境监测、收益率与行情日报播报、工具调用与插件
+meta_title: 环境监测收益率行情日报播报：FastGPT工具调用插件
+meta_description: 围绕传感器记录、遥感影像、环评扫描件与排放台账，拆解多源字段冲突下 FastGPT 工具调用、鉴权变量、沙盒插件的参数权衡及日志排障验证路径。
+keywords: FastGPT, 环境监测, 收益率与行情日报播报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

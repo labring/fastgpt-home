@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c044-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业物业融资日报的部署与升级
-meta_description: 商业物业融资日报的部署与升级：商业物业融资日报的部署与升级，涵盖配置与验证建议。
-keywords: 商业物业、融资日报、部署与升级
+meta_title: 商业物业融资日报：FastGPT私有部署升级
+meta_description: 围绕租赁合同、租金台账、运维日志与商圈调研，解析FastGPT私有化镜像编排、版本对齐、参数约束、历史迁移及融资日报排障验证，给出OpenSandbox与fastAgent工程实操闭环。
+keywords: FastGPT, 商业物业, 融资日报, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

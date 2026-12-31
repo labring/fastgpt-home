@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的多语资料与术语处理：向量�
 slug: /zh/industry/education-d009-c049-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜向量索引·多语术语
-meta_description: 围绕国际学生招生与学籍管理的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国际学生招生与学籍管理：多语资料术语向量索引
+meta_description: 聚焦招生简章、录取通知书与签证表的多语术语冲突，拆解FastGPT分块参数与向量映射权衡，给出日志定位与回归验证的工程路径，详解向量模型与索引参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 多语资料与术语处理, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 国际学生招生与学籍管理的多语资料与术语处理：向量模型与索引

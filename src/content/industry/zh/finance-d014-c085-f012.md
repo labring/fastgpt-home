@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c085-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水泥财报分析的模型接入与配置
-meta_description: 水泥财报分析的模型接入与配置：水泥财报分析的模型接入与配置，涵盖配置与验证建议。
-keywords: 水泥、财报分析与报告生成、模型接入与配置
+meta_title: 水泥财报分析报告生成：FastGPT模型接入配置
+meta_description: 围绕水泥上市公司定期报告、行业月度简报、区域价格监测与政策文件，拆解跨页表格、口径冲突、废止条款等脏数据处理，并说明FastGPT模型绑定、上下文参数、向量重建与日志排障方法。
+keywords: FastGPT, 水泥, 财报分析与报告生成, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

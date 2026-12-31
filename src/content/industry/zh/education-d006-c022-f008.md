@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的进度记录与统计核对：工作流�
 slug: /zh/industry/education-d006-c022-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜工作流·进度核对
-meta_description: 围绕学生奖助贷与困难认定的进度记录与统计核对，说明工作流编排的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生奖助贷与困难认定：进度记录统计工作流编排
+meta_description: 聚焦家庭经济困难认定表、贷款回执与公示名单的跨系统字段冲突，拆解FastGPT工作流编排中variables类型契约，详解工作流编排参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 进度记录与统计核对, FastGPT工作流编排, variables, selectResult
 ---
 
 # 学生奖助贷与困难认定的进度记录与统计核对：工作流编排

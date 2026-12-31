@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c145-f005
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering
-meta_description: Multi-turn Dialogue and Prompt Engineering for Communications Equipment Marketing Content
+meta_title: FastGPT Multi-Turn Prompt Architecture for Telecom Marketing
+meta_description: Covers semantic drift in telecom procurement documents, FastGPT multi-turn prompt assembly, component-level runtime checks, and log-based regression.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Telecom Equipment Marketing Content, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Communications Equipment Marketing Content

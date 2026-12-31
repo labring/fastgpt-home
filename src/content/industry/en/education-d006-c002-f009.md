@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Kindergarten Play Activity Organization: Track
 slug: /en/industry/education-d006-c002-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Tool Calls | Progress
-meta_description: Kindergarten Play: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Game Activity Record Reconciliation
+meta_description: FastGPT field conflicts, non-standard document parsing, toolChoice and functionCall constraints, OpenSandbox limits, and log-driven regression verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game Activity Record Reconciliation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Kindergarten Play Activity Organization: Track Progress and Check Statistics

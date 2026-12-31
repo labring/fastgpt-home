@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c055-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 大气治理研报检索的部署与升级
-meta_description: 大气治理研报检索的部署与升级：大气治理研报检索的部署与升级，涵盖配置与验证建议。
-keywords: 大气治理、研报检索与问答、部署与升级
+meta_title: 大气治理研报检索问答：FastGPT私有部署升级
+meta_description: 面向监测数据、排放报表、政策文件与论文库的字段错位、印章遮挡及时序粒度冲突，拆解FastGPT私有化镜像编排、参数权衡、手动迁移顺序与日志核验路径。
+keywords: FastGPT, 大气治理, 研报检索与问答, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

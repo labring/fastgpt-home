@@ -3,10 +3,11 @@ title: 研究生培养过程管理的业务依据查询：上下文与 token
 slug: /zh/industry/education-d001-c025-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜上下文·依据查询
-meta_description: 围绕研究生培养过程管理的业务依据查询，说明上下文与 token的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT研究生培养过程管：上下文与Token实操
+meta_description: 聚焦培养计划变更、开题中期节点催办与多源单据核对，剖析FastGPTmaxContext、quoteMaxToken与maxResponse在长条款注入下的预算博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 业务依据查询, FastGPT上下文与Token, maxContext, messages
 ---
 
 # 研究生培养过程管理的业务依据查询：上下文与 token

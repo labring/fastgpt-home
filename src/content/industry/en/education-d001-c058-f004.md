@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Research Project Task Agreement Signing: Fi
 slug: /en/industry/education-d001-c058-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Vector Indexes | Evidence
-meta_description: Research Agreements: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Grant Task-Book Signing Evidence
+meta_description: Field conflicts and index granularity mismatches across grant task-book documents, FastGPT chunking and vector-store mapping constraints, index state.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grant Task-Book Signing Evidence Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Research Project Task Agreement Signing: Find Supporting Evidence

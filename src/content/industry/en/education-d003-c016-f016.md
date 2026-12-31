@@ -3,10 +3,11 @@ title: Forms and User Interaction for School Safety Inspections and Incident Rep
 slug: /en/industry/education-d003-c016-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Forms | Intake
-meta_description: Campus Safety: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Interaction for School Safety Intake
+meta_description: FastGPT formInput suspension and resume design for school safety intake: cross-table key conflicts, downstream validation nodes, and pre-release regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Hazard Triage and Campus Incident, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for School Safety Inspections and Incident Reporting: Handle Questions and Collect Missing Information

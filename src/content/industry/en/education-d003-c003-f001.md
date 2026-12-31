@@ -3,10 +3,11 @@ title: HTTP Integrations for Kindergarten Healthcare and Meal Management: Handle
 slug: /en/industry/education-d003-c003-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | HTTP | Intake
-meta_description: Child Health and Meals: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes: Health Ledger Follow-Up Architecture
+meta_description: Architecture guide for FastGPT HTTP request nodes binding heterogeneous kindergarten health and meal ledgers: auth headers, pagination limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Meal-Plan Follow-Up Questioning, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Kindergarten Healthcare and Meal Management: Handle Questions and Collect Missing Information

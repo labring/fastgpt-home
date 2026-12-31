@@ -3,10 +3,11 @@ title: 期刊出版许可与年度核验的授权访问与对外服务：表单�
 slug: /zh/industry/education-d008-c069-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊出版许可与年度核验｜表单交互·授权访问
-meta_description: 围绕期刊出版许可与年度核验的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合期刊出版许可证、年度核验表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊出版许可与年：表单交互编排实操
+meta_description: 拆解期刊出版许可证与年度核验表在表单交互中的跨表冲突与脏数据，剖析FastGPT工作流formInput挂起恢复、formInputResult传递与下游校验的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊出版许可与年度核验, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 期刊出版许可与年度核验的授权访问与对外服务：表单与交互

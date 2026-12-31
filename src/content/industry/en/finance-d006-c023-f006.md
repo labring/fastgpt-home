@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c023-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Dialogue Logging and Audit for Military Electronics
-meta_description: Dialogue Logging and Audit for Military Electronics Investment Research Knowledge Base Construction
+meta_title: FastGPT Conversation Audit for Defense Electronics Research
+meta_description: Production FastGPT architecture guide for defense electronics investment research: covers heterogeneous document contamination, paginated audit workflows.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Defense Electronics Investment Research Knowledge Bases, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Dialogue Logging and Audit for Military Electronics Investment Research Knowledge Base Construction

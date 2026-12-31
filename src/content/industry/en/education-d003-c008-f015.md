@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Admissions and Enrollment Organizatio
 slug: /en/industry/education-d003-c008-f015
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Retrieval | Intake
-meta_description: School Admissions: review retrieval for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval and Recall for K-12 Admissions
+meta_description: FastGPT retrieval architecture for K-12 admissions: cross-source field conflicts, searchMode and similarity trade-offs, quoteMaxToken truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Admissions Q&A, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Admissions and Enrollment Organization: Handle Questions and Collect Missing Information

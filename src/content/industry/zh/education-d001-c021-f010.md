@@ -3,10 +3,11 @@ title: 学籍异动与毕业资格审核的业务依据查询：引用来源与�
 slug: /zh/industry/education-d001-c021-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 学籍异动与毕业资格审核｜引用溯源·依据查询
-meta_description: 围绕学籍异动与毕业资格审核的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合休复学申请、转专业申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学籍异动与毕业资格审核业务依据查询：FastGPT引用溯源
+meta_description: 针对休复学、转专业与毕业审核单据，剖析FastGPT跨表字段冲突与异构时序差，详解quoteList、quoteMaxToken与limit的工程制约，并给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学籍异动与毕业资格审核, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 学籍异动与毕业资格审核的业务依据查询：引用来源与溯源

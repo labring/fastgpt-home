@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c075-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 整车营销内容的HTTP 接口与外部系统
-meta_description: 整车营销内容的HTTP 接口与外部系统：整车营销内容的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 整车、营销内容与获客、HTTP 接口与外部系统
+meta_title: 整车营销内容获客：FastGPTHTTP接口集成
+meta_description: 围绕车企公告、工信部公告、测试报告与财报，解析跨页表头、续航口径冲突及销量差异，结合FastGPT工作流HTTP节点鉴权、变量绑定与分页幂等权衡，给出报文核验与线上排障路径。
+keywords: FastGPT, 整车, 营销内容与获客, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

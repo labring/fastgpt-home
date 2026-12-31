@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c048-f015
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of Investment Research Knowledge
-meta_description: Deployment and Upgrade of Investment Research Knowledge Base Construction for Urban Commercial Banks
+meta_title: FastGPT Deployment and Upgrade Engineering for City
+meta_description: Production-grade FastGPT architecture guidance for city commercial bank investment research knowledge bases, covering multi-source data reconciliation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, City Commercial Bank Investment Research Knowledge Bases, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade of Investment Research Knowledge Base Construction for Urban Commercial Banks

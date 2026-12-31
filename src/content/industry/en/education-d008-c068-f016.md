@@ -3,10 +3,11 @@ title: Forms and User Interaction for Journal Review, Proofreading and Editorial
 slug: /en/industry/education-d008-c068-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Forms | Access
-meta_description: Journal Editing: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Interactive Form Nodes for Journal Three-Stage
+meta_description: FastGPT form intake for journal three-stage review: cross-table field conflicts, formInput suspension state machine, downstream validation boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Three-Stage Review and Proofreading Quality, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Journal Review, Proofreading and Editorial Quality: Manage Authorized Access and External Services

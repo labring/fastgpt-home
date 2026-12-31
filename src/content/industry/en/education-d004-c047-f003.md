@@ -3,10 +3,11 @@ title: Sharing and Embedding for Pre-Departure Training and Overseas Safety: Dra
 slug: /en/industry/education-d004-c047-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Sharing & Embeds | Handover
-meta_description: Study Abroad Safety: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed Architecture for Training Materials
+meta_description: FastGPT share and embed architecture for pre-departure training: heterogeneous document fields, shareId and customUid constraints, detail exposure limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training Materials, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Pre-Departure Training and Overseas Safety: Draft Materials and Hand Over Responsibilities

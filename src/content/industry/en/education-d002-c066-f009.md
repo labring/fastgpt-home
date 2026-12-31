@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Initial Review of Academic Journal Submissions
 slug: /en/industry/education-d002-c066-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Tool Calls | Checks
-meta_description: Journal Submissions: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Manuscript Intake Triage
+meta_description: Field-level constraints for FastGPT tool calling and plugins in journal intake triage: required-parameter locking, OpenSandbox quotas, QPM isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Manuscript Intake Triage, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Initial Review of Academic Journal Submissions: Compare Documents and Locate Differences

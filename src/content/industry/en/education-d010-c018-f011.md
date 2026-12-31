@@ -3,10 +3,11 @@ title: Database Connections and Operations for Undergraduate Curriculum Planning
 slug: /en/industry/education-d010-c018-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Databases | Operations
-meta_description: Program Revision: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment Operations for Curriculum Revision
+meta_description: Field conflicts across curriculum matrices and credit tables, FastGPT database topology, connection pool budgeting, vector recall concurrency.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Workloads, FastGPT Database & Ops, DB_MAX_LINK, vectorRecallConcurrency, enterprise RAG
 ---
 
 # Database Connections and Operations for Undergraduate Curriculum Planning: Coordinate Operations and Application Handover

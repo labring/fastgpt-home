@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Continuing Education Training Hour 
 slug: /en/industry/education-d009-c038-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Citations | Multilingual
-meta_description: Continuing Education: review citations for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Credit Validation
+meta_description: Covers FastGPT citation traceability in enterprise workloads, detailing quoteList constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing Education Credit Validation, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citations and Source Traceability for Continuing Education Training Hour Recognition: Handle Multilingual Materials and Terminology

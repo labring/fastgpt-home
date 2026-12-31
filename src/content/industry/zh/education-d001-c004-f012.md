@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的业务依据查询：文档解析与分块
 slug: /zh/industry/education-d001-c004-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜文档解析·依据查询
-meta_description: 围绕幼儿园家园共育沟通的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园家园共育沟通业务依据查询：FastGPT文档解析分块
+meta_description: 针对家长会记录、家园联系册等非标单据，剖析FastGPT文档解析与分块中chunkSize、chunkSplitter与三态索引的制约关系，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 幼儿园家园共育沟通的业务依据查询：文档解析与分块

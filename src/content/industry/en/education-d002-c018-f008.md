@@ -3,10 +3,11 @@ title: Workflow Orchestration for Undergraduate Curriculum Planning: Compare Doc
 slug: /en/industry/education-d002-c018-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Workflows | Checks
-meta_description: Program Revision: review workflows for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Curriculum Revision
+meta_description: Engineering guide to FastGPT DAG orchestration for curriculum revision reconciliation: multi-source field conflicts, variables type contracts, branch state.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Material Reconciliation and Discrepancy Locali, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Undergraduate Curriculum Planning: Compare Documents and Locate Differences

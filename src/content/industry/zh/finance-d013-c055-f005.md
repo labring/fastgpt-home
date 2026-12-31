@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c055-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 大气治理融资日报的多轮对话与提示词
-meta_description: 大气治理融资日报的多轮对话与提示词：大气治理融资日报的多轮对话与提示词，涵盖配置与验证建议
-keywords: 大气治理、融资日报、多轮对话与提示词
+meta_title: 大气治理融资日报：FastGPT多轮对话编排
+meta_description: 围绕监测数据、企业排放报表、气象接口与政策文件的跨源冲突，拆解FastGPT记忆轮数、chatId、variables与maxContext的权衡，并给出日志排障与回归核验路径。
+keywords: FastGPT, 大气治理, 融资日报, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

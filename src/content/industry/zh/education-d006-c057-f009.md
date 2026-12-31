@@ -3,10 +3,11 @@ title: 国家重点研发计划项目申报的进度记录与统计核对：工�
 slug: /zh/industry/education-d006-c057-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 国家重点研发计划项目申报｜工具调用·进度核对
-meta_description: 围绕国家重点研发计划项目申报的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合项目申报书、预算申报书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国家重点研发计划：工具调用插件实操
+meta_description: 针对申报书、预算书与合作协议的跨单据核对，剖析FastGPT工具调用节点中必填主键与追问策略的制约，结合OpenSandbox额度与动态鉴权，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国家重点研发计划项目申报, 进度记录与统计核对, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 国家重点研发计划项目申报的进度记录与统计核对：工具调用与插件

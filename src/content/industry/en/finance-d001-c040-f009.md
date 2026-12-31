@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c040-f009
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Provenance for Beneficial Owner KYC
-meta_description: Citation Sources and Provenance for Beneficial Owner KYC
+meta_title: FastGPT Citation Traceability for Beneficial Owner KYC
+meta_description: Production engineering guide for beneficial owner KYC citation handling on FastGPT, covering multi-source field conflicts, quoteList token boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Beneficial Owner KYC Citation Provenance and, FastGPT Citation Traceability, detail, responseData, enterprise RAG
 ---
 
 # Citation Sources and Provenance for Beneficial Owner KYC

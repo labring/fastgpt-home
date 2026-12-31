@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c080-f015
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Apparel and Home Textile
-meta_description: Deployment and Upgrade for Apparel and Home Textile Intelligent Due Diligence Reports
+meta_title: FastGPT Deployment for Apparel Home Textile Due Diligence
+meta_description: Production FastGPT deployment guide for apparel and home textile due diligence, covering multi-source document parsing, private cluster storage and sandbox.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Apparel and Home Textile Intelligent Due Diligence, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Apparel and Home Textile Intelligent Due Diligence Reports

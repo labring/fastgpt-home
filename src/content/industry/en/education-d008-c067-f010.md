@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Peer Review Organization: Manage Au
 slug: /en/industry/education-d008-c067-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Citations | Access
-meta_description: Peer Review: review citations for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Peer Review Systems
+meta_description: FastGPT field conflicts across review documents, quoteList output constraints, parameter-level verification, and log-driven regression for citation provenance.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Organizations, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for Peer Review Organization: Manage Authorized Access and External Services

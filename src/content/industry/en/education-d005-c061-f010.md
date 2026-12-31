@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Research Outcome Registration and I
 slug: /en/industry/education-d005-c061-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Citations | Versions
-meta_description: Research IP: review citations for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Research Outputs and IP
+meta_description: Engineering guide for citation provenance in FastGPT: cross-table field conflicts, non-standard formats, quoteList and quoteMaxToken trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Management, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citations and Source Traceability for Research Outcome Registration and Intellectual Property: Maintain Document Versions and Changes

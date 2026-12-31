@@ -3,10 +3,11 @@ title: Database Connections and Operations for Corporate Sales and Product Train
 slug: /en/industry/education-d006-c042-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Databases | Progress
-meta_description: Sales Training: review databases for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT for Enterprise Sales Product Training: Chunk
+meta_description: FastGPT architecture guide for sales training corpora: chunk version metadata, MongoDB and pgvector backup alignment, DB_MAX_LINK.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Corporate Sales and Product Training: Track Progress and Check Statistics

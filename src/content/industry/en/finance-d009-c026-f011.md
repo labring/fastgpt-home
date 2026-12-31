@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c026-f011
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Publishing Research
-meta_description: Document Parsing and Chunking for Publishing Research Report Retrieval
+meta_title: FastGPT Parsing & Chunking for Research Report RAG
+meta_description: Covers parsing risks for heterogeneous published research materials, FastGPT server-side parsing pipeline trade-offs, three-state indexing, chunk parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Published Research Report Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Publishing Research Report Retrieval

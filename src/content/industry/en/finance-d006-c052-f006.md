@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c052-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Audit for Investment Research
-meta_description: Conversation Logging and Audit for Investment Research Knowledge Base Construction of Multi-Domain Holdings
+meta_title: FastGPT Conversation Logging and Audit Architecture
+meta_description: Production FastGPT architecture guide for investment research audit, covering heterogeneous field conflicts, log database boundaries, runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Subsidiary Investment Research Knowledge Bases, FastGPT Chat Log Auditing, MONGODB_URI, chatId, enterprise RAG
 ---
 
 # Conversation Logging and Audit for Investment Research Knowledge Base Construction of Multi-Domain Holdings

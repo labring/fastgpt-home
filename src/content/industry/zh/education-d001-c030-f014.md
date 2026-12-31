@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的业务依据查询：模型接入与配�
 slug: /zh/industry/education-d001-c030-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜模型配置·依据查询
-meta_description: 围绕职业学校学生实习管理的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业学校实习管理模型接入与配置：FastGPT参数调优与排障
+meta_description: 围绕职业学校学生实习管理业务依据查询核心单据与跨表冲突，剖析FastGPT在maxContext与toolChoice上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 业务依据查询, FastGPT模型接入配置, maxContext, toolChoice
 ---
 
 # 职业学校学生实习管理的业务依据查询：模型接入与配置

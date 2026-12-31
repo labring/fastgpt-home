@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c015-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 储能投研知识库建设的数据库与运维
-meta_description: 储能投研知识库建设的数据库与运维：储能投研知识库建设的数据库与运维，涵盖配置与验证建议
-keywords: 储能、投研知识库建设与治理、数据库与运维
+meta_title: 储能投研知识库建设治理：FastGPT数据库运维
+meta_description: 围绕电芯测试报告、运维日志、可研与政策文件，解析扫描件错行、单位基准冲突及时间戳错位，结合FastGPTMongoDB、pgvector连接池权衡给出备份核验与排障路径。
+keywords: FastGPT, 储能, 投研知识库建设与治理, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Daily Kindergarten Care Management: Coordina
 slug: /en/industry/education-d010-c001-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Retrieval | Operations
-meta_description: Kindergarten Care: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Knowledge Base Retrieval and Recall for Nursery
+meta_description: Covers FastGPT rag retrieval for Nursery Daily Care Management, detailing searchMode constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Nursery Daily Care Management, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Daily Kindergarten Care Management: Coordinate Operations and Application Handover

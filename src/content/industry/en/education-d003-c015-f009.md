@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for School Mental Health Screening and Referrals: 
 slug: /en/industry/education-d003-c015-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Tool Calls | Intake
-meta_description: Student Mental Health: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Screening Intake and Referral
+meta_description: Field conflicts across screening plans, interview records, and referral forms; FastGPT tool-call required locks, follow-up strategy, sandbox quotas.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental-Health Screening Intake and Referral, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for School Mental Health Screening and Referrals: Handle Questions and Collect Missing Information

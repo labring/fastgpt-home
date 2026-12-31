@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c156-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 黑色家电融资日报的模型接入与配置
-meta_description: 黑色家电融资日报的模型接入与配置：黑色家电融资日报的模型接入与配置，涵盖配置与验证建议
-keywords: 黑色家电、融资日报、模型接入与配置
+meta_title: 黑色家电融资日报：FastGPT模型接入配置
+meta_description: 围绕技术白皮书、行情日报、专利文献与电商榜单，拆解FastGPT跨页表头、印章遮挡、型号映射和时序错位下的五类模型绑定、参数权衡、重建规则及日志排障。
+keywords: FastGPT, 黑色家电, 融资日报, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

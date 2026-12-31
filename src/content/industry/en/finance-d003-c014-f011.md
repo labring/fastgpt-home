@@ -4,11 +4,12 @@ slug: /en/industry/finance-d003-c014-f011
 page_type: Industry scenario page
 article_section: Insurance Claim First-Level Review
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Insurance Coverage
-meta_description: Document Parsing and Chunking for Insurance Coverage Liability Claim Initial Review
+meta_title: FastGPT Document Parsing for Insurance Claims First Review
+meta_description: Production-grade FastGPT architecture guide for liability insurance claims first review: heterogeneous document parsing, chunk parameter trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Liability Insurance Claims First-Review Workflows, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Insurance Coverage Liability Claim Initial Review

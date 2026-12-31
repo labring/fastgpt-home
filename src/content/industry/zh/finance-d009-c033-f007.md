@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c033-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化纤研报检索的工作流编排
-meta_description: 化纤研报检索的工作流编排：化纤研报检索的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 化纤、研报检索与问答、工作流编排
+meta_title: 化纤研报检索问答：FastGPT工作流编排
+meta_description: 围绕化纤协会统计、现货报价、研报长表与库存CSV的规格税口径冲突，拆解FastGPT工作流DAG编排、交互挂起、variables契约校验及日志排障回归方法。
+keywords: FastGPT, 化纤, 研报检索与问答, FastGPT工作流编排, selectResult, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

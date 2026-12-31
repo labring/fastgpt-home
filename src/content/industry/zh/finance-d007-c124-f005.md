@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c124-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 自动化设备收益率的多轮对话与提示词
-meta_description: 自动化设备收益率的多轮对话与提示词：自动化设备收益率的多轮对话与提示词，涵盖配置与验证建议
-keywords: 自动化设备、收益率与行情日报播报、多轮对话与提示词
+meta_title: 自动化设备收益率行情日报播报：FastGPT多轮对话编排
+meta_description: 拆解产品手册跨页表头、印章遮挡、专利与研报时序错位等单据冲突，阐明FastGPT记忆截取、变量固化与上下文污染权衡，给出日志核验与回归路径。
+keywords: FastGPT, 自动化设备, 收益率与行情日报播报, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

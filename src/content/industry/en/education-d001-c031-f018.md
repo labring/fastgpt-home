@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Modern Apprenticeships and Employer-Sp
 slug: /en/industry/education-d001-c031-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Reranking | Evidence
-meta_description: Apprenticeships: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hybrid Retrieval and Rerank Architecture Guide
+meta_description: Covers FastGPT hybrid reranking in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Apprenticeship and Order-Class Business Basis Queries, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Modern Apprenticeships and Employer-Sponsored Classes: Find Supporting Evidence

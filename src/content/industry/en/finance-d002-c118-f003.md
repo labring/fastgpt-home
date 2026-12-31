@@ -4,11 +4,12 @@ slug: /en/industry/finance-d002-c118-f003
 page_type: Industry scenario page
 article_section: Unified AI Platform and Multi-App Orchestration
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Unified Entry All-in-One AI
-meta_description: Sharing and Embedding for Unified Entry All-in-One AI Platforms
+meta_title: FastGPT Share & Embed: Production Architecture Guide
+meta_description: Production architecture guide for FastGPT share and embed flows, covering multi-source registration field conflicts, private deployment permission.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Source AI Platforms, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Unified Entry All-in-One AI Platforms

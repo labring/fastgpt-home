@@ -3,10 +3,11 @@ title: 学位授予与证书信息报送的进度记录与统计核对：HTTP �
 slug: /zh/industry/education-d006-c026-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 学位授予与证书信息报送｜接口调用·进度核对
-meta_description: 围绕学位授予与证书信息报送的进度记录与统计核对，说明HTTP 接口与外部系统的配置前提与核对动作，结合学位申请表、论文评阅书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学位授予证书报送HTTP接口进度核对与FastGPT参数权衡
+meta_description: 针对学位授予与证书信息报送中多源单据核对与HTTP接口假成功识别，剖析FastGPT工作流HTTP节点参数约束、分页幂等与日志排障路径，给出工程化验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学位授予与证书信息报送, 进度记录与统计核对, FastGPTHTTP接口集成, variables, Content-Type
 ---
 
 # 学位授予与证书信息报送的进度记录与统计核对：HTTP 接口

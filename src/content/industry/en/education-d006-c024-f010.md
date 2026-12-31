@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Graduate Admissions Interviews and 
 slug: /en/industry/education-d006-c024-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Citations | Progress
-meta_description: Graduate Admissions: review citations for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Admissions Records
+meta_description: Engineering guide to FastGPT quoteList provenance for graduate admissions records: cross-source document conflicts, similarity and quoteMaxToken.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Review Records, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Graduate Admissions Interviews and Selection: Track Progress and Check Statistics

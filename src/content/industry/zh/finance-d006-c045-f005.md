@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c045-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商用车投研知识库建设的多轮对话与提示词
-meta_description: 商用车投研知识库建设的多轮对话与提示词：商用车投研知识库建设的多轮对话与提示词，涵盖配置与验证建议
-keywords: 商用车、投研知识库建设与治理、多轮对话与提示词
+meta_title: 商用车投研知识库建设治理：FastGPT多轮对话编排
+meta_description: 围绕工信部公告、协会月报、上牌溯源与TMS台账，解析跨页表头、口径冲突及废止条款治理，结合FastGPTchatId记忆截取与variables主键固化给出排障验证路径。
+keywords: FastGPT, 商用车, 投研知识库建设与治理, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

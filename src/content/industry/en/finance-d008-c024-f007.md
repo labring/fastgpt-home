@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c024-f007
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Agrochemical Product Intelligent
-meta_description: Workflow Orchestration for Agrochemical Product Intelligent Due Diligence Reports
+meta_title: FastGPT Workflow Orchestration: Enterprise Architecture Guid
+meta_description: Production-grade FastGPT workflow design for agrochemical due diligence, covering cross-page document parsing, DAG scheduling, field validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Agrochemical Due Diligence Report Automation, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Agrochemical Product Intelligent Due Diligence Reports

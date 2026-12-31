@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Research Outcome Registration and I
 slug: /en/industry/education-d009-c061-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Citations | Multilingual
-meta_description: Research IP: review citations for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: Citation Provenance in FastGPT for IP and Research Records
+meta_description: Engineering guide for citation provenance in FastGPT knowledge retrieval: handling cross-source field conflicts, scanned seals, cross-page headers.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Terminology Processing in Research Output Registratio, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citations and Source Traceability for Research Outcome Registration and Intellectual Property: Handle Multilingual Materials and Terminology

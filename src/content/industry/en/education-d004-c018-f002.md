@@ -3,10 +3,11 @@ title: Context and Token Budgets for Undergraduate Curriculum Planning: Draft Ma
 slug: /en/industry/education-d004-c018-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Context & Tokens | Handover
-meta_description: Program Revision: review context & tokens for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Budgets for Curriculum Revision Pipelines
+meta_description: Token budget allocation across maxContext, quoteMaxToken, and maxResponse in FastGPT, with field-level constraints, log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Workflows in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Undergraduate Curriculum Planning: Draft Materials and Hand Over Responsibilities

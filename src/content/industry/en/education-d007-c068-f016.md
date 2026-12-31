@@ -3,10 +3,11 @@ title: Forms and User Interaction for Journal Review, Proofreading and Editorial
 slug: /en/industry/education-d007-c068-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Forms | Review
-meta_description: Journal Editing: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Review Traceability
+meta_description: Field conflicts across review sheets and proofs, FastGPT formInput suspension semantics, downstream validation constraints, and log-driven diagnosis.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Three-Stage Review and Proofreading Quality, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Journal Review, Proofreading and Editorial Quality: Trace Exceptions and Review Results

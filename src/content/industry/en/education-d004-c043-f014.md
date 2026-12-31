@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Training Provider Admissions and 
 slug: /en/industry/education-d004-c043-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Model Setup | Handover
-meta_description: Training Admissions: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Enrollment Consultation
+meta_description: Covers FastGPT model configuration in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Consultation Conversion, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Training Provider Admissions and Inquiry Follow-Up: Draft Materials and Hand Over Responsibilities

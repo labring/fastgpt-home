@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Kindergarten Healthcare and Meal Manag
 slug: /en/industry/education-d001-c003-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Reranking | Evidence
-meta_description: Child Health and Meals: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Retrieval and ReRank for Health Records
+meta_description: FastGPT hybrid retrieval and ReRank for kindergarten health records: field conflicts, precision-latency trade-offs, parameter constraints, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Dietary Records, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Kindergarten Healthcare and Meal Management: Find Supporting Evidence

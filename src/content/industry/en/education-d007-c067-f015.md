@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Peer Review Organization: Trace Exceptions a
 slug: /en/industry/education-d007-c067-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Retrieval | Review
-meta_description: Peer Review: review retrieval for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Peer Review Retrieval: Anomaly Trace & Review
+meta_description: Engineering guide for peer review anomaly traceability using FastGPT: cross-table field conflicts, heterogeneous documents, multi-path recall parameters.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Peer Review Organization: Trace Exceptions and Review Results

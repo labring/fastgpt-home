@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Training Provider Admissions and Inquiry Fol
 slug: /en/industry/education-d010-c043-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Retrieval | Operations
-meta_description: Training Admissions: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Enrollment Advisory: Deployment Guide
+meta_description: Covers FastGPT rag retrieval for Enrollment Advisory, detailing searchMode and usingReRank trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Advisory, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Training Provider Admissions and Inquiry Follow-Up: Coordinate Operations and Application Handover

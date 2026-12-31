@@ -3,10 +3,11 @@ title: 本科培养方案修订的多语资料与术语处理：引用来源与�
 slug: /zh/industry/education-d009-c018-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 本科培养方案修订｜引用溯源·多语术语
-meta_description: 围绕本科培养方案修订的多语资料与术语处理，说明引用来源与溯源的配置前提与核对动作，结合培养方案、课程大纲确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科培养方案修订多语资料术语处理：FastGPT引用溯源
+meta_description: 聚焦培养方案修订中课程矩阵与学分结构的多语资料溯源，剖析FastGPT检索节点quoteList输出与quoteMaxToken裁剪的工程权衡，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科培养方案修订, 多语资料与术语处理, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 本科培养方案修订的多语资料与术语处理：引用来源与溯源

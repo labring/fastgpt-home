@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c056-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding of Household Goods Yield Rates
-meta_description: Sharing and Embedding of Household Goods Yield Rates
+meta_title: FastGPT Architecture Guide: Home Goods Yield Rate Report
+meta_description: Production-grade FastGPT architecture guidance for home goods yield rate report sharing, covering multi-source data alignment, unauthenticated access.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Architecture Guide, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding of Household Goods Yield Rates

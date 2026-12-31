@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Student Awards, Financial Aid and Hardship A
 slug: /en/industry/education-d003-c022-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Retrieval | Intake
-meta_description: Student Financial Aid: review retrieval for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Student Aid Q&A Pipelines
+meta_description: Retrieval architecture for student aid Q&A on FastGPT: cross-table field conflicts, hybrid search tuning, RRF merge, rerank filtering, token budgets.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid, Loan, and Hardship Determination Q&A, FastGPT RAG Retrieval, quoteList, searchMode, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Student Awards, Financial Aid and Hardship Assessment: Handle Questions and Collect Missing Information

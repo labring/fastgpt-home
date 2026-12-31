@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Adult College Entrance Applicatio
 slug: /en/industry/education-d009-c055-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Model Setup | Multilingual
-meta_description: Adult Admissions: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Configuration for Multilingual Records
+meta_description: Field conflicts across registration forms and admission rosters constrain FastGPT model binding: context budgets, index rebuilds, reranker isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Records and Terminology in Adult Higher, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Adult College Entrance Applications and Admissions: Handle Multilingual Materials and Terminology

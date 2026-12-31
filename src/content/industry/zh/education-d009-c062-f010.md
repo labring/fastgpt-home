@@ -3,10 +3,11 @@ title: 科研伦理审查的多语资料与术语处理：引用来源与溯源
 slug: /zh/industry/education-d009-c062-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 科研伦理审查｜引用溯源·多语术语
-meta_description: 围绕科研伦理审查的多语资料与术语处理，说明引用来源与溯源的配置前提与核对动作，结合伦理审查申请、知情同意书模板确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研伦理审查多语资料溯源：FastGPT引用数组与参数权衡
+meta_description: 针对伦理审查申请与知情同意书多语处理，剖析FastGPT检索节点quoteList输出机制与quoteMaxToken、limit参数配比，给出空引用阻断与日志核验的工程排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研伦理审查, 多语资料与术语处理, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 科研伦理审查的多语资料与术语处理：引用来源与溯源

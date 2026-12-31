@@ -3,10 +3,11 @@ title: 教师资格考试与认定的异常追溯与人工复核：表单与交�
 slug: /zh/industry/education-d007-c056-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜表单交互·异常追溯
-meta_description: 围绕教师资格考试与认定的异常追溯与人工复核，说明表单与交互的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 教师资格认定异常追溯表单交互设计与FastGPT参数边界
+meta_description: 教师资格认定涉及笔试面试成绩、普通话证书、体检表与无犯罪记录多源核验。本文剖析FastGPT表单节点formInput挂起恢复机制，详解表单与交互参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 异常追溯与人工复核, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 教师资格考试与认定的异常追溯与人工复核：表单与交互

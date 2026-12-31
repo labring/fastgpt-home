@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Self-Study Exam Records and Graduation Revie
 slug: /en/industry/education-d003-c054-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Retrieval | Intake
-meta_description: Self-Study Exams: review retrieval for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval for Exam Records and Graduation Audit
+meta_description: Engineering guide for FastGPT retrieval in self-taught exam Q&A: hybrid search, rerank budget, field conflicts, and log-based verification for graduation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Taught Examination Records and Graduation Audit Q&A, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Self-Study Exam Records and Graduation Review: Handle Questions and Collect Missing Information

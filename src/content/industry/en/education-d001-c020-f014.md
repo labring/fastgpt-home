@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Grade Entry and Credit Recognitio
 slug: /en/industry/education-d001-c020-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Model Setup | Evidence
-meta_description: Grades and Credits: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Grade and Credit Evidence Query Architecture
+meta_description: FastGPT model integration for grade entry and credit recognition: context budgeting, tool-call fidelity, channel isolation, and log-based regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition Evidence Queries, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Grade Entry and Credit Recognition: Find Supporting Evidence

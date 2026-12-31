@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c035-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 医美营销内容的工具调用与插件
-meta_description: 医美营销内容的工具调用与插件：医美营销内容的工具调用与插件，涵盖配置与验证建议。
-keywords: 医美、营销内容与获客、工具调用与插件
+meta_title: 医美营销内容获客：FastGPT工具调用插件
+meta_description: 围绕临床日志、备案文件、白皮书与舆情数据的非标冲突，拆解FastGPT工具调用、动态鉴权、沙盒插件边界及日志排障验证方法，详解工具调用与插件参数约束与日志核验路径。
+keywords: FastGPT, 医美, 营销内容与获客, FastGPT工具调用插件, functionCall, variables
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

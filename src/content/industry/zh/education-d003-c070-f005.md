@@ -3,10 +3,11 @@ title: 学术期刊经营合作管理的问答受理与缺项补问：多轮对�
 slug: /zh/industry/education-d003-c070-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊经营合作管理｜多轮对话·缺项补问
-meta_description: 围绕学术期刊经营合作管理的问答受理与缺项补问，说明多轮对话与提示词的配置前提与核对动作，结合经营合作协议、广告审查表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术期刊经营合作管理：问答受理缺项多轮对话编排
+meta_description: 拆解经营合作协议与广告审查表跨表冲突，用FastGPT记忆轮数截取与variables固化合同号，剖析多轮指代消解与上下文污染权衡，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊经营合作管理, 问答受理与缺项补问, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 学术期刊经营合作管理的问答受理与缺项补问：多轮对话与提示词

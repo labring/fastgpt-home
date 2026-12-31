@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Research Ethics Review: Track P
 slug: /en/industry/education-d006-c062-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Chat Records | Progress
-meta_description: Research Ethics: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Log Auditing for Ethics Review
+meta_description: Field conflicts across ethics review documents, FastGPT conversation log pagination semantics, and runtime verification of knowledge chunk snapshots.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Ethics Review Progress Auditing, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Research Ethics Review: Track Progress and Check Statistics

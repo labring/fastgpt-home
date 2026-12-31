@@ -3,10 +3,11 @@ title: Workflow Orchestration for Self-Funded Study Abroad Application Services:
 slug: /en/industry/education-d004-c046-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Workflows | Handover
-meta_description: Study Abroad Services: review workflows for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Study Abroad Handover
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Funded Study Abroad Application Services, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Self-Funded Study Abroad Application Services: Draft Materials and Hand Over Responsibilities

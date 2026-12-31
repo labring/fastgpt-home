@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Enterprise Employee Skills Assessment: Track P
 slug: /en/industry/education-d006-c035-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Tool Calls | Progress
-meta_description: Employee Skills: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for Evaluation Audit Workflows
+meta_description: Cross-table parsing conflicts, functionCall parameter locking, plugin sandbox limits, and log-driven regression verification for FastGPT evaluation audit.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise skills Evaluation Audits in FastGPT, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Enterprise Employee Skills Assessment: Track Progress and Check Statistics

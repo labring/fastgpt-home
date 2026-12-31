@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的异常追溯与人工复核：HTTP �
 slug: /zh/industry/education-d007-c049-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜接口调用·异常追溯
-meta_description: 围绕国际学生招生与学籍管理的异常追溯与人工复核，说明HTTP 接口与外部系统的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国际学生招生与学：HTTP接口集成实操
+meta_description: 聚焦国际学生招生与学籍管理异常追溯，拆解录取通知书、签证申请表与学籍异动表的跨系统核对冲突，详述FastGPT HTTP节点参数约束、假成功识别与分页幂等防重。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 异常追溯与人工复核, FastGPTHTTP接口集成, responseData, variables
 ---
 
 # 国际学生招生与学籍管理的异常追溯与人工复核：HTTP 接口

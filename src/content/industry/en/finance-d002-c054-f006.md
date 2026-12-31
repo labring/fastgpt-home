@@ -4,11 +4,12 @@ slug: /en/industry/finance-d002-c054-f006
 page_type: Industry scenario page
 article_section: Unified AI Platform and Multi-App Orchestration
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Multi-App Routing
-meta_description: Conversation Logs and Auditing for Multi-App Routing Unified AI Platform
+meta_title: FastGPT Multi-Application Routing: Conversation Logging
+meta_description: Covers FastGPT chat log auditing for Multi-Application Routing, detailing chatId and detail trade-offs, deployment boundaries, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Application Routing, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Multi-App Routing Unified AI Platform

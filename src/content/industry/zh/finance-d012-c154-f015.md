@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c154-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 饰品营销内容的部署与升级
-meta_description: 饰品营销内容的部署与升级：饰品营销内容的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 饰品、营销内容与获客、部署与升级
+meta_title: 饰品营销内容多源单据治理与FastGPT私有化部署升级实战
+meta_description: 围绕贵金属报价、新品公告、电商SKU与专利文档的材质口径冲突，拆解FastGPT v4.18.0私有化镜像对齐、OpenSandbox迁移、停机顺序与日志回归核验路径。
+keywords: FastGPT, 饰品, 营销内容与获客, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

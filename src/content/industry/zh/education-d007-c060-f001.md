@@ -3,10 +3,11 @@ title: 科研项目年度进展与验收的异常追溯与人工复核：HTTP �
 slug: /zh/industry/education-d007-c060-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目年度进展与验收｜接口调用·异常追溯
-meta_description: 围绕科研项目年度进展与验收的异常追溯与人工复核，说明HTTP 接口与外部系统的配置前提与核对动作，结合年度进展报告、中期检查材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目年度进展：HTTP接口集成实操
+meta_description: 科研项目年度进展与验收的异常追溯与人工复核，聚焦HTTP接口与外部系统集成。剖析FastGPT多源异构单据核对、假成功识别、分页幂等与超时权衡，提供日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目年度进展与验收, 异常追溯与人工复核, FastGPTHTTP接口集成, responseData, variables
 ---
 
 # 科研项目年度进展与验收的异常追溯与人工复核：HTTP 接口

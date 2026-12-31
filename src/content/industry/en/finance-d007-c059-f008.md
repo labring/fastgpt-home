@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c059-f008
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Industrial Metal Yields
-meta_description: Tool Calling and Plugins for Industrial Metal Yields
+meta_title: FastGPT Tool Calling & Plugins for Industrial Metals Yield
+meta_description: Hardening FastGPT workflows for industrial metals yield reports: resolve grade mismatches, lock functionCall triggers, isolate sandbox auth.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Metals Yield Reporting, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Industrial Metal Yields

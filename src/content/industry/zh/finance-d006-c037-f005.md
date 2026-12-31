@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c037-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 卫星通信投研知识库建设的多轮对话与提示词
-meta_description: 卫星通信投研知识库建设的多轮对话与提示词：卫星通信投研知识库建设的多轮对话与提示词，涵盖配置与验证建议
-keywords: 卫星通信、投研知识库建设与治理、多轮对话与提示词
+meta_title: 卫星通信投研知识库建设治理：FastGPT多轮对话编排
+meta_description: 围绕星历表、运营商报告、频段文件与链路测试单据冲突，拆解FastGPT记忆截取、变量固化与提示词装配权衡，给出日志核验与回归验证路径。
+keywords: FastGPT, 卫星通信, 投研知识库建设与治理, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

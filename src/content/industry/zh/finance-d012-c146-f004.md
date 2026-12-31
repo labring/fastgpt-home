@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c146-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通用设备营销内容的向量模型与索引
-meta_description: 通用设备营销内容的向量模型与索引：通用设备营销内容的向量模型与索引，涵盖配置与验证建议
-keywords: 通用设备、营销内容与获客、向量模型与索引
+meta_title: 通用设备营销内容获客：FastGPT向量索引
+meta_description: 面向设备研报、产品文档、运维日志、专利与报价单，解析型号单位冲突、扫描件脏数据下的FastGPT分块、向量索引权衡及故障核验路径。
+keywords: FastGPT, 通用设备, 营销内容与获客, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

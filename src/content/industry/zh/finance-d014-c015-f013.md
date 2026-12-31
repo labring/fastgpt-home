@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c015-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 储能财报分析的知识库检索与召回
-meta_description: 储能财报分析的知识库检索与召回：储能财报分析的知识库检索与召回，涵盖配置与验证建议
-keywords: 储能、财报分析与报告生成、知识库检索与召回
+meta_title: 储能财报分析报告生成：FastGPT知识库召回
+meta_description: 围绕电芯测试报告、运维日志、可研与政策文件，解析扫描件错行、单位基准冲突及废止条款召回风险，落地FastGPT检索参数权衡与报文级排障验证。
+keywords: FastGPT, 储能, 财报分析与报告生成, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的授权访问与对外服务：多轮�
 slug: /zh/industry/education-d008-c049-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜多轮对话·授权访问
-meta_description: 围绕国际学生招生与学籍管理的授权访问与对外服务，说明多轮对话与提示词的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国际学生招生与学：多轮对话编排实操
+meta_description: 国际学生招生学籍管理中，录取通知书与签证申请表跨表字段冲突、扫描印章与历史条款非标格式易致多轮对话污染。FastGPT记忆轮数截取与variables固化主键的权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 授权访问与对外服务, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 国际学生招生与学籍管理的授权访问与对外服务：多轮对话与提示词

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c125-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航天装备投研知识库建设的部署与升级
-meta_description: 航天装备投研知识库建设的部署与升级：航天装备投研知识库建设的部署与升级，涵盖配置与验证建议
-keywords: 航天装备、投研知识库建设与治理、部署与升级
+meta_title: 航天装备投研知识库建设治理：FastGPT私有部署升级
+meta_description: 围绕航天研报、院所披露、发射通报、标准规范与试验报告，解析FastGPT私有化部署、版本镜像对齐、迁移顺序、数据冲突核验及升级回滚排障方法，详解部署与升级参数约束与日志核验路径。
+keywords: FastGPT, 航天装备, 投研知识库建设与治理, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

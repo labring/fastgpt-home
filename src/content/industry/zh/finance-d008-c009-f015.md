@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c009-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 产业园区智能尽调报告的部署与升级
-meta_description: 产业园区智能尽调报告的部署与升级：产业园区智能尽调报告的部署与升级，涵盖配置与验证建议
-keywords: 产业园区、智能尽调报告、部署与升级
+meta_title: 产业园区智能尽调报告：FastGPT私有部署升级
+meta_description: 围绕招商台账、入驻企业清单、政策文件、运营月报与土地公示的字段冲突，剖析FastGPT在OpenSandbox与fastAgent上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 产业园区, 智能尽调报告, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

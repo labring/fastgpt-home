@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c004-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专用设备融资日报的引用来源与溯源
-meta_description: 专用设备融资日报的引用来源与溯源：专用设备融资日报的引用来源与溯源，涵盖配置与验证建议
-keywords: 专用设备、融资日报、引用来源与溯源
+meta_title: 专用设备融资日报：FastGPT引用溯源
+meta_description: 围绕厂商白皮书、监管检测报告、第三方测试报告与协会标准，解析跨页表头、印章遮挡、型号命名及版本时效冲突下的FastGPT引用数组、截断与条数权衡和日志核验。
+keywords: FastGPT, 专用设备, 融资日报, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

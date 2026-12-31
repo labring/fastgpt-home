@@ -3,10 +3,11 @@ title: Workflow Orchestration for Journal Publication Licensing and Annual Verif
 slug: /en/industry/education-d009-c069-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Workflows | Multilingual
-meta_description: Journal Licensing: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration: Enterprise Architecture Guid
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing selectResult constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Orchestrating Multilingual Journal Publishing License and, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Journal Publication Licensing and Annual Verification: Handle Multilingual Materials and Terminology

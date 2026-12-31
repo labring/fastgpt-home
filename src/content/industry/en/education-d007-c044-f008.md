@@ -3,10 +3,11 @@ title: Workflow Orchestration for Training Provider Scheduling and Lesson Record
 slug: /en/industry/education-d007-c044-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Workflows | Review
-meta_description: Training Schedules: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow for Course Scheduling Exception Tracing
+meta_description: FastGPT workflow orchestrates exception tracing across heterogeneous course scheduling documents. Addresses field conflicts, dirty data.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Consumption in Training Institutions, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Training Provider Scheduling and Lesson Records: Trace Exceptions and Review Results

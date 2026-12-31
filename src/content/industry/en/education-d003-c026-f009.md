@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Degree Awards and Certificate Information Repo
 slug: /en/industry/education-d003-c026-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Tool Calls | Intake
-meta_description: Degree Certificates: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calls for Degree Conferral Q&A Intake
+meta_description: FastGPT workflow design for degree conferral Q&A: required-key enforcement, toolChoice scoping, variables injection, OpenSandbox limits, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral Q&A Intake and Missing-Field Follow-Up, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Degree Awards and Certificate Information Reporting: Handle Questions and Collect Missing Information

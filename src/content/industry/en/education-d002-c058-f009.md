@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Research Project Task Agreement Signing: Compa
 slug: /en/industry/education-d002-c058-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Tool Calls | Checks
-meta_description: Research Agreements: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Grant Task-Book Reconciliation
+meta_description: Field misalignment, OCR drift, and seal occlusion in grant task-book reconciliation, plus FastGPT tool-calling constraints, sandbox limits, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grant Task-Book Material Reconciliation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Research Project Task Agreement Signing: Compare Documents and Locate Differences

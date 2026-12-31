@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Adult College Entrance Applications and Admi
 slug: /en/industry/education-d001-c055-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Retrieval | Evidence
-meta_description: Adult Admissions: review retrieval for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for Adult Higher Education Enrollment
+meta_description: Field conflicts, OCR noise, and deprecated clauses degrade recall in FastGPT knowledge bases. Covers searchMode routing, similarity thresholds.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Higher Education Enrollment Knowledge Bases, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Adult College Entrance Applications and Admissions: Find Supporting Evidence

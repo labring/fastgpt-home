@@ -3,10 +3,11 @@ title: 幼儿园保育一日生活管理的材料起草与责任交接：模型�
 slug: /zh/industry/education-d004-c001-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园保育一日生活管理｜模型配置·起草交接
-meta_description: 围绕幼儿园保育一日生活管理的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合一日生活安排表、晨午检记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园保育一日生：模型接入配置实操
+meta_description: 聚焦晨午检与交接班记录跨表冲突，剖析FastGPT五类模型绑定与maxContext、toolChoice参数制约，给出私有化部署下日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园保育一日生活管理, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 幼儿园保育一日生活管理的材料起草与责任交接：模型接入与配置

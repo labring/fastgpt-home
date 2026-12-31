@@ -3,10 +3,11 @@ title: Workflow Orchestration for Corporate Compliance and Safety Training: Find
 slug: /en/industry/education-d001-c041-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Workflows | Evidence
-meta_description: Compliance Training: review workflows for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Compliance Evidence Retrieval Workflow Architecture
+meta_description: Engineering guide to FastGPT DAG workflows for compliance training evidence retrieval: cross-table field conflicts, type contracts, deterministic routing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Evidence Retrieval Workflows in FastGPT, FastGPT Workflow Orchestration, variables, responseData, enterprise RAG
 ---
 
 # Workflow Orchestration for Corporate Compliance and Safety Training: Find Supporting Evidence

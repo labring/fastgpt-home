@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for University Laboratory Safety Classification: H
 slug: /en/industry/education-d003-c064-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Tool Calls | Intake
-meta_description: Lab Safety Categories: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Lab Safety Risk Intake
+meta_description: Covers FastGPT tool calling & plugins in enterprise workloads, detailing functionCall constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Safety Risk Classification Intake, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for University Laboratory Safety Classification: Handle Questions and Collect Missing Information

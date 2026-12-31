@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的资料版本与变更维护：�
 slug: /zh/industry/education-d005-c027-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜向量索引·版本维护
-meta_description: 围绕高校就业签约与毕业去向统计的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校就业签约与毕：向量索引实操
+meta_description: 围绕就业协议书与毕业去向登记表的版本变更，拆解FastGPT分块粒度、多向量映射与重建索引窗口期盲区，给出日志核验与回归验证路径，详解向量模型与索引参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 资料版本与变更维护, FastGPT向量索引, defaultToken, maxToken
 ---
 
 # 高校就业签约与毕业去向统计的资料版本与变更维护：向量索引

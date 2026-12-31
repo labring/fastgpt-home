@@ -3,10 +3,11 @@ title: Workflow Orchestration for Undergraduate Program Establishment and Adjust
 slug: /en/industry/education-d001-c017-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Workflows | Evidence
-meta_description: Undergraduate Programs: review workflows for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT DAG Orchestration for Program Approval Workflows
+meta_description: FastGPT workflow design for program approval: version anchoring, variables type contracts, deterministic branch routing, and log-based regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Approval, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Undergraduate Program Establishment and Adjustment: Find Supporting Evidence

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Peer Review Organization: Coordinate Operati
 slug: /en/industry/education-d010-c067-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Retrieval | Operations
-meta_description: Peer Review: review retrieval for operational handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval for Peer Review Handover
+meta_description: Heterogeneous peer review documents stress FastGPT retrieval: cross-table field conflicts, OCR chunk drift, and recall budget trade-offs across searchMode.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Deployment Handover, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Peer Review Organization: Coordinate Operations and Application Handover

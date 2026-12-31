@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c057-f001
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Small Home
-meta_description: HTTP Interfaces and External Systems for Small Home Appliance Yield Rate Reporting
+meta_title: FastGPT HTTP API Integration for Small Appliance Yield
+meta_description: Production-grade FastGPT workflow HTTP node guidance for small appliance yield analytics, covering multi-source data conflict risks, call boundary.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Small Appliance Yield Analytics, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Small Home Appliance Yield Rate Reporting

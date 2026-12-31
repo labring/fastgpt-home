@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Off-Campus Training Registration and Complianc
 slug: /en/industry/education-d002-c045-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Tool Calls | Checks
-meta_description: Training Compliance: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Compliance Filing Verification
+meta_description: Architecture guide for FastGPT tool-calling workflows that reconcile training compliance filings: parameter constraints, sandbox plugins, log-based fault.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Filing Verification and Discrepancy Localization, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Off-Campus Training Registration and Compliance: Compare Documents and Locate Differences

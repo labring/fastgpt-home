@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的材料起草与责任交接：知识库�
 slug: /zh/industry/education-d004-c022-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜知识检索·起草交接
-meta_description: 围绕学生奖助贷与困难认定的材料起草与责任交接，说明知识库检索与召回的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生奖助贷与困难认定：材料起草责任知识库召回
+meta_description: 聚焦家庭经济困难认定表与贷款回执的跨系统字段冲突，拆解FastGPT混合检索中searchMode、similarity与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 材料起草与责任交接, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 学生奖助贷与困难认定的材料起草与责任交接：知识库检索与召回

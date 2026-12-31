@@ -3,10 +3,11 @@ title: Context and Token Budgets for Public Vocational Skills Level Assessment: 
 slug: /en/industry/education-d002-c034-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Context & Tokens | Checks
-meta_description: Skills Certification: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context & Token Budget for Vocational skills
+meta_description: Field conflicts across heterogeneous evaluation documents, FastGPT context window parameter trade-offs, and log-driven verification of truncation and scope.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Evaluation Material Reconciliation in FastGPT, FastGPT Context & Token Budget, maxContext, messages, enterprise RAG
 ---
 
 # Context and Token Budgets for Public Vocational Skills Level Assessment: Compare Documents and Locate Differences

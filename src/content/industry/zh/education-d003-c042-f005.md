@@ -3,10 +3,11 @@ title: 企业销售产品培训的问答受理与缺项补问：多轮对话与�
 slug: /zh/industry/education-d003-c042-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 企业销售产品培训｜多轮对话·缺项补问
-meta_description: 围绕企业销售产品培训的问答受理与缺项补问，说明多轮对话与提示词的配置前提与核对动作，结合产品手册、销售话术确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业销售产品培训问答受理缺项补问：FastGPT多轮对话编排
+meta_description: 拆解产品手册、话术与CRM字段冲突，用FastGPT记忆轮数截取与variables固化主键，剖析上下文污染与指代消解权衡，附日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业销售产品培训, 问答受理与缺项补问, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 企业销售产品培训的问答受理与缺项补问：多轮对话与提示词

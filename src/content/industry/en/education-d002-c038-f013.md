@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Continuing Education Training Hour Rec
 slug: /en/industry/education-d002-c038-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Permissions | Checks
-meta_description: Continuing Education: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Isolation for Continuing Education Hour Verification
+meta_description: Field-level conflicts and non-standard credentials in continuing education hour verification. FastGPT team space isolation, file-level authorization.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing Education Hour Verification, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Continuing Education Training Hour Recognition: Compare Documents and Locate Differences

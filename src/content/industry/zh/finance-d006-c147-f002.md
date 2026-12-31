@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c147-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 造纸投研知识库建设的上下文与 token
-meta_description: 造纸投研知识库建设的上下文与 token：造纸投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 造纸、投研知识库建设与治理、上下文与 token
+meta_title: 造纸投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕木浆报价扫描件、跨页行业表、财报纸种口径与环保政策条款，拆解FastGPT引用预算、历史消息和回复长度的截断边界，并给出日志核验方法。
+keywords: FastGPT, 造纸, 投研知识库建设与治理, FastGPT上下文与Token, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

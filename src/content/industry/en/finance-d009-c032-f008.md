@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c032-f008
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Chemical Raw Materials
-meta_description: Tool Calling and Plugins for Chemical Raw Materials Research Report Retrieval
+meta_title: FastGPT Tool Calling & Plugins for Chemical Raw Material
+meta_description: Production-grade FastGPT architecture guide for chemical raw material research retrieval, covering heterogeneous document reconciliation, functionCall tool.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chemical Raw Material Research Retrieval, FastGPT Tool Calling & Plugins, functionCall, Authorization, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Chemical Raw Materials Research Report Retrieval

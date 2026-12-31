@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c060-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工程咨询财报分析的向量模型与索引
-meta_description: 工程咨询财报分析的向量模型与索引：工程咨询财报分析的向量模型与索引，涵盖配置与验证建议
-keywords: 工程咨询、财报分析与报告生成、向量模型与索引
+meta_title: 工程咨询财报分析报告生成：FastGPT向量索引
+meta_description: 围绕可研报告、造价概预算、招投标台账与施工日志的非标冲突，拆解FastGPT分块、多向量映射与模型切换重建窗口，给出日志报文核验和回归路径。
+keywords: FastGPT, 工程咨询, 财报分析与报告生成, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

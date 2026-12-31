@@ -3,10 +3,11 @@ title: Context and Token Budgets for Off-Campus Training Registration and Compli
 slug: /en/industry/education-d002-c045-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Context & Tokens | Checks
-meta_description: Training Compliance: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Budgets for Compliance Filing Review
+meta_description: Covers FastGPT context & token budget in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Filing Review in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Off-Campus Training Registration and Compliance: Compare Documents and Locate Differences

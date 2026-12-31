@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for School Admissions and Enrollment Organi
 slug: /en/industry/education-d009-c008-f012
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Parsing | Multilingual
-meta_description: School Admissions: review parsing for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Enrollment Documents
+meta_description: Covers FastGPT document chunking in enterprise workloads, detailing indexing constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Enrollment Documents in FastGPT, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for School Admissions and Enrollment Organization: Handle Multilingual Materials and Terminology

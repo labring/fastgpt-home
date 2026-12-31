@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten Operations and Quality Self-Asses
 slug: /en/industry/education-d009-c006-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Workflows | Multilingual
-meta_description: Kindergarten Quality: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Multilingual
+meta_description: FastGPT field conflicts between self-assessment reports and remediation plans, DAG suspension and variable contracts, terminology routing constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Kindergarten Self-Assessment, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten Operations and Quality Self-Assessment: Handle Multilingual Materials and Terminology

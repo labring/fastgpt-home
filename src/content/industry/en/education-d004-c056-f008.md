@@ -3,10 +3,11 @@ title: Workflow Orchestration for Teacher Qualification Exams and Certification:
 slug: /en/industry/education-d004-c056-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Workflows | Handover
-meta_description: Teacher Qualifications: review workflows for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Teacher Certification
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing formInputResult constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Material Drafting and Responsibility Handove, FastGPT Workflow Orchestration, formInputResult, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Teacher Qualification Exams and Certification: Draft Materials and Hand Over Responsibilities

@@ -3,10 +3,11 @@ title: 实验室危化品采购与台账的问答受理与缺项补问：表单�
 slug: /zh/industry/education-d003-c065-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 实验室危化品采购与台账｜表单交互·缺项补问
-meta_description: 围绕实验室危化品采购与台账的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合危化品采购申请、领用登记确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT实验室危化品采购：表单交互编排实操
+meta_description: 拆解危化品采购申请与领用登记跨表冲突，剖析FastGPTformInput挂起恢复与formInputResult校验边界，给出代码沙盒正则与主数据查验的排障核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 实验室危化品采购与台账, 问答受理与缺项补问, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 实验室危化品采购与台账的问答受理与缺项补问：表单与交互

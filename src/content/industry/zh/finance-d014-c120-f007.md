@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c120-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 网络安全财报分析的工作流编排
-meta_description: 网络安全财报分析的工作流编排：网络安全财报分析的工作流编排，涵盖配置与验证建议。
-keywords: 网络安全、财报分析与报告生成、工作流编排
+meta_title: 网络安全财报分析报告生成：FastGPT工作流编排
+meta_description: 围绕CVE详情、威胁情报告警、流量日志与厂商公告的字段冲突，拆解FastGPT DAG编排、variables契约、交互分支挂起及OpenSandbox执行边界。
+keywords: FastGPT, 网络安全, 财报分析与报告生成, FastGPT工作流编排, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

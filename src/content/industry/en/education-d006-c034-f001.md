@@ -3,10 +3,11 @@ title: HTTP Integrations for Public Vocational Skills Level Assessment: Track Pr
 slug: /en/industry/education-d006-c034-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | HTTP | Progress
-meta_description: Skills Certification: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP API Integration for Vocational skills Level
+meta_description: FastGPT HTTP node for vocational certification data reporting: field conflicts, parameter constraints, component-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Level Certification Social Evaluation, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Public Vocational Skills Level Assessment: Track Progress and Check Statistics

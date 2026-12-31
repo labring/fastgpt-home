@@ -3,10 +3,11 @@ title: 同行评议组织的部署运维与应用交接：工作流编排
 slug: /zh/industry/education-d010-c067-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜工作流·运维交接
-meta_description: 围绕同行评议组织的部署运维与应用交接，说明工作流编排的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议工作流编排：FastGPT部署运维与应用交接
+meta_description: 聚焦审稿邀请与意见整合的单据冲突，拆解FastGPT工作流编排中variables类型契约、selectResult分支路由与responseData回写约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 部署运维与应用交接, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 同行评议组织的部署运维与应用交接：工作流编排

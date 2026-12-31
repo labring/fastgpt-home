@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c035-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 医美融资日报的向量模型与索引
-meta_description: 医美融资日报的向量模型与索引：医美融资日报的向量模型与索引，涵盖配置与验证建议。
-keywords: 医美、融资日报、向量模型与索引
+meta_title: 医美融资日报：FastGPT向量索引
+meta_description: 聚焦医美临床日志、合规备案、白皮书、舆情与耗材参数的非标冲突，拆解FastGPT分块、向量库映射与模型切换窗口，给出索引状态核验和融资日报回归方法。
+keywords: FastGPT, 医美, 融资日报, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

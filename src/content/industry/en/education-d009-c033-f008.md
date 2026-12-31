@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational College Skills Competition Organiza
 slug: /en/industry/education-d009-c033-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Workflows | Multilingual
-meta_description: Skills Competitions: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Multilingual
+meta_description: Field-level normalization and conflict flagging in FastGPT DAG workflows for heterogeneous competition regulations, scoring sheets.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Competition Documents and Terminology Processing, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational College Skills Competition Organization: Handle Multilingual Materials and Terminology

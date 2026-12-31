@@ -3,10 +3,11 @@ title: 幼儿园安全防护与应急演练的异常追溯与人工复核：检�
 slug: /zh/industry/education-d007-c005-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园安全防护与应急演练｜知识检索·异常追溯
-meta_description: 围绕幼儿园安全防护与应急演练的异常追溯与人工复核，说明知识库检索与召回的配置前提与核对动作，结合安全隐患排查表、应急预案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园安全防护与：知识库召回实操
+meta_description: 针对幼儿园安全隐患排查表、演练记录与门禁检查的跨单据冲突，拆解FastGPT多路召回中searchMode、similarity，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园安全防护与应急演练, 异常追溯与人工复核, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 幼儿园安全防护与应急演练的异常追溯与人工复核：检索召回

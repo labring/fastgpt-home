@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c007-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 乳制品收益率的分享与嵌入
-meta_description: 乳制品收益率的分享与嵌入：乳制品收益率的分享与嵌入，涵盖配置与验证建议。。。。。
-keywords: 乳制品、收益率与行情日报播报、分享与嵌入
+meta_title: 乳制品收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 围绕产销月报、乳企财报、质检报告、现货报价与零售监测，说明FastGPT免登录分享、iframe嵌入、SSO回调、引用下载控制及QPM排障验证。
+keywords: FastGPT, 乳制品, 收益率与行情日报播报, FastGPT分享与嵌入, shareId, customUid
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

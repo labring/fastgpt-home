@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for School Teacher Training Credits
 slug: /en/industry/education-d007-c013-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Chat Records | Review
-meta_description: Teacher Credits: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Log Audit for Training Credit Review
+meta_description: Field conflicts and dirty data in credit recognition tables, chatId pagination constraints, detail citation tracing, and regression checks for FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for School Teacher Training Credits: Trace Exceptions and Review Results

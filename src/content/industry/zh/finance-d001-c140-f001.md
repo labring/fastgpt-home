@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d001-c140-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 资金来源KYC 的HTTP 接口与外部系统
-meta_description: 资金来源KYC 的HTTP 接口与外部系统：资金来源KYC 的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 资金来源、KYC 与反洗钱资料核验、HTTP 接口与外部系统
+meta_title: FastGPT资金来源：KYC 反洗HTTP接口集成
+meta_description: 围绕银行流水、纳税证明、资产权属与交易合同，拆解FastGPT工作流HTTP节点对接外部系统的鉴权、变量绑定、分页幂等、假成功识别及报文排障验证。
+keywords: FastGPT, 资金来源, KYC 与反洗钱资料核验, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

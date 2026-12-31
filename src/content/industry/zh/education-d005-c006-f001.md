@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的资料版本与变更维护：HTTP
 slug: /zh/industry/education-d005-c006-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜接口调用·版本维护
-meta_description: 围绕幼儿园办园行为与质量自评的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园办园行为与：HTTP接口集成实操
+meta_description: 聚焦自评报告与整改计划跨系统同步，剖析FastGPTHTTP节点variables绑定、responseData假成功识别、分页幂等与日志排障，给出可回归的工程约束与报文核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 资料版本与变更维护, FastGPTHTTP接口集成, variables, Content-Type
 ---
 
 # 幼儿园办园行为与质量自评的资料版本与变更维护：HTTP 接口

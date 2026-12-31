@@ -4,11 +4,12 @@ slug: /zh/guide/document-agent-data-isolation-and-branching
 page_type: hub
 source: https://doc.fastgpt.cn/guide/build/workflow/nodes/dataset_search
 source_type: 深度场景内容
-meta_title: 多部门复用资料隔离与流程分支入口
-meta_description: 从单一文档智能体扩展到多部门复用，按归属部门与证据形态拆分检索范围，按问题意图分流制度答复、工单查询或人工补充，权限在知识库选择、标签过滤与接口鉴权三层收口。
+meta_title: FastGPT多部门文档智能体资料隔离与分支入口
+meta_description: 指导企业将单一FastGPT文档智能体扩展为多部门复用架构，结合teamId协作者权限、集合标签过滤与工作流条件分支，阻断跨部门资料串用并固定输出栏目。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-hub-02","article_id":"W22-hub-02-zh","language":"zh","content_type":"hub","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"document-agent-data-isolation-and-branching","source_file":"聚合导航-W22/中文/W22-hub-02-zh.md","sha256":"16f096aa88911fc6b12012bacb2015c9a017343f95e5f859b9d741985367e987","meta_title":"多部门复用资料隔离与流程分支入口","meta_description":"从单一文档智能体扩展到多部门复用，按归属部门与证据形态拆分检索范围，按问题意图分流制度答复、工单查询或人工补充，权限在知识库选择、标签过滤与接口鉴权三层收口。"},"editorial_notes":["**来源说明**：本文《从单一文档智能体扩展到多部门复用的资料隔离与流程分支入口》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 多部门智能体复用, 知识库权限隔离, teamId, 集合标签过滤, 工作流条件分支
 ---
 
 # 从单一文档智能体扩展到多部门复用的资料隔离与流程分支入口

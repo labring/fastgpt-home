@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Foreign Teacher Recruitment and Course Schedul
 slug: /en/industry/education-d003-c050-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Tool Calls | Intake
-meta_description: Foreign Teachers: review tool calls for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Invocation for Faculty Appointment Intake
+meta_description: Field conflicts across appointment contracts, work permits, and course schedules, plus FastGPT toolChoice, variables, and OpenSandbox constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Faculty Appointment and Course Scheduling Intake, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Foreign Teacher Recruitment and Course Scheduling: Handle Questions and Collect Missing Information

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c050-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 塑料橡胶研报检索的模型接入与配置
-meta_description: 塑料橡胶研报检索的模型接入与配置：塑料橡胶研报检索的模型接入与配置，涵盖配置与验证建议
-keywords: 塑料橡胶、研报检索与问答、模型接入与配置
+meta_title: 塑料橡胶研报检索问答：FastGPT模型接入配置
+meta_description: 围绕交割表、协会研报、现货报价、海关统计与财报，拆解跨页表头、别名混排、时序错配下的FastGPT五类模型绑定、参数权衡、向量重建与日志排障。
+keywords: FastGPT, 塑料橡胶, 研报检索与问答, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

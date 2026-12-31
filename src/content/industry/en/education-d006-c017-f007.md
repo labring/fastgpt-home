@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Undergraduate Program Establish
 slug: /en/industry/education-d006-c017-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Chat Records | Progress
-meta_description: Undergraduate Programs: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Program Setup: Verification Guide
+meta_description: Engineering guide for FastGPT audit logs in undergraduate program setup: cross-document field conflicts, pagination constraints, traceability fields.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Setup and Dynamic Adjustment, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Undergraduate Program Establishment and Adjustment: Track Progress and Check Statistics

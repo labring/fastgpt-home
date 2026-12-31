@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c007-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 乳制品财报分析的引用来源与溯源
-meta_description: 乳制品财报分析的引用来源与溯源：乳制品财报分析的引用来源与溯源，涵盖配置与验证建议
-keywords: 乳制品、财报分析与报告生成、引用来源与溯源
+meta_title: 乳制品财报分析报告生成：FastGPT引用溯源
+meta_description: 围绕乳企财报、质检报告、协会产销表与零售监测数据，拆解单位混用、批次错配及时序错位，结合FastGPT引用数组、裁剪额度与条数过滤权衡，给出日志核验与回归方案。
+keywords: FastGPT, 乳制品, 财报分析与报告生成, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

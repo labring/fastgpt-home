@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c121-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 耐火材料智能尽调报告的引用来源与溯源
-meta_description: 耐火材料智能尽调报告的引用来源与溯源：耐火材料智能尽调报告的引用来源与溯源，涵盖配置与验证建议
-keywords: 耐火材料、智能尽调报告、引用来源与溯源
+meta_title: 耐火材料智能尽调报告：FastGPT引用溯源
+meta_description: 围绕质检报告跨页表头、牌号混写、工况时序错位与标准版本并存，拆解FastGPT引用数组、裁剪令牌与条数配比，并给出空引用阻断、日志报文核验及回归方法。
+keywords: FastGPT, 耐火材料, 智能尽调报告, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

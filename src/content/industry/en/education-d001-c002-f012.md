@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Kindergarten Play Activity Organization
 slug: /en/industry/education-d001-c002-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Parsing | Evidence
-meta_description: Kindergarten Play: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Document Chunking for Kindergarten Game-Activity
+meta_description: Non-standard kindergarten game-activity documents stress FastGPT parsing: chunkSize and chunkSplitter trade-offs, parsed to indexing to indexed state flow.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game-Activity Evidence Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Kindergarten Play Activity Organization: Find Supporting Evidence

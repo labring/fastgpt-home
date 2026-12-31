@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c144-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通信服务投研知识库建设的引用来源与溯源
-meta_description: 通信服务投研知识库建设的引用来源与溯源：通信服务投研知识库建设的引用来源与溯源，涵盖配置与验证建议
-keywords: 通信服务、投研知识库建设与治理、引用来源与溯源
+meta_title: 通信服务投研知识库建设治理：FastGPT引用溯源
+meta_description: 围绕运营商财报、协会标准、基站日志、频谱公告与白皮书，解析FastGPTquoteList溯源链路、quoteMaxToken与limit权衡及空引用阻断排障验证。
+keywords: FastGPT, 通信服务, 投研知识库建设与治理, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

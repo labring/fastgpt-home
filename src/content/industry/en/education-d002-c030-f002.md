@@ -3,10 +3,11 @@ title: Context and Token Budgets for Vocational School Student Internships: Comp
 slug: /en/industry/education-d002-c030-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Context & Tokens | Checks
-meta_description: Student Internships: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Token Budgeting for Internship Records
+meta_description: Field-level token budgeting for FastGPT reconciliation of internship agreements, logs, and assessments: quoteMaxToken, maxContext, maxResponse trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Internship Document Reconciliation in FastGPT, FastGPT Context & Token Budget, messages, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Vocational School Student Internships: Compare Documents and Locate Differences

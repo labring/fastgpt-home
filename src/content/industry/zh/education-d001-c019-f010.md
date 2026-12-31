@@ -3,10 +3,11 @@ title: 选课排课与教室资源调度的业务依据查询：引用来源与�
 slug: /zh/industry/education-d001-c019-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 选课排课与教室资源调度｜引用溯源·依据查询
-meta_description: 围绕选课排课与教室资源调度的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合开课计划、排课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 选课排课引用溯源：FastGPT参数权衡与单据核验
+meta_description: 面向教务排课场景，拆解FastGPT开课计划与教室台账的跨表冲突，说明quoteList为空时的阻断策略、quoteMaxToken与limit的配比边界，并给出日志定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 选课排课与教室资源调度, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 选课排课与教室资源调度的业务依据查询：引用来源与溯源

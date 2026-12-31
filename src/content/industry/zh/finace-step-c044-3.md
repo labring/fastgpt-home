@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c044-3
 page_type: 行业作业环节页
 article_section: 私募基金
 is_part_of: FastGPT 技术中心
-meta_title: 私募证券投资基金的核对交易、托管、净值及投资者披露：哪一部分能交给系统
-meta_description: 私募证券投资基金的核对交易、托管、净值及投资者披露：哪一部分能交给系统：私募证券投资基金的核对交易、托管、净值及投资者披露：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 私募证券投资基金、私募基金、环节3
+meta_title: FastGPT私募证券投资基金：核对交易、托工作流编排
+meta_description: 拆解私募基金合同费率冲突、净值跨页表头错位与托管时序差，用FastGPT DAG节点变量契约与交互分支状态机做确定性路由，附日志报文排障与回归验证。
+keywords: FastGPT, 私募证券投资基金, 核对交易、托管、净值及投资者披露, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

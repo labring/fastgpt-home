@@ -3,10 +3,11 @@ title: Workflow Orchestration for College Admissions and Application Placement: 
 slug: /en/industry/education-d003-c052-f008
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Workflows | Intake
-meta_description: College Admissions: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Admissions Filing
+meta_description: Admissions filing Q&A on FastGPT: cross-table plan and rule reconciliation, variables type contracts, interactive node suspension, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Filing Q&A, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for College Admissions and Application Placement: Handle Questions and Collect Missing Information

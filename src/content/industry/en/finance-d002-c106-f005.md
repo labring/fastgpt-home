@@ -4,11 +4,12 @@ slug: /en/industry/finance-d002-c106-f005
 page_type: Industry scenario page
 article_section: Unified AI Platform and Multi-App Orchestration
 is_part_of: FastGPT Tech Center
-meta_title: Usage Statistics: Multi-Turn Dialogue and Prompt
-meta_description: Usage Statistics: Multi-Turn Dialogue and Prompt Engineering for the All-in-One AI Platform
+meta_title: FastGPT Multi-Turn Prompts for Unified Usage Metering AI
+meta_description: Production engineering guide to FastGPT context handling, prompt assembly, and runtime verification for usage metering, billing reconciliation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Unified Usage Metering AI Platforms, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Usage Statistics: Multi-Turn Dialogue and Prompt Engineering for the All-in-One AI Platform

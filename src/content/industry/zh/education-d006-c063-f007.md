@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的进度记录与统计核对：对话日�
 slug: /zh/industry/education-d006-c063-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜会话记录·进度核对
-meta_description: 围绕学术不端举报调查处理的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术不端举报调查处理：进度记录统计对话日志审计
+meta_description: 聚焦举报材料与调查报告的跨单据核对，拆解对话日志分页拉取与引用溯源机制，剖析FastGPT日志库共库I/O争抢与消息计数误用风险，给出报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 进度记录与统计核对, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 学术不端举报调查处理的进度记录与统计核对：对话日志与审计

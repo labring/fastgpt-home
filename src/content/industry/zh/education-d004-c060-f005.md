@@ -3,10 +3,11 @@ title: 科研项目年度进展与验收的材料起草与责任交接：多轮�
 slug: /zh/industry/education-d004-c060-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目年度进展与验收｜多轮对话·起草交接
-meta_description: 围绕科研项目年度进展与验收的材料起草与责任交接，说明多轮对话与提示词的配置前提与核对动作，结合年度进展报告、中期检查材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目年度进展：多轮对话编排实操
+meta_description: 针对年度进展报告与验收材料起草，剖析多源异构单据核对痛点，详解FastGPT记忆轮数截取与variables固化主键的权衡，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目年度进展与验收, 材料起草与责任交接, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 科研项目年度进展与验收的材料起草与责任交接：多轮对话与提示词

@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for National Key Research and Development 
 slug: /en/industry/education-d005-c057-f006
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Automation | Versions
-meta_description: National R&D Grants: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Batch Architecture for Grant Documents
+meta_description: Cross-table field conflicts and heterogeneous timing skew in grant application batches, FastGPT scheduler and tool-termination trade-offs, and log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grant Application Document Versioning and Change Maintenance, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for National Key Research and Development Applications: Maintain Document Versions and Changes

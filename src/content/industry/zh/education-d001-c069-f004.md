@@ -3,10 +3,11 @@ title: 期刊出版许可与年度核验的业务依据查询：向量模型与�
 slug: /zh/industry/education-d001-c069-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊出版许可与年度核验｜向量索引·依据查询
-meta_description: 围绕期刊出版许可与年度核验的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合期刊出版许可证、年度核验表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 期刊出版许可与年度核验业务依据查询：FastGPT向量索引
+meta_description: 针对期刊出版许可证与年度核验表的多源异构核对，剖析FastGPT分块粒度与多向量映射的召回精度权衡，重建索引窗口期盲区与专业缩写语义坍缩的排障路径及回归验证。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊出版许可与年度核验, 业务依据查询, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 期刊出版许可与年度核验的业务依据查询：向量模型与索引

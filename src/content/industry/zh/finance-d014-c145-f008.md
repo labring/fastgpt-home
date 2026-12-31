@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c145-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通信设备财报分析的工具调用与插件
-meta_description: 通信设备财报分析的工具调用与插件：通信设备财报分析的工具调用与插件，涵盖配置与验证建议
-keywords: 通信设备、财报分析与报告生成、工具调用与插件
+meta_title: 通信设备财报分析报告生成：FastGPT工具调用插件
+meta_description: 面向集采公告、白皮书、3GPP标准与运维日志的跨表核对，拆解FastGPT工具必填约束、动态鉴权、沙盒额度权衡及报文级排障验证路径。
+keywords: FastGPT, 通信设备, 财报分析与报告生成, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

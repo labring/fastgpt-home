@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c123-f005
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Energy
-meta_description: Multi-turn Dialogue and Prompt Engineering for Energy Metals Financial Report Analysis
+meta_title: FastGPT Multi-Turn Orchestration for Energy Metals
+meta_description: Production-grade FastGPT architecture guide for energy metals earnings analysis, covering cross-document field conflicts, context window tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Energy Metals Earnings and Cross-Document Research Workflows, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Energy Metals Financial Report Analysis

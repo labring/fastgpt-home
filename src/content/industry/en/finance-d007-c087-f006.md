@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c087-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Auto Parts Profit
-meta_description: Conversation Logging and Auditing for Auto Parts Profit Margins
+meta_title: FastGPT Yield Report Audit Logging and Provenance Guide
+meta_description: Covers FastGPT chat log auditing for Automotive Component Yield Reporting, detailing chatId constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automotive Component Yield Reporting in FastGPT, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Auto Parts Profit Margins

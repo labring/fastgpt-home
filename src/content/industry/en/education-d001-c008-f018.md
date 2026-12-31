@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for School Admissions and Enrollment Organ
 slug: /en/industry/education-d001-c008-f018
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Reranking | Evidence
-meta_description: School Admissions: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hybrid Reranking for K-12 Admissions Basis Queries
+meta_description: Covers FastGPT hybrid reranking for K-12 Admissions Basis Queries, detailing searchMode constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Admissions Basis Queries, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for School Admissions and Enrollment Organization: Find Supporting Evidence

@@ -3,10 +3,11 @@ title: Deployment and Upgrades for School Mental Health Screening and Referrals:
 slug: /en/industry/education-d010-c015-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Upgrades | Operations
-meta_description: Student Mental Health: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Upgrade Operations for Screening Referral Pipelines
+meta_description: Field conflicts and version skew across screening, interview, and referral records; FastGPT cluster image alignment, migration gating, queue lock.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening and Referral Pipelines, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for School Mental Health Screening and Referrals: Coordinate Operations and Application Handover

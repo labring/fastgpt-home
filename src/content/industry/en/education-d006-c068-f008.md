@@ -3,10 +3,11 @@ title: Workflow Orchestration for Journal Review, Proofreading and Editorial Qua
 slug: /en/industry/education-d006-c068-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Workflows | Progress
-meta_description: Journal Editing: review workflows for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Journal Three-Review
+meta_description: Production-grade FastGPT architecture guide for journal three-review three-proofing editorial workflows, covering cross-document field conflict mitigation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Three-Review Three-Proofing Editorial Quality Tracking, FastGPT Workflow Orchestration, formInputResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Journal Review, Proofreading and Editorial Quality: Track Progress and Check Statistics

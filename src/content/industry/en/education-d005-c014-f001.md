@@ -3,10 +3,11 @@ title: HTTP Integrations for School Moral Education and Class Teacher Work: Main
 slug: /en/industry/education-d005-c014-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | HTTP | Versions
-meta_description: Pastoral Education: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface: Moral Education Versioning
+meta_description: Engineering guide for FastGPT HTTP nodes handling moral education document versioning: field conflicts, timing traps, parameter constraints, and log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Moral Education Document Versioning and Change Maintenance, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for School Moral Education and Class Teacher Work: Maintain Document Versions and Changes

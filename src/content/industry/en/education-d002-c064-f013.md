@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for University Laboratory Safety Classific
 slug: /en/industry/education-d002-c064-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Permissions | Checks
-meta_description: Lab Safety Categories: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RBAC Data Isolation for Laboratory Safety
+meta_description: Cross-table field conflicts in lab safety classification and hazard inventories, FastGPT file-level permission filtering, external window isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Safety Classification Material Verification, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for University Laboratory Safety Classification: Compare Documents and Locate Differences

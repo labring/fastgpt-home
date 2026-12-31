@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c108-f005
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for E-commerce
-meta_description: Multi-turn Dialogue and Prompt Engineering for E-commerce Service Research Report Retrieval
+meta_title: FastGPT Architecture Guide for E-commerce Research
+meta_description: Production FastGPT architecture guide for e-commerce research retrieval: non-standard field conflict risks, context truncation boundaries, prompt assembly.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, E-commerce Research Retrieval, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for E-commerce Service Research Report Retrieval

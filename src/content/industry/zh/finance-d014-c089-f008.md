@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c089-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 油气开采财报分析的工具调用与插件
-meta_description: 油气开采财报分析的工具调用与插件：油气开采财报分析的工具调用与插件，涵盖配置与验证建议
-keywords: 油气开采、财报分析与报告生成、工具调用与插件
+meta_title: 油气开采财报分析报告生成：FastGPT工具调用插件
+meta_description: 围绕钻井日志、地质报告、传感器流与生产台账冲突，拆解FastGPT工作流functionCall触发、必填追问、沙盒额度及动态鉴权的工程权衡与日志排障方法。
+keywords: FastGPT, 油气开采, 财报分析与报告生成, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

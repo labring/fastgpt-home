@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Moral Education and Class Teacher Wor
 slug: /en/industry/education-d007-c014-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Retrieval | Review
-meta_description: Pastoral Education: review retrieval for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for School Moral Education and Class
+meta_description: FastGPT knowledge base retrieval for moral education documents: cross-table field conflicts, heterogeneous time-series gaps, multi-route recall merging.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Moral Education and Class Advisor Work, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Moral Education and Class Teacher Work: Trace Exceptions and Review Results

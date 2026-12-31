@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c145-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Telecom Equipment
-meta_description: Conversation Logging and Auditing for Telecom Equipment Investment Research Knowledge Base Construction
+meta_title: FastGPT Conversation Log Audit for Telecom Equipment
+meta_description: Production guide for FastGPT audit pipelines, dirty data boundaries, chatId pagination, chunk traceability, shared MongoDB isolation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Telecom Equipment Investment Research Knowledge Bases, FastGPT Chat Log Auditing, chatId, total, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Telecom Equipment Investment Research Knowledge Base Construction

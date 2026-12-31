@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c037-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 卫星通信营销内容的文档解析与分块
-meta_description: 卫星通信营销内容的文档解析与分块：卫星通信营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 卫星通信、营销内容与获客、文档解析与分块
+meta_title: 卫星通信营销内容获客：FastGPT文档解析分块
+meta_description: 围绕星历Excel、运营商报告、监管频段扫描件与链路测试文档，拆解多级表头、印章遮挡、跨页表格及单位混用，结合FastGPT分块参数与三态索引机制给出排障核验路径。
+keywords: FastGPT, 卫星通信, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

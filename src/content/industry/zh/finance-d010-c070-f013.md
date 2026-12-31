@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d010-c070-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 招标公告竞价的知识库检索与召回
-meta_description: 招标公告竞价的知识库检索与召回：招标公告竞价的知识库检索与召回，涵盖配置与验证建议
-keywords: 招标公告、竞价与投标报告、知识库检索与召回
+meta_title: 招标公告竞价投标报告：FastGPT知识库召回
+meta_description: 围绕招标公告、补遗变更、资格附件与报价清单，拆解跨页表格、编号异写、金额单位和废止条款冲突，结合 FastGPT 混合检索、重排、阈值与引用预算给出排障验证方法。
+keywords: FastGPT, 招标公告, 竞价与投标报告, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

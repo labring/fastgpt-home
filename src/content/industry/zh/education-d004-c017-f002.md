@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的材料起草与责任交接：上下�
 slug: /zh/industry/education-d004-c017-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜上下文·起草交接
-meta_description: 围绕本科专业设置与动态调整的材料起草与责任交接，说明上下文与 token的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT本科专业设置与动：上下文与Token实操
+meta_description: 聚焦专业设置申请表与培养方案跨表冲突，拆解FastGPTmaxContext、quoteMaxToken与maxResponse在长单据注入中的预算博弈，给出日志定位与负向样本回归方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 材料起草与责任交接, FastGPT上下文与Token, maxContext, messages
 ---
 
 # 本科专业设置与动态调整的材料起草与责任交接：上下文 toke

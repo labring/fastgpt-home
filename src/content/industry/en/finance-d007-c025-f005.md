@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c025-f005
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Financial
-meta_description: Multi-turn Dialogue and Prompt Engineering for Financial Product Yield Rate Data
+meta_title: FastGPT Multi-Turn Prompts for Rural Commercial Bank Yield
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing messages constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Rural Commercial Bank Yield Reporting, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Financial Product Yield Rate Data

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c009-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 产业园区投研知识库建设的模型接入与配置
-meta_description: 产业园区投研知识库建设的模型接入与配置：产业园区投研知识库建设的模型接入与配置，涵盖配置与验证建议
-keywords: 产业园区、投研知识库建设与治理、模型接入与配置
+meta_title: 产业园区投研知识库建设治理：FastGPT模型接入配置
+meta_description: 围绕招商台账、入驻企业清单、政策PDF、运营月报与土地公示的字段冲突，拆解FastGPT五类模型绑定、参数约束、私有部署权衡及日志排障验证。
+keywords: FastGPT, 产业园区, 投研知识库建设与治理, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

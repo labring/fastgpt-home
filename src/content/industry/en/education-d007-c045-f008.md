@@ -3,10 +3,11 @@ title: Workflow Orchestration for Off-Campus Training Registration and Complianc
 slug: /en/industry/education-d007-c045-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Workflows | Review
-meta_description: Training Compliance: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Off-Campus Training
+meta_description: FastGPT workflow orchestration for compliance exception traceability: cross-table field conflicts, DAG state machine boundaries, node constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Off-Campus Training Compliance Filing and Penalty Response, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Off-Campus Training Registration and Compliance: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Research Outcome Registration and
 slug: /en/industry/education-d009-c061-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Conversation | Multilingual
-meta_description: Research IP: review conversation for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Multi-Turn Context Control for IP Records
+meta_description: Field conflicts across invention disclosure and assignment records pollute multi-turn context. FastGPT memory truncation, variables anchoring.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Terminology and Document Handling in Research, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Research Outcome Registration and Intellectual Property: Handle Multilingual Materials and Terminology

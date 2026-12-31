@@ -3,10 +3,11 @@ title: 成人高考报名与录取管理的异常追溯与人工复核：HTTP �
 slug: /zh/industry/education-d007-c055-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 成人高考报名与录取管理｜接口调用·异常追溯
-meta_description: 围绕成人高考报名与录取管理的异常追溯与人工复核，说明HTTP 接口与外部系统的配置前提与核对动作，结合成人高考报名表、照顾加分材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT成人高考报名与录：HTTP接口集成实操
+meta_description: 聚焦成人高考报名表、加分材料与录取名册的跨系统核对，剖析FastGPT工作流HTTP节点在超时窗口、假成功识别与分页幂等上的参数权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成人高考报名与录取管理, 异常追溯与人工复核, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 成人高考报名与录取管理的异常追溯与人工复核：HTTP 接口

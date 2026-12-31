@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c143-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 软件开发融资日报的部署与升级
-meta_description: 软件开发融资日报的部署与升级：软件开发融资日报的部署与升级，涵盖配置与验证建议。
-keywords: 软件开发、融资日报、部署与升级
+meta_title: 软件开发融资日报：FastGPT私有部署升级
+meta_description: 围绕提交记录、架构稿、Issue与依赖变更日志的命名冲突和废止条款，梳理FastGPT镜像编排、存储连接、沙盒收敛及手动迁移顺序，并给出日志报文核验与回滚验证路径。
+keywords: FastGPT, 软件开发, 融资日报, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

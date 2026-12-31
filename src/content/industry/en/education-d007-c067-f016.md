@@ -3,10 +3,11 @@ title: Forms and User Interaction for Peer Review Organization: Trace Exceptions
 slug: /en/industry/education-d007-c067-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Forms | Review
-meta_description: Peer Review: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Architecture Guide: Anomaly Tracing and Manual
+meta_description: Production-grade FastGPT architecture guide for peer review anomaly tracing, covering cross-document field conflict parsing, formInput state machine.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Organizations, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Peer Review Organization: Trace Exceptions and Review Results

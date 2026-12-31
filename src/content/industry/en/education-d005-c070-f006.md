@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Academic Journal Business Partnerships
 slug: /en/industry/education-d005-c070-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Automation | Versions
-meta_description: Journal Partnerships: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Jobs for Journal Cooperation Versioning
+meta_description: Field-level versioning for journal cooperation records on FastGPT: scheduled triggers, idempotent batch cursors, tool-termination nodes.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Cooperation Management, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Academic Journal Business Partnerships: Maintain Document Versions and Changes

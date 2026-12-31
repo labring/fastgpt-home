@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c131-f011
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Decoration and Renovation
-meta_description: Document Parsing and Chunking for Decoration and Renovation Research Report Retrieval
+meta_title: FastGPT Document Chunking for Renovation Research Retrieval
+meta_description: Production architecture guide for FastGPT document parsing, chunking, and stateful indexing for renovation research retrieval, covering heterogeneous checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Renovation Research Retrieval on FastGPT, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Decoration and Renovation Research Report Retrieval

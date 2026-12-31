@@ -3,10 +3,11 @@ title: 科研项目任务书签订的资料版本与变更维护：对话日志�
 slug: /zh/industry/education-d005-c058-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜会话记录·版本维护
-meta_description: 围绕科研项目任务书签订的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目任务书签订：资料版本变更对话日志审计
+meta_description: 聚焦科研项目任务书签订中资料版本与变更维护，拆解FastGPT对话日志审计接口的chatId分页、total消息计量与responseChatItemId溯源。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 资料版本与变更维护, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 科研项目任务书签订的资料版本与变更维护：对话日志与审计

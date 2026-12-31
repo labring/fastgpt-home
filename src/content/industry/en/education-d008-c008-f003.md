@@ -3,10 +3,11 @@ title: Sharing and Embedding for School Admissions and Enrollment Organization: 
 slug: /en/industry/education-d008-c008-f003
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Sharing & Embeds | Access
-meta_description: School Admissions: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Sharing for Admissions: shareId, customUid, chatId
+meta_description: FastGPT sharing architecture for admissions: shareId expiry and QPM limits, customUid callback binding, chatId quota contention, short-redirect header.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Admissions, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for School Admissions and Enrollment Organization: Manage Authorized Access and External Services

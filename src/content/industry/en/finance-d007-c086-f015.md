@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c086-f015
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Auto Service Revenue Rate Daily
-meta_description: Deployment and Upgrade for Auto Service Revenue Rate Daily Reports
+meta_title: FastGPT Deployment and Upgrade Guide for Automotive
+meta_description: Production-grade FastGPT architecture guide for automotive service margin analytics, covering multi-source document parsing conflicts, private cluster.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automotive Service Margin Analytics Workflows, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Auto Service Revenue Rate Daily Reports

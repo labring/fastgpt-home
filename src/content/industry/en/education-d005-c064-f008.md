@@ -3,10 +3,11 @@ title: Workflow Orchestration for University Laboratory Safety Classification: M
 slug: /en/industry/education-d005-c064-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Workflows | Versions
-meta_description: Lab Safety Categories: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Laboratory Safety
+meta_description: FastGPT cross-table field conflicts, DAG state persistence, node contracts, and log-driven regression verification for laboratory safety classification version.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Safety Classification Version Control, FastGPT Workflow Orchestration, responseData, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for University Laboratory Safety Classification: Maintain Document Versions and Changes

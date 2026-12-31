@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c001-f005
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for IT Service
-meta_description: Multi-turn Dialogue and Prompt Engineering for IT Service Marketing Content
+meta_title: FastGPT Multi-Turn Prompts for IT Service Marketing Content
+meta_description: Field conflict risks, memory truncation, prompt assembly boundaries, runtime verification matrix, and troubleshooting regressions for FastGPT IT service.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, IT Service Marketing Content in FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for IT Service Marketing Content

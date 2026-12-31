@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c147-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 造纸投研知识库建设的引用来源与溯源
-meta_description: 造纸投研知识库建设的引用来源与溯源：造纸投研知识库建设的引用来源与溯源，涵盖配置与验证建议
-keywords: 造纸、投研知识库建设与治理、引用来源与溯源
+meta_title: 造纸投研知识库建设治理：FastGPT引用溯源
+meta_description: 围绕木浆报价、行业月报、上市公司财报与环保政策文件，拆解扫描件跨页表头、口径冲突和废止条款风险，结合FastGPT引用参数权衡、空引用阻断及日志回归验证。
+keywords: FastGPT, 造纸, 投研知识库建设与治理, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

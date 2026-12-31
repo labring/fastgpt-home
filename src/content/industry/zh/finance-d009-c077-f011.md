@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c077-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 旅游景区研报检索的文档解析与分块
-meta_description: 旅游景区研报检索的文档解析与分块：旅游景区研报检索的文档解析与分块，涵盖配置与验证建议
-keywords: 旅游景区、研报检索与问答、文档解析与分块
+meta_title: 旅游景区研报检索问答：FastGPT文档解析分块
+meta_description: 围绕景区运营日报、客流月报、OTA点评、维护日志与政策公告，梳理跨页表头、口径冲突、废止条款及印章遮挡下的FastGPT解析、分块参数权衡、三态索引核验与线上排障方法。
+keywords: FastGPT, 旅游景区, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

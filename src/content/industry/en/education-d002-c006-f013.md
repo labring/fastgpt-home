@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Kindergarten Operations and Quality Se
 slug: /en/industry/education-d002-c006-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Permissions | Checks
-meta_description: Kindergarten Quality: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT File-Level Isolation for Self-Assessment Evidence
+meta_description: FastGPT cross-table conflict parsing, teamId and tmbId file-level authorization boundaries, isolation verification matrices, and silent-recall failure diagnosis.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment Evidence, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Kindergarten Operations and Quality Self-Assessment: Compare Documents and Locate Differences

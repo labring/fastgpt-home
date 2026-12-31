@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的多语资料与术语处理：工作流�
 slug: /zh/industry/education-d009-c014-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜工作流·多语术语
-meta_description: 围绕学校德育与班主任工作的多语资料与术语处理，说明工作流编排的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学校德育多语资料工作流编排：FastGPT参数契约与排障
+meta_description: 聚焦主题班会方案与家访记录的多语术语处理，剖析FastGPT工作流中variables类型契约、selectResult分支路由与responseData回写校验。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 多语资料与术语处理, FastGPT工作流编排, variables, selectResult
 ---
 
 # 学校德育与班主任工作的多语资料与术语处理：工作流编排

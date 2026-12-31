@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Kindergarten Healthcare and Meal 
 slug: /en/industry/education-d009-c003-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Model Setup | Multilingual
-meta_description: Child Health and Meals: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Kindergarten Records
+meta_description: Field conflicts across meal sampling and health forms constrain FastGPT model integration. Covers gateway role binding, context and token trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Kindergarten Health and Meal Records, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Kindergarten Healthcare and Meal Management: Handle Multilingual Materials and Terminology

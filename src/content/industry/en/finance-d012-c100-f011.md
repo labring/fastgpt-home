@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c100-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Property Management
-meta_description: Document Parsing and Chunking for Property Management Marketing Content
+meta_title: FastGPT Document Parsing and Chunking for Property Marketing
+meta_description: Production-grade FastGPT document parsing, chunking, and indexing guidance for property management marketing content, covering heterogeneous document.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Property Management Marketing Content, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Property Management Marketing Content

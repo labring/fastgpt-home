@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c080-f012
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Apparel and Home
-meta_description: Model Integration and Configuration for Apparel and Home Textile Marketing Content
+meta_title: FastGPT Model Configuration for Apparel and Home Textile
+meta_description: Production-grade FastGPT architecture guide for apparel and home textile marketing RAG, covering multi-source data conflict resolution, model gateway.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Apparel and Home Textile Marketing Content Generation, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Apparel and Home Textile Marketing Content

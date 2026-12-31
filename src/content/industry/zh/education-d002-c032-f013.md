@@ -3,10 +3,11 @@ title: 技工院校学制教育管理的材料核对与差异定位：权限与�
 slug: /zh/industry/education-d002-c032-f013
 page_type: 行业问题页
 application_area: education
-meta_title: 技工院校学制教育管理｜文件权限·材料核对
-meta_description: 围绕技工院校学制教育管理的材料核对与差异定位，说明权限与数据隔离的配置前提与核对动作，结合学籍注册表、教学计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT技工院校学制教育管理：材料核对差异权限数据隔离
+meta_description: 围绕学籍注册表、教学计划、技能训练记录与毕业审核表，拆解人社归口字段冲突、FastGPT团队成员文件级鉴权边界、免登录分享红线及日志报文排障回归方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 技工院校学制教育管理, 材料核对与差异定位, FastGPT权限数据隔离, teamId, tmbId
 ---
 
 # 技工院校学制教育管理的材料核对与差异定位：权限与数据隔离

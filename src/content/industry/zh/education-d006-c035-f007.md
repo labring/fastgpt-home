@@ -3,10 +3,11 @@ title: 企业自主技能人才评价的进度记录与统计核对：对话日�
 slug: /zh/industry/education-d006-c035-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 企业自主技能人才评价｜会话记录·进度核对
-meta_description: 围绕企业自主技能人才评价的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合企业评价备案表、评价规范确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业自主技能评价对话日志审计：FastGPT分页与溯源核验
+meta_description: 围绕企业自主技能人才评价进度记录与统计核对核心单据与跨表冲突，剖析FastGPT在total与chatId上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业自主技能人才评价, 进度记录与统计核对, FastGPT对话日志审计, total, chatId
 ---
 
 # 企业自主技能人才评价的进度记录与统计核对：对话日志与审计

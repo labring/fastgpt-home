@@ -3,10 +3,11 @@ title: 成人高考报名与录取管理的材料起草与责任交接：分享�
 slug: /zh/industry/education-d004-c055-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 成人高考报名与录取管理｜分享嵌入·起草交接
-meta_description: 围绕成人高考报名与录取管理的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合成人高考报名表、照顾加分材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT成人高考报名与录取管理：材料起草责任分享与嵌入
+meta_description: 聚焦成人高考报名表、加分材料与录取名册的跨表冲突，剖析FastGPT分享嵌入中shareId、customUid与detail暴露的权衡，给出日志核验与回归排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成人高考报名与录取管理, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 成人高考报名与录取管理的材料起草与责任交接：分享与嵌入

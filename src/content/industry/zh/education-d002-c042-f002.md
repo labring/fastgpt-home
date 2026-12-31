@@ -3,10 +3,11 @@ title: 企业销售产品培训的材料核对与差异定位：上下文与 tok
 slug: /zh/industry/education-d002-c042-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 企业销售产品培训｜上下文·材料核对
-meta_description: 围绕企业销售产品培训的材料核对与差异定位，说明上下文与 token的配置前提与核对动作，结合产品手册、销售话术确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业销售产品培训：上下文与Token实操
+meta_description: 针对产品手册、销售话术、渠道课表与考核题库的跨表冲突，剖析FastGPT中maxContext、quoteMaxToken与maxResponse的预算博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业销售产品培训, 材料核对与差异定位, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 企业销售产品培训的材料核对与差异定位：上下文与 token

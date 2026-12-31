@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for School Exam Question Setting and Gradin
 slug: /en/industry/education-d001-c011-f012
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Parsing | Evidence
-meta_description: School Exams: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Chunking for Exam Reference Documents
+meta_description: FastGPT parsing and chunking architecture for cross-page item tables, stamped scoring rubrics, and answer-card exports: chunkSize and chunkSplitter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Item-Setting and Scoring Reference Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for School Exam Question Setting and Grading: Find Supporting Evidence

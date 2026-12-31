@@ -3,10 +3,11 @@ title: Sharing and Embedding for Vocational College Curriculum Planning: Manage 
 slug: /en/industry/education-d008-c029-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Sharing & Embeds | Access
-meta_description: Vocational Curricula: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links for Talent Development Plans
+meta_description: Field conflicts across heterogeneous vocational plan documents, FastGPT shareId and customUid authorization boundaries, detail-level exposure limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Talent Development Plans, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Vocational College Curriculum Planning: Manage Authorized Access and External Services

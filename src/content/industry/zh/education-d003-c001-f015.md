@@ -3,10 +3,11 @@ title: 幼儿园保育一日生活管理的问答受理与缺项补问：知识�
 slug: /zh/industry/education-d003-c001-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园保育一日生活管理｜知识检索·缺项补问
-meta_description: 围绕幼儿园保育一日生活管理的问答受理与缺项补问，说明知识库检索与召回的配置前提与核对动作，结合一日生活安排表、晨午检记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园保育问答检索召回：FastGPT参数权衡与排障
+meta_description: 针对保育一日生活管理中的跨表冲突与非标单据，剖析FastGPT多路检索中searchMode、similarity、limit与quoteMaxToken的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园保育一日生活管理, 问答受理与缺项补问, FastGPT知识库召回, similarity, quoteMaxToken
 ---
 
 # 幼儿园保育一日生活管理的问答受理与缺项补问：知识库检索与召回

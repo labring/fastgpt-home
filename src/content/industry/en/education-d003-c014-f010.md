@@ -3,10 +3,11 @@ title: Citations and Source Traceability for School Moral Education and Class Te
 slug: /en/industry/education-d003-c014-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Citations | Intake
-meta_description: Pastoral Education: review citations for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Moral Education
+meta_description: FastGPT retrieval node citation provenance for moral education Q&A: cross-table field conflicts, quoteList empty-array gating, quoteMaxToken clipping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Moral Education Q&A Workflows, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for School Moral Education and Class Teacher Work: Handle Questions and Collect Missing Information

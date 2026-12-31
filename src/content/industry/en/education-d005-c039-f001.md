@@ -3,10 +3,11 @@ title: HTTP Integrations for Exam Organization and Misconduct Handling: Maintain
 slug: /en/industry/education-d005-c039-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | HTTP | Versions
-meta_description: Exam Administration: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Exam Document Versioning Architecture
+meta_description: Field conflict and version-timing risks in exam violation records, FastGPT HTTP node auth, timeout and pagination trade-offs, plus runtime log triage.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Operations and Violation Handling, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Exam Organization and Misconduct Handling: Maintain Document Versions and Changes

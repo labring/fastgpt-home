@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c148-f012
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Hotel and Catering
-meta_description: Model Integration and Configuration for Hotel and Catering Revenue Metrics
+meta_title: FastGPT Hotel Catering Yield Model Integration Guide
+meta_description: Production-grade FastGPT architecture guide for hotel catering yield reporting, covering cross-source field conflict resolution, model gateway parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Hotel and Catering Revenue Yield Reporting, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Hotel and Catering Revenue Metrics

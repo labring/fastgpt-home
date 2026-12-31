@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c113-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 白酒投研知识库建设的数据库与运维
-meta_description: 白酒投研知识库建设的数据库与运维：白酒投研知识库建设的数据库与运维，涵盖配置与验证建议
-keywords: 白酒、投研知识库建设与治理、数据库与运维
+meta_title: 白酒投研知识库建设治理：FastGPT数据库运维
+meta_description: 聚焦券商研报、酒企财报、经销商周度库存与品鉴扫描件，拆解FastGPTMongoDB、pgvector与Redis连接池权衡，覆盖跨库时点备份、日志膨胀治理及召回报文回归核验。
+keywords: FastGPT, 白酒, 投研知识库建设与治理, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

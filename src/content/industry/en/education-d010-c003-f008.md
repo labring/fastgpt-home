@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten Healthcare and Meal Management: C
 slug: /en/industry/education-d010-c003-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Workflows | Operations
-meta_description: Child Health and Meals: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Health Ledger Ops
+meta_description: FastGPT DAG orchestration for kindergarten health and dietary ledgers: typed variable contracts, deterministic routing, interaction suspension.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Dietary Ledger Operations, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten Healthcare and Meal Management: Coordinate Operations and Application Handover

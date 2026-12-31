@@ -9,6 +9,7 @@ meta_description: Learn how FastGPT publishes workflows as MCP servers, refreshe
 delivery_metadata: {"source_front_matter":{"task_id":"W23-deep-02","article_id":"W23-deep-02-en","language":"en","content_type":"deep","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"publish-workflow-as-mcp-server-and-refresh-tool-schemas","source_file":"深度内容-W23/英文/W23-deep-02-en.md","sha256":"f1a9558e49c9c92452f837de224b6f602b4999bd95853fbfe66aab17131383fc","meta_title":"FastGPT MCP Server Publishing and Toolset Auth Guide","meta_description":"Learn how FastGPT publishes workflows as MCP servers, refreshes direct MCP tool schemas, debugs tools, and passes employee identity to downstream systems.","paired_zh_sha256":"f86f68ebaaa317548b8cd28b39b29b592b9f6fca8d4bfc8b110e038c8548940a","suggested_path":"/guide/publish-workflow-as-mcp-server-and-refresh-tool-schemas","length":"1814","length_unit":"en_words"},"editorial_notes":["**Source**: \"Publishing FastGPT Workflows as MCP Servers and Managing Direct MCP Toolsets: Schema Refresh and Employee Auth Passthrough\" is compiled and verified against FastGPT v4.18.3 official documentation as of 2026-12-21; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, publish workflow as MCP server, MCP toolset, Streamable HTTP, schema refresh, auth passthrough
 ---
 
 # Publishing FastGPT Workflows as MCP Servers and Managing Direct MCP Toolsets: Schema Refresh and Employee Auth Passthrough

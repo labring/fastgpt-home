@@ -3,10 +3,11 @@ title: Workflow Orchestration for Journal Review, Proofreading and Editorial Qua
 slug: /en/industry/education-d008-c068-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Workflows | Access
-meta_description: Journal Editing: review workflows for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Authorized Access
+meta_description: Field conflicts across review forms and proofs pollute orchestration inputs. FastGPT DAG state machines, variable contracts, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Authorized Access and External Services in Journal, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Journal Review, Proofreading and Editorial Quality: Manage Authorized Access and External Services

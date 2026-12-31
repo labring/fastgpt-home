@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的异常追溯与人工复核：知识�
 slug: /zh/industry/education-d007-c017-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜知识检索·异常追溯
-meta_description: 围绕本科专业设置与动态调整的异常追溯与人工复核，说明知识库检索与召回的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT本科专业设置与动态调整：异常追溯人工知识库召回
+meta_description: 针对专业设置申请表与培养方案跨单据冲突，剖析FastGPT多路检索中searchMode、similarity与quoteMaxToken的工程制约，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 异常追溯与人工复核, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 本科专业设置与动态调整的异常追溯与人工复核：知识库检索与召回

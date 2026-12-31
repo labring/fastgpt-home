@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Graduate Education Process Management: Track P
 slug: /en/industry/education-d006-c025-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Tool Calls | Progress
-meta_description: Graduate Education: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calls for Graduate Progress Reconciliation
+meta_description: FastGPT tool-call architecture for graduate progress reconciliation: parameter constraints, sandbox limits, log verification, and regression closure.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Process Management, FastGPT Tool Calling & Plugins, functionCall, variables, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Graduate Education Process Management: Track Progress and Check Statistics

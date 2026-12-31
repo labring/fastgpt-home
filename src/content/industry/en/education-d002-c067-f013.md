@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Peer Review Organization: Compare Docu
 slug: /en/industry/education-d002-c067-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Permissions | Checks
-meta_description: Peer Review: review permissions for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workspace Isolation for Peer Review Reconciliation
+meta_description: FastGPT workspace isolation and file-level authorization for peer review material reconciliation: field conflict parsing, teamId/tmbId boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Material Reconciliation, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Peer Review Organization: Compare Documents and Locate Differences

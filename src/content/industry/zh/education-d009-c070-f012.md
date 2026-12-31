@@ -3,10 +3,11 @@ title: 学术期刊经营合作管理的多语资料与术语处理：文档解�
 slug: /zh/industry/education-d009-c070-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊经营合作管理｜文档解析·多语术语
-meta_description: 围绕学术期刊经营合作管理的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合经营合作协议、广告审查表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术期刊经营合作管理：多语资料术语文档解析分块
+meta_description: 针对学术期刊经营合作管理中的多语协议与广告审查表，剖析扫描印章PDF跨页表格的解析分块权衡，结合FastGPT三态索引与chunkSize约束，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊经营合作管理, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 学术期刊经营合作管理的多语资料与术语处理：文档解析与分块

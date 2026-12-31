@@ -3,10 +3,11 @@ title: 研究生培养过程管理的业务依据查询：知识库检索与召�
 slug: /zh/industry/education-d001-c025-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜知识检索·依据查询
-meta_description: 围绕研究生培养过程管理的业务依据查询，说明知识库检索与召回的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生培养过程管理业务依据查询：FastGPT知识库召回
+meta_description: 聚焦培养计划变更、开题中期节点催办等单据冲突，拆解FastGPT混合检索中searchMode、similarity与quoteMaxToken的工程取舍。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 业务依据查询, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 研究生培养过程管理的业务依据查询：知识库检索与召回

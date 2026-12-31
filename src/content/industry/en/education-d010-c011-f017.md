@@ -3,10 +3,11 @@ title: Deployment and Upgrades for School Exam Question Setting and Grading: Coo
 slug: /en/industry/education-d010-c011-f017
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Upgrades | Operations
-meta_description: School Exams: review upgrades for operational handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Exam Grading Upgrade Migration Guide
+meta_description: FastGPT private cluster upgrade guide for exam grading: metadata snapshots, OpenSandbox alignment, migration ordering, and log-driven recovery of queue.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Grading Deployment, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for School Exam Question Setting and Grading: Coordinate Operations and Application Handover

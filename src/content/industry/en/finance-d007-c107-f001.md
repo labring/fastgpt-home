@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c107-f001
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Power Industry
-meta_description: HTTP Interfaces and External Systems for Power Industry Revenue Yields
+meta_title: FastGPT HTTP Node Architecture for Power Yield Daily
+meta_description: Production-grade FastGPT workflow guidance for cross-source power yield data integration, covering HTTP node authentication, cross-source data conflict.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Power Yield Daily Report Cross-Source Data Integration, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Power Industry Revenue Yields

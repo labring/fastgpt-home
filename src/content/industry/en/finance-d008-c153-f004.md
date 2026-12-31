@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c153-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Wind Power Intelligent Due
-meta_description: Vector Models and Indexing for Wind Power Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Wind Power Due Diligence
+meta_description: Production FastGPT architecture guide covering semantic collapse risks, dual-store mapping boundaries, chunking parameters, and runtime fault isolation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Wind Power Intelligent Due Diligence Workflows, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Wind Power Intelligent Due Diligence Reports

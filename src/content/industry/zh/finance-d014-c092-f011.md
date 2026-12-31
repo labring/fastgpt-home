@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c092-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 消费电子财报分析的文档解析与分块
-meta_description: 消费电子财报分析的文档解析与分块：消费电子财报分析的文档解析与分块，涵盖配置与验证建议
-keywords: 消费电子、财报分析与报告生成、文档解析与分块
+meta_title: 消费电子财报分析报告生成：FastGPT文档解析分块
+meta_description: 聚焦供应链报价单、规格手册、电商周报与专利文档，拆解跨页表头、型号混写、口径冲突下的FastGPT分块参数权衡、三态索引核验与日志排障路径。
+keywords: FastGPT, 消费电子, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

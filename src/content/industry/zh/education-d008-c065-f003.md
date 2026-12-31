@@ -3,10 +3,11 @@ title: 实验室危化品采购与台账的授权访问与对外服务：分享�
 slug: /zh/industry/education-d008-c065-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 实验室危化品采购与台账｜分享嵌入·授权访问
-meta_description: 围绕实验室危化品采购与台账的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合危化品采购申请、领用登记确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT实验室危化品采购与台账：授权访问对外分享与嵌入
+meta_description: 针对危化品采购申请、领用登记与库存台账的跨表核对冲突，剖析FastGPT分享链接的shareId鉴权边界、customUid身份回调与QPM限流保护。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 实验室危化品采购与台账, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 实验室危化品采购与台账的授权访问与对外服务：分享与嵌入

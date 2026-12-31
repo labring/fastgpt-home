@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的资料版本与变更维护：向量�
 slug: /zh/industry/education-d005-c054-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜向量索引·版本维护
-meta_description: 围绕自学考试考籍与毕业审核的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自学考试考籍与毕业审核：资料版本变更向量索引
+meta_description: 聚焦自考考籍档案、课程合格证与毕业审核单据的版本变更维护，剖析FastGPT分块粒度与多向量映射权衡，给出索引重建窗口期盲区与语义坍缩的排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 资料版本与变更维护, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 自学考试考籍与毕业审核的资料版本与变更维护：向量模型与索引

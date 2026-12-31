@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Continuing Education Training Hou
 slug: /en/industry/education-d008-c038-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Conversation | Access
-meta_description: Continuing Education: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Credit Recognition: Multi-Turn Dialogue Architecture
+meta_description: Cross-source verification of course filings and credit records in FastGPT: field conflicts, dirty-data propagation, memory-window truncation, variables key.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing Education Credit Recognition, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Continuing Education Training Hour Recognition: Manage Authorized Access and External Services

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Compulsory Education Dropout Prevention: Compa
 slug: /en/industry/education-d002-c009-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Tool Calls | Checks
-meta_description: Dropout Prevention: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Dropout-Risk Reconciliation
+meta_description: Covers FastGPT tool calling & plugins in enterprise workloads, detailing functionCall constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout-Risk Material Reconciliation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Compulsory Education Dropout Prevention: Compare Documents and Locate Differences

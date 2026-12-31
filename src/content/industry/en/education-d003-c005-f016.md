@@ -3,10 +3,11 @@ title: Forms and User Interaction for Kindergarten Safety and Emergency Drills: 
 slug: /en/industry/education-d003-c005-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Forms | Intake
-meta_description: Kindergarten Safety: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Intake: Safety Drill Reprompt Architecture
+meta_description: Covers FastGPT interactive form nodes in enterprise workloads, detailing formInputResult constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety and Drill Records, FastGPT Interactive Form Nodes, formInputResult, formInput, enterprise RAG
 ---
 
 # Forms and User Interaction for Kindergarten Safety and Emergency Drills: Handle Questions and Collect Missing Information

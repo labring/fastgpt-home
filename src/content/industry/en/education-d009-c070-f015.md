@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Academic Journal Business Partnerships: Hand
 slug: /en/industry/education-d009-c070-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Retrieval | Multilingual
-meta_description: Journal Partnerships: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for Academic Journal Cooperation
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Cooperation Management, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Academic Journal Business Partnerships: Handle Multilingual Materials and Terminology

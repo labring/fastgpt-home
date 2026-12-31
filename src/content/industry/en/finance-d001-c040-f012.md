@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c040-f012
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Beneficial Owner KYC
-meta_description: Model Access and Configuration for Beneficial Owner KYC
+meta_title: FastGPT Architecture Guide for Beneficial Owner KYC Model
+meta_description: Production-grade FastGPT architecture for beneficial owner KYC: covers cross-source document conflict boundaries, model role binding, gateway parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Beneficial Owner KYC Model Integration and Configuration, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Beneficial Owner KYC

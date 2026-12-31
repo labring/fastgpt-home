@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Academic Misconduct Reports and Inv
 slug: /en/industry/education-d009-c063-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Citations | Multilingual
-meta_description: Research Misconduct: review citations for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Traceability for Academic Misconduct
+meta_description: Heterogeneous misconduct documents and multilingual terminology create field conflicts that erode citation provenance. FastGPT retrieval nodes must enforce.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigations, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Academic Misconduct Reports and Investigations: Handle Multilingual Materials and Terminology

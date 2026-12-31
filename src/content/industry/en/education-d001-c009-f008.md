@@ -3,10 +3,11 @@ title: Workflow Orchestration for Compulsory Education Dropout Prevention: Find 
 slug: /en/industry/education-d001-c009-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Workflows | Evidence
-meta_description: Dropout Prevention: review workflows for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Compulsory Education
+meta_description: Heterogeneous student records, DAG state machines, variables type contracts, and log-driven regression verification for FastGPT dropout-prevention evidence.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout-Prevention Evidence Queries, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Compulsory Education Dropout Prevention: Find Supporting Evidence

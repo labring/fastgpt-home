@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的授权访问与对外服务：多轮�
 slug: /zh/industry/education-d008-c054-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜多轮对话·授权访问
-meta_description: 围绕自学考试考籍与毕业审核的授权访问与对外服务，说明多轮对话与提示词的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自学考试考籍与毕：多轮对话编排实操
+meta_description: 剖析自考考籍档案与毕业审核中多源单据核对痛点，详解FastGPT记忆轮数截取与variables固化主键的权衡，提供日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 授权访问与对外服务, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 自学考试考籍与毕业审核的授权访问与对外服务：多轮对话与提示词

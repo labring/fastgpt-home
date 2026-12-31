@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d005-c008-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 交易规则客户服务的向量模型与索引
-meta_description: 交易规则客户服务的向量模型与索引：交易规则客户服务的向量模型与索引，涵盖配置与验证建议
-keywords: 交易规则、客户服务与账户咨询、向量模型与索引
+meta_title: 交易规则客户服务账户咨询：FastGPT向量索引
+meta_description: 围绕交易规则、合规文档与配置表的生效时间、客群、阈值冲突，解析 FastGPT 分块、多向量映射、模型切换窗口及日志回归核验方法。
+keywords: FastGPT, 交易规则, 客户服务与账户咨询, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

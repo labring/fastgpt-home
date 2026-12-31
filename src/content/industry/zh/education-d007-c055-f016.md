@@ -3,10 +3,11 @@ title: 成人高考报名与录取管理的异常追溯与人工复核：表单�
 slug: /zh/industry/education-d007-c055-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 成人高考报名与录取管理｜表单交互·异常追溯
-meta_description: 围绕成人高考报名与录取管理的异常追溯与人工复核，说明表单与交互的配置前提与核对动作，结合成人高考报名表、照顾加分材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 成人高考报名异常追溯表单交互架构与FastGPT参数权衡
+meta_description: 聚焦成人高考报名表与录取名册跨表冲突，剖析FastGPTformInput挂起恢复与formInputResult传递机制，结合代码沙盒校验与日志定位。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成人高考报名与录取管理, 异常追溯与人工复核, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 成人高考报名与录取管理的异常追溯与人工复核：表单与交互

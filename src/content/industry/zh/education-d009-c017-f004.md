@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的多语资料与术语处理：向量�
 slug: /zh/industry/education-d009-c017-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜向量索引·多语术语
-meta_description: 围绕本科专业设置与动态调整的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科专业设置多语资料向量索引：FastGPT参数权衡与排障
+meta_description: 针对专业设置申请表与培养方案修订的跨单据冲突，剖析FastGPT分块粒度与多向量映射的召回精度权衡，给出索引重建窗口期盲区与语义坍缩的日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 多语资料与术语处理, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 本科专业设置与动态调整的多语资料与术语处理：向量模型与索引

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c055-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 大气治理收益率的对话日志与审计
-meta_description: 大气治理收益率的对话日志与审计：大气治理收益率的对话日志与审计，涵盖配置与验证建议
-keywords: 大气治理、收益率与行情日报播报、对话日志与审计
+meta_title: 大气治理收益率行情日报播报：FastGPT对话日志审计
+meta_description: 围绕监测数据、企业排放报表、气象与政策文件的跨源冲突，拆解FastGPT对话审计分页、溯源标识与MongoDB部署权衡，给出日志排障与回归核验方法。
+keywords: FastGPT, 大气治理, 收益率与行情日报播报, FastGPT对话日志审计, chatId, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

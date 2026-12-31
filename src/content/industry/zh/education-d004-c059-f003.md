@@ -3,10 +3,11 @@ title: 科研经费预算调整与报销的材料起草与责任交接：分享�
 slug: /zh/industry/education-d004-c059-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 科研经费预算调整与报销｜分享嵌入·起草交接
-meta_description: 围绕科研经费预算调整与报销的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合预算调整申请、报销单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研经费预算调整与报销：材料起草责任分享与嵌入
+meta_description: 聚焦预算调整申请与报销单跨表冲突，剖析FastGPT分享链接在免登录场景下的QPM限流与原文暴露风险，给出shareId与customUid参数约束及日志排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研经费预算调整与报销, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 科研经费预算调整与报销的材料起草与责任交接：分享与嵌入

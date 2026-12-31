@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Technical College Program Management: 
 slug: /en/industry/education-d005-c032-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Automation | Versions
-meta_description: Technical Colleges: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Batch Processing for Academic Records
+meta_description: FastGPT architecture for technical college academic data: cross-table field conflicts, scheduled triggers, cursor idempotency, and termination node.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Technical College Academic Management, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Technical College Program Management: Maintain Document Versions and Changes

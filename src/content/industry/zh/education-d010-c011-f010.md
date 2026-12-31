@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的部署运维与应用交接：引用来源�
 slug: /zh/industry/education-d010-c011-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜引用溯源·运维交接
-meta_description: 围绕中小学考试命题阅卷的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学命题阅卷溯源部署：FastGPT引用数组与参数权衡
+meta_description: 解析双向细目表与评分细则的跨表冲突，拆解FastGPT检索节点quoteList与quoteMaxToken、limit的制约关系，给出私有化部署下空引用阻断与日志排障的工程路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 部署运维与应用交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 中小学考试命题阅卷的部署运维与应用交接：引用来源与溯源

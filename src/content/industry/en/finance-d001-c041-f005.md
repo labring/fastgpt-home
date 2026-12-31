@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c041-f005
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Sanctions
-meta_description: Multi-turn Dialogue and Prompt Engineering for Sanctions List Screening KYC
+meta_title: FastGPT Watchlist KYC Prompt & Multi-Turn Architecture Guide
+meta_description: Production FastGPT architecture for sanctions, PEP, and terrorist watchlist KYC screening: covers cross-source data conflicts, chatId context assembly.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Sanctions, PEP, and Terrorist Watchlist KYC Screening, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Sanctions List Screening KYC

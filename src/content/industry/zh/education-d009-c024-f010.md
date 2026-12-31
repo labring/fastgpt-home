@@ -3,10 +3,11 @@ title: 研究生招生复试录取的多语资料与术语处理：引用来源�
 slug: /zh/industry/education-d009-c024-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生招生复试录取｜引用溯源·多语术语
-meta_description: 围绕研究生招生复试录取的多语资料与术语处理，说明引用来源与溯源的配置前提与核对动作，结合复试方案、考生成绩表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生复试多语资料溯源：FastGPT引用数组与参数权衡
+meta_description: 聚焦复试方案、成绩表与调剂名单的跨单据核对，剖析FastGPT检索节点quoteList输出机制、quoteMaxToken与limit配比，以及空引用阻断与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生招生复试录取, 多语资料与术语处理, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 研究生招生复试录取的多语资料与术语处理：引用来源与溯源

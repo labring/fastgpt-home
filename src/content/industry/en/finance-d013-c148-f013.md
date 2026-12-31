@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c148-f013
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Hotel & Catering
-meta_description: Knowledge Base Retrieval and Recall for Hotel & Catering Financing Daily Reports
+meta_title: FastGPT Retrieval Architecture for Hotel & Catering
+meta_description: Production FastGPT retrieval architecture for hotel and catering financing daily reports, covering multi-source field conflicts, parameter trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Hotel & Catering Financing Daily Reports, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Hotel & Catering Financing Daily Reports

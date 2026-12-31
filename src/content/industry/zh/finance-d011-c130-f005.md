@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d011-c130-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 行情数据终端内自然语言检索的多轮对话与提示词
-meta_description: 行情数据终端内自然语言检索的多轮对话与提示词：行情数据终端内自然语言检索的多轮对话与提示词，涵盖配置与验证建议
-keywords: 行情数据、终端内自然语言检索、多轮对话与提示词
+meta_title: 行情数据终端内自然语言检索：FastGPT多轮对话编排
+meta_description: 围绕行情快照、分时成交、历史K线与盘后报表的字段错位、时间戳口径冲突，拆解FastGPT记忆截取、变量固化与提示词装配的参数权衡及日志排障验证路径。
+keywords: FastGPT, 行情数据, 终端内自然语言检索, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

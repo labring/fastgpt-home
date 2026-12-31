@@ -3,10 +3,11 @@ title: 高校招生体检组织的多语资料与术语处理：多轮对话与�
 slug: /zh/industry/education-d009-c053-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜多轮对话·多语术语
-meta_description: 围绕高校招生体检组织的多语资料与术语处理，说明多轮对话与提示词的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校招生体检组织多语资料术语处理：FastGPT多轮对话编排
+meta_description: 聚焦体检表、复检申请与受限专业告知的跨单据冲突，剖析FastGPT记忆轮数截取与variables固化主键的权衡，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 多语资料与术语处理, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 高校招生体检组织的多语资料与术语处理：多轮对话与提示词

@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的业务依据查询：工作流编排
 slug: /zh/industry/education-d001-c017-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜工作流·依据查询
-meta_description: 围绕本科专业设置与动态调整的业务依据查询，说明工作流编排的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科专业设置工作流编排：FastGPT多源单据核对与分支路由
+meta_description: 面向高校教务处与专业负责人，拆解专业设置申请表与培养方案跨表冲突，用FastGPT工作流编排实现目录比对、专家论证与备案材料核验。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 业务依据查询, FastGPT工作流编排, variables, selectResult
 ---
 
 # 本科专业设置与动态调整的业务依据查询：工作流编排

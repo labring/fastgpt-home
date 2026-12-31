@@ -3,10 +3,11 @@ title: Workflow Orchestration for Foreign Teacher Recruitment and Course Schedul
 slug: /en/industry/education-d001-c050-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Workflows | Evidence
-meta_description: Foreign Teachers: review workflows for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Foreign Faculty
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Faculty Appointment and Course Scheduling Evidence, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Foreign Teacher Recruitment and Course Scheduling: Find Supporting Evidence

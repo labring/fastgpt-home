@@ -4,11 +4,12 @@ slug: /en/industry/finance-d010-c139-f012
 page_type: Industry scenario page
 article_section: Bidding and Tender Reports
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Qualification Compliance
-meta_description: Model Access and Configuration for Qualification Compliance Bidding
+meta_title: FastGPT Model Configuration for Compliance Bid Qualification
+meta_description: Production architecture guide for FastGPT model routing, evidence chunking, and runtime verification for compliance bid qualification workflows.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Compliance Bid Qualification Workflows, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Qualification Compliance Bidding

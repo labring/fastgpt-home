@@ -3,10 +3,11 @@ title: 学位授予与证书信息报送的多语资料与术语处理：向量�
 slug: /zh/industry/education-d009-c026-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 学位授予与证书信息报送｜向量索引·多语术语
-meta_description: 围绕学位授予与证书信息报送的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合学位申请表、论文评阅书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学位授予多语资料向量索引：FastGPT参数权衡与排障
+meta_description: 针对学位申请表、评阅书与答辩决议的多语术语处理，剖析FastGPT分块粒度与多向量映射的召回精度权衡，给出索引重建窗口期盲区与缩写语义坍缩的日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学位授予与证书信息报送, 多语资料与术语处理, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 学位授予与证书信息报送的多语资料与术语处理：向量模型与索引

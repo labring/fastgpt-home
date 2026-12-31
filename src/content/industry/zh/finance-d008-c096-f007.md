@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c096-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 焦炭智能尽调报告的工作流编排
-meta_description: 焦炭智能尽调报告的工作流编排：焦炭智能尽调报告的工作流编排，涵盖配置与验证建议。
-keywords: 焦炭、智能尽调报告、工作流编排
+meta_title: 焦炭智能尽调报告的FastGPT工作流编排实战
+meta_description: 围绕焦炭交割结算单、港口现货报价、钢厂采购台账与协会调研数据，解析跨页表头、印章遮挡、品级口径与时序错位下的FastGPT DAG编排、variables契约及日志排障验证。
+keywords: FastGPT, 焦炭, 智能尽调报告, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

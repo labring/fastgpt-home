@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Academic Journal Business Partner
 slug: /en/industry/education-d004-c070-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Conversation | Handover
-meta_description: Journal Partnerships: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Prompt Assembly for Journal Cooperation Management
+meta_description: Engineering guide for FastGPT prompt assembly in academic journal cooperation: cross-table field conflicts, memory turn truncation, variables keying.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Business Cooperation Management, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Academic Journal Business Partnerships: Draft Materials and Hand Over Responsibilities

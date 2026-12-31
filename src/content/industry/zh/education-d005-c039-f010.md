@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的资料版本与变更维护：引用来源�
 slug: /zh/industry/education-d005-c039-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜引用溯源·版本维护
-meta_description: 围绕考务组织与违纪处理的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 考务组织与违纪处理资料版本变更维护：FastGPT引用溯源
+meta_description: 考务手册与违纪记录跨表冲突下，FastGPT检索节点quoteList输出机制与quoteMaxToken、limit参数权衡，及私有化部署排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 资料版本与变更维护, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 考务组织与违纪处理的资料版本与变更维护：引用来源与溯源

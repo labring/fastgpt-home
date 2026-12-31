@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的授权访问与对外服务：表单与�
 slug: /zh/industry/education-d008-c030-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜表单交互·授权访问
-meta_description: 围绕职业学校学生实习管理的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业学校实习管理表单交互：FastGPT授权访问与排障
+meta_description: 聚焦实习协议、日志与考核表跨表冲突，剖析FastGPT表单节点挂起恢复机制与参数约束，给出日志定位与回归验证的工程排障路径，详解表单与交互参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 职业学校学生实习管理的授权访问与对外服务：表单与交互

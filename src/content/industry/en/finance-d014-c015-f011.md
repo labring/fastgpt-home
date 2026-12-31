@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c015-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Energy Storage Financial
-meta_description: Document Parsing and Chunking for Energy Storage Financial Report Analysis
+meta_title: FastGPT Document Chunking for Energy Storage
+meta_description: Engineering guide for FastGPT document parsing, chunking, and index state management for energy storage financial report workflows, covering heterogeneous checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Energy Storage Financial Report Analysis, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Energy Storage Financial Report Analysis

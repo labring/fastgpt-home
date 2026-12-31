@@ -3,10 +3,11 @@ title: Sharing and Embedding for College Admissions and Application Placement: D
 slug: /en/industry/education-d004-c052-f003
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Sharing & Embeds | Handover
-meta_description: College Admissions: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed for Admissions Filing
+meta_description: Architecture guide for FastGPT share links and embeds in admissions filing: shareId expiry, customUid callbacks, detail citation scope, short-redirect HEAD.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Filing Document Drafting and Responsibility Handover, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for College Admissions and Application Placement: Draft Materials and Hand Over Responsibilities

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Vocational College Skills Competition Organiza
 slug: /en/industry/education-d002-c033-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Tool Calls | Checks
-meta_description: Skills Competitions: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Competition Material Reconciliation
+meta_description: FastGPT field conflicts across competition regulations and registration forms, required-key enforcement in functionCall nodes, OpenSandbox plugin limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Material Reconciliation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Vocational College Skills Competition Organization: Compare Documents and Locate Differences

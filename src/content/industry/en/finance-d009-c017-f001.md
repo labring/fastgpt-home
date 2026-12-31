@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c017-f001
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Optoelectronics
-meta_description: HTTP Interfaces and External Systems for Optoelectronics Industry Research Report Retrieval
+meta_title: FastGPT Optoelectronics Retrieval HTTP Integration Guide
+meta_description: Covers heterogeneous report format conflicts, FastGPT workflow HTTP node boundaries, authentication binding, field validation baselines.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Optoelectronics Research Report Retrieval, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Optoelectronics Industry Research Report Retrieval

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Self-Funded Study Abroad Application Services:
 slug: /en/industry/education-d002-c046-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Tool Calls | Checks
-meta_description: Study Abroad Services: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for Material Verification
+meta_description: Covers FastGPT tool calling & plugins in enterprise workloads, detailing functionCall constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Study Abroad Application Material Verification, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Self-Funded Study Abroad Application Services: Compare Documents and Locate Differences

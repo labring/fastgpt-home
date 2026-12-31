@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的业务依据查询：向量模型与�
 slug: /zh/industry/education-d001-c054-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜向量索引·依据查询
-meta_description: 围绕自学考试考籍与毕业审核的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 自学考试考籍与毕业审核业务依据查询：FastGPT向量索引
+meta_description: 聚焦自考考籍与毕业审核业务依据查询，剖析课程替代规则、跨表成绩汇总等非标痛点，详解FastGPT向量索引参数权衡与状态机盲区，提供日志级排障与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 业务依据查询, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 自学考试考籍与毕业审核的业务依据查询：向量模型与索引

@@ -3,10 +3,11 @@ title: 同行评议组织的材料起草与责任交接：模型接入与配置
 slug: /zh/industry/education-d004-c067-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜模型配置·起草交接
-meta_description: 围绕同行评议组织的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议组织材料起草责任交接：FastGPT模型接入配置
+meta_description: 聚焦审稿邀请、专家意见与修改说明的跨单据冲突，剖析FastGPT五类模型职责绑定、maxContext与toolChoice制约，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 同行评议组织的材料起草与责任交接：模型接入与配置

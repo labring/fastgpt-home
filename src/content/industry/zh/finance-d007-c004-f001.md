@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c004-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专用设备收益率的HTTP 接口与外部系统
-meta_description: 专用设备收益率的HTTP 接口与外部系统：专用设备收益率的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 专用设备、收益率与行情日报播报、HTTP 接口与外部系统
+meta_title: 专用设备收益率行情日报播报：FastGPTHTTP接口集成
+meta_description: 围绕厂商白皮书、监管报告、第三方测试报告与协会标准，拆解跨页表头、印章遮挡、型号别名、单位量纲及假成功响应，结合FastGPT HTTP节点鉴权、变量绑定，给出参数约束与日志排障路径。
+keywords: FastGPT, 专用设备, 收益率与行情日报播报, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Self-Funded Study Abroad Application S
 slug: /en/industry/education-d001-c046-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Reranking | Evidence
-meta_description: Study Abroad Services: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT ReRank and Hybrid Retrieval Architecture Guide
+meta_description: FastGPT field conflicts across study-abroad documents, hybrid recall merge scoring, Cross-Encoder ReRank trade-offs, tenant filtering, and runtime regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Study-Abroad Application Evidence Queries, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Self-Funded Study Abroad Application Services: Find Supporting Evidence

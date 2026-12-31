@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for University Laboratory Safety Classific
 slug: /en/industry/education-d001-c064-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Reranking | Evidence
-meta_description: Lab Safety Categories: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Reranking for University Laboratory Safety
+meta_description: Field conflicts and recall noise in laboratory safety classification records, FastGPT hybrid recall merging with Cross-Encoder reranking, candidate pool.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Laboratory Safety Classification, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for University Laboratory Safety Classification: Find Supporting Evidence

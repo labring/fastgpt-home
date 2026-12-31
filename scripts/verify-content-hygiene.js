@@ -198,7 +198,7 @@ const EDITORIAL_MATCHER = new RegExp(
 );
 const HTML_EDITORIAL_PATTERN = ENGLISH_EDITORIAL_LABELS.map((label) =>
   label === 'revision'
-    ? '(?<!Program )revision'
+    ? '(?<!(?:Program|Curriculum) )revision'
     : label === 'schedule'
     ? '(?<![\\p{L}\\p{N}_]\\s+)schedule'
     : label

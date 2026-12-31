@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c148-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 酒店餐饮智能尽调报告的向量模型与索引
-meta_description: 酒店餐饮智能尽调报告的向量模型与索引：酒店餐饮智能尽调报告的向量模型与索引，涵盖配置与验证建议
-keywords: 酒店餐饮、智能尽调报告、向量模型与索引
+meta_title: 酒店餐饮智能尽调报告：FastGPT向量索引
+meta_description: 围绕门店台账、客流报表、报价扫描件与政策文件，拆解FastGPT分块、多向量映射、模型重建窗口及日志核验路径，降低尽调误判，详解向量模型与索引参数约束与日志核验路径。
+keywords: FastGPT, 酒店餐饮, 智能尽调报告, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

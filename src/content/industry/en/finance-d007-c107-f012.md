@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c107-f012
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Power Industry Yield
-meta_description: Model Access and Configuration for Power Industry Yield Rates
+meta_title: FastGPT Model Configuration for Power Generation Yield
+meta_description: Production-grade FastGPT architecture guide for power yield reporting workflows, covering heterogeneous data conflict boundaries, model gateway role.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Power Generation Yield Reporting Workflows, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Power Industry Yield Rates

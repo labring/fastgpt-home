@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c019-f009
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Duty-Free Financial
-meta_description: Citation Source and Traceability for Duty-Free Financial Report Analysis
+meta_title: FastGPT Citation Traceability for Duty-Free Financial Report
+meta_description: Covers cross-source evidence conflicts, quoteList output controls, runtime verification baselines, and log-based fault localization for FastGPT-powered.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Duty-Free Financial Report Analysis, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Duty-Free Financial Report Analysis

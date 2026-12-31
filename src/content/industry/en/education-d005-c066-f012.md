@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Initial Review of Academic Journal Subm
 slug: /en/industry/education-d005-c066-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Parsing | Versions
-meta_description: Journal Submissions: review parsing for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Document Parsing and Chunking for Journal Screening
+meta_description: FastGPT heterogeneous manuscript parsing, chunkSize and chunkSplitter trade-offs, parsed/indexing/indexed state gating, and log-level regression checks for journal.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Initial Screening, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Initial Review of Academic Journal Submissions: Maintain Document Versions and Changes

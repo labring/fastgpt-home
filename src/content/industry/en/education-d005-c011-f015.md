@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Exam Question Setting and Grading: Ma
 slug: /en/industry/education-d005-c011-f015
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Retrieval | Versions
-meta_description: School Exams: review retrieval for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval Architecture for Exam Document Versions
+meta_description: FastGPT retrieval architecture for K-12 exam authoring: multi-route recall, parameter constraints, and log verification for versioned document conflicts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Exam Authoring and Grading Knowledge Bases, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Exam Question Setting and Grading: Maintain Document Versions and Changes

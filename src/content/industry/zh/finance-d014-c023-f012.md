@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c023-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 军工电子财报分析的模型接入与配置
-meta_description: 军工电子财报分析的模型接入与配置：军工电子财报分析的模型接入与配置，涵盖配置与验证建议
-keywords: 军工电子、财报分析与报告生成、模型接入与配置
+meta_title: 军工电子财报分析报告生成：FastGPT模型接入配置
+meta_description: 面向军工电子财报分析场景，拆解扫描公告、跨页财报表格、型号参数与招投标条款冲突，说明FastGPT五类模型绑定、参数权衡、私有化部署及日志排障验证方法。
+keywords: FastGPT, 军工电子, 财报分析与报告生成, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

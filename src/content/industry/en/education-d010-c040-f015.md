@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for New Employee Onboarding and Training: Coordi
 slug: /en/industry/education-d010-c040-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Retrieval | Operations
-meta_description: Employee Onboarding: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Onboarding Retrieval Architecture Guide
+meta_description: Covers FastGPT rag retrieval for Onboarding Knowledge Retrieval, detailing searchMode constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Knowledge Retrieval, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for New Employee Onboarding and Training: Coordinate Operations and Application Handover

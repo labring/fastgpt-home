@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c039-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 厨卫电器收益率的表单与交互
-meta_description: 厨卫电器收益率的表单与交互：厨卫电器收益率的表单与交互，涵盖配置与验证建议。。。
-keywords: 厨卫电器、收益率与行情日报播报、表单与交互
+meta_title: 厨卫电器收益率行情日报播报：FastGPT表单交互编排
+meta_description: 围绕说明书PDF、能效报告、电商详情页与元器件规格书冲突，拆解FastGPT表单节点挂起恢复、输出对象边界、必填校验局限及日志回归验证路径。
+keywords: FastGPT, 厨卫电器, 收益率与行情日报播报, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

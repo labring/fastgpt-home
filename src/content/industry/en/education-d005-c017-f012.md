@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Undergraduate Program Establishment and
 slug: /en/industry/education-d005-c017-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Parsing | Versions
-meta_description: Undergraduate Programs: review parsing for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Program Proposal Archives
+meta_description: Heterogeneous program proposal payloads, cross-page tables, and sealed scans stress FastGPT parsing. Covers parsed, indexing, and indexed state flow.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Program Proposals, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Undergraduate Program Establishment and Adjustment: Maintain Document Versions and Changes

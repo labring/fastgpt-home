@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for School Mental Health Screening and Ref
 slug: /en/industry/education-d005-c015-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Automation | Versions
-meta_description: Student Mental Health: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Version Reconciliation Architecture
+meta_description: Architecture guide for FastGPT scheduled workflows reconciling screening, interview, and referral record versions across heterogeneous batch timestamps.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening and Referral Records, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for School Mental Health Screening and Referrals: Maintain Document Versions and Changes

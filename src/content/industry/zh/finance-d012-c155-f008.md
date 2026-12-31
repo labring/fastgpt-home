@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c155-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 饲料营销内容的工具调用与插件
-meta_description: 饲料营销内容的工具调用与插件：饲料营销内容的工具调用与插件，涵盖配置与验证建议。
-keywords: 饲料、营销内容与获客、工具调用与插件
+meta_title: 饲料营销内容获客：FastGPT工具调用插件
+meta_description: 聚焦饲料投研单据跨源口径冲突、期货夜盘时序错位与财报印章遮挡，拆解FastGPT工作流工具节点functionCall触发、必填追问与沙盒边界，给出日志排障与回归核验路径。
+keywords: FastGPT, 饲料, 营销内容与获客, FastGPT工具调用插件, functionCall, variables
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

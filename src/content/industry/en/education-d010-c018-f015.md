@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Undergraduate Curriculum Planning: Coordinat
 slug: /en/industry/education-d010-c018-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Retrieval | Operations
-meta_description: Program Revision: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Knowledge Base Retrieval and Recall: Deployment
+meta_description: Heterogeneous document fields, multi-path retrieval tuning, and runtime verification for FastGPT knowledge bases in on-premises academic program revision.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Knowledge Base Retrieval and Recall, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Undergraduate Curriculum Planning: Coordinate Operations and Application Handover

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c094-f013
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Refining Financing
-meta_description: Knowledge Base Retrieval and Recall for Refining Financing Daily Reports
+meta_title: FastGPT RAG Retrieval for Refining Financing Daily Reports
+meta_description: Production-grade FastGPT retrieval architecture for refining financing daily reports, covering heterogeneous source conflicts, multi-path RRF recall.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Refining Financing Daily Reports, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Refining Financing Daily Reports

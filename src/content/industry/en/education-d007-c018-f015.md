@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Undergraduate Curriculum Planning: Trace Exc
 slug: /en/industry/education-d007-c018-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Retrieval | Review
-meta_description: Program Revision: review retrieval for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Knowledge Retrieval for Curriculum Revision
+meta_description: Cross-table field conflicts, hybrid retrieval tuning, and log-based verification for FastGPT knowledge bases serving curriculum revision anomaly tracing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Audits, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Undergraduate Curriculum Planning: Trace Exceptions and Review Results

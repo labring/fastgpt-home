@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Kindergarten and Family Communication: Track P
 slug: /en/industry/education-d006-c004-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Tool Calls | Progress
-meta_description: Family Communication: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling: Home-School Record Reconciliation
+meta_description: Engineering guide to FastGPT tool calling for kindergarten home-school records: cross-source field conflicts, functionCall parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication Records, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Kindergarten and Family Communication: Track Progress and Check Statistics

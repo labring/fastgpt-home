@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c076-f009
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Cultural
-meta_description: Citation Sources and Traceability for Cultural and Entertainment Products Investment Research Knowledge Base Construction
+meta_title: FastGPT Citation Traceability for Cultural Goods Research
+meta_description: Production architecture guide for FastGPT citation provenance, covering heterogeneous investment research document conflict resolution, quoteList parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, FastGPT Cultural & Consumer Goods Investment Research, FastGPT Citation Traceability, detail, quoteList, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Cultural and Entertainment Products Investment Research Knowledge Base Construction

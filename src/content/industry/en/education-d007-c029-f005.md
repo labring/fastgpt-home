@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Vocational College Curriculum Pla
 slug: /en/industry/education-d007-c029-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Conversation | Review
-meta_description: Vocational Curricula: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Review: Context Poisoning and Key Drift
+meta_description: Covers FastGPT multi-turn prompts for Vocational Talent Development Plans, detailing messages constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Talent Development Plans, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Vocational College Curriculum Planning: Trace Exceptions and Review Results

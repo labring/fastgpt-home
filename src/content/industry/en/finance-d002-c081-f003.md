@@ -4,11 +4,12 @@ slug: /en/industry/finance-d002-c081-f003
 page_type: Industry scenario page
 article_section: Unified AI Platform and Multi-App Orchestration
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for the Unified AI Platform
-meta_description: Sharing and Embedding for the Unified AI Platform with Model Allocation
+meta_title: FastGPT Share and Embedding Architecture: Model
+meta_description: Production guide for FastGPT share and embedding: resolve cross-source model allocation conflicts, enforce identity boundaries, run pre-release.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Share and Embedding Architecture, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for the Unified AI Platform with Model Allocation

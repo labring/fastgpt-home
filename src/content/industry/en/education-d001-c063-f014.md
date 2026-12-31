@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Academic Misconduct Reports and I
 slug: /en/industry/education-d001-c063-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Model Setup | Evidence
-meta_description: Research Misconduct: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration and Configuration for Academic
+meta_description: Cross-document field conflicts, five model role bindings, channel routing constraints, and log-based verification for FastGPT deployments in misconduct.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigation Evidence Retrieval, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Academic Misconduct Reports and Investigations: Find Supporting Evidence

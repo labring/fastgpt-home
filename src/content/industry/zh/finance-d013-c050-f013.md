@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c050-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 塑料橡胶融资日报的知识库检索与召回
-meta_description: 塑料橡胶融资日报的知识库检索与召回：塑料橡胶融资日报的知识库检索与召回，涵盖配置与验证建议
-keywords: 塑料橡胶、融资日报、知识库检索与召回
+meta_title: 塑料橡胶融资日报：FastGPT知识库召回
+meta_description: 围绕交易所交割、现货报价、协会研报、海关统计与企业财报，解析跨页表头、术语别名、时序错配下的 FastGPT 检索参数权衡、日志排障与回归核验。
+keywords: FastGPT, 塑料橡胶, 融资日报, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c044-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业物业收益率的工作流编排
-meta_description: 商业物业收益率的工作流编排：商业物业收益率的工作流编排，涵盖配置与验证建议。。。
-keywords: 商业物业、收益率与行情日报播报、工作流编排
+meta_title: 商业物业收益率日报的FastGPT工作流编排实战
+meta_description: 围绕租赁合同、租金台账、运维日志与商圈调研，解析扫描件识别、跨表面积租金冲突、FastGPT DAG节点variables契约、交互分支状态持久化及日志报文排障验证。
+keywords: FastGPT, 商业物业, 收益率与行情日报播报, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

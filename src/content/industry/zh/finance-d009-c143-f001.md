@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c143-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 软件开发研报检索的HTTP 接口与外部系统
-meta_description: 软件开发研报检索的HTTP 接口与外部系统：软件开发研报检索的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 软件开发、研报检索与问答、HTTP 接口与外部系统
+meta_title: 软件开发研报检索问答：FastGPTHTTP接口集成
+meta_description: 聚焦代码提交、架构稿、Issue与依赖日志的命名版本冲突，拆解FastGPT HTTP节点鉴权、变量绑定、超时分页权衡及报文排障回归。
+keywords: FastGPT, 软件开发, 研报检索与问答, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

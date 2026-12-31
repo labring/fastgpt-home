@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c101-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Logistics Revenue
-meta_description: Conversation Logging and Auditing for Logistics Revenue Yield
+meta_title: FastGPT Audit & Logging for Logistics Yield Reporting
+meta_description: Production guide for FastGPT v4.17.3/v4.18.0: multi-source field conflict handling, OpenAPI pagination trade-offs, and runtime verification for logistics.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Logistics Yield Reporting, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Logistics Revenue Yield

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d010-c116-f009
 page_type: Industry scenario page
 article_section: Bidding and Tender Reports
 is_part_of: FastGPT Tech Center
-meta_title: Reference Sources and Traceability for Competitor Quote
-meta_description: Reference Sources and Traceability for Competitor Quote and Bidding Data
+meta_title: FastGPT Citation Traceability for Competitive Bid Pricing
+meta_description: Production FastGPT architecture guidance for competitive bid pricing retrieval, citation mapping, parameter tuning, empty-result handling.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Competitive Bid Pricing Reports, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Reference Sources and Traceability for Competitor Quote and Bidding Data

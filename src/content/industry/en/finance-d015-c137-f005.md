@@ -4,11 +4,12 @@ slug: /en/industry/finance-d015-c137-f005
 page_type: Industry scenario page
 article_section: Risk Control and Credit Document Review
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Loan Backlog
-meta_description: Multi-turn Dialogue and Prompt Engineering for Loan Backlog Risk Control
+meta_title: FastGPT for Post-Ledger Risk Control: Multi-Turn Dialogue
+meta_description: Covers FastGPT multi-turn prompts for Post-Ledger Risk Control, detailing messages and chatId trade-offs, deployment boundaries, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Post-Ledger Risk Control, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Loan Backlog Risk Control

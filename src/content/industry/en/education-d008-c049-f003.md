@@ -3,10 +3,11 @@ title: Sharing and Embedding for International Student Admissions and Enrollment
 slug: /en/industry/education-d008-c049-f003
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Sharing & Embeds | Access
-meta_description: International Students: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Sharing for International Student Admissions
+meta_description: Engineering guide for FastGPT share links in international student admissions: field conflicts, authentication boundaries, QPM quotas.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Student Admissions and Enrollment Management, FastGPT Share & Web Embed, short-redirect, shareId, enterprise RAG
 ---
 
 # Sharing and Embedding for International Student Admissions and Enrollment Records: Manage Authorized Access and External Services

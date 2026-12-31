@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for College Entrance Exam Application
 slug: /en/industry/education-d003-c051-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Conversation | Intake
-meta_description: Entrance Exam Eligibility: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Eligibility Review Architecture
+meta_description: Field conflict handling, memory-window truncation, variables key pinning, and packet-level verification for FastGPT multi-turn eligibility review.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, General College Entrance Examination Registration Eligibility Revi, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for College Entrance Exam Application Eligibility: Handle Questions and Collect Missing Information

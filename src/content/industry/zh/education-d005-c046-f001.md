@@ -3,10 +3,11 @@ title: 自费出国留学申请服务的资料版本与变更维护：HTTP 接�
 slug: /zh/industry/education-d005-c046-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 自费出国留学申请服务｜接口调用·版本维护
-meta_description: 围绕自费出国留学申请服务的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合留学服务合同、学校申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自费出国留学申请：HTTP接口集成实操
+meta_description: 围绕自费出国留学申请服务资料版本与变更维护核心单据与跨表冲突，剖析FastGPT在variables与customUid上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自费出国留学申请服务, 资料版本与变更维护, FastGPTHTTP接口集成, variables, customUid
 ---
 
 # 自费出国留学申请服务的资料版本与变更维护：HTTP 接口

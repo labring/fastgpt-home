@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c127-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航空装备收益率的工作流编排
-meta_description: 航空装备收益率的工作流编排：航空装备收益率的工作流编排，涵盖配置与验证建议。。。
-keywords: 航空装备、收益率与行情日报播报、工作流编排
+meta_title: 航空装备收益率日报的FastGPT工作流编排与多源核对
+meta_description: 围绕主机厂年报、型号节点公告、军工研报与航材报价单，解析跨页表头、单位混用、印章遮挡和时间戳错位，结合FastGPT DAG状态持久化、variables契约与交互分支权衡。
+keywords: FastGPT, 航空装备, 收益率与行情日报播报, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Public Vocational Skills Level Assessment: Han
 slug: /en/industry/education-d003-c034-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Workflows | Intake
-meta_description: Skills Certification: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for skills Evaluation Intake
+meta_description: Field contracts, deterministic routing, and controlled reflow for FastGPT workflows handling vocational evaluation intake, missing-item follow-up.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Evaluation Intake and Missing-Item Follow-Up, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Public Vocational Skills Level Assessment: Handle Questions and Collect Missing Information

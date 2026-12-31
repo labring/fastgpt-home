@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c085-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水泥研报检索的文档解析与分块
-meta_description: 水泥研报检索的文档解析与分块：水泥研报检索的文档解析与分块，涵盖配置与验证建议。
-keywords: 水泥、研报检索与问答、文档解析与分块
+meta_title: 水泥研报检索问答：FastGPT文档解析分块
+meta_description: 围绕水泥行业简报、财报、价格表与政策文件，拆解跨页表格、口径冲突和条款失效噪声，说明FastGPT分块参数权衡、索引状态核验及故障回归方法。
+keywords: FastGPT, 水泥, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

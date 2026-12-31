@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c111-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 畜禽养殖投研知识库建设的文档解析与分块
-meta_description: 畜禽养殖投研知识库建设的文档解析与分块：畜禽养殖投研知识库建设的文档解析与分块，涵盖配置与验证建议
-keywords: 畜禽养殖、投研知识库建设与治理、文档解析与分块
+meta_title: 畜禽养殖投研知识库建设治理：FastGPT文档解析分块
+meta_description: 面向协会监测、畜牧统计、饲料出货、养殖台账与疫病日志，梳理跨页表格、单位错位、口径冲突下的FastGPT解析链路、chunkSize权衡及三态索引排障验证。
+keywords: FastGPT, 畜禽养殖, 投研知识库建设与治理, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c045-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商用车收益率的HTTP 接口与外部系统
-meta_description: 商用车收益率的HTTP 接口与外部系统：商用车收益率的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 商用车、收益率与行情日报播报、HTTP 接口与外部系统
+meta_title: 商用车收益率行情日报播报：FastGPTHTTP接口集成
+meta_description: 围绕工信部公告、中汽协月报、上牌溯源与TMS台账，拆解PDF跨页表头、口径冲突、假成功响应及FastGPT HTTP节点鉴权、变量绑定、分页幂等的工程权衡与日志核验。
+keywords: FastGPT, 商用车, 收益率与行情日报播报, FastGPTHTTP接口集成, responseData, variables
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

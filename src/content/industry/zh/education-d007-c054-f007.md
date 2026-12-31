@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的异常追溯与人工复核：对话�
 slug: /zh/industry/education-d007-c054-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜会话记录·异常追溯
-meta_description: 围绕自学考试考籍与毕业审核的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自学考试考籍与毕：对话日志审计实操
+meta_description: 聚焦自考考籍毕业审核中课程替代、免考规则与论文成绩汇总的跨表冲突，详解FastGPT对话审计接口的chatId分页、responseChatItemId溯源与日志库拆分权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 异常追溯与人工复核, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 自学考试考籍与毕业审核的异常追溯与人工复核：对话日志与审计

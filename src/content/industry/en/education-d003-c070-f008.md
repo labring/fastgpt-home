@@ -3,10 +3,11 @@ title: Workflow Orchestration for Academic Journal Business Partnerships: Handle
 slug: /en/industry/education-d003-c070-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Workflows | Intake
-meta_description: Journal Partnerships: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Journal Cooperation
+meta_description: FastGPT field-level contracts, DAG state suspension, and controlled reflow for journal cooperation intake: type drift, silent branch skips.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Q&A Intake and Missing-Field Follow-Up in Journal, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Academic Journal Business Partnerships: Handle Questions and Collect Missing Information

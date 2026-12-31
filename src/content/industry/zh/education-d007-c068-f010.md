@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的异常追溯与人工复核：引用�
 slug: /zh/industry/education-d007-c068-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜引用溯源·异常追溯
-meta_description: 围绕期刊三审三校与编校质量的异常追溯与人工复核，说明引用来源与溯源的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 期刊三审三校引用溯源：FastGPT参数权衡与异常排障
+meta_description: 针对三审单与校样核对中的引用溯源难题，剖析FastGPT检索节点quoteList与quoteMaxToken的工程制约，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 异常追溯与人工复核, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 期刊三审三校与编校质量的异常追溯与人工复核：引用来源与溯源

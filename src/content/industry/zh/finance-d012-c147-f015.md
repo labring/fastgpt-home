@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c147-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 造纸营销内容的部署与升级
-meta_description: 造纸营销内容的部署与升级：造纸营销内容的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 造纸、营销内容与获客、部署与升级
+meta_title: 造纸营销内容获客：FastGPT私有部署升级
+meta_description: 聚焦木浆报价扫描件、跨页行业报告、纸种财报与环保政策文件的口径冲突，拆解FastGPT私有化镜像编排、OpenSandbox收敛及数据库快照回滚与日志核验路径。
+keywords: FastGPT, 造纸, 营销内容与获客, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

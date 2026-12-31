@@ -3,10 +3,11 @@ title: 实验室危化品采购与台账的业务依据查询：向量模型与�
 slug: /zh/industry/education-d001-c065-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 实验室危化品采购与台账｜向量索引·依据查询
-meta_description: 围绕实验室危化品采购与台账的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合危化品采购申请、领用登记确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 实验室危化品采购与台账业务依据查询：FastGPT向量索引
+meta_description: 聚焦危化品采购申请、领用登记与库存台账的跨单据核对，剖析FastGPT分块参数与多向量映射的精度权衡、切换模型后索引重建窗口期盲区，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 实验室危化品采购与台账, 业务依据查询, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 实验室危化品采购与台账的业务依据查询：向量模型与索引

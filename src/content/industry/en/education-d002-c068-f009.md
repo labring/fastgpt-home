@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Journal Review, Proofreading and Editorial Qua
 slug: /en/industry/education-d002-c068-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Tool Calls | Checks
-meta_description: Journal Editing: review tool calls for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Calling for Journal Proofreading Verification
+meta_description: Cross-source field conflicts in review sheets and proofs, FastGPT tool calling with functionCall and toolChoice constraints, OpenSandbox plugin limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Three-Stage Review and Proofreading Material Verification, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Journal Review, Proofreading and Editorial Quality: Compare Documents and Locate Differences

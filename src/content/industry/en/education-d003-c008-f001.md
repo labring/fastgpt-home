@@ -3,10 +3,11 @@ title: HTTP Integrations for School Admissions and Enrollment Organization: Hand
 slug: /en/industry/education-d003-c008-f001
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | HTTP | Intake
-meta_description: School Admissions: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node Architecture for Admissions Q&A Intake
+meta_description: Cross-document verification of admissions plans and enrollment materials through FastGPT HTTP nodes: auth headers, responseData parsing, offset pagination.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Admissions Q&A Intake and Missing-Item Follow-Up, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for School Admissions and Enrollment Organization: Handle Questions and Collect Missing Information

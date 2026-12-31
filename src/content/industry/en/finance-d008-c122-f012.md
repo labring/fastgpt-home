@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c122-f012
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Joint-Stock Bank
-meta_description: Model Access and Configuration for Joint-Stock Bank Intelligent Due Diligence Reports
+meta_title: FastGPT Model Configuration for Intelligent Due Diligence
+meta_description: Covers cross-source document parsing, model gateway routing, parameter tuning, and runtime verification for FastGPT-powered intelligent due diligence.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Intelligent Due Diligence Reporting in Joint-Stock Commercial, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Joint-Stock Bank Intelligent Due Diligence Reports

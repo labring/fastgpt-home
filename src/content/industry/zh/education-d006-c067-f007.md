@@ -3,10 +3,11 @@ title: 同行评议组织的进度记录与统计核对：对话日志与审计
 slug: /zh/industry/education-d006-c067-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜会话记录·进度核对
-meta_description: 围绕同行评议组织的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议进度记录与审计：FastGPT对话日志参数拆解
+meta_description: 针对审稿邀请、专家意见与修改说明的跨单据核对，剖析FastGPT对话审计接口中chatId、total、detail与MONGODB_URI的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 进度记录与统计核对, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 同行评议组织的进度记录与统计核对：对话日志与审计

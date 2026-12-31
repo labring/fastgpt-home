@@ -3,10 +3,11 @@ title: 普通高校招生录取投档的问答受理与缺项补问：多轮对�
 slug: /zh/industry/education-d003-c052-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高校招生录取投档｜多轮对话·缺项补问
-meta_description: 围绕普通高校招生录取投档的问答受理与缺项补问，说明多轮对话与提示词的配置前提与核对动作，结合招生计划、投档规则确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高校招生录取投档：问答受理缺项多轮对话编排
+meta_description: 聚焦招生计划、投档规则与退档说明的跨表冲突，拆解FastGPT记忆轮数截取与variables固化主键的权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高校招生录取投档, 问答受理与缺项补问, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 普通高校招生录取投档的问答受理与缺项补问：多轮对话与提示词

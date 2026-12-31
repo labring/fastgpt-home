@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Compulsory Education Dropout Preven
 slug: /en/industry/education-d007-c009-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Citations | Review
-meta_description: Dropout Prevention: review citations for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Dropout Risk Records
+meta_description: Engineering guide to FastGPT retrieval citation provenance for dropout-risk ledgers: quoteList conflicts, quoteMaxToken truncation, detail mapping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout Risk Workflows on FastGPT, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Compulsory Education Dropout Prevention: Trace Exceptions and Review Results

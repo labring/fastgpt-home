@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c083-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水务融资日报的文档解析与分块
-meta_description: 水务融资日报的文档解析与分块：水务融资日报的文档解析与分块，涵盖配置与验证建议。
-keywords: 水务、融资日报、文档解析与分块
+meta_title: 水务融资日报：FastGPT文档解析分块
+meta_description: 围绕SCADA调度记录、供水台账、月报、可研与招投标文件，梳理单位混用、跨页表头、印章遮挡及金额冲突，结合FastGPTchunkSize、chunkSplitter权衡与三态实操闭环。
+keywords: FastGPT, 水务, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

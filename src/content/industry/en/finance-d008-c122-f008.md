@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c122-f008
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Joint-Stock Bank Intelligent
-meta_description: Tool Calling and Plugins for Joint-Stock Bank Intelligent Due Diligence Reports
+meta_title: FastGPT Tool Calling for Banking Due Diligence Workflows
+meta_description: Production architecture guide for FastGPT v4.17.3+ tool calling, plugin execution, and runtime verification for regulated banking due diligence report.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Intelligent Due Diligence Reports in Joint-Stock Commercial, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Joint-Stock Bank Intelligent Due Diligence Reports

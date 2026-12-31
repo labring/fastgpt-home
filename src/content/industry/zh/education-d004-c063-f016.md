@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的材料起草与责任交接：表单与�
 slug: /zh/industry/education-d004-c063-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜表单交互·起草交接
-meta_description: 围绕学术不端举报调查处理的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术不端举报调查表单交互：FastGPT工作流挂起恢复与校验
+meta_description: 基于FastGPT学术不端举报调查材料起草与责任交接中，表单节点挂起恢复机制与跨表校验的工程实践，含日志排障与回归验证方法，给出formInput与formInputResul实操闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 学术不端举报调查处理的材料起草与责任交接：表单与交互

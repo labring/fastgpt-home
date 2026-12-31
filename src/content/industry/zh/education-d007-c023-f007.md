@@ -3,10 +3,11 @@ title: 学生处分与申诉处理的异常追溯与人工复核：对话日志�
 slug: /zh/industry/education-d007-c023-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 学生处分与申诉处理｜会话记录·异常追溯
-meta_description: 围绕学生处分与申诉处理的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合违纪事实材料、处分决定书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生处分与申诉处理：异常追溯人工对话日志审计
+meta_description: 聚焦违纪事实材料与申诉书跨单据核对，剖析FastGPT对话审计接口按chatId分页拉取、total消息计量与detail引用溯源的工程约束，以及共库I/O争抢与独立日志库拆分决策。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生处分与申诉处理, 异常追溯与人工复核, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 学生处分与申诉处理的异常追溯与人工复核：对话日志与审计

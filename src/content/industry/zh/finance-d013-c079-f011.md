@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c079-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 普钢融资日报的文档解析与分块
-meta_description: 普钢融资日报的文档解析与分块：普钢融资日报的文档解析与分块，涵盖配置与验证建议。
-keywords: 普钢、融资日报、文档解析与分块
+meta_title: 普钢融资日报：FastGPT文档解析分块
+meta_description: 围绕交易所行情、协会报告、钢厂台账与贸易商报价单，处理跨页表头、印章遮挡、口径冲突，结合FastGPT分块参数、索引三态与日志核验构建稳定检索链路。
+keywords: FastGPT, 普钢, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

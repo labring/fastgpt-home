@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的材料核对与差异定位：权限与�
 slug: /zh/industry/education-d002-c014-f013
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜文件权限·材料核对
-meta_description: 围绕学校德育与班主任工作的材料核对与差异定位，说明权限与数据隔离的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学校德育材料核对与差异定位：FastGPT权限隔离实战
+meta_description: 聚焦主题班会方案、综合素质记录与家访记录的多源核对，剖析FastGPT文件级鉴权与团队隔离参数，给出日志定位与回归验证的工程路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 材料核对与差异定位, FastGPT权限数据隔离, teamId, tmbId
 ---
 
 # 学校德育与班主任工作的材料核对与差异定位：权限与数据隔离

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Grade Entry and Credit Recognition: Find Sup
 slug: /en/industry/education-d001-c020-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Retrieval | Evidence
-meta_description: Grades and Credits: review retrieval for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Grade and Credit Evidence
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition Evidence Retrieval, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Grade Entry and Credit Recognition: Find Supporting Evidence

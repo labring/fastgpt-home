@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c098-f004
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Coal Chemical Industry
-meta_description: Vector Models and Indexing for Coal Chemical Industry Research Report Retrieval
+meta_title: FastGPT Vector Indexing for Coal Chemical Research Retrieval
+meta_description: Production architecture guide for FastGPT coal chemical research retrieval: cross-system field alignment, dual-store index mapping, chunking trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coal Chemical Research Report Retrieval, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Coal Chemical Industry Research Report Retrieval

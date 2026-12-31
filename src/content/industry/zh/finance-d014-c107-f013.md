@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c107-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电力财报分析的知识库检索与召回
-meta_description: 电力财报分析的知识库检索与召回：电力财报分析的知识库检索与召回，涵盖配置与验证建议
-keywords: 电力、财报分析与报告生成、知识库检索与召回
+meta_title: 电力财报分析报告生成：FastGPT知识库召回
+meta_description: 围绕调度日志、交易成交单、运维台账与政策研报，解析多源异构数据冲突、FastGPT检索参数权衡及召回排障验证方法，详解知识库检索与召回参数约束与日志核验路径。
+keywords: FastGPT, 电力, 财报分析与报告生成, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

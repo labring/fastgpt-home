@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c020-f005
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Ordnance
-meta_description: Multi-turn Dialogue and Prompt Engineering for Ordnance Equipment Yield Rates
+meta_title: FastGPT Multi-Turn Prompts for Military Equipment Yield
+meta_description: This guide covers cross-table field conflicts, FastGPT memory interception, prompt assembly, and runtime verification for military equipment yield.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Military Equipment Yield Calculations, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Ordnance Equipment Yield Rates

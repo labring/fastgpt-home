@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational Training Subsidy Applications: Main
 slug: /en/industry/education-d005-c037-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Workflows | Versions
-meta_description: Training Subsidies: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Vocational Training
+meta_description: Engineering guide for FastGPT workflow orchestration in vocational training subsidy claims: cross-system document version drift, DAG state machine.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Claims, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational Training Subsidy Applications: Maintain Document Versions and Changes

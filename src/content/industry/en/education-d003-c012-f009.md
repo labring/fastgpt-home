@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for District Teaching Research and Classroom Revie
 slug: /en/industry/education-d003-c012-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Tool Calls | Intake
-meta_description: Teaching Reviews: review tool calls for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Calling for Teaching-Research Intake
+meta_description: FastGPT workflow design for district teaching-research intake: mandatory document keys, clarifying-question policy, toolChoice locking, OpenSandbox plugin.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching-Research Intake, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for District Teaching Research and Classroom Reviews: Handle Questions and Collect Missing Information

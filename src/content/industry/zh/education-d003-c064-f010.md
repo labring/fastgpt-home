@@ -3,10 +3,11 @@ title: 高校实验室安全分级分类的问答受理与缺项补问：引用�
 slug: /zh/industry/education-d003-c064-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 高校实验室安全分级分类｜引用溯源·缺项补问
-meta_description: 围绕高校实验室安全分级分类的问答受理与缺项补问，说明引用来源与溯源的配置前提与核对动作，结合实验室分级分类表、危险源清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校实验室安全分级分类：问答受理缺项引用溯源
+meta_description: 聚焦分级分类表与危险源清单跨表冲突，剖析FastGPT引用数组输出与参数配比，给出空引用阻断与日志排障的落地验证方法，拆解quoteList与detail参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校实验室安全分级分类, 问答受理与缺项补问, FastGPT引用溯源, quoteList, detail
 ---
 
 # 高校实验室安全分级分类的问答受理与缺项补问：引用来源与溯源

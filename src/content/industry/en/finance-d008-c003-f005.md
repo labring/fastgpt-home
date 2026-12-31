@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c003-f005
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Professional
-meta_description: Multi-turn Dialogue and Prompt Engineering for Professional Chain Intelligent Due Diligence Reports
+meta_title: FastGPT Multi-Turn Prompts for Chain Retail Due Diligence
+meta_description: Covers FastGPT multi-turn prompts for Chain Retail Due Diligence Reports, detailing messages constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chain Retail Due Diligence Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Professional Chain Intelligent Due Diligence Reports

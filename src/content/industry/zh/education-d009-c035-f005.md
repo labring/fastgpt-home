@@ -3,10 +3,11 @@ title: 企业自主技能人才评价的多语资料与术语处理：多轮对�
 slug: /zh/industry/education-d009-c035-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 企业自主技能人才评价｜多轮对话·多语术语
-meta_description: 围绕企业自主技能人才评价的多语资料与术语处理，说明多轮对话与提示词的配置前提与核对动作，结合企业评价备案表、评价规范确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业自主技能人才评价：多语资料术语多轮对话编排
+meta_description: 聚焦企业评价备案表与岗位能力指标转换，剖析FastGPT多轮对话中记忆轮数截取与变量固化权衡，给出跨单据核对冲突的日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业自主技能人才评价, 多语资料与术语处理, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 企业自主技能人才评价的多语资料与术语处理：多轮对话与提示词

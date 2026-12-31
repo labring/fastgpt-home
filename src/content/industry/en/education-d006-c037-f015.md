@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational Training Subsidy Applications: Tr
 slug: /en/industry/education-d006-c037-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Retrieval | Progress
-meta_description: Training Subsidies: review retrieval for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Subsidy Claim Reconciliation
+meta_description: FastGPT retrieval pipeline for vocational training subsidy claims: heterogeneous document conflicts, temporal drift, multi-channel recall with RRF.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Claim Progress Records and, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational Training Subsidy Applications: Track Progress and Check Statistics

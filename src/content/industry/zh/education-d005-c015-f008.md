@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的资料版本与变更维护：工�
 slug: /zh/industry/education-d005-c015-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜工作流·版本维护
-meta_description: 围绕中小学心理健康筛查与转介的资料版本与变更维护，说明工作流编排的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学心理健康筛：工作流编排实操
+meta_description: 聚焦心理筛查方案、访谈记录与转介单的版本冲突与脏数据，剖析FastGPT工作流编排中variables类型契约，给出variables与selectResult工程约束与报文核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 资料版本与变更维护, FastGPT工作流编排, variables, selectResult
 ---
 
 # 中小学心理健康筛查与转介的资料版本与变更维护：工作流编排

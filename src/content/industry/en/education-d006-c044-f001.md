@@ -3,10 +3,11 @@ title: HTTP Integrations for Training Provider Scheduling and Lesson Records: Tr
 slug: /en/industry/education-d006-c044-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | HTTP | Progress
-meta_description: Training Schedules: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Scheduling Reconciliation Architecture
+meta_description: Heterogeneous field conflicts across scheduling, attendance, and payroll records, FastGPT HTTP node parameter constraints, and packet-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling and Attendance Reconciliation, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Training Provider Scheduling and Lesson Records: Track Progress and Check Statistics

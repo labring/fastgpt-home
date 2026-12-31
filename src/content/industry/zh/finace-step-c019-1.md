@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c019-1
 page_type: 行业作业环节页
 article_section: 保险
 is_part_of: FastGPT 技术中心
-meta_title: 再保险承保、分保与账务的汇总原保险业务形成可分保风险数据包：哪一部分能交给系统
-meta_description: 再保险承保、分保与账务的汇总原保险业务形成可分保风险数据包：哪一部分能交给系统：再保险承保、分保与账务的汇总原保险业务形成可分保风险数据包：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 再保险承保、分保与账务、保险、环节1
+meta_title: 再保险风险数据包工作流编排：FastGPT参数契约与排障验证
+meta_description: 直击treaty与bordereau字段冲突、分保账单币种混写等非标痛点，剖析FastGPT工作流中variables类型契约，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 再保险承保、分保与账务, 汇总原保险业务形成可分保风险数据包, FastGPT工作流编排, responseData, variables
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

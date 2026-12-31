@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Training Provider Scheduling an
 slug: /en/industry/education-d010-c044-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Chat Records | Operations
-meta_description: Training Schedules: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs: Scheduling Reconciliation Architecture
+meta_description: FastGPT audit logging for academic scheduling: cross-system document reconciliation, chatId pagination limits, shared MONGODB_URI I/O contention.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Training Provider Scheduling and Lesson Records: Coordinate Operations and Application Handover

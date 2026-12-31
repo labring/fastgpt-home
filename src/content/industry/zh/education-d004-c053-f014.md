@@ -3,10 +3,11 @@ title: 高校招生体检组织的材料起草与责任交接：模型接入与�
 slug: /zh/industry/education-d004-c053-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜模型配置·起草交接
-meta_description: 围绕高校招生体检组织的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校招生体检组织材料起草责任交接：FastGPT模型接入配置
+meta_description: 围绕高校招生体检组织材料起草与责任交接核心单据与跨表冲突，剖析FastGPT在maxContext与maxTokens上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 高校招生体检组织的材料起草与责任交接：模型接入与配置

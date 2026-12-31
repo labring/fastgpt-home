@@ -3,10 +3,11 @@ title: Workflow Orchestration for Pre-Departure Training and Overseas Safety: Tr
 slug: /en/industry/education-d007-c047-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Workflows | Review
-meta_description: Study Abroad Safety: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Pre-Departure Review
+meta_description: FastGPT DAG orchestration for pre-departure training review: variables type contracts, interactive suspension recovery, field-level constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training Review and Overseas Safety Alert, FastGPT Workflow Orchestration, variables, responseData, enterprise RAG
 ---
 
 # Workflow Orchestration for Pre-Departure Training and Overseas Safety: Trace Exceptions and Review Results

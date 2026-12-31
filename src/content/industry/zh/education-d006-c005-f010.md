@@ -3,10 +3,11 @@ title: 幼儿园安全防护与应急演练的进度记录与统计核对：引�
 slug: /zh/industry/education-d006-c005-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园安全防护与应急演练｜引用溯源·进度核对
-meta_description: 围绕幼儿园安全防护与应急演练的进度记录与统计核对，说明引用来源与溯源的配置前提与核对动作，结合安全隐患排查表、应急预案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园安全防护演练溯源：FastGPT引用数组与参数裁剪工程
+meta_description: 针对幼儿园安全隐患排查表、演练记录与门禁检查单的跨表核对，剖析FastGPT检索节点quoteList输出、quoteMaxToken裁剪与limit配比制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园安全防护与应急演练, 进度记录与统计核对, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 幼儿园安全防护与应急演练的进度记录与统计核对：引用来源与溯源

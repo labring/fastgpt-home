@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的业务依据查询：上下文与 
 slug: /zh/industry/education-d001-c006-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜上下文·依据查询
-meta_description: 围绕幼儿园办园行为与质量自评的业务依据查询，说明上下文与 token的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园办园行为与：上下文与Token实操
+meta_description: 针对自评报告与问题清单多源异构核对，剖析FastGPT中maxContext、quoteMaxToken与maxResponse的预算博弈，给出日志定位与回归验证的工程路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 业务依据查询, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 幼儿园办园行为与质量自评的业务依据查询：上下文与 token

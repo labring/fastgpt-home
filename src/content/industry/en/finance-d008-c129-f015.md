@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c129-f015
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Financial Leasing Intelligent
-meta_description: Deployment and Upgrade for Financial Leasing Intelligent Due Diligence Reports
+meta_title: FastGPT Deployment Guide for Financial Leasing Due Diligence
+meta_description: Production FastGPT architecture guide for financial leasing due diligence: multi-source document parsing, private mirror orchestration, storage alignment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Intelligent Due Diligence Reports in Financial Leasing, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Financial Leasing Intelligent Due Diligence Reports

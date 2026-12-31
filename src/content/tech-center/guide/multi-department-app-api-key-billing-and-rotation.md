@@ -9,6 +9,7 @@ meta_description: 基于FastGPT v4.18.3，讲解同一实例下绑定单应用�
 delivery_metadata: {"source_front_matter":{"task_id":"W23-deep-01","article_id":"W23-deep-01-zh","language":"zh","content_type":"deep","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"multi-department-app-api-key-billing-and-rotation","source_file":"深度内容-W23/中文/W23-deep-01-zh.md","sha256":"aea2f11ab1467a0db5ce06f11df8610c369174374e525e6f8208adfb45d1b3b2","meta_title":"FastGPT多部门应用Key治理与零停机轮换","meta_description":"基于FastGPT v4.18.3，讲解同一实例下绑定单应用的应用Key分配、按部门互斥筛选核算积分、依据对话日志渠道名列完成新旧密钥零停机轮换与CSV核账。","suggested_path":"/guide/multi-department-app-api-key-billing-and-rotation","length":"2223","length_unit":"叙述汉字"},"editorial_notes":["**来源说明**：本文《多部门共用FastGPT实例的应用级API Key治理：独立限额、部门用量拆分与零停机密钥轮换》依据 FastGPT v4.18.3 对应官方文档及官方发布资料于 2026-12-21 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, 应用级API Key, 多部门密钥限额, 部门用量拆分, 零停机密钥轮换, 智能体搭建
 ---
 
 # 多部门共用FastGPT实例的应用级API Key治理：独立限额、部门用量拆分与零停机密钥轮换

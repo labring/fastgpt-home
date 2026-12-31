@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for School Moral Education and Class Teach
 slug: /en/industry/education-d001-c014-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Reranking | Evidence
-meta_description: Pastoral Education: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Reranking for Moral Education Record Retrieval
+meta_description: Field conflicts and heterogeneous timestamp skew across moral education records erode recall precision; FastGPT hybrid retrieval, Cross-Encoder reranking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Moral Education Records, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for School Moral Education and Class Teacher Work: Find Supporting Evidence

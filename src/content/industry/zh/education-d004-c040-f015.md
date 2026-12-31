@@ -3,10 +3,11 @@ title: 企业新员工入职培训的材料起草与责任交接：知识库检�
 slug: /zh/industry/education-d004-c040-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 企业新员工入职培训｜知识检索·起草交接
-meta_description: 围绕企业新员工入职培训的材料起草与责任交接，说明知识库检索与召回的配置前提与核对动作，结合入职培训计划、课程签到表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业新员工培训材料检索召回：FastGPT参数权衡与排障
+meta_description: 聚焦入职培训计划、岗位说明书与试用期评估表的跨表冲突，剖析FastGPT多路检索中searchMode、similarity，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业新员工入职培训, 材料起草与责任交接, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 企业新员工入职培训的材料起草与责任交接：知识库检索与召回

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c075-f004
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Vehicle Industry Investment
-meta_description: Vector Models and Indexing for Vehicle Industry Investment Research Knowledge Base Construction
+meta_title: FastGPT Vector Index Guide for Automotive Research
+meta_description: Production FastGPT architecture for automotive research knowledge bases: heterogeneous document conflicts, chunking trade-offs, index state verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automotive Investment Research Knowledge Bases, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Vehicle Industry Investment Research Knowledge Base Construction

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten Safety and Emergency Drills: Hand
 slug: /en/industry/education-d009-c005-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Workflows | Multilingual
-meta_description: Kindergarten Safety: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Safety Drill Terminology
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Kindergarten Safety Records and Drill Terminology, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten Safety and Emergency Drills: Handle Multilingual Materials and Terminology

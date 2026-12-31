@@ -3,10 +3,11 @@ title: 中小学课程表与课后服务排课的业务依据查询：向量模�
 slug: /zh/industry/education-d001-c010-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学课程表与课后服务排课｜向量索引·依据查询
-meta_description: 围绕中小学课程表与课后服务排课的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合总课表、教师任课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学排课业务依据查询：FastGPT向量模型与索引工程实践
+meta_description: 聚焦总课表、教师任课表与课后服务项目表的多源冲突，剖析FastGPT分块粒度、索引状态流转与向量库连接边界，给出日志定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学课程表与课后服务排课, 业务依据查询, FastGPT向量索引, defaultToken, MONGODB_URI
 ---
 
 # 中小学课程表与课后服务排课的业务依据查询：向量模型与索引

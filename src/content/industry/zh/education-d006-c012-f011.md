@@ -3,10 +3,11 @@ title: 区县教研活动与听评课的进度记录与统计核对：数据库�
 slug: /zh/industry/education-d006-c012-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 区县教研活动与听评课｜部署连接·进度核对
-meta_description: 围绕区县教研活动与听评课的进度记录与统计核对，说明数据库与运维的配置前提与核对动作，结合教研活动通知、听课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT区县教研活动与听评课：进度记录统计数据库运维
+meta_description: 聚焦教研活动通知、听课记录与评课纪要的跨表核对，剖析FastGPTMONGODB_URI与PG_URL分库存储、DB_MAX_LINK连接池耗尽风险及备份时间点一致性。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 区县教研活动与听评课, 进度记录与统计核对, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 区县教研活动与听评课的进度记录与统计核对：数据库与运维

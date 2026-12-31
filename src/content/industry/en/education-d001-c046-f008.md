@@ -3,10 +3,11 @@ title: Workflow Orchestration for Self-Funded Study Abroad Application Services:
 slug: /en/industry/education-d001-c046-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Workflows | Evidence
-meta_description: Study Abroad Services: review workflows for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Study-Abroad
+meta_description: Engineering guide to FastGPT DAG orchestration for study-abroad evidence retrieval: heterogeneous document contracts, typed variables, node-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Study-Abroad Application Evidence Retrieval, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Self-Funded Study Abroad Application Services: Find Supporting Evidence

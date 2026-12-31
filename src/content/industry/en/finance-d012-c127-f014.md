@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c127-f014
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Aviation Equipment Marketing
-meta_description: Forms and Interactions for Aviation Equipment Marketing Content
+meta_title: FastGPT Architecture Guide: Form Interaction and Data
+meta_description: Production FastGPT architecture guidance for aviation equipment marketing workflows, covering form state boundaries, cross-document data validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Aviation Equipment Marketing Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and Interactions for Aviation Equipment Marketing Content

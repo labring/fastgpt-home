@@ -3,10 +3,11 @@ title: Workflow Orchestration for Course Selection, Timetables and Classroom All
 slug: /en/industry/education-d002-c019-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Workflows | Checks
-meta_description: Course Scheduling: review workflows for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Course Scheduling
+meta_description: FastGPT DAG orchestration for cross-department course conflicts, heterogeneous classroom ledgers, variables type contracts, and log-based regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Classroom Resource Reconciliation, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Course Selection, Timetables and Classroom Allocation: Compare Documents and Locate Differences

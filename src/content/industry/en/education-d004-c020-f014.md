@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Grade Entry and Credit Recognitio
 slug: /en/industry/education-d004-c020-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Model Setup | Handover
-meta_description: Grades and Credits: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Configuration for Grade Entry and Credit
+meta_description: Engineering guide for FastGPT model integration in grade entry and credit recognition: channel binding, parameter constraints, log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Grade Entry and Credit Recognition: Draft Materials and Hand Over Responsibilities

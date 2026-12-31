@@ -3,10 +3,11 @@ title: Forms and User Interaction for Kindergarten Healthcare and Meal Managemen
 slug: /en/industry/education-d008-c003-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Forms | Access
-meta_description: Child Health and Meals: review forms for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Input and Interaction Nodes for Kindergarten
+meta_description: FastGPT formInput suspension, formInputResult propagation, and userSelect field isolation for kindergarten health ledgers, with downstream validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Meal Management, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Kindergarten Healthcare and Meal Management: Manage Authorized Access and External Services

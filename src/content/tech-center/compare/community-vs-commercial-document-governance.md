@@ -4,11 +4,12 @@ slug: /zh/compare/community-vs-commercial-document-governance
 page_type: matrix
 source: https://doc.fastgpt.cn/guide/version/commercial
 source_type: 深度场景内容
-meta_title: FastGPT社区版与商业版权限审计运维对照
-meta_description: 从资料敏感度、协作层级与留痕要求切入，对照FastGPT社区版与商业版在文档权限、审计日志及运维治理上的差异，明确文件级权限、SSO、多租户与全局审计的选型边界。
+meta_title: FastGPT社区版与商业版权限审计及运维治理对照
+meta_description: 从资料敏感度、多部门协作与合规留痕切入，对照FastGPT开源社区版与部署fastgpt-pro镜像的企业商业版在tmbId文件级权限、SSO、多租户计费与全局审计上的边界。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-matrix-07","article_id":"W22-matrix-07-zh","language":"zh","content_type":"matrix","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"community-vs-commercial-document-governance","source_file":"决策矩阵-W22/中文/W22-matrix-07-zh.md","sha256":"5bd67ec1814fe762dff0be71d6950ad6e950cb9b8f8091beab731070de16856c","meta_title":"FastGPT社区版与商业版权限审计运维对照","meta_description":"从资料敏感度、协作层级与留痕要求切入，对照FastGPT社区版与商业版在文档权限、审计日志及运维治理上的差异，明确文件级权限、SSO、多租户与全局审计的选型边界。"},"editorial_notes":["**来源说明**：本文《FastGPT开源社区版与企业商业版在文档权限、审计日志与运维治理上的对照》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 开源社区版与商业版对比, fastgpt-pro, 文件级知识库权限, SSO单点登录, 全局审计日志
 ---
 
 # FastGPT开源社区版与企业商业版在文档权限、审计日志与运维治理上的对照

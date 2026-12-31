@@ -3,10 +3,11 @@ title: 期刊出版许可与年度核验的异常追溯与人工复核：知识�
 slug: /zh/industry/education-d007-c069-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊出版许可与年度核验｜知识检索·异常追溯
-meta_description: 围绕期刊出版许可与年度核验的异常追溯与人工复核，说明知识库检索与召回的配置前提与核对动作，结合期刊出版许可证、年度核验表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊出版许可与年度核验：异常追溯人工知识库召回
+meta_description: 针对期刊出版许可证与年度核验材料中的跨表冲突与非标脏数据，剖析FastGPT多路检索中searchMode、similarity，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊出版许可与年度核验, 异常追溯与人工复核, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 期刊出版许可与年度核验的异常追溯与人工复核：知识库检索与召回

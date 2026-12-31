@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Daily Kindergarten Care Management: Handle Que
 slug: /en/industry/education-d003-c001-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Tool Calls | Intake
-meta_description: Kindergarten Care: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for Care Q&A Intake
+meta_description: Architecture guide for FastGPT tool nodes handling kindergarten care Q&A intake: required primary keys, follow-up enforcement, toolChoice disambiguation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Q&A Intake and Missing-Field Follow-Up in Kindergarten, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Daily Kindergarten Care Management: Handle Questions and Collect Missing Information

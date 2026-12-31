@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c086-f013
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Automotive Service
-meta_description: Knowledge Base Retrieval and Recall for Automotive Service Research Report Queries
+meta_title: FastGPT RAG Retrieval for Automotive Service Research Report
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing usingReRank constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automotive Service Research Report Workflows, FastGPT RAG Retrieval, usingReRank, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Automotive Service Research Report Queries

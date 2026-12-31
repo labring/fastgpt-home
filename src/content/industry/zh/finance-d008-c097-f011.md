@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c097-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 焦煤智能尽调报告的文档解析与分块
-meta_description: 焦煤智能尽调报告的文档解析与分块：焦煤智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 焦煤、智能尽调报告、文档解析与分块
+meta_title: 焦煤智能尽调报告：FastGPT文档解析分块
+meta_description: 围绕焦煤供需报告、期货行情、港口库存、质检与政策文件，拆解跨页表头、扫描印章、口径冲突及FastGPT分块参数权衡、三态索引排障。
+keywords: FastGPT, 焦煤, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

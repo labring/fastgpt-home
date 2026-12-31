@@ -3,10 +3,11 @@ title: 中小学学籍建立与异动的部署运维与应用交接：部署与�
 slug: /zh/industry/education-d010-c007-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学学籍建立与异动｜部署升级·运维交接
-meta_description: 围绕中小学学籍建立与异动的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合学籍档案、转学申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学学籍异动部署升级：FastGPT私有化集群迁移与排障
+meta_description: 面向学籍管理员与实施工程师，拆解转学申请、休复学材料等单据在FastGPT私有化升级中的版本对齐、迁移脚本手动触发与日志排障，详解部署与升级参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学学籍建立与异动, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 中小学学籍建立与异动的部署运维与应用交接：部署与升级

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Foreign Teacher Recruitment and Course Schedul
 slug: /en/industry/education-d006-c050-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Tool Calls | Progress
-meta_description: Foreign Teachers: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for Faculty Appointment Workflows
+meta_description: Field conflicts across appointment contracts and course schedules, FastGPT tool node parameter constraints, sandbox quotas, and log-level regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Faculty Appointment and Course Scheduling Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Foreign Teacher Recruitment and Course Scheduling: Track Progress and Check Statistics

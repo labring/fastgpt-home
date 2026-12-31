@@ -3,10 +3,11 @@ title: Workflow Orchestration for University Laboratory Safety Classification: C
 slug: /en/industry/education-d010-c064-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Workflows | Operations
-meta_description: Lab Safety Categories: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Lab Safety Classification Workflow Architecture
+meta_description: Field-level alignment, DAG parameter contracts, and runtime log verification for FastGPT orchestration of laboratory safety classification and hazard.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Safety Classification, FastGPT Workflow Orchestration, formInputResult, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for University Laboratory Safety Classification: Coordinate Operations and Application Handover

@@ -3,10 +3,11 @@ title: 校外培训合规备案与处罚应对的部署运维与应用交接：�
 slug: /zh/industry/education-d010-c045-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 校外培训合规备案与处罚应对｜工作流·运维交接
-meta_description: 围绕校外培训合规备案与处罚应对的部署运维与应用交接，说明工作流编排的配置前提与核对动作，结合办学许可证、课程备案材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT校外培训合规备案：工作流编排实操
+meta_description: 围绕校外培训合规备案与处罚应对部署运维与应用交接核心单据与跨表冲突，剖析FastGPT在variables与selectResult上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 校外培训合规备案与处罚应对, 部署运维与应用交接, FastGPT工作流编排, variables, selectResult
 ---
 
 # 校外培训合规备案与处罚应对的部署运维与应用交接：工作流编排

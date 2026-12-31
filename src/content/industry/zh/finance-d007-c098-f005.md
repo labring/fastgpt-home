@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c098-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 煤化工收益率的多轮对话与提示词
-meta_description: 煤化工收益率的多轮对话与提示词：煤化工收益率的多轮对话与提示词，涵盖配置与验证建议
-keywords: 煤化工、收益率与行情日报播报、多轮对话与提示词
+meta_title: 煤化工收益率行情日报播报：FastGPT多轮对话编排
+meta_description: 围绕可研报告、环评公示、期货报表与能源简报的跨页表头、印章遮挡、口径错位，拆解FastGPT记忆截取、变量固化与上下文污染权衡及日志回归方法。
+keywords: FastGPT, 煤化工, 收益率与行情日报播报, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

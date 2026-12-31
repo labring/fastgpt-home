@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c052-f005
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Multi-Holding Company Financing Daily Report: Multi-Turn
-meta_description: Multi-Holding Company Financing Daily Report: Multi-Turn Dialogue and Prompt Engineering
+meta_title: FastGPT Multi-Turn Architecture for Diversified Holding
+meta_description: Production-grade FastGPT architecture guide for diversified holding financing daily reports, covering heterogeneous financial document conflict resolution.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Diversified Holding Financing Daily Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Holding Company Financing Daily Report: Multi-Turn Dialogue and Prompt Engineering

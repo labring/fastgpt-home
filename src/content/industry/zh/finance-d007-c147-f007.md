@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c147-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 造纸收益率的工作流编排
-meta_description: 造纸收益率的工作流编排：造纸收益率的工作流编排，涵盖配置与验证建议。。。。。。。
-keywords: 造纸、收益率与行情日报播报、工作流编排
+meta_title: 造纸行业收益率日报的FastGPT工作流编排实战
+meta_description: 聚焦木浆报价扫描件、跨页行业月报、纸种财报与环保政策的口径冲突，拆解FastGPT DAG节点契约、交互挂起状态与确定性路由权衡，给出日志报文排障路径。
+keywords: FastGPT, 造纸, 收益率与行情日报播报, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

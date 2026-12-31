@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational School Student Internships: Manage 
 slug: /en/industry/education-d008-c030-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Workflows | Access
-meta_description: Student Internships: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Internship Compliance Workflow Architecture
+meta_description: FastGPT DAG orchestration for internship compliance: cross-source reconciliation of OCR agreements and job feeds, type contracts, controlled loops.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Compliance, FastGPT Workflow Orchestration, nodeId, responseData, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational School Student Internships: Manage Authorized Access and External Services

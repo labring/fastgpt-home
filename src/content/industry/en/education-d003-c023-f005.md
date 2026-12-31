@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Student Discipline and Appeals: H
 slug: /en/industry/education-d003-c023-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Conversation | Intake
-meta_description: Student Appeals: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Intake for Disciplinary Appeals
+meta_description: Cross-document field conflicts, memory truncation, and variables key pinning in FastGPT multi-turn disciplinary intake, with component constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Processing, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Student Discipline and Appeals: Handle Questions and Collect Missing Information

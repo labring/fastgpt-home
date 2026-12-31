@@ -3,10 +3,11 @@ title: 成人高考报名与录取管理的进度记录与统计核对：数据�
 slug: /zh/industry/education-d006-c055-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 成人高考报名与录取管理｜部署连接·进度核对
-meta_description: 围绕成人高考报名与录取管理的进度记录与统计核对，说明数据库与运维的配置前提与核对动作，结合成人高考报名表、照顾加分材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT成人高考报名与录取管理：进度记录统计数据库运维
+meta_description: 针对成人高考报名表、加分材料与录取名册的跨表核对，剖析FastGPT在私有化部署中MONGODB_URI、PG_URL与DB_MAX_LINK的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成人高考报名与录取管理, 进度记录与统计核对, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 成人高考报名与录取管理的进度记录与统计核对：数据库与运维

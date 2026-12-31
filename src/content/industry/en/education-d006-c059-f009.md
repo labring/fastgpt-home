@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Research Budget Adjustments and Reimbursement:
 slug: /en/industry/education-d006-c059-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Tool Calls | Progress
-meta_description: Research Finance: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling & Plugins for Research Grant Budget
+meta_description: Field-level normalization, required-key locking, toolChoice scoping, and OpenSandbox limits for FastGPT tool nodes auditing grant budget adjustments.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Grant Budget Adjustment and Reimbursement Progress, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Research Budget Adjustments and Reimbursement: Track Progress and Check Statistics

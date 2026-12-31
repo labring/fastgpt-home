@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c140-f005
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Funding
-meta_description: Multi-turn Dialogue and Prompt Engineering for Funding Source KYC
+meta_title: FastGPT Architecture Guide for Multi-Turn Source-of-Funds
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing messages constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Turn Source-of-Funds KYC Verification, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Funding Source KYC

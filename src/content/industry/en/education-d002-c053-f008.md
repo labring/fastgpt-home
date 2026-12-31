@@ -3,10 +3,11 @@ title: Workflow Orchestration for College Admissions Health Examination Organiza
 slug: /en/industry/education-d002-c053-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Workflows | Checks
-meta_description: Admissions Health Exams: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Admissions Physical
+meta_description: FastGPT workflow orchestration for admissions physical exam material reconciliation: cross-source field conflicts, deterministic routing contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Physical Examination Material Reconciliation and Discre, FastGPT Workflow Orchestration, responseData, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for College Admissions Health Examination Organization: Compare Documents and Locate Differences

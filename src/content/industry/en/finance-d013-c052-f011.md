@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c052-f011
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Financing Daily Reports
-meta_description: Document Parsing and Chunking for Financing Daily Reports
+meta_title: FastGPT Document Chunking for Multi-Group Holding Financing
+meta_description: Production guide for FastGPT document parsing, chunking, and three-state indexing for multi-group holding financing reports, covering field conflicts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Group Holding Financing Daily Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Financing Daily Reports

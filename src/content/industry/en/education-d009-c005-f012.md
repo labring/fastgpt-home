@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Kindergarten Safety and Emergency Drill
 slug: /en/industry/education-d009-c005-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Parsing | Multilingual
-meta_description: Kindergarten Safety: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Safety Records
+meta_description: FastGPT document parsing and chunking for kindergarten safety records: tri-state indexing, chunkSize and chunkSplitter constraints, OCR handling.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Kindergarten Safety Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Kindergarten Safety and Emergency Drills: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: 留学行前培训与境外安全提醒的业务依据查询：工作流�
 slug: /zh/industry/education-d001-c047-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 留学行前培训与境外安全提醒｜工作流·依据查询
-meta_description: 围绕留学行前培训与境外安全提醒的业务依据查询，说明工作流编排的配置前提与核对动作，结合行前培训课件、安全提示清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT留学行前培训与境：工作流编排实操
+meta_description: 针对行前培训课件与安全提示清单的多源异构冲突，剖析FastGPT工作流编排中variables类型契约、selectResult分支路由与responseData回传的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 留学行前培训与境外安全提醒, 业务依据查询, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 留学行前培训与境外安全提醒的业务依据查询：工作流编排

@@ -3,10 +3,11 @@ title: Database Connections and Operations for School Exam Question Setting and 
 slug: /en/industry/education-d010-c011-f011
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Databases | Operations
-meta_description: School Exams: review databases for operational handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Storage Architecture for Exam Grading Systems
+meta_description: Cross-database field conflicts, connection pool quotas, and vector recall concurrency in FastGPT exam grading deployments, with runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Authoring and Grading Deployments, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for School Exam Question Setting and Grading: Coordinate Operations and Application Handover

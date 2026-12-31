@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c103-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 环境监测智能尽调报告的向量模型与索引
-meta_description: 环境监测智能尽调报告的向量模型与索引：环境监测智能尽调报告的向量模型与索引，涵盖配置与验证建议
-keywords: 环境监测、智能尽调报告、向量模型与索引
+meta_title: 环境监测智能尽调报告：FastGPT向量索引
+meta_description: 面向传感器记录、遥感报告、环评扫描件与排放台账，解析 FastGPT 分块、多向量映射、模型切换重建窗口及日志核验方法，降低环境风险评级与核保误判。
+keywords: FastGPT, 环境监测, 智能尽调报告, FastGPT向量索引, PG_URL, defaultToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

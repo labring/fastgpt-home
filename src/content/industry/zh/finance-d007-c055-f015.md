@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c055-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 大气治理收益率的部署与升级
-meta_description: 大气治理收益率的部署与升级：大气治理收益率的部署与升级，涵盖配置与验证建议。。。
-keywords: 大气治理、收益率与行情日报播报、部署与升级
+meta_title: 大气治理收益率行情日报播报：FastGPT私有部署升级
+meta_description: 面向投研、ESG、保险定价与合规岗位，拆解监测数据、企业报表、政策文件跨源对齐难题，梳理FastGPT私有化部署参数权衡、手动迁移顺序与日志排障验证路径。
+keywords: FastGPT, 大气治理, 收益率与行情日报播报, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

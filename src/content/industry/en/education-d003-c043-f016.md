@@ -3,10 +3,11 @@ title: Forms and User Interaction for Training Provider Admissions and Inquiry F
 slug: /en/industry/education-d003-c043-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Forms | Intake
-meta_description: Training Admissions: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input: Enrollment Intake State Machine
+meta_description: FastGPT formInput suspension and resume for enrollment intake: field conflicts across CRM, ad, trial, and contract sources, downstream validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Consultation Intake and Missing-Field Follow-Up, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Training Provider Admissions and Inquiry Follow-Up: Handle Questions and Collect Missing Information

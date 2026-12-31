@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c128-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航运港口营销内容的向量模型与索引
-meta_description: 航运港口营销内容的向量模型与索引：航运港口营销内容的向量模型与索引，涵盖配置与验证建议
-keywords: 航运港口、营销内容与获客、向量模型与索引
+meta_title: 航运港口营销内容获客：FastGPT向量索引
+meta_description: 面向港口台账、船期API、海关舱单与政策公告的脏数据治理，拆解FastGPT分块参数权衡、pg向量索引同步盲区及线上排障回归路径。
+keywords: FastGPT, 航运港口, 营销内容与获客, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

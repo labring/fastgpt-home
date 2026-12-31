@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的材料核对与差异定位：上�
 slug: /zh/industry/education-d002-c015-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜上下文·材料核对
-meta_description: 围绕中小学心理健康筛查与转介的材料核对与差异定位，说明上下文与 token的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学心理健康筛：上下文与Token实操
+meta_description: 聚焦心理筛查方案、访谈记录与转介单的跨表字段冲突，剖析FastGPT中maxContext、quoteMaxToken与maxResponse的预算博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 材料核对与差异定位, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 中小学心理健康筛查与转介的材料核对与差异定位：上下文 tok

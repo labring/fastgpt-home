@@ -3,10 +3,11 @@ title: 区县教研活动与听评课的材料起草与责任交接：模型接�
 slug: /zh/industry/education-d004-c012-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 区县教研活动与听评课｜模型配置·起草交接
-meta_description: 围绕区县教研活动与听评课的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合教研活动通知、听课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT区县教研活动与听评课：材料起草责任模型接入配置
+meta_description: 针对教研活动通知、听课记录、评课纪要等单据的跨表冲突与非标格式，剖析FastGPT五类模型绑定、maxContext与pricing.tiers参数权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 区县教研活动与听评课, 材料起草与责任交接, FastGPT模型接入配置, quoteMaxToken, maxTokens
 ---
 
 # 区县教研活动与听评课的材料起草与责任交接：模型接入与配置

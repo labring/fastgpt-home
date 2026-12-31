@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c101-f014
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Form and Interaction for Logistics Revenue Rates
-meta_description: Form and Interaction for Logistics Revenue Rates
+meta_title: FastGPT Form Workflows for Logistics Yield Reporting
+meta_description: Production FastGPT architecture for logistics yield reporting: heterogeneous field reconciliation, suspended form state handling, component constraints.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Logistics Yield Reporting, FastGPT Interactive Form Nodes, formInputResult, selectResult, enterprise RAG
 ---
 
 # Form and Interaction for Logistics Revenue Rates

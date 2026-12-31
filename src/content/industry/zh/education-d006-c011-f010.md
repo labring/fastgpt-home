@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的进度记录与统计核对：引用来源�
 slug: /zh/industry/education-d006-c011-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜引用溯源·进度核对
-meta_description: 围绕中小学考试命题阅卷的进度记录与统计核对，说明引用来源与溯源的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学命题阅卷溯源：FastGPT引用数组与统计核对工程实践
+meta_description: 聚焦双向细目表与评分细则的跨单据核对，剖析FastGPT检索节点quoteList引用数组、quoteMaxToken裁剪与limit配比权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 进度记录与统计核对, FastGPT引用溯源, quoteList, detail
 ---
 
 # 中小学考试命题阅卷的进度记录与统计核对：引用来源与溯源

@@ -4,11 +4,12 @@ slug: /en/guide/first-document-agent-and-coze-migration
 page_type: hub
 source: https://doc.fastgpt.cn/developers/coze-migration
 source_type: 深度场景内容
-meta_title: Enterprise Document Agent and Migration Hub
-meta_description: Guide enterprise document-agent setup, RAG knowledge base design, workflow HTTP integration, Coze migration scope, and FastGPT acceptance checks.
+meta_title: FastGPT Enterprise Document Agent & Migration Hub
+meta_description: Set up a first enterprise document agent in FastGPT across RAG dataset design, variables routing, HTTP workflow integration, and legacy migration checks.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-hub-01","article_id":"W22-hub-01-en","language":"en","content_type":"hub","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"first-document-agent-and-coze-migration","source_file":"聚合导航-W22/英文/W22-hub-01-en.md","sha256":"492cf063df1299b19860837fa0509720318af5eeeacee8ec5b112f1b31fc7fcc","meta_title":"Enterprise Document Agent and Migration Hub","meta_description":"Guide enterprise document-agent setup, RAG knowledge base design, workflow HTTP integration, Coze migration scope, and FastGPT acceptance checks.","paired_zh_sha256":"c73046af40fdb42cde73ff88c358cc52288cd0fd044fbef25b0568081ba8f8a0"},"editorial_notes":["**Source**: \"First Enterprise Document Agent Setup and Pre-Sunset Workflow Migration Hub\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, enterprise document agent, workflow migration hub, RAG dataset setup, HTTP node integration, agent acceptance
 ---
 
 # First Enterprise Document Agent Setup and Pre-Sunset Workflow Migration Hub

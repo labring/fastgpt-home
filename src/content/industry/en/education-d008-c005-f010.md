@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Kindergarten Safety and Emergency D
 slug: /en/industry/education-d008-c005-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Citations | Access
-meta_description: Kindergarten Safety: review citations for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Safety Records
+meta_description: Field conflicts across heterogeneous safety documents, FastGPT retrieval node trade-offs between quoteMaxToken and limit, empty quoteList blocking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Records in FastGPT, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citations and Source Traceability for Kindergarten Safety and Emergency Drills: Manage Authorized Access and External Services

@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Research Ethics Review: Manage Au
 slug: /en/industry/education-d008-c062-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Conversation | Access
-meta_description: Research Ethics: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Ethics Review: Multi-Turn Access Architecture
+meta_description: FastGPT architecture for ethics review access: cross-document field conflicts, memory-window truncation, variables key pinning, customUid identity locking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Research Ethics Review: Manage Authorized Access and External Services

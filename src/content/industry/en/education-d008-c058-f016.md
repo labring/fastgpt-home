@@ -3,10 +3,11 @@ title: Forms and User Interaction for Research Project Task Agreement Signing: M
 slug: /en/industry/education-d008-c058-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Forms | Access
-meta_description: Research Agreements: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Task Book Authorization
+meta_description: FastGPT cross-table field conflicts, non-standard seal pages, formInput state resumption, downstream validation boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Book Authorization and External, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Research Project Task Agreement Signing: Manage Authorized Access and External Services

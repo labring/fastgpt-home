@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Pre-Departure Training and Overseas Safety: 
 slug: /en/industry/education-d004-c047-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Retrieval | Handover
-meta_description: Study Abroad Safety: review retrieval for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Pre-Departure Material Drafting
+meta_description: Field conflicts and recall noise in multi-source pre-departure documents, FastGPT hybrid retrieval parameter constraints, engineering verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training and Overseas Safety Briefing Materials, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Pre-Departure Training and Overseas Safety: Draft Materials and Hand Over Responsibilities

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Student Awards, Financial Aid and Hardship A
 slug: /en/industry/education-d006-c022-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Retrieval | Progress
-meta_description: Student Financial Aid: review retrieval for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Student Aid Records
+meta_description: FastGPT field conflicts across aid documents, multi-path recall tuning with searchMode, similarity, limit, usingReRank, and quoteMaxToken, plus log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid, Loan, and Hardship Determination Records, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Student Awards, Financial Aid and Hardship Assessment: Track Progress and Check Statistics

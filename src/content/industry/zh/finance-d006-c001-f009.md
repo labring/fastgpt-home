@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c001-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: IT 服务投研知识库建设的引用来源与溯源
-meta_description: IT 服务投研知识库建设的引用来源与溯源：IT 服务投研知识库建设的引用来源与溯源，涵盖配置与验证建议
-keywords: IT 服务、投研知识库建设与治理、引用来源与溯源
+meta_title: IT 服务投研知识库建设治理：FastGPT引用溯源
+meta_description: 围绕厂商文档、运维日志、财报与评测报告的多源异构冲突，拆解FastGPT引用数组、裁剪条数权衡及空引用阻断，配套报文核验与回归方法。
+keywords: FastGPT, IT 服务, 投研知识库建设与治理, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

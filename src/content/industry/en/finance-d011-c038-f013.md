@@ -4,11 +4,12 @@ slug: /en/industry/finance-d011-c038-f013
 page_type: Industry scenario page
 article_section: In-App Natural Language Search
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for In-Terminal Natural
-meta_description: Knowledge Base Retrieval and Recall for In-Terminal Natural Language Search of Historical Query Records
+meta_title: FastGPT Knowledge Retrieval for Terminal Query History
+meta_description: Production architecture guide for FastGPT knowledge base retrieval over terminal query history, covering heterogeneous session data, multi-route retrieval.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Terminal Natural Language Query History, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for In-Terminal Natural Language Search of Historical Query Records

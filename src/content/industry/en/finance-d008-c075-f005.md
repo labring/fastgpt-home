@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c075-f005
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Vehicle Due
-meta_description: Multi-turn Dialogue and Prompt Engineering for Vehicle Due Diligence Reports
+meta_title: FastGPT Multi-Turn Prompts: Enterprise Architecture Guide
+meta_description: Covers cross-source context pollution, FastGPT context window trade-offs, structured variable binding, field-level validation, and runtime log.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Full-Vehicle Intelligent Due Diligence Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Vehicle Due Diligence Reports

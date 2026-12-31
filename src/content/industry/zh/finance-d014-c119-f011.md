@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c119-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 综合服务财报分析的文档解析与分块
-meta_description: 综合服务财报分析的文档解析与分块：综合服务财报分析的文档解析与分块，涵盖配置与验证建议
-keywords: 综合服务、财报分析与报告生成、文档解析与分块
+meta_title: 综合服务财报分析报告生成：FastGPT文档解析分块
+meta_description: 聚焦券商研报、定期报告、监管文件与数据库导出表，拆解跨页表格、版本冲突、口径差异下的FastGPT解析分块参数权衡、索引状态核验与故障回归方法。
+keywords: FastGPT, 综合服务, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

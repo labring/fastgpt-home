@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c095-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 热力营销内容的部署与升级
-meta_description: 热力营销内容的部署与升级：热力营销内容的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 热力、营销内容与获客、部署与升级
+meta_title: 热力营销内容部署升级：多源单据治理与FastGPT迁移实战
+meta_description: 针对热力行业SCADA时序、能耗结算、监管台账、缴费记录跨表冲突，详解FastGPT私有化部署参数权衡、v4.18.0版本迁移顺序与线上排障回归验证路径。
+keywords: FastGPT, 热力, 营销内容与获客, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

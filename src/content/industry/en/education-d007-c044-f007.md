@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Training Provider Scheduling an
 slug: /en/industry/education-d007-c044-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Chat Records | Review
-meta_description: Training Schedules: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Scheduling Reconciliation
+meta_description: Audit FastGPT conversation logs against timetable, attendance, and payroll records: chatId paging, detail snapshots, total semantics, and shared MongoDB.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Training-School Scheduling and Attendance Reconciliation, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Training Provider Scheduling and Lesson Records: Trace Exceptions and Review Results

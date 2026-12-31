@@ -3,10 +3,11 @@ title: 中小学课程表与课后服务排课的资料版本与变更维护：�
 slug: /zh/industry/education-d005-c010-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学课程表与课后服务排课｜引用溯源·版本维护
-meta_description: 围绕中小学课程表与课后服务排课的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合总课表、教师任课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学排课资料版本溯源：FastGPT引用数组与参数权衡
+meta_description: 针对总课表、教师任课表与课后服务项目表的版本变更维护，剖析FastGPT检索节点quoteList引用数组输出机制，权衡quoteMaxToken与limit配比。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学课程表与课后服务排课, 资料版本与变更维护, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 中小学课程表与课后服务排课的资料版本与变更维护：引用溯源

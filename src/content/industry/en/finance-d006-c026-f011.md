@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c026-f011
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Publishing Industry
-meta_description: Document Parsing and Chunking for Publishing Industry Research Knowledge Base Construction
+meta_title: FastGPT Document Chunking for Publishing Investment Research
+meta_description: Production guide for FastGPT document parsing, chunk parameter tuning, three-state indexing, and cross-source conflict resolution for publishing investment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Publishing Investment Research Knowledge Base Construction, FastGPT Document Chunking, chunkSize, chunkSplitter, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Publishing Industry Research Knowledge Base Construction

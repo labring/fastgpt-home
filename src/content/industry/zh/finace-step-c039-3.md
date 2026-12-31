@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c039-3
 page_type: 行业作业环节页
 article_section: 公募基金
 is_part_of: FastGPT 技术中心
-meta_title: 混合基金多资产配置与运营的核对多资产估值、合同比例和披露分类：哪一部分能交给系统
-meta_description: 混合基金多资产配置与运营的核对多资产估值、合同比例和披露分类：哪一部分能交给系统
-keywords: 混合基金多资产配置与运营、公募基金、环节3
+meta_title: 混合基金多资产核对工作流：FastGPT编排与参数契约
+meta_description: 混合基金多资产配置核对中，资产比例监控表跨页表头、投决记录与估值系统时序错位等脏数据频发。FastGPT工作流通过确定性分支与variables类型契约约束。
+keywords: FastGPT, 混合基金多资产配置与运营, 核对多资产估值、合同比例和披露分类, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

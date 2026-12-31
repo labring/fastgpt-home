@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c111-f008
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Livestock and Poultry Farming
-meta_description: Tool Calling and Plugins for Livestock and Poultry Farming Intelligent Due Diligence Reports
+meta_title: FastGPT Tool Call Design for Livestock Due Diligence
+meta_description: Production FastGPT architecture guide for livestock farming due diligence: covers multi-source data mismatch risks, functionCall workflow boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Livestock Farming Due Diligence Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Livestock and Poultry Farming Intelligent Due Diligence Reports

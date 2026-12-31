@@ -3,10 +3,11 @@ title: Forms and User Interaction for Training Provider Admissions and Inquiry F
 slug: /en/industry/education-d008-c043-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Forms | Access
-meta_description: Training Admissions: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms and Interaction for Enrollment Consultation
+meta_description: FastGPT field conflicts across enrollment documents, form-gated collection, the formInput suspension state machine, downstream validation constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Consultation Conversion, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Training Provider Admissions and Inquiry Follow-Up: Manage Authorized Access and External Services

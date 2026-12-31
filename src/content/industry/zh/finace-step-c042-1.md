@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c042-1
 page_type: 行业作业环节页
 article_section: 财富管理
 is_part_of: FastGPT 技术中心
-meta_title: 私人银行综合财富管理的梳理客户分散在存款、证券、基金、保险：哪一部分能交给系统
-meta_description: 私人银行综合财富管理的梳理客户分散在存款、证券、基金、保险：哪一部分能交给系统：私人银行综合财富管理的梳理客户分散在存款、证券、基金、保险：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 私人银行综合财富管理、财富管理、环节1
+meta_title: 私人银行多源资产单据核对：FastGPT工作流编排边界与排障
+meta_description: 私人银行客户资产分散于存款、证券、基金、保险，KYC与CRM余额冲突、产品代码错位、跨页表头解析错位频发。FastGPT DAG以variables契约，给出参数约束与日志排障路径。
+keywords: FastGPT, 私人银行综合财富管理, 梳理客户分散在存款、证券、基金、保险, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

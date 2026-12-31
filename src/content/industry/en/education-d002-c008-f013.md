@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for School Admissions and Enrollment Organ
 slug: /en/industry/education-d002-c008-f013
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Permissions | Checks
-meta_description: School Admissions: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RBAC Data Isolation for Admissions Enrollment
+meta_description: Field-level reconciliation across admissions plans, registration lists, and enrollment notices on FastGPT, with team-scoped authorization, file-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Enrollment Material Reconciliation and Discrepancy Localization, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for School Admissions and Enrollment Organization: Compare Documents and Locate Differences

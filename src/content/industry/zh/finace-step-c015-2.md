@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c015-2
 page_type: 行业作业环节页
 article_section: 保险
 is_part_of: FastGPT 技术中心
-meta_title: 健康保险承保与理赔的核对疾病定义、既往症、医疗行为和保险责任：哪一部分能交给系统
-meta_description: 健康保险承保与理赔的核对疾病定义、既往症、医疗行为和保险责任：哪一部分能交给系统
-keywords: 健康保险承保与理赔、保险、环节2
+meta_title: 健康险核保理赔单据核对工作流编排与FastGPT参数边界
+meta_description: 健康险承保理赔中疾病定义、既往症与费用清单跨单据冲突频发，FastGPT工作流以DAG编排与交互挂起机制处理非结构化病历与印章遮挡，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 健康保险承保与理赔, 核对疾病定义、既往症、医疗行为和保险责任, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 幼儿园卫生保健与膳食管理的部署运维与应用交接：工�
 slug: /zh/industry/education-d010-c003-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园卫生保健与膳食管理｜工作流·运维交接
-meta_description: 围绕幼儿园卫生保健与膳食管理的部署运维与应用交接，说明工作流编排的配置前提与核对动作，结合膳食食谱、食品留样记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园卫生保健与：工作流编排实操
+meta_description: 聚焦膳食食谱、留样记录与健康检查表的跨表核对冲突，剖析FastGPT工作流在确定性路由与交互挂起中的参数契约，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园卫生保健与膳食管理, 部署运维与应用交接, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 幼儿园卫生保健与膳食管理的部署运维与应用交接：工作流编排

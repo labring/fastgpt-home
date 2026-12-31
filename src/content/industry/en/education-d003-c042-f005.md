@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Corporate Sales and Product Train
 slug: /en/industry/education-d003-c042-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Conversation | Intake
-meta_description: Sales Training: review conversation for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Multi-Turn Prompts for Enterprise Sales Product
+meta_description: FastGPT field-conflict contamination across product manuals, sales scripts, and CRM exports; memory-window truncation versus variables key pinning; clarification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Corporate Sales and Product Training: Handle Questions and Collect Missing Information

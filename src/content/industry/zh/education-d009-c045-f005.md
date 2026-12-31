@@ -3,10 +3,11 @@ title: 校外培训合规备案与处罚应对的多语资料与术语处理：�
 slug: /zh/industry/education-d009-c045-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 校外培训合规备案与处罚应对｜多轮对话·多语术语
-meta_description: 围绕校外培训合规备案与处罚应对的多语资料与术语处理，说明多轮对话与提示词的配置前提与核对动作，结合办学许可证、课程备案材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT校外培训合规备案：多轮对话编排实操
+meta_description: 聚焦办学许可证、课程备案与整改报告的多轮核对，剖析FastGPT记忆轮数截取与variables主键固化在处罚应对中的参数权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 校外培训合规备案与处罚应对, 多语资料与术语处理, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 校外培训合规备案与处罚应对的多语资料与术语处理：多轮对话

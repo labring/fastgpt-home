@@ -3,10 +3,11 @@ title: 职业院校专业设置备案的异常追溯与人工复核：表单与�
 slug: /zh/industry/education-d007-c028-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校专业设置备案｜表单交互·异常追溯
-meta_description: 围绕职业院校专业设置备案的异常追溯与人工复核，说明表单与交互的配置前提与核对动作，结合专业设置备案表、人才需求论证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校专业设置备案：异常追溯人工表单交互编排
+meta_description: 聚焦专业设置备案表与师资设备清单的跨表冲突，拆解FastGPTformInput挂起恢复与formInputResult传递的工程边界，给出代码沙盒校验与日志排障的实测路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校专业设置备案, 异常追溯与人工复核, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 职业院校专业设置备案的异常追溯与人工复核：表单与交互

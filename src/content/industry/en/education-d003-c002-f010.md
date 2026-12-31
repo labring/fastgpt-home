@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Kindergarten Play Activity Organiza
 slug: /en/industry/education-d003-c002-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Citations | Intake
-meta_description: Kindergarten Play: review citations for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Kindergarten Activity QA
+meta_description: FastGPT retrieval design for kindergarten game activity QA: quoteList routing, quoteMaxToken and limit trade-offs, empty-array follow-up branches.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game Activity QA in FastGPT, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Kindergarten Play Activity Organization: Handle Questions and Collect Missing Information

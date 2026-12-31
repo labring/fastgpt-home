@@ -3,10 +3,11 @@ title: Forms and User Interaction for National Key Research and Development Appl
 slug: /en/industry/education-d008-c057-f016
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Forms | Access
-meta_description: National R&D Grants: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms for R&D Grant Submissions
+meta_description: FastGPT formInput and userSelect patterns for grant intake: cross-document field conflicts, suspend-resume state machines, downstream validation nodes.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National Key R&D Program Submissions, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for National Key Research and Development Applications: Manage Authorized Access and External Services

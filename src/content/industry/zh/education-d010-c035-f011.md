@@ -3,10 +3,11 @@ title: 企业自主技能人才评价的部署运维与应用交接：数据库�
 slug: /zh/industry/education-d010-c035-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 企业自主技能人才评价｜部署连接·运维交接
-meta_description: 围绕企业自主技能人才评价的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合企业评价备案表、评价规范确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业自主技能人才评价：部署运维应用数据库运维
+meta_description: 聚焦企业自主评价备案表与花名册跨表冲突，剖析FastGPTMONGODB_URI与PG_URL连接池耗尽风险，给出日志报文定位与备份一致性核验方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业自主技能人才评价, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 企业自主技能人才评价的部署运维与应用交接：数据库与运维

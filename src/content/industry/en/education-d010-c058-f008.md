@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Project Task Agreement Signing: Coord
 slug: /en/industry/education-d010-c058-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Workflows | Operations
-meta_description: Research Agreements: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Task Book Signing
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing selectResult constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Book Signing, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Project Task Agreement Signing: Coordinate Operations and Application Handover

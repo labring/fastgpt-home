@@ -9,6 +9,7 @@ meta_description: 面向客服助手的FastGPT工具调用控制矩阵：只读�
 delivery_metadata: {"source_front_matter":{"task_id":"W23-matrix-02","article_id":"W23-matrix-02-zh","language":"zh","content_type":"matrix","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"tool-confirmation-type-validation-and-disambiguation-matrix","source_file":"决策矩阵-W23/中文/W23-matrix-02-zh.md","sha256":"5a303436b048759b5be27c69e2ab2ed0d457525d2a09a13785f8d013a2cbe8b3","meta_title":"FastGPT工具调用安全控制矩阵与确认点设计","meta_description":"面向客服助手的FastGPT工具调用控制矩阵：只读查询自动触发、取消订单经userSelect确认、前导零字符串校验与相近工具前缀消歧的落地核对方法。","suggested_path":"/guide/tool-confirmation-type-validation-and-disambiguation-matrix","length":"1414","length_unit":"叙述汉字"},"editorial_notes":["**来源说明**：本文《FastGPT工具调用安全控制矩阵：查询自动执行与取消点确认、前导零参数类型校验及相近工具消歧》依据 FastGPT v4.18.3 对应官方文档及官方发布资料于 2026-12-21 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, 工具调用确认, 前导零参数校验, 相近工具消歧, functionCall安全, 工作流编排
 ---
 
 # FastGPT工具调用安全控制矩阵：查询自动执行与取消点确认、前导零参数类型校验及相近工具消歧

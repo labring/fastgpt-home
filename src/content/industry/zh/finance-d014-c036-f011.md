@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c036-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 半导体财报分析的文档解析与分块
-meta_description: 半导体财报分析的文档解析与分块：半导体财报分析的文档解析与分块，涵盖配置与验证建议
-keywords: 半导体、财报分析与报告生成、文档解析与分块
+meta_title: 半导体财报分析文档解析与分块：FastGPT参数权衡与排障
+meta_description: 针对工艺规范跨页表头、EDA半结构化文本与供需报告口径冲突，剖析FastGPT分块参数与三态索引流转的工程边界，给出日志定位与回归验证路径。
+keywords: FastGPT, 半导体, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

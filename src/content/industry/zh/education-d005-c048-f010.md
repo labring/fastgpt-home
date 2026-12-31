@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的资料版本与变更维护：�
 slug: /zh/industry/education-d005-c048-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜引用溯源·版本维护
-meta_description: 围绕中外合作办学机构设立与年报的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中外合作办学资料版本溯源：FastGPT引用数组与参数权衡
+meta_description: 聚焦设立申请书与年报的跨单据冲突，拆解FastGPT检索节点quoteList输出机制与quoteMaxToken、limit配比，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 资料版本与变更维护, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 中外合作办学机构设立与年报的资料版本与变更维护：引用溯源

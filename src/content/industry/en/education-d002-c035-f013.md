@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Enterprise Employee Skills Assessment:
 slug: /en/industry/education-d002-c035-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Permissions | Checks
-meta_description: Employee Skills: review permissions for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RBAC Data Isolation for Enterprise skills
+meta_description: Covers FastGPT rbac data isolation for Enterprise skills Evaluations, detailing teamId and tmbId trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise skills Evaluations, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Enterprise Employee Skills Assessment: Compare Documents and Locate Differences

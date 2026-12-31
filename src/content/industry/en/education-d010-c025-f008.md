@@ -3,10 +3,11 @@ title: Workflow Orchestration for Graduate Education Process Management: Coordin
 slug: /en/industry/education-d010-c025-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Workflows | Operations
-meta_description: Graduate Education: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Graduate Training Ops
+meta_description: FastGPT field conflict mechanics, DAG state-machine routing under suspended interaction and variable contracts, node-level constraints, and log-driven fault.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Process Management, FastGPT Workflow Orchestration, responseData, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Graduate Education Process Management: Coordinate Operations and Application Handover

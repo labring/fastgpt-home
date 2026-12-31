@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c012-f010
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Residential Development Yield
-meta_description: Database and Operations for Residential Development Yield Rates
+meta_title: FastGPT Architecture Guide: Multi-Source Real Estate Yield
+meta_description: Production-grade FastGPT architecture guidance for real estate yield workflows, covering cross-source field conflict resolution, containerized storage.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Architecture Guide, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for Residential Development Yield Rates

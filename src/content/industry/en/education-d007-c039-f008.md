@@ -3,10 +3,11 @@ title: Workflow Orchestration for Exam Organization and Misconduct Handling: Tra
 slug: /en/industry/education-d007-c039-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Workflows | Review
-meta_description: Exam Administration: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow for Exam Violation Traceability
+meta_description: FastGPT DAG workflow for exam violation handling: field normalization, deterministic routing, variable contracts, and runtime verification against dirty.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Administration and Violation Handling, FastGPT Workflow Orchestration, variables, responseData, enterprise RAG
 ---
 
 # Workflow Orchestration for Exam Organization and Misconduct Handling: Trace Exceptions and Review Results

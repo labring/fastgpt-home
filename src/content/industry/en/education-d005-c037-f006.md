@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Vocational Training Subsidy Applicatio
 slug: /en/industry/education-d005-c037-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Automation | Versions
-meta_description: Training Subsidies: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Workflows for Vocational Training Subsidy
+meta_description: Engineering guide for FastGPT scheduled workflows processing vocational training subsidy claims: cross-system timing misalignment, batch cursor.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Claims, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Vocational Training Subsidy Applications: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: 学术期刊经营合作管理的进度记录与统计核对：对话日�
 slug: /zh/industry/education-d006-c070-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊经营合作管理｜会话记录·进度核对
-meta_description: 围绕学术期刊经营合作管理的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合经营合作协议、广告审查表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术期刊经营合作管理：进度记录统计对话日志审计
+meta_description: 针对期刊经营合作协议、广告审查表与发行材料的多源核对，剖析FastGPT对话审计接口按chatId分页拉取消息明细的total计量陷阱与responseChatItemId溯源。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊经营合作管理, 进度记录与统计核对, FastGPT对话日志审计, chatId, total
 ---
 
 # 学术期刊经营合作管理的进度记录与统计核对：对话日志与审计

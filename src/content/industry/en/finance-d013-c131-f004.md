@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c131-f004
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Decoration and Renovation
-meta_description: Vector Models and Indexing for Decoration and Renovation Financing Daily Reports
+meta_title: FastGPT Vector Indexing for Renovation Financing Reports
+meta_description: Production-grade FastGPT architecture guide for renovation financing report retrieval, covering heterogeneous document noise, vector storage tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Renovation Financing Daily Reports, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Decoration and Renovation Financing Daily Reports

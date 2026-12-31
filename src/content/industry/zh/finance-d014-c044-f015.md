@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c044-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业物业财报分析的部署与升级
-meta_description: 商业物业财报分析的部署与升级：商业物业财报分析的部署与升级，涵盖配置与验证建议。
-keywords: 商业物业、财报分析与报告生成、部署与升级
+meta_title: 商业物业财报分析的FastGPT私有化部署与版本升级
+meta_description: 围绕租赁合同扫描件、租金台账、运维日志与商圈调研的跨表冲突，梳理FastGPT私有化部署、镜像对齐、参数权衡、手动迁移与日志排障验证路径。
+keywords: FastGPT, 商业物业, 财报分析与报告生成, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

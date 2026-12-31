@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的多语资料与术语处理：�
 slug: /zh/industry/education-d009-c048-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜向量索引·多语术语
-meta_description: 围绕中外合作办学机构设立与年报的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中外合作办学多语资料向量索引：FastGPT参数与排障
+meta_description: 针对设立申请书与年报的多语术语处理，剖析FastGPT分块参数、索引重建窗口期与语义坍缩，给出日志级排障与回归验证方法，给出MONGODB_URI与PG_URL工程约束与报文核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 多语资料与术语处理, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 中外合作办学机构设立与年报的多语资料与术语处理：向量索引

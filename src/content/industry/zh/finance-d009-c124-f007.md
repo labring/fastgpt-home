@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c124-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 自动化设备研报检索的工作流编排
-meta_description: 自动化设备研报检索的工作流编排：自动化设备研报检索的工作流编排，涵盖配置与验证建议
-keywords: 自动化设备、研报检索与问答、工作流编排
+meta_title: 自动化设备研报检索问答：FastGPT工作流编排
+meta_description: 面向产品手册、专利、标准、报价与研报的跨页表头、印章遮挡、版本冲突和时间错位，拆解FastGPT DAG交互状态、variables契约、分支路由与日志回归方法。
+keywords: FastGPT, 自动化设备, 研报检索与问答, FastGPT工作流编排, selectResult, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

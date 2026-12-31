@@ -3,10 +3,11 @@ title: Forms and User Interaction for Kindergarten Play Activity Organization: D
 slug: /en/industry/education-d004-c002-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Forms | Handover
-meta_description: Kindergarten Play: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input Contracts for Activity Documentation
+meta_description: Field conflict and non-standard payload handling for kindergarten game activity records, with FastGPT formInput, userSelect, and variables constraints plus.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game Activity Documentation and Responsibility Handov, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Kindergarten Play Activity Organization: Draft Materials and Hand Over Responsibilities

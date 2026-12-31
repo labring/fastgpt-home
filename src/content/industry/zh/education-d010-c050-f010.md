@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的部署运维与应用交接：引用�
 slug: /zh/industry/education-d010-c050-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜引用溯源·运维交接
-meta_description: 围绕外籍教师聘任与课程安排的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT外籍教师聘任与课程安排：部署运维应用引用溯源
+meta_description: 聚焦聘任合同与课程安排表跨源核验，解析FastGPTquoteList空数组阻断、quoteMaxToken与limit配比、detail参数映射角标，并给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 部署运维与应用交接, FastGPT引用溯源, quoteList, detail
 ---
 
 # 外籍教师聘任与课程安排的部署运维与应用交接：引用来源与溯源

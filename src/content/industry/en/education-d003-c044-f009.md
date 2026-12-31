@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Training Provider Scheduling and Lesson Record
 slug: /en/industry/education-d003-c044-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Tool Calls | Intake
-meta_description: Training Schedules: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Scheduling
+meta_description: FastGPT field conflicts across scheduling and attendance records corrupt tool inputs. Mandatory keys, clarification prompts, toolChoice isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling and Attendance Deduction, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Training Provider Scheduling and Lesson Records: Handle Questions and Collect Missing Information

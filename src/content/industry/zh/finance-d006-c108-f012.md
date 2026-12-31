@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c108-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电商服务投研知识库建设的模型接入与配置
-meta_description: 电商服务投研知识库建设的模型接入与配置：电商服务投研知识库建设的模型接入与配置，涵盖配置与验证建议
-keywords: 电商服务、投研知识库建设与治理、模型接入与配置
+meta_title: 电商服务投研知识库建设治理：FastGPT模型接入配置
+meta_description: 面向SKU流水、销售报表、评价文本与竞品周报的口径冲突，拆解FastGPT五类模型绑定、向量重建、上下文参数、函数调用兼容及日志回归方法。
+keywords: FastGPT, 电商服务, 投研知识库建设与治理, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

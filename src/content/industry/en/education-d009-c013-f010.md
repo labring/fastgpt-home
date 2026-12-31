@@ -3,10 +3,11 @@ title: Citations and Source Traceability for School Teacher Training Credits: Ha
 slug: /en/industry/education-d009-c013-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Citations | Multilingual
-meta_description: Teacher Credits: review citations for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Teacher Credit Management
+meta_description: Engineering guide for multilingual credit management: cross-document conflicts, FastGPT retrieval node constraints, citation provenance verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Teacher Training, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for School Teacher Training Credits: Handle Multilingual Materials and Terminology

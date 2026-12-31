@@ -3,10 +3,11 @@ title: 区县教研活动与听评课的资料版本与变更维护：HTTP 接�
 slug: /zh/industry/education-d005-c012-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 区县教研活动与听评课｜接口调用·版本维护
-meta_description: 围绕区县教研活动与听评课的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合教研活动通知、听课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT区县教研活动与听：HTTP接口集成实操
+meta_description: 聚焦教研活动通知、听课记录与评课纪要的跨系统版本核对，剖析FastGPT工作流HTTP节点在超时窗口、假成功识别与分页幂等上的参数权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 区县教研活动与听评课, 资料版本与变更维护, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 区县教研活动与听评课的资料版本与变更维护：HTTP 接口

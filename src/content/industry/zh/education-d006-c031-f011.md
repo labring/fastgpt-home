@@ -3,10 +3,11 @@ title: 现代学徒制与订单班管理的进度记录与统计核对：数据�
 slug: /zh/industry/education-d006-c031-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 现代学徒制与订单班管理｜部署连接·进度核对
-meta_description: 围绕现代学徒制与订单班管理的进度记录与统计核对，说明数据库与运维的配置前提与核对动作，结合校企合作协议、订单班培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT现代学徒制与订单班管理：进度记录统计数据库运维
+meta_description: 聚焦校企协议、师傅带徒记录与双主体考核表跨源核对，解析FastGPTMONGODB_URI、PG_URL连接池与备份一致性，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 现代学徒制与订单班管理, 进度记录与统计核对, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 现代学徒制与订单班管理的进度记录与统计核对：数据库与运维

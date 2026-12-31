@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational College Program Registration: Trace
 slug: /en/industry/education-d007-c028-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Workflows | Review
-meta_description: Vocational Programs: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Program Filing Traceback
+meta_description: Field-level anomaly traceback for vocational program filing on FastGPT: DAG type contracts, suspended interaction recovery, responseData validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational College Program Registration: Trace Exceptions and Review Results

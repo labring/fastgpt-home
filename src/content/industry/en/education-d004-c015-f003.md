@@ -3,10 +3,11 @@ title: Sharing and Embedding for School Mental Health Screening and Referrals: D
 slug: /en/industry/education-d004-c015-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Sharing & Embeds | Handover
-meta_description: Student Mental Health: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed for Sensitive Referral Drafts
+meta_description: Field conflicts and scan timing skew in referral drafting, FastGPT share and embed parameter constraints, a four-row verification matrix, and runtime fault.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Referral Drafting, FastGPT Share & Web Embed, customUid, shareId, enterprise RAG
 ---
 
 # Sharing and Embedding for School Mental Health Screening and Referrals: Draft Materials and Hand Over Responsibilities

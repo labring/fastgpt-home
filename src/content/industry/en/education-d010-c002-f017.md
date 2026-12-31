@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Kindergarten Play Activity Organization: Coor
 slug: /en/industry/education-d010-c002-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Upgrades | Operations
-meta_description: Kindergarten Play: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment and Upgrade Operations for Kindergarten
+meta_description: Covers FastGPT deployment & upgrades in enterprise workloads, detailing OpenSandbox constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game-Activity Knowledge Bases, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Kindergarten Play Activity Organization: Coordinate Operations and Application Handover

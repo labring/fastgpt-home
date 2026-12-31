@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Modern Apprenticeships and Employer-Sponsored 
 slug: /en/industry/education-d002-c031-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Tool Calls | Checks
-meta_description: Apprenticeships: review tool calls for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Calling & Plugins for Modern Apprenticeship
+meta_description: Engineering guide for reconciling cross-table fields in apprenticeship programs using FastGPT tool calling and plugins. Covers parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Based Class Management, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Modern Apprenticeships and Employer-Sponsored Classes: Compare Documents and Locate Differences

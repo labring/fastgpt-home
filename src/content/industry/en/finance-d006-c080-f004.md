@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c080-f004
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Apparel and Home Textile
-meta_description: Vector Models and Indexing for Apparel and Home Textile Investment Research Knowledge Base Construction
+meta_title: FastGPT Vector Index Guide for Apparel Investment Research
+meta_description: Production FastGPT architecture guidance for apparel and home textile research knowledge bases, covering dense semantic collapse risks, dual-store mapping.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Apparel & Home Textile Investment Research Knowledge, FastGPT Vector Indexing, PG_URL, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Apparel and Home Textile Investment Research Knowledge Base Construction

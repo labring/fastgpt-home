@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c016-f013
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Photovoltaic
-meta_description: Knowledge Base Retrieval and Recall for Photovoltaic Investment Research Knowledge Base Construction
+meta_title: FastGPT Knowledge Base Retrieval for Photovoltaic
+meta_description: Production-grade FastGPT architecture guide for photovoltaic investment research knowledge bases: covers non-standard document parsing, hybrid retrieval.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Photovoltaic Investment Research, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Photovoltaic Investment Research Knowledge Base Construction

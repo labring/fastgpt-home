@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Course Selection, Timetables and Classroom A
 slug: /en/industry/education-d007-c019-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Retrieval | Review
-meta_description: Course Scheduling: review retrieval for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for Course Enrollment, Scheduling,
+meta_description: Engineering guide for FastGPT retrieval in course scheduling: heterogeneous data noise, multi-route recall trade-offs, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Enrollment, Scheduling, and Classroom Resource Allocation, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Course Selection, Timetables and Classroom Allocation: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: HTTP Integrations for School Teacher Training Credits: Handle Questions a
 slug: /en/industry/education-d003-c013-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | HTTP | Intake
-meta_description: Teacher Credits: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Credit Q&A Data Conflicts & Verification
+meta_description: Covers FastGPT http api integration for Teacher Training Credit Q&A, detailing variables constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training Credit Q&A, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for School Teacher Training Credits: Handle Questions and Collect Missing Information

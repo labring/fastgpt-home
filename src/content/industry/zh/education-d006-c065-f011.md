@@ -3,10 +3,11 @@ title: 实验室危化品采购与台账的进度记录与统计核对：数据�
 slug: /zh/industry/education-d006-c065-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 实验室危化品采购与台账｜部署连接·进度核对
-meta_description: 围绕实验室危化品采购与台账的进度记录与统计核对，说明数据库与运维的配置前提与核对动作，结合危化品采购申请、领用登记确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT实验室危化品采购与台账：进度记录统计数据库运维
+meta_description: 聚焦危化品采购申请、领用登记与库存台账的跨表核对，剖析FastGPTMONGODB_URI、PG_URL连接池与向量召回并发在私有化部署中的权衡，给出日志报文定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 实验室危化品采购与台账, 进度记录与统计核对, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 实验室危化品采购与台账的进度记录与统计核对：数据库与运维

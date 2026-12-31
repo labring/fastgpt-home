@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for School Timetables and After-School Scheduling:
 slug: /en/industry/education-d006-c010-f009
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Tool Calls | Progress
-meta_description: School Timetables: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool-Calling for Timetable Reconciliation
+meta_description: Cross-source field conflicts, mandatory-key follow-up strategies, dynamic auth variables, and log-based regression checks for FastGPT scheduling tool calls.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Timetable and After-School Scheduling, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for School Timetables and After-School Scheduling: Track Progress and Check Statistics

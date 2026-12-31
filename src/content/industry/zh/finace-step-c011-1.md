@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c011-1
 page_type: 行业作业环节页
 article_section: 保险
 is_part_of: FastGPT 技术中心
-meta_title: 保险资产管理的将保险负债久期、现金流：哪一部分能交给系统
-meta_description: 保险资产管理的将保险负债久期、现金流：哪一部分能交给系统：保险资产管理的将保险负债久期、现金流：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 保险资产管理、保险、环节1
+meta_title: 保险资产管理将保险负债久期、现金流：FastGPT工作流编排
+meta_description: 拆解委托投资合同跨页表头、信用尽调印章遮挡与交易指令时序错位，用FastGPT的variables契约与selectResult分支路由做确定性核对，附日志排障与回归验证路径。
+keywords: FastGPT, 保险资产管理, 将保险负债久期、现金流, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

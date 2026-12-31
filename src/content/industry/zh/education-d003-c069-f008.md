@@ -3,10 +3,11 @@ title: 期刊出版许可与年度核验的问答受理与缺项补问：工作�
 slug: /zh/industry/education-d003-c069-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊出版许可与年度核验｜工作流·缺项补问
-meta_description: 围绕期刊出版许可与年度核验的问答受理与缺项补问，说明工作流编排的配置前提与核对动作，结合期刊出版许可证、年度核验表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊出版许可与年度核验：问答受理缺项工作流编排
+meta_description: 针对期刊出版许可证与年度核验表的多源异构单据，剖析FastGPT工作流编排中确定性分支与意图分类的稳定性边界，给出variables类型契约防御与交互节点挂起恢复的排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊出版许可与年度核验, 问答受理与缺项补问, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 期刊出版许可与年度核验的问答受理与缺项补问：工作流编排

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c096-f015
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of Coke Financing Daily Report
-meta_description: Deployment and Upgrade of Coke Financing Daily Report
+meta_title: FastGPT Coke Financing Daily Deployment & Upgrade Guide
+meta_description: Production-grade FastGPT architecture for coke financing daily reporting, covering heterogeneous document schema conflicts, private cluster state storage.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coke Financing Daily Reporting, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade of Coke Financing Daily Report

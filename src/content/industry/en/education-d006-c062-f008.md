@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Ethics Review: Track Progress and Che
 slug: /en/industry/education-d006-c062-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Workflows | Progress
-meta_description: Research Ethics: review workflows for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Ethics Review Tracking
+meta_description: Field alignment, branch routing, and runtime verification for ethics review workflows in FastGPT: timestamp contracts, enum gating.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Ethics Review Progress Tracking and Statistical Reconciliation, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Ethics Review: Track Progress and Check Statistics

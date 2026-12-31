@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d003-c138-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 费用清单保险理赔初审的HTTP接口与外部系统
-meta_description: 费用清单保险理赔初审的HTTP接口与外部系统：费用清单保险理赔初审的HTTP接口与外部系统，涵盖配置与验证建议
-keywords: 费用清单、保险理赔初审、HTTP 接口与外部系统
+meta_title: 费用清单保险理赔初审：FastGPTHTTP接口集成
+meta_description: 围绕医院收费清单、医保结算单与核赔审批单，解析跨页表头、印章遮挡、编码错配和时序错位，结合FastGPT工作流HTTP节点鉴权、变量绑定、超时取舍、假成功识别与幂等分页。
+keywords: FastGPT, 费用清单, 保险理赔初审, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

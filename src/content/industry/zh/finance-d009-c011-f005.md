@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c011-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 休闲食品研报检索的多轮对话与提示词
-meta_description: 休闲食品研报检索的多轮对话与提示词：休闲食品研报检索的多轮对话与提示词，涵盖配置与验证建议
-keywords: 休闲食品、研报检索与问答、多轮对话与提示词
+meta_title: 休闲食品研报检索问答：FastGPT多轮对话编排
+meta_description: 围绕协会产销表、品牌报价、电商脱敏销售与上市公司公告，解析SKU错配、口径错位下的FastGPT记忆截取、变量固化及日志排障验证路径。
+keywords: FastGPT, 休闲食品, 研报检索与问答, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

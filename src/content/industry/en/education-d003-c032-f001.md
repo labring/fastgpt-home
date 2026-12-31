@@ -3,10 +3,11 @@ title: HTTP Integrations for Technical College Program Management: Handle Questi
 slug: /en/industry/education-d003-c032-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | HTTP | Intake
-meta_description: Technical Colleges: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Q&A Acceptance & Missing-Item Follow-Up
+meta_description: FastGPT HTTP node integration for technical college Q&A acceptance: cross-table field conflicts, auth and payload boundaries, missing-item follow-up.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Q&A Acceptance and Missing-Item Follow-Up in Technical, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Technical College Program Management: Handle Questions and Collect Missing Information

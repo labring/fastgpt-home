@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Vocational College Program Registration: Compa
 slug: /en/industry/education-d002-c028-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Tool Calls | Checks
-meta_description: Vocational Programs: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Program Filing Verification
+meta_description: FastGPT tool calling and plugin architecture for vocational program filing: primary-key locks, tool description disambiguation, sandbox quotas.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing Cross-Document Verification, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Vocational College Program Registration: Compare Documents and Locate Differences

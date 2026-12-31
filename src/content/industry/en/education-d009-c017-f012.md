@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Undergraduate Program Establishment and
 slug: /en/industry/education-d009-c017-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Parsing | Multilingual
-meta_description: Undergraduate Programs: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Program Filing Docs
+meta_description: FastGPT parsing pipeline for cross-page tables, sealed scans, and superseded clauses: chunkSplitter and chunkSize trade-offs, parsed to indexed state flow.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Program Filing Materials, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Undergraduate Program Establishment and Adjustment: Handle Multilingual Materials and Terminology

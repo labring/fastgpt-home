@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Graduate Admissions Interviews and Sel
 slug: /en/industry/education-d005-c024-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Automation | Versions
-meta_description: Graduate Admissions: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Workflows for Graduate Admissions
+meta_description: Covers FastGPT scheduled workflows in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Dossier Versioning and Change Control, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Graduate Admissions Interviews and Selection: Maintain Document Versions and Changes

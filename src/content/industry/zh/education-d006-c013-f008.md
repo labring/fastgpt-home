@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的进度记录与统计核对：工作�
 slug: /zh/industry/education-d006-c013-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜工作流·进度核对
-meta_description: 围绕中小学教师培训学分管理的进度记录与统计核对，说明工作流编排的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学分管理：进度记录统计工作流编排
+meta_description: 针对培训通知、学分认定表、参训名单与证书的跨表核对，剖析FastGPT工作流编排中variables类型契约、selectResult分支路由与responseData回写约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 进度记录与统计核对, FastGPT工作流编排, responseData, variables
 ---
 
 # 中小学教师培训学分管理的进度记录与统计核对：工作流编排

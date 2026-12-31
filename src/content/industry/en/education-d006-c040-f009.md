@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for New Employee Onboarding and Training: Track Pr
 slug: /en/industry/education-d006-c040-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Tool Calls | Progress
-meta_description: Employee Onboarding: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling & Plugins for Onboarding Progress
+meta_description: Covers FastGPT tool calling & plugins in enterprise workloads, detailing functionCall constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Progress Records and Statistical Reconciliation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for New Employee Onboarding and Training: Track Progress and Check Statistics

@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Exam Question Setting and Grading: Mana
 slug: /en/industry/education-d008-c011-f008
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Workflows | Access
-meta_description: School Exams: review workflows for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for K-12 Exam Authoring
+meta_description: FastGPT DAG state machine for exam authoring and grading: cross-table field conflicts, variables type contracts, deterministic routing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Exam Authoring and Grading, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Exam Question Setting and Grading: Manage Authorized Access and External Services

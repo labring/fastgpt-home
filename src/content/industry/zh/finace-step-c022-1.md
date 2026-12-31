@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c022-1
 page_type: 行业作业环节页
 article_section: 银行信贷
 is_part_of: FastGPT 技术中心
-meta_title: 国际贸易融资的审核信用证和贸易单据的一致性及条件：哪一部分能交给系统
-meta_description: 国际贸易融资的审核信用证和贸易单据的一致性及条件：哪一部分能交给系统：国际贸易融资的审核信用证和贸易单据的一致性及条件：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 国际贸易融资、银行信贷、环节1
+meta_title: FastGPT国际贸易融资：审核信用证和工作流编排
+meta_description: 聚焦信用证、提单、发票等单据的跨表冲突与OCR脏数据，剖析FastGPT工作流在确定性路由、变量契约与人工交互节点的工程权衡，给出日志排障与回归验证路径。
+keywords: FastGPT, 国际贸易融资, 审核信用证和贸易单据的一致性及条件, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

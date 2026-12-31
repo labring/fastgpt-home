@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Daily Kindergarten Care Management: Mai
 slug: /en/industry/education-d005-c001-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Parsing | Versions
-meta_description: Kindergarten Care: review parsing for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Chunking for Childcare Records: Version Maintenance
+meta_description: FastGPT parsing and chunking architecture for kindergarten childcare records: cross-page headers, scanned stamps, chunkSize and chunkSplitter trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Childcare Daily-Life Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Daily Kindergarten Care Management: Maintain Document Versions and Changes

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c033-f011
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Chemical Fiber
-meta_description: Document Parsing and Chunking for Chemical Fiber Intelligent Due Diligence Reports
+meta_title: FastGPT Document Chunking for Chemical Fiber
+meta_description: Production guide for FastGPT document parsing, chunking, and index state management for chemical fiber due diligence datasets, covering cross-source format.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chemical Fiber Intelligent Due Diligence Workflows, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Chemical Fiber Intelligent Due Diligence Reports

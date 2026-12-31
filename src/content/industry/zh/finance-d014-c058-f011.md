@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c058-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小金属财报分析的文档解析与分块
-meta_description: 小金属财报分析的文档解析与分块：小金属财报分析的文档解析与分块，涵盖配置与验证建议
-keywords: 小金属、财报分析与报告生成、文档解析与分块
+meta_title: 小金属财报分析报告生成：FastGPT文档解析分块
+meta_description: 围绕现货价格表、供需报告、政策文件与企业披露PDF，拆解跨页表头、印章遮挡、口径错位下的FastGPT解析分块参数权衡、索引状态核验及排障回归。
+keywords: FastGPT, 小金属, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

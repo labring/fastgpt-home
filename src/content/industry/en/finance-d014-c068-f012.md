@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c068-f012
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Financial Report
-meta_description: Model Access and Configuration for Financial Report Analysis on Investment Platforms
+meta_title: FastGPT Model Gateway Setup for Financial Report Analysis
+meta_description: Production FastGPT architecture guide for financial report analysis: covers unstructured document retrieval mismatches, model gateway role binding.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Financial Report Analysis Workflows, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Financial Report Analysis on Investment Platforms

@@ -3,10 +3,11 @@ title: Forms and User Interaction for Compulsory Education Dropout Prevention: M
 slug: /en/industry/education-d008-c009-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Forms | Access
-meta_description: Dropout Prevention: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms for Dropout Prevention: Access and Service
+meta_description: Field conflicts across dropout risk ledgers, attendance, and home-visit records; FastGPT formInput and userSelect trade-offs; sandbox validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout Prevention, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Compulsory Education Dropout Prevention: Manage Authorized Access and External Services

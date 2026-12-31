@@ -3,10 +3,11 @@ title: Citations and Source Traceability for School Exam Question Setting and Gr
 slug: /en/industry/education-d005-c011-f010
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Citations | Versions
-meta_description: School Exams: review citations for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Traceability for Exam Document Versions
+meta_description: Engineering guide for versioned exam documents in FastGPT: quoteList, similarity, quoteMaxToken, limit, detail, responseData. Covers cross-version field.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Exam Authoring and Grading, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for School Exam Question Setting and Grading: Maintain Document Versions and Changes

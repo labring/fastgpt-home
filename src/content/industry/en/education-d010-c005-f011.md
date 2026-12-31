@@ -3,10 +3,11 @@ title: Database Connections and Operations for Kindergarten Safety and Emergency
 slug: /en/industry/education-d010-c005-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Databases | Operations
-meta_description: Kindergarten Safety: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Storage Topology for Kindergarten Safety Records
+meta_description: Cross-source hazard, drill, and access-control records require field normalization before ingestion; FastGPT storage parameters and log checks govern.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Records, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Kindergarten Safety and Emergency Drills: Coordinate Operations and Application Handover

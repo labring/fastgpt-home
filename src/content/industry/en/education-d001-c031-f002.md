@@ -3,10 +3,11 @@ title: Context and Token Budgets for Modern Apprenticeships and Employer-Sponsor
 slug: /en/industry/education-d001-c031-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Context & Tokens | Evidence
-meta_description: Apprenticeships: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context & Token Budget for Vocational Apprenticeship
+meta_description: Field-level conflicts across school-enterprise agreements and training plans, plus FastGPT maxContext, quoteMaxToken, maxResponse, and messages budgeting.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Apprenticeship and Order-Class Evidence Retrieval, FastGPT Context & Token Budget, quoteMaxToken, messages, enterprise RAG
 ---
 
 # Context and Token Budgets for Modern Apprenticeships and Employer-Sponsored Classes: Find Supporting Evidence

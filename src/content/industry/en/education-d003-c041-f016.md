@@ -3,10 +3,11 @@ title: Forms and User Interaction for Corporate Compliance and Safety Training: 
 slug: /en/industry/education-d003-c041-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Forms | Intake
-meta_description: Compliance Training: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Compliance Training Intake: Forms and Interaction
+meta_description: Covers FastGPT interactive form nodes in enterprise workloads, detailing formInput constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Compliance and Safety Training, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Corporate Compliance and Safety Training: Handle Questions and Collect Missing Information

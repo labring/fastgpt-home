@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Research Project Task Agreement Signing
 slug: /en/industry/education-d005-c058-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Parsing | Versions
-meta_description: Research Agreements: review parsing for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Chunking and Index States for Task Book Documents
+meta_description: Chunking strategy and three-state index control for research task books in FastGPT: cross-page tables, scanned seals, version changes, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Book Versions and Change, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Research Project Task Agreement Signing: Maintain Document Versions and Changes

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c034-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Medical Device Yield Rates
-meta_description: Sharing and Embedding for Medical Device Yield Rates
+meta_title: FastGPT Medical Device Yield: Sharing, Embedding
+meta_description: Production-grade FastGPT architecture for medical device yield reporting: resolve cross-source field conflicts, enforce share/embed boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Medical Device Yield, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Medical Device Yield Rates

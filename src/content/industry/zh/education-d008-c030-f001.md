@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的授权访问与对外服务：HTTP 接�
 slug: /zh/industry/education-d008-c030-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜接口调用·授权访问
-meta_description: 围绕职业学校学生实习管理的授权访问与对外服务，说明HTTP 接口与外部系统的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业学校学生实习：HTTP接口集成实操
+meta_description: 聚焦实习协议三方签署与岗位合规筛选，拆解FastGPT工作流HTTP节点在Bearer鉴权、分页拉取与假成功识别上的参数权衡，结合日志报文定位跨系统单据冲突与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 授权访问与对外服务, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 职业学校学生实习管理的授权访问与对外服务：HTTP 接口

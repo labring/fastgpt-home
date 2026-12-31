@@ -3,10 +3,11 @@ title: 培训机构教务排课与消课的多语资料与术语处理：文档�
 slug: /zh/industry/education-d009-c044-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构教务排课与消课｜文档解析·多语术语
-meta_description: 围绕培训机构教务排课与消课的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合课表、消课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT培训机构教务排课：文档解析分块实操
+meta_description: 聚焦课表、消课记录与课酬表的多语术语处理，剖析FastGPT扫描印章PDF与跨页表格在chunkSize与chunkSplitter间的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构教务排课与消课, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 培训机构教务排课与消课的多语资料与术语处理：文档解析与分块

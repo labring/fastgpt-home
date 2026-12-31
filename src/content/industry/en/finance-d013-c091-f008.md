@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c091-f008
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Consumer Building Materials
-meta_description: Tool Calling and Plugins for Consumer Building Materials Financing Daily Report
+meta_title: FastGPT Tool Orchestration for Building Materials
+meta_description: Production FastGPT workflow guidance for building materials financing daily reports: mitigate multi-source document field misalignment, define tool call.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Building Materials Financing Daily Reports, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Consumer Building Materials Financing Daily Report

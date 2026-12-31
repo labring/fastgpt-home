@@ -3,10 +3,11 @@ title: Database Connections and Operations for Pre-Departure Training and Overse
 slug: /en/industry/education-d010-c047-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Databases | Operations
-meta_description: Study Abroad Safety: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Database and Operations for Pre-Departure Training
+meta_description: FastGPT field conflicts in multi-source pre-departure documents, connection pool quotas, vector recall concurrency, cross-database snapshot consistency.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training and Overseas Safety Reminders, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Pre-Departure Training and Overseas Safety: Coordinate Operations and Application Handover

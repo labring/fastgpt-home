@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Research Ethics Review: Find Suppor
 slug: /en/industry/education-d001-c062-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Citations | Evidence
-meta_description: Research Ethics: review citations for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Ethics Review Queries
+meta_description: Cross-table field conflicts, non-standard document layouts, and quoteList truncation in FastGPT retrieval nodes, with parameter constraints and runtime.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review Queries in FastGPT, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Research Ethics Review: Find Supporting Evidence

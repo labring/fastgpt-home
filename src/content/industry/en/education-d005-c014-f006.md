@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for School Moral Education and Class Teach
 slug: /en/industry/education-d005-c014-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Automation | Versions
-meta_description: Pastoral Education: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Batch Pipelines for Record Versioning
+meta_description: Cross-source field conflicts, scheduler and tool-termination constraints, batch cursor idempotency, and log-driven regression verification for FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Moral Education Records, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for School Moral Education and Class Teacher Work: Maintain Document Versions and Changes

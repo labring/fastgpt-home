@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c060-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工程咨询营销内容的文档解析与分块
-meta_description: 工程咨询营销内容的文档解析与分块：工程咨询营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 工程咨询、营销内容与获客、文档解析与分块
+meta_title: 工程咨询营销获客文档解析与分块的FastGPT落地方案
+meta_description: 围绕可研报告、造价文件、规范图集与招投标台账，拆解跨页表格、扫描日志、版本冲突下的FastGPT解析链路、chunkSize与chunkSplitter权衡及三态索引排障验证。
+keywords: FastGPT, 工程咨询, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

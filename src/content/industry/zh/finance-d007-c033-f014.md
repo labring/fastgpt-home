@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c033-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化纤收益率的表单与交互
-meta_description: 化纤收益率的表单与交互：化纤收益率的表单与交互，涵盖配置与验证建议。。。。。。。
-keywords: 化纤、收益率与行情日报播报、表单与交互
+meta_title: 化纤收益率行情日报播报：FastGPT表单交互编排
+meta_description: 围绕涤纶报价、协会产能、ERP库存CSV与研报长文本，拆解FastGPT表单节点挂起恢复、必填校验边界及下游正则与主数据查验排障方法。
+keywords: FastGPT, 化纤, 收益率与行情日报播报, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

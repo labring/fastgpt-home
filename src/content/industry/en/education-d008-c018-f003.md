@@ -3,10 +3,11 @@ title: Sharing and Embedding for Undergraduate Curriculum Planning: Manage Autho
 slug: /en/industry/education-d008-c018-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Sharing & Embeds | Access
-meta_description: Program Revision: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share & Web Embed for Curriculum Revision
+meta_description: Cross-table field conflicts and temporal skew in curriculum revision records, plus FastGPT share channel trade-offs, parameter constraints, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Undergraduate Curriculum Planning: Manage Authorized Access and External Services

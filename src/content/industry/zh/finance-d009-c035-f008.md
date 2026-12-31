@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c035-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 医美研报检索的工具调用与插件
-meta_description: 医美研报检索的工具调用与插件：医美研报检索的工具调用与插件，涵盖配置与验证建议。
-keywords: 医美、研报检索与问答、工具调用与插件
+meta_title: 医美研报检索问答：FastGPT工具调用插件
+meta_description: 围绕临床日志、合规备案、白皮书、舆情与厂商参数五类单据，拆解跨源字段冲突、FastGPT工具调用参数权衡、沙盒边界及线上日志排障验证路径。
+keywords: FastGPT, 医美, 研报检索与问答, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

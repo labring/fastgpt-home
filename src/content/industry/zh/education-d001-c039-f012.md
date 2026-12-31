@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的业务依据查询：文档解析与分块
 slug: /zh/industry/education-d001-c039-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜文档解析·依据查询
-meta_description: 围绕考务组织与违纪处理的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 考务组织与违纪处理业务依据查询：FastGPT文档解析分块
+meta_description: 考务手册与违纪记录单跨页表格、扫描印章PDF解析易割裂表头与数值行。本文剖析FastGPTchunkSize与chunkSplitter切分博弈、parsed至indexed三态流转约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 考务组织与违纪处理的业务依据查询：文档解析与分块

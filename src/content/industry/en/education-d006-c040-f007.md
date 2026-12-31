@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for New Employee Onboarding and Tra
 slug: /en/industry/education-d006-c040-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Chat Records | Progress
-meta_description: Employee Onboarding: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Onboarding Audit: Conversation Logs and Traceability
+meta_description: FastGPT conversation log auditing for onboarding training: chatId pagination limits, detail traceability snapshots, log database separation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Auditing Onboarding Training Progress in FastGPT, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for New Employee Onboarding and Training: Track Progress and Check Statistics

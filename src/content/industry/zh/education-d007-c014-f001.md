@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的异常追溯与人工复核：HTTP 接�
 slug: /zh/industry/education-d007-c014-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜接口调用·异常追溯
-meta_description: 围绕学校德育与班主任工作的异常追溯与人工复核，说明HTTP 接口与外部系统的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学校德育异常追溯：FastGPT HTTP接口与外部系统集成
+meta_description: 聚焦主题班会方案、综合素质记录等单据的跨系统核对痛点，剖析FastGPT HTTP节点在Authorization鉴权、responseData解析与分页拉取中的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 异常追溯与人工复核, FastGPTHTTP接口集成, responseData, variables
 ---
 
 # 学校德育与班主任工作的异常追溯与人工复核：HTTP 接口

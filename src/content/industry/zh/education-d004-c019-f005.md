@@ -3,10 +3,11 @@ title: 选课排课与教室资源调度的材料起草与责任交接：多轮�
 slug: /zh/industry/education-d004-c019-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 选课排课与教室资源调度｜多轮对话·起草交接
-meta_description: 围绕选课排课与教室资源调度的材料起草与责任交接，说明多轮对话与提示词的配置前提与核对动作，结合开课计划、排课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT选课排课与教室资：多轮对话编排实操
+meta_description: 围绕选课排课与教室资源调度材料起草与责任交接核心单据与跨表冲突，剖析FastGPT在chatId与messages上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 选课排课与教室资源调度, 材料起草与责任交接, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 选课排课与教室资源调度的材料起草与责任交接：多轮对话与提示词

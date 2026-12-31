@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c005-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 个护用品研报检索的模型接入与配置
-meta_description: 个护用品研报检索的模型接入与配置：个护用品研报检索的模型接入与配置，涵盖配置与验证建议
-keywords: 个护用品、研报检索与问答、模型接入与配置
+meta_title: 个护用品研报检索问答：FastGPT模型接入配置
+meta_description: 面向备案文档、供应商白皮书、电商评价与检测报告的成分别名、印章遮挡、单位冲突，梳理FastGPT五类模型绑定、上下文与引用参数权衡、向量重建及日志排障验证。
+keywords: FastGPT, 个护用品, 研报检索与问答, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

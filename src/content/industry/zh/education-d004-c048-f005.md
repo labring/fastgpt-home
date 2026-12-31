@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的材料起草与责任交接：�
 slug: /zh/industry/education-d004-c048-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜多轮对话·起草交接
-meta_description: 围绕中外合作办学机构设立与年报的材料起草与责任交接，说明多轮对话与提示词的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中外合作办学机构：多轮对话编排实操
+meta_description: 针对设立申请书与年报材料起草，剖析跨表字段冲突与扫描件脏数据痛点，详解FastGPT记忆轮次截取与variables固化主键的权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 材料起草与责任交接, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 中外合作办学机构设立与年报的材料起草与责任交接：多轮对话

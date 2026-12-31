@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Student Awards, Financial Aid and
 slug: /en/industry/education-d001-c022-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Model Setup | Evidence
-meta_description: Student Financial Aid: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Access for Student Aid Query Pipelines
+meta_description: Field conflicts across aid forms, loan receipts, and public lists, FastGPT channel binding for generation, indexing, and reranking, plus packet-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid, Loan, and Hardship Determination Queries, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Student Awards, Financial Aid and Hardship Assessment: Find Supporting Evidence

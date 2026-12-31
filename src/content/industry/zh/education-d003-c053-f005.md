@@ -3,10 +3,11 @@ title: 高校招生体检组织的问答受理与缺项补问：多轮对话与�
 slug: /zh/industry/education-d003-c053-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜多轮对话·缺项补问
-meta_description: 围绕高校招生体检组织的问答受理与缺项补问，说明多轮对话与提示词的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校招生体检组织问答受理缺项补问：FastGPT多轮对话编排
+meta_description: 解析体检表、复检申请与受限专业告知的跨表冲突，基于FastGPT记忆轮数与variables固化批次主键，给出多轮对话指代消解与上下文污染的排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 问答受理与缺项补问, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 高校招生体检组织的问答受理与缺项补问：多轮对话与提示词

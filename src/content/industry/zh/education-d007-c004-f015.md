@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的异常追溯与人工复核：知识库检�
 slug: /zh/industry/education-d007-c004-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜知识检索·异常追溯
-meta_description: 围绕幼儿园家园共育沟通的异常追溯与人工复核，说明知识库检索与召回的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园家园共育沟通异常追溯人工复核：FastGPT知识库召回
+meta_description: 针对家园联系册与家长反馈表的非标字段冲突，剖析FastGPT多路召回中searchMode、similarity与quoteMaxToken的制约关系，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 异常追溯与人工复核, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 幼儿园家园共育沟通的异常追溯与人工复核：知识库检索与召回

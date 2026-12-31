@@ -3,10 +3,11 @@ title: 研究生招生复试录取的业务依据查询：引用来源与溯源
 slug: /zh/industry/education-d001-c024-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生招生复试录取｜引用溯源·依据查询
-meta_description: 围绕研究生招生复试录取的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合复试方案、考生成绩表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生复试录取依据溯源：FastGPT引用数组与参数权衡
+meta_description: 聚焦复试方案、成绩表与拟录取公示的跨单据核验，拆解FastGPTquoteList空数组、quoteMaxToken截断与limit配比在私有化部署中的工程边界，给出日志报文级排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生招生复试录取, 业务依据查询, FastGPT引用溯源, similarity, quoteList
 ---
 
 # 研究生招生复试录取的业务依据查询：引用来源与溯源

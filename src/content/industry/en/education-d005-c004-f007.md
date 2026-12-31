@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Kindergarten and Family Communi
 slug: /en/industry/education-d005-c004-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Chat Records | Versions
-meta_description: Family Communication: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs: chatId Pagination and Version Control
+meta_description: Engineering guide for FastGPT conversation log auditing: chatId pagination, total and offset semantics, detail snapshots, MONGODB_URI I/O contention.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication Records, FastGPT Chat Log Auditing, chatId, total, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Kindergarten and Family Communication: Maintain Document Versions and Changes

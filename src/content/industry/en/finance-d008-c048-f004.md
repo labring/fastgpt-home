@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c048-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Urban Commercial Bank
-meta_description: Vector Models and Indexing for Urban Commercial Bank Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Smart Due Diligence Reports
+meta_description: Production-grade FastGPT architecture guide for multi-source due diligence document ingestion, vector indexing, cross-document conflict resolution.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Smart Due Diligence Reports in City Commercial, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Urban Commercial Bank Intelligent Due Diligence Reports

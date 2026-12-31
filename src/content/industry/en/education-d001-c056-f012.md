@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Teacher Qualification Exams and Certifi
 slug: /en/industry/education-d001-c056-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Parsing | Evidence
-meta_description: Teacher Qualifications: review parsing for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Certification Evidence
+meta_description: Covers FastGPT document chunking in enterprise workloads, detailing chunkSplitter constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Evidence Retrieval, FastGPT Document Chunking, chunkSplitter, indexing, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Teacher Qualification Exams and Certification: Find Supporting Evidence

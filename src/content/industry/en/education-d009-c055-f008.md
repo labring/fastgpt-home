@@ -3,10 +3,11 @@ title: Workflow Orchestration for Adult College Entrance Applications and Admiss
 slug: /en/industry/education-d009-c055-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Workflows | Multilingual
-meta_description: Adult Admissions: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Multilingual Document
+meta_description: FastGPT DAG state machine for adult education admissions: cross-form field conflicts, variables type contracts, deterministic branch routing, silent no-op.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Document and Terminology Processing in Adult, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Adult College Entrance Applications and Admissions: Handle Multilingual Materials and Terminology

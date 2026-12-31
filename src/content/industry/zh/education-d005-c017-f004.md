@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的资料版本与变更维护：向量�
 slug: /zh/industry/education-d005-c017-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜向量索引·版本维护
-meta_description: 围绕本科专业设置与动态调整的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT本科专业设置与动态调整：资料版本变更向量索引
+meta_description: 聚焦专业设置申请表与培养方案跨单据冲突，剖析FastGPT分块粒度与多向量映射权衡，给出索引重建窗口期盲区与日志排障核验路径，详解向量模型与索引参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 资料版本与变更维护, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 本科专业设置与动态调整的资料版本与变更维护：向量模型与索引

@@ -3,10 +3,11 @@ title: Forms and User Interaction for Corporate Compliance and Safety Training: 
 slug: /en/industry/education-d007-c041-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Forms | Review
-meta_description: Compliance Training: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms for Compliance Traceability
+meta_description: Cross-table field conflicts and non-standard payload parsing in compliance training. FastGPT formInput suspension, downstream validation, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Compliance and Safety Training, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Corporate Compliance and Safety Training: Trace Exceptions and Review Results

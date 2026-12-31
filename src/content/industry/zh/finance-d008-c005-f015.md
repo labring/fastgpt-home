@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c005-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 个护用品智能尽调报告的部署与升级
-meta_description: 个护用品智能尽调报告的部署与升级：个护用品智能尽调报告的部署与升级，涵盖配置与验证建议
-keywords: 个护用品、智能尽调报告、部署与升级
+meta_title: 个护用品智能尽调报告：FastGPT私有部署升级
+meta_description: 围绕备案文档、供应商白皮书、电商评价与检测报告的别名错行、印章遮挡和标准冲突，说明FastGPT私有化部署、版本对齐、队列锁与快照回滚的工程权衡及日志核验方法。
+keywords: FastGPT, 个护用品, 智能尽调报告, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

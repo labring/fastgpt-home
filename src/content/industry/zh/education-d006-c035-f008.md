@@ -3,10 +3,11 @@ title: 企业自主技能人才评价的进度记录与统计核对：工作流�
 slug: /zh/industry/education-d006-c035-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 企业自主技能人才评价｜工作流·进度核对
-meta_description: 围绕企业自主技能人才评价的进度记录与统计核对，说明工作流编排的配置前提与核对动作，结合企业评价备案表、评价规范确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业自主技能人才评价：进度记录统计工作流编排
+meta_description: 针对企业评价备案表、考生花名册与结果公示的跨单据核对，剖析FastGPT工作流在确定性路由与交互挂起中的参数契约，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业自主技能人才评价, 进度记录与统计核对, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 企业自主技能人才评价的进度记录与统计核对：工作流编排

@@ -3,10 +3,11 @@ title: 成绩录入与学分认定的进度记录与统计核对：引用来源�
 slug: /zh/industry/education-d006-c020-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 成绩录入与学分认定｜引用溯源·进度核对
-meta_description: 围绕成绩录入与学分认定的进度记录与统计核对，说明引用来源与溯源的配置前提与核对动作，结合成绩单、缓考申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 成绩录入与学分认定溯源：FastGPT引用数组与参数权衡
+meta_description: 聚焦成绩单、缓考申请等单据的引用溯源痛点，剖析FastGPT检索节点quoteList输出与quoteMaxToken、limit、similarity的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成绩录入与学分认定, 进度记录与统计核对, FastGPT引用溯源, quoteList, detail
 ---
 
 # 成绩录入与学分认定的进度记录与统计核对：引用来源与溯源

@@ -3,10 +3,11 @@ title: 本科培养方案修订的多语资料与术语处理：文档解析与�
 slug: /zh/industry/education-d009-c018-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 本科培养方案修订｜文档解析·多语术语
-meta_description: 围绕本科培养方案修订的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合培养方案、课程大纲确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科培养方案修订多语资料术语处理：FastGPT文档解析分块
+meta_description: 聚焦培养方案修订中课程矩阵与学分结构表的非标解析痛点，剖析FastGPT分块参数与三态索引机制，给出跨页表格切分、扫描件解析的工程约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科培养方案修订, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 本科培养方案修订的多语资料与术语处理：文档解析与分块

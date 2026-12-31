@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d003-c138-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 费用清单保险理赔初审的向量模型与索引
-meta_description: 费用清单保险理赔初审的向量模型与索引：费用清单保险理赔初审的向量模型与索引，涵盖配置与验证建议
-keywords: 费用清单、保险理赔初审、向量模型与索引
+meta_title: 费用清单保险理赔初审：FastGPT向量索引
+meta_description: 解析医院收费清单、医保结算单跨页表头、印章遮挡与废止编码冲突，结合FastGPT分块参数、向量库映射及训练队列状态，给出索引重建盲区与报文核验路径。
+keywords: FastGPT, 费用清单, 保险理赔初审, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

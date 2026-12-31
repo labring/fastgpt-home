@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c108-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电商服务收益率的对话日志与审计
-meta_description: 电商服务收益率的对话日志与审计：电商服务收益率的对话日志与审计，涵盖配置与验证建议
-keywords: 电商服务、收益率与行情日报播报、对话日志与审计
+meta_title: 电商服务收益率行情日报播报：FastGPT对话日志审计
+meta_description: 围绕交易流水、SKU报表、评价文本与竞品周报，梳理FastGPT对话记录分页、知识分块溯源、日志库隔离及收益率播报排障验证，给出chatId与pageSize工程约束与报文核验路径。
+keywords: FastGPT, 电商服务, 收益率与行情日报播报, FastGPT对话日志审计, chatId, pageSize
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

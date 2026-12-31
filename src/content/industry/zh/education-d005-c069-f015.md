@@ -3,10 +3,11 @@ title: 期刊出版许可与年度核验的资料版本与变更维护：知识�
 slug: /zh/industry/education-d005-c069-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊出版许可与年度核验｜知识检索·版本维护
-meta_description: 围绕期刊出版许可与年度核验的资料版本与变更维护，说明知识库检索与召回的配置前提与核对动作，结合期刊出版许可证、年度核验表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊出版许可与年度核验：资料版本变更知识库召回
+meta_description: 针对期刊出版许可证、年度核验表、整改报告与样刊的多源异构核对，剖析FastGPT检索链路中searchMode、similarity，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊出版许可与年度核验, 资料版本与变更维护, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 期刊出版许可与年度核验的资料版本与变更维护：知识库检索与召回

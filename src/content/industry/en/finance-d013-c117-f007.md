@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c117-f007
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Textile Manufacturing Financing
-meta_description: Workflow Orchestration for Textile Manufacturing Financing Daily Reports
+meta_title: FastGPT Textile Financing Report Workflow Architecture Guide
+meta_description: Production-grade FastGPT workflow design for textile daily financing reports, covering cross-page document parsing, semantic conflict resolution, DAG node.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Textile Manufacturing Daily Financing Reports, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Textile Manufacturing Financing Daily Reports

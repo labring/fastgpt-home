@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Graduate Employment Contracts and Destinati
 slug: /en/industry/education-d001-c027-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Vector Indexes | Evidence
-meta_description: Graduate Destinations: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Employment Document Retrieval
+meta_description: Cross-source field conflicts in employment agreements and destination forms, FastGPT chunking and index trade-offs, state machine constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Employment Agreement and Graduate Destination Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Graduate Employment Contracts and Destination Statistics: Find Supporting Evidence

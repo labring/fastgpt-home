@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Undergraduate Program Establishme
 slug: /en/industry/education-d001-c017-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Model Setup | Evidence
-meta_description: Undergraduate Programs: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Program Approval Evidence
+meta_description: Cross-source field conflicts in program approval documents impose rigid constraints on model context allocation. FastGPT model gateway binds five model.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Program Approval Evidence Retrieval, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Undergraduate Program Establishment and Adjustment: Find Supporting Evidence

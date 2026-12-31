@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Vocational Training Subsidy Application
 slug: /en/industry/education-d009-c037-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Parsing | Multilingual
-meta_description: Training Subsidies: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Subsidy Claim Documents
+meta_description: Engineering guide to FastGPT parsing states, chunkSize and chunkSplitter tuning, and log-based verification for scanned and cross-page vocational training.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Vocational Training Subsidy Claims, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Vocational Training Subsidy Applications: Handle Multilingual Materials and Terminology

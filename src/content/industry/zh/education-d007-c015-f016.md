@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的异常追溯与人工复核：表�
 slug: /zh/industry/education-d007-c015-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜表单交互·异常追溯
-meta_description: 围绕中小学心理健康筛查与转介的异常追溯与人工复核，说明表单与交互的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学心理筛查转介异常追溯的表单交互与FastGPT参数核验
+meta_description: 聚焦心理筛查方案、访谈记录与转介单的跨表冲突，剖析FastGPTformInput挂起恢复与formInputResult传递的工程权衡，给出代码沙盒校验与日志排障的实测路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 异常追溯与人工复核, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 中小学心理健康筛查与转介的异常追溯与人工复核：表单与交互

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c023-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 军工电子财报分析的向量模型与索引
-meta_description: 军工电子财报分析的向量模型与索引：军工电子财报分析的向量模型与索引，涵盖配置与验证建议
-keywords: 军工电子、财报分析与报告生成、向量模型与索引
+meta_title: 军工电子财报分析报告生成：FastGPT向量索引
+meta_description: 解析军工公告、财报、元器件参数与招投标文件的脏数据冲突，说明FastGPT分块、多向量映射、索引重建窗口权衡及日志核验方法，详解向量模型与索引参数约束与日志核验路径。
+keywords: FastGPT, 军工电子, 财报分析与报告生成, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c079-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 普钢营销内容的HTTP 接口与外部系统
-meta_description: 普钢营销内容的HTTP 接口与外部系统：普钢营销内容的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 普钢、营销内容与获客、HTTP 接口与外部系统
+meta_title: 普钢营销内容获客：FastGPTHTTP接口集成
+meta_description: 围绕行情日报、供需报告、钢厂台账与现货报价单，解析跨表规格冲突、脏数据治理、FastGPT工作流HTTP节点鉴权分页权衡及线上排障验证。
+keywords: FastGPT, 普钢, 营销内容与获客, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 同行评议组织的业务依据查询：工作流编排
 slug: /zh/industry/education-d001-c067-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜工作流·依据查询
-meta_description: 围绕同行评议组织的业务依据查询，讲清工作流编排的输入、输出与结果传递，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议组织业务依据查询：FastGPT工作流编排
+meta_description: 针对审稿邀请、专家意见、修改说明与复审意见的跨单据核对，拆解FastGPT工作流编排中variables类型契约，详解工作流编排参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 业务依据查询, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 同行评议组织的业务依据查询：工作流编排

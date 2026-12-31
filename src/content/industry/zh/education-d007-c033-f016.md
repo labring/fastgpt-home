@@ -3,10 +3,11 @@ title: 职业院校技能竞赛组织的异常追溯与人工复核：表单与�
 slug: /zh/industry/education-d007-c033-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校技能竞赛组织｜表单交互·异常追溯
-meta_description: 围绕职业院校技能竞赛组织的异常追溯与人工复核，说明表单与交互的配置前提与核对动作，结合竞赛规程、报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校技能竞赛组织：异常追溯人工表单交互编排
+meta_description: 针对竞赛规程、报名表与成绩确认单的跨表冲突，剖析FastGPTformInput挂起恢复与formInputResult传递机制，结合代码沙盒校验与主数据查验节点。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校技能竞赛组织, 异常追溯与人工复核, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 职业院校技能竞赛组织的异常追溯与人工复核：表单与交互

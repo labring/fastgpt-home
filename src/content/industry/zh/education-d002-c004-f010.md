@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的材料核对与差异定位：引用来源�
 slug: /zh/industry/education-d002-c004-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜引用溯源·材料核对
-meta_description: 围绕幼儿园家园共育沟通的材料核对与差异定位，说明引用来源与溯源的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园家园共育沟通材料核对差异定位：FastGPT引用溯源
+meta_description: 聚焦家长会记录、家园联系册等单据的跨表冲突与脏数据，拆解FastGPT引用数组输出、quoteMaxToken裁剪与limit配比，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 材料核对与差异定位, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 幼儿园家园共育沟通的材料核对与差异定位：引用来源与溯源

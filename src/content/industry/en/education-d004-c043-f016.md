@@ -3,10 +3,11 @@ title: Forms and User Interaction for Training Provider Admissions and Inquiry F
 slug: /en/industry/education-d004-c043-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Forms | Handover
-meta_description: Training Admissions: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Enrollment Intake Validation
+meta_description: Field conflicts in enrollment consultation intake, FastGPT formInput suspension semantics, downstream validation constraints, and runtime fault isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Consultation Intake, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Training Provider Admissions and Inquiry Follow-Up: Draft Materials and Hand Over Responsibilities

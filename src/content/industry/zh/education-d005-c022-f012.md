@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的资料版本与变更维护：文档解�
 slug: /zh/industry/education-d005-c022-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜文档解析·版本维护
-meta_description: 围绕学生奖助贷与困难认定的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生奖助贷与困难认定：资料版本变更文档解析分块
+meta_description: 围绕学生奖助贷与困难认定资料版本与变更维护核心单据与跨表冲突，剖析FastGPT在parsed与indexing上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 学生奖助贷与困难认定的资料版本与变更维护：文档解析与分块

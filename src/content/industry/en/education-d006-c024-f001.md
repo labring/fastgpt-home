@@ -3,10 +3,11 @@ title: HTTP Integrations for Graduate Admissions Interviews and Selection: Track
 slug: /en/industry/education-d006-c024-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | HTTP | Progress
-meta_description: Graduate Admissions: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes for Admissions Reconciliation
+meta_description: Covers FastGPT http api integration for Graduate Admissions Workflows, detailing responseData constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Workflows, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Graduate Admissions Interviews and Selection: Track Progress and Check Statistics

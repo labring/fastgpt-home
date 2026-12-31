@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c016-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Photovoltaic Financial
-meta_description: Document Parsing and Chunking for Photovoltaic Financial Report Analysis
+meta_title: FastGPT Parsing & Chunking for Solar PV Financial Workflows
+meta_description: Production-grade FastGPT architecture guidance for solar PV document parsing, cross-page table handling, index state management, chunk size tuning.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Solar PV Financial Report Analysis, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Photovoltaic Financial Report Analysis

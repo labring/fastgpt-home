@@ -3,10 +3,11 @@ title: Deployment and Upgrades for College Entrance Exam Application Eligibility
 slug: /en/industry/education-d010-c051-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Upgrades | Operations
-meta_description: Entrance Exam Eligibility: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment and Upgrade for Eligibility Review
+meta_description: Covers FastGPT deployment & upgrades in enterprise workloads, detailing OpenSandbox constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Registration Eligibility Review, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for College Entrance Exam Application Eligibility: Coordinate Operations and Application Handover

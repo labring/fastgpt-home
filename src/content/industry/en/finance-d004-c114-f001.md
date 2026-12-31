@@ -4,11 +4,12 @@ slug: /en/industry/finance-d004-c114-f001
 page_type: Industry scenario page
 article_section: Compliance and Internal Policy Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Regulatory Compliance HTTP Interfaces and External Systems
-meta_description: Regulatory Compliance HTTP Interfaces and External Systems
+meta_title: FastGPT Production Architecture for Regulated Compliance
+meta_description: Production-grade FastGPT architecture for regulated compliance Q&A, covering heterogeneous regulatory document governance, outbound HTTP node boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Regulated Compliance Q&A, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # Regulatory Compliance HTTP Interfaces and External Systems

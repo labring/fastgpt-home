@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten Healthcare and Meal Management: T
 slug: /en/industry/education-d007-c003-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Workflows | Review
-meta_description: Child Health and Meals: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Kindergarten Health
+meta_description: FastGPT workflow orchestration for kindergarten health and meal management: cross-table field conflicts, parameter contracts, node constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Meal Management, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten Healthcare and Meal Management: Trace Exceptions and Review Results

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c005-f013
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Personal Care
-meta_description: Knowledge Base Retrieval and Recall for Personal Care Product Smart Due Diligence Reports
+meta_title: FastGPT RAG Retrieval for Consumer Personal Care Product
+meta_description: Production FastGPT retrieval architecture for personal care due diligence, covering heterogeneous document governance, multi-path recall parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Consumer Personal Care Product Due Diligence, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Personal Care Product Smart Due Diligence Reports

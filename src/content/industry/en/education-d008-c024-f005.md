@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Graduate Admissions Interviews an
 slug: /en/industry/education-d008-c024-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Conversation | Access
-meta_description: Graduate Admissions: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Graduate Admissions
+meta_description: Covers FastGPT multi-turn prompts for Graduate Admissions Re-Examination, detailing messages constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Re-Examination, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Graduate Admissions Interviews and Selection: Manage Authorized Access and External Services

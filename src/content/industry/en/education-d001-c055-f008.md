@@ -3,10 +3,11 @@ title: Workflow Orchestration for Adult College Entrance Applications and Admiss
 slug: /en/industry/education-d001-c055-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Workflows | Evidence
-meta_description: Adult Admissions: review workflows for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Enrollment Evidence
+meta_description: Cross-table field conflicts, variables type contracts, selectResult enum binding, and responseData whitelist verification in FastGPT DAG workflows.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Education Enrollment and Admission Evidence Queries, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Adult College Entrance Applications and Admissions: Find Supporting Evidence

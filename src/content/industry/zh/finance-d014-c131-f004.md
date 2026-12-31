@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c131-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 装修装饰财报分析的向量模型与索引
-meta_description: 装修装饰财报分析的向量模型与索引：装修装饰财报分析的向量模型与索引，涵盖配置与验证建议
-keywords: 装修装饰、财报分析与报告生成、向量模型与索引
+meta_title: 装修装饰财报分析报告生成：FastGPT向量索引
+meta_description: 围绕招投标公告、施工日志、报价库与结算台账冲突，拆解FastGPT分块粒度、多向量映射及模型切换重建窗口，给出日志核验与回归路径。
+keywords: FastGPT, 装修装饰, 财报分析与报告生成, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

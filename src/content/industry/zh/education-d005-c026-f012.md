@@ -3,10 +3,11 @@ title: 学位授予与证书信息报送的资料版本与变更维护：文档�
 slug: /zh/industry/education-d005-c026-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 学位授予与证书信息报送｜文档解析·版本维护
-meta_description: 围绕学位授予与证书信息报送的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合学位申请表、论文评阅书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学位授予与证书信：文档解析分块实操
+meta_description: 针对学位申请表、评阅书与答辩决议的跨页表头与扫描印章，拆解FastGPT的chunkSize与chunkSplitter切分博弈、三态索引流转及重建边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学位授予与证书信息报送, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 学位授予与证书信息报送的资料版本与变更维护：文档解析与分块

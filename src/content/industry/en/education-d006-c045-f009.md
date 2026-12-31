@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Off-Campus Training Registration and Complianc
 slug: /en/industry/education-d006-c045-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Tool Calls | Progress
-meta_description: Training Compliance: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for Compliance Filing Verification
+meta_description: Engineering guide to FastGPT tool invocation for compliance filing checks: primary-key binding, tool description isolation, toolChoice trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Filing Verification and Penalty Response in, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Off-Campus Training Registration and Compliance: Track Progress and Check Statistics

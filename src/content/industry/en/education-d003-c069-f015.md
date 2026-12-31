@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Journal Publication Licensing and Annual Ver
 slug: /en/industry/education-d003-c069-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Retrieval | Intake
-meta_description: Journal Licensing: review retrieval for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval for License Verification
+meta_description: Field conflicts and retrieval noise in journal license verification documents, FastGPT multi-route recall and budget trade-offs, object-level constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing License and Annual Verification Q&A, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Journal Publication Licensing and Annual Verification: Handle Questions and Collect Missing Information

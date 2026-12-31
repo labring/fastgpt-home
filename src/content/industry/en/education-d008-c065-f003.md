@@ -3,10 +3,11 @@ title: Sharing and Embedding for Laboratory Hazardous Chemical Purchasing and Re
 slug: /en/industry/education-d008-c065-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | Sharing & Embeds | Access
-meta_description: Lab Chemicals: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share & Web Embed for Laboratory Hazardous Chemical
+meta_description: Covers FastGPT share & web embed in enterprise workloads, detailing shareId constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Hazardous Chemical Procurement and Ledger Reconciliatio, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Laboratory Hazardous Chemical Purchasing and Records: Manage Authorized Access and External Services

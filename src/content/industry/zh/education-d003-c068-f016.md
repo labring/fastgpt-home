@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的问答受理与缺项补问：表单�
 slug: /zh/industry/education-d003-c068-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜表单交互·缺项补问
-meta_description: 围绕期刊三审三校与编校质量的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 期刊三审三校表单交互：FastGPT缺项补问与编校质量核验
+meta_description: 针对三审单与校样跨表冲突，剖析FastGPT表单节点挂起恢复机制与formInputResult传递边界，给出正则校验与主数据查验的工程约束及日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 问答受理与缺项补问, FastGPT表单交互编排, formInputResult, formInput
 ---
 
 # 期刊三审三校与编校质量的问答受理与缺项补问：表单与交互

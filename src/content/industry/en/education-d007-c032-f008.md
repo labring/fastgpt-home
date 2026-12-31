@@ -3,10 +3,11 @@ title: Workflow Orchestration for Technical College Program Management: Trace Ex
 slug: /en/industry/education-d007-c032-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Workflows | Review
-meta_description: Technical Colleges: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Academic Record Review
+meta_description: FastGPT DAG orchestration for vocational academic records: OCR field conflicts, variables type contracts, interactive suspension, responseData mapping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational School Academic Records, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Technical College Program Management: Trace Exceptions and Review Results

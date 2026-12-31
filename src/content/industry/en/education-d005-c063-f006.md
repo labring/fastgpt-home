@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Academic Misconduct Reports and Invest
 slug: /en/industry/education-d005-c063-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Automation | Versions
-meta_description: Research Misconduct: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Workflows for Academic Misconduct
+meta_description: Field conflicts across complaint and report tables, FastGPT scheduled workflow parameters, batch idempotency gates, and runtime diagnosis of archive lag.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigation Records, FastGPT Scheduled Workflows, variables, responseData, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Academic Misconduct Reports and Investigations: Maintain Document Versions and Changes

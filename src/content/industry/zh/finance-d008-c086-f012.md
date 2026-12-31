@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c086-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 汽车服务智能尽调报告的模型接入与配置
-meta_description: 汽车服务智能尽调报告的模型接入与配置：汽车服务智能尽调报告的模型接入与配置，涵盖配置与验证建议
-keywords: 汽车服务、智能尽调报告、模型接入与配置
+meta_title: 汽车服务智能尽调报告：FastGPT模型接入配置
+meta_description: 围绕主机厂报告、供应链报价、DMS售后日志与协会监测数据，拆解FastGPT五类模型绑定、上下文参数、函数调用兼容、向量重建及日志排障验证方法。
+keywords: FastGPT, 汽车服务, 智能尽调报告, FastGPT模型接入配置, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

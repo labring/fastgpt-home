@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Kindergarten Safety and Emergency Drills: Comp
 slug: /en/industry/education-d002-c005-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Tool Calls | Checks
-meta_description: Kindergarten Safety: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling: Safety Document Reconciliation
+meta_description: FastGPT field conflicts across heterogeneous safety records, functionCall triggering constraints, sandbox plugin limits, and log-level regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Document Reconciliation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Kindergarten Safety and Emergency Drills: Compare Documents and Locate Differences

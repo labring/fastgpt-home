@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c147-f008
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Paper Manufacturing Yield
-meta_description: Tool Calling and Plugins for Paper Manufacturing Yield and Market Trend Daily Reporting
+meta_title: FastGPT Tool Calling for Pulp & Paper Yield Workflows
+meta_description: Production FastGPT architecture for pulp and paper yield reporting: OCR field drift, functionCall routing, plugin parameter validation, sandbox boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Pulp and Paper Yield Reporting, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Paper Manufacturing Yield and Market Trend Daily Reporting

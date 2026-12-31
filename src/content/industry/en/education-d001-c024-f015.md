@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Graduate Admissions Interviews and Selection
 slug: /en/industry/education-d001-c024-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Retrieval | Evidence
-meta_description: Graduate Admissions: review retrieval for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Knowledge Base Retrieval for Admissions Evidence
+meta_description: FastGPT field-level alignment, hybrid search, RRF merging, and quote budget tuning for graduate admissions evidence retrieval, with log verification and regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Re-Examination Evidence Queries, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Graduate Admissions Interviews and Selection: Find Supporting Evidence

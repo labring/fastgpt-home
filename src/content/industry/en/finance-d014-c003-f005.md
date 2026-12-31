@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c003-f005
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompting for Specialty Chain
-meta_description: Multi-turn Dialogue and Prompting for Specialty Chain Financial Report Analysis
+meta_title: FastGPT Multi-Turn Orchestration for Specialty Retail
+meta_description: Production-grade FastGPT architecture for specialty chain financial analysis: mitigates heterogeneous field drift, temporal misalignment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Specialty Retail Financial Reporting, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompting for Specialty Chain Financial Report Analysis

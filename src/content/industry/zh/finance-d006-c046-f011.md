@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c046-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 固废处理投研知识库建设的文档解析与分块
-meta_description: 固废处理投研知识库建设的文档解析与分块：固废处理投研知识库建设的文档解析与分块，涵盖配置与验证建议
-keywords: 固废处理、投研知识库建设与治理、文档解析与分块
+meta_title: 固废处理投研知识库建设治理：FastGPT文档解析分块
+meta_description: 围绕监测报表、运营日志、环评批复与设备参数，处理跨页表头、印章遮挡、编码口径冲突，并结合FastGPT分块参数、索引三态与日志核验控制投研误判。
+keywords: FastGPT, 固废处理, 投研知识库建设与治理, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

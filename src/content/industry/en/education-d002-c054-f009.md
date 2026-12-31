@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Self-Study Exam Records and Graduation Review:
 slug: /en/industry/education-d002-c054-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Tool Calls | Checks
-meta_description: Self-Study Exams: review tool calls for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Calling for Exam Records: Verification Guide
+meta_description: Engineering guide for FastGPT tool calling in self-taught exam record verification: parameter constraints, sandbox limits, log-based discrepancy.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Taught Examination Records, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Self-Study Exam Records and Graduation Review: Compare Documents and Locate Differences

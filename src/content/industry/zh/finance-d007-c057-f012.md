@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c057-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小家电收益率的模型接入与配置
-meta_description: 小家电收益率的模型接入与配置：小家电收益率的模型接入与配置，涵盖配置与验证建议。
-keywords: 小家电、收益率与行情日报播报、模型接入与配置
+meta_title: 小家电收益率行情日报播报：FastGPT模型接入配置
+meta_description: 围绕产品参数、电商销售、检测认证、协会监测与券商报告，拆解型号错配、跨页表格和时间戳错位下的 FastGPT 五类模型绑定、参数权衡、计费口径及日志回归。
+keywords: FastGPT, 小家电, 收益率与行情日报播报, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

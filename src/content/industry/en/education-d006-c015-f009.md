@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for School Mental Health Screening and Referrals: 
 slug: /en/industry/education-d006-c015-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Tool Calls | Progress
-meta_description: Student Mental Health: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for Screening Referral Pipelines
+meta_description: Field-conflict contamination in FastGPT tool invocation for school mental health screening referrals, covering required-key prompting, toolChoice gating.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening and Referral, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for School Mental Health Screening and Referrals: Track Progress and Check Statistics

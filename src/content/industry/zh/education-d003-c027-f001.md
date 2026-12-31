@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的问答受理与缺项补问：H
 slug: /zh/industry/education-d003-c027-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜接口调用·缺项补问
-meta_description: 围绕高校就业签约与毕业去向统计的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校就业签约与毕：HTTP接口集成实操
+meta_description: 聚焦就业协议书与去向登记表多源核验，拆解FastGPT工作流HTTP节点在Bearer鉴权、分页拉取与假成功识别中的参数权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 问答受理与缺项补问, FastGPTHTTP接口集成, responseData, variables
 ---
 
 # 高校就业签约与毕业去向统计的问答受理与缺项补问：HTTP 接

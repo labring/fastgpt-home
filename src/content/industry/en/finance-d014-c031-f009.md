@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c031-f009
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Chemical
-meta_description: Citation Source and Traceability for Chemical Pharmaceutical Financial Report Analysis
+meta_title: FastGPT Citation Traceability for Chemical Pharmaceutical
+meta_description: Production architecture guide for FastGPT citation provenance in chemical pharmaceutical financial report analysis, covering heterogeneous document field.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chemical Pharmaceutical Financial Report Analysis, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citation Source and Traceability for Chemical Pharmaceutical Financial Report Analysis

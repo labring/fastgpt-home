@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Outcome Registration and Intellectual
 slug: /en/industry/education-d008-c061-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Workflows | Access
-meta_description: Research IP: review workflows for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for IP Registration
+meta_description: FastGPT deterministic DAG orchestration for research output registration: ownership field routing, variables type contracts, suspended session recovery.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Access Control, FastGPT Workflow Orchestration, formInputResult, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Outcome Registration and Intellectual Property: Manage Authorized Access and External Services

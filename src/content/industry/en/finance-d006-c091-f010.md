@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c091-f010
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Consumer Construction Materials
-meta_description: Database and Operations for Consumer Construction Materials Investment Research Knowledge Base Construction
+meta_title: FastGPT Private Deployment Architecture for Consumer
+meta_description: Production FastGPT architecture for consumer building materials research: covers cross-source data drift, connection pool tuning, vector recall.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Consumer Building Materials Investment Research Knowledge Bases, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for Consumer Construction Materials Investment Research Knowledge Base Construction

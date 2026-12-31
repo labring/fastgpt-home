@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c129-f008
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calls and Plugins for Financial Leasing Daily
-meta_description: Tool Calls and Plugins for Financial Leasing Daily Financing Reports
+meta_title: FastGPT Tool Call Architecture for Cross-Source Financing
+meta_description: Production-grade FastGPT architecture guide for lease financing daily reports, covering cross-source field conflict baselines, functionCall trigger.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cross-Source Financing Lease Daily Reports, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Financial Leasing Daily Financing Reports

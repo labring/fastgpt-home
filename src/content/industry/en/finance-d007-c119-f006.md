@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c119-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Comprehensive Service
-meta_description: Conversation Logs and Auditing for Comprehensive Service Yield Rates
+meta_title: FastGPT Audit Architecture for Yield Research Workflows
+meta_description: Production-grade FastGPT architecture guide for audit of multi-source yield research conversations, covering unstructured document conflict resolution.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cross-Source Yield Research Workflows, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Comprehensive Service Yield Rates

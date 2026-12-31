@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的业务依据查询：文档解析与分�
 slug: /zh/industry/education-d001-c063-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜文档解析·依据查询
-meta_description: 围绕学术不端举报调查处理的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术不端举报调查文档解析与分块：FastGPT参数权衡与排障
+meta_description: 针对学术不端举报调查中多源异构单据的解析分块难题，剖析FastGPT的chunkSize与chunkSplitter权衡、三态索引流转机制，并给出日志核验与回归验证的工程排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 学术不端举报调查处理的业务依据查询：文档解析与分块

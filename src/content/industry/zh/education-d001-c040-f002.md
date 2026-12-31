@@ -3,10 +3,11 @@ title: 企业新员工入职培训的业务依据查询：上下文与 token
 slug: /zh/industry/education-d001-c040-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 企业新员工入职培训｜上下文·依据查询
-meta_description: 围绕企业新员工入职培训的业务依据查询，说明上下文与 token的配置前提与核对动作，结合入职培训计划、课程签到表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业新员工入职培：上下文与Token实操
+meta_description: 入职培训计划与岗位说明书多源单据存在废止条款与扫描件错位，FastGPT的quoteMaxToken与maxContext预算博弈易致引用截断。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业新员工入职培训, 业务依据查询, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 企业新员工入职培训的业务依据查询：上下文与 token

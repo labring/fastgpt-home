@@ -3,10 +3,11 @@ title: Database Connections and Operations for Training Provider Scheduling and 
 slug: /en/industry/education-d006-c044-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Databases | Progress
-meta_description: Training Schedules: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Storage Layer for Academic Scheduling Reconciliation
+meta_description: Field conflicts and dirty data propagation in multi-source academic documents; FastGPT storage connection constraints under private deployment; engineering.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Operations Scheduling and Attendance Reconciliation, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Training Provider Scheduling and Lesson Records: Track Progress and Check Statistics

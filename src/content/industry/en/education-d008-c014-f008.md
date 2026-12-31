@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Moral Education and Class Teacher Work:
 slug: /en/industry/education-d008-c014-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Workflows | Access
-meta_description: Pastoral Education: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for School Moral Education
+meta_description: Field-level contracts, DAG state machine stability, and runtime verification for FastGPT workflows serving moral education records, home visit forms.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Moral Education and Class Advisor Operations, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Moral Education and Class Teacher Work: Manage Authorized Access and External Services

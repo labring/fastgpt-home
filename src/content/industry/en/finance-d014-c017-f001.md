@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c017-f001
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Optical
-meta_description: HTTP Interfaces and External Systems for Optical and Optoelectronic Financial Report Analysis
+meta_title: FastGPT HTTP Integration Architecture for Optical
+meta_description: Production-grade FastGPT HTTP node design for optical optoelectronics financial analytics, covering cross-page header parsing, OpenAPI permission.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Optical Optoelectronics Financial Reporting Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Optical and Optoelectronic Financial Report Analysis

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c044-f007
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Commercial Property Intelligent
-meta_description: Workflow Orchestration for Commercial Property Intelligent Due Diligence Reports
+meta_title: FastGPT Workflow Orchestration for Commercial Property
+meta_description: Production FastGPT workflow architecture for commercial property due diligence, covering field mismatch detection, DAG scheduling, branch validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Property Due Diligence Reporting, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Commercial Property Intelligent Due Diligence Reports

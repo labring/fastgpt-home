@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的部署运维与应用交接：数据�
 slug: /zh/industry/education-d010-c013-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜部署连接·运维交接
-meta_description: 围绕中小学教师培训学分管理的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学分管理：部署运维应用数据库运维
+meta_description: 聚焦学分认定表与参训名单跨表冲突，拆解FastGPTMONGODB_URI与PG_URL连接池耗尽、日志共库膨胀及备份时间点脱节，给出日志报文定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 中小学教师培训学分管理的部署运维与应用交接：数据库与运维

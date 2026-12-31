@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d005-c008-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 交易规则客户服务的HTTP 接口与外部系统
-meta_description: 交易规则客户服务的HTTP 接口与外部系统：交易规则客户服务的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 交易规则、客户服务与账户咨询、HTTP 接口与外部系统
+meta_title: 交易规则客户服务账户咨询：FastGPTHTTP接口集成
+meta_description: 围绕规则文档、配置表与合规口径的生效时间、客群、阈值冲突，拆解FastGPT工作流HTTP节点鉴权、变量绑定、超时与假成功识别，并给出报文核验和回归方法。
+keywords: FastGPT, 交易规则, 客户服务与账户咨询, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

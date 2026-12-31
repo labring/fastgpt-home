@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c042-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 品牌代运营研报检索的部署与升级
-meta_description: 品牌代运营研报检索的部署与升级：品牌代运营研报检索的部署与升级，涵盖配置与验证建议
-keywords: 品牌代运营、研报检索与问答、部署与升级
+meta_title: 品牌代运营研报检索问答：FastGPT私有部署升级
+meta_description: 面向品牌代运营研报检索，梳理电商交易报表、社媒互动数据、月度PDF报表与平台规则版本冲突，结合FastGPT私有化部署、镜像升级、存储连接与沙盒参数权衡。
+keywords: FastGPT, 品牌代运营, 研报检索与问答, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

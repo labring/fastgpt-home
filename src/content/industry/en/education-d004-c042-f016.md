@@ -3,10 +3,11 @@ title: Forms and User Interaction for Corporate Sales and Product Training: Draf
 slug: /en/industry/education-d004-c042-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Forms | Handover
-meta_description: Sales Training: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Sales Training Handoff
+meta_description: FastGPT formInput and userSelect state machines for sales training handoff: cross-table validation, suspended session recovery, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sales Training Document Handoff, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Corporate Sales and Product Training: Draft Materials and Hand Over Responsibilities

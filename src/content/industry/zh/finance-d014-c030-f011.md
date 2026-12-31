@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c030-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化妆品财报分析的文档解析与分块
-meta_description: 化妆品财报分析的文档解析与分块：化妆品财报分析的文档解析与分块，涵盖配置与验证建议
-keywords: 化妆品、财报分析与报告生成、文档解析与分块
+meta_title: 化妆品财报分析报告生成：FastGPT文档解析分块
+meta_description: 围绕备案文件、检测报告、评论与合规公告，拆解跨页表格、印章遮挡、条款并存和时序错位，说明FastGPT分块参数权衡、三态索引边界及日志回归核验。
+keywords: FastGPT, 化妆品, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

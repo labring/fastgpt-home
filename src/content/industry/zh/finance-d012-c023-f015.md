@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c023-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 军工电子营销内容的部署与升级
-meta_description: 军工电子营销内容的部署与升级：军工电子营销内容的部署与升级，涵盖配置与验证建议。
-keywords: 军工电子、营销内容与获客、部署与升级
+meta_title: 军工电子营销内容获客：FastGPT私有部署升级
+meta_description: 围绕公告、财报、元器件参数与招投标文件的印章遮挡、表头错位、条款并存及口径冲突，拆解FastGPT私有化镜像编排、数据存储依赖、沙盒与Agent升级权衡及日志排障验证。
+keywords: FastGPT, 军工电子, 营销内容与获客, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

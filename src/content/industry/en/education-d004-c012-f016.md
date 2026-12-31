@@ -3,10 +3,11 @@ title: Forms and User Interaction for District Teaching Research and Classroom R
 slug: /en/industry/education-d004-c012-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Forms | Handover
-meta_description: Teaching Reviews: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input Nodes for Lesson Observation Workflows
+meta_description: Heterogeneous lesson observation records, FastGPT formInput and userSelect state machines, downstream regex and HTTP validation, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Cross-School Lesson Observation Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for District Teaching Research and Classroom Reviews: Draft Materials and Hand Over Responsibilities

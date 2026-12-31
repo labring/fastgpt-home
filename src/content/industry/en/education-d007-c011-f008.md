@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Exam Question Setting and Grading: Trac
 slug: /en/industry/education-d007-c011-f008
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Workflows | Review
-meta_description: School Exams: review workflows for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Exam Anomaly Tracing Workflow Architecture
+meta_description: FastGPT workflow design for exam item anomaly tracing: cross-table field conflicts, suspended review states, variable type contracts, silent empty runs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Item Anomaly Tracing and Manual Review, FastGPT Workflow Orchestration, nodeId, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Exam Question Setting and Grading: Trace Exceptions and Review Results

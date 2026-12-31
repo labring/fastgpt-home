@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c046-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 固废处理智能尽调报告的向量模型与索引
-meta_description: 固废处理智能尽调报告的向量模型与索引：固废处理智能尽调报告的向量模型与索引，涵盖配置与验证建议
-keywords: 固废处理、智能尽调报告、向量模型与索引
+meta_title: 固废处理智能尽调报告：FastGPT向量索引
+meta_description: 解析监测报表、运营日志、环评批复与设备参数的跨页脏数据冲突，结合FastGPT分块粒度、多向量映射及模型切换重建窗口，给出索引排障与回归核验路径。
+keywords: FastGPT, 固废处理, 智能尽调报告, FastGPT向量索引, MILVUS_ADDRESS, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

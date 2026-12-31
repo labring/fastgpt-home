@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c030-f009
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Cosmetics Intelligent Due Diligence Report Citation Sources
-meta_description: Cosmetics Intelligent Due Diligence Report Citation Sources and Traceability
+meta_title: FastGPT Citation Lineage for Cosmetic Due Diligence
+meta_description: Covers FastGPT citation traceability for Cosmetic Due Diligence, detailing quoteList and detail trade-offs, deployment boundaries, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cosmetic Due Diligence, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Cosmetics Intelligent Due Diligence Report Citation Sources and Traceability

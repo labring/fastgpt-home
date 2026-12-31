@@ -3,10 +3,11 @@ title: 培训机构教务排课与消课的业务依据查询：引用来源与�
 slug: /zh/industry/education-d001-c044-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构教务排课与消课｜引用溯源·依据查询
-meta_description: 围绕培训机构教务排课与消课的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合课表、消课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 培训机构排课消课溯源：FastGPT引用数组与参数边界
+meta_description: 聚焦课表消课调课单的跨表字段冲突，拆解FastGPTquoteList空数组阻断、quoteMaxToken与limit配比，给出日志级排障与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构教务排课与消课, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 培训机构教务排课与消课的业务依据查询：引用来源与溯源

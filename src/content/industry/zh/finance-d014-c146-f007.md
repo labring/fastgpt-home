@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c146-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通用设备财报分析的工作流编排
-meta_description: 通用设备财报分析的工作流编排：通用设备财报分析的工作流编排，涵盖配置与验证建议。
-keywords: 通用设备、财报分析与报告生成、工作流编排
+meta_title: 通用设备财报分析报告生成：FastGPT工作流编排
+meta_description: 面向通用设备行业报告、产品文档、运维日志、专利与报价单，解析型号单位冲突、扫描件跨页表头及FastGPT DAG分支、variables契约与交互挂起的排障验证。
+keywords: FastGPT, 通用设备, 财报分析与报告生成, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

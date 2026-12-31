@@ -3,10 +3,11 @@ title: HTTP Integrations for Off-Campus Training Registration and Compliance: Ma
 slug: /en/industry/education-d005-c045-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | HTTP | Versions
-meta_description: Training Compliance: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Compliance Filing Version Control
+meta_description: FastGPT field-level conflict root causes, HTTP node auth and pagination constraints, a four-object verification chain, and runtime diagnosis of false-success.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Off-Campus Training Filings, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Off-Campus Training Registration and Compliance: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: 幼儿园安全防护与应急演练的进度记录与统计核对：对�
 slug: /zh/industry/education-d006-c005-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园安全防护与应急演练｜会话记录·进度核对
-meta_description: 围绕幼儿园安全防护与应急演练的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合安全隐患排查表、应急预案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园安全演练进度核对：对话日志审计与FastGPT参数调优
+meta_description: 幼儿园安全防护单据跨表冲突频发，对话日志审计需平衡分页参数与库IO争抢。本文剖析FastGPTchatId溯源、total计量陷阱与responseChatItemId快照还原。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园安全防护与应急演练, 进度记录与统计核对, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 幼儿园安全防护与应急演练的进度记录与统计核对：对话日志与审计

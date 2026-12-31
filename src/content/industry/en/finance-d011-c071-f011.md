@@ -4,11 +4,12 @@ slug: /en/industry/finance-d011-c071-f011
 page_type: Industry scenario page
 article_section: In-App Natural Language Search
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for In-App Natural Language
-meta_description: Document Parsing and Chunking for In-App Natural Language Retrieval of Indicator Calibration Specifications
+meta_title: FastGPT Document Parsing for Metric Definition Retrieval
+meta_description: Production guide for FastGPT document parsing, chunking, and three-state indexing for regulatory metric knowledge bases, covering field conflicts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Natural-Language Retrieval of Regulatory Metric Definitions in, FastGPT Document Chunking, indexed, indexing, enterprise RAG
 ---
 
 # Document Parsing and Chunking for In-App Natural Language Retrieval of Indicator Calibration Specifications

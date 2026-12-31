@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的业务依据查询：重�
 slug: /zh/industry/education-d001-c016-f018
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜重排检索·依据查询
-meta_description: 围绕学校安全隐患排查与校园事件上报的业务依据查询，说明重排与混合检索的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校安全隐患排查：混合检索重排实操
+meta_description: 围绕学校安全隐患排查与校园事件上报业务依据查询核心单据与跨表冲突，剖析FastGPT在searchMode与similarity上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 业务依据查询, FastGPT混合检索重排, searchMode, similarity
 ---
 
 # 学校安全隐患排查与校园事件上报的业务依据查询：重排与混合检索

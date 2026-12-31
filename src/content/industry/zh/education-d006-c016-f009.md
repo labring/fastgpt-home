@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的进度记录与统计核�
 slug: /zh/industry/education-d006-c016-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜工具调用·进度核对
-meta_description: 围绕学校安全隐患排查与校园事件上报的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学校安全隐患排查工具调用：FastGPT参数约束与日志排障
+meta_description: 针对安全检查表与隐患整改台账的跨表冲突，剖析FastGPT工具调用中必填主键与追问策略的权衡，结合OpenSandbox沙盒边界与日志报文定位误触发与脑补参数故障。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 进度记录与统计核对, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 学校安全隐患排查与校园事件上报的进度记录与统计核对：工具调用

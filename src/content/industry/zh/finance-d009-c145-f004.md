@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c145-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通信设备研报检索的向量模型与索引
-meta_description: 通信设备研报检索的向量模型与索引：通信设备研报检索的向量模型与索引，涵盖配置与验证建议
-keywords: 通信设备、研报检索与问答、向量模型与索引
+meta_title: 通信设备研报检索问答：FastGPT向量索引
+meta_description: 面向集采公告、3GPP标准、白皮书与运维日志，解析扫描件、版本冲突、编码错位下的FastGPT分块、多向量映射及索引重建盲区核验。
+keywords: FastGPT, 通信设备, 研报检索与问答, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

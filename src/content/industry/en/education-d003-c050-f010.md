@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Foreign Teacher Recruitment and Cou
 slug: /en/industry/education-d003-c050-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Citations | Intake
-meta_description: Foreign Teachers: review citations for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Faculty Appointment QA
+meta_description: Cross-source field conflicts across contracts, work permits, and schedules erode citation provenance; FastGPT retrieval node parameters, empty quoteList.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Faculty Appointment and Course Scheduling QA, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Foreign Teacher Recruitment and Course Scheduling: Handle Questions and Collect Missing Information

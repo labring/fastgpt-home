@@ -3,10 +3,11 @@ title: Model Integration and Configuration for International Student Admissions 
 slug: /en/industry/education-d004-c049-f014
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Model Setup | Handover
-meta_description: International Students: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Wiring for Admissions Document Drafting
+meta_description: Covers FastGPT model configuration in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Admissions Drafting and Custody Handover, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for International Student Admissions and Enrollment Records: Draft Materials and Hand Over Responsibilities

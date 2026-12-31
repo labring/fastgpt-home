@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational School Student Internships: Maint
 slug: /en/industry/education-d005-c030-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Retrieval | Versions
-meta_description: Student Internships: review retrieval for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Internship Record Retrieval: Versioning and Recall
+meta_description: FastGPT retrieval architecture for internship management: cross-source field conflicts, multi-path recall parameters, private deployment boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Versioned Internship Records and Change Maintenance, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational School Student Internships: Maintain Document Versions and Changes

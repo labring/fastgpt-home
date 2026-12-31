@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Enterprise Employee Skills Assessment: Coordi
 slug: /en/industry/education-d010-c035-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Upgrades | Operations
-meta_description: Employee Skills: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment & Upgrades for Enterprise Autonomous
+meta_description: Production guide for FastGPT enterprise skills evaluation deployments: cross-source field conflicts, OpenSandbox version alignment, migration ordering.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Autonomous skills Talent Evaluation on FastGPT, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Enterprise Employee Skills Assessment: Coordinate Operations and Application Handover

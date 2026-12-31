@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c147-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 造纸营销内容的多轮对话与提示词
-meta_description: 造纸营销内容的多轮对话与提示词：造纸营销内容的多轮对话与提示词，涵盖配置与验证建议
-keywords: 造纸、营销内容与获客、多轮对话与提示词
+meta_title: 造纸营销内容获客：FastGPT多轮对话编排
+meta_description: 围绕木浆报价扫描件、跨页行业报告、纸种财报与环保政策废止条款，拆解FastGPT记忆截取、变量固化与上下文污染治理，配套日志报文核验及回归方法。
+keywords: FastGPT, 造纸, 营销内容与获客, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

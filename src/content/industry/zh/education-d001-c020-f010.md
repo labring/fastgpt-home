@@ -3,10 +3,11 @@ title: 成绩录入与学分认定的业务依据查询：引用来源与溯源
 slug: /zh/industry/education-d001-c020-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 成绩录入与学分认定｜引用溯源·依据查询
-meta_description: 围绕成绩录入与学分认定的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合成绩单、缓考申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 成绩录入与学分认定溯源：FastGPT引用数组与参数权衡
+meta_description: 成绩单、缓考申请与学分认定表跨源核对时，FastGPT检索节点输出quoteList引用数组，需权衡quoteMaxToken截断与limit条数，并处理空数组阻断无据发挥。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成绩录入与学分认定, 业务依据查询, FastGPT引用溯源, quoteList, quoteMaxToken
 ---
 
 # 成绩录入与学分认定的业务依据查询：引用来源与溯源

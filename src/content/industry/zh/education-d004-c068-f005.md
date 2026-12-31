@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的材料起草与责任交接：多轮�
 slug: /zh/industry/education-d004-c068-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜多轮对话·起草交接
-meta_description: 围绕期刊三审三校与编校质量的材料起草与责任交接，说明多轮对话与提示词的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊三审三校与编：多轮对话编排实操
+meta_description: 聚焦三审单、校样与付印清样的跨单据核对冲突，拆解FastGPT记忆轮数截取与variables主键固化在编校质量材料起草中的参数权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 材料起草与责任交接, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 期刊三审三校与编校质量的材料起草与责任交接：多轮对话与提示词

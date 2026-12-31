@@ -3,10 +3,11 @@ title: 留学行前培训与境外安全提醒的材料核对与差异定位：�
 slug: /zh/industry/education-d002-c047-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 留学行前培训与境外安全提醒｜上下文·材料核对
-meta_description: 围绕留学行前培训与境外安全提醒的材料核对与差异定位，说明上下文与 token的配置前提与核对动作，结合行前培训课件、安全提示清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT留学行前培训与境：上下文与Token实操
+meta_description: 留学行前培训材料核对面临扫描印章、跨页表头与异构系统时序差，FastGPT的maxContext、quoteMaxToken与maxResponse分属不同截断环节。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 留学行前培训与境外安全提醒, 材料核对与差异定位, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 留学行前培训与境外安全提醒的材料核对与差异定位：上下文 to

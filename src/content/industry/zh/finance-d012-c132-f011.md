@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c132-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 计算机设备营销内容的文档解析与分块
-meta_description: 计算机设备营销内容的文档解析与分块：计算机设备营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 计算机设备、营销内容与获客、文档解析与分块
+meta_title: 计算机设备营销内容获客：FastGPT文档解析分块
+meta_description: 聚焦原厂规格、第三方测试、固件日志与标准规范，拆解跨页表头、型号别名、版本废止及口径冲突下的 FastGPT 解析链路、分块参数权衡、索引状态核验与排障回归。
+keywords: FastGPT, 计算机设备, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

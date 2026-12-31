@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c009-f004
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Industrial Park Financing
-meta_description: Vector Models and Indexing for Industrial Park Financing Daily Reports
+meta_title: FastGPT Vector Indexing for Industrial Park Financing Daily
+meta_description: Production-grade FastGPT vector indexing guidance for industrial park financing daily reports, covering multi-source document structure conflicts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Park Financing Daily Reports, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Industrial Park Financing Daily Reports

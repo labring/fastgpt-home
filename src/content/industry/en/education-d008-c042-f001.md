@@ -3,10 +3,11 @@ title: HTTP Integrations for Corporate Sales and Product Training: Manage Author
 slug: /en/industry/education-d008-c042-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | HTTP | Access
-meta_description: Sales Training: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node Architecture for Sales Training
+meta_description: Field conflict handling, Bearer authorization migration, pagination idempotency, false-success detection, and regression verification for FastGPT HTTP.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Corporate Sales and Product Training: Manage Authorized Access and External Services

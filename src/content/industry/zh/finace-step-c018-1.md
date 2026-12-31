@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c018-1
 page_type: 行业作业环节页
 article_section: 保险
 is_part_of: FastGPT 技术中心
-meta_title: 养殖业农业保险的将承保清单与存栏、个体识别/批次资料交叉：哪一部分能交给系统
-meta_description: 养殖业农业保险的将承保清单与存栏、个体识别/批次资料交叉：哪一部分能交给系统：养殖业农业保险的将承保清单与存栏、个体识别/批次资料交叉：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 养殖业农业保险、保险、环节1
+meta_title: FastGPT养殖业农业保险：将承保清单存工作流编排
+meta_description: 养殖险承保清单与耳标、存栏、检疫资料交叉核验中，耳标格式、批次混用与日期错位导致溯源断裂。FastGPT工作流以确定性分支与交互节点挂起推进。
+keywords: FastGPT, 养殖业农业保险, 将承保清单与存栏、个体识别/批次资料交叉, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 企业合规与安全培训的业务依据查询：向量模型与索引
 slug: /zh/industry/education-d001-c041-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜向量索引·依据查询
-meta_description: 围绕企业合规与安全培训的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业合规与安全培训业务依据查询：FastGPT向量索引
+meta_description: 针对合规培训课件、安全操作规程与考试记录的多源异构核对，剖析FastGPT分块粒度与多向量映射的召回精度权衡，给出重建索引窗口期盲区与专业缩写语义坍缩的排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 业务依据查询, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 企业合规与安全培训的业务依据查询：向量模型与索引

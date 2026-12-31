@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for New Employee Onboarding and Training: Compar
 slug: /en/industry/education-d002-c040-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Retrieval | Checks
-meta_description: Employee Onboarding: review retrieval for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for Onboarding Material Reconciliation
+meta_description: Field conflicts across heterogeneous onboarding documents, multi-route recall tuning in FastGPT, parameter constraints, and log-driven diagnosis.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Material Reconciliation and Discrepancy Localization, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for New Employee Onboarding and Training: Compare Documents and Locate Differences

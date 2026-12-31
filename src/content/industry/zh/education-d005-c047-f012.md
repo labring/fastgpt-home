@@ -3,10 +3,11 @@ title: 留学行前培训与境外安全提醒的资料版本与变更维护：�
 slug: /zh/industry/education-d005-c047-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 留学行前培训与境外安全提醒｜文档解析·版本维护
-meta_description: 围绕留学行前培训与境外安全提醒的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合行前培训课件、安全提示清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 留学行前培训资料分块：FastGPT文档解析与版本变更维护
+meta_description: 针对行前培训课件、安全清单等非标单据，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的切分博弈，详解文档解析与分块参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 留学行前培训与境外安全提醒, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 留学行前培训与境外安全提醒的资料版本与变更维护：文档分块

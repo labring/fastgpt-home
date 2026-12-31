@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c155-f001
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Feed Yield Rates
-meta_description: HTTP Interfaces and External Systems for Feed Yield Rates
+meta_title: FastGPT HTTP API Integration for Feed Yield Rate HTTP
+meta_description: Covers FastGPT http api integration for Feed Yield Rate HTTP Integration, detailing variables constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Feed Yield Rate HTTP Integration, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Feed Yield Rates

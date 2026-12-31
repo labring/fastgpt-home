@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c048-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for City Commercial Bank Yield Data
-meta_description: Sharing and Embedding for City Commercial Bank Yield Data
+meta_title: FastGPT Sharing & Embedding Guide for Bank Yield Workflows
+meta_description: Production-grade FastGPT architecture guide for commercial bank yield reporting: covers multi-source ledger conflicts, shareId/customUid access controls.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Bank Yield Reporting, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for City Commercial Bank Yield Data

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Student Awards, Financial Aid and Hardship A
 slug: /en/industry/education-d004-c022-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Retrieval | Handover
-meta_description: Student Financial Aid: review retrieval for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Student Aid Document Workflows
+meta_description: Field conflicts across aid, loan, and hardship records, FastGPT hybrid retrieval parameters, private deployment boundaries, and log-driven regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid, Loan, and Hardship Determination Documents, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Student Awards, Financial Aid and Hardship Assessment: Draft Materials and Hand Over Responsibilities

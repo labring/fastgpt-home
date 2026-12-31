@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c096-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 焦炭投研知识库建设的上下文与 token
-meta_description: 焦炭投研知识库建设的上下文与 token：焦炭投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 焦炭、投研知识库建设与治理、上下文与 token
+meta_title: 焦炭投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕焦炭交割结算单、港口报价、钢厂台账与协会调研，解析跨页表头、印章遮挡、品级口径与时序错位下的FastGPT上下文参数权衡及日志核验。
+keywords: FastGPT, 焦炭, 投研知识库建设与治理, FastGPT上下文与Token, messages, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

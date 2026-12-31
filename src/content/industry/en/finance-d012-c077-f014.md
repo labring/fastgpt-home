@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c077-f014
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Tourist Attraction Marketing
-meta_description: Forms and Interactions for Tourist Attraction Marketing Content
+meta_title: FastGPT Scenic Form Interaction & Data Governance Guide
+meta_description: Production FastGPT architecture for scenic marketing form workflows: resolve cross-source data conflicts, manage form suspension state, validate node.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Scenic Area Marketing Workflows in FastGPT, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and Interactions for Tourist Attraction Marketing Content

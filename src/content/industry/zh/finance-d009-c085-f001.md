@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c085-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水泥研报检索的HTTP 接口与外部系统
-meta_description: 水泥研报检索的HTTP 接口与外部系统：水泥研报检索的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 水泥、研报检索与问答、HTTP 接口与外部系统
+meta_title: 水泥研报检索问答：FastGPTHTTP接口集成
+meta_description: 围绕水泥行业简报、财报、价格监测与政策文件，解析跨页表格、口径冲突及假成功报文，结合FastGPT工作流HTTP节点鉴权、变量绑定与分页幂等给出排障验证路径。
+keywords: FastGPT, 水泥, 研报检索与问答, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

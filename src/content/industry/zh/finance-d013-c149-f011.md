@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c149-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 钢铁贸易融资日报的文档解析与分块
-meta_description: 钢铁贸易融资日报的文档解析与分块：钢铁贸易融资日报的文档解析与分块，涵盖配置与验证建议
-keywords: 钢铁贸易、融资日报、文档解析与分块
+meta_title: 钢铁贸易融资日报：FastGPT文档解析分块
+meta_description: 围绕钢厂价台账、港口现货、协会报告、海运运价与内部成交单据，梳理跨页表头、税价口径冲突下的FastGPT分块参数权衡、三态索引核验及日志排障路径。
+keywords: FastGPT, 钢铁贸易, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

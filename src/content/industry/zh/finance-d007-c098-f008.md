@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c098-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 煤化工收益率的工具调用与插件
-meta_description: 煤化工收益率的工具调用与插件：煤化工收益率的工具调用与插件，涵盖配置与验证建议。
-keywords: 煤化工、收益率与行情日报播报、工具调用与插件
+meta_title: 煤化工收益率行情日报播报：FastGPT工具调用插件
+meta_description: 围绕可研报告、环评公示、期货报表与行业简报的跨表冲突，拆解FastGPT工作流工具节点的functionCall触发、必填参数约束、动态鉴权与沙盒边界，并给出日志排障路径。
+keywords: FastGPT, 煤化工, 收益率与行情日报播报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

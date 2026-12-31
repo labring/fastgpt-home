@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c097-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 焦煤融资日报的向量模型与索引
-meta_description: 焦煤融资日报的向量模型与索引：焦煤融资日报的向量模型与索引，涵盖配置与验证建议。
-keywords: 焦煤、融资日报、向量模型与索引
+meta_title: 焦煤融资日报：FastGPT向量索引
+meta_description: 围绕焦煤供需报告、期货行情、港口库存与质检政策单据，拆解跨页表头、扫描遮挡、口径冲突下的 FastGPT 分块、向量库映射、模型重建窗口与日志核验方法。
+keywords: FastGPT, 焦煤, 融资日报, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

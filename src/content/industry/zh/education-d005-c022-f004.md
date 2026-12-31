@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的资料版本与变更维护：向量模�
 slug: /zh/industry/education-d005-c022-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜向量索引·版本维护
-meta_description: 围绕学生奖助贷与困难认定的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生奖助贷与困难认定资料版本变更维护：FastGPT向量索引
+meta_description: 基于FastGPT困难认定表扫描件与贷款回执宽表在分块粒度、索引队列状态和模型切换窗口期上存在结构性冲突，需按单据类型约束defaultToken与maxToken。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 资料版本与变更维护, FastGPT向量索引, defaultToken, MONGODB_URI
 ---
 
 # 学生奖助贷与困难认定的资料版本与变更维护：向量模型与索引

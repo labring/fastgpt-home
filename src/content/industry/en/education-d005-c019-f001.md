@@ -3,10 +3,11 @@ title: HTTP Integrations for Course Selection, Timetables and Classroom Allocati
 slug: /en/industry/education-d005-c019-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | HTTP | Versions
-meta_description: Course Scheduling: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Course Scheduling Data Sync Architecture
+meta_description: Engineering guide for FastGPT HTTP request nodes synchronizing heterogeneous academic systems: authentication headers, offset pagination limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Classroom Resource Synchronization, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Course Selection, Timetables and Classroom Allocation: Maintain Document Versions and Changes

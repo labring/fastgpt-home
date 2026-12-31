@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的多语资料与术语处理：模型接入�
 slug: /zh/industry/education-d009-c039-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜模型配置·多语术语
-meta_description: 围绕考务组织与违纪处理的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 考务违纪多语术语处理：FastGPT模型接入与配置工程指南
+meta_description: 围绕考务组织与违纪处理多语资料与术语处理核心单据与跨表冲突，剖析FastGPT在maxContext与maxTokens上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 多语资料与术语处理, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 考务组织与违纪处理的多语资料与术语处理：模型接入与配置

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c075-f009
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Vehicle Financial
-meta_description: Citation Sources and Traceability for Vehicle Financial Report Analysis
+meta_title: FastGPT Citation Lineage for Automotive Financial Reporting
+meta_description: Production FastGPT architecture guide for automotive financial report citation lineage, covering multi-source document conflicts, retrieval parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automotive Financial Reporting, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Vehicle Financial Report Analysis

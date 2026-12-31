@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c096-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 焦炭智能尽调报告的工具调用与插件
-meta_description: 焦炭智能尽调报告的工具调用与插件：焦炭智能尽调报告的工具调用与插件，涵盖配置与验证建议
-keywords: 焦炭、智能尽调报告、工具调用与插件
+meta_title: 焦炭智能尽调报告：FastGPT工具调用插件
+meta_description: 围绕焦炭交割结算单、港口报价、钢厂台账与协会调研的跨表口径冲突，拆解FastGPT工具调用参数权衡、沙盒边界及日志排障验证路径，详解工具调用与插件参数约束与日志核验路径。
+keywords: FastGPT, 焦炭, 智能尽调报告, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Sino-Foreign Education Establishment and Ann
 slug: /en/industry/education-d003-c048-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Retrieval | Intake
-meta_description: Joint Education: review retrieval for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval Recall for Cooperative Education
+meta_description: Field conflicts and non-standard formats across setup applications, agreements, charters, and annual reports erode recall granularity; FastGPT searchMode.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Q&A Intake and Missing-Item Follow-Up in Sino-Foreign, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Sino-Foreign Education Establishment and Annual Reports: Handle Questions and Collect Missing Information

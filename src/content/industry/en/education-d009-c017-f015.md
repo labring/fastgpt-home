@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Undergraduate Program Establishment and Adju
 slug: /en/industry/education-d009-c017-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Retrieval | Multilingual
-meta_description: Undergraduate Programs: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Program Setup: Terminology and Recall
+meta_description: Engineering guide for FastGPT knowledge base retrieval across program application forms, expert opinions, and filing scans: parameter trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Setup and Dynamic Adjustment, FastGPT RAG Retrieval, similarity, limit, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Undergraduate Program Establishment and Adjustment: Handle Multilingual Materials and Terminology

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c011-f011
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Snack Food Intelligent
-meta_description: Document Parsing and Chunking for Snack Food Intelligent Due Diligence Reports
+meta_title: FastGPT Parsing and Chunking for Snack Food Due Diligence
+meta_description: Cross-page headers, mixed SKU codes, and asynchronous timestamps break naive chunking; FastGPT state machines and splitter parameters require strict.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Snack Food Due Diligence Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Snack Food Intelligent Due Diligence Reports

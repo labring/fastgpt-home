@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Research Outcome Registration and Intel
 slug: /en/industry/education-d005-c061-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Parsing | Versions
-meta_description: Research IP: review parsing for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Chunking for Research Output and IP Records
+meta_description: FastGPT chunking architecture for research output registration and IP management: field conflicts, non-standard structures, parsed/indexing/indexed state.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Management, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Research Outcome Registration and Intellectual Property: Maintain Document Versions and Changes

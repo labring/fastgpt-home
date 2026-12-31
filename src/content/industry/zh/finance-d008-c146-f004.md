@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c146-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通用设备智能尽调报告的向量模型与索引
-meta_description: 通用设备智能尽调报告的向量模型与索引：通用设备智能尽调报告的向量模型与索引，涵盖配置与验证建议
-keywords: 通用设备、智能尽调报告、向量模型与索引
+meta_title: 通用设备智能尽调报告：FastGPT向量索引
+meta_description: 面向设备厂商文档、运维日志、专利、报价单与行业报告，解析型号单位冲突、扫描件跨页表头及FastGPT分块、多向量映射、重建索引窗口期的工程权衡与排障核验。
+keywords: FastGPT, 通用设备, 智能尽调报告, FastGPT向量索引, MONGODB_URI, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

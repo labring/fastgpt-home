@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Enrollment Changes and Graduation Eligibilit
 slug: /en/industry/education-d010-c021-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Retrieval | Operations
-meta_description: Graduation Eligibility: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Student Status and Graduation Review
+meta_description: Deployment guide for FastGPT retrieval in student status and graduation review: multi-source field conflicts, searchMode and similarity trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Status Changes and Graduation Eligibility Review, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Enrollment Changes and Graduation Eligibility: Coordinate Operations and Application Handover

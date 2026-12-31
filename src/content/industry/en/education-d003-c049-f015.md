@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for International Student Admissions and Enrollm
 slug: /en/industry/education-d003-c049-f015
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Retrieval | Intake
-meta_description: International Students: review retrieval for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Admissions
+meta_description: Cross-document field conflicts, multi-channel recall, RRF merge, and rerank budgets in FastGPT for international admissions Q&A, with runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Admissions and Student Records Q&A with, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for International Student Admissions and Enrollment Records: Handle Questions and Collect Missing Information

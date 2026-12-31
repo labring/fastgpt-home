@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的材料起草与责任交接：表单与�
 slug: /zh/industry/education-d004-c030-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜表单交互·起草交接
-meta_description: 围绕职业学校学生实习管理的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业学校学生实习管理：材料起草责任表单交互编排
+meta_description: 聚焦实习协议、日志与考核表的跨表冲突，拆解FastGPTformInput挂起恢复与formInputResult传递的工程边界，给出正则校验、主数据查验与日志排障的实测核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 职业学校学生实习管理的材料起草与责任交接：表单与交互

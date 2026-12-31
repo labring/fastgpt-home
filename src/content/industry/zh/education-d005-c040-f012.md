@@ -3,10 +3,11 @@ title: 企业新员工入职培训的资料版本与变更维护：文档解析�
 slug: /zh/industry/education-d005-c040-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 企业新员工入职培训｜文档解析·版本维护
-meta_description: 围绕企业新员工入职培训的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合入职培训计划、课程签到表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业新员工入职培训：资料版本变更文档解析分块
+meta_description: 聚焦入职培训计划、岗位说明书等单据的跨表冲突与扫描件脏数据，拆解FastGPT的chunkSize与chunkSplitter切分博弈、三态索引流转及日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业新员工入职培训, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 企业新员工入职培训的资料版本与变更维护：文档解析与分块

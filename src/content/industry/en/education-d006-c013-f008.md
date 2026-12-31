@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Teacher Training Credits: Track Progres
 slug: /en/industry/education-d006-c013-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Workflows | Progress
-meta_description: Teacher Credits: review workflows for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Credit Reconciliation Workflow Architecture
+meta_description: Heterogeneous credit documents, DAG branch routing, variable contracts, and runtime verification for FastGPT-based teacher training credit reconciliation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training Credit Reconciliation, FastGPT Workflow Orchestration, responseData, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for School Teacher Training Credits: Track Progress and Check Statistics

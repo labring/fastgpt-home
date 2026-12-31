@@ -4,11 +4,12 @@ slug: /zh/reference/api-report-fields-and-approval-receipt-record
 page_type: baseline
 source: https://doc.fastgpt.cn/guide/build/workflow/nodes/http
 source_type: 深度场景内容
-meta_title: FastGPT业务接口联动报告与审批工作流入参字段与回执记录
-meta_description: 核对FastGPT工作流对接企业系统、知识库与审批系统时的入参字段、输出栏目与受理回执记录，明确表单采集、接口调用与字段约定，仅限设计联调范围。
+meta_title: FastGPT业务接口联动与审批工作流入参回执记录表
+meta_description: 提供FastGPT工作流对接CRM、知识库与审批系统的联调记录表，逐项登记formInputResult字段、HTTP节点入参契约、responseData回执与异常分支。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-baseline-03","article_id":"W22-baseline-03-zh","language":"zh","content_type":"baseline","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"api-report-fields-and-approval-receipt-record","source_file":"基准数据页-W22/中文/W22-baseline-03-zh.md","sha256":"20a5a002e2ebfb13622250f5ce0aff637f22763801205cd4f5eb567d920746b3","meta_title":"FastGPT业务接口联动报告与审批工作流入参字段与回执记录","meta_description":"核对FastGPT工作流对接企业系统、知识库与审批系统时的入参字段、输出栏目与受理回执记录，明确表单采集、接口调用与字段约定，仅限设计联调范围。"},"editorial_notes":["**来源说明**：本文《业务接口联动报告与审批工作流的入参字段、输出栏目与受理回执记录表》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 审批工作流记录表, HTTP接口联调台账, formInputResult, responseData回执, 工作流编排
 ---
 
 # 业务接口联动报告与审批工作流的入参字段、输出栏目与受理回执记录表

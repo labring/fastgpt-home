@@ -4,11 +4,12 @@ slug: /en/guide/document-ai-upgrades-audit-and-resource-planning
 page_type: hub
 source: https://doc.fastgpt.io/self-host/upgrading/4-18/4181
 source_type: 深度场景内容
-meta_title: FastGPT Enterprise Guide: Upgrades, Audit, Accounting
-meta_description: A practical guide to FastGPT upgrades, audit permissions, retrieval citations, external integrations, and resource accounting for enterprise deployments.
+meta_title: FastGPT Enterprise Upgrades, Audit & Accounting Hub
+meta_description: Manage self-hosted FastGPT enterprise document apps across v4.18.1 upgrades, super-admin audit permissions, quoteList citations, and resource accounting.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-hub-06","article_id":"W22-hub-06-en","language":"en","content_type":"hub","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"document-ai-upgrades-audit-and-resource-planning","source_file":"聚合导航-W22/英文/W22-hub-06-en.md","sha256":"177c352ea7feda6cb13030ecd3ad5e2f2a252d32e27d06e38991441198b14b6e","meta_title":"FastGPT Enterprise Guide: Upgrades, Audit, Accounting","meta_description":"A practical guide to FastGPT upgrades, audit permissions, retrieval citations, external integrations, and resource accounting for enterprise deployments.","paired_zh_sha256":"b951a315b39abdeb4317ee9cc23f35324823a8f2df389c5ec38297b1ff51c95a"},"editorial_notes":["**Source**: \"Enterprise AI Document Operations Hub: Version Upgrades, Audit Permissions, and Resource Accounting\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, enterprise version upgrade, audit log permissions, resource accounting, v4.18.1, self-hosted governance
 ---
 
 # Enterprise AI Document Operations Hub: Version Upgrades, Audit Permissions, and Resource Accounting

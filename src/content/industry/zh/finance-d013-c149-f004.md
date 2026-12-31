@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c149-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 钢铁贸易融资日报的向量模型与索引
-meta_description: 钢铁贸易融资日报的向量模型与索引：钢铁贸易融资日报的向量模型与索引，涵盖配置与验证建议
-keywords: 钢铁贸易、融资日报、向量模型与索引
+meta_title: 钢铁贸易融资日报：FastGPT向量索引
+meta_description: 围绕钢厂价、港口成交、协会报告、海运运价与ERP成交，拆解FastGPT多口径字段冲突、分块与多向量权衡、模型切换盲区及日志回归核验，详解向量模型与索引参数约束与日志核验路径。
+keywords: FastGPT, 钢铁贸易, 融资日报, FastGPT向量索引, MILVUS_ADDRESS, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

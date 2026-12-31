@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c133-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 证券财报分析的部署与升级
-meta_description: 证券财报分析的部署与升级：证券财报分析的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 证券、财报分析与报告生成、部署与升级
+meta_title: 证券财报分析报告生成：FastGPT私有部署升级
+meta_description: 覆盖定期报告、临时公告、券商研报与实时行情的跨表错位治理，详解FastGPT镜像对齐、数据连接、沙盒参数权衡及迁移排障核验，详解部署与升级参数约束与日志核验路径。
+keywords: FastGPT, 证券, 财报分析与报告生成, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

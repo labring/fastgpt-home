@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c050-f004
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Plastics and Rubber
-meta_description: Vector Models and Indexing for Plastics and Rubber Investment Research Knowledge Base Construction
+meta_title: FastGPT Vector Index Guide for Plastics & Rubber Research
+meta_description: Production architecture guidance for FastGPT deployment of commodity research knowledge bases, covering semantic degradation from mixed-format source.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Plastics & Rubber Investment Research Knowledge Bases, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Plastics and Rubber Investment Research Knowledge Base Construction

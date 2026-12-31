@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c057-f007
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Small Home Appliance Financing
-meta_description: Workflow Orchestration for Small Home Appliance Financing Daily Reports
+meta_title: FastGPT Workflow Orchestration for Small Home Appliance
+meta_description: Production-grade FastGPT architecture guide for small home appliance financing daily reports, covering heterogeneous data conflict resolution, DAG node.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Small Home Appliance Financing Daily Reports, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Small Home Appliance Financing Daily Reports

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c086-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 汽车服务投研知识库建设的引用来源与溯源
-meta_description: 汽车服务投研知识库建设的引用来源与溯源：汽车服务投研知识库建设的引用来源与溯源，涵盖配置与验证建议
-keywords: 汽车服务、投研知识库建设与治理、引用来源与溯源
+meta_title: 汽车服务投研知识库建设治理：FastGPT引用溯源
+meta_description: 围绕主机厂报告、供应链报价、DMS售后日志与协会监测数据，解析跨表口径冲突下FastGPT引用参数权衡、空引用阻断及溯源报文核验方法。
+keywords: FastGPT, 汽车服务, 投研知识库建设与治理, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

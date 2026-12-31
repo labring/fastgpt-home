@@ -3,10 +3,11 @@ title: Citations and Source Traceability for School Moral Education and Class Te
 slug: /en/industry/education-d006-c014-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Citations | Progress
-meta_description: Pastoral Education: review citations for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Moral Education Records
+meta_description: Covers FastGPT citation traceability in enterprise workloads, detailing quoteList constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Moral Education Records in FastGPT, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for School Moral Education and Class Teacher Work: Track Progress and Check Statistics

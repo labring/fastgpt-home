@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c042-f013
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Brand Agency
-meta_description: Knowledge Base Retrieval and Recall for Brand Agency Marketing Content
+meta_title: FastGPT Retrieval and Recall Architecture for Brand Agency
+meta_description: Production-grade FastGPT retrieval design for brand agency marketing content: covers heterogeneous source data conflicts, RRF reranking parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Brand Agency Marketing Content Knowledge Bases, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Brand Agency Marketing Content

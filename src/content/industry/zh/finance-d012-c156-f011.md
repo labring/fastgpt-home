@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c156-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 黑色家电营销内容的文档解析与分块
-meta_description: 黑色家电营销内容的文档解析与分块：黑色家电营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 黑色家电、营销内容与获客、文档解析与分块
+meta_title: 黑色家电营销内容获客：FastGPT文档解析分块
+meta_description: 聚焦行业周报、技术白皮书、原材料行情、专利与电商榜单，拆解跨页表头、印章遮挡、型号别名及时间戳冲突下的 FastGPT 解析、分块、索引状态核验与排障方法。
+keywords: FastGPT, 黑色家电, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

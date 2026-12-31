@@ -3,10 +3,11 @@ title: Database Connections and Operations for School Admissions and Enrollment 
 slug: /en/industry/education-d006-c008-f011
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Databases | Progress
-meta_description: School Admissions: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Database & Ops for Admissions Enrollment Progress
+meta_description: Engineering guide for admissions enrollment pipelines on FastGPT: cross-table field conflicts, MongoDB and pgvector connection pools, queue lock timing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Enrollment Progress Records and Statistical Reconciliation, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for School Admissions and Enrollment Organization: Track Progress and Check Statistics

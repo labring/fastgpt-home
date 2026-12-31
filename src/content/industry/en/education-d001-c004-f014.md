@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Kindergarten and Family Communica
 slug: /en/industry/education-d001-c004-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Model Setup | Evidence
-meta_description: Family Communication: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Home-School Evidence Retrieval
+meta_description: Covers FastGPT model configuration in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication Evidence Retrieval, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Kindergarten and Family Communication: Find Supporting Evidence

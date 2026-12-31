@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c037-f013
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Satellite
-meta_description: Knowledge Base Retrieval and Recall for Satellite Communications Intelligent Due Diligence Reports
+meta_title: FastGPT RAG Retrieval for Satellite Communication
+meta_description: Covers unstructured satellite due diligence document challenges, FastGPT multi-path retrieval parameter trade-offs, runtime verification workflows.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Satellite Communication Intelligence Due Diligence Reports, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Satellite Communications Intelligent Due Diligence Reports

@@ -3,10 +3,11 @@ title: HTTP Integrations for School Admissions and Enrollment Organization: Trac
 slug: /en/industry/education-d006-c008-f001
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | HTTP | Progress
-meta_description: School Admissions: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node Architecture for Enrollment Reconciliation
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing responseData constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Enrollment Progress Records and Statistical Reconciliation, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for School Admissions and Enrollment Organization: Track Progress and Check Statistics

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c120-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 网络安全财报分析的多轮对话与提示词
-meta_description: 网络安全财报分析的多轮对话与提示词：网络安全财报分析的多轮对话与提示词，涵盖配置与验证建议
-keywords: 网络安全、财报分析与报告生成、多轮对话与提示词
+meta_title: 网络安全财报分析报告生成：FastGPT多轮对话编排
+meta_description: 围绕CVE详情、威胁情报告警、流量日志与厂商公告，解析CVSS版本混用、版本范围错配及披露日期错位下的FastGPT记忆轮数、变量固化与排障核验。
+keywords: FastGPT, 网络安全, 财报分析与报告生成, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

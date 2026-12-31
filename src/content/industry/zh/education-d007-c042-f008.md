@@ -3,10 +3,11 @@ title: 企业销售产品培训的异常追溯与人工复核：工作流编排
 slug: /zh/industry/education-d007-c042-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 企业销售产品培训｜工作流·异常追溯
-meta_description: 围绕企业销售产品培训的异常追溯与人工复核，说明工作流编排的配置前提与核对动作，结合产品手册、销售话术确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业销售产品培训异常追溯人工复核：FastGPT工作流编排
+meta_description: 聚焦产品手册、销售话术与渠道课表的跨表冲突，拆解FastGPT工作流中variables类型契约、selectResult分支路由与responseData回写核验。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业销售产品培训, 异常追溯与人工复核, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 企业销售产品培训的异常追溯与人工复核：工作流编排

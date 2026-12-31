@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c120-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Cybersecurity Yield Rates
-meta_description: Workflow Orchestration for Cybersecurity Yield Rates
+meta_title: FastGPT Workflow Orchestration for Cybersecurity
+meta_description: Production FastGPT architecture guide for cybersecurity risk-reward reporting, covering heterogeneous vulnerability data normalization, DAG scheduling.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cybersecurity Risk-Reward Reporting Pipelines, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Cybersecurity Yield Rates

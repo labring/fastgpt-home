@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational Training Subsidy Applications: Manage Au
 slug: /en/industry/education-d008-c037-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | HTTP | Access
-meta_description: Training Subsidies: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Subsidy Claim Integration Architecture
+meta_description: Field-level constraints for FastGPT HTTP nodes calling employment subsidy systems: bearer auth, pagination offsets, business-code parsing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Claims, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational Training Subsidy Applications: Manage Authorized Access and External Services

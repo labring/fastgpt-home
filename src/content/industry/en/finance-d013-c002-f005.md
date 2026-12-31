@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c002-f005
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Professional
-meta_description: Multi-turn Dialogue and Prompt Engineering for Professional Services Funding Daily Reports
+meta_title: FastGPT Multi-Turn Context Architecture for Professional
+meta_description: Production FastGPT architecture guidance for financing daily report pipelines, covering heterogeneous source data conflicts, context truncation boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Professional Services Financing Daily Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Professional Services Funding Daily Reports

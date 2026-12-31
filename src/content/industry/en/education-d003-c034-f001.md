@@ -3,10 +3,11 @@ title: HTTP Integrations for Public Vocational Skills Level Assessment: Handle Q
 slug: /en/industry/education-d003-c034-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | HTTP | Intake
-meta_description: Skills Certification: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes for Vocational Evaluation Q&A Intake
+meta_description: Cross-table field conflicts, HTTP node auth binding, pagination truncation, and false-success empty arrays in FastGPT Q&A intake for vocational skills.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Evaluation, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Public Vocational Skills Level Assessment: Handle Questions and Collect Missing Information

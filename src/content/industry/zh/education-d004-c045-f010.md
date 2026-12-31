@@ -3,10 +3,11 @@ title: 校外培训合规备案与处罚应对的材料起草与责任交接：�
 slug: /zh/industry/education-d004-c045-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 校外培训合规备案与处罚应对｜引用溯源·起草交接
-meta_description: 围绕校外培训合规备案与处罚应对的材料起草与责任交接，说明引用来源与溯源的配置前提与核对动作，结合办学许可证、课程备案材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 校外培训合规备案引用溯源：FastGPT参数调优与排障
+meta_description: 针对办学许可证、课程备案材料与收费公示的跨单据核对，剖析FastGPT检索节点quoteList输出机制与quoteMaxToken、limit的配比权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 校外培训合规备案与处罚应对, 材料起草与责任交接, FastGPT引用溯源, similarity, quoteList
 ---
 
 # 校外培训合规备案与处罚应对的材料起草与责任交接：引用溯源

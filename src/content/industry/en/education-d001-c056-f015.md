@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Teacher Qualification Exams and Certificatio
 slug: /en/industry/education-d001-c056-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Retrieval | Evidence
-meta_description: Teacher Qualifications: review retrieval for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Teacher Certification Records
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing similarity constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Adjudication Records, FastGPT RAG Retrieval, similarity, searchMode, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Teacher Qualification Exams and Certification: Find Supporting Evidence

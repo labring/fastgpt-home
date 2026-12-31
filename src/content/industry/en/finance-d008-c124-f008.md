@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c124-f008
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Automated Equipment
-meta_description: Tool Calling and Plugins for Automated Equipment Intelligent Due Diligence Reports
+meta_title: FastGPT Tool Calling for Automated Equipment Due Diligence
+meta_description: Production guide to FastGPT tool calling, plugin execution, and runtime verification for automated equipment due diligence, covering schema mismatches.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automated Equipment Due Diligence Reports, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Automated Equipment Intelligent Due Diligence Reports

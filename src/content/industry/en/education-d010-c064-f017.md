@@ -3,10 +3,11 @@ title: Deployment and Upgrades for University Laboratory Safety Classification: 
 slug: /en/industry/education-d010-c064-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Upgrades | Operations
-meta_description: Lab Safety Categories: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Lab Safety Classification Deployment Guide
+meta_description: Production guide for FastGPT lab safety classification upgrades: cross-source field conflicts, OpenSandbox and fastAgent version alignment, migration lease.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Safety Classification, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for University Laboratory Safety Classification: Coordinate Operations and Application Handover

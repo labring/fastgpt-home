@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c077-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 旅游景区研报检索的部署与升级
-meta_description: 旅游景区研报检索的部署与升级：旅游景区研报检索的部署与升级，涵盖配置与验证建议。
-keywords: 旅游景区、研报检索与问答、部署与升级
+meta_title: 旅游景区研报检索问答：FastGPT私有部署升级
+meta_description: 围绕景区运营日报、客流月报、OTA点评、维护日志与政策公告，拆解多源口径冲突治理、FastGPT私有化部署参数权衡、跨版本迁移顺序及日志回归核验。
+keywords: FastGPT, 旅游景区, 研报检索与问答, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

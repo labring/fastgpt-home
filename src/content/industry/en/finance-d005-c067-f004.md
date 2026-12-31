@@ -4,11 +4,12 @@ slug: /en/industry/finance-d005-c067-f004
 page_type: Industry scenario page
 article_section: Customer Service and Account Enquiries
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Complaint Ticket Customer
-meta_description: Vector Models and Indexing for Complaint Ticket Customer Service
+meta_title: FastGPT Vector Indexing for Complaint Ticket Customer
+meta_description: Production FastGPT architecture guide for complaint ticket retrieval: covers heterogeneous source noise, chunking trade-offs, pgvector/MongoDB mapping.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Complaint Ticket Customer Service Workflows, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Complaint Ticket Customer Service

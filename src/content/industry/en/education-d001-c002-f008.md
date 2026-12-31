@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten Play Activity Organization: Find 
 slug: /en/industry/education-d001-c002-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Workflows | Evidence
-meta_description: Kindergarten Play: review workflows for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Game Activity Evidence
+meta_description: Field conflicts, DAG state-machine boundaries, variable contracts, and log-based regression verification for FastGPT workflows querying kindergarten game.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game Activity Evidence Queries, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten Play Activity Organization: Find Supporting Evidence

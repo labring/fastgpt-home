@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c002-3
 page_type: 行业作业环节页
 article_section: 证券投行
 is_part_of: FastGPT 技术中心
-meta_title: IPO 保荐承销的逐轮起草、取证并复核审核问询回复：哪一部分能交给系统
-meta_description: IPO 保荐承销的逐轮起草、取证并复核审核问询回复：哪一部分能交给系统：IPO 保荐承销的逐轮起草、取证并复核审核问询回复：哪一部分能交给系统，涵盖配置与验证建议
-keywords: IPO 保荐承销、证券投行、环节3
+meta_title: IPO问询回复工作流编排：FastGPT参数契约与排障
+meta_description: 拆解问询回复逐轮起草取证复核中多源单据字段冲突与版本比对，剖析FastGPT工作流变量契约、交互挂起与分支路由的工程边界，给出日志核验与回归验证路径。
+keywords: FastGPT, IPO 保荐承销, 逐轮起草、取证并复核审核问询回复, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

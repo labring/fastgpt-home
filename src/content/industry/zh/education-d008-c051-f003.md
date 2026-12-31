@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的授权访问与对外服务：分享与�
 slug: /zh/industry/education-d008-c051-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜分享嵌入·授权访问
-meta_description: 围绕普通高考报名资格审核的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高考报名资格审核分享嵌入：FastGPT授权访问与防泄密工程
+meta_description: 聚焦高考报名表与户籍学籍证明跨表冲突，剖析FastGPT分享链接的shareId、customUid与QPM配额权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 普通高考报名资格审核的授权访问与对外服务：分享与嵌入

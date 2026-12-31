@@ -3,10 +3,11 @@ title: HTTP Integrations for Self-Funded Study Abroad Application Services: Trac
 slug: /en/industry/education-d006-c046-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | HTTP | Progress
-meta_description: Study Abroad Services: review HTTP for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Node: Study Abroad Application Reconciliation
+meta_description: Field-level validation, pagination cursors, idempotency keys, and regression replay for FastGPT HTTP request nodes reconciling study abroad application.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Study Abroad Application Progress Reconciliation, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Self-Funded Study Abroad Application Services: Track Progress and Check Statistics

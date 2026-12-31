@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for College Entrance Exam Application Eligibilit
 slug: /en/industry/education-d006-c051-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Retrieval | Progress
-meta_description: Entrance Exam Eligibility: review retrieval for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Eligibility Review
+meta_description: FastGPT field conflicts across heterogeneous registration documents, searchMode and budget trade-offs, parameter constraints, and log-driven regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Registration Eligibility Review, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for College Entrance Exam Application Eligibility: Track Progress and Check Statistics

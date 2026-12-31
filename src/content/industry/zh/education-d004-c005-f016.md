@@ -3,10 +3,11 @@ title: 幼儿园安全防护与应急演练的材料起草与责任交接：表�
 slug: /zh/industry/education-d004-c005-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园安全防护与应急演练｜表单交互·起草交接
-meta_description: 围绕幼儿园安全防护与应急演练的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合安全隐患排查表、应急预案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园安全表单交互设计：FastGPT工作流挂起恢复与校验
+meta_description: 针对幼儿园安全隐患排查表与演练记录，剖析FastGPT表单节点挂起恢复机制、formInputResult传递与下游校验边界，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园安全防护与应急演练, 材料起草与责任交接, FastGPT表单交互编排, formInputResult, formInput
 ---
 
 # 幼儿园安全防护与应急演练的材料起草与责任交接：表单与交互

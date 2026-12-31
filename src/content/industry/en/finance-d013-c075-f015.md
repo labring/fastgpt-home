@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c075-f015
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of Vehicle Financing Daily Reports
-meta_description: Deployment and Upgrade of Vehicle Financing Daily Reports
+meta_title: FastGPT Deployment and Upgrade Guide for Vehicle Financing
+meta_description: Production FastGPT architecture for vehicle financing daily reports, covering heterogeneous document parsing, private cluster image orchestration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Vehicle Financing Daily Reports, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade of Vehicle Financing Daily Reports

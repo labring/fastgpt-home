@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c060-3
 page_type: 行业作业环节页
 article_section: 信托
 is_part_of: FastGPT 技术中心
-meta_title: 风险处置服务信托的依信托/重整文件计算回收款和各受益人分配：哪一部分能交给系统
-meta_description: 风险处置服务信托的依信托/重整文件计算回收款和各受益人分配：哪一部分能交给系统：风险处置服务信托的依信托/重整文件计算回收款和各受益人分配：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 风险处置服务信托、信托、环节3
+meta_title: FastGPT风险处置服务信托：依信托/重整工作流编排
+meta_description: 聚焦重整计划与受益权清单的跨表冲突，剖析FastGPT工作流在确定性路由与交互挂起中的参数契约，给出日志定位与回归验证的工程方法。
+keywords: FastGPT, 风险处置服务信托, 依信托/重整文件计算回收款和各受益人分配, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c151-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 铁路公路投研知识库建设的上下文与 token
-meta_description: 铁路公路投研知识库建设的上下文与 token：铁路公路投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 铁路公路、投研知识库建设与治理、上下文与 token
+meta_title: 铁路公路投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕年度运营报告、养护台账、招投标公示与政策PDF，解析FastGPT跨页表头、印章遮挡、口径冲突下的maxContext、quoteMaxToken与maxResponse权实操闭环。
+keywords: FastGPT, 铁路公路, 投研知识库建设与治理, FastGPT上下文与Token, messages, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

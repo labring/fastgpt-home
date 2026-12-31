@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Research Project Task Agreement Signing: Track
 slug: /en/industry/education-d006-c058-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Tool Calls | Progress
-meta_description: Research Agreements: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calls for Task Agreement Signing
+meta_description: Engineering guide for FastGPT workflows that sign research task agreements: cross-document field conflicts, toolChoice locking, sandbox timeouts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Task Agreement Signing, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Research Project Task Agreement Signing: Track Progress and Check Statistics

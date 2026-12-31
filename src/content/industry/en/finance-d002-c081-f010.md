@@ -4,11 +4,12 @@ slug: /en/industry/finance-d002-c081-f010
 page_type: Industry scenario page
 article_section: Unified AI Platform and Multi-App Orchestration
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for the Model Allocation Unified AI
-meta_description: Database and Operations for the Model Allocation Unified AI Platform
+meta_title: FastGPT Database & Operations Guide for Model Allocation
+meta_description: Production FastGPT architecture guidance covering model metadata schema drift, containerized storage connection boundaries, runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Model Allocation Workflows, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for the Model Allocation Unified AI Platform

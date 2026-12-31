@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Compulsory Education Dropout Pr
 slug: /en/industry/education-d010-c009-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Chat Records | Operations
-meta_description: Dropout Prevention: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Dropout Prevention Deployment
+meta_description: Field conflict mechanics across heterogeneous dropout ledgers, FastGPT chatId pagination constraints, shared MongoDB log deployment trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout Prevention, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Compulsory Education Dropout Prevention: Coordinate Operations and Application Handover

@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Research Outcome Registration and Intellectua
 slug: /en/industry/education-d010-c061-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Upgrades | Operations
-meta_description: Research IP: review upgrades for operational handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Upgrade: Research Output & IP Management Deployment
+meta_description: FastGPT upgrade guide for research output registration and IP management: cross-source field conflicts, version alignment, snapshot and migration ordering.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Management, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Research Outcome Registration and Intellectual Property: Coordinate Operations and Application Handover

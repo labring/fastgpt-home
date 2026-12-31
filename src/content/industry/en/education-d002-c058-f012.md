@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Research Project Task Agreement Signing
 slug: /en/industry/education-d002-c058-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Parsing | Checks
-meta_description: Research Agreements: review parsing for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Document Chunking for Research Project Grant
+meta_description: FastGPT parsing and chunking architecture for research grant agreement reconciliation, covering multi-source document conflicts, state machine flows.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Grant Agreement Reconciliation and Discrepancy, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Research Project Task Agreement Signing: Compare Documents and Locate Differences

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c036-f013
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Semiconductor
-meta_description: Knowledge Base Retrieval and Recall for Semiconductor Intelligent Due Diligence Reports
+meta_title: FastGPT RAG Retrieval for Semiconductor Due Diligence
+meta_description: Production FastGPT retrieval design for semiconductor due diligence: mitigate semantic fragmentation across mixed process and EDA documents, tune hybrid.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Semiconductor Due Diligence Reports, FastGPT RAG Retrieval, usingReRank, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Semiconductor Intelligent Due Diligence Reports

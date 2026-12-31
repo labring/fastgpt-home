@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的异常追溯与人工�
 slug: /zh/industry/education-d007-c036-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜工作流·异常追溯
-meta_description: 围绕专业技术人员职业资格考试报名审核的异常追溯与人工复核，说明工作流编排的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：工作流编排实操
+meta_description: 针对报名表、学历证明、工作年限证明多源异构单据，剖析FastGPT工作流在异常追溯与人工复核中的变量契约、分支路由与状态持久化机制，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 异常追溯与人工复核, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 专业技术人员职业资格考试报名审核的异常追溯与人工复核：工作流

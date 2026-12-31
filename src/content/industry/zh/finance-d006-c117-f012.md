@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c117-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 纺织制造投研知识库建设的模型接入与配置
-meta_description: 纺织制造投研知识库建设的模型接入与配置：纺织制造投研知识库建设的模型接入与配置，涵盖配置与验证建议
-keywords: 纺织制造、投研知识库建设与治理、模型接入与配置
+meta_title: 纺织制造投研知识库建设治理：FastGPT模型接入配置
+meta_description: 聚焦纺织报关单、协会月报、纺企公告与原料报价单的跨页表头、编码冲突及时间戳错位，拆解FastGPT五类模型绑定、向量重建、参数权衡与日志排障验证。
+keywords: FastGPT, 纺织制造, 投研知识库建设与治理, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

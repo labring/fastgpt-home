@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Self-Study Exam Records and Gradu
 slug: /en/industry/education-d007-c054-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Conversation | Review
-meta_description: Self-Study Exams: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Graduation Audit: Multi-Turn Traceability
+meta_description: Field conflicts across exam records and certificates pollute multi-turn graduation audits. FastGPT memory windows, variables anchoring, and log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Taught Examination Records and Graduation Audit, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Self-Study Exam Records and Graduation Review: Trace Exceptions and Review Results

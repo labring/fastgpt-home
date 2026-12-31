@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的进度记录与统计核对：HTTP
 slug: /zh/industry/education-d006-c015-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜接口调用·进度核对
-meta_description: 围绕中小学心理健康筛查与转介的进度记录与统计核对，说明HTTP 接口与外部系统的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学心理健康筛：HTTP接口集成实操
+meta_description: 心理筛查方案、访谈记录与转介单跨系统核对时，HTTP节点需处理多源异构单据的字段冲突与假成功。本文剖析FastGPTAuthorization鉴权，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 进度记录与统计核对, FastGPTHTTP接口集成, variables, Content-Type
 ---
 
 # 中小学心理健康筛查与转介的进度记录与统计核对：HTTP 接口

@@ -3,10 +3,11 @@ title: 幼儿园游戏活动组织的部署运维与应用交接：数据库与�
 slug: /zh/industry/education-d010-c002-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园游戏活动组织｜部署连接·运维交接
-meta_description: 围绕幼儿园游戏活动组织的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合游戏观察记录、区域活动计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园游戏活动组织部署运维应用交接：FastGPT数据库运维
+meta_description: 围绕游戏观察记录与区域活动计划的跨单据核对，拆解FastGPTMONGODB_URI、PG_URL、DB_MAX_LINK连接池与备份一致性权衡，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园游戏活动组织, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 幼儿园游戏活动组织的部署运维与应用交接：数据库与运维

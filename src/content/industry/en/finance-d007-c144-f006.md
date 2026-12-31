@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c144-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Telecommunications
-meta_description: Conversation Logging and Auditing for Telecommunications Service Yield and Market Data
+meta_title: FastGPT Chat Log Auditing for Telecom Service Yield
+meta_description: Covers FastGPT chat log auditing for Telecom Service Yield Analytics, detailing chatId and detail trade-offs, deployment boundaries, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Telecom Service Yield Analytics, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Telecommunications Service Yield and Market Data

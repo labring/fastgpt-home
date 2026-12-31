@@ -3,10 +3,11 @@ title: 校外培训合规备案与处罚应对的进度记录与统计核对：�
 slug: /zh/industry/education-d006-c045-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 校外培训合规备案与处罚应对｜工具调用·进度核对
-meta_description: 围绕校外培训合规备案与处罚应对的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合办学许可证、课程备案材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT校外培训合规备案：工具调用插件实操
+meta_description: 聚焦办学许可证、收费公示与整改报告的多源核对，剖析FastGPT工具调用节点中必填主键与追问策略的制约，结合日志报文定位误触发与参数脑补故障，给出回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 校外培训合规备案与处罚应对, 进度记录与统计核对, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 校外培训合规备案与处罚应对的进度记录与统计核对：工具调用

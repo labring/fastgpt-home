@@ -3,10 +3,11 @@ title: Workflow Orchestration for Sino-Foreign Education Establishment and Annua
 slug: /en/industry/education-d009-c048-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Workflows | Multilingual
-meta_description: Joint Education: review workflows for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Multilingual Materials
+meta_description: Engineering guide for FastGPT DAG orchestration handling multilingual documents in Sino-foreign education: field conflicts, variables contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Materials and Terminology in Sino-Foreign Cooperative, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Sino-Foreign Education Establishment and Annual Reports: Handle Multilingual Materials and Terminology

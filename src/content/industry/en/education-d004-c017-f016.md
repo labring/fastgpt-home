@@ -3,10 +3,11 @@ title: Forms and User Interaction for Undergraduate Program Establishment and Ad
 slug: /en/industry/education-d004-c017-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Forms | Handover
-meta_description: Undergraduate Programs: review forms for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Workflows for Program Approval
+meta_description: Engineering guide for FastGPT form nodes in academic program approval: cross-table field conflicts, non-standard OCR payloads, validation chains.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Program Approval, FastGPT Interactive Form Nodes, formInput, variables, enterprise RAG
 ---
 
 # Forms and User Interaction for Undergraduate Program Establishment and Adjustment: Draft Materials and Hand Over Responsibilities

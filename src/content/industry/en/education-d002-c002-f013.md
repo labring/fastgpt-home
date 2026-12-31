@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Kindergarten Play Activity Organizatio
 slug: /en/industry/education-d002-c002-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Permissions | Checks
-meta_description: Kindergarten Play: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RBAC Data Isolation for Kindergarten Game Activities
+meta_description: FastGPT field-level parsing, cross-document time alignment, teamId and tmbId file filtering, pendingLeave handover, and log-based verification for kindergarten.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game Activities, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Kindergarten Play Activity Organization: Compare Documents and Locate Differences

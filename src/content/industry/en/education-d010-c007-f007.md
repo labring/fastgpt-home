@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for School Enrollment Records and S
 slug: /en/industry/education-d010-c007-f007
 page_type: 行业问题页
 application_area: education
-meta_title: School Enrollment | Chat Records | Operations
-meta_description: School Enrollment: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Student Record Transfers
+meta_description: FastGPT audit logging for student record transfers: cross-system verification conflicts, chat log pagination granularity, log store isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Record Transfer Audit Logging on FastGPT, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for School Enrollment Records and Status Changes: Coordinate Operations and Application Handover

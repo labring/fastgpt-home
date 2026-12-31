@@ -3,10 +3,11 @@ title: 校外培训合规备案与处罚应对的问答受理与缺项补问：�
 slug: /zh/industry/education-d003-c045-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 校外培训合规备案与处罚应对｜知识检索·缺项补问
-meta_description: 围绕校外培训合规备案与处罚应对的问答受理与缺项补问，说明知识库检索与召回的配置前提与核对动作，结合办学许可证、课程备案材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT校外培训合规备案：知识库召回实操
+meta_description: 围绕校外培训合规备案与处罚应对问答受理与缺项补问核心单据与跨表冲突，剖析FastGPT在searchMode与usingReRank上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 校外培训合规备案与处罚应对, 问答受理与缺项补问, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 校外培训合规备案与处罚应对的问答受理与缺项补问：检索召回

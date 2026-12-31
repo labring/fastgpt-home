@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c090-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Paint and Ink Investment
-meta_description: Conversation Logs and Auditing for Paint and Ink Investment Research Knowledge Base Construction
+meta_title: FastGPT Audit Log Architecture for Coatings & Inks Research
+meta_description: Production-grade FastGPT architecture guide for coatings and inks research knowledge bases, covering evidence conflict resolution, MongoDB I/O trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coatings and Inks Research Knowledge Bases, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Paint and Ink Investment Research Knowledge Base Construction

@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Mental Health Screening and Referrals: 
 slug: /en/industry/education-d009-c015-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Workflows | Multilingual
-meta_description: Student Mental Health: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Multilingual
+meta_description: Field conflicts across screening plans, interview logs, and referral forms, plus FastGPT DAG routing trade-offs, variable type contracts, and log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Psychological Screening and Referral Records, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Mental Health Screening and Referrals: Handle Multilingual Materials and Terminology

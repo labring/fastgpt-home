@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Foreign Teacher Recruitment and C
 slug: /en/industry/education-d001-c050-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Model Setup | Evidence
-meta_description: Foreign Teachers: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration and Configuration for Foreign
+meta_description: Covers FastGPT model configuration in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Teacher Appointment and Course Scheduling Evidence, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Foreign Teacher Recruitment and Course Scheduling: Find Supporting Evidence

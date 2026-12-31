@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的材料核对与差异定位：文档解�
 slug: /zh/industry/education-d002-c022-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜文档解析·材料核对
-meta_description: 围绕学生奖助贷与困难认定的材料核对与差异定位，说明文档解析与分块的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生奖助贷材料核对与差异定位：FastGPT文档解析分块实战
+meta_description: 聚焦困难认定表与贷款回执的跨页表格、扫描印章解析痛点，详解FastGPT分块参数与三态索引机制，提供日志级排障与回归验证方法，给出parsed与indexing工程约束与报文核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 材料核对与差异定位, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 学生奖助贷与困难认定的材料核对与差异定位：文档解析与分块

@@ -3,10 +3,11 @@ title: HTTP Integrations for District Teaching Research and Classroom Reviews: M
 slug: /en/industry/education-d005-c012-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | HTTP | Versions
-meta_description: Teaching Reviews: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Versioning for Teaching Research Records
+meta_description: Engineering guide for FastGPT HTTP nodes handling heterogeneous teaching research documents: field mapping, pagination cursors, auth boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching Research and Lesson Observation Records, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for District Teaching Research and Classroom Reviews: Maintain Document Versions and Changes

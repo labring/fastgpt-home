@@ -3,10 +3,11 @@ title: Workflow Orchestration for Peer Review Organization: Find Supporting Evid
 slug: /en/industry/education-d001-c067-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Workflows | Evidence
-meta_description: Peer Review: review workflows for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Peer Review Evidence Query Workflow Architecture
+meta_description: Field-level reconciliation of review invitations and expert opinions in FastGPT DAGs: variables type contracts, interactive node suspension, silent branch.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Evidence Query Workflows, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Peer Review Organization: Find Supporting Evidence

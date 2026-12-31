@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的异常追溯与人工复核：知识库�
 slug: /zh/industry/education-d007-c051-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜知识检索·异常追溯
-meta_description: 围绕普通高考报名资格审核的异常追溯与人工复核，说明知识库检索与召回的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高考报名资格审核：异常追溯人工知识库召回
+meta_description: 聚焦高考报名资格审核中户籍学籍跨表冲突与特殊考生材料非标痛点，剖析FastGPT多路检索链路的searchMode、similarity，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 异常追溯与人工复核, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 普通高考报名资格审核的异常追溯与人工复核：知识库检索与召回

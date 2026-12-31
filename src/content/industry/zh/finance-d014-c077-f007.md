@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c077-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 旅游景区财报分析的工作流编排
-meta_description: 旅游景区财报分析的工作流编排：旅游景区财报分析的工作流编排，涵盖配置与验证建议。
-keywords: 旅游景区、财报分析与报告生成、工作流编排
+meta_title: 旅游景区财报分析报告生成：FastGPT工作流编排
+meta_description: 围绕景区运营日报、客流月报、OTA点评、维护日志与政策公告，拆解FastGPT DAG编排、交互状态持久化、variables契约及异常报文核验方法。
+keywords: FastGPT, 旅游景区, 财报分析与报告生成, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

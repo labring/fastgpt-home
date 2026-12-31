@@ -3,10 +3,11 @@ title: Forms and User Interaction for Self-Study Exam Records and Graduation Rev
 slug: /en/industry/education-d007-c054-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Forms | Review
-meta_description: Self-Study Exams: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms: Exam Record Traceability and Review
+meta_description: FastGPT form suspension and resume state machines for graduation review: cross-table field conflicts, formInputResult validation, userSelect branch.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Taught Examination Record Traceability and Graduation Review, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Self-Study Exam Records and Graduation Review: Trace Exceptions and Review Results

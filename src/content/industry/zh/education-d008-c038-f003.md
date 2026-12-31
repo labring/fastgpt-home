@@ -3,10 +3,11 @@ title: 继续教育学时认定的授权访问与对外服务：分享与嵌入
 slug: /zh/industry/education-d008-c038-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 继续教育学时认定｜分享嵌入·授权访问
-meta_description: 围绕继续教育学时认定的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合课程备案表、学习证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 继续教育学时认定授权访问对外服务：FastGPT分享与嵌入
+meta_description: 解析学时认定单据跨表冲突与FastGPT分享嵌入机制，权衡shareId免登录与QPM限流，提供日志排障与回归验证路径，给出shareId与customUid工程约束与报文核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 继续教育学时认定, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 继续教育学时认定的授权访问与对外服务：分享与嵌入

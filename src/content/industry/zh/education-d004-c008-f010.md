@@ -3,10 +3,11 @@ title: 中小学招生入学组织的材料起草与责任交接：引用来源�
 slug: /zh/industry/education-d004-c008-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜引用溯源·起草交接
-meta_description: 围绕中小学招生入学组织的材料起草与责任交接，说明引用来源与溯源的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学招生材料溯源：FastGPT引用数组与参数裁剪工程
+meta_description: 聚焦招生方案与录取名单起草，剖析FastGPTquoteList空数组阻断、quoteMaxToken与limit配比及detail参数核验，提供日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 材料起草与责任交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 中小学招生入学组织的材料起草与责任交接：引用来源与溯源

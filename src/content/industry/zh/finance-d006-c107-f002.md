@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c107-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电力投研知识库建设的上下文与 token
-meta_description: 电力投研知识库建设的上下文与 token：电力投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 电力、投研知识库建设与治理、上下文与 token
+meta_title: 电力投研知识库建设治理：FastGPT上下文与Token
+meta_description: 面向调度日志、交易成交单、运维台账与政策研报，解析FastGPT多源字段冲突下的maxContext、quoteMaxToken与maxResponse预算权衡、截断定位及回归核验方法。
+keywords: FastGPT, 电力, 投研知识库建设与治理, FastGPT上下文与Token, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

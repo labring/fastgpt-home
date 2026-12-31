@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c121-f013
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Refractory
-meta_description: Knowledge Base Retrieval and Recall for Refractory Materials Financing Daily Reports
+meta_title: FastGPT Refractory Financing Retrieval Architecture Guide
+meta_description: Production architecture guide for FastGPT knowledge base retrieval for refractory materials financing daily reports, covering mixed recall, RRF reranking.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Refractory Materials Financing Daily Reports, FastGPT RAG Retrieval, usingReRank, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Refractory Materials Financing Daily Reports

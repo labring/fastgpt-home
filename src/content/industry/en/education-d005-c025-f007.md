@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Graduate Education Process Mana
 slug: /en/industry/education-d005-c025-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Chat Records | Versions
-meta_description: Graduate Education: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Graduate Training Records
+meta_description: Cross-system reconciliation of training plans and review materials, FastGPT chat log pagination trade-offs, field constraints, and pre-release regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Records, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Graduate Education Process Management: Maintain Document Versions and Changes

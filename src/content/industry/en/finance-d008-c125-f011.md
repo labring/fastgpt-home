@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c125-f011
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Aerospace Equipment
-meta_description: Document Parsing and Chunking for Aerospace Equipment Intelligent Due Diligence Reports
+meta_title: FastGPT Document Chunking for Aerospace Equipment
+meta_description: Production-grade FastGPT architecture for aerospace due diligence: cross-page table parsing, seal noise handling, three-state indexing, chunk trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Aerospace Equipment Due Diligence Knowledge Bases, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Aerospace Equipment Intelligent Due Diligence Reports

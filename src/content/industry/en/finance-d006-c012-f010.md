@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c012-f010
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Residential Development
-meta_description: Database and Operations for Residential Development Investment Research Knowledge Base Construction
+meta_title: FastGPT Database & Ops for Residential Development
+meta_description: Covers dirty data ingestion boundaries, storage connection trade-offs, production verification matrices, and runtime fault localization for FastGPT.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Residential Development Investment Research Knowledge Bases, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for Residential Development Investment Research Knowledge Base Construction

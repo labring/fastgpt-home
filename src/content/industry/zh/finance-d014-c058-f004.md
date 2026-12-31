@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c058-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小金属财报分析的向量模型与索引
-meta_description: 小金属财报分析的向量模型与索引：小金属财报分析的向量模型与索引，涵盖配置与验证建议
-keywords: 小金属、财报分析与报告生成、向量模型与索引
+meta_title: 小金属财报分析报告生成：FastGPT向量索引
+meta_description: 聚焦小金属现货价表、供需报告、政策文件与披露财报，拆解跨页表头、印章遮挡、口径错位下的FastGPT分块索引权衡、向量库映射及日志核验路径。
+keywords: FastGPT, 小金属, 财报分析与报告生成, FastGPT向量索引, MONGODB_URI, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

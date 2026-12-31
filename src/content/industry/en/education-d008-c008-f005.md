@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for School Admissions and Enrollment 
 slug: /en/industry/education-d008-c008-f005
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Conversation | Access
-meta_description: School Admissions: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT K-12 Admissions: Multi-Turn Dialogue Architecture
+meta_description: Covers FastGPT multi-turn prompts for K-12 Admissions, detailing messages and chatId trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Admissions, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for School Admissions and Enrollment Organization: Manage Authorized Access and External Services

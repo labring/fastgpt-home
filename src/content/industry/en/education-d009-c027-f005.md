@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Graduate Employment Contracts and
 slug: /en/industry/education-d009-c027-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Conversation | Multilingual
-meta_description: Graduate Destinations: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Employment Contract Reconciliation
+meta_description: Cross-form field conflicts, OCR noise, and terminology drift in graduate employment reconciliation: FastGPT memory truncation, variables pinning.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Employment Contract and Graduate Destination Statisti, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Graduate Employment Contracts and Destination Statistics: Handle Multilingual Materials and Terminology

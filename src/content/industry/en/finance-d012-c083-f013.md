@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c083-f013
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Water Utility
-meta_description: Knowledge Base Retrieval and Recall for Water Utility Marketing Content
+meta_title: FastGPT RAG Retrieval for Water Utility Marketing Content
+meta_description: Production FastGPT retrieval design for water utility marketing content, covering heterogeneous data conflicts, hybrid recall tuning, citation budget.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Water Utility Marketing Content, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Water Utility Marketing Content

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c042-f005
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompting for Brand Agency
-meta_description: Multi-turn Dialogue and Prompting for Brand Agency Operation Yield Rates
+meta_title: FastGPT Multi-Turn Prompts for Brand Agency ROI Calculation
+meta_description: Production FastGPT architecture guidance for resolving heterogeneous report schema conflicts, enforcing context memory boundaries, and validating ROI.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Brand Agency ROI Calculation, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompting for Brand Agency Operation Yield Rates

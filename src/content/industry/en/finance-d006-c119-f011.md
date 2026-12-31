@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c119-f011
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Integrated Services
-meta_description: Document Parsing and Chunking for Integrated Services Investment Research Knowledge Base Construction
+meta_title: FastGPT Document Chunking for Comprehensive Service
+meta_description: Production guide for FastGPT document parsing, chunking, and indexing for investment research knowledge bases, covering multi-source document challenges.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Comprehensive Service Investment Research Knowledge Bases, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Integrated Services Investment Research Knowledge Base Construction

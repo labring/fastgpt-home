@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的多语资料与术语处理：文档解�
 slug: /zh/industry/education-d009-c014-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜文档解析·多语术语
-meta_description: 围绕学校德育与班主任工作的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学校德育多语资料解析分块：FastGPT参数权衡与状态机排障
+meta_description: 聚焦主题班会方案与家访记录等单据的跨页表头、扫描印章痛点，拆解FastGPTchunkSize与chunkSplitter切分博弈，结合parsed至indexed三态流转与重建覆盖边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 学校德育与班主任工作的多语资料与术语处理：文档解析与分块

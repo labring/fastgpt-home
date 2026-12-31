@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的进度记录与统计核对：数据库与�
 slug: /zh/industry/education-d006-c004-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜部署连接·进度核对
-meta_description: 围绕幼儿园家园共育沟通的进度记录与统计核对，说明数据库与运维的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园家园共育沟通进度记录统计核对：FastGPT数据库运维
+meta_description: 聚焦家长会记录、家园联系册等单据的跨表冲突与脏数据，剖析FastGPT私有化部署中MONGODB_URI、PG_URL、DB_MAX_LINK的制约权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 进度记录与统计核对, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 幼儿园家园共育沟通的进度记录与统计核对：数据库与运维

@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for National Key Research and Develop
 slug: /en/industry/education-d007-c057-f005
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Conversation | Review
-meta_description: National R&D Grants: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Traceability for R&D Submissions
+meta_description: Engineering guide for multi-turn anomaly traceability in National Key R&D Program submissions using FastGPT: cross-document field conflict resolution.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National Key R&D Program Submissions, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for National Key Research and Development Applications: Trace Exceptions and Review Results

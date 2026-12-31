@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c154-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 饰品收益率的数据库与运维
-meta_description: 饰品收益率的数据库与运维：饰品收益率的数据库与运维，涵盖配置与验证建议。。。。。
-keywords: 饰品、收益率与行情日报播报、数据库与运维
+meta_title: 饰品收益率行情日报播报：FastGPT数据库运维
+meta_description: 围绕供应商报价、新品公告、电商SKU与专利文档，解析材质口径、单位换算、编号错配和跨页表头治理，结合FastGPTMongoDB、pgvector、Redis连接池权衡及日志排障验证。
+keywords: FastGPT, 饰品, 收益率与行情日报播报, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

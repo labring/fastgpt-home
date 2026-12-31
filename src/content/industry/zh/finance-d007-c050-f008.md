@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c050-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 塑料橡胶收益率的工具调用与插件
-meta_description: 塑料橡胶收益率的工具调用与插件：塑料橡胶收益率的工具调用与插件，涵盖配置与验证建议
-keywords: 塑料橡胶、收益率与行情日报播报、工具调用与插件
+meta_title: 塑料橡胶收益率行情日报播报：FastGPT工具调用插件
+meta_description: 围绕交易所交割表、现货报价、海关统计与研报财报的跨页表头、编码映射和时序错位，拆解FastGPT工具调用链路、必填参数约束、鉴权变量与沙盒边界，并给出日志排障回归方法。
+keywords: FastGPT, 塑料橡胶, 收益率与行情日报播报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

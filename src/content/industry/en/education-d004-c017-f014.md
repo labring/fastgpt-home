@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Undergraduate Program Establishme
 slug: /en/industry/education-d004-c017-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Model Setup | Handover
-meta_description: Undergraduate Programs: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Program Filing Workflows
+meta_description: FastGPT cross-source field conflicts, five-role model binding, context window and tool-call trade-offs, channel verification matrix, and pre-release regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Program Filing, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Undergraduate Program Establishment and Adjustment: Draft Materials and Hand Over Responsibilities

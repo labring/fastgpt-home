@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的材料核对与差异定位：上下文 
 slug: /zh/industry/education-d002-c030-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜上下文·材料核对
-meta_description: 围绕职业学校学生实习管理的材料核对与差异定位，说明上下文与 token的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业学校学生实习：上下文与Token实操
+meta_description: 聚焦实习协议、日志与考核表跨源核对，解析FastGPTmaxContext、quoteMaxToken与maxResponse在长单据注入中的预算博弈，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 材料核对与差异定位, FastGPT上下文与Token, messages, quoteMaxToken
 ---
 
 # 职业学校学生实习管理的材料核对与差异定位：上下文 token

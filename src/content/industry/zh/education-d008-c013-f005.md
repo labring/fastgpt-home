@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的授权访问与对外服务：多轮�
 slug: /zh/industry/education-d008-c013-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜多轮对话·授权访问
-meta_description: 围绕中小学教师培训学分管理的授权访问与对外服务，说明多轮对话与提示词的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学：多轮对话编排实操
+meta_description: 聚焦培训通知、学分认定表与参训名单的跨表核对，剖析FastGPT记忆轮数截取与variables固化主键的权衡，给出日志报文定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 授权访问与对外服务, FastGPT多轮对话编排, messages, chatId
 ---
 
 # 中小学教师培训学分管理的授权访问与对外服务：多轮对话与提示词

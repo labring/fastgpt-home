@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Continuing Education Training Hour Rec
 slug: /en/industry/education-d005-c038-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Automation | Versions
-meta_description: Continuing Education: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Batch Pipelines: Credit Versioning and Idempotency
+meta_description: Engineering guide for FastGPT scheduled workflows that reconcile course filings, study proofs, credit determinations, and annual archives with cursor.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing-Education Credit Versioning, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Continuing Education Training Hour Recognition: Maintain Document Versions and Changes

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c031-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化学制药收益率的数据库与运维
-meta_description: 化学制药收益率的数据库与运维：化学制药收益率的数据库与运维，涵盖配置与验证建议。
-keywords: 化学制药、收益率与行情日报播报、数据库与运维
+meta_title: 化学制药收益率行情日报播报：FastGPT数据库运维
+meta_description: 围绕临床试验报告、药企年报、专利文本与药典各论，拆解跨页表头、权利要求嵌套、版本错位等数据风险，结合 FastGPT 连接池、向量召回与备份一致性给出排障核验方法。
+keywords: FastGPT, 化学制药, 收益率与行情日报播报, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

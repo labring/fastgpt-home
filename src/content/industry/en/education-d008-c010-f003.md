@@ -3,10 +3,11 @@ title: Sharing and Embedding for School Timetables and After-School Scheduling: 
 slug: /en/industry/education-d008-c010-f003
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Sharing & Embeds | Access
-meta_description: School Timetables: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links for Timetables: Auth, QPM, and Embedding
+meta_description: FastGPT share links for school timetables: field conflicts, SSO callback mapping, QPM throttling, detail exposure, and short-redirect HEAD probes. Includes.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Timetables and After-School Scheduling, FastGPT Share & Web Embed, detail, shareId, enterprise RAG
 ---
 
 # Sharing and Embedding for School Timetables and After-School Scheduling: Manage Authorized Access and External Services

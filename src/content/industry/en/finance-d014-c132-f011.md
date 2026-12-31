@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c132-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Computer Equipment
-meta_description: Document Parsing and Chunking for Computer Equipment Financial Report Analysis
+meta_title: FastGPT Document Chunking for Computer Hardware Earnings
+meta_description: Production-grade FastGPT architecture guide for computer hardware earnings analysis: covers parsing risks, chunk parameter tradeoffs, index state.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Computer Hardware Earnings Analysis, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Computer Equipment Financial Report Analysis

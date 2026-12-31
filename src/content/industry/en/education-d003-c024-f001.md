@@ -3,10 +3,11 @@ title: HTTP Integrations for Graduate Admissions Interviews and Selection: Handl
 slug: /en/industry/education-d003-c024-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | HTTP | Intake
-meta_description: Graduate Admissions: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node for Admissions Q&A Intake
+meta_description: Field normalization, HTTP node parameter constraints, and runtime verification for FastGPT-based graduate admissions Q&A intake with missing-field.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Q&A Intake and Missing-Field Follow-Up, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Graduate Admissions Interviews and Selection: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的资料版本与变更维护：定时任�
 slug: /zh/industry/education-d005-c014-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜任务触发·版本维护
-meta_description: 围绕学校德育与班主任工作的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校德育与班主任工作：资料版本变更定时工作流
+meta_description: 聚焦主题班会方案、综合素质记录等单据的版本变更痛点，剖析FastGPT定时触发与工具终止链路的参数权衡，给出批次幂等校验与日志排障的工程验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 学校德育与班主任工作的资料版本与变更维护：定时任务与自动化

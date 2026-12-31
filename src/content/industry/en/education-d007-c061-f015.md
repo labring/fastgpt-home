@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Outcome Registration and Intellectu
 slug: /en/industry/education-d007-c061-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Retrieval | Review
-meta_description: Research IP: review retrieval for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval Recall for IP Compliance Review
+meta_description: Field conflicts and recall noise in research output records, FastGPT hybrid retrieval parameters and private deployment boundaries, engineering checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Compliance, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Outcome Registration and Intellectual Property: Trace Exceptions and Review Results

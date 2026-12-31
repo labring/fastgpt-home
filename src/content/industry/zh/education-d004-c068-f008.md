@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的材料起草与责任交接：工作�
 slug: /zh/industry/education-d004-c068-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜工作流·起草交接
-meta_description: 围绕期刊三审三校与编校质量的材料起草与责任交接，说明工作流编排的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 期刊三审三校工作流编排：FastGPT参数契约与排障验证
+meta_description: 拆解三审单、校样与付印清样的跨单据冲突，剖析FastGPT的variables类型契约、selectResult分支路由与responseData回写边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 材料起草与责任交接, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 期刊三审三校与编校质量的材料起草与责任交接：工作流编排

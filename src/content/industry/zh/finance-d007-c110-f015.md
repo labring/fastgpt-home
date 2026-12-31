@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c110-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电网设备收益率的部署与升级
-meta_description: 电网设备收益率的部署与升级：电网设备收益率的部署与升级，涵盖配置与验证建议。。。
-keywords: 电网设备、收益率与行情日报播报、部署与升级
+meta_title: 电网设备收益率行情日报播报：FastGPT私有部署升级
+meta_description: 围绕产品手册、运维日志、招投标文件与故障工单的跨表冲突，拆解FastGPT私有化镜像编排、数据存储连接、沙盒收敛及历史迁移顺序，并给出日志核验与回滚验证方法。
+keywords: FastGPT, 电网设备, 收益率与行情日报播报, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

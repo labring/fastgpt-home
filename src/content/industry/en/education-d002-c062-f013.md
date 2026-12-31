@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Research Ethics Review: Compare Docume
 slug: /en/industry/education-d002-c062-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Permissions | Checks
-meta_description: Research Ethics: review permissions for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Ethics Review: Permissions and Data Isolation
+meta_description: Field conflicts across heterogeneous ethics documents, FastGPT team-scoped authorization, file-level filtering, and log-based regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Ethics Review Material Verification and Discrepancy Localization, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Research Ethics Review: Compare Documents and Locate Differences

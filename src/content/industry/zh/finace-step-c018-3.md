@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c018-3
 page_type: 行业作业环节页
 article_section: 保险
 is_part_of: FastGPT 技术中心
-meta_title: 养殖业农业保险的核对死亡个体、检疫/无害化处理和赔款对象：哪一部分能交给系统
-meta_description: 养殖业农业保险的核对死亡个体、检疫/无害化处理和赔款对象：哪一部分能交给系统：养殖业农业保险的核对死亡个体、检疫/无害化处理和赔款对象：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 养殖业农业保险、保险、环节3
+meta_title: FastGPT养殖业农业保险：核对死亡个体工作流编排
+meta_description: 针对耳标格式冲突、检疫与死亡日期矛盾等单据痛点，拆解FastGPT工作流中variables契约与selectResult分支的工程权衡，给出日志定位与回归验证方法。
+keywords: FastGPT, 养殖业农业保险, 核对死亡个体、检疫/无害化处理和赔款对象, FastGPT工作流编排, variables, nodeId
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

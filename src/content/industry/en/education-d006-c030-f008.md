@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational School Student Internships: Track P
 slug: /en/industry/education-d006-c030-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Workflows | Progress
-meta_description: Student Internships: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Internship Reconciliation
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing formInputResult constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Internship Management Progress Records and Statistical Reconciliation, FastGPT Workflow Orchestration, formInputResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational School Student Internships: Track Progress and Check Statistics

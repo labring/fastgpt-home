@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c075-f015
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Vehicle Annual Report Analysis
-meta_description: Deployment and Upgrade for Vehicle Annual Report Analysis
+meta_title: FastGPT Deployment and Upgrade Guide for Automotive
+meta_description: Production-grade FastGPT architecture for automotive financial report analysis: covers heterogeneous document field conflicts, private deployment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automotive Financial Report Analysis Workloads, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Vehicle Annual Report Analysis

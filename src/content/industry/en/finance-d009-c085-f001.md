@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c085-f001
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Cement Research
-meta_description: HTTP Interfaces and External Systems for Cement Research Report Retrieval
+meta_title: FastGPT Cement Research Retrieval: HTTP Integration
+meta_description: Production FastGPT architecture for cement research retrieval: resolve cross-source data conflicts, enforce HTTP node auth boundaries, validate interface.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cement Research Retrieval, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Cement Research Report Retrieval

@@ -3,10 +3,11 @@ title: 留学行前培训与境外安全提醒的进度记录与统计核对：�
 slug: /zh/industry/education-d006-c047-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 留学行前培训与境外安全提醒｜会话记录·进度核对
-meta_description: 围绕留学行前培训与境外安全提醒的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合行前培训课件、安全提示清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT留学行前培训与境：对话日志审计实操
+meta_description: 围绕留学行前培训与境外安全提醒进度记录与统计核对核心单据与跨表冲突，剖析FastGPT在chatId与pageSize上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 留学行前培训与境外安全提醒, 进度记录与统计核对, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 留学行前培训与境外安全提醒的进度记录与统计核对：日志审计

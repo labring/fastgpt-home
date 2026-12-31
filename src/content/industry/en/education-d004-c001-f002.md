@@ -3,10 +3,11 @@ title: Context and Token Budgets for Daily Kindergarten Care Management: Draft M
 slug: /en/industry/education-d004-c001-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Context & Tokens | Handover
-meta_description: Kindergarten Care: review context & tokens for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Budgets for Childcare Handover Records
+meta_description: FastGPT token budget partitioning across maxContext, quoteMaxToken, and maxResponse for childcare handover records, with truncation diagnostics and negative-sample.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Childcare Daily-Life Records, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Daily Kindergarten Care Management: Draft Materials and Hand Over Responsibilities

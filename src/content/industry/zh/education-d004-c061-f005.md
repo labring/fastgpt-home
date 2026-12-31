@@ -3,10 +3,11 @@ title: 科研成果登记与知识产权管理的材料起草与责任交接：�
 slug: /zh/industry/education-d004-c061-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 科研成果登记与知识产权管理｜多轮对话·起草交接
-meta_description: 围绕科研成果登记与知识产权管理的材料起草与责任交接，说明多轮对话与提示词的配置前提与核对动作，结合成果登记表、专利交底书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研成果登记与知：多轮对话编排实操
+meta_description: 聚焦成果登记表与专利交底书的权属署名冲突，剖析FastGPT记忆轮数截取与variables固化主键的取舍，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研成果登记与知识产权管理, 材料起草与责任交接, FastGPT多轮对话编排, messages, chatId
 ---
 
 # 科研成果登记与知识产权管理的材料起草与责任交接：多轮对话

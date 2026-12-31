@@ -4,11 +4,12 @@ slug: /en/industry/finance-d002-c106-f010
 page_type: Industry scenario page
 article_section: Unified AI Platform and Multi-App Orchestration
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Usage Statistics All-in-One AI
-meta_description: Database and Operations for Usage Statistics All-in-One AI Platform
+meta_title: FastGPT Database & Ops for Production Architecture
+meta_description: Production-grade FastGPT architecture guide covering metering conflict resolution, private deployment connection boundaries, runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Production Architecture, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for Usage Statistics All-in-One AI Platform

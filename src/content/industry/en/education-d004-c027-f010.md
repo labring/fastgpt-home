@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Graduate Employment Contracts and D
 slug: /en/industry/education-d004-c027-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Citations | Handover
-meta_description: Graduate Destinations: review citations for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Employment Materials
+meta_description: Field conflicts across employment agreements and destination forms erode citation provenance. FastGPT retrieval node parameters, empty quoteList handling.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Employment Contract and Graduate Destination Materials in, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Graduate Employment Contracts and Destination Statistics: Draft Materials and Hand Over Responsibilities

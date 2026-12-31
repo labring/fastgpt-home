@@ -3,10 +3,11 @@ title: 期刊出版许可与年度核验的多语资料与术语处理：文档�
 slug: /zh/industry/education-d009-c069-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊出版许可与年度核验｜文档解析·多语术语
-meta_description: 围绕期刊出版许可与年度核验的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合期刊出版许可证、年度核验表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊出版许可与年：文档解析分块实操
+meta_description: 针对期刊出版许可证、年度核验表与整改报告的多语异构解析，剖析FastGPTchunkSize与chunkSplitter在跨页表格与扫描印章场景的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊出版许可与年度核验, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 期刊出版许可与年度核验的多语资料与术语处理：文档解析与分块

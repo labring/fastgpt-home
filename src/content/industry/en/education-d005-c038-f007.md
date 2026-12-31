@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Continuing Education Training H
 slug: /en/industry/education-d005-c038-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Chat Records | Versions
-meta_description: Continuing Education: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Credit Verification
+meta_description: Audit design for continuing education credit verification on FastGPT: chatId pagination, detail provenance, responseChatItemId snapshots, and MONGODB_URI.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing Education Credit Verification, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Continuing Education Training Hour Recognition: Maintain Document Versions and Changes

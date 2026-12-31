@@ -3,10 +3,11 @@ title: HTTP Integrations for Modern Apprenticeships and Employer-Sponsored Class
 slug: /en/industry/education-d005-c031-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | HTTP | Versions
-meta_description: Apprenticeships: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node for Apprenticeship Document Versioning
+meta_description: FastGPT field-level version baselines for school-enterprise agreements and order-class training plans, HTTP node parameter constraints, idempotency keys.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Apprenticeship and Order-Class Document Versioning, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Modern Apprenticeships and Employer-Sponsored Classes: Maintain Document Versions and Changes

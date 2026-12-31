@@ -3,10 +3,11 @@ title: 幼儿园游戏活动组织的多语资料与术语处理：知识库检�
 slug: /zh/industry/education-d009-c002-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园游戏活动组织｜知识检索·多语术语
-meta_description: 围绕幼儿园游戏活动组织的多语资料与术语处理，说明知识库检索与召回的配置前提与核对动作，结合游戏观察记录、区域活动计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园游戏活动多语资料检索召回：FastGPT参数调优与排障
+meta_description: 针对游戏观察记录与区域活动计划的多语术语检索，剖析FastGPT中searchMode、similarity与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园游戏活动组织, 多语资料与术语处理, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 幼儿园游戏活动组织的多语资料与术语处理：知识库检索与召回

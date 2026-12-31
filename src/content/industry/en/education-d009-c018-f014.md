@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Undergraduate Curriculum Planning
 slug: /en/industry/education-d009-c018-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Model Setup | Multilingual
-meta_description: Program Revision: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Multilingual Curriculum Data
+meta_description: Cross-table field conflicts, scanned OCR misalignment, and five model roles in FastGPT: context budgets, toolChoice fallback, index rebuilds.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Curriculum Revision, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Undergraduate Curriculum Planning: Handle Multilingual Materials and Terminology

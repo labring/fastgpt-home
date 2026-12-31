@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c131-f012
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Decoration
-meta_description: Model Integration and Configuration for Decoration and Renovation Marketing Content
+meta_title: FastGPT Model Integration for Decoration Marketing Content
+meta_description: Production-grade FastGPT architecture guide for decoration marketing content: covers heterogeneous source data conflicts, model gateway tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Decoration and Renovation Marketing Content, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Decoration and Renovation Marketing Content

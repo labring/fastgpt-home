@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Graduate Admissions Interviews and 
 slug: /en/industry/education-d010-c024-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Citations | Operations
-meta_description: Graduate Admissions: review citations for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Admissions Handover
+meta_description: FastGPT field conflicts across re-examination plans and admission notices, quoteList and quoteMaxToken trade-offs, empty-array blocking, and pre-release regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Re-Examination Workflows on FastGPT, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Graduate Admissions Interviews and Selection: Coordinate Operations and Application Handover

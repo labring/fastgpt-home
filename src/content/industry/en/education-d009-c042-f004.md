@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Corporate Sales and Product Training: Handl
 slug: /en/industry/education-d009-c042-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Vector Indexes | Multilingual
-meta_description: Sales Training: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Multilingual Sales Training
+meta_description: Cross-source field conflicts in sales training documents, FastGPT chunking and multi-vector mapping constraints, index queue state verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Sales Training Corpora and Terminology Handling, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Corporate Sales and Product Training: Handle Multilingual Materials and Terminology

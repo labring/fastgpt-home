@@ -3,10 +3,11 @@ title: HTTP Integrations for School Exam Question Setting and Grading: Manage Au
 slug: /en/industry/education-d008-c011-f001
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | HTTP | Access
-meta_description: School Exams: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interfaces for Exam Authoring and Grading
+meta_description: FastGPT field conflicts, dirty-data propagation, HTTP request node variable binding, Bearer auth boundaries, payload verification, and false-success detection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Exam Authoring and Grading, FastGPT HTTP API Integration, variables, customUid, enterprise RAG
 ---
 
 # HTTP Integrations for School Exam Question Setting and Grading: Manage Authorized Access and External Services

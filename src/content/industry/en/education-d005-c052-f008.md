@@ -3,10 +3,11 @@ title: Workflow Orchestration for College Admissions and Application Placement: 
 slug: /en/industry/education-d005-c052-f008
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Workflows | Versions
-meta_description: College Admissions: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Versioning for Admissions Filing Data
+meta_description: Cross-table field conflicts, non-standard payloads, and DAG type contracts in FastGPT workflows for admissions filing version maintenance, with runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Filing Data Versioning and Change Maintenance, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for College Admissions and Application Placement: Maintain Document Versions and Changes

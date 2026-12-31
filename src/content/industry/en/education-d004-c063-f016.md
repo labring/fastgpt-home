@@ -3,10 +3,11 @@ title: Forms and User Interaction for Academic Misconduct Reports and Investigat
 slug: /en/industry/education-d004-c063-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Forms | Handover
-meta_description: Research Misconduct: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Misconduct Case Handover
+meta_description: Field conflicts and timing gaps in misconduct case forms challenge FastGPT workflows. Covers formInput, userSelect, validation constraints, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigation Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Academic Misconduct Reports and Investigations: Draft Materials and Hand Over Responsibilities

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational College Program Registration: Handl
 slug: /en/industry/education-d009-c028-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Workflows | Multilingual
-meta_description: Vocational Programs: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Program Filing Records
+meta_description: FastGPT DAG orchestration for vocational program filing: code mapping, OCR header reassembly, variables type contracts, responseData write-back.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Program Filing Records and Terminology Processing, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational College Program Registration: Handle Multilingual Materials and Terminology

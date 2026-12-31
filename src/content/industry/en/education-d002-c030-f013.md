@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Vocational School Student Internships:
 slug: /en/industry/education-d002-c030-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Permissions | Checks
-meta_description: Student Internships: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RBAC Data Isolation for Vocational Internship
+meta_description: Field-level reconciliation of internship agreements, logs, and inspection records under FastGPT teamId and tmbId isolation, with file-level authorization.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Management, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Vocational School Student Internships: Compare Documents and Locate Differences

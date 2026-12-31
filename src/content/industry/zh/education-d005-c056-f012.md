@@ -3,10 +3,11 @@ title: 教师资格考试与认定的资料版本与变更维护：文档解析�
 slug: /zh/industry/education-d005-c056-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜文档解析·版本维护
-meta_description: 围绕教师资格考试与认定的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT教师资格考试与认定：资料版本变更文档解析分块
+meta_description: 聚焦教师资格认定多源单据核验痛点，拆解FastGPT文档解析分块参数权衡与索引三态流转机制，给出跨页表格切分、扫描件解析及日志排障的工程化验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 教师资格考试与认定的资料版本与变更维护：文档解析与分块

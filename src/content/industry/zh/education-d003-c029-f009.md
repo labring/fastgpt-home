@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的问答受理与缺项补问：工�
 slug: /zh/industry/education-d003-c029-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜工具调用·缺项补问
-meta_description: 围绕职业院校人才培养方案制定的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校人才培养：工具调用插件实操
+meta_description: 聚焦人才培养方案制定中岗位能力与课程映射的问答受理，剖析FastGPT工具调用节点必填参数与追问策略的权衡，给出插件沙盒超时与鉴权变量引用的排障核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 职业院校人才培养方案制定的问答受理与缺项补问：工具调用与插件

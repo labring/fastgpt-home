@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c123-f011
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Energy Metals Intelligent
-meta_description: Document Parsing and Chunking for Energy Metals Intelligent Due Diligence Reports
+meta_title: FastGPT Document Chunking for Energy Metals Due Diligence
+meta_description: FastGPT covers cross-page table parsing, seal occlusion, index state management, chunk size tradeoffs, and runtime verification for energy metals due diligence.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Energy Metals Due Diligence Workflows, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Energy Metals Intelligent Due Diligence Reports

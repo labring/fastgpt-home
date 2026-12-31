@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Laboratory Hazardous Chemical Purchasing and
 slug: /en/industry/education-d004-c065-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | Retrieval | Handover
-meta_description: Lab Chemicals: review retrieval for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Knowledge Base Retrieval for Hazardous Chemical
+meta_description: Field conflicts and retrieval noise across hazardous chemical document sources, FastGPT hybrid search parameter constraints, object-level log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Hazardous Chemical Procurement and Ledger Drafting, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Laboratory Hazardous Chemical Purchasing and Records: Draft Materials and Hand Over Responsibilities

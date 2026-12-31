@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的资料版本与变更维护：�
 slug: /zh/industry/education-d005-c048-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜工作流·版本维护
-meta_description: 围绕中外合作办学机构设立与年报的资料版本与变更维护，说明工作流编排的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中外合作办学资料版本维护工作流编排与FastGPT参数契约
+meta_description: 聚焦设立申请书、合作协议与年报的跨单据冲突，剖析FastGPT工作流编排中variables类型契约、selectResult分支路由与responseData回写边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 资料版本与变更维护, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 中外合作办学机构设立与年报的资料版本与变更维护：工作流编排

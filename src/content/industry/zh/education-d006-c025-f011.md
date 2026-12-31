@@ -3,10 +3,11 @@ title: 研究生培养过程管理的进度记录与统计核对：数据库与�
 slug: /zh/industry/education-d006-c025-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜部署连接·进度核对
-meta_description: 围绕研究生培养过程管理的进度记录与统计核对，说明数据库与运维的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生培养过程管理进度记录统计核对：FastGPT数据库运维
+meta_description: 针对培养计划变更、开题中期节点跟踪与多源单据核对，剖析FastGPTMongoDB与向量库连接池、日志共库及备份一致性风险，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 进度记录与统计核对, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 研究生培养过程管理的进度记录与统计核对：数据库与运维

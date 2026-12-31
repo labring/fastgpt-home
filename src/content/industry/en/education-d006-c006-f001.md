@@ -3,10 +3,11 @@ title: HTTP Integrations for Kindergarten Operations and Quality Self-Assessment
 slug: /en/industry/education-d006-c006-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | HTTP | Progress
-meta_description: Kindergarten Quality: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface: Self-Assessment Reconciliation
+meta_description: FastGPT HTTP node design for kindergarten self-assessment: cross-form field conflicts, Authorization header binding, pagination offset semantics.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Kindergarten Operations and Quality Self-Assessment: Track Progress and Check Statistics

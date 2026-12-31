@@ -3,10 +3,11 @@ title: 校外培训合规备案与处罚应对的部署运维与应用交接：�
 slug: /zh/industry/education-d010-c045-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 校外培训合规备案与处罚应对｜会话记录·运维交接
-meta_description: 围绕校外培训合规备案与处罚应对的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合办学许可证、课程备案材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 校外培训合规备案日志审计：FastGPT对话溯源与部署运维
+meta_description: 聚焦办学许可证与收费公示跨单据核对痛点，拆解FastGPT对话日志接口按chatId分页拉取、responseChatItemId还原知识快照的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 校外培训合规备案与处罚应对, 部署运维与应用交接, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 校外培训合规备案与处罚应对的部署运维与应用交接：日志审计

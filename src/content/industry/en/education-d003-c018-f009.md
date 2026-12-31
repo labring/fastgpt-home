@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Undergraduate Curriculum Planning: Handle Ques
 slug: /en/industry/education-d003-c018-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Tool Calls | Intake
-meta_description: Program Revision: review tool calls for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Calling for Curriculum Revision
+meta_description: Covers FastGPT tool calling & plugins for Curriculum Revision Q&A, detailing functionCall constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Q&A, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Undergraduate Curriculum Planning: Handle Questions and Collect Missing Information

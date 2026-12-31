@@ -3,10 +3,11 @@ title: Workflow Orchestration for Graduate Employment Contracts and Destination 
 slug: /en/industry/education-d009-c027-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Workflows | Multilingual
-meta_description: Graduate Destinations: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Employment Statistics
+meta_description: Field conflicts and non-standard documents constrain FastGPT DAG orchestration for employment statistics: state suspension, variable type contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Employment Contract and Graduate Destination Statisti, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Graduate Employment Contracts and Destination Statistics: Handle Multilingual Materials and Terminology

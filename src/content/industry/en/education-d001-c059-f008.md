@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Budget Adjustments and Reimbursement:
 slug: /en/industry/education-d001-c059-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Workflows | Evidence
-meta_description: Research Finance: review workflows for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow: Budget Adjustment & Reimbursement Queries
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Budget Adjustment and Reimbursement Basis Queries, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Budget Adjustments and Reimbursement: Find Supporting Evidence

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c122-f012
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Joint-Stock Bank
-meta_description: Model Access and Configuration for Joint-Stock Bank Research Report Retrieval and Q&A: covering configuration and validation guidance.
+meta_title: FastGPT Model Gateway Setup for Bank Research Retrieval
+meta_description: Production FastGPT architecture for joint-stock bank research search: covers heterogeneous document conflict boundaries, server-side model gateway.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Joint-Stock Bank Equity Research Search Workflows, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Joint-Stock Bank Research Report Retrieval and Q&A

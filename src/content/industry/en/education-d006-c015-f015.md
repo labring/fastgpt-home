@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Mental Health Screening and Referrals
 slug: /en/industry/education-d006-c015-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Retrieval | Progress
-meta_description: Student Mental Health: review retrieval for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for Screening and Referral Records
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening and Referral Records, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Mental Health Screening and Referrals: Track Progress and Check Statistics

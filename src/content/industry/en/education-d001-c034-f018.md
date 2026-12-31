@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Public Vocational Skills Level Assessm
 slug: /en/industry/education-d001-c034-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Reranking | Evidence
-meta_description: Skills Certification: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Reranking for Vocational skills Level
+meta_description: Covers FastGPT hybrid reranking in enterprise workloads, detailing similarity constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Level Certification Evidence Queries, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Public Vocational Skills Level Assessment: Find Supporting Evidence

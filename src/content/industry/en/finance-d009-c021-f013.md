@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c021-f013
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for General
-meta_description: Knowledge Base Retrieval and Recall for General Comprehensive Research Report Retrieval
+meta_title: FastGPT RAG Retrieval for Heterogeneous Comprehensive
+meta_description: Production guide for FastGPT retrieval on unstructured research documents: chunking risks, multi-route recall tuning, parameter trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Heterogeneous Comprehensive Research Document Sets, FastGPT RAG Retrieval, usingReRank, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for General Comprehensive Research Report Retrieval

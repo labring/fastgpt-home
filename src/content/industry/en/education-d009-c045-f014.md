@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Off-Campus Training Registration 
 slug: /en/industry/education-d009-c045-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Model Setup | Multilingual
-meta_description: Training Compliance: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Config for Multilingual Compliance Filing
+meta_description: Cross-table field conflicts, OCR offset, and semantic drift in compliance filings; FastGPT model role binding, maxContext and quoteMaxToken trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Compliance Filing and Penalty Response, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Off-Campus Training Registration and Compliance: Handle Multilingual Materials and Terminology

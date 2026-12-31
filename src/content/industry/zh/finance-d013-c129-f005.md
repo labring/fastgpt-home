@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c129-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 融资租赁融资日报的多轮对话与提示词
-meta_description: 融资租赁融资日报的多轮对话与提示词：融资租赁融资日报的多轮对话与提示词，涵盖配置与验证建议
-keywords: 融资租赁、融资日报、多轮对话与提示词
+meta_title: 融资租赁融资日报：FastGPT多轮对话编排
+meta_description: 围绕租金现金流表、估值报告与监管公示的跨页错列、印章遮挡及条款并存问题，剖析FastGPT在chatId与messages上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 融资租赁, 融资日报, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

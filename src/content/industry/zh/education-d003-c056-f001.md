@@ -3,10 +3,11 @@ title: 教师资格考试与认定的问答受理与缺项补问：HTTP 接口
 slug: /zh/industry/education-d003-c056-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜接口调用·缺项补问
-meta_description: 围绕教师资格考试与认定的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT教师资格考试与认：HTTP接口集成实操
+meta_description: 教师资格认定问答受理需跨考试网、认定网与体检系统核验成绩、普通话与体检结论。FastGPT工作流HTTP节点以variables绑定单据字段，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 问答受理与缺项补问, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 教师资格考试与认定的问答受理与缺项补问：HTTP 接口

@@ -3,10 +3,11 @@ title: 企业自主技能人才评价的资料版本与变更维护：定时任�
 slug: /zh/industry/education-d005-c035-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 企业自主技能人才评价｜任务触发·版本维护
-meta_description: 围绕企业自主技能人才评价的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合企业评价备案表、评价规范确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业自主技能人才评价：资料版本变更定时工作流
+meta_description: 针对企业评价备案表、评价规范与考生花名册的跨表冲突，拆解FastGPT定时触发链路中variables批次游标、toolChoice直出与responseData收敛的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业自主技能人才评价, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 企业自主技能人才评价的资料版本与变更维护：定时任务与自动化

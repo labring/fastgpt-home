@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c056-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 家居用品智能尽调报告的文档解析与分块
-meta_description: 家居用品智能尽调报告的文档解析与分块：家居用品智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 家居用品、智能尽调报告、文档解析与分块
+meta_title: 家居用品智能尽调报告：FastGPT文档解析分块
+meta_description: 围绕协会报告、产品手册、销售台账与海关数据单，拆解FastGPTSKU错配、材质多语混写、跨页断表及时间错位，结合chunkSize、chunkSplitter权衡与三态索引日志核验。
+keywords: FastGPT, 家居用品, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

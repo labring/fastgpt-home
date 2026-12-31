@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c049-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 基建工程营销内容的工作流编排
-meta_description: 基建工程营销内容的工作流编排：基建工程营销内容的工作流编排，涵盖配置与验证建议。
-keywords: 基建工程、营销内容与获客、工作流编排
+meta_title: 基建工程营销内容获客：FastGPT工作流编排
+meta_description: 围绕工程量清单、施工图、招投标与造价报告，解析跨页表头、材料别名、定额版本及时间戳冲突，说明FastGPT DAG交互状态、variables契约与日志回归方法。
+keywords: FastGPT, 基建工程, 营销内容与获客, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

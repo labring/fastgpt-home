@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c008-2
 page_type: 行业作业环节页
 article_section: 公募基金
 is_part_of: FastGPT 技术中心
-meta_title: 主动权益基金投资与运营的比较公司形成股票池、投资结论和交易方案：哪一部分能交给系统
-meta_description: 主动权益基金投资与运营的比较公司形成股票池、投资结论和交易方案：哪一部分能交给系统
-keywords: 主动权益基金投资与运营、公募基金、环节2
+meta_title: FastGPT主动权益基金投资与运营：比较公司形成工作流编排
+meta_description: 拆解公司研究报告、估值表与交易指令的跨表冲突，剖析FastGPT的variables类型契约与selectResult分支路由在私有化部署下的执行边界。
+keywords: FastGPT, 主动权益基金投资与运营, 比较公司形成股票池、投资结论和交易方案, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

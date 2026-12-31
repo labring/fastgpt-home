@@ -3,10 +3,11 @@ title: Context and Token Budgets for Initial Review of Academic Journal Submissi
 slug: /en/industry/education-d001-c066-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Context & Tokens | Evidence
-meta_description: Journal Submissions: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Token Budgets for Manuscript Triage
+meta_description: Token budget design for journal triage on FastGPT: maxContext, quoteMaxToken, and maxResponse trade-offs across scanned manuscripts, author records.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Manuscript Triage, FastGPT Context & Token Budget, messages, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for Initial Review of Academic Journal Submissions: Find Supporting Evidence

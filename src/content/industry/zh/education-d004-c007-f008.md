@@ -3,10 +3,11 @@ title: 中小学学籍建立与异动的材料起草与责任交接：工作流�
 slug: /zh/industry/education-d004-c007-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学学籍建立与异动｜工作流·起草交接
-meta_description: 围绕中小学学籍建立与异动的材料起草与责任交接，说明工作流编排的配置前提与核对动作，结合学籍档案、转学申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学学籍建立与异动：材料起草责任工作流编排
+meta_description: 聚焦学籍档案、转学申请等单据的材料起草与责任交接，剖析FastGPT工作流编排中确定性路由与变量契约的工程权衡，给出日志排障与回归验证的实操路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学学籍建立与异动, 材料起草与责任交接, FastGPT工作流编排, responseData, formInputResult
 ---
 
 # 中小学学籍建立与异动的材料起草与责任交接：工作流编排

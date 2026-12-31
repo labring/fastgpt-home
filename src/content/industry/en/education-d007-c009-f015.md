@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Compulsory Education Dropout Prevention: Tra
 slug: /en/industry/education-d007-c009-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Retrieval | Review
-meta_description: Dropout Prevention: review retrieval for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Retrieval for Dropout-Risk Case Tracing
+meta_description: Covers FastGPT rag retrieval for Dropout-Risk Case Tracing in FastGPT, detailing searchMode constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Dropout-Risk Case Tracing in FastGPT, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Compulsory Education Dropout Prevention: Trace Exceptions and Review Results

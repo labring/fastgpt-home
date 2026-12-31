@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c053-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Multi-Financial Intelligent
-meta_description: Vector Models and Indexing for Multi-Financial Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing: Enterprise Architecture Guide
+meta_description: Production FastGPT architecture guidance for mixed regulatory filings, research reports, and trade logs, covering dual-store mapping, chunking trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Source Financial Due Diligence Reports, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Multi-Financial Intelligent Due Diligence Reports

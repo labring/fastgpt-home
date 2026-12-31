@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c050-f007
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Plastics and Rubber Research
-meta_description: Workflow Orchestration for Plastics and Rubber Research Report Retrieval
+meta_title: FastGPT Orchestration for Plastic/Rubber Research Retrieval
+meta_description: Production-grade FastGPT workflow architecture for plastic and rubber commodity research, covering heterogeneous data conflict boundaries, DAG scheduling.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Plastic and Rubber Research Report Retrieval, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Plastics and Rubber Research Report Retrieval

@@ -3,10 +3,11 @@ title: 研究生培养过程管理的材料核对与差异定位：工具调用�
 slug: /zh/industry/education-d002-c025-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜工具调用·材料核对
-meta_description: 围绕研究生培养过程管理的材料核对与差异定位，说明工具调用与插件的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT研究生培养过程管理：材料核对差异工具调用插件
+meta_description: 针对培养计划、开题报告、中期考核表等单据的跨表冲突与脏数据，剖析FastGPT工具调用节点中functionCall参数约束，详解工具调用与插件参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 材料核对与差异定位, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 研究生培养过程管理的材料核对与差异定位：工具调用与插件

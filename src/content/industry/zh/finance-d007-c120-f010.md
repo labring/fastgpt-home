@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c120-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 网络安全收益率的数据库与运维
-meta_description: 网络安全收益率的数据库与运维：网络安全收益率的数据库与运维，涵盖配置与验证建议。
-keywords: 网络安全、收益率与行情日报播报、数据库与运维
+meta_title: 网络安全收益率行情日报播报：FastGPT数据库运维
+meta_description: 围绕CVE、威胁情报、流量审计与主机配置单据的字段冲突，解析FastGPTMongoDB、pgvector与Redis连接池权衡，给出容器化备份、日志排障及回归核验方法。
+keywords: FastGPT, 网络安全, 收益率与行情日报播报, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

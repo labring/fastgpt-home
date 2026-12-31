@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c080-f015
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Apparel and Home Textile
-meta_description: Deployment and Upgrade for Apparel and Home Textile Research Report Retrieval
+meta_title: FastGPT Deployment and Upgrade for Apparel & Home Textile
+meta_description: Production-grade FastGPT architecture guide for apparel and home textile research retrieval, covering multi-source field alignment, private cluster.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Apparel & Home Textile Research Report Retrieval, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Apparel and Home Textile Research Report Retrieval

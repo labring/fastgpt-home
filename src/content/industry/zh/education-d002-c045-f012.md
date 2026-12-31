@@ -3,10 +3,11 @@ title: 校外培训合规备案与处罚应对的材料核对与差异定位：�
 slug: /zh/industry/education-d002-c045-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 校外培训合规备案与处罚应对｜文档解析·材料核对
-meta_description: 围绕校外培训合规备案与处罚应对的材料核对与差异定位，说明文档解析与分块的配置前提与核对动作，结合办学许可证、课程备案材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT校外培训合规备案：文档解析分块实操
+meta_description: 针对办学许可证、课程备案与收费公示等异构单据，剖析FastGPT文档解析管线中chunkSize与chunkSplitter的切分博弈、三态索引流转边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 校外培训合规备案与处罚应对, 材料核对与差异定位, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 校外培训合规备案与处罚应对的材料核对与差异定位：文档分块

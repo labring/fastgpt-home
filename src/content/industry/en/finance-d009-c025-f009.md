@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c025-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Rural Commercial Bank
-meta_description: Citation Source and Traceability for Rural Commercial Bank Research Report Retrieval
+meta_title: FastGPT Citation Traceability for Rural Commercial Bank
+meta_description: Production architecture guide for FastGPT citation traceability in rural commercial bank research retrieval, covering heterogeneous document baselines.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Rural Commercial Bank Research Report Retrieval, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Rural Commercial Bank Research Report Retrieval

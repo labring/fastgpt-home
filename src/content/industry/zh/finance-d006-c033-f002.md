@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c033-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化纤投研知识库建设的上下文与 token
-meta_description: 化纤投研知识库建设的上下文与 token：化纤投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 化纤、投研知识库建设与治理、上下文与 token
+meta_title: 化纤投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕涤纶报价单、协会开工率、库存CSV与长研报，拆解FastGPT多源口径冲突下maxContext、quoteMaxToken与maxResponse的预算博弈。
+keywords: FastGPT, 化纤, 投研知识库建设与治理, FastGPT上下文与Token, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

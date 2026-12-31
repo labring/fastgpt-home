@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c151-f004
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Railway and Highway
-meta_description: Vector Models and Indexing for Railway and Highway Financing Daily Reports
+meta_title: FastGPT Vector Retrieval Architecture for Railway
+meta_description: Production engineering guide for FastGPT vector indexing, chunking, and retrieval validation for mixed railway and highway financing document pipelines.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Railway and Highway Financing Daily Reports, FastGPT Vector Indexing, PG_URL, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Railway and Highway Financing Daily Reports

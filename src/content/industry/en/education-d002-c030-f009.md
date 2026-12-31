@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Vocational School Student Internships: Compare
 slug: /en/industry/education-d002-c030-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Tool Calls | Checks
-meta_description: Student Internships: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Internship Compliance: Tool Calls and Field Tracing
+meta_description: Engineering guide for FastGPT internship compliance workflows: mandatory primary keys, tool description disambiguation, OpenSandbox limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Compliance Workflows on FastGPT, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Vocational School Student Internships: Compare Documents and Locate Differences

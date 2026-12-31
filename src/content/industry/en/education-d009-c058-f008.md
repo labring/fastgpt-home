@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Project Task Agreement Signing: Handl
 slug: /en/industry/education-d009-c058-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Workflows | Multilingual
-meta_description: Research Agreements: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Task Agreement Processing
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing selectResult constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Document and Terminology Processing in Research, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Project Task Agreement Signing: Handle Multilingual Materials and Terminology

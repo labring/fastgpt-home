@@ -3,10 +3,11 @@ title: 技工院校学制教育管理的多语资料与术语处理：引用来�
 slug: /zh/industry/education-d009-c032-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 技工院校学制教育管理｜引用溯源·多语术语
-meta_description: 围绕技工院校学制教育管理的多语资料与术语处理，说明引用来源与溯源的配置前提与核对动作，结合学籍注册表、教学计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 技工院校学制教育管理多语资料术语处理：FastGPT引用溯源
+meta_description: 针对学籍注册表、教学计划与技能训练记录的多语术语处理，剖析FastGPT引用数组输出机制与参数权衡，给出跨单据核对与溯源排障的工程验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 技工院校学制教育管理, 多语资料与术语处理, FastGPT引用溯源, quoteList, quoteMaxToken
 ---
 
 # 技工院校学制教育管理的多语资料与术语处理：引用来源与溯源

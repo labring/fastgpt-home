@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c075-f011
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Vehicle Financing Daily
-meta_description: Document Parsing and Chunking for Vehicle Financing Daily Reports
+meta_title: FastGPT Document Parsing for Vehicle Financing Daily Reports
+meta_description: Production-grade FastGPT architecture guide for vehicle financing daily report document parsing, chunking, index state management, and runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Vehicle Financing Daily Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Vehicle Financing Daily Reports

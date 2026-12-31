@@ -3,10 +3,11 @@ title: 选课排课与教室资源调度的多语资料与术语处理：向量�
 slug: /zh/industry/education-d009-c019-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 选课排课与教室资源调度｜向量索引·多语术语
-meta_description: 围绕选课排课与教室资源调度的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合开课计划、排课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 选课排课多语术语向量索引：FastGPT分块与索引同步工程
+meta_description: 聚焦开课计划与教室台账的跨表冲突，拆解FastGPT分块粒度、多向量映射与索引重建窗口期盲区，给出日志核验与回归验证路径，详解向量模型与索引参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 选课排课与教室资源调度, 多语资料与术语处理, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 选课排课与教室资源调度的多语资料与术语处理：向量模型与索引

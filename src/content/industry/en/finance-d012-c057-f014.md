@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c057-f014
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Small Home Appliance Marketing
-meta_description: Forms and Interactions for Small Home Appliance Marketing Content
+meta_title: FastGPT Form Workflow Architecture for Small Home
+meta_description: Production-grade FastGPT workflow design for small home appliance marketing: resolve model key mismatch risks, enforce form validation boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Small Home Appliance Marketing Data Pipelines, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and Interactions for Small Home Appliance Marketing Content

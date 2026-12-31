@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten Operations and Quality Self-Asses
 slug: /en/industry/education-d004-c006-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Workflows | Handover
-meta_description: Kindergarten Quality: review workflows for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Kindergarten
+meta_description: FastGPT DAG orchestration for kindergarten self-assessment: cross-form field conflicts, interactive suspension, variables type contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment Drafting and Responsibility Handover, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten Operations and Quality Self-Assessment: Draft Materials and Hand Over Responsibilities

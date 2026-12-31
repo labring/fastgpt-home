@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational Training Subsidy Applications: Comp
 slug: /en/industry/education-d002-c037-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Workflows | Checks
-meta_description: Training Subsidies: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Vocational Training
+meta_description: FastGPT cross-document conflict propagation, DAG state machine contracts, node parameter constraints, and negative-sample regression for vocational training.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Material Verification and Discrepancy, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational Training Subsidy Applications: Compare Documents and Locate Differences

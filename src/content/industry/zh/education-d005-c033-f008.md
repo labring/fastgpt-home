@@ -3,10 +3,11 @@ title: 职业院校技能竞赛组织的资料版本与变更维护：工作流�
 slug: /zh/industry/education-d005-c033-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校技能竞赛组织｜工作流·版本维护
-meta_description: 围绕职业院校技能竞赛组织的资料版本与变更维护，说明工作流编排的配置前提与核对动作，结合竞赛规程、报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校技能竞赛组织：资料版本变更工作流编排
+meta_description: 聚焦竞赛规程与报名表跨源核对，拆解FastGPT工作流中variables类型契约、selectResult分支路由与responseData回写校验，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校技能竞赛组织, 资料版本与变更维护, FastGPT工作流编排, variables, selectResult
 ---
 
 # 职业院校技能竞赛组织的资料版本与变更维护：工作流编排

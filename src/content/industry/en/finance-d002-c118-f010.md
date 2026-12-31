@@ -4,11 +4,12 @@ slug: /en/industry/finance-d002-c118-f010
 page_type: Industry scenario page
 article_section: Unified AI Platform and Multi-App Orchestration
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Unified Entry Integrated AI
-meta_description: Database and Operations for Unified Entry Integrated AI Platform
+meta_title: FastGPT Unified Entry Architecture: Data Field Conflicts
+meta_description: Production FastGPT architecture guide covering field normalization, storage connection quotas, verification matrices, and cross-system troubleshooting.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Unified Entry Architecture, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for Unified Entry Integrated AI Platform

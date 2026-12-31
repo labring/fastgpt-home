@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c083-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水务营销内容的表单与交互
-meta_description: 水务营销内容的表单与交互：水务营销内容的表单与交互，涵盖配置与验证建议。。。。。
-keywords: 水务、营销内容与获客、表单与交互
+meta_title: 水务营销表单交互与多源单据核对的FastGPT落地指南
+meta_description: 围绕SCADA调度记录、供水台账、月报、可研与招投标文件，拆解FastGPT单位混用、跨页错列、印章遮挡及跨表冲突，说明formInput挂起恢复、必填校验边界与日志排障验证。
+keywords: FastGPT, 水务, 营销内容与获客, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

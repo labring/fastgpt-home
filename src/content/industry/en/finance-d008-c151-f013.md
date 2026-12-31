@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c151-f013
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Railway and Highway
-meta_description: Knowledge Base Retrieval and Recall for Railway and Highway Intelligent Due Diligence Reports
+meta_title: FastGPT Knowledge Base Retrieval for Railway and Highway
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Railway and Highway Due Diligence Reports, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Railway and Highway Intelligent Due Diligence Reports

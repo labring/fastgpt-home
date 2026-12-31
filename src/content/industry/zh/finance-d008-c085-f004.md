@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c085-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水泥智能尽调报告的向量模型与索引
-meta_description: 水泥智能尽调报告的向量模型与索引：水泥智能尽调报告的向量模型与索引，涵盖配置与验证建议
-keywords: 水泥、智能尽调报告、向量模型与索引
+meta_title: 水泥智能尽调报告：FastGPT向量索引
+meta_description: 解析水泥行业简报、财报、价格表与政策文件的跨页表头、口径冲突及废止条款噪声，结合FastGPT分块参数、双库映射与索引重建窗口，给出私有化部署排障验证方法。
+keywords: FastGPT, 水泥, 智能尽调报告, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

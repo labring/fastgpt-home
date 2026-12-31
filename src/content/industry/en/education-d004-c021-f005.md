@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Enrollment Changes and Graduation
 slug: /en/industry/education-d004-c021-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Conversation | Handover
-meta_description: Graduation Eligibility: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Academic Status Changes
+meta_description: FastGPT architecture guide for academic status change and graduation review: temporal conflicts, memory truncation, variable slots, prompt assembly.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Status Changes and Graduation Eligibility Review, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Enrollment Changes and Graduation Eligibility: Draft Materials and Hand Over Responsibilities

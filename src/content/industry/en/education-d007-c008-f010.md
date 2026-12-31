@@ -3,10 +3,11 @@ title: Citations and Source Traceability for School Admissions and Enrollment Or
 slug: /en/industry/education-d007-c008-f010
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Citations | Review
-meta_description: School Admissions: review citations for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Enrollment Review
+meta_description: Engineering guide to FastGPT retrieval citation provenance for enrollment review: quoteList empty-array blocking, quoteMaxToken and limit sizing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Enrollment Workflows on FastGPT, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for School Admissions and Enrollment Organization: Trace Exceptions and Review Results

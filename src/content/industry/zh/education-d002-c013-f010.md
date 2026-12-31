@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的材料核对与差异定位：引用�
 slug: /zh/industry/education-d002-c013-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜引用溯源·材料核对
-meta_description: 围绕中小学教师培训学分管理的材料核对与差异定位，说明引用来源与溯源的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学分管理：材料核对差异引用溯源
+meta_description: 聚焦培训通知、学分认定表与参训名单的跨单据核对，剖析FastGPT引用数组输出与参数权衡，提供日志级排障与回归验证路径，详解引用来源与溯源参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 材料核对与差异定位, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 中小学教师培训学分管理的材料核对与差异定位：引用来源与溯源

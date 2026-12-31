@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for School Mental Health Screening and Ref
 slug: /en/industry/education-d002-c015-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Permissions | Checks
-meta_description: Student Mental Health: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RBAC Data Isolation for School Mental Health
+meta_description: Engineering guide for reconciling multi-source mental health screening documents in FastGPT: field conflicts, temporal misalignment, team isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening and Referral, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for School Mental Health Screening and Referrals: Compare Documents and Locate Differences

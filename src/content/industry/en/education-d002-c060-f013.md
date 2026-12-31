@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Research Project Annual Progress and A
 slug: /en/industry/education-d002-c060-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Permissions | Checks
-meta_description: Research Progress: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Permission and Data Isolation for Annual Research
+meta_description: Field-level reconciliation of annual progress and acceptance materials in FastGPT: teamId and tmbId file filtering, pendingLeave handover, external window.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Research Project Progress and Acceptance Material, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Research Project Annual Progress and Acceptance: Compare Documents and Locate Differences

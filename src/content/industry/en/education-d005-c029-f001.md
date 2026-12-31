@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational College Curriculum Planning: Maintain Do
 slug: /en/industry/education-d005-c029-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | HTTP | Versions
-meta_description: Vocational Curricula: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Plan Versioning & Change Maintenance
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Talent Development Plan Versioning and Change Maintenance, FastGPT HTTP API Integration, variables, Authorization, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational College Curriculum Planning: Maintain Document Versions and Changes

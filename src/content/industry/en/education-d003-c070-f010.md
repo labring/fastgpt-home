@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Academic Journal Business Partnersh
 slug: /en/industry/education-d003-c070-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Citations | Intake
-meta_description: Journal Partnerships: review citations for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Journal Cooperation
+meta_description: FastGPT field conflicts across cooperation agreements and ad review forms, quoteList empty-array blocking, quoteMaxToken and limit trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Cooperative-Operation Q&A, FastGPT Citation Traceability, similarity, quoteList, enterprise RAG
 ---
 
 # Citations and Source Traceability for Academic Journal Business Partnerships: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Course Selection, Timetables and 
 slug: /en/industry/education-d009-c019-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Model Setup | Multilingual
-meta_description: Course Scheduling: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Access for Course Scheduling Data
+meta_description: Model gateway bindings, context budget tuning, and index rebuild rules for FastGPT handling multilingual course plans, room ledgers, and enrollment documents.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Course Scheduling and Classroom Resource Data, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Course Selection, Timetables and Classroom Allocation: Handle Multilingual Materials and Terminology

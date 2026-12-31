@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c045-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商用车投研知识库建设的部署与升级
-meta_description: 商用车投研知识库建设的部署与升级：商用车投研知识库建设的部署与升级，涵盖配置与验证建议
-keywords: 商用车、投研知识库建设与治理、部署与升级
+meta_title: 商用车投研知识库建设治理：FastGPT私有部署升级
+meta_description: 面向工信部公告、协会月报、VIN上牌与TMS台账冲突，说明FastGPT私有化镜像编排、版本迁移、队列锁隔离及日志回归核验方法，详解部署与升级参数约束与日志核验路径。
+keywords: FastGPT, 商用车, 投研知识库建设与治理, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

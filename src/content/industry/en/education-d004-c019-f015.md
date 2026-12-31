@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Course Selection, Timetables and Classroom A
 slug: /en/industry/education-d004-c019-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Retrieval | Handover
-meta_description: Course Scheduling: review retrieval for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for Course Scheduling and Classroom
+meta_description: Heterogeneous course, classroom, and policy records create retrieval noise. FastGPT parameter boundaries, component checks, and log-based diagnosis.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Classroom Resource Handover, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Course Selection, Timetables and Classroom Allocation: Draft Materials and Hand Over Responsibilities

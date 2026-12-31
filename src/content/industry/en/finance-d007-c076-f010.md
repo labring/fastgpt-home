@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c076-f010
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Cultural and Entertainment
-meta_description: Database and Operations for Cultural and Entertainment Product Yields
+meta_title: FastGPT Database & Ops for Cultural and Entertainment
+meta_description: Production architecture guide for FastGPT covering multi-source data reconciliation, containerized storage connection pools, runtime verification checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cultural and Entertainment Product Yield Reporting on, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for Cultural and Entertainment Product Yields

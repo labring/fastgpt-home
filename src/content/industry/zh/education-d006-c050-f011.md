@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的进度记录与统计核对：数据�
 slug: /zh/industry/education-d006-c050-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜部署连接·进度核对
-meta_description: 围绕外籍教师聘任与课程安排的进度记录与统计核对，说明数据库与运维的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT外籍教师聘任与课程安排：进度记录统计数据库运维
+meta_description: 聚焦外籍教师聘任与课程安排中的合同、许可、课表与评教单据，剖析FastGPT在私有化部署下MONGODB_URI、PG_URL、DB_MAX_LINK等参数的制约权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 进度记录与统计核对, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 外籍教师聘任与课程安排的进度记录与统计核对：数据库与运维

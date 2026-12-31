@@ -3,10 +3,11 @@ title: Context and Token Budgets for Pre-Departure Training and Overseas Safety:
 slug: /en/industry/education-d002-c047-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Context & Tokens | Checks
-meta_description: Study Abroad Safety: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Assembly for Pre-Departure Training
+meta_description: Field conflicts across pre-departure documents, FastGPT context budget allocation via maxContext, quoteMaxToken, maxResponse, and log-driven verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training and Overseas Safety Briefings, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Pre-Departure Training and Overseas Safety: Compare Documents and Locate Differences

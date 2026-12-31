@@ -3,10 +3,11 @@ title: 培训机构教务排课与消课的资料版本与变更维护：知识�
 slug: /zh/industry/education-d005-c044-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构教务排课与消课｜知识检索·版本维护
-meta_description: 围绕培训机构教务排课与消课的资料版本与变更维护，说明知识库检索与召回的配置前提与核对动作，结合课表、消课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT培训机构教务排课与消课：资料版本变更知识库召回
+meta_description: 聚焦课表、消课记录与调课申请的多源异构核对，拆解FastGPT检索链中searchMode、similarity、limit与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构教务排课与消课, 资料版本与变更维护, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 培训机构教务排课与消课的资料版本与变更维护：知识库检索与召回

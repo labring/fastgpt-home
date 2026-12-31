@@ -4,11 +4,12 @@ slug: /en/industry/finance-d002-c118-f005
 page_type: Industry scenario page
 article_section: Unified AI Platform and Multi-App Orchestration
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Unified
-meta_description: Multi-turn Dialogue and Prompt Engineering for Unified Entry All-in-One AI Platforms
+meta_title: FastGPT Multi-Turn Context & Prompt Engineering Guide
+meta_description: Production guide for FastGPT multi-turn context assembly, cross-source field normalization, parameter boundaries, and runtime verification for unified.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, FastGPT Unified Entry AI Platforms, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Unified Entry All-in-One AI Platforms

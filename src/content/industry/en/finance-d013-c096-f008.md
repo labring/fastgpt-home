@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c096-f008
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Coke Financing Daily Reports
-meta_description: Tool Calling and Plugins for Coke Financing Daily Reports
+meta_title: FastGPT Tool Calling for Coke Financing Daily Reports
+meta_description: Production FastGPT architecture guide for coke financing daily reports, covering multi-source document parsing boundaries, tool node execution chains.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coke Financing Daily Reports, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Coke Financing Daily Reports

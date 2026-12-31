@@ -3,10 +3,11 @@ title: 科研成果登记与知识产权管理的多语资料与术语处理：�
 slug: /zh/industry/education-d009-c061-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 科研成果登记与知识产权管理｜文档解析·多语术语
-meta_description: 围绕科研成果登记与知识产权管理的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合成果登记表、专利交底书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研成果登记与知：文档解析分块实操
+meta_description: 聚焦专利交底书与成果登记表的跨页表格、扫描印章解析难题，剖析FastGPT分块参数与三态索引制约，给出日志核验与回归验证路径，给出parsed与indexing工程约束与报文核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研成果登记与知识产权管理, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 科研成果登记与知识产权管理的多语资料与术语处理：文档分块

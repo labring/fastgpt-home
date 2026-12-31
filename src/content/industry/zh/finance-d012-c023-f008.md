@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c023-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 军工电子营销内容的工具调用与插件
-meta_description: 军工电子营销内容的工具调用与插件：军工电子营销内容的工具调用与插件，涵盖配置与验证建议
-keywords: 军工电子、营销内容与获客、工具调用与插件
+meta_title: 军工电子营销内容获客：FastGPT工具调用插件
+meta_description: 围绕国防科工局公告、军工集团财报、元器件参数与招投标文件，拆解FastGPT工具调用链路、必填参数约束、动态鉴权、沙盒额度及日志排障验证。
+keywords: FastGPT, 军工电子, 营销内容与获客, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

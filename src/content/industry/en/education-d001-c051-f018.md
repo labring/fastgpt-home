@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for College Entrance Exam Application Elig
 slug: /en/industry/education-d001-c051-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Reranking | Evidence
-meta_description: Entrance Exam Eligibility: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Reranking for Gaokao Registration Eligibility
+meta_description: Hybrid recall, Cross-Encoder reranking, and metadata filtering in FastGPT for Gaokao eligibility review: parameter constraints, log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Gaokao Registration Eligibility Review, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for College Entrance Exam Application Eligibility: Find Supporting Evidence

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Modern Apprenticeships and Employer-Sponsored 
 slug: /en/industry/education-d003-c031-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Workflows | Intake
-meta_description: Apprenticeships: review workflows for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Apprenticeship Intake
+meta_description: FastGPT field conflicts across school-enterprise agreements and training plans, DAG variables type contracts, suspended interaction branches, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Q&A Intake and Missing-Field Follow-Up in Modern, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Modern Apprenticeships and Employer-Sponsored Classes: Handle Questions and Collect Missing Information

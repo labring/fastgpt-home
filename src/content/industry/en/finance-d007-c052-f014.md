@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c052-f014
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Form and Interaction for Yield and Market Trend Daily
-meta_description: Form and Interaction for Yield and Market Trend Daily Reports
+meta_title: FastGPT Form Workflows for Multi-Subsidiary Yield Reporting
+meta_description: Production-grade FastGPT architecture guide for multi-subsidiary yield reporting: covers cross-source financial data alignment, form state machine design.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Subsidiary Yield Reporting, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Form and Interaction for Yield and Market Trend Daily Reports

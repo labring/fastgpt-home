@@ -3,10 +3,11 @@ title: 职业院校专业设置备案的问答受理与缺项补问：工具调�
 slug: /zh/industry/education-d003-c028-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校专业设置备案｜工具调用·缺项补问
-meta_description: 围绕职业院校专业设置备案的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合专业设置备案表、人才需求论证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校专业设置备案：问答受理缺项工具调用插件
+meta_description: 聚焦专业设置备案表与师资设备清单的跨表冲突，剖析FastGPT工具调用节点必填约束与插件沙盒边界，给出日志定位与回归验证路径，详解工具调用与插件参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校专业设置备案, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 职业院校专业设置备案的问答受理与缺项补问：工具调用与插件

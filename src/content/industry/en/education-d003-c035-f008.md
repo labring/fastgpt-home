@@ -3,10 +3,11 @@ title: Workflow Orchestration for Enterprise Employee Skills Assessment: Handle 
 slug: /en/industry/education-d003-c035-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Workflows | Intake
-meta_description: Employee Skills: review workflows for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for skills Evaluation Intake
+meta_description: Cross-source field conflicts, suspended interaction state machines, variable type contracts, and log-based regression verification for FastGPT enterprise.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise skills Evaluation Intake and Missing-Item Follow-Up, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Enterprise Employee Skills Assessment: Handle Questions and Collect Missing Information

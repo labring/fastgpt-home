@@ -3,10 +3,11 @@ title: 本科培养方案修订的资料版本与变更维护：HTTP 接口
 slug: /zh/industry/education-d005-c018-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 本科培养方案修订｜接口调用·版本维护
-meta_description: 围绕本科培养方案修订的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合培养方案、课程大纲确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT本科培养方案修订：资料版本变更HTTP接口集成
+meta_description: 聚焦培养方案、课程大纲与学分结构表跨系统核对，拆解FastGPT工作流HTTP节点在鉴权、分页与假成功识别上的参数权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科培养方案修订, 资料版本与变更维护, FastGPTHTTP接口集成, variables, Content-Type
 ---
 
 # 本科培养方案修订的资料版本与变更维护：HTTP 接口

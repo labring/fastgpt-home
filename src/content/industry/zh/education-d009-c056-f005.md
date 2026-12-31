@@ -3,10 +3,11 @@ title: 教师资格考试与认定的多语资料与术语处理：多轮对话�
 slug: /zh/industry/education-d009-c056-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜多轮对话·多语术语
-meta_description: 围绕教师资格考试与认定的多语资料与术语处理，说明多轮对话与提示词的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT教师资格考试与认定：多语资料术语多轮对话编排
+meta_description: 针对教师资格认定中笔试面试成绩、普通话证书与体检表跨源核验，剖析FastGPT记忆轮数截取与variables固化主键的权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 多语资料与术语处理, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 教师资格考试与认定的多语资料与术语处理：多轮对话与提示词

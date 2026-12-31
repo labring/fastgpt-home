@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten Safety and Emergency Drills: Comp
 slug: /en/industry/education-d002-c005-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Workflows | Checks
-meta_description: Kindergarten Safety: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Kindergarten Safety
+meta_description: Deterministic routing and model classification boundaries in FastGPT workflows for reconciling heterogeneous kindergarten safety records, with parameter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Document Reconciliation, FastGPT Workflow Orchestration, responseData, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten Safety and Emergency Drills: Compare Documents and Locate Differences

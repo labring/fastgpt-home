@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c121-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 耐火材料收益率的表单与交互
-meta_description: 耐火材料收益率的表单与交互：耐火材料收益率的表单与交互，涵盖配置与验证建议。。。
-keywords: 耐火材料、收益率与行情日报播报、表单与交互
+meta_title: 耐火材料收益率行情日报播报：FastGPT表单交互编排
+meta_description: 围绕质检报告、技术手册、工况数据与报价单的跨页表头、牌号混写、时序错位问题，拆解FastGPT表单节点挂起恢复、结果对象传递及下游正则与主数据查验边界。
+keywords: FastGPT, 耐火材料, 收益率与行情日报播报, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

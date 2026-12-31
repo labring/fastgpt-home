@@ -3,10 +3,11 @@ title: HTTP Integrations for Academic Journal Business Partnerships: Manage Auth
 slug: /en/industry/education-d008-c070-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | HTTP | Access
-meta_description: Journal Partnerships: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interfaces for Journal Cooperation Management
+meta_description: Engineering guide for FastGPT HTTP nodes in journal cooperation management: cross-source field conflicts, parameter constraints, verification matrix.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Business Cooperation Management, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Academic Journal Business Partnerships: Manage Authorized Access and External Services

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c052-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 多元控股收益率的对话日志与审计
-meta_description: 多元控股收益率的对话日志与审计：多元控股收益率的对话日志与审计，涵盖配置与验证建议
-keywords: 多元控股、收益率与行情日报播报、对话日志与审计
+meta_title: 多元控股收益率行情日报播报：FastGPT对话日志审计
+meta_description: 围绕子公司财报、合并报表、监管批复与行业研报的跨源冲突，拆解 FastGPT 对话记录分页、引用快照还原及日志库拆分的参数权衡与排障核验。
+keywords: FastGPT, 多元控股, 收益率与行情日报播报, FastGPT对话日志审计, chatId, total
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

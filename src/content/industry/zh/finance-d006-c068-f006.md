@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c068-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 投资平台投研知识库建设的对话日志与审计
-meta_description: 投资平台投研知识库建设的对话日志与审计：投资平台投研知识库建设的对话日志与审计，涵盖配置与验证建议
-keywords: 投资平台、投研知识库建设与治理、对话日志与审计
+meta_title: 投资平台投研知识库建设治理：FastGPT对话日志审计
+meta_description: 围绕研报、定期报告、统计数据集与即时点评的口径冲突，拆解FastGPT按chatId分页拉取、detail溯源、total口径及独立日志库权衡，给出报文核验与回归方法。
+keywords: FastGPT, 投资平台, 投研知识库建设与治理, FastGPT对话日志审计, chatId, pageSize
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

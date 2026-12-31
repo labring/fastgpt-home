@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Adult College Entrance Applications
 slug: /en/industry/education-d009-c055-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Citations | Multilingual
-meta_description: Adult Admissions: review citations for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Enrollment Records
+meta_description: FastGPT retrieval-node citation provenance for adult-education enrollment records: cross-table field conflicts, quoteList output, quoteMaxToken and limit.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Enrollment and Admission Records in FastGPT, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citations and Source Traceability for Adult College Entrance Applications and Admissions: Handle Multilingual Materials and Terminology

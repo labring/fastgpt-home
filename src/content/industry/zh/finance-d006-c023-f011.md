@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c023-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 军工电子投研知识库建设的文档解析与分块
-meta_description: 军工电子投研知识库建设的文档解析与分块：军工电子投研知识库建设的文档解析与分块，涵盖配置与验证建议
-keywords: 军工电子、投研知识库建设与治理、文档解析与分块
+meta_title: 军工电子投研知识库建设治理：FastGPT文档解析分块
+meta_description: 围绕军工公告、财报、元器件参数与招投标文件，解析扫描遮挡、跨页表头、版本冲突和时序错位，结合FastGPT分块参数、索引状态与日志核验建立投研知识库治理方案。
+keywords: FastGPT, 军工电子, 投研知识库建设与治理, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

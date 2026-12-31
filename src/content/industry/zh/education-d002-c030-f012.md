@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的材料核对与差异定位：文档解�
 slug: /zh/industry/education-d002-c030-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜文档解析·材料核对
-meta_description: 围绕职业学校学生实习管理的材料核对与差异定位，说明文档解析与分块的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业学校学生实习管理：材料核对差异文档解析分块
+meta_description: 聚焦实习协议、日志与考核表的跨表字段冲突，拆解FastGPT分块参数与三态索引的制约关系，给出日志报文核验与回归验证的排障路径，详解文档解析与分块参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 材料核对与差异定位, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 职业学校学生实习管理的材料核对与差异定位：文档解析与分块

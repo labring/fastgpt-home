@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c149-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Steel Trade Research
-meta_description: Citation Source and Traceability for Steel Trade Research Reports
+meta_title: FastGPT Citation Traceability for Steel Trade RAG Retrieval
+meta_description: Production-grade FastGPT architecture guide for steel trade RAG: covers multi-source data definition conflicts, quoteList output flow, field-level checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Steel Trade Research Report Retrieval, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Steel Trade Research Reports

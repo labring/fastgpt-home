@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的进度记录与统计核对：工作�
 slug: /zh/industry/education-d006-c054-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜工作流·进度核对
-meta_description: 围绕自学考试考籍与毕业审核的进度记录与统计核对，说明工作流编排的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 自考考籍毕业审核工作流编排：FastGPT参数契约与排障
+meta_description: 拆解自考考籍毕业审核中课程替代、实践成绩汇总与毕业条件判定的多源单据冲突，剖析FastGPT工作流变量契约、交互节点状态持久化与DAG校验边界，给出日志定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 进度记录与统计核对, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 自学考试考籍与毕业审核的进度记录与统计核对：工作流编排

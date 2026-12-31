@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Kindergarten and Family Communication: Coord
 slug: /en/industry/education-d010-c004-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Retrieval | Operations
-meta_description: Family Communication: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval and Recall: Deployment and Handover Guide
+meta_description: Field conflicts, searchMode and similarity trade-offs, quoteMaxToken truncation, and log-driven regression verification for FastGPT knowledge base.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Kindergarten and Family Communication: Coordinate Operations and Application Handover

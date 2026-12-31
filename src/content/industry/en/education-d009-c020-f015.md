@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Grade Entry and Credit Recognition: Handle M
 slug: /en/industry/education-d009-c020-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Retrieval | Multilingual
-meta_description: Grades and Credits: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Multilingual Grade and Credit Records
+meta_description: Field conflicts and recall noise in multilingual grade and credit documents, FastGPT searchMode, similarity, limit, usingReRank, quoteMaxToken trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Grade Records and Credit Recognition, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Grade Entry and Credit Recognition: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Course Selection, Timetables and 
 slug: /en/industry/education-d007-c019-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Conversation | Review
-meta_description: Course Scheduling: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Course Scheduling Anomaly Tracing Architecture
+meta_description: Architecture guide for FastGPT multi-turn course conflict tracing: chatId session locking, variables business-key pinning, messages memory windows.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Classroom Resource Anomaly Tracing, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Course Selection, Timetables and Classroom Allocation: Trace Exceptions and Review Results

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c028-f008
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Thermal Coal Marketing Content
-meta_description: Tool Calling and Plugins for Thermal Coal Marketing Content and Customer Acquisition
+meta_title: FastGPT Tool Calling for Thermal Coal Marketing Workflows
+meta_description: Production FastGPT architecture guide for thermal coal marketing: cross-document field conflict resolution, tool trigger constraints, dynamic sandbox auth.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Thermal Coal Marketing Content, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Thermal Coal Marketing Content and Customer Acquisition

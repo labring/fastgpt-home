@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c085-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水泥智能尽调报告的工具调用与插件
-meta_description: 水泥智能尽调报告的工具调用与插件：水泥智能尽调报告的工具调用与插件，涵盖配置与验证建议
-keywords: 水泥、智能尽调报告、工具调用与插件
+meta_title: 水泥智能尽调报告：FastGPT工具调用插件
+meta_description: 拆解水泥行业简报、财报PDF、价格监测与政策文件的跨页表头、口径冲突和废止条款噪声，说明FastGPT工具选择、鉴权变量、沙盒额度权衡及日志排障验证方法。
+keywords: FastGPT, 水泥, 智能尽调报告, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

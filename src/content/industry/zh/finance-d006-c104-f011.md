@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c104-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 玻璃投研知识库建设的文档解析与分块
-meta_description: 玻璃投研知识库建设的文档解析与分块：玻璃投研知识库建设的文档解析与分块，涵盖配置与验证建议
-keywords: 玻璃、投研知识库建设与治理、文档解析与分块
+meta_title: 玻璃投研知识库建设治理：FastGPT文档解析分块
+meta_description: 围绕浮法玻璃产能表、行情日报、光伏研报与订单表，治理跨页表头、单位冲突和口径错位，并结合 FastGPT 分块参数、索引状态与日志核验完成上线。
+keywords: FastGPT, 玻璃, 投研知识库建设与治理, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Corporate Compliance and Safety Training: Ha
 slug: /en/industry/education-d009-c041-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Retrieval | Multilingual
-meta_description: Compliance Training: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Compliance Training Retrieval Architecture
+meta_description: FastGPT retrieval design for compliance training: multi-source field conflicts, hybrid search parameter trade-offs, dataset permission isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Compliance and Safety Training, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Corporate Compliance and Safety Training: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Vocational College Curriculum Planning: Compar
 slug: /en/industry/education-d002-c029-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Tool Calls | Checks
-meta_description: Vocational Curricula: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Training Plan Reconciliation
+meta_description: Field-level conflicts and non-standard formats in vocational training plans: FastGPT tool calling constraints, plugin isolation, sandbox quotas.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Plan Reconciliation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Vocational College Curriculum Planning: Compare Documents and Locate Differences

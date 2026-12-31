@@ -3,10 +3,11 @@ title: Workflow Orchestration for Course Selection, Timetables and Classroom All
 slug: /en/industry/education-d007-c019-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Workflows | Review
-meta_description: Course Scheduling: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Course Scheduling
+meta_description: Cross-document field conflicts, DAG state machine constraints, node-level verification, and log-driven regression for FastGPT-based scheduling exception.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling Exception Traceability and Manual Review, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Course Selection, Timetables and Classroom Allocation: Trace Exceptions and Review Results

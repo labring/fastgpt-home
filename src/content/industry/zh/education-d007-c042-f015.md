@@ -3,10 +3,11 @@ title: 企业销售产品培训的异常追溯与人工复核：知识库检索�
 slug: /zh/industry/education-d007-c042-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 企业销售产品培训｜知识检索·异常追溯
-meta_description: 围绕企业销售产品培训的异常追溯与人工复核，说明知识库检索与召回的配置前提与核对动作，结合产品手册、销售话术确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业销售产品培训异常追溯人工复核：FastGPT知识库召回
+meta_description: 针对产品手册、销售话术与考核题库的多源冲突，剖析FastGPT混合检索中searchMode、similarity与quoteMaxToken的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业销售产品培训, 异常追溯与人工复核, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 企业销售产品培训的异常追溯与人工复核：知识库检索与召回

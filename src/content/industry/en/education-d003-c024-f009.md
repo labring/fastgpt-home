@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Graduate Admissions Interviews and Selection: 
 slug: /en/industry/education-d003-c024-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Tool Calls | Intake
-meta_description: Graduate Admissions: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for Admissions Q&A Intake
+meta_description: Covers FastGPT tool calling & plugins in enterprise workloads, detailing functionCall constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Interview Q&A Intake and Missing-Field, FastGPT Tool Calling & Plugins, functionCall, variables, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Graduate Admissions Interviews and Selection: Handle Questions and Collect Missing Information

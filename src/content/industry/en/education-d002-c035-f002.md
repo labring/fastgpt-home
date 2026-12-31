@@ -3,10 +3,11 @@ title: Context and Token Budgets for Enterprise Employee Skills Assessment: Comp
 slug: /en/industry/education-d002-c035-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Context & Tokens | Checks
-meta_description: Employee Skills: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context & Token Budget: Enterprise Architecture Guid
+meta_description: Field conflicts across evaluation filings, specs, rosters, and public notices, plus FastGPT maxContext, quoteMaxToken, and maxResponse truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise skills-Evaluation Material Reconciliation in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Enterprise Employee Skills Assessment: Compare Documents and Locate Differences

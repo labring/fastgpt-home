@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Timetables and After-School Scheduling:
 slug: /en/industry/education-d005-c010-f008
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Workflows | Versions
-meta_description: School Timetables: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Timetable Workflow Version Governance Architecture
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing selectResult constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Timetable and After-School Service Version Governance, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Timetables and After-School Scheduling: Maintain Document Versions and Changes

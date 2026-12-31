@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c152-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 鞋类财报分析的文档解析与分块
-meta_description: 鞋类财报分析的文档解析与分块：鞋类财报分析的文档解析与分块，涵盖配置与验证建议。
-keywords: 鞋类、财报分析与报告生成、文档解析与分块
+meta_title: 鞋类财报分析报告生成：FastGPT文档解析分块
+meta_description: 围绕鞋类供应链文档、质检报告、销售台账与设计规范，拆解跨页表格、印章遮挡、型号冲突及时间错位，结合FastGPT分块参数权衡、三态索引与日志排障验证。
+keywords: FastGPT, 鞋类, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

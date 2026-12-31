@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational Training Subsidy Applications: Trac
 slug: /en/industry/education-d007-c037-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Workflows | Review
-meta_description: Training Subsidies: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Architecture for Subsidy Claim Review
+meta_description: Cross-table field conflicts, DAG routing boundaries, and node parameter contracts for FastGPT subsidy claim verification, with log-based fault localization.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Subsidy Claim Exception Tracing and Manual Review, FastGPT Workflow Orchestration, variables, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational Training Subsidy Applications: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: 幼儿园安全防护与应急演练的业务依据查询：知识库检�
 slug: /zh/industry/education-d001-c005-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园安全防护与应急演练｜知识检索·依据查询
-meta_description: 围绕幼儿园安全防护与应急演练的业务依据查询，说明知识库检索与召回的配置前提与核对动作，结合安全隐患排查表、应急预案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园安全防护与：知识库召回实操
+meta_description: 针对幼儿园安全防护与应急演练业务依据查询，剖析多源单据冲突与脏数据痛点，详解FastGPT检索链参数权衡与日志排障验证，保障召回精准与合规。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园安全防护与应急演练, 业务依据查询, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 幼儿园安全防护与应急演练的业务依据查询：知识库检索与召回

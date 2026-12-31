@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c062-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 广告营销营销内容的向量模型与索引
-meta_description: 广告营销营销内容的向量模型与索引：广告营销营销内容的向量模型与索引，涵盖配置与验证建议
-keywords: 广告营销、营销内容与获客、向量模型与索引
+meta_title: 广告营销营销内容获客：FastGPT向量索引
+meta_description: 拆解投放报表、监测API、竞品素材库与平台规则文档的字段口径冲突，结合FastGPT分块、双库映射与训练队列状态权衡，给出索引重建盲区与召回排障核验路径。
+keywords: FastGPT, 广告营销, 营销内容与获客, FastGPT向量索引, MONGODB_URI, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

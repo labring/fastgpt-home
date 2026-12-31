@@ -3,10 +3,11 @@ title: Citations and Source Traceability for School Safety Inspections and Incid
 slug: /en/industry/education-d005-c016-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Citations | Versions
-meta_description: Campus Safety: review citations for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for School Safety Records
+meta_description: Covers FastGPT citation traceability for School Safety Hazard Records, detailing similarity constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Hazard Records, FastGPT Citation Traceability, similarity, quoteList, enterprise RAG
 ---
 
 # Citations and Source Traceability for School Safety Inspections and Incident Reporting: Maintain Document Versions and Changes

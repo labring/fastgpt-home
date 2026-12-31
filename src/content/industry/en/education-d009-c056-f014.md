@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Teacher Qualification Exams and C
 slug: /en/industry/education-d009-c056-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Model Setup | Multilingual
-meta_description: Teacher Qualifications: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Configuration for Multi-Source Teacher
+meta_description: FastGPT field conflicts and non-standard payload parsing across certification documents, five model role bindings, channel constraints under private deployment.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Source Teacher Certification Document Verification, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Teacher Qualification Exams and Certification: Handle Multilingual Materials and Terminology

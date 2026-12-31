@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c042-f011
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Brand Agency Operation
-meta_description: Document Parsing and Chunking for Brand Agency Operation Research Knowledge Base Construction
+meta_title: FastGPT Document Chunking for Brand Operations Investment
+meta_description: Production-grade FastGPT architecture guide covering non-standard multi-source research document parsing, chunking trade-offs, three-state index state.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Brand Operations Investment Research Knowledge Bases, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Brand Agency Operation Research Knowledge Base Construction

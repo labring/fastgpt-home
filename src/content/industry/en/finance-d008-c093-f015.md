@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c093-f015
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Game Industry Intelligent Due
-meta_description: Deployment and Upgrade for Game Industry Intelligent Due Diligence Reports
+meta_title: FastGPT Deployment and Upgrade Guide for Gaming
+meta_description: Production-grade FastGPT architecture guide for gaming due diligence: resolve heterogeneous document field conflicts, define private deployment dependency.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Gaming Intelligence Due Diligence Workflows, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Game Industry Intelligent Due Diligence Reports

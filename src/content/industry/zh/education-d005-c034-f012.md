@@ -3,10 +3,11 @@ title: 职业技能等级认定社会评价的资料版本与变更维护：文�
 slug: /zh/industry/education-d005-c034-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 职业技能等级认定社会评价｜文档解析·版本维护
-meta_description: 围绕职业技能等级认定社会评价的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合评价实施方案、考生报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业技能等级认定：文档解析分块实操
+meta_description: 针对评价实施方案、报名表、派遣表与证书上报表的跨表冲突与非标格式，剖析FastGPT分块参数与三态索引机制，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业技能等级认定社会评价, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 职业技能等级认定社会评价的资料版本与变更维护：文档解析与分块

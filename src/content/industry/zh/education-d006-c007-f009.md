@@ -3,10 +3,11 @@ title: 中小学学籍建立与异动的进度记录与统计核对：工具调�
 slug: /zh/industry/education-d006-c007-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学学籍建立与异动｜工具调用·进度核对
-meta_description: 围绕中小学学籍建立与异动的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合学籍档案、转学申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学籍异动进度核对：FastGPT工具调用与插件参数锁死
+meta_description: 学籍档案与转学申请跨系统核对易因脏数据误触发工具调用。本文剖析FastGPT必填参数与追问策略、OpenSandbox沙盒边界，并给出日志报文定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学学籍建立与异动, 进度记录与统计核对, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 中小学学籍建立与异动的进度记录与统计核对：工具调用与插件

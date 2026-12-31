@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c107-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电力智能尽调报告的知识库检索与召回
-meta_description: 电力智能尽调报告的知识库检索与召回：电力智能尽调报告的知识库检索与召回，涵盖配置与验证建议
-keywords: 电力、智能尽调报告、知识库检索与召回
+meta_title: 电力智能尽调报告：FastGPT知识库召回
+meta_description: 围绕调度日志、交易成交单、运维台账与政策研报，解析FastGPT混合检索、重排阈值、引用预算在电力尽调中的冲突治理、私有化集成与报文排障方法，详解知识库检索与召回参数约束与日志核验路径。
+keywords: FastGPT, 电力, 智能尽调报告, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

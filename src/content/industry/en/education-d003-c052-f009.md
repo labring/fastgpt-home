@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for College Admissions and Application Placement: 
 slug: /en/industry/education-d003-c052-f009
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Tool Calls | Intake
-meta_description: College Admissions: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling and Plugins for Admissions
+meta_description: FastGPT tool calling for admissions Q&A: mandatory parameter locks, follow-up strategies, sandbox constraints, and cross-system verification to prevent.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Q&A, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for College Admissions and Application Placement: Handle Questions and Collect Missing Information

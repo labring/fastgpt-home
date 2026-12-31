@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的授权访问与对外�
 slug: /zh/industry/education-d008-c036-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜接口调用·授权访问
-meta_description: 围绕专业技术人员职业资格考试报名审核的授权访问与对外服务，说明HTTP 接口与外部系统的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：HTTP接口集成实操
+meta_description: 聚焦报名表、学历证明与工作年限证明跨源核对，剖析FastGPT工作流HTTP节点参数绑定、假成功识别与分页幂等，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 授权访问与对外服务, FastGPTHTTP接口集成, responseData, variables
 ---
 
 # 专业技术人员职业资格考试报名审核的授权访问与对外服务：HTT

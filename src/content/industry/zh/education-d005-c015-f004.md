@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的资料版本与变更维护：向�
 slug: /zh/industry/education-d005-c015-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜向量索引·版本维护
-meta_description: 围绕中小学心理健康筛查与转介的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学心理健康筛查与转介：资料版本变更向量索引
+meta_description: 聚焦心理筛查方案、访谈记录与转介单的版本变更维护，剖析FastGPT向量模型切换与索引重建中的参数权衡、窗口期盲区及日志排障路径，保障风险学生识别与隐私合规。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 资料版本与变更维护, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 中小学心理健康筛查与转介的资料版本与变更维护：向量模型与索引

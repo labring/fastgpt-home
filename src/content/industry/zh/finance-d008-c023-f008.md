@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c023-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 军工电子智能尽调报告的工具调用与插件
-meta_description: 军工电子智能尽调报告的工具调用与插件：军工电子智能尽调报告的工具调用与插件，涵盖配置与验证建议
-keywords: 军工电子、智能尽调报告、工具调用与插件
+meta_title: 军工电子智能尽调报告：FastGPT工具调用插件
+meta_description: 解析军工公告、财报、元器件参数与招投标文件的跨表冲突，结合FastGPT工具调用、动态鉴权与沙盒插件权衡，给出日志定位与回归验证方法。
+keywords: FastGPT, 军工电子, 智能尽调报告, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 国家重点研发计划项目申报的异常追溯与人工复核：多�
 slug: /zh/industry/education-d007-c057-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 国家重点研发计划项目申报｜多轮对话·异常追溯
-meta_description: 围绕国家重点研发计划项目申报的异常追溯与人工复核，说明多轮对话与提示词的配置前提与核对动作，结合项目申报书、预算申报书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国家重点研发计划：多轮对话编排实操
+meta_description: 拆解申报书预算表跨页表头与合作协议印章冲突，剖析FastGPT记忆轮数截取与variables主键固化权衡，给出多轮核对日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国家重点研发计划项目申报, 异常追溯与人工复核, FastGPT多轮对话编排, messages, chatId
 ---
 
 # 国家重点研发计划项目申报的异常追溯与人工复核：多轮对话

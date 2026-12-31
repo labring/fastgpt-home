@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c085-f015
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Cement Financing Daily Reports
-meta_description: Deployment and Upgrade for Cement Financing Daily Reports
+meta_title: FastGPT Deployment and Upgrade Guide for Cement Industry
+meta_description: Covers FastGPT deployment & upgrades in enterprise workloads, detailing OpenSandbox constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cement Industry Daily Financing Reports, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Cement Financing Daily Reports

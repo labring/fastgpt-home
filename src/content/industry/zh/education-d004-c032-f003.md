@@ -3,10 +3,11 @@ title: 技工院校学制教育管理的材料起草与责任交接：分享与�
 slug: /zh/industry/education-d004-c032-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 技工院校学制教育管理｜分享嵌入·起草交接
-meta_description: 围绕技工院校学制教育管理的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合学籍注册表、教学计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT技工院校学制教育管理：材料起草责任分享与嵌入
+meta_description: 剖析学籍注册表与技能训练记录在免登录分享中的字段冲突，结合FastGPTshareId与customUid参数约束，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 技工院校学制教育管理, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 技工院校学制教育管理的材料起草与责任交接：分享与嵌入

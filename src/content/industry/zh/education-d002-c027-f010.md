@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的材料核对与差异定位：�
 slug: /zh/industry/education-d002-c027-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜引用溯源·材料核对
-meta_description: 围绕高校就业签约与毕业去向统计的材料核对与差异定位，说明引用来源与溯源的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校就业签约材料核对与引用溯源：FastGPT参数权衡与排障
+meta_description: 针对就业协议书、去向登记表等异构单据核对，剖析FastGPT引用数组输出机制与quoteMaxToken、limit的制约关系，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 材料核对与差异定位, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 高校就业签约与毕业去向统计的材料核对与差异定位：引用溯源

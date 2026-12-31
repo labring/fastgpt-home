@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c005-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 个护用品研报检索的工具调用与插件
-meta_description: 个护用品研报检索的工具调用与插件：个护用品研报检索的工具调用与插件，涵盖配置与验证建议
-keywords: 个护用品、研报检索与问答、工具调用与插件
+meta_title: 个护用品研报检索问答：FastGPT工具调用插件
+meta_description: 拆解备案文档、供应商白皮书、电商评价与检测报告的字段冲突，说明FastGPT工具必填、鉴权变量、沙盒额度的权衡及日志排障方法，详解工具调用与插件参数约束与日志核验路径。
+keywords: FastGPT, 个护用品, 研报检索与问答, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

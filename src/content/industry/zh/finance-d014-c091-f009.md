@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c091-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 消费建材财报分析的引用来源与溯源
-meta_description: 消费建材财报分析的引用来源与溯源：消费建材财报分析的引用来源与溯源，涵盖配置与验证建议
-keywords: 消费建材、财报分析与报告生成、引用来源与溯源
+meta_title: 消费建材财报分析报告生成：FastGPT引用溯源
+meta_description: 围绕协会周报、年报季报、经销商台账与出厂价通知单，拆解型号混写、印章遮挡、政策时效及库存时序冲突，结合 FastGPT 引用数组、token 裁剪与条数配比建立可核验链路。
+keywords: FastGPT, 消费建材, 财报分析与报告生成, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

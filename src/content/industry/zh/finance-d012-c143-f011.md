@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c143-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 软件开发营销内容的文档解析与分块
-meta_description: 软件开发营销内容的文档解析与分块：软件开发营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 软件开发、营销内容与获客、文档解析与分块
+meta_title: 软件开发营销文档解析分块与FastGPT金融投研落地
+meta_description: 面向投研平台代码提交、架构稿、Issue与依赖日志的多源异构解析，厘清FastGPT分块参数、三态索引边界及过期条款、版本冲突的排障核验路径。
+keywords: FastGPT, 软件开发, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

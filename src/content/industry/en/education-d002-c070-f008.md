@@ -3,10 +3,11 @@ title: Workflow Orchestration for Academic Journal Business Partnerships: Compar
 slug: /en/industry/education-d002-c070-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Workflows | Checks
-meta_description: Journal Partnerships: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Journal Business
+meta_description: FastGPT DAG workflows for journal cooperation material verification: cross-table field conflicts, variable type contracts, branch routing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Business Cooperation Material Verification and Discrepancy, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Academic Journal Business Partnerships: Compare Documents and Locate Differences

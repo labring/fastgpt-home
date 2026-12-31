@@ -3,10 +3,11 @@ title: Workflow Orchestration for New Employee Onboarding and Training: Handle M
 slug: /en/industry/education-d009-c040-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Workflows | Multilingual
-meta_description: Employee Onboarding: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Onboarding Workflow Architecture Guide
+meta_description: Architecture guide for FastGPT onboarding workflows: attachment parsing, multilingual terminology mapping, mandatory-course validation, and node-level log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Onboarding Training, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for New Employee Onboarding and Training: Handle Multilingual Materials and Terminology

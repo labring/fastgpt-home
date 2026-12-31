@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten and Family Communication: Manage 
 slug: /en/industry/education-d008-c004-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Workflows | Access
-meta_description: Family Communication: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Home-School Communication
+meta_description: FastGPT workflow orchestration for kindergarten home-school communication: field conflicts, type contract drift, DAG validation, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten and Family Communication: Manage Authorized Access and External Services

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c028-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Dialogue Logging and Audit for Thermal Coal Investment
-meta_description: Dialogue Logging and Audit for Thermal Coal Investment Research Knowledge Base Construction
+meta_title: FastGPT Chat Log Auditing for Thermal Coal Research
+meta_description: Covers FastGPT chat log auditing for Thermal Coal Research Knowledge Bases, detailing chatId constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Thermal Coal Research Knowledge Bases, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Dialogue Logging and Audit for Thermal Coal Investment Research Knowledge Base Construction

@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Laboratory Hazardous Chemical Pur
 slug: /en/industry/education-d009-c065-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | Model Setup | Multilingual
-meta_description: Lab Chemicals: review model setup for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Model Integration for Lab Chemical Procurement
+meta_description: Model binding, parameter constraints, and runtime verification for FastGPT deployments handling multilingual hazardous chemical procurement requests.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Hazardous Chemical Procurement and Ledger Reconciliation, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Laboratory Hazardous Chemical Purchasing and Records: Handle Multilingual Materials and Terminology

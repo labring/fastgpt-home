@@ -3,10 +3,11 @@ title: Workflow Orchestration for Training Provider Admissions and Inquiry Follo
 slug: /en/industry/education-d008-c043-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Workflows | Access
-meta_description: Training Admissions: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Enrollment Conversion
+meta_description: Deterministic branch routing, variables type contracts, and DAG validation for FastGPT enrollment consultation workflows, with log-level fault localization.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Consultation Conversion, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Training Provider Admissions and Inquiry Follow-Up: Manage Authorized Access and External Services

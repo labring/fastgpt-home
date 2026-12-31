@@ -3,10 +3,11 @@ title: Workflow Orchestration for Teacher Qualification Exams and Certification:
 slug: /en/industry/education-d002-c056-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Workflows | Checks
-meta_description: Teacher Qualifications: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Teacher Certification
+meta_description: Cross-document field conflicts, DAG suspend-resume semantics, variable type contracts, and runtime log assertions for FastGPT teacher certification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Material Verification, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Teacher Qualification Exams and Certification: Compare Documents and Locate Differences

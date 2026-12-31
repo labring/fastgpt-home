@@ -3,10 +3,11 @@ title: 继续教育学时认定的多语资料与术语处理：工作流编排
 slug: /zh/industry/education-d009-c038-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 继续教育学时认定｜工作流·多语术语
-meta_description: 围绕继续教育学时认定的多语资料与术语处理，说明工作流编排的配置前提与核对动作，结合课程备案表、学习证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 继续教育学时认定多语资料术语处理：FastGPT工作流编排
+meta_description: 聚焦课程备案表与学习证明的跨表冲突，拆解FastGPT工作流中variables类型契约与selectResult分支路由的工程权衡，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 继续教育学时认定, 多语资料与术语处理, FastGPT工作流编排, selectResult, variables
 ---
 
 # 继续教育学时认定的多语资料与术语处理：工作流编排

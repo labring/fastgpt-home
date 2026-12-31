@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Corporate Sales and Product Training: Coordi
 slug: /en/industry/education-d010-c042-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Retrieval | Operations
-meta_description: Sales Training: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Sales Training Retrieval: Deployment and Handover
+meta_description: Field conflicts and recall drift across sales training documents in FastGPT: multi-route merge, budget trimming, quoteList traceability.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Corporate Sales and Product Training: Coordinate Operations and Application Handover

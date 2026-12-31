@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的材料起草与责任交接：�
 slug: /zh/industry/education-d004-c048-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜分享嵌入·起草交接
-meta_description: 围绕中外合作办学机构设立与年报的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中外合作办学机构：分享与嵌入实操
+meta_description: 聚焦设立申请书与年报材料起草，剖析FastGPT免登录分享与iframe嵌入在资质核验、协议冲突中的参数权衡，给出日志定位与回归验证方法，详解分享与嵌入参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 中外合作办学机构设立与年报的材料起草与责任交接：分享与嵌入

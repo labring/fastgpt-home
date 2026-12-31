@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c132-f005
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompting for Computer Equipment
-meta_description: Multi-turn Dialogue and Prompting for Computer Equipment Financial Report Analysis
+meta_title: FastGPT Multi-Turn Prompts for Computer Hardware
+meta_description: Production-grade FastGPT architecture guide for computer hardware financial analysis: resolve model identifier conflicts, configure memory truncation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Computer Hardware Financial Analysis on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompting for Computer Equipment Financial Report Analysis

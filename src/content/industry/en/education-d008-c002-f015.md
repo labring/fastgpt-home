@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Kindergarten Play Activity Organization: Man
 slug: /en/industry/education-d008-c002-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Retrieval | Access
-meta_description: Kindergarten Play: review retrieval for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Kindergarten Game Records
+meta_description: Field-level filtering, multi-route recall, and rerank trade-offs for heterogeneous kindergarten game activity documents in FastGPT, with log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game Activity Records, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Kindergarten Play Activity Organization: Manage Authorized Access and External Services

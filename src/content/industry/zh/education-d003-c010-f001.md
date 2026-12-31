@@ -3,10 +3,11 @@ title: 中小学课程表与课后服务排课的问答受理与缺项补问：H
 slug: /zh/industry/education-d003-c010-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学课程表与课后服务排课｜接口调用·缺项补问
-meta_description: 围绕中小学课程表与课后服务排课的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合总课表、教师任课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学课程表与课：HTTP接口集成实操
+meta_description: 聚焦总课表与课后服务项目表跨源核对，拆解FastGPT工作流HTTP节点在variables绑定、responseData假成功识别与分页幂等上的参数权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学课程表与课后服务排课, 问答受理与缺项补问, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 中小学课程表与课后服务排课的问答受理与缺项补问：HTTP 接

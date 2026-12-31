@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的进度记录与统计核对：对�
 slug: /zh/industry/education-d006-c029-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜会话记录·进度核对
-meta_description: 围绕职业院校人才培养方案制定的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校人才培养：对话日志审计实操
+meta_description: 聚焦人才培养方案制定中岗位能力与课程映射的核对痛点，剖析FastGPT对话日志接口的chatId分页、total语义与detail溯源机制，给出日志库拆分与报文核验的工程排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 进度记录与统计核对, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 职业院校人才培养方案制定的进度记录与统计核对：对话日志与审计

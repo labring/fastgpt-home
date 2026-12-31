@@ -3,10 +3,11 @@ title: Forms and User Interaction for Exam Organization and Misconduct Handling:
 slug: /en/industry/education-d007-c039-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Forms | Review
-meta_description: Exam Administration: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Exam Violation Traceability: Forms and Interaction
+meta_description: FastGPT form interaction for exam violation handling: cross-table field conflicts, formInputResult validation, variables isolation, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Operations and Violation Handling, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Exam Organization and Misconduct Handling: Trace Exceptions and Review Results

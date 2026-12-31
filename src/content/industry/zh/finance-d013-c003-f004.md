@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c003-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专业连锁融资日报的向量模型与索引
-meta_description: 专业连锁融资日报的向量模型与索引：专业连锁融资日报的向量模型与索引，涵盖配置与验证建议
-keywords: 专业连锁、融资日报、向量模型与索引
+meta_title: 专业连锁融资日报：FastGPT向量索引
+meta_description: 面向门店报表、补货单、会员流水与商圈调研的字段错位、单位混用和版本冲突，剖析FastGPT在PG_URL与defaultToken上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 专业连锁, 融资日报, FastGPT向量索引, PG_URL, defaultToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

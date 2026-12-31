@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c034-2
 page_type: 行业作业环节页
 article_section: 信托
 is_part_of: FastGPT 技术中心
-meta_title: 慈善信托的核验拨款、票据和项目执行证据：哪一部分能交给系统
-meta_description: 慈善信托的核验拨款、票据和项目执行证据：哪一部分能交给系统：慈善信托的核验拨款、票据和项目执行证据：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 慈善信托、信托、环节2
+meta_title: FastGPT慈善信托：核验拨款、票工作流编排
+meta_description: 解析慈善信托核验拨款、票据与项目执行证据中的跨表字段冲突与脏数据，给出FastGPT DAG工作流在确定性路由、variables契约与交互挂起恢复上的工程权衡及日志排障路径。
+keywords: FastGPT, 慈善信托, 核验拨款、票据和项目执行证据, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

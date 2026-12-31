@@ -3,10 +3,11 @@ title: 企业新员工入职培训的材料起草与责任交接：分享与嵌�
 slug: /zh/industry/education-d004-c040-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 企业新员工入职培训｜分享嵌入·起草交接
-meta_description: 围绕企业新员工入职培训的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合入职培训计划、课程签到表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业新员工入职培训材料起草责任交接：FastGPT分享与嵌入
+meta_description: 聚焦入职培训计划、签到表与试用期评估表跨单据冲突，剖析FastGPT分享链接的shareId、customUid与detail参数在免登录嵌入下的权限与QPM权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业新员工入职培训, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 企业新员工入职培训的材料起草与责任交接：分享与嵌入

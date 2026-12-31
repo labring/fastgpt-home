@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c154-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 饰品融资日报的模型接入与配置
-meta_description: 饰品融资日报的模型接入与配置：饰品融资日报的模型接入与配置，涵盖配置与验证建议。
-keywords: 饰品、融资日报、模型接入与配置
+meta_title: 饰品融资日报：FastGPT模型接入配置
+meta_description: 围绕供应商报价、新品公告、电商SKU与专利文档，拆解FastGPT五类模型绑定、上下文参数、向量重建及日志报文核验方法，详解模型接入与配置参数约束与日志核验路径。
+keywords: FastGPT, 饰品, 融资日报, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

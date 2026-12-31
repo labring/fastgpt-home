@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c148-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 酒店餐饮财报分析的知识库检索与召回
-meta_description: 酒店餐饮财报分析的知识库检索与召回：酒店餐饮财报分析的知识库检索与召回，涵盖配置与验证建议
-keywords: 酒店餐饮、财报分析与报告生成、知识库检索与召回
+meta_title: 酒店餐饮财报分析报告生成：FastGPT知识库召回
+meta_description: 围绕门店台账、客流报表、供应商报价单与政策文件的脏数据冲突，拆解FastGPT混合检索、重排阈值与引用预算权衡，给出日志排障与回归验证方法。
+keywords: FastGPT, 酒店餐饮, 财报分析与报告生成, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

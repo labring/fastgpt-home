@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Academic Journal Business Partnerships: Trac
 slug: /en/industry/education-d006-c070-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Retrieval | Progress
-meta_description: Journal Partnerships: review retrieval for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Journal Cooperation Audits
+meta_description: Field conflicts, temporal versioning, and recall budget trade-offs in FastGPT knowledge base retrieval for journal operating cooperation compliance.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Operating Cooperation Compliance, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Academic Journal Business Partnerships: Track Progress and Check Statistics

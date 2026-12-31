@@ -3,10 +3,11 @@ title: 培训机构教务排课与消课的资料版本与变更维护：定时�
 slug: /zh/industry/education-d005-c044-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构教务排课与消课｜任务触发·版本维护
-meta_description: 围绕培训机构教务排课与消课的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合课表、消课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT培训机构教务排课与消课：资料版本变更定时工作流
+meta_description: 聚焦课表、消课记录与课酬表的版本变更维护，剖析FastGPT定时触发与工具终止链路的参数权衡，给出批次幂等校验与日志排障的实测核验路径，详解定时任务与自动化参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构教务排课与消课, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 培训机构教务排课与消课的资料版本与变更维护：定时任务与自动化

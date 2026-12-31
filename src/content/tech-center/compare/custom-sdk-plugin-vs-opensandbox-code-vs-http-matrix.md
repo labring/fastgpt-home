@@ -9,6 +9,7 @@ meta_description: FastGPT插件v1.3.1可将私有SDK封装为系统工具或团�
 delivery_metadata: {"source_front_matter":{"task_id":"W23-matrix-04","article_id":"W23-matrix-04-zh","language":"zh","content_type":"matrix","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"custom-sdk-plugin-vs-opensandbox-code-vs-http-matrix","source_file":"决策矩阵-W23/中文/W23-matrix-04-zh.md","sha256":"a583fb9e87efe96509f00fb4e1f4031587f2aa1f63add577c14113b00cab4257","meta_title":"FastGPT系统工具插件与沙盒开发边界对照","meta_description":"FastGPT插件v1.3.1可将私有SDK封装为系统工具或团队插件，选型需先判定内网REST API稳定性，再判断代码是否无状态及是否需要持久工作区。","suggested_path":"/guide/custom-sdk-plugin-vs-opensandbox-code-vs-http-matrix","length":"1368","length_unit":"叙述汉字"},"editorial_notes":["**来源说明**：本文《FastGPT自定义系统工具插件、代码运行沙盒与Agent OpenSandbox及HTTP节点的开发边界对照》依据 FastGPT v4.18.3 对应官方文档及官方发布资料于 2026-12-21 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, fastgpt-plugin系统工具, 代码运行沙盒, OpenSandbox, HTTP请求节点, AI工作流集成
 ---
 
 # FastGPT自定义系统工具插件、代码运行沙盒与Agent OpenSandbox及HTTP节点的开发边界对照

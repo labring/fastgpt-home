@@ -3,10 +3,11 @@ title: Vector Models and Indexes for School Timetables and After-School Scheduli
 slug: /en/industry/education-d009-c010-f004
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Vector Indexes | Multilingual
-meta_description: School Timetables: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Multilingual Scheduling Corpora
+meta_description: Covers FastGPT vector indexing in enterprise workloads, detailing defaultToken constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Curriculum and After-School Scheduling Corpora, FastGPT Vector Indexing, defaultToken, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for School Timetables and After-School Scheduling: Handle Multilingual Materials and Terminology

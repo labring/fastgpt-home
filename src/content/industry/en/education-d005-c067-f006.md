@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Peer Review Organization: Maintain Doc
 slug: /en/industry/education-d005-c067-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Automation | Versions
-meta_description: Peer Review: review automation for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Scheduled Review Pipelines: Version Control
+meta_description: Cross-system timing skew and heterogeneous review payloads break document versioning. FastGPT scheduler, tool termination node, variables idempotency.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Organizations, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Peer Review Organization: Maintain Document Versions and Changes

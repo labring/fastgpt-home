@@ -3,10 +3,11 @@ title: 现代学徒制与订单班管理的部署运维与应用交接：引用�
 slug: /zh/industry/education-d010-c031-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 现代学徒制与订单班管理｜引用溯源·运维交接
-meta_description: 围绕现代学徒制与订单班管理的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合校企合作协议、订单班培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT现代学徒制与订单班管理：部署运维应用引用溯源
+meta_description: 聚焦校企合作协议与师傅带徒记录的多源异构痛点，剖析FastGPT检索节点quoteList空数组与quoteMaxToken裁剪的工程权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 现代学徒制与订单班管理, 部署运维与应用交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 现代学徒制与订单班管理的部署运维与应用交接：引用来源与溯源

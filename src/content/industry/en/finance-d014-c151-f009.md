@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c151-f009
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Railway and Highway
-meta_description: Citation Source and Traceability for Railway and Highway Financial Report Analysis
+meta_title: FastGPT Citation Traceability for Railway and Highway
+meta_description: Production-grade FastGPT architecture guide for railway and highway financial analysis, covering cross-source data drift, citation array output boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Railway and Highway Financial Analysis Workflows, FastGPT Citation Traceability, detail, responseData, enterprise RAG
 ---
 
 # Citation Source and Traceability for Railway and Highway Financial Report Analysis

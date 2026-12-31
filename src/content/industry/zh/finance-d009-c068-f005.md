@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c068-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 投资平台研报检索的多轮对话与提示词
-meta_description: 投资平台研报检索的多轮对话与提示词：投资平台研报检索的多轮对话与提示词，涵盖配置与验证建议
-keywords: 投资平台、研报检索与问答、多轮对话与提示词
+meta_title: 投资平台研报检索问答：FastGPT多轮对话编排
+meta_description: 围绕研报、定期报告、统计数据集与即时点评的跨源字段冲突，拆解FastGPT记忆截取、变量固化与提示词装配的参数权衡，并给出日志排障与回归核验路径。
+keywords: FastGPT, 投资平台, 研报检索与问答, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

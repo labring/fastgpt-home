@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c052-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 多元控股财报分析的工作流编排
-meta_description: 多元控股财报分析的工作流编排：多元控股财报分析的工作流编排，涵盖配置与验证建议。
-keywords: 多元控股、财报分析与报告生成、工作流编排
+meta_title: 多元控股财报分析报告生成：FastGPT工作流编排
+meta_description: 围绕子公司财报、合并报表、监管批复与行业研报，拆解FastGPT DAG编排中的变量契约、交互挂起、分支路由权衡及日志排障回归方法。
+keywords: FastGPT, 多元控股, 财报分析与报告生成, FastGPT工作流编排, nodeId, variables
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

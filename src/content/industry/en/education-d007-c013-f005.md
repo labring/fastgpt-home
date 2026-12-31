@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for School Teacher Training Credits: 
 slug: /en/industry/education-d007-c013-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Conversation | Review
-meta_description: Teacher Credits: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Credit Anomaly Tracing: Multi-Turn Dialogue Design
+meta_description: Field-level conflict tracing across credit recognition forms and rosters, memory-window truncation and variables pinning in FastGPT, component constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Teacher Training, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for School Teacher Training Credits: Trace Exceptions and Review Results

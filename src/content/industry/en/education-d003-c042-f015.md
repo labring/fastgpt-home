@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Corporate Sales and Product Training: Handle
 slug: /en/industry/education-d003-c042-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Retrieval | Intake
-meta_description: Sales Training: review retrieval for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval Architecture for Sales Training QA
+meta_description: Field conflicts and retrieval noise across product manuals, sales scripts, and exam banks; FastGPT recall parameters, private deployment boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training QA Intake and, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Corporate Sales and Product Training: Handle Questions and Collect Missing Information

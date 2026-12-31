@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c033-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化纤财报分析的知识库检索与召回
-meta_description: 化纤财报分析的知识库检索与召回：化纤财报分析的知识库检索与召回，涵盖配置与验证建议
-keywords: 化纤、财报分析与报告生成、知识库检索与召回
+meta_title: 化纤财报分析报告生成：FastGPT知识库召回
+meta_description: 围绕协会统计、现货报价、研报长文本与库存CSV，拆解化纤财报多源口径冲突下FastGPT检索模式、阈值、重排与引用预算的权衡及日志排障。
+keywords: FastGPT, 化纤, 财报分析与报告生成, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

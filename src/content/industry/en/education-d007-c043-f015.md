@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Training Provider Admissions and Inquiry Fol
 slug: /en/industry/education-d007-c043-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Retrieval | Review
-meta_description: Training Admissions: review retrieval for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Enrollment Anomaly Tracing
+meta_description: FastGPT field conflicts across enrollment documents, multi-route recall with searchMode, similarity, limit, and quoteMaxToken trade-offs, plus log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Training-Institution Enrollment Conversion, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Training Provider Admissions and Inquiry Follow-Up: Trace Exceptions and Review Results

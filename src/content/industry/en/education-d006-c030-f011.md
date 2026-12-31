@@ -3,10 +3,11 @@ title: Database Connections and Operations for Vocational School Student Interns
 slug: /en/industry/education-d006-c030-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Databases | Progress
-meta_description: Student Internships: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Database & Ops for Internship Record Progress
+meta_description: Cross-table field conflicts in scanned internship agreements and daily logs, FastGPT connection pool and backup lock trade-offs, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Internship Record Progress Tracking and Statistical Reconciliation, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Vocational School Student Internships: Track Progress and Check Statistics

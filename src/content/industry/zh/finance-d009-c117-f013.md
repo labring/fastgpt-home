@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c117-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 纺织制造研报检索的知识库检索与召回
-meta_description: 纺织制造研报检索的知识库检索与召回：纺织制造研报检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 纺织制造、研报检索与问答、知识库检索与召回
+meta_title: 纺织制造研报检索问答：FastGPT知识库召回
+meta_description: 围绕联合会月报、海关报关单、纺企公告与现货报价，拆解跨页表头、编码口径冲突及时间错位下的 FastGPT 检索参数权衡、日志排障与回归核验。
+keywords: FastGPT, 纺织制造, 研报检索与问答, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

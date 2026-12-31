@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c026-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 出版研报检索的文档解析与分块
-meta_description: 出版研报检索的文档解析与分块：出版研报检索的文档解析与分块，涵盖配置与验证建议。
-keywords: 出版、研报检索与问答、文档解析与分块
+meta_title: 出版研报检索问答：FastGPT文档解析分块
+meta_description: 围绕行业专著、期刊、公开投研出版物与内部研究资料，解析跨页表头、ISBN错配、引用冲突等问题，结合FastGPT分块参数、三态索引与日志核验给出落地方案。
+keywords: FastGPT, 出版, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

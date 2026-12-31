@@ -3,10 +3,11 @@ title: Context and Token Budgets for Sino-Foreign Education Establishment and An
 slug: /en/industry/education-d002-c048-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Context & Tokens | Checks
-meta_description: Joint Education: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context & Token Budget for Sino-Foreign Cooperative
+meta_description: Covers FastGPT context & token budget in enterprise workloads, detailing quoteMaxToken constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Institutions, FastGPT Context & Token Budget, quoteMaxToken, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for Sino-Foreign Education Establishment and Annual Reports: Compare Documents and Locate Differences

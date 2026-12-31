@@ -3,10 +3,11 @@ title: Forms and User Interaction for School Admissions and Enrollment Organizat
 slug: /en/industry/education-d007-c008-f016
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Forms | Review
-meta_description: School Admissions: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Admissions Forms: Exception Tracing and Review
+meta_description: Covers FastGPT interactive form nodes for K-12 Admissions Workflows, detailing formInput constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Admissions Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for School Admissions and Enrollment Organization: Trace Exceptions and Review Results

@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c055-3
 page_type: 行业作业环节页
 article_section: 银行信贷
 is_part_of: FastGPT 技术中心
-meta_title: 银团贷款的核算提款、本息和各参加行份额并处理通知：哪一部分能交给系统
-meta_description: 银团贷款的核算提款、本息和各参加行份额并处理通知：哪一部分能交给系统：银团贷款的核算提款、本息和各参加行份额并处理通知：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 银团贷款、银行信贷、环节3
+meta_title: FastGPT银团贷款：核算提款、本工作流编排
+meta_description: 拆解银团贷款提款通知、代理行台账与授信批复的字段冲突，剖析FastGPT工作流中variables契约，拆解variables与responseData参数权衡与运行日志排障闭环。
+keywords: FastGPT, 银团贷款, 核算提款、本息和各参加行份额并处理通知, FastGPT工作流编排, variables, responseData
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

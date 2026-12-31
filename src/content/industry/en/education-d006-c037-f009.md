@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Vocational Training Subsidy Applications: Trac
 slug: /en/industry/education-d006-c037-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Tool Calls | Progress
-meta_description: Training Subsidies: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calls for Subsidy Reconciliation Pipelines
+meta_description: Field conflicts and timing skew across training subsidy records, FastGPT tool-call constraints on required keys and dynamic auth, and packet-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Reconciliation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Vocational Training Subsidy Applications: Track Progress and Check Statistics

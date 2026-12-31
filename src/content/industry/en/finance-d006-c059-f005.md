@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c059-f005
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Industrial
-meta_description: Multi-turn Dialogue and Prompt Engineering for Industrial Metals Investment Research Knowledge Base Construction
+meta_title: FastGPT Multi-Turn Orchestration for Industrial Metals
+meta_description: Production-grade FastGPT architecture for industrial metals research knowledge bases, covering heterogeneous document schema drift, multi-turn memory.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Metals Research Knowledge Bases, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Industrial Metals Investment Research Knowledge Base Construction

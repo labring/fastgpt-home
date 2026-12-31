@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c002-2
 page_type: 行业作业环节页
 article_section: 证券投行
 is_part_of: FastGPT 技术中心
-meta_title: IPO 保荐承销的把财务、法律、业务底稿与申报文件逐项勾稽：哪一部分能交给系统
-meta_description: IPO 保荐承销的把财务、法律、业务底稿与申报文件逐项勾稽：哪一部分能交给系统：IPO 保荐承销的把财务、法律、业务底稿与申报文件逐项勾稽：哪一部分能交给系统，涵盖配置与验证建议
-keywords: IPO 保荐承销、证券投行、环节2
+meta_title: IPO保荐承销底稿勾稽工作流编排与FastGPT参数边界
+meta_description: 拆解招股书与尽调底稿跨表字段冲突，剖析FastGPT工作流节点参数契约与交互挂起机制，给出日志报文级排障与回归验证路径，拆解variables与nodeId参数权衡与运行日志排障闭环。
+keywords: FastGPT, IPO 保荐承销, 把财务、法律、业务底稿与申报文件逐项勾稽, FastGPT工作流编排, variables, nodeId
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

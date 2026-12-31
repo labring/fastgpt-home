@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c132-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 计算机设备营销内容的工作流编排
-meta_description: 计算机设备营销内容的工作流编排：计算机设备营销内容的工作流编排，涵盖配置与验证建议
-keywords: 计算机设备、营销内容与获客、工作流编排
+meta_title: 计算机设备营销内容获客：FastGPT工作流编排
+meta_description: 围绕原厂规格、第三方测试、固件日志与标准文件，拆解型号、制程、功耗冲突在FastGPT DAG中的变量契约、交互分支与排障回归方法。
+keywords: FastGPT, 计算机设备, 营销内容与获客, FastGPT工作流编排, selectResult, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

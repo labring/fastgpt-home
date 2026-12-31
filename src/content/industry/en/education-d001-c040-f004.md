@@ -3,10 +3,11 @@ title: Vector Models and Indexes for New Employee Onboarding and Training: Find 
 slug: /en/industry/education-d001-c040-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Vector Indexes | Evidence
-meta_description: Employee Onboarding: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Onboarding Evidence
+meta_description: Field conflicts across onboarding documents, chunk granularity and multi-vector mapping trade-offs, index state gates, and regression checks for FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Training Evidence Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for New Employee Onboarding and Training: Find Supporting Evidence

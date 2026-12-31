@@ -3,10 +3,11 @@ title: Sharing and Embedding for Vocational School Student Internships: Manage A
 slug: /en/industry/education-d008-c030-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Sharing & Embeds | Access
-meta_description: Student Internships: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Sharing and Embedding for Internship Management
+meta_description: Cross-table field conflicts in internship agreements and logs, FastGPT shareId and customUid callback constraints, and runtime verification for embedded.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Management, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Vocational School Student Internships: Manage Authorized Access and External Services

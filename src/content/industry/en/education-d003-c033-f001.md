@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational College Skills Competition Organization:
 slug: /en/industry/education-d003-c033-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | HTTP | Intake
-meta_description: Skills Competitions: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interfaces for Competition Q&A Intake
+meta_description: Cross-source reconciliation of competition rules and registration forms via FastGPT HTTP nodes: parameter constraints, follow-up decision matrix.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Q&A Intake and Missing-Field, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational College Skills Competition Organization: Handle Questions and Collect Missing Information

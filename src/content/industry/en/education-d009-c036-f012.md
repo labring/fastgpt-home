@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Professional Qualification Exam Applica
 slug: /en/industry/education-d009-c036-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Parsing | Multilingual
-meta_description: Professional Exams: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing Pipeline for Exam Registration Audits
+meta_description: Engineering guide to FastGPT document parsing for exam registration audits: cross-table field conflicts, chunking trade-offs, three-state flow.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration Audits, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Professional Qualification Exam Applications: Handle Multilingual Materials and Terminology

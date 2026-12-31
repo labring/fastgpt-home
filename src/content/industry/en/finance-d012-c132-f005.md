@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c132-f005
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Computer
-meta_description: Multi-turn Dialogue and Prompt Engineering for Computer Equipment Marketing Content
+meta_title: FastGPT Multi-Turn Prompts for Computer Hardware Marketing
+meta_description: Production FastGPT guidance for cross-source hardware document conflicts, context boundary tuning, runtime verification baselines, and regression testing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Computer Hardware Marketing Content, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Computer Equipment Marketing Content

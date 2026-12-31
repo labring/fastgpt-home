@@ -3,10 +3,11 @@ title: Database Connections and Operations for Self-Study Exam Records and Gradu
 slug: /en/industry/education-d010-c054-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Databases | Operations
-meta_description: Self-Study Exams: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Database & Ops for Self-Taught Examination Records
+meta_description: Cross-document field conflicts in self-taught exam records, FastGPT storage topology, connection pool and vector index trade-offs, plus log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Taught Examination Records and Graduation Audit, FastGPT Database & Ops, DB_MAX_LINK, vectorRecallConcurrency, enterprise RAG
 ---
 
 # Database Connections and Operations for Self-Study Exam Records and Graduation Review: Coordinate Operations and Application Handover

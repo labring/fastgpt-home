@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c026-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 出版智能尽调报告的知识库检索与召回
-meta_description: 出版智能尽调报告的知识库检索与召回：出版智能尽调报告的知识库检索与召回，涵盖配置与验证建议
-keywords: 出版、智能尽调报告、知识库检索与召回
+meta_title: 出版智能尽调报告：FastGPT知识库召回
+meta_description: 聚焦专著、期刊、公开投研出版物与内部研究资料，治理ISBN、版次、跨页表头和结论冲突，结合FastGPT检索模式、阈值、重排与引用预算完成排障验证。
+keywords: FastGPT, 出版, 智能尽调报告, FastGPT知识库召回, usingReRank, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

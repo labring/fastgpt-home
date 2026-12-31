@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c095-f015
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Thermal Industry Research Report
-meta_description: Deployment and Upgrade for Thermal Industry Research Report Retrieval
+meta_title: FastGPT Heat Research Retrieval Deployment & Upgrade Guide
+meta_description: Production-grade FastGPT architecture guide for heat research retrieval: covers unstructured data governance, private mirror orchestration, state storage.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Heat Research Report Retrieval on FastGPT, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Thermal Industry Research Report Retrieval

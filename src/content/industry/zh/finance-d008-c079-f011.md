@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c079-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 普钢智能尽调报告的文档解析与分块
-meta_description: 普钢智能尽调报告的文档解析与分块：普钢智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 普钢、智能尽调报告、文档解析与分块
+meta_title: 普钢智能尽调报告：FastGPT文档解析分块
+meta_description: 围绕交易所行情、协会供需报告、钢厂台账与贸易商报价单，梳理跨页表、印章遮挡、口径冲突下的FastGPT分块参数权衡、三态索引核验及故障回归方法。
+keywords: FastGPT, 普钢, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的问答受理与缺项补问：工�
 slug: /zh/industry/education-d003-c006-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜工作流·缺项补问
-meta_description: 围绕幼儿园办园行为与质量自评的问答受理与缺项补问，说明工作流编排的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园办园行为与：工作流编排实操
+meta_description: 围绕幼儿园办园行为与质量自评非标单据与跨表冲突，拆解FastGPT在工作流编排中的selectResult与formInputResult参数边界、内网权限控制及运行日志回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 问答受理与缺项补问, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 幼儿园办园行为与质量自评的问答受理与缺项补问：工作流编排

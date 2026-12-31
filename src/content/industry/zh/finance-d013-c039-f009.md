@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c039-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 厨卫电器融资日报的引用来源与溯源
-meta_description: 厨卫电器融资日报的引用来源与溯源：厨卫电器融资日报的引用来源与溯源，涵盖配置与验证建议
-keywords: 厨卫电器、融资日报、引用来源与溯源
+meta_title: 厨卫电器融资日报：FastGPT引用溯源
+meta_description: 围绕整机说明书、电商详情页、能效检测报告与元器件规格书，解析跨源参数冲突、废止版本和扫描件遮挡下的 FastGPT quoteList 溯源、参数权衡及日志回归。
+keywords: FastGPT, 厨卫电器, 融资日报, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

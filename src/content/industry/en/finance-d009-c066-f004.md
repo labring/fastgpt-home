@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c066-f004
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Building Engineering
-meta_description: Vector Models and Indexing for Building Engineering Research Report Retrieval
+meta_title: FastGPT Vector Indexing for Building Construction
+meta_description: Production FastGPT architecture guidance for construction engineering research retrieval: semantic distortion controls, chunking trade-offs, index state.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Building Construction Engineering Research Report Retrieval, FastGPT Vector Indexing, PG_URL, defaultToken, enterprise RAG
 ---
 
 # Vector Models and Indexing for Building Engineering Research Report Retrieval

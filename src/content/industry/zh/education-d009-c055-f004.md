@@ -3,10 +3,11 @@ title: 成人高考报名与录取管理的多语资料与术语处理：向量�
 slug: /zh/industry/education-d009-c055-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 成人高考报名与录取管理｜向量索引·多语术语
-meta_description: 围绕成人高考报名与录取管理的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合成人高考报名表、照顾加分材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 成人高考多语资料向量索引：FastGPT参数与排障
+meta_description: 聚焦成人高考报名表、加分材料与录取名册的多语术语处理，剖析FastGPT分块参数与多向量映射的召回精度权衡，给出索引重建窗口期盲区与日志排障的工程验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成人高考报名与录取管理, 多语资料与术语处理, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 成人高考报名与录取管理的多语资料与术语处理：向量模型与索引

@@ -3,10 +3,11 @@ title: 职业培训补贴申领的问答受理与缺项补问：工具调用与�
 slug: /zh/industry/education-d003-c037-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 职业培训补贴申领｜工具调用·缺项补问
-meta_description: 围绕职业培训补贴申领的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合培训开班备案、签到记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业培训补贴申领问答受理缺项补问：FastGPT工具调用插件
+meta_description: 针对职业培训补贴申领中开班备案、签到记录、结业考核表与补贴申请表的多源核验，剖析FastGPT工具调用节点在必填主键追问、工具描述撞车抑制与沙盒插件超时边界上的参数权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业培训补贴申领, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 职业培训补贴申领的问答受理与缺项补问：工具调用与插件

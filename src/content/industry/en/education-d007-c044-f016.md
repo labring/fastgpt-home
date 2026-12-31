@@ -3,10 +3,11 @@ title: Forms and User Interaction for Training Provider Scheduling and Lesson Re
 slug: /en/industry/education-d007-c044-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Forms | Review
-meta_description: Training Schedules: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input for Scheduling Reconciliation
+meta_description: FastGPT formInput node suspends workflows for manual review of cross-table conflicts in training institution scheduling and attendance reconciliation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Training Institution Scheduling and Attendance Reconciliation, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Training Provider Scheduling and Lesson Records: Trace Exceptions and Review Results

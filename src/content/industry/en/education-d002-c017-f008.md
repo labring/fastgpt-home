@@ -3,10 +3,11 @@ title: Workflow Orchestration for Undergraduate Program Establishment and Adjust
 slug: /en/industry/education-d002-c017-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Workflows | Checks
-meta_description: Undergraduate Programs: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Undergraduate Program
+meta_description: Cross-document field conflicts, variables type contracts, deterministic branch routing, and log-based regression verification for FastGPT material audit.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Material Verification and Discrepancy Locali, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Undergraduate Program Establishment and Adjustment: Compare Documents and Locate Differences

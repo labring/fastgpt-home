@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Kindergarten Healthcare and Meal Manag
 slug: /en/industry/education-d005-c003-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Automation | Versions
-meta_description: Child Health and Meals: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Batches for Health Ledger Reconciliation
+meta_description: Field conflicts across meal sampling and health ledgers disrupt FastGPT scheduled batches. Covers scheduler and tool-termination parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health Records and Meal Management, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Kindergarten Healthcare and Meal Management: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Student Discipline and Appeals: Track Progress
 slug: /en/industry/education-d006-c023-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Workflows | Progress
-meta_description: Student Appeals: review workflows for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Disciplinary Appeals
+meta_description: FastGPT workflow orchestration for student disciplinary appeals: cross-document field conflicts, state machine contracts, statistical verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Processing, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Student Discipline and Appeals: Track Progress and Check Statistics

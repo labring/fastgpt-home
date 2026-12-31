@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c032-f007
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Chemical Raw Material Report
-meta_description: Workflow Orchestration for Chemical Raw Material Report Retrieval
+meta_title: FastGPT Workflow Orchestration for Chemical Raw Material
+meta_description: Production architecture guide for FastGPT chemical raw material research retrieval, covering multi-source document field conflicts, DAG scheduling.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chemical Raw Material Research Retrieval, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Chemical Raw Material Report Retrieval

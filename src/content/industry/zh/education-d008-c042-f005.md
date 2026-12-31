@@ -3,10 +3,11 @@ title: 企业销售产品培训的授权访问与对外服务：多轮对话与�
 slug: /zh/industry/education-d008-c042-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 企业销售产品培训｜多轮对话·授权访问
-meta_description: 围绕企业销售产品培训的授权访问与对外服务，说明多轮对话与提示词的配置前提与核对动作，结合产品手册、销售话术确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业销售产品培训授权访问对外服务：FastGPT多轮对话编排
+meta_description: 拆解产品手册与销售话术跨表冲突，剖析FastGPT记忆轮数截取与variables固化主键的权衡，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业销售产品培训, 授权访问与对外服务, FastGPT多轮对话编排, variables, messages
 ---
 
 # 企业销售产品培训的授权访问与对外服务：多轮对话与提示词

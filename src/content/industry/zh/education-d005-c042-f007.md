@@ -3,10 +3,11 @@ title: 企业销售产品培训的资料版本与变更维护：对话日志与�
 slug: /zh/industry/education-d005-c042-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 企业销售产品培训｜会话记录·版本维护
-meta_description: 围绕企业销售产品培训的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合产品手册、销售话术确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业销售培训资料版本审计：FastGPT对话日志与分页溯源
+meta_description: 拆解产品手册与话术版本冲突下，FastGPT对话审计接口按chatId分页拉取消息明细的total计量陷阱、detail溯源快照与MONGODB_URI共库I/O争抢。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业销售产品培训, 资料版本与变更维护, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 企业销售产品培训的资料版本与变更维护：对话日志与审计

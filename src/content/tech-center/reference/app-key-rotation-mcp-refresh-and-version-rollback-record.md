@@ -9,6 +9,7 @@ meta_description: 面向FastGPT生产变更的运维核对表，覆盖应用级A
 delivery_metadata: {"source_front_matter":{"task_id":"W23-baseline-01","article_id":"W23-baseline-01-zh","language":"zh","content_type":"baseline","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"app-key-rotation-mcp-refresh-and-version-rollback-record","source_file":"基准数据页-W23/中文/W23-baseline-01-zh.md","sha256":"e93bc721efad4ec850dae6bde3097aa69482e091947d94c5e98e8a6b2cc25a1a","meta_title":"FastGPT密钥轮换与版本回滚运维核对表","meta_description":"面向FastGPT生产变更的运维核对表，覆盖应用级API Key轮换、远端MCP工具参数刷新与工作流版本回退，登记双版本基线、请求ID与回退阈值。","suggested_path":"/reference/app-key-rotation-mcp-refresh-and-version-rollback-record","length":"1537","length_unit":"叙述汉字"},"editorial_notes":["**来源说明**：本文《FastGPT应用级API Key轮换、MCP工具参数刷新与工作流版本回滚运维核对表》依据 FastGPT v4.18.3 对应官方文档及官方发布资料于 2026-12-21 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, 应用API Key轮换表, MCP参数刷新核对, 工作流版本回滚记录, 私有化运维台账, 本地部署
 ---
 
 # FastGPT应用级API Key轮换、MCP工具参数刷新与工作流版本回滚运维核对表

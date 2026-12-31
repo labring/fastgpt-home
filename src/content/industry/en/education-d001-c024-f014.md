@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Graduate Admissions Interviews an
 slug: /en/industry/education-d001-c024-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Model Setup | Evidence
-meta_description: Graduate Admissions: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Access for Admissions Record Verification
+meta_description: Model channel binding, context window calibration, and index rebuild controls for cross-document verification of graduate admissions records in FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Verification Queries, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Graduate Admissions Interviews and Selection: Find Supporting Evidence

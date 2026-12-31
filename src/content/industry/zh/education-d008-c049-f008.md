@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的授权访问与对外服务：工作�
 slug: /zh/industry/education-d008-c049-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜工作流·授权访问
-meta_description: 围绕国际学生招生与学籍管理的授权访问与对外服务，说明工作流编排的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 国际学生招生学籍工作流编排：FastGPT授权访问与对外服务
+meta_description: 聚焦国际学生招生中学籍异动与签证材料核验，拆解FastGPT工作流编排的variables类型契约、交互节点挂起恢复与DAG可达性校验，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 授权访问与对外服务, FastGPT工作流编排, variables, selectResult
 ---
 
 # 国际学生招生与学籍管理的授权访问与对外服务：工作流编排

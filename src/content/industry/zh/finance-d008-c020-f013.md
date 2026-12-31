@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c020-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 兵器装备智能尽调报告的知识库检索与召回
-meta_description: 兵器装备智能尽调报告的知识库检索与召回：兵器装备智能尽调报告的知识库检索与召回，涵盖配置与验证建议
-keywords: 兵器装备、智能尽调报告、知识库检索与召回
+meta_title: 兵器装备智能尽调报告：FastGPT知识库召回
+meta_description: 围绕军工年报、定型公报、行业动态与招标公告，解析跨页表格、型号别名、废止条款及日期错位下的FastGPT检索链路、参数权衡与日志排障。
+keywords: FastGPT, 兵器装备, 智能尽调报告, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

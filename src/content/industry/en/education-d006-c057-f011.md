@@ -3,10 +3,11 @@ title: Database Connections and Operations for National Key Research and Develop
 slug: /en/industry/education-d006-c057-f011
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Databases | Progress
-meta_description: National R&D Grants: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Storage Architecture for Grant Application Ingestion
+meta_description: Field conflicts and dirty-data propagation across grant documents, FastGPT storage connection limits under private deployment, and log-based verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Source Grant Application Ingestion, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for National Key Research and Development Applications: Track Progress and Check Statistics

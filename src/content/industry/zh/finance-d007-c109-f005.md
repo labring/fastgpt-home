@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c109-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电子元件收益率的多轮对话与提示词
-meta_description: 电子元件收益率的多轮对话与提示词：电子元件收益率的多轮对话与提示词，涵盖配置与验证建议
-keywords: 电子元件、收益率与行情日报播报、多轮对话与提示词
+meta_title: 电子元件收益率行情日报播报：FastGPT多轮对话编排
+meta_description: 围绕datasheet、报价单、协会报告、专利与测试报告的跨源字段冲突，拆解FastGPT记忆截取、变量固化与提示词装配的参数权衡，并给出日志报文核验路径。
+keywords: FastGPT, 电子元件, 收益率与行情日报播报, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

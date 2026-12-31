@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for School Mental Health Screening 
 slug: /en/industry/education-d007-c015-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Chat Records | Review
-meta_description: Student Mental Health: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Trails for Screening Referral Review
+meta_description: Engineering guide to FastGPT conversation log pagination, responseChatItemId citation snapshots, MONGODB_URI log isolation, and audit verification for K-12.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Mental Health Screening Referrals, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for School Mental Health Screening and Referrals: Trace Exceptions and Review Results

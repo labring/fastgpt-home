@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c082-f001
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Aquaculture
-meta_description: HTTP Interfaces and External Systems for Aquaculture Marketing Content
+meta_title: FastGPT HTTP Integration for Aquaculture Marketing
+meta_description: Covers FastGPT http api integration for Aquaculture Marketing Content, detailing variables constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Aquaculture Marketing Content, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Aquaculture Marketing Content

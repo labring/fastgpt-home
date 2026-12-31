@@ -3,10 +3,11 @@ title: 科研项目任务书签订的进度记录与统计核对：数据库与�
 slug: /zh/industry/education-d006-c058-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜部署连接·进度核对
-meta_description: 围绕科研项目任务书签订的进度记录与统计核对，说明数据库与运维的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研项目任务书签订进度记录统计核对：FastGPT数据库运维
+meta_description: 面向高校科研院与项目牵头单位，拆解任务书、预算书、绩效指标表跨单据核对中的字段冲突与脏数据，给出FastGPT私有化部署下连接池、向量库与日志拆分的参数权衡及日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 进度记录与统计核对, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 科研项目任务书签订的进度记录与统计核对：数据库与运维

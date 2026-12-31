@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Kindergarten Play Activity Organi
 slug: /en/industry/education-d001-c002-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Model Setup | Evidence
-meta_description: Kindergarten Play: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Wiring for Kindergarten Evidence Queries
+meta_description: Heterogeneous observation records, five model roles, channel binding, index rebuild, and toolChoice fallback verification for FastGPT evidence queries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game-Activity Evidence Queries, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Kindergarten Play Activity Organization: Find Supporting Evidence

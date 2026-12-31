@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for School Exam Question Setting and 
 slug: /en/industry/education-d004-c011-f005
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Conversation | Handover
-meta_description: School Exams: review conversation for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Exam Drafting: Context, Variables, and Validation
+meta_description: FastGPT multi-turn dialogue for exam item drafting: cross-table field conflicts, memory truncation, variable pinning, and log-based verification of context.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Item Drafting, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for School Exam Question Setting and Grading: Draft Materials and Hand Over Responsibilities

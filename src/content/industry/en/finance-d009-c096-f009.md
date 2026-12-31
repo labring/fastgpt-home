@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c096-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Coke Research Reports
-meta_description: Citation Source and Traceability for Coke Research Reports
+meta_title: FastGPT Citation Traceability for Coke Research Report
+meta_description: Production-grade FastGPT architecture guide for coke research retrieval: covers heterogeneous document schema conflicts, quoteList rendering boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coke Research Report Retrieval, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Coke Research Reports

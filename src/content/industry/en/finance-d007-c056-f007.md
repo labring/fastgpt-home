@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c056-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Home Goods Profit Margins
-meta_description: Workflow Orchestration for Home Goods Profit Margins
+meta_title: FastGPT Home Goods Yield Workflow Orchestration Guide
+meta_description: Production FastGPT architecture guide for home goods yield reporting: resolve multi-source field conflicts, enforce DAG type contracts, verify node.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Home Goods Yield Reporting, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Home Goods Profit Margins

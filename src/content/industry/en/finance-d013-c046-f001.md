@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c046-f001
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Solid Waste
-meta_description: HTTP Interfaces and External Systems for Solid Waste Treatment Financing Daily Reports
+meta_title: FastGPT HTTP Node Guide for Solid Waste Financing Reporting
+meta_description: Covers schema drift, HTTP node auth, pagination, and runtime verification for FastGPT solid waste financing daily report workflows.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Solid Waste Financing Daily Reports, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Solid Waste Treatment Financing Daily Reports

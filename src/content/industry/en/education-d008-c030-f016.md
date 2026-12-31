@@ -3,10 +3,11 @@ title: Forms and User Interaction for Vocational School Student Internships: Man
 slug: /en/industry/education-d008-c030-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Forms | Access
-meta_description: Student Internships: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms for Internship Management Access
+meta_description: FastGPT formInput suspension, formInputResult validation, and cross-table checks for internship agreements, enterprise credit codes, position codes.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational School Internship Management, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Vocational School Student Internships: Manage Authorized Access and External Services

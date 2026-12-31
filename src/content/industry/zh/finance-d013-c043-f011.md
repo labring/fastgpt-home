@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c043-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业地产融资日报的文档解析与分块
-meta_description: 商业地产融资日报的文档解析与分块：商业地产融资日报的文档解析与分块，涵盖配置与验证建议
-keywords: 商业地产、融资日报、文档解析与分块
+meta_title: 商业地产融资日报：FastGPT文档解析分块
+meta_description: 围绕项目备案、商圈监测、物业台账、招商租约与运维档案，拆解跨页表格、扫描图纸、口径冲突的解析分块方案，结合FastGPT状态流转与参数权衡给出日志核验路径。
+keywords: FastGPT, 商业地产, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

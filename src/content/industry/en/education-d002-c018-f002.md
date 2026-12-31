@@ -3,10 +3,11 @@ title: Context and Token Budgets for Undergraduate Curriculum Planning: Compare 
 slug: /en/industry/education-d002-c018-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Context & Tokens | Checks
-meta_description: Program Revision: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Token Budgets for Curriculum Revision Verification
+meta_description: Token budgeting for FastGPT curriculum revision checks: quoteMaxToken, maxContext, maxResponse and limit constraints, plus log-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Document Verification in FastGPT, FastGPT Context & Token Budget, maxContext, messages, enterprise RAG
 ---
 
 # Context and Token Budgets for Undergraduate Curriculum Planning: Compare Documents and Locate Differences

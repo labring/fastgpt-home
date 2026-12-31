@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c134-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Condiment Yield Rates
-meta_description: Conversation Logs and Auditing for Condiment Yield Rates
+meta_title: FastGPT Audit Architecture for Condiment Yield Daily
+meta_description: Production FastGPT architecture guide for condiment yield daily report audit workflows, covering multi-source data conflict resolution, paged log retrieval.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Condiment Yield Daily Reports, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Condiment Yield Rates

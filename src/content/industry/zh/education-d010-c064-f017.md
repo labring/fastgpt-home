@@ -3,10 +3,11 @@ title: 高校实验室安全分级分类的部署运维与应用交接：部署�
 slug: /zh/industry/education-d010-c064-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 高校实验室安全分级分类｜部署升级·运维交接
-meta_description: 围绕高校实验室安全分级分类的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合实验室分级分类表、危险源清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校实验室安全分级分类部署升级与FastGPT参数迁移实践
+meta_description: 聚焦实验室分级分类表与危险源清单的跨表冲突，剖析FastGPT私有化升级中MONGODB_URI与OpenSandbox版本对齐、迁移脚本手动触发及日志排障验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校实验室安全分级分类, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 高校实验室安全分级分类的部署运维与应用交接：部署与升级

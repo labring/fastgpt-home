@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Enrollment Changes and Graduation Elig
 slug: /en/industry/education-d005-c021-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Automation | Versions
-meta_description: Graduation Eligibility: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Batches for Graduation Eligibility Review
+meta_description: Field conflicts across student status systems, batch-window and cursor constraints for FastGPT scheduled triggers, tool termination with toolChoice.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Status Changes and Graduation Eligibility Review, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Enrollment Changes and Graduation Eligibility: Maintain Document Versions and Changes

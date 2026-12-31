@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c132-f007
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Computer Equipment Financial
-meta_description: Workflow Orchestration for Computer Equipment Financial Report Analysis
+meta_title: FastGPT Workflows for Equipment Financial Analysis
+meta_description: Field conflicts and parsing failures in multi-source equipment specs, FastGPT DAG scheduling with persisted interaction state, and pre-release regression.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Computer Equipment Financial Report Analysis, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Computer Equipment Financial Report Analysis

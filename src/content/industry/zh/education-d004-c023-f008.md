@@ -3,10 +3,11 @@ title: 学生处分与申诉处理的材料起草与责任交接：工作流编�
 slug: /zh/industry/education-d004-c023-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 学生处分与申诉处理｜工作流·起草交接
-meta_description: 围绕学生处分与申诉处理的材料起草与责任交接，说明工作流编排的配置前提与核对动作，结合违纪事实材料、处分决定书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生处分与申诉处理材料起草责任交接：FastGPT工作流编排
+meta_description: 聚焦违纪事实材料与申诉书跨表冲突，拆解FastGPT工作流编排中variables类型契约与交互节点状态持久化机制，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生处分与申诉处理, 材料起草与责任交接, FastGPT工作流编排, formInputResult, variables
 ---
 
 # 学生处分与申诉处理的材料起草与责任交接：工作流编排

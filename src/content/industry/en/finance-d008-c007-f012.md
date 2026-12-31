@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c007-f012
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Dairy Product
-meta_description: Model Access and Configuration for Dairy Product Intelligent Due Diligence Reports
+meta_title: FastGPT Dairy Due Diligence Model Configuration Guide
+meta_description: Production-grade FastGPT architecture guide for dairy due diligence pipelines, covering multi-source data conflict mitigation, model gateway routing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Dairy Intelligent Due Diligence Reports, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Dairy Product Intelligent Due Diligence Reports

@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的部署运维与应用交�
 slug: /zh/industry/education-d010-c016-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜部署连接·运维交接
-meta_description: 围绕学校安全隐患排查与校园事件上报的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校安全隐患排查：数据库运维实操
+meta_description: 面向校园安全排查与事件上报场景，剖析FastGPTMongoDB与pgvector混部下的连接池耗尽、日志膨胀与备份一致性风险，给出参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 学校安全隐患排查与校园事件上报的部署运维与应用交接：数据库运

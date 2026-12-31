@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c032-f008
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Chemical Raw Material Yields
-meta_description: Tool Calling and Plugins for Chemical Raw Material Yields
+meta_title: FastGPT Tool Calling Architecture for Chemical Feedstock
+meta_description: Production-grade FastGPT architecture guide for chemical feedstock yield rate reporting: covers heterogeneous source reconciliation, workflow tool node.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chemical Feedstock Yield Rate Reporting, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Chemical Raw Material Yields

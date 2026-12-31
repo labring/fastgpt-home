@@ -3,10 +3,11 @@ title: Database Connections and Operations for Research Project Annual Progress 
 slug: /en/industry/education-d006-c060-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Databases | Progress
-meta_description: Research Progress: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Storage and Quotas for Research Acceptance
+meta_description: Cross-table field conflicts in annual progress and acceptance documents, FastGPT private deployment storage trade-offs, connection pool exhaustion.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Progress and Acceptance Workflows, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Research Project Annual Progress and Acceptance: Track Progress and Check Statistics

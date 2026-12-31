@@ -3,10 +3,11 @@ title: 教师资格考试与认定的问答受理与缺项补问：工作流编�
 slug: /zh/industry/education-d003-c056-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜工作流·缺项补问
-meta_description: 围绕教师资格考试与认定的问答受理与缺项补问，说明工作流编排的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 教师资格考试与认定问答受理缺项补问：FastGPT工作流编排
+meta_description: 围绕教师资格考试与认定问答受理与缺项补问核心单据与跨表冲突，结合selectResult与formInputResult配置约束，拆解FastGPT私有化边界、报文排障与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 问答受理与缺项补问, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 教师资格考试与认定的问答受理与缺项补问：工作流编排

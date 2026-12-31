@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational College Program Registration: Trace Exce
 slug: /en/industry/education-d007-c028-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | HTTP | Review
-meta_description: Vocational Programs: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes for Program Filing Traceability
+meta_description: Architecture guide for FastGPT HTTP request nodes in vocational program filing: cross-source field conflicts, parameter constraints, receipt parsing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational College Program Registration: Trace Exceptions and Review Results

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c122-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Joint-Stock Bank Marketing
-meta_description: Vector Models and Indexing for Joint-Stock Bank Marketing Content
+meta_title: FastGPT Vector Indexing Guide for Bank Marketing Content
+meta_description: Production FastGPT architecture guide for joint-stock bank marketing corpus: covers unstructured source conflicts, index chain boundaries, field-level checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Joint-Stock Bank Marketing Content on FastGPT, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Joint-Stock Bank Marketing Content

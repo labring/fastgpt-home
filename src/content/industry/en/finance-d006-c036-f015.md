@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c036-f015
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Semiconductor Investment
-meta_description: Deployment and Upgrade for Semiconductor Investment Research Knowledge Bases
+meta_title: FastGPT Semiconductor Research KB Deployment & Upgrade Guide
+meta_description: Production-grade FastGPT architecture for semiconductor research knowledge bases, covering heterogeneous document conflict resolution, private deployment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Semiconductor Investment Research Knowledge Bases, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Semiconductor Investment Research Knowledge Bases

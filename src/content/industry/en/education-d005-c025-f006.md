@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Graduate Education Process Management:
 slug: /en/industry/education-d005-c025-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Automation | Versions
-meta_description: Graduate Education: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Batch Orchestration for Record Versioning
+meta_description: Field conflicts across graduate program documents, FastGPT scheduler and tool-termination constraints, idempotent batch validation, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Program Records, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Graduate Education Process Management: Maintain Document Versions and Changes

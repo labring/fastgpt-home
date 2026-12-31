@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的业务依据查询：工作流编排
 slug: /zh/industry/education-d001-c014-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜工作流·依据查询
-meta_description: 围绕学校德育与班主任工作的业务依据查询，说明工作流编排的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学校德育与班主任工作业务依据查询：FastGPT工作流编排
+meta_description: 围绕学校德育与班主任工作业务依据查询核心单据与跨表冲突，剖析FastGPT在selectResult与formInputResult上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 业务依据查询, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 学校德育与班主任工作的业务依据查询：工作流编排

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Budget Adjustments and Reimbursemen
 slug: /en/industry/education-d007-c059-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Retrieval | Review
-meta_description: Research Finance: review retrieval for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval for Grant Budget Anomaly Tracing
+meta_description: Field conflicts across budget adjustments and reimbursement records degrade retrieval. FastGPT searchMode, similarity, limit, and quoteMaxToken trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Grant Budget Adjustments and Reimbursement Anomaly, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Budget Adjustments and Reimbursement: Trace Exceptions and Review Results

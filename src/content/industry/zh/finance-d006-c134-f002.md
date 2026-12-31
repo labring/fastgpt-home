@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c134-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 调味品投研知识库建设的上下文与 token
-meta_description: 调味品投研知识库建设的上下文与 token：调味品投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 调味品、投研知识库建设与治理、上下文与 token
+meta_title: 调味品投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕券商研报、定期报告、协会月报、终端监测与调研纪要，拆解FastGPT跨页表格、口径错位和名称混用下的maxContext、quoteMaxToken与回复长度权衡，并给出日志核验方法。
+keywords: FastGPT, 调味品, 投研知识库建设与治理, FastGPT上下文与Token, messages, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

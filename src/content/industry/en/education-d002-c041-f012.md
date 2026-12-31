@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Corporate Compliance and Safety Trainin
 slug: /en/industry/education-d002-c041-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Parsing | Checks
-meta_description: Compliance Training: review parsing for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Compliance Reconciliation
+meta_description: FastGPT parsing pipeline, three-state indexing, and chunkSplitter tuning for cross-page compliance tables, sealed PDFs, and clause-version reconciliation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Compliance and Security Training Material Reconciliatio, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Corporate Compliance and Safety Training: Compare Documents and Locate Differences

@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Vocational College Curriculum Plann
 slug: /en/industry/education-d008-c029-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Citations | Access
-meta_description: Vocational Curricula: review citations for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Talent-Training Programs
+meta_description: Field conflicts across heterogeneous program documents, FastGPT quoteList and quoteMaxToken trade-offs, and runtime verification of citation provenance.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Talent-Training Programs, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Vocational College Curriculum Planning: Manage Authorized Access and External Services

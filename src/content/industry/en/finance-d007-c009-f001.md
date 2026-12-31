@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c009-f001
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Industrial Park
-meta_description: HTTP Interfaces and External Systems for Industrial Park Yield Rates
+meta_title: FastGPT HTTP API Integration for Industrial Park Yield
+meta_description: Production-grade FastGPT architecture guide for industrial park yield reporting, covering multi-source document reconciliation, HTTP node call boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Park Yield Reporting, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Industrial Park Yield Rates

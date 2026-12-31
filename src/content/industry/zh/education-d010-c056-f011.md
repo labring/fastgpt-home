@@ -3,10 +3,11 @@ title: 教师资格考试与认定的部署运维与应用交接：数据库与�
 slug: /zh/industry/education-d010-c056-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜部署连接·运维交接
-meta_description: 围绕教师资格考试与认定的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 教师资格认定数据库运维：FastGPT连接池与备份一致性
+meta_description: 教师资格认定涉及笔试面试成绩、普通话证书与体检表多源核验，FastGPT私有化部署需权衡DB_MAX_LINK连接池，给出MONGODB_URI与PG_URL工程约束与报文核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 教师资格考试与认定的部署运维与应用交接：数据库与运维

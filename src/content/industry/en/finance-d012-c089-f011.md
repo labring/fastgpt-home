@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c089-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Oil and Gas Exploration
-meta_description: Document Parsing and Chunking for Oil and Gas Exploration Marketing Content
+meta_title: FastGPT Document Chunking for Oil & Gas Marketing Knowledge
+meta_description: Covers structural conflicts in oil & gas field documents, FastGPT server-side parsing pipelines, chunk parameter trade-offs, state transitions.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Oil & Gas Marketing Knowledge Bases, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Oil and Gas Exploration Marketing Content

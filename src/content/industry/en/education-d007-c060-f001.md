@@ -3,10 +3,11 @@ title: HTTP Integrations for Research Project Annual Progress and Acceptance: Tr
 slug: /en/industry/education-d007-c060-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | HTTP | Review
-meta_description: Research Progress: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface for Annual Research Project
+meta_description: Engineering guide for FastGPT HTTP nodes in research project reviews: field conflicts, variable binding, parameter constraints, and log-based regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Research Project Progress and Acceptance, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Research Project Annual Progress and Acceptance: Trace Exceptions and Review Results

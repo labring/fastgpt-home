@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c047-f005
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for State-owned
-meta_description: Multi-turn Dialogue and Prompt Engineering for State-owned Large Bank Financing Daily Reports
+meta_title: FastGPT Multi-Turn Architecture for State-Owned Bank
+meta_description: Engineering guide for FastGPT multi-turn orchestration, heterogeneous source conflict mitigation, context assembly, and runtime verification for regulated.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, State-Owned Bank Financing Daily Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for State-owned Large Bank Financing Daily Reports

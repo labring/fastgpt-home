@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c029-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 包装印刷融资日报的工具调用与插件
-meta_description: 包装印刷融资日报的工具调用与插件：包装印刷融资日报的工具调用与插件，涵盖配置与验证建议
-keywords: 包装印刷、融资日报、工具调用与插件
+meta_title: 包装印刷融资日报：FastGPT工具调用插件
+meta_description: 面向生产工单、采购台账、订单明细、工艺与合规文件的异构核对，拆解FastGPT工具选择、函数调用、动态鉴权与沙盒插件权衡，并给出日志排障和回归核验方法。
+keywords: FastGPT, 包装印刷, 融资日报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

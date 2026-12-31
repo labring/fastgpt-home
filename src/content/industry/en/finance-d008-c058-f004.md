@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c058-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Minor Metal Intelligent Due
-meta_description: Vector Models and Indexing for Minor Metal Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Minor Metal Due Diligence
+meta_description: Production FastGPT architecture for minor metal due diligence RAG: covers heterogeneous document ingestion, dual-store mapping, field-level index.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Minor Metal Due Diligence Workflows, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Minor Metal Intelligent Due Diligence Reports

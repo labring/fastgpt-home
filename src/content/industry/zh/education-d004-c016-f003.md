@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的材料起草与责任交�
 slug: /zh/industry/education-d004-c016-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜分享嵌入·起草交接
-meta_description: 围绕学校安全隐患排查与校园事件上报的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校安全隐患排查：分享与嵌入实操
+meta_description: 聚焦安全检查表与隐患整改台账的跨表字段冲突，剖析FastGPT分享链接的shareId、customUid、chatId参数在免登录与防泄密间的权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 学校安全隐患排查与校园事件上报的材料起草与责任交接：分享与嵌

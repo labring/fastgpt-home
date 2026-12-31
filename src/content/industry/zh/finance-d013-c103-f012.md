@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c103-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 环境监测融资日报的模型接入与配置
-meta_description: 环境监测融资日报的模型接入与配置：环境监测融资日报的模型接入与配置，涵盖配置与验证建议
-keywords: 环境监测、融资日报、模型接入与配置
+meta_title: 环境监测融资日报：FastGPT模型接入配置
+meta_description: 面向传感器、遥感、环评与排放台账冲突，梳理FastGPT五类模型绑定、上下文与引用参数权衡、私有部署兼容及日志排障回归，给出indexed与maxContext工程约束与报文核验路径。
+keywords: FastGPT, 环境监测, 融资日报, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

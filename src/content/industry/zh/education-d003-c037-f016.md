@@ -3,10 +3,11 @@ title: 职业培训补贴申领的问答受理与缺项补问：表单与交互
 slug: /zh/industry/education-d003-c037-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 职业培训补贴申领｜表单交互·缺项补问
-meta_description: 围绕职业培训补贴申领的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合培训开班备案、签到记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业培训补贴申领问答受理缺项补问：FastGPT表单交互编排
+meta_description: 聚焦开班备案、签到记录与补贴申请表跨表冲突，拆解FastGPTformInput挂起恢复与formInputResult下游校验的工程权衡，给出日志定位与负向样本回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业培训补贴申领, 问答受理与缺项补问, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 职业培训补贴申领的问答受理与缺项补问：表单与交互

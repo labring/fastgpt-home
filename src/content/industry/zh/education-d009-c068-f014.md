@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的多语资料与术语处理：模型�
 slug: /zh/industry/education-d009-c068-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜模型配置·多语术语
-meta_description: 围绕期刊三审三校与编校质量的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊三审三校与编：模型接入配置实操
+meta_description: 聚焦三审单与校样字段冲突，拆解FastGPT五类模型绑定、maxContext与toolChoice权衡，给出私有化部署与日志排障的实测核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 多语资料与术语处理, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 期刊三审三校与编校质量的多语资料与术语处理：模型接入与配置

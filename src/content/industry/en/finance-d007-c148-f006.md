@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c148-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Hotel and Catering
-meta_description: Conversation Logs and Auditing for Hotel and Catering Revenue Yields
+meta_title: FastGPT Audit Architecture for Hotel F&B Yield Conversations
+meta_description: Production-grade FastGPT v4.17.3–v4.18.0 architecture guide for hotel F&B yield Q&A audit, covering multi-source dirty field risks, log trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Hotel F&B Yield Conversations, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Hotel and Catering Revenue Yields

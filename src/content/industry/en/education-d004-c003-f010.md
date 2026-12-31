@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Kindergarten Healthcare and Meal Ma
 slug: /en/industry/education-d004-c003-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Citations | Handover
-meta_description: Child Health and Meals: review citations for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Kindergarten Health Records
+meta_description: Engineering guide for FastGPT retrieval nodes handling cross-table conflicts, versioned clauses, and empty quoteList states in private deployments.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Dietary Documentation, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Kindergarten Healthcare and Meal Management: Draft Materials and Hand Over Responsibilities

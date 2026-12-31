@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Compulsory Education Dropout Prevention: Ma
 slug: /en/industry/education-d005-c009-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Vector Indexes | Versions
-meta_description: Dropout Prevention: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Index Granularity for Dropout-Prevention Records
+meta_description: Field conflicts and version drift in dropout-prevention records constrain FastGPT chunking, multi-vector mapping, reindex windows, and log-based regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout-Prevention Records, FastGPT Vector Indexing, defaultToken, maxToken, enterprise RAG
 ---
 
 # Vector Models and Indexes for Compulsory Education Dropout Prevention: Maintain Document Versions and Changes

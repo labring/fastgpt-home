@@ -3,10 +3,11 @@ title: 幼儿园保育一日生活管理的授权访问与对外服务：工作�
 slug: /zh/industry/education-d008-c001-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园保育一日生活管理｜工作流·授权访问
-meta_description: 围绕幼儿园保育一日生活管理的授权访问与对外服务，说明工作流编排的配置前提与核对动作，结合一日生活安排表、晨午检记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园保育一日生活管理：授权访问对外工作流编排
+meta_description: 聚焦晨午检记录与健康观察单的跨表冲突，剖析FastGPT工作流编排中variables类型契约与selectResult分支路由的稳定性边界，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园保育一日生活管理, 授权访问与对外服务, FastGPT工作流编排, variables, nodeId
 ---
 
 # 幼儿园保育一日生活管理的授权访问与对外服务：工作流编排

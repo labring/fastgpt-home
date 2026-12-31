@@ -4,11 +4,12 @@ slug: /zh/guide/daily-briefings-contract-review-template-writing
 page_type: hub
 source: https://doc.fastgpt.cn/guide/build/workflow/nodes/http
 source_type: 深度场景内容
-meta_title: 经营日报与合同初审自动化工作流入口
-meta_description: FastGPT自动化工作流入口，覆盖经营日报生成、合同条款初审与企业模板写作。按输入材料来源分流：报表类走接口取数，合同规范类走知识库检索比对，并约定字段与输出栏目。
+meta_title: FastGPT经营日报生成与合同初审自动化工作流入口
+meta_description: 汇总FastGPT在经营日报定时生成、合同条款初审与企业模板写作中的自动化工作流入口，报表类经HTTP节点接口取数，合同规范类经知识库quoteList检索比对原文。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-hub-08","article_id":"W22-hub-08-zh","language":"zh","content_type":"hub","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"daily-briefings-contract-review-template-writing","source_file":"聚合导航-W22/中文/W22-hub-08-zh.md","sha256":"ec00149aa85f5b0ca207cae484a8910727a6f8b9a78915cd526ccc9a0c57b44d","meta_title":"经营日报与合同初审自动化工作流入口","meta_description":"FastGPT自动化工作流入口，覆盖经营日报生成、合同条款初审与企业模板写作。按输入材料来源分流：报表类走接口取数，合同规范类走知识库检索比对，并约定字段与输出栏目。"},"editorial_notes":["**来源说明**：本文《经营日报生成、合同条款初审与企业模板写作的自动化工作流入口》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 自动化工作流, 经营日报生成, 合同条款初审, 企业模板写作, 定时任务触发
 ---
 
 # 经营日报生成、合同条款初审与企业模板写作的自动化工作流入口

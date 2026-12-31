@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c079-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 普钢投研知识库建设的对话日志与审计
-meta_description: 普钢投研知识库建设的对话日志与审计：普钢投研知识库建设的对话日志与审计，涵盖配置与验证建议
-keywords: 普钢、投研知识库建设与治理、对话日志与审计
+meta_title: 普钢投研知识库对话日志审计与FastGPT落地实践
+meta_description: 围绕普钢投研知识库建设与治理核心单据与跨表冲突，剖析FastGPT在chatId与total上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 普钢, 投研知识库建设与治理, FastGPT对话日志审计, chatId, total
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

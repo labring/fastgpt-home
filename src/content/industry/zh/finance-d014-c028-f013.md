@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c028-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 动力煤财报分析的知识库检索与召回
-meta_description: 动力煤财报分析的知识库检索与召回：动力煤财报分析的知识库检索与召回，涵盖配置与验证建议
-keywords: 动力煤、财报分析与报告生成、知识库检索与召回
+meta_title: 动力煤财报分析报告生成：FastGPT知识库召回
+meta_description: 围绕秦皇岛现货报价、周度供需平衡、港口库存、产能公告与交割结算单，解析跨页表头、口径错位及废止条款下的FastGPT检索参数权衡与日志核验。
+keywords: FastGPT, 动力煤, 财报分析与报告生成, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

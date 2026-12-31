@@ -3,10 +3,11 @@ title: Forms and User Interaction for College Admissions and Application Placeme
 slug: /en/industry/education-d004-c052-f016
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Forms | Handover
-meta_description: College Admissions: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input Nodes for Admissions Filing Workflows
+meta_description: FastGPT heterogeneous plan and rule payloads, formInput suspension and resume semantics, downstream validation constraints, and log-driven diagnosis for provincial.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Filing Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for College Admissions and Application Placement: Draft Materials and Hand Over Responsibilities

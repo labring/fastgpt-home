@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c079-f004
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Carbon Steel Financial
-meta_description: Vector Models and Indexing for Carbon Steel Financial Report Analysis
+meta_title: FastGPT Vector Indexing for Common Steel Financial Document
+meta_description: Production architecture guidance for FastGPT vector indexing across heterogeneous steel market reports, supply-demand filings, mill ledgers.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Common Steel Financial Document Analysis, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Carbon Steel Financial Report Analysis

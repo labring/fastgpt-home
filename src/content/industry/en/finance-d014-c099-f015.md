@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c099-f015
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Gas Industry Financial Report
-meta_description: Deployment and Upgrade for Gas Industry Financial Report Analysis
+meta_title: FastGPT Gas Financial Report Deployment & Upgrade Guide
+meta_description: Production-grade FastGPT architecture guidance for gas sector financial report analysis, covering document parsing risks, v4.18.0 migration controls.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Gas Industry Financial Report Analysis Workloads, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Gas Industry Financial Report Analysis

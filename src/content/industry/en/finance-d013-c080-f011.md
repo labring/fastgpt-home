@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c080-f011
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Apparel and Home Textiles
-meta_description: Document Parsing and Chunking for Apparel and Home Textiles Financing Daily Reports
+meta_title: FastGPT Document Parsing and Chunking for Apparel & Home
+meta_description: Production FastGPT architecture guide covering non-standard document parsing, state machine constraints, chunk parameter tuning, and runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Apparel & Home Textile Financing Daily Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Apparel and Home Textiles Financing Daily Reports

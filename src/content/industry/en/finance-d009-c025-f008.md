@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c025-f008
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Rural Commercial Bank Research
-meta_description: Tool Calling and Plugins for Rural Commercial Bank Research Report Retrieval
+meta_title: FastGPT Tool Calling for Rural Bank Research Retrieval
+meta_description: Covers cross-document temporal drift, workflow tool node constraints, runtime verification baselines, and troubleshooting paths for FastGPT deployments.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Rural Commercial Bank Research Report Retrieval on, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Rural Commercial Bank Research Report Retrieval

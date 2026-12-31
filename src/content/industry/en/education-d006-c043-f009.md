@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Training Provider Admissions and Inquiry Follo
 slug: /en/industry/education-d006-c043-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Tool Calls | Progress
-meta_description: Training Admissions: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for Enrollment Auditing
+meta_description: Covers FastGPT tool calling & plugins in enterprise workloads, detailing functionCall constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Consultation Conversion Auditing, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Training Provider Admissions and Inquiry Follow-Up: Track Progress and Check Statistics

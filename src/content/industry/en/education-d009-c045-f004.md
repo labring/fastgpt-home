@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Off-Campus Training Registration and Compli
 slug: /en/industry/education-d009-c045-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Vector Indexes | Multilingual
-meta_description: Training Compliance: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Compliance Records
+meta_description: Chunking, multi-vector mapping, and index-state verification in FastGPT for scanned licenses, course filings, fee disclosures, and rectification reports.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Compliance Records and Enforcement Response, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Off-Campus Training Registration and Compliance: Handle Multilingual Materials and Terminology

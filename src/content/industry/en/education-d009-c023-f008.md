@@ -3,10 +3,11 @@ title: Workflow Orchestration for Student Discipline and Appeals: Handle Multili
 slug: /en/industry/education-d009-c023-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Workflows | Multilingual
-meta_description: Student Appeals: review workflows for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Disciplinary Appeals
+meta_description: FastGPT deterministic DAG orchestration for multilingual disciplinary records: field conflict normalization, node parameter contracts, interaction state.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Student Disciplinary and Appeal Records, FastGPT Workflow Orchestration, variables, responseData, enterprise RAG
 ---
 
 # Workflow Orchestration for Student Discipline and Appeals: Handle Multilingual Materials and Terminology

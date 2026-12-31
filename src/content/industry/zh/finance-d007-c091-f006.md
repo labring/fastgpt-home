@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c091-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 消费建材收益率的对话日志与审计
-meta_description: 消费建材收益率的对话日志与审计：消费建材收益率的对话日志与审计，涵盖配置与验证建议
-keywords: 消费建材、收益率与行情日报播报、对话日志与审计
+meta_title: 消费建材收益率行情日报播报：FastGPT对话日志审计
+meta_description: 围绕出厂价通知单、经销商台账与产能政策条款的口径冲突，拆解FastGPT对话日志按chatId分页、detail溯源及MongoDB共库I/O权衡。
+keywords: FastGPT, 消费建材, 收益率与行情日报播报, FastGPT对话日志审计, chatId, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c149-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 钢铁贸易融资日报的工作流编排
-meta_description: 钢铁贸易融资日报的工作流编排：钢铁贸易融资日报的工作流编排，涵盖配置与验证建议。
-keywords: 钢铁贸易、融资日报、工作流编排
+meta_title: 钢铁贸易融资日报：FastGPT工作流编排
+meta_description: 围绕钢厂价格、港口现货、协会PDF、海运运价与ERP成交记录，说明FastGPT DAG编排、交互状态持久化、variables类型契约及日志排障验证方法。
+keywords: FastGPT, 钢铁贸易, 融资日报, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

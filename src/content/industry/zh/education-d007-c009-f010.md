@@ -3,10 +3,11 @@ title: 义务教育控辍保学的异常追溯与人工复核：引用来源与�
 slug: /zh/industry/education-d007-c009-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 义务教育控辍保学｜引用溯源·异常追溯
-meta_description: 围绕义务教育控辍保学的异常追溯与人工复核，说明引用来源与溯源的配置前提与核对动作，结合辍学风险台账、劝返记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 控辍保学异常追溯与人工复核：FastGPT引用溯源参数权衡
+meta_description: 聚焦辍学风险台账与劝返记录跨表冲突，剖析FastGPT检索节点quoteList输出、quoteMaxToken裁剪与limit配比，给出空引用阻断与日志排障验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 义务教育控辍保学, 异常追溯与人工复核, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 义务教育控辍保学的异常追溯与人工复核：引用来源与溯源

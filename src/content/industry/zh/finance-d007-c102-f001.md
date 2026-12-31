@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c102-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 特钢收益率的HTTP 接口与外部系统
-meta_description: 特钢收益率的HTTP 接口与外部系统：特钢收益率的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 特钢、收益率与行情日报播报、HTTP 接口与外部系统
+meta_title: 特钢收益率行情日报播报：FastGPTHTTP接口集成
+meta_description: 围绕生产报表、质检报告、牌号标准库与现货报价单，梳理FastGPT工作流HTTP节点鉴权、变量绑定、分页超时及假成功识别的工程权衡与排障路径。
+keywords: FastGPT, 特钢, 收益率与行情日报播报, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

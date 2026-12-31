@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c043-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业地产智能尽调报告的工作流编排
-meta_description: 商业地产智能尽调报告的工作流编排：商业地产智能尽调报告的工作流编排，涵盖配置与验证建议
-keywords: 商业地产、智能尽调报告、工作流编排
+meta_title: 商业地产智能尽调报告的FastGPT工作流编排实战
+meta_description: 围绕项目备案、商圈监测、租赁台账与运维档案，解析FastGPTDAG分支、交互状态持久化、variables类型契约及多源冲突排障验证，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 商业地产, 智能尽调报告, FastGPT工作流编排, selectResult, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

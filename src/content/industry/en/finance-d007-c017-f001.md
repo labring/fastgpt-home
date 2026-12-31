@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c017-f001
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interface and External Systems for Optoelectronics
-meta_description: HTTP Interface and External Systems for Optoelectronics Yield Data
+meta_title: FastGPT HTTP Node Architecture for Optical Optoelectronics
+meta_description: Production-grade FastGPT HTTP node architecture guide for optical optoelectronics yield rate daily reporting, covering cross-source schema conflicts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Optical Optoelectronics Yield Rate Daily Reporting, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interface and External Systems for Optoelectronics Yield Data

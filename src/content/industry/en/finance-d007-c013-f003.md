@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c013-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Insurance Yield Data
-meta_description: Sharing and Embedding for Insurance Yield Data
+meta_title: FastGPT Insurance Yield Sharing and Embedding Architecture
+meta_description: Production-grade FastGPT deployment guidance for insurance yield Q&A, covering multi-source document conflict risks, shareId/customUid access boundary.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Insurance Yield Sharing and Embedding Architecture, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Insurance Yield Data

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c017-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光学光电子投研知识库建设的引用来源与溯源
-meta_description: 光学光电子投研知识库建设的引用来源与溯源：光学光电子投研知识库建设的引用来源与溯源，涵盖配置与验证建议
-keywords: 光学光电子、投研知识库建设与治理、引用来源与溯源
+meta_title: 光学光电子投研知识库建设治理：FastGPT引用溯源
+meta_description: 围绕协会报告、企业简报、供应商产能与专利公报等异构单据，解析跨页表头、单位口径冲突及引用截断问题，结合FastGPT参数权衡与日志核验方法，构建可回指原文的投研溯源链路。
+keywords: FastGPT, 光学光电子, 投研知识库建设与治理, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

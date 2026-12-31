@@ -3,10 +3,11 @@ title: Forms and User Interaction for Research Project Task Agreement Signing: H
 slug: /en/industry/education-d003-c058-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Forms | Intake
-meta_description: Research Agreements: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Task Agreement Intake
+meta_description: Field conflicts and dirty data in research task agreement intake, FastGPT formInput suspension semantics, validation boundaries, and log-driven regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Agreements, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Research Project Task Agreement Signing: Handle Questions and Collect Missing Information

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c060-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工程咨询财报分析的引用来源与溯源
-meta_description: 工程咨询财报分析的引用来源与溯源：工程咨询财报分析的引用来源与溯源，涵盖配置与验证建议
-keywords: 工程咨询、财报分析与报告生成、引用来源与溯源
+meta_title: 工程咨询财报分析报告生成：FastGPT引用溯源
+meta_description: 围绕可研估算、概预算、招投标台账与施工日志的版本冲突，解析FastGPTquoteList空数组阻断、quoteMaxToken与limit配比及接口溯源核验。
+keywords: FastGPT, 工程咨询, 财报分析与报告生成, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

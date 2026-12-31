@@ -3,10 +3,11 @@ title: Workflow Orchestration for Daily Kindergarten Care Management: Track Prog
 slug: /en/industry/education-d006-c001-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Workflows | Progress
-meta_description: Kindergarten Care: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Daily Childcare Record
+meta_description: Engineering guide to FastGPT DAG orchestration for childcare daily-life record reconciliation: cross-table field conflicts, heterogeneous timing skew.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Daily Childcare Record Reconciliation, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Daily Kindergarten Care Management: Track Progress and Check Statistics

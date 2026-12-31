@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c020-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 兵器装备财报分析的HTTP 接口与外部系统
-meta_description: 兵器装备财报分析的HTTP 接口与外部系统：兵器装备财报分析的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 兵器装备、财报分析与报告生成、HTTP 接口与外部系统
+meta_title: 兵器装备财报分析报告生成：FastGPTHTTP接口集成
+meta_description: 围绕军工年报、定型公报与招标公告，解析跨页表格、型号别名、废止条款及数量冲突，结合FastGPT工作流鉴权、变量绑定、分页超时与假成功识别给出排障验证方法。
+keywords: FastGPT, 兵器装备, 财报分析与报告生成, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c121-f011
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Refractory Materials
-meta_description: Document Parsing and Chunking for Refractory Materials Investment Research Knowledge Base Construction
+meta_title: FastGPT Document Chunking for Refractory Materials Research
+meta_description: Production-grade FastGPT architecture guide for refractory research knowledge bases, covering multi-source document parsing, chunk parameter tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Refractory Materials Research Knowledge Base Construction, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Refractory Materials Investment Research Knowledge Base Construction

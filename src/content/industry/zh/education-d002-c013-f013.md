@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的材料核对与差异定位：权限�
 slug: /zh/industry/education-d002-c013-f013
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜文件权限·材料核对
-meta_description: 围绕中小学教师培训学分管理的材料核对与差异定位，说明权限与数据隔离的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学：权限数据隔离实操
+meta_description: 聚焦培训通知、学分认定表与参训名单的跨表冲突，拆解FastGPT文件级鉴权与团队隔离参数在材料核对中的执行链路，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 材料核对与差异定位, FastGPT权限数据隔离, teamId, tmbId
 ---
 
 # 中小学教师培训学分管理的材料核对与差异定位：权限与数据隔离

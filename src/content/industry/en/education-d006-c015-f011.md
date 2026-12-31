@@ -3,10 +3,11 @@ title: Database Connections and Operations for School Mental Health Screening an
 slug: /en/industry/education-d006-c015-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Databases | Progress
-meta_description: Student Mental Health: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Screening Records: Database and Ops Architecture
+meta_description: Covers FastGPT database & ops in enterprise workloads, detailing MONGODB_URI constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Psychological Screening Progress Records and Referral Statistics, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for School Mental Health Screening and Referrals: Track Progress and Check Statistics

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c085-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水泥智能尽调报告的HTTP 接口与外部系统
-meta_description: 水泥智能尽调报告的HTTP 接口与外部系统：水泥智能尽调报告的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 水泥、智能尽调报告、HTTP 接口与外部系统
+meta_title: 水泥智能尽调报告：FastGPTHTTP接口集成
+meta_description: 围绕水泥行业月报、财报、价格表与政策文件，解析跨页表头、口径冲突及废止条款噪声，说明FastGPT HTTP节点鉴权、变量绑定、超时与分页权衡，并给出报文核验和排障回归方法。
+keywords: FastGPT, 水泥, 智能尽调报告, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Grade Entry and Credit Recognitio
 slug: /en/industry/education-d007-c020-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Conversation | Review
-meta_description: Grades and Credits: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Grade Entry and Credit
+meta_description: FastGPT architecture guide for grade entry and credit recognition: memory-turn truncation, variables key pinning, maxContext limits, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition Traceability, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Grade Entry and Credit Recognition: Trace Exceptions and Review Results

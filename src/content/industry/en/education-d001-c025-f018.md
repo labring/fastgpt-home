@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Graduate Education Process Management:
 slug: /en/industry/education-d001-c025-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Reranking | Evidence
-meta_description: Graduate Education: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Reranking for Graduate Training Process
+meta_description: Field conflicts and non-standard forms in graduate training records degrade coarse retrieval. FastGPT hybrid recall, Cross-Encoder re-ranking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Process Evidence Queries, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Graduate Education Process Management: Find Supporting Evidence

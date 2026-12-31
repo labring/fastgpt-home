@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Project Annual Progress and Acceptanc
 slug: /en/industry/education-d008-c060-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Workflows | Access
-meta_description: Research Progress: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Research Acceptance
+meta_description: Field conflicts and evidence-chain constraints in research acceptance workflows, FastGPT DAG variables contracts, node-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Authorized Access and External Services in Annual, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Project Annual Progress and Acceptance: Manage Authorized Access and External Services

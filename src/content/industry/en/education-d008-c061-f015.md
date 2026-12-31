@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Outcome Registration and Intellectu
 slug: /en/industry/education-d008-c061-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Retrieval | Access
-meta_description: Research IP: review retrieval for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval Recall for Research IP Registration
+meta_description: Field conflicts, OCR noise, and temporal drift in research output records; FastGPT searchMode, similarity, limit, and quoteMaxToken trade-offs; log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Authorized Access and External Services in Research, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Outcome Registration and Intellectual Property: Manage Authorized Access and External Services

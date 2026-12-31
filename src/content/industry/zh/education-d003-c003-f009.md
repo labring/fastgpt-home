@@ -3,10 +3,11 @@ title: 幼儿园卫生保健与膳食管理的问答受理与缺项补问：工�
 slug: /zh/industry/education-d003-c003-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园卫生保健与膳食管理｜工具调用·缺项补问
-meta_description: 围绕幼儿园卫生保健与膳食管理的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合膳食食谱、食品留样记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园卫生保健与：工具调用插件实操
+meta_description: 聚焦膳食食谱、留样记录、消毒台账与健康检查表的跨表核对冲突，拆解FastGPT工具调用节点中必填主键锁死、toolChoice约束与OpenSandbox沙盒边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园卫生保健与膳食管理, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 幼儿园卫生保健与膳食管理的问答受理与缺项补问：工具调用与插件

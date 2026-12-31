@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c019-f015
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Duty-Free Research Report
-meta_description: Deployment and Upgrade for Duty-Free Research Report Retrieval
+meta_title: FastGPT Duty-Free Retrieval Deployment & Upgrade Guide
+meta_description: Production FastGPT architecture guide for duty-free research retrieval, covering unstructured document field conflicts, private deployment boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Duty-Free Research Retrieval, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Duty-Free Research Report Retrieval

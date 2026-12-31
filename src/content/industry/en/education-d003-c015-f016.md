@@ -3,10 +3,11 @@ title: Forms and User Interaction for School Mental Health Screening and Referra
 slug: /en/industry/education-d003-c015-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Forms | Intake
-meta_description: Student Mental Health: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Intake for Mental Health Screening Referral
+meta_description: FastGPT form intake for school mental health screening: formInput suspension state machine, downstream validation nodes, cross-document field conflicts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening and Referral, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for School Mental Health Screening and Referrals: Handle Questions and Collect Missing Information

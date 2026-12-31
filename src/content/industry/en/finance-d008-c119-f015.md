@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c119-f015
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Comprehensive Service
-meta_description: Deployment and Upgrade for Comprehensive Service Intelligent Due Diligence Reports
+meta_title: FastGPT Deployment & Upgrades: Enterprise Architecture Guide
+meta_description: Covers multi-source financial document ingestion, private cluster orchestration, runtime verification, and rollback workflows for production FastGPT.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, FastGPT-Powered Intelligent Due Diligence Reporting, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Comprehensive Service Intelligent Due Diligence Reports

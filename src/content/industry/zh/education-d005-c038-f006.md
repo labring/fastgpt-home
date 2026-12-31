@@ -3,10 +3,11 @@ title: 继续教育学时认定的资料版本与变更维护：定时任务与�
 slug: /zh/industry/education-d005-c038-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 继续教育学时认定｜任务触发·版本维护
-meta_description: 围绕继续教育学时认定的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合课程备案表、学习证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 继续教育学时认定资料版本变更维护：FastGPT定时工作流
+meta_description: 聚焦课程备案表、学习证明与学时认定表的版本变更维护，剖析FastGPT定时触发批处理中variables批次游标、toolChoice直出与responseData收敛的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 继续教育学时认定, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 继续教育学时认定的资料版本与变更维护：定时任务与自动化

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c155-f007
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Feed Financing Daily Reports
-meta_description: Workflow Orchestration for Feed Financing Daily Reports
+meta_title: FastGPT Workflow Orchestration for Feed Sector Daily
+meta_description: Production-grade FastGPT workflow design for feed financing daily reports, covering raw feed conflict resolution, DAG orchestration tradeoffs, node launch.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Feed Sector Daily Financing Reports, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Feed Financing Daily Reports

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Undergraduate Curriculum Planning: Compare Doc
 slug: /en/industry/education-d002-c018-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Tool Calls | Checks
-meta_description: Program Revision: review tool calls for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Calls for Curriculum Revision Reconciliation
+meta_description: Field conflicts across curriculum revision documents, FastGPT tool-call parameter constraints, OpenSandbox boundaries, and log-level regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Undergraduate Curriculum Planning: Compare Documents and Locate Differences

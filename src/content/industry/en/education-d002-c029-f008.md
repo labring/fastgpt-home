@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational College Curriculum Planning: Compar
 slug: /en/industry/education-d002-c029-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Workflows | Checks
-meta_description: Vocational Curricula: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Plan Reconciliation
+meta_description: Field-level conflict resolution and dirty-data tracing for vocational talent-development plans using FastGPT DAG nodes, variable contracts, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Talent-Development Plan Reconciliation, FastGPT Workflow Orchestration, formInputResult, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational College Curriculum Planning: Compare Documents and Locate Differences

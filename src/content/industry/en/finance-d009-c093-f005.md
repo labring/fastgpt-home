@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c093-f005
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Game
-meta_description: Multi-turn Dialogue and Prompt Engineering for Game Industry Research Report Retrieval
+meta_title: FastGPT Multi-Turn Prompts for Game Research Retrieval
+meta_description: Production architecture guide for multi-turn game investment research retrieval on FastGPT, covering cross-system data conflicts, context truncation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Game Research Retrieval on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Game Industry Research Report Retrieval

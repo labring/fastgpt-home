@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c006-f002
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Context and Token for Traditional Chinese Medicine
-meta_description: Context and Token for Traditional Chinese Medicine Investment Research Knowledge Base Construction
+meta_title: FastGPT Context & Token Budget for Traditional Chinese
+meta_description: Production architecture guidance for FastGPT deployments serving traditional Chinese medicine investment research use cases, covering multi-source document.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Traditional Chinese Medicine Investment Research Knowledge Bases, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token for Traditional Chinese Medicine Investment Research Knowledge Base Construction

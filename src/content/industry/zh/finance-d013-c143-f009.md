@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c143-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 软件开发融资日报的引用来源与溯源
-meta_description: 软件开发融资日报的引用来源与溯源：软件开发融资日报的引用来源与溯源，涵盖配置与验证建议
-keywords: 软件开发、融资日报、引用来源与溯源
+meta_title: 软件开发融资日报：FastGPT引用溯源
+meta_description: 基于FastGPT围绕代码提交、架构稿、Issue与依赖日志的命名错配和废止条款，说明quoteList空数组、quoteMaxToken截断与limit条数权衡。
+keywords: FastGPT, 软件开发, 融资日报, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

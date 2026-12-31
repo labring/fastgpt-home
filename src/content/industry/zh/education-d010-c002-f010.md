@@ -3,10 +3,11 @@ title: 幼儿园游戏活动组织的部署运维与应用交接：引用来源�
 slug: /zh/industry/education-d010-c002-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园游戏活动组织｜引用溯源·运维交接
-meta_description: 围绕幼儿园游戏活动组织的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合游戏观察记录、区域活动计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园游戏活动组织部署运维：引用溯源与FastGPT参数调优
+meta_description: 聚焦游戏观察记录与区域计划跨表冲突，剖析FastGPTquoteList空数组阻断、quoteMaxToken与limit配比，给出日志定位与回归验证的工程路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园游戏活动组织, 部署运维与应用交接, FastGPT引用溯源, quoteList, quoteMaxToken
 ---
 
 # 幼儿园游戏活动组织的部署运维与应用交接：引用来源与溯源

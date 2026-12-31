@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c126-f014
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Form and Interaction for Airport Revenue Yield
-meta_description: Form and Interaction for Airport Revenue Yield
+meta_title: FastGPT Airport Yield Form & Interaction Architecture Guide
+meta_description: Production-grade FastGPT architecture guide for airport yield reporting workflows, covering heterogeneous source field conflicts, form state machine.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Airport Yield Reporting Workflows in FastGPT, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Form and Interaction for Airport Revenue Yield

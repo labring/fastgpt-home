@@ -3,10 +3,11 @@ title: Forms and User Interaction for Research Project Annual Progress and Accep
 slug: /en/industry/education-d008-c060-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Forms | Access
-meta_description: Research Progress: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms for Research Project Acceptance Workflows
+meta_description: Cross-table field conflicts in annual research progress and acceptance documents, FastGPT formInput suspend-resume state machines, downstream validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Research Project Progress and Acceptance, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Research Project Annual Progress and Acceptance: Manage Authorized Access and External Services

@@ -3,10 +3,11 @@ title: Workflow Orchestration for University Laboratory Safety Classification: C
 slug: /en/industry/education-d002-c064-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Workflows | Checks
-meta_description: Lab Safety Categories: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Lab Safety Reconciliation
+meta_description: Cross-table field conflicts, DAG branch determinism, variable contracts, and regression checks for FastGPT workflows reconciling lab classification tables.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Safety Classification, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for University Laboratory Safety Classification: Compare Documents and Locate Differences

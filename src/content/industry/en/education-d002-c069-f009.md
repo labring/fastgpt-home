@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Journal Publication Licensing and Annual Verif
 slug: /en/industry/education-d002-c069-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Tool Calls | Checks
-meta_description: Journal Licensing: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calls for License Verification Reconciliation
+meta_description: Field-level reconciliation of journal publishing licenses and annual verification forms in FastGPT: functionCall parameter constraints, toolChoice routing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing License and Annual Verification, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Journal Publication Licensing and Annual Verification: Compare Documents and Locate Differences

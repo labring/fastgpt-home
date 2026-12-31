@@ -3,10 +3,11 @@ title: 幼儿园游戏活动组织的问答受理与缺项补问：知识库检�
 slug: /zh/industry/education-d003-c002-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园游戏活动组织｜知识检索·缺项补问
-meta_description: 围绕幼儿园游戏活动组织的问答受理与缺项补问，说明知识库检索与召回的配置前提与核对动作，结合游戏观察记录、区域活动计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园游戏活动组织问答受理缺项补问：FastGPT知识库召回
+meta_description: 针对游戏观察记录与区域活动计划的多源异构痛点，剖析FastGPT检索链路中searchMode、similarity与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园游戏活动组织, 问答受理与缺项补问, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 幼儿园游戏活动组织的问答受理与缺项补问：知识库检索与召回

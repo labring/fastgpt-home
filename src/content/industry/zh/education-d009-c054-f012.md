@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的多语资料与术语处理：文档�
 slug: /zh/industry/education-d009-c054-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜文档解析·多语术语
-meta_description: 围绕自学考试考籍与毕业审核的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自学考试考籍与毕：文档解析分块实操
+meta_description: 聚焦自考考籍档案、课程合格证与毕业申请表的多语种文档解析分块，剖析FastGPT的chunkSize与chunkSplitter在跨页表格、扫描印章PDF中的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 自学考试考籍与毕业审核的多语资料与术语处理：文档解析与分块

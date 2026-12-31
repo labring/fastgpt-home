@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d001-c041-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 名单筛查KYC 的多轮对话与提示词
-meta_description: 名单筛查KYC 的多轮对话与提示词：名单筛查KYC 的多轮对话与提示词，涵盖配置与验证建议
-keywords: 名单筛查、KYC 与反洗钱资料核验、多轮对话与提示词
+meta_title: 名单筛查KYC多轮对话提示词与FastGPT记忆配置实战
+meta_description: 围绕制裁清单全量包、PEP名单、涉恐实体与内部筛查报告，解析多语言别名、跨页PDF、版本冲突下的FastGPT记忆轮数、变量固化与日志排障验证。
+keywords: FastGPT, 名单筛查, KYC 与反洗钱资料核验, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

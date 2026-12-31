@@ -3,10 +3,11 @@ title: 职业院校专业设置备案的业务依据查询：引用来源与溯�
 slug: /zh/industry/education-d001-c028-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校专业设置备案｜引用溯源·依据查询
-meta_description: 围绕职业院校专业设置备案的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合专业设置备案表、人才需求论证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业院校专业备案溯源：FastGPT引用数组与参数裁剪工程
+meta_description: 聚焦专业设置备案表与新版目录代码核对，拆解FastGPTquoteList空数组阻断、quoteMaxToken与limit配比及detail报文核验。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校专业设置备案, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 职业院校专业设置备案的业务依据查询：引用来源与溯源

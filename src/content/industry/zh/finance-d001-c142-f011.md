@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d001-c142-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 身份证件KYC 的文档解析与分块
-meta_description: 身份证件KYC 的文档解析与分块：身份证件KYC 的文档解析与分块，涵盖配置与验证建议
-keywords: 身份证件、KYC 与反洗钱资料核验、文档解析与分块
+meta_title: 身份证件KYC 反洗钱资料核验：FastGPT文档解析分块
+meta_description: 聚焦身份证影像、公安核验报文与客户登记表的字段错位、生僻字及有效期冲突，拆解FastGPT解析链路、chunkSize权衡与三态索引排障验证。
+keywords: FastGPT, 身份证件, KYC 与反洗钱资料核验, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

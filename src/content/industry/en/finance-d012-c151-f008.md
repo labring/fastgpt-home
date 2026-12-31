@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c151-f008
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Railway and Highway Marketing
-meta_description: Tool Calling and Plugins for Railway and Highway Marketing Content
+meta_title: FastGPT Tool Call Guide for Rail/Road Marketing Workflows
+meta_description: Production FastGPT architecture guide for rail and road marketing content workflows, covering multi-source data drift, functionCall tool triggering.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Rail and Road Marketing Content Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Railway and Highway Marketing Content

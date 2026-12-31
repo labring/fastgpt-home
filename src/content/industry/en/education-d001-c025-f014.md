@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Graduate Education Process Manage
 slug: /en/industry/education-d001-c025-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Model Setup | Evidence
-meta_description: Graduate Education: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Binding for Graduate Training Evidence Queries
+meta_description: Field-level model binding, context window constraints, and runtime verification for FastGPT evidence queries across heterogeneous graduate training.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Process Evidence Queries, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Graduate Education Process Management: Find Supporting Evidence

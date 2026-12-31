@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c119-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Attribution for Comprehensive Service
-meta_description: Citation Sources and Attribution for Comprehensive Service Research Report Retrieval
+meta_title: Citation Provenance and Traceability for FastGPT Research
+meta_description: Covers FastGPT citation traceability in enterprise workloads, detailing quoteList constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, FastGPT Research Report Retrieval, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Attribution for Comprehensive Service Research Report Retrieval

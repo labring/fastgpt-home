@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c082-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水产养殖智能尽调报告的工作流编排
-meta_description: 水产养殖智能尽调报告的工作流编排：水产养殖智能尽调报告的工作流编排，涵盖配置与验证建议
-keywords: 水产养殖、智能尽调报告、工作流编排
+meta_title: 水产养殖智能尽调报告的FastGPT工作流编排实战
+meta_description: 面向养殖监测、投喂、繁育与病害单据，解析溶氧单位、跨页表头、时序错位及标准条款冲突，说明FastGPT DAG变量契约、人工分支与日志排障验证。
+keywords: FastGPT, 水产养殖, 智能尽调报告, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

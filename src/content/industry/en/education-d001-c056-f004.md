@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Teacher Qualification Exams and Certificati
 slug: /en/industry/education-d001-c056-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Vector Indexes | Evidence
-meta_description: Teacher Qualifications: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Certification Evidence
+meta_description: Field conflicts and index granularity in FastGPT retrieval for teacher certification: chunk parameters, multi-vector mapping, parsed-to-indexed windows.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Evidence Retrieval, FastGPT Vector Indexing, defaultToken, maxToken, enterprise RAG
 ---
 
 # Vector Models and Indexes for Teacher Qualification Exams and Certification: Find Supporting Evidence

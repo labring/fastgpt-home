@@ -3,10 +3,11 @@ title: Citations and Source Traceability for International Student Admissions an
 slug: /en/industry/education-d007-c049-f010
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Citations | Review
-meta_description: International Students: review citations for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Admissions Review
+meta_description: FastGPT retrieval citation arrays for international student admissions: quoteList, quoteMaxToken, limit, similarity, detail, and empty or truncated.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Student Admissions and Enrollment Anomaly Tracing, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citations and Source Traceability for International Student Admissions and Enrollment Records: Trace Exceptions and Review Results

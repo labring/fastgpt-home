@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Undergraduate Curriculum Planning
 slug: /en/industry/education-d008-c018-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Conversation | Access
-meta_description: Program Revision: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Curriculum Revision
+meta_description: FastGPT field conflicts and non-standard parsing in curriculum revision documents, context governance via variables and memory truncation, parameter verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Undergraduate Curriculum Planning: Manage Authorized Access and External Services

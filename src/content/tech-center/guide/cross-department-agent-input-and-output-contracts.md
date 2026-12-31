@@ -4,11 +4,12 @@ slug: /zh/guide/cross-department-agent-input-and-output-contracts
 page_type: deep
 source: https://doc.fastgpt.cn/guide/build/workflow/intro
 source_type: 深度场景内容
-meta_title: 跨部门复用企业智能体：字段契约与结构化输出设计
-meta_description: 企业跨部门复用智能体常因字段名称、必填规则与回传结构不统一而复制应用。FastGPT用可视化工作流统一入口契约，把部门差异收敛到字段、分支与输出模板，保障权限与接口不分叉。
+meta_title: FastGPT跨部门智能体字段契约与结构化输出设计
+meta_description: 企业跨部门复用智能体常因字段名称、必填规则与回传结构不统一而复制应用。FastGPT通过表单输入formInputResult与可视化工作流统一入口契约，保障权限与接口收敛。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-deep-01","article_id":"W22-deep-01-zh","language":"zh","content_type":"deep","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"cross-department-agent-input-and-output-contracts","source_file":"深度内容-W22/中文/W22-deep-01-zh.md","sha256":"173529127238acc8d6dbbeb91c31ed4eb76fd5651698bf5f3b4cbe44c26d08f5","meta_title":"跨部门复用企业智能体：字段契约与结构化输出设计","meta_description":"企业跨部门复用智能体常因字段名称、必填规则与回传结构不统一而复制应用。FastGPT用可视化工作流统一入口契约，把部门差异收敛到字段、分支与输出模板，保障权限与接口不分叉。"},"editorial_notes":["**来源说明**：本文《跨部门复用企业智能体与文档工作流：输入字段契约与结构化输出设计》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 企业智能体搭建, 跨部门工作流复用, formInputResult, 输入字段契约, 结构化输出
 ---
 
 # 跨部门复用企业智能体与文档工作流：输入字段契约与结构化输出设计

@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的材料起草与责任交接：分享�
 slug: /zh/industry/education-d004-c050-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜分享嵌入·起草交接
-meta_description: 围绕外籍教师聘任与课程安排的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 外籍教师聘任材料分享嵌入：FastGPT参数与排障
+meta_description: 聚焦外籍教师聘任与课程安排的材料起草与责任交接，剖析FastGPT聘任合同、工作许可材料、课程安排表与教学评价表在分享嵌入环节的字段冲突与脏数据痛点。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 外籍教师聘任与课程安排的材料起草与责任交接：分享与嵌入

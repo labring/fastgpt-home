@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的进度记录与统计核对：知识库�
 slug: /zh/industry/education-d006-c022-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜知识检索·进度核对
-meta_description: 围绕学生奖助贷与困难认定的进度记录与统计核对，说明知识库检索与召回的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生奖助贷与困难认定：进度记录统计知识库召回
+meta_description: 围绕学生奖助贷与困难认定进度记录与统计核对核心单据与跨表冲突，剖析FastGPT在searchMode与usingReRank上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 进度记录与统计核对, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 学生奖助贷与困难认定的进度记录与统计核对：知识库检索与召回

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c103-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Environmental Monitoring
-meta_description: Conversation Logs and Auditing for Environmental Monitoring Yield Rates
+meta_title: FastGPT Audit Architecture for Environmental Monitoring
+meta_description: Production-grade FastGPT audit architecture for environmental monitoring yield reporting, covering heterogeneous field conflicts, paginated conversation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Environmental Monitoring Yield Reporting, FastGPT Chat Log Auditing, offset, chatId, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Environmental Monitoring Yield Rates

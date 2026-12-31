@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c122-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 股份制银行投研知识库建设的引用来源与溯源
-meta_description: 股份制银行投研知识库建设的引用来源与溯源：股份制银行投研知识库建设的引用来源与溯源，涵盖配置与验证建议
-keywords: 股份制银行、投研知识库建设与治理、引用来源与溯源
+meta_title: 股份制银行投研知识库建设治理：FastGPT引用溯源
+meta_description: 聚焦内部研报、监管文件、行情表与同业报告的字段错位、版本冲突和时序差异，拆解FastGPT引用数组、截断与条数配比，并给出报文核验和回归方法。
+keywords: FastGPT, 股份制银行, 投研知识库建设与治理, FastGPT引用溯源, detail, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

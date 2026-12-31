@@ -3,10 +3,11 @@ title: Forms and User Interaction for Kindergarten Safety and Emergency Drills: 
 slug: /en/industry/education-d007-c005-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Forms | Review
-meta_description: Kindergarten Safety: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT formInput State Machine for Safety Traceability
+meta_description: FastGPT field conflicts across safety documents, formInput suspend-resume constraints, downstream validation mapping, and log-based diagnosis of timeout.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Traceability and Manual Review, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Kindergarten Safety and Emergency Drills: Trace Exceptions and Review Results

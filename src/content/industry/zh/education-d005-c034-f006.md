@@ -3,10 +3,11 @@ title: 职业技能等级认定社会评价的资料版本与变更维护：定�
 slug: /zh/industry/education-d005-c034-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 职业技能等级认定社会评价｜任务触发·版本维护
-meta_description: 围绕职业技能等级认定社会评价的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合评价实施方案、考生报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业技能等级认定：定时工作流实操
+meta_description: 针对评价实施方案、报名表与证书上报表的跨表冲突，剖析FastGPT定时触发链路中variables批次游标、toolChoice直出取舍与responseData日志核验。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业技能等级认定社会评价, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 职业技能等级认定社会评价的资料版本与变更维护：定时任务

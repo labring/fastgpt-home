@@ -3,10 +3,11 @@ title: Deployment and Upgrades for New Employee Onboarding and Training: Coordin
 slug: /en/industry/education-d010-c040-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Upgrades | Operations
-meta_description: Employee Onboarding: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment Upgrade and Migration Verification Guide
+meta_description: Field-level validation, image alignment, and migration lock handling for FastGPT onboarding handover: snapshot MONGODB_URI and PG_URL, verify OpenSandbox.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Handover, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for New Employee Onboarding and Training: Coordinate Operations and Application Handover

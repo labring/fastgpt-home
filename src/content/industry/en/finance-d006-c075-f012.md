@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c075-f012
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Vehicle Sector
-meta_description: Model Access and Configuration for Vehicle Sector Investment Research Knowledge Base Construction
+meta_title: FastGPT Model Configuration for Automotive Investment
+meta_description: Covers heterogeneous document parsing conflicts, FastGPT model gateway responsibility binding, parameter trade-offs, launch validation matrices.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automotive Investment Research Knowledge Base, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Vehicle Sector Investment Research Knowledge Base Construction

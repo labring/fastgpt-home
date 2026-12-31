@@ -4,11 +4,12 @@ slug: /zh/guide/self-hosted-document-workflows-local-models
 page_type: hub
 source: https://doc.fastgpt.cn/guide/build/workflow/intro
 source_type: 深度场景内容
-meta_title: 私有化文档处理与本地模型接入入口
-meta_description: 面向技术团队梳理 FastGPT 私有化部署中的文档处理应用、知识库检索、HTTP 对接与本地模型提供商接入，按输入材料、字段、路径和输出分流核对。
+meta_title: FastGPT私有化文档工作流与本地模型接入入口
+meta_description: 面向技术团队汇总FastGPT私有化部署下的文档处理工作流、PG_URL与MILVUS_ADDRESS向量检索、HTTP内网接口对接及本地模型提供商五类渠道绑定核对入口。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-hub-05","article_id":"W22-hub-05-zh","language":"zh","content_type":"hub","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"self-hosted-document-workflows-local-models","source_file":"聚合导航-W22/中文/W22-hub-05-zh.md","sha256":"9777a34aae9c46f43c6e5b005fd7ae50c033fa1fbf579042a082175d7ad7a293","meta_title":"私有化文档处理与本地模型接入入口","meta_description":"面向技术团队梳理 FastGPT 私有化部署中的文档处理应用、知识库检索、HTTP 对接与本地模型提供商接入，按输入材料、字段、路径和输出分流核对。"},"editorial_notes":["**来源说明**：本文《私有化部署文档处理应用与本地模型提供商接入的配置入口》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 私有化部署, 本地模型接入, 模型提供商配置, PG_URL, 内网文档工作流
 ---
 
 # 私有化部署文档处理应用与本地模型提供商接入的配置入口

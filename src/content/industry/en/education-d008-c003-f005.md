@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Kindergarten Healthcare and Meal 
 slug: /en/industry/education-d008-c003-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Conversation | Access
-meta_description: Child Health and Meals: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue: Authorized Access Architecture
+meta_description: FastGPT multi-turn dialogue for kindergarten health ledgers: memory-turn truncation, variables key pinning, customUid view isolation, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Meal Management, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Kindergarten Healthcare and Meal Management: Manage Authorized Access and External Services

@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的多语资料与术语处理：多轮对�
 slug: /zh/industry/education-d009-c022-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜多轮对话·多语术语
-meta_description: 围绕学生奖助贷与困难认定的多语资料与术语处理，说明多轮对话与提示词的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生奖助贷与困难认定：多语资料术语多轮对话编排
+meta_description: 围绕学生奖助贷与困难认定多语资料与术语处理核心单据与跨表冲突，剖析FastGPT在chatId与messages上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 多语资料与术语处理, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 学生奖助贷与困难认定的多语资料与术语处理：多轮对话与提示词

@@ -3,10 +3,11 @@ title: 中小学招生入学组织的问答受理与缺项补问：工作流编�
 slug: /zh/industry/education-d003-c008-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜工作流·缺项补问
-meta_description: 围绕中小学招生入学组织的问答受理与缺项补问，说明工作流编排的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学招生入学组织问答受理缺项补问：FastGPT工作流编排
+meta_description: 聚焦招生方案与报名材料清单的跨表冲突，拆解FastGPT工作流中variables契约、selectResult分支与formInputResult补问的稳定性边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 问答受理与缺项补问, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 中小学招生入学组织的问答受理与缺项补问：工作流编排

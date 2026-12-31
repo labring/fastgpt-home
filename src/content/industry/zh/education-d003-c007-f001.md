@@ -3,10 +3,11 @@ title: 中小学学籍建立与异动的问答受理与缺项补问：HTTP 接�
 slug: /zh/industry/education-d003-c007-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学学籍建立与异动｜接口调用·缺项补问
-meta_description: 围绕中小学学籍建立与异动的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合学籍档案、转学申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学学籍建立与：HTTP接口集成实操
+meta_description: 针对学籍档案、转学申请与休复学材料的跨系统核验，剖析FastGPT工作流HTTP节点在Authorization鉴权，详解HTTP 接口与外部系统参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学学籍建立与异动, 问答受理与缺项补问, FastGPTHTTP接口集成, variables, Content-Type
 ---
 
 # 中小学学籍建立与异动的问答受理与缺项补问：HTTP 接口

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Initial Review of Academic Journal Submissio
 slug: /en/industry/education-d003-c066-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Retrieval | Intake
-meta_description: Journal Submissions: review retrieval for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Journal Pre-Screening
+meta_description: Field conflicts across submission metadata, author tables, and plagiarism reports drive recall noise in FastGPT pre-screening; covers hybrid search tuning.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Manuscript Pre-Screening, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Initial Review of Academic Journal Submissions: Handle Questions and Collect Missing Information

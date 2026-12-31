@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c055-f010
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Air Governance Revenue Yields
-meta_description: Database and Operations for Air Governance Revenue Yields
+meta_title: FastGPT Architecture Guide: Air Quality Yield Data & Ops
+meta_description: Production FastGPT architecture for air quality governance yield workflows, covering multi-source data conflict resolution, private storage trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Air Quality Governance Yield Calculation, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for Air Governance Revenue Yields

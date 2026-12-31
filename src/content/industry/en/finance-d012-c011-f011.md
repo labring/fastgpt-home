@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c011-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Snack Food Marketing
-meta_description: Document Parsing and Chunking for Snack Food Marketing Content
+meta_title: FastGPT Document Chunking for Snack Food Marketing Content
+meta_description: Covers multi-source unstructured snack food document challenges, FastGPT server-side parsing pipeline tradeoffs, chunk parameter constraints.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Snack Food Marketing Content, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Snack Food Marketing Content

@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的部署运维与应用交接：部署与升�
 slug: /zh/industry/education-d010-c039-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜部署升级·运维交接
-meta_description: 围绕考务组织与违纪处理的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT考务组织与违纪处理：部署运维应用私有部署升级
+meta_description: 面向考务违纪处理场景，剖析FastGPT私有化集群升级中MONGODB_URI与PG_URL快照回滚、OpenSandbox版本对齐及迁移脚本手动触发顺序。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 考务组织与违纪处理的部署运维与应用交接：部署与升级

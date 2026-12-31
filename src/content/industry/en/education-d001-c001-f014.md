@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Daily Kindergarten Care Managemen
 slug: /en/industry/education-d001-c001-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Model Setup | Evidence
-meta_description: Kindergarten Care: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Childcare Evidence Queries
+meta_description: Production guide for FastGPT model integration in childcare evidence queries: cross-document field conflicts, five model roles, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Childcare Daily-Life Management Evidence Queries, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Daily Kindergarten Care Management: Find Supporting Evidence

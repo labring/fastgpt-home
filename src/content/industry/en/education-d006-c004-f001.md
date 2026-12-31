@@ -3,10 +3,11 @@ title: HTTP Integrations for Kindergarten and Family Communication: Track Progre
 slug: /en/industry/education-d006-c004-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | HTTP | Progress
-meta_description: Family Communication: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interfaces for Kindergarten Home-School
+meta_description: FastGPT HTTP node patterns for kindergarten home-school progress reconciliation: cross-source field conflicts, offset pagination, empty-array false.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication Progress Records and Statis, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Kindergarten and Family Communication: Track Progress and Check Statistics

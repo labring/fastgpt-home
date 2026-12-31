@@ -3,10 +3,11 @@ title: 学术期刊经营合作管理的授权访问与对外服务：工作流�
 slug: /zh/industry/education-d008-c070-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊经营合作管理｜工作流·授权访问
-meta_description: 围绕学术期刊经营合作管理的授权访问与对外服务，说明工作流编排的配置前提与核对动作，结合经营合作协议、广告审查表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术期刊经营合作管理：授权访问对外工作流编排
+meta_description: 拆解经营合作协议、广告审查表与发行材料的多源异构冲突，剖析FastGPT工作流中variables类型契约，拆解variables与selectResult参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊经营合作管理, 授权访问与对外服务, FastGPT工作流编排, variables, selectResult
 ---
 
 # 学术期刊经营合作管理的授权访问与对外服务：工作流编排

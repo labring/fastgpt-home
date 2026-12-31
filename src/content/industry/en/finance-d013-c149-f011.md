@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c149-f011
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Steel Trade Financing
-meta_description: Document Parsing and Chunking for Steel Trade Financing Daily Reports
+meta_title: FastGPT Document Parsing for Steel Trade Finance Reports
+meta_description: Production guide for FastGPT document parsing, chunking, and index state management for steel trade finance daily reports, covering heterogeneous source.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Steel Trade Finance Daily Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Steel Trade Financing Daily Reports

@@ -3,10 +3,11 @@ title: Forms and User Interaction for School Mental Health Screening and Referra
 slug: /en/industry/education-d007-c015-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Forms | Review
-meta_description: Student Mental Health: review forms for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Nodes for Screening Referral Traceability
+meta_description: FastGPT formInput suspend-resume design for school mental health screening referrals: field conflict handling, downstream regex and master-data validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Mental Health Screening Referral Traceability, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for School Mental Health Screening and Referrals: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Student Awards, Financial Aid and Hards
 slug: /en/industry/education-d009-c022-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Parsing | Multilingual
-meta_description: Student Financial Aid: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Student Aid Records
+meta_description: Cross-page tables, stamped scans, and multi-level clauses break naive chunking. FastGPT parsed, indexing, and indexed states plus chunkSize.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Student Aid, Loan, and Hardship Determination, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Student Awards, Financial Aid and Hardship Assessment: Handle Multilingual Materials and Terminology

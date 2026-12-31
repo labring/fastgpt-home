@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c112-f015
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for White Goods Intelligent Due
-meta_description: Deployment and Upgrade for White Goods Intelligent Due Diligence Reports
+meta_title: FastGPT White Goods Due Diligence Deployment & Upgrade Guide
+meta_description: Production-grade FastGPT architecture guidance for white goods due diligence, covering cross-source data reconciliation, private mirror orchestration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, White Goods Due Diligence Workloads, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for White Goods Intelligent Due Diligence Reports

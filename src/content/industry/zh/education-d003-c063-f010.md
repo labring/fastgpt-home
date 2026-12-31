@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的问答受理与缺项补问：引用来�
 slug: /zh/industry/education-d003-c063-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜引用溯源·缺项补问
-meta_description: 围绕学术不端举报调查处理的问答受理与缺项补问，说明引用来源与溯源的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术不端举报受理溯源：FastGPT引用数组与缺项补问工程
+meta_description: 学术不端举报受理需核对举报材料、论文原文与查重报告，FastGPT检索节点输出quoteList引用数组，quoteMaxToken裁剪与limit条数配比决定溯源完整性。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 问答受理与缺项补问, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 学术不端举报调查处理的问答受理与缺项补问：引用来源与溯源

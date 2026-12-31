@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for College Admissions and Applicat
 slug: /en/industry/education-d006-c052-f007
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Chat Records | Progress
-meta_description: College Admissions: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Audit for Admissions Filing Systems
+meta_description: Audit logging architecture for FastGPT admissions filing: cross-table field conflicts, pagination via chatId and offset, detail provenance.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Provincial Admissions Filing, FastGPT Chat Log Auditing, chatId, total, enterprise RAG
 ---
 
 # Conversation Records and Traceability for College Admissions and Application Placement: Track Progress and Check Statistics

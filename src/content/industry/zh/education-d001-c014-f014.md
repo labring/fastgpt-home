@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的业务依据查询：模型接入与配�
 slug: /zh/industry/education-d001-c014-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜模型配置·依据查询
-meta_description: 围绕学校德育与班主任工作的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学校德育与班主任工作业务依据查询：FastGPT模型接入配置
+meta_description: 聚焦主题班会方案与家访记录等单据的跨表冲突，剖析FastGPT五类模型绑定、maxContext与toolChoice制约，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 业务依据查询, FastGPT模型接入配置, quoteMaxToken, maxContext
 ---
 
 # 学校德育与班主任工作的业务依据查询：模型接入与配置

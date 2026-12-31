@@ -3,10 +3,11 @@ title: HTTP Integrations for Corporate Sales and Product Training: Trace Excepti
 slug: /en/industry/education-d007-c042-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | HTTP | Review
-meta_description: Sales Training: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP API Integration for Enterprise Sales Product
+meta_description: Field-level exception tracing for sales training records via FastGPT HTTP request nodes: variable binding, pagination idempotency, false-success detection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Corporate Sales and Product Training: Trace Exceptions and Review Results

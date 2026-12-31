@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Adult College Entrance Applicat
 slug: /en/industry/education-d010-c055-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Chat Records | Operations
-meta_description: Adult Admissions: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Audit for Enrollment Handover
+meta_description: Audit-chain design for adult higher education enrollment: FastGPT conversation log pagination, detail traceability, shared versus split log storage.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Higher Education Enrollment and Admissions Handover, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Adult College Entrance Applications and Admissions: Coordinate Operations and Application Handover

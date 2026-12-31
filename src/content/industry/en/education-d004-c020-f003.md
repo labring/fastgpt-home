@@ -3,10 +3,11 @@ title: Sharing and Embedding for Grade Entry and Credit Recognition: Draft Mater
 slug: /en/industry/education-d004-c020-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Sharing & Embeds | Handover
-meta_description: Grades and Credits: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed for Grade and Credit Records
+meta_description: Field conflicts across transcripts and credit recognition forms propagate into FastGPT share and embed links. Covers shareId quotas, customUid mapping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition Records, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Grade Entry and Credit Recognition: Draft Materials and Hand Over Responsibilities

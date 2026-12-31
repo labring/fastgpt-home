@@ -3,10 +3,11 @@ title: Database Connections and Operations for Degree Awards and Certificate Inf
 slug: /en/industry/education-d010-c026-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Databases | Operations
-meta_description: Degree Certificates: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Storage Layer for Degree Conferral: Ops Guide
+meta_description: Production guide for FastGPT storage layer in degree conferral: MongoDB/pgvector consistency, connection pool limits, backup verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral and Certificate Reporting, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Degree Awards and Certificate Information Reporting: Coordinate Operations and Application Handover

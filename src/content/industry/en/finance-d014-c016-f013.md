@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c016-f013
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Photovoltaic
-meta_description: Knowledge Base Retrieval and Recall for Photovoltaic Financial Report Analysis
+meta_title: FastGPT RAG Retrieval for Photovoltaic Financial Report
+meta_description: Production-grade FastGPT retrieval architecture for photovoltaic financial analysis, covering heterogeneous document field noise, RRF rerank parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Photovoltaic Financial Report Analysis, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Photovoltaic Financial Report Analysis

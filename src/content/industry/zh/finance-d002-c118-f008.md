@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d002-c118-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 统一入口一体化 AI 平台的工具调用与插件
-meta_description: 统一入口一体化 AI 平台的工具调用与插件：统一入口一体化 AI 平台的工具调用与插件，涵盖配置与验证建议
-keywords: 统一入口、一体化 AI 平台与多应用编排、工具调用与插件
+meta_title: FastGPT统一入口：一体化 AI工具调用插件
+meta_description: 围绕AI应用注册单、请求报文、鉴权日志与权限变更记录，拆解字段错位、链路断痕、工具误触发及沙盒边界，给出FastGPT参数约束与排障回归方法。
+keywords: FastGPT, 统一入口, 一体化 AI 平台与多应用编排, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Journal Review, Proofreading and Editorial 
 slug: /en/industry/education-d001-c068-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Vector Indexes | Evidence
-meta_description: Journal Editing: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Journal Review Compliance
+meta_description: Engineering guide for FastGPT vector indexing of journal review documents: chunking trade-offs, multi-vector mapping, cross-table field conflicts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Editorial Quality Compliance Queries in Journal Three-Stage, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for Journal Review, Proofreading and Editorial Quality: Find Supporting Evidence

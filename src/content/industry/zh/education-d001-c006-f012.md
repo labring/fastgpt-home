@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的业务依据查询：文档解析�
 slug: /zh/industry/education-d001-c006-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜文档解析·依据查询
-meta_description: 围绕幼儿园办园行为与质量自评的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园办园行为与：文档解析分块实操
+meta_description: 针对自评报告与问题清单的跨页表格、扫描印章等非标结构，剖析FastGPT的chunkSize与chunkSplitter切分博弈及三态索引流转，提供日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 幼儿园办园行为与质量自评的业务依据查询：文档解析与分块

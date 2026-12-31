@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c136-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 贵金属研报检索的引用来源与溯源
-meta_description: 贵金属研报检索的引用来源与溯源：贵金属研报检索的引用来源与溯源，涵盖配置与验证建议
-keywords: 贵金属、研报检索与问答、引用来源与溯源
+meta_title: 贵金属研报检索问答：FastGPT引用溯源
+meta_description: 围绕行情快照、持仓明细、供需平衡表、投研报告与交割结算单，拆解合约代码错位、扫描遮挡和口径冲突下的FastGPT引用链路、参数权衡及日志核验方法。
+keywords: FastGPT, 贵金属, 研报检索与问答, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

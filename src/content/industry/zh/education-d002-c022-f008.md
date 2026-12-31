@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的材料核对与差异定位：工作流�
 slug: /zh/industry/education-d002-c022-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜工作流·材料核对
-meta_description: 围绕学生奖助贷与困难认定的材料核对与差异定位，说明工作流编排的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生奖助贷与困难认定：材料核对差异工作流编排
+meta_description: 聚焦困难认定表与贷款回执的跨表字段冲突，拆解FastGPT工作流编排中variables类型契约与selectResult分支路由的稳定性边界，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 材料核对与差异定位, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 学生奖助贷与困难认定的材料核对与差异定位：工作流编排

@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Grade Entry and Credit Recognition: Han
 slug: /en/industry/education-d009-c020-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Parsing | Multilingual
-meta_description: Grades and Credits: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Transcript Ingestion
+meta_description: Field conflict mechanics in cross-page transcript tables, FastGPT chunking parameter trade-offs, index state transitions, and log-driven verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Transcript Ingestion and Credit Recognition, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Grade Entry and Credit Recognition: Handle Multilingual Materials and Terminology

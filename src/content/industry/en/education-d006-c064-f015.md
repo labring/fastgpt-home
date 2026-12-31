@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for University Laboratory Safety Classification:
 slug: /en/industry/education-d006-c064-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Retrieval | Progress
-meta_description: Lab Safety Categories: review retrieval for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Lab Safety Classification Records
+meta_description: Covers FastGPT rag retrieval for FastGPT Knowledge Bases, detailing searchMode and usingReRank trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, FastGPT Knowledge Bases, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for University Laboratory Safety Classification: Track Progress and Check Statistics

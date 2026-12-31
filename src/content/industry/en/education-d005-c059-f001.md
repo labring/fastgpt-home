@@ -3,10 +3,11 @@ title: HTTP Integrations for Research Budget Adjustments and Reimbursement: Main
 slug: /en/industry/education-d005-c059-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | HTTP | Versions
-meta_description: Research Finance: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Request Node for Research Grant Budget
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Grant Budget Adjustment and Reimbursement Document, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Research Budget Adjustments and Reimbursement: Maintain Document Versions and Changes

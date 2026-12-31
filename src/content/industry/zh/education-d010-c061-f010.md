@@ -3,10 +3,11 @@ title: 科研成果登记与知识产权管理的部署运维与应用交接：�
 slug: /zh/industry/education-d010-c061-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 科研成果登记与知识产权管理｜引用溯源·运维交接
-meta_description: 围绕科研成果登记与知识产权管理的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合成果登记表、专利交底书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研成果登记与知：引用溯源实操
+meta_description: 科研成果登记与知识产权管理部署运维交接指南：剖析成果登记表与专利交底书跨源字段冲突，详解 FastGPT 检索节点 quoteList 空数组阻断，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研成果登记与知识产权管理, 部署运维与应用交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 科研成果登记与知识产权管理的部署运维与应用交接：引用溯源

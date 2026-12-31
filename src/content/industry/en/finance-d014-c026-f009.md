@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c026-f009
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Publishing Financial Report Analysis: Reference Sourcing
-meta_description: Publishing Financial Report Analysis: Reference Sourcing and Traceability
+meta_title: FastGPT Citation Traceability for Published Financial Report
+meta_description: Covers citation field conflicts across financial report sources, FastGPT retrieval parameter trade-offs, runtime verification matrices.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Published Financial Report Analysis, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Publishing Financial Report Analysis: Reference Sourcing and Traceability

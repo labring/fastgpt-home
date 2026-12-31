@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Teacher Training Credits: Trace Excepti
 slug: /en/industry/education-d007-c013-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Workflows | Review
-meta_description: Teacher Credits: review workflows for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for K-12 Teacher Training
+meta_description: FastGPT field conflicts and dirty-data propagation across heterogeneous credit documents, deterministic DAG routing with interaction suspension contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Teacher Training, FastGPT Workflow Orchestration, responseData, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Teacher Training Credits: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Kindergarten Operations and Quality Self-Asses
 slug: /en/industry/education-d003-c006-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Tool Calls | Intake
-meta_description: Kindergarten Quality: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Kindergarten Self-Assessment
+meta_description: Engineering guide for FastGPT tool calling in kindergarten self-assessment Q&A: field conflicts, toolChoice constraints, required keys, OpenSandbox quotas.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment Q&A, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Kindergarten Operations and Quality Self-Assessment: Handle Questions and Collect Missing Information

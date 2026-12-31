@@ -3,10 +3,11 @@ title: 科研项目年度进展与验收的异常追溯与人工复核：对话�
 slug: /zh/industry/education-d007-c060-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目年度进展与验收｜会话记录·异常追溯
-meta_description: 围绕科研项目年度进展与验收的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合年度进展报告、中期检查材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研项目验收异常追溯：对话日志审计与FastGPT参数权衡
+meta_description: 针对年度进展报告与验收材料的多源异构核对，剖析FastGPT对话审计接口中chatId、total、detail等参数在日志共库与独立拆分下的工程约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目年度进展与验收, 异常追溯与人工复核, FastGPT对话日志审计, chatId, responseChatItemId
 ---
 
 # 科研项目年度进展与验收的异常追溯与人工复核：对话日志与审计

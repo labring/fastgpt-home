@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Project Task Agreement Signing: Tra
 slug: /en/industry/education-d007-c058-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Retrieval | Review
-meta_description: Research Agreements: review retrieval for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Task Book Signing: Anomaly Tracing
+meta_description: Engineering guide to FastGPT knowledge base retrieval for research task book signing: cross-table field conflicts, searchMode and similarity trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Book Signing, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Project Task Agreement Signing: Trace Exceptions and Review Results

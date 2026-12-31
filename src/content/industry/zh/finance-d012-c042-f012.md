@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c042-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 品牌代运营营销内容的模型接入与配置
-meta_description: 品牌代运营营销内容的模型接入与配置：品牌代运营营销内容的模型接入与配置，涵盖配置与验证建议
-keywords: 品牌代运营、营销内容与获客、模型接入与配置
+meta_title: 品牌代运营营销内容获客：FastGPT模型接入配置
+meta_description: 面向金融保险财富管理品牌代运营场景，梳理电商交易、社媒互动、月度报表与平台规则的字段冲突，说明FastGPT五类模型绑定、参数权衡及日志排障验证。
+keywords: FastGPT, 品牌代运营, 营销内容与获客, FastGPT模型接入配置, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

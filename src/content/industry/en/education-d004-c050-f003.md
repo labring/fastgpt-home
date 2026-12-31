@@ -3,10 +3,11 @@ title: Sharing and Embedding for Foreign Teacher Recruitment and Course Scheduli
 slug: /en/industry/education-d004-c050-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Sharing & Embeds | Handover
-meta_description: Foreign Teachers: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed: Dossier Handover Architecture
+meta_description: Covers FastGPT share & web embed for Foreign Teacher Appointment Dossiers, detailing shareId constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Teacher Appointment Dossiers, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Foreign Teacher Recruitment and Course Scheduling: Draft Materials and Hand Over Responsibilities

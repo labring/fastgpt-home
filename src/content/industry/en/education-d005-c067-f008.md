@@ -3,10 +3,11 @@ title: Workflow Orchestration for Peer Review Organization: Maintain Document Ve
 slug: /en/industry/education-d005-c067-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Workflows | Versions
-meta_description: Peer Review: review workflows for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Peer Review Versioning Workflow Architecture
+meta_description: FastGPT DAG orchestration for peer review document versioning: cross-source conflicts, variables type contracts, controlled reflow, and silent no-op.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Document Versioning and Change Maintenance, FastGPT Workflow Orchestration, nodeId, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Peer Review Organization: Maintain Document Versions and Changes

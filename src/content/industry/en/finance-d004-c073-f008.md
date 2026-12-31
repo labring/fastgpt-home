@@ -4,11 +4,12 @@ slug: /en/industry/finance-d004-c073-f008
 page_type: Industry scenario page
 article_section: Compliance and Internal Policy Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Operating Procedure Compliance
-meta_description: Tool Calling and Plugins for Operating Procedure Compliance
+meta_title: FastGPT Tool Calling & Plugins for Compliance Procedure
+meta_description: Production architecture guidance for FastGPT tool calling, functionCall constraints, dynamic variables, sandbox limits, and regression checks for regulated.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Compliance Procedure Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Operating Procedure Compliance

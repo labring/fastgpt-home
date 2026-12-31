@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d005-c008-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 交易规则客户服务的知识库检索与召回
-meta_description: 交易规则客户服务的知识库检索与召回：交易规则客户服务的知识库检索与召回，涵盖配置与验证建议
-keywords: 交易规则、客户服务与账户咨询、知识库检索与召回
+meta_title: 交易规则客户服务账户咨询：FastGPT知识库召回
+meta_description: 面向交易规则文档、合规文档、配置表与咨询口径并存场景，拆解字段错位、废止版本及阈值冲突对召回的影响，结合FastGPT混合检索、重排与引用预算参数给出排障核验路径。
+keywords: FastGPT, 交易规则, 客户服务与账户咨询, FastGPT知识库召回, searchMode, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

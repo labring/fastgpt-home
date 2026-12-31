@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c140-f004
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Funding Source KYC
-meta_description: Vector Models and Indexing for Funding Source KYC: covering configuration and validation guidance.
+meta_title: FastGPT Vector Index Architecture for Source-of-Funds KYC
+meta_description: Production-grade FastGPT architecture guide for source-of-funds KYC: heterogeneous document parsing tradeoffs, original text chunking vs vector ID.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Source-of-Funds KYC Verification, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Funding Source KYC

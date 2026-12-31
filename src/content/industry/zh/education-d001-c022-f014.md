@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的业务依据查询：模型接入与配�
 slug: /zh/industry/education-d001-c022-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜模型配置·依据查询
-meta_description: 围绕学生奖助贷与困难认定的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生奖助贷与困难认定业务依据查询：FastGPT模型接入配置
+meta_description: 聚焦家庭经济困难认定表与贷款回执的跨系统核验，剖析FastGPT五类模型职责绑定、上下文窗口与计费核算的工程权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 学生奖助贷与困难认定的业务依据查询：模型接入与配置

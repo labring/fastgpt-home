@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的材料起草与责任�
 slug: /zh/industry/education-d004-c036-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜分享嵌入·起草交接
-meta_description: 围绕专业技术人员职业资格考试报名审核的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：分享与嵌入实操
+meta_description: 围绕专业技术人员职业资格考试报名审核材料起草与责任交接核心单据与跨表冲突，剖析FastGPT在shareId与customUid上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 专业技术人员职业资格考试报名审核的材料起草与责任交接：分享与

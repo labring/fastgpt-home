@@ -3,10 +3,11 @@ title: Forms and User Interaction for College Entrance Exam Application Eligibil
 slug: /en/industry/education-d007-c051-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Forms | Review
-meta_description: Entrance Exam Eligibility: review forms for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Forms for Exam Eligibility Review Traceability
+meta_description: Field conflict traceability across registration forms, FastGPT formInput suspension and resume state machines, downstream validation constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, General College Entrance Examination Registration Eligibility, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for College Entrance Exam Application Eligibility: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Initial Review of Academic Journal Submissions
 slug: /en/industry/education-d009-c066-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Workflows | Multilingual
-meta_description: Journal Submissions: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Multilingual Manuscript
+meta_description: Cross-source field conflicts in journal submission intake: FastGPT DAG node contracts, deterministic branch routing, type coercion, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Manuscript Screening at Academic Journals, FastGPT Workflow Orchestration, responseData, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Initial Review of Academic Journal Submissions: Handle Multilingual Materials and Terminology

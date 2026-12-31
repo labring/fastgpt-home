@@ -3,10 +3,11 @@ title: 学术期刊经营合作管理的材料起草与责任交接：分享与�
 slug: /zh/industry/education-d004-c070-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊经营合作管理｜分享嵌入·起草交接
-meta_description: 围绕学术期刊经营合作管理的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合经营合作协议、广告审查表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术期刊经营合作管理：材料起草责任分享与嵌入
+meta_description: 拆解经营合作协议、广告审查表与发行材料的跨表冲突，剖析FastGPT免登录分享中shareId、customUid与detail暴露边界，给出日志定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊经营合作管理, 材料起草与责任交接, FastGPT分享与嵌入, shareId, detail
 ---
 
 # 学术期刊经营合作管理的材料起草与责任交接：分享与嵌入

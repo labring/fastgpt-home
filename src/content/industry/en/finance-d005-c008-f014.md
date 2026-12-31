@@ -4,11 +4,12 @@ slug: /en/industry/finance-d005-c008-f014
 page_type: Industry scenario page
 article_section: Customer Service and Account Enquiries
 is_part_of: FastGPT Tech Center
-meta_title: Form and Interaction for Trading Rule Customer Service
-meta_description: Form and Interaction for Trading Rule Customer Service
+meta_title: FastGPT Trading Rules Service Workflow Architecture Guide
+meta_description: Covers FastGPT interactive form nodes in enterprise workloads, detailing formInput constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Trading Rules Customer Service Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Form and Interaction for Trading Rule Customer Service

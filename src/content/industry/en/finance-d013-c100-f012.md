@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c100-f012
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Property Management
-meta_description: Model Integration and Configuration for Property Management Financing Daily Reports
+meta_title: FastGPT Model Integration & Configuration for Property
+meta_description: Production-grade FastGPT architecture guide for property financing daily reports, covering heterogeneous document field conflicts, model gateway parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Property Management Financing Daily Reports, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Property Management Financing Daily Reports

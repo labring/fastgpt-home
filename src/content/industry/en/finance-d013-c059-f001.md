@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c059-f001
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Industrial Metal
-meta_description: HTTP Interfaces and External Systems for Industrial Metal Financing Daily Reports
+meta_title: FastGPT Architecture Guide for Industrial Metals Financing
+meta_description: Production-grade FastGPT architecture guidance for industrial metals financing daily report pipelines, covering multi-source semantic drift, workflow HTTP.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Metals Financing Daily Report Data Pipelines, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Industrial Metal Financing Daily Reports

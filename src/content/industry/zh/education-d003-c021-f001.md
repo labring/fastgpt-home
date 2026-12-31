@@ -3,10 +3,11 @@ title: 学籍异动与毕业资格审核的问答受理与缺项补问：HTTP �
 slug: /zh/industry/education-d003-c021-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 学籍异动与毕业资格审核｜接口调用·缺项补问
-meta_description: 围绕学籍异动与毕业资格审核的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合休复学申请、转专业申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学籍异动与毕业资：HTTP接口集成实操
+meta_description: 聚焦休复学申请、毕业审核清单等单据，剖析FastGPT工作流HTTP节点调用教务系统时Authorization鉴权、responseData假成功识别、分页拉取与幂等防重。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学籍异动与毕业资格审核, 问答受理与缺项补问, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 学籍异动与毕业资格审核的问答受理与缺项补问：HTTP 接口

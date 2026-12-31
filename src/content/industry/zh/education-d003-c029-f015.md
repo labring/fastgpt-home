@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的问答受理与缺项补问：检�
 slug: /zh/industry/education-d003-c029-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜知识检索·缺项补问
-meta_description: 围绕职业院校人才培养方案制定的问答受理与缺项补问，说明知识库检索与召回的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校人才培养：知识库召回实操
+meta_description: 针对人才培养方案制定中岗位能力与课程映射的检索召回难题，剖析FastGPT多路召回中searchMode、similarity，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 问答受理与缺项补问, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 职业院校人才培养方案制定的问答受理与缺项补问：检索召回

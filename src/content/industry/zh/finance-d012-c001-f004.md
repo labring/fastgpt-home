@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c001-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: IT 服务营销内容的向量模型与索引
-meta_description: IT 服务营销内容的向量模型与索引：IT 服务营销内容的向量模型与索引，涵盖配置与验证建议
-keywords: IT 服务、营销内容与获客、向量模型与索引
+meta_title: IT 服务营销内容获客：FastGPT向量索引
+meta_description: 面向金融IT服务投研与营销素材，解析多源文档、日志与财报字段冲突，结合FastGPT分块、向量库映射及索引状态，给出重建盲区与召回排障验证路径。
+keywords: FastGPT, IT 服务, 营销内容与获客, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

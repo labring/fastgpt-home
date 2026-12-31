@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c105-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 生物制品投研知识库建设的数据库与运维
-meta_description: 生物制品投研知识库建设的数据库与运维：生物制品投研知识库建设的数据库与运维，涵盖配置与验证建议
-keywords: 生物制品、投研知识库建设与治理、数据库与运维
+meta_title: 生物制品投研知识库建设治理：FastGPT数据库运维
+meta_description: 围绕药审扫描件、年报、临床试验、药典与质量监测单据，拆解多源字段冲突、FastGPT存储连接池权衡及日志排障验证方法，给出MONGODB_URI与PG_URL工程约束与报文核验路径。
+keywords: FastGPT, 生物制品, 投研知识库建设与治理, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 科研项目任务书签订的材料起草与责任交接：分享与嵌�
 slug: /zh/industry/education-d004-c058-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜分享嵌入·起草交接
-meta_description: 围绕科研项目任务书签订的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研项目任务书签订材料起草责任交接：FastGPT分享与嵌入
+meta_description: 聚焦科研项目任务书签订中材料起草与责任交接环节，剖析多源异构单据核对痛点，详解FastGPT分享嵌入的shareId、customUid、chatId参数约束与QPM限流保护。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 科研项目任务书签订的材料起草与责任交接：分享与嵌入

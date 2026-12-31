@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Kindergarten Safety and Emergency Drills: Coo
 slug: /en/industry/education-d010-c005-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Upgrades | Operations
-meta_description: Kindergarten Safety: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT v4.18.0 Deployment, Upgrade, and Handover
+meta_description: Production guide for FastGPT v4.18.0 upgrades: OpenSandbox image alignment, AGENT_SANDBOX_MAX quotas, chunk migration ordering, REDIS_URL lock cleanup.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Operations, FastGPT Deployment & Upgrades, fastAgent, OpenSandbox, enterprise RAG
 ---
 
 # Deployment and Upgrades for Kindergarten Safety and Emergency Drills: Coordinate Operations and Application Handover

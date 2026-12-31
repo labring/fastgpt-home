@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d001-c040-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 受益所有人KYC 的部署与升级
-meta_description: 受益所有人KYC 的部署与升级：受益所有人KYC 的部署与升级，涵盖配置与验证建议
-keywords: 受益所有人、KYC 与反洗钱资料核验、部署与升级
+meta_title: 受益所有人KYC 反洗钱资料核验：FastGPT私有部署升级
+meta_description: 围绕工商档案、股权说明与第三方核验报告的扫描脏数据和口径冲突，拆解FastGPT私有化部署、镜像对齐、迁移顺序及日志排障验证路径。
+keywords: FastGPT, 受益所有人, KYC 与反洗钱资料核验, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

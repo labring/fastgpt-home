@@ -3,10 +3,11 @@ title: 科研项目年度进展与验收的业务依据查询：工作流编排
 slug: /zh/industry/education-d001-c060-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目年度进展与验收｜工作流·依据查询
-meta_description: 围绕科研项目年度进展与验收的业务依据查询，说明工作流编排的配置前提与核对动作，结合年度进展报告、中期检查材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研项目年度进展与验收业务依据查询：FastGPT工作流编排
+meta_description: 针对年度进展报告与验收材料的多源异构核对，剖析FastGPT工作流编排中variables类型契约、交互节点状态持久化与分支路由稳定性边界，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目年度进展与验收, 业务依据查询, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 科研项目年度进展与验收的业务依据查询：工作流编排

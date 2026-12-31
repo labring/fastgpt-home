@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Journal Review, Proofreading and 
 slug: /en/industry/education-d008-c068-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Conversation | Access
-meta_description: Journal Editing: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Journal Three-Stage Review
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing messages constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Three-Stage Review and Proofreading Quality, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Journal Review, Proofreading and Editorial Quality: Manage Authorized Access and External Services

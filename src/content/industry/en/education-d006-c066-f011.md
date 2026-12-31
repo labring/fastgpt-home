@@ -3,10 +3,11 @@ title: Database Connections and Operations for Initial Review of Academic Journa
 slug: /en/industry/education-d006-c066-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Databases | Progress
-meta_description: Journal Submissions: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Journal Pre-Screening Architecture Guide
+meta_description: FastGPT pre-screening architecture: multi-source manuscript field conflicts, MongoDB and pgvector pool limits, Redis queue locks, and log-driven regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Pre-Screening, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Initial Review of Academic Journal Submissions: Track Progress and Check Statistics

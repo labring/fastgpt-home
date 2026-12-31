@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Self-Study Exam Records and Graduation Revie
 slug: /en/industry/education-d007-c054-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Retrieval | Review
-meta_description: Self-Study Exams: review retrieval for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for Self-Taught Examination Records
+meta_description: Engineering guide for FastGPT retrieval in self-taught exam graduation audits: cross-table field conflicts, recall granularity, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Taught Examination Records and Graduation Audits, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Self-Study Exam Records and Graduation Review: Trace Exceptions and Review Results

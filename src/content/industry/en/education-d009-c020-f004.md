@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Grade Entry and Credit Recognition: Handle 
 slug: /en/industry/education-d009-c020-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Vector Indexes | Multilingual
-meta_description: Grades and Credits: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Transcript Retrieval: Vector Models and Indexing
+meta_description: Chunking, vector-model migration, and index-state constraints for transcript and credit-recognition retrieval in FastGPT, with log-based diagnosis.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Transcript and Credit-Recognition Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Grade Entry and Credit Recognition: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Exam Organization and Misconduct Handling: 
 slug: /en/industry/education-d001-c039-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Vector Indexes | Evidence
-meta_description: Exam Administration: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Exam Evidence Retrieval
+meta_description: Cross-source field conflicts in exam manuals and disciplinary records impose rigid index granularity constraints on FastGPT chunking, pgvector mapping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Operations and Disciplinary Evidence Retrieval in, FastGPT Vector Indexing, defaultToken, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for Exam Organization and Misconduct Handling: Find Supporting Evidence

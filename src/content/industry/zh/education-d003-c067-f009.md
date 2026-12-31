@@ -3,10 +3,11 @@ title: 同行评议组织的问答受理与缺项补问：工具调用与插件
 slug: /zh/industry/education-d003-c067-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜工具调用·缺项补问
-meta_description: 围绕同行评议组织的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议组织问答受理缺项补问：FastGPT工具调用插件
+meta_description: 围绕同行评议组织问答受理与缺项补问业务单据与跨表冲突，剖析FastGPT在functionCall与toolChoice上的参数权衡，给出运行日志定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 同行评议组织的问答受理与缺项补问：工具调用与插件

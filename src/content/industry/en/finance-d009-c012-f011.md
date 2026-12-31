@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c012-f011
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Residential Development
-meta_description: Document Parsing and Chunking for Residential Development Research Report Retrieval
+meta_title: FastGPT Document Parsing & Chunking for Real Estate Research
+meta_description: Engineering guide for FastGPT document parsing, chunking, and index state handling for residential development research, covering heterogeneous document.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Residential Development Research Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Residential Development Research Report Retrieval

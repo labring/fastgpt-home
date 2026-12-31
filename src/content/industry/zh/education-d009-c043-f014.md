@@ -3,10 +3,11 @@ title: 培训机构招生咨询转化的多语资料与术语处理：模型接�
 slug: /zh/industry/education-d009-c043-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构招生咨询转化｜模型配置·多语术语
-meta_description: 围绕培训机构招生咨询转化的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合招生简章、咨询记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT培训机构招生咨询转化：多语资料术语模型接入配置
+meta_description: 聚焦招生简章与咨询记录的多语术语处理，拆解FastGPT五类模型绑定、maxContext与quoteMaxToken权衡及私有化vLLM兼容性排障，附日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构招生咨询转化, 多语资料与术语处理, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 培训机构招生咨询转化的多语资料与术语处理：模型接入与配置

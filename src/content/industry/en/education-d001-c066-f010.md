@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Initial Review of Academic Journal 
 slug: /en/industry/education-d001-c066-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Citations | Evidence
-meta_description: Journal Submissions: review citations for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Manuscript Desk Review
+meta_description: Heterogeneous submission records, clause truncation, and empty quoteList arrays break desk-review traceability. FastGPT retrieval parameters and runtime.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Manuscript Desk Review, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Initial Review of Academic Journal Submissions: Find Supporting Evidence

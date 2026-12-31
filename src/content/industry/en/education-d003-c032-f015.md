@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Technical College Program Management: Handle
 slug: /en/industry/education-d003-c032-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Retrieval | Intake
-meta_description: Technical Colleges: review retrieval for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Vocational School
+meta_description: Field conflicts and dirty data propagation in cross-table retrieval for student status changes and skills training records. FastGPT retrieval chain.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Q&A Acceptance and Missing-Item Follow-Up in Vocational, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Technical College Program Management: Handle Questions and Collect Missing Information

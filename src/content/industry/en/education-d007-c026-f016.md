@@ -3,10 +3,11 @@ title: Forms and User Interaction for Degree Awards and Certificate Information 
 slug: /en/industry/education-d007-c026-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Forms | Review
-meta_description: Degree Certificates: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms for Degree Conferral Exception Tracing
+meta_description: FastGPT field conflicts across degree documents, formInput suspension semantics, downstream validation constraints, and log-driven regression for certificate.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, FastGPT Forms, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Degree Awards and Certificate Information Reporting: Trace Exceptions and Review Results

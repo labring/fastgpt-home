@@ -3,10 +3,11 @@ title: 义务教育控辍保学的部署运维与应用交接：数据库与运�
 slug: /zh/industry/education-d010-c009-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 义务教育控辍保学｜部署连接·运维交接
-meta_description: 围绕义务教育控辍保学的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合辍学风险台账、劝返记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 义务教育控辍保学部署运维应用交接：FastGPT数据库运维
+meta_description: 聚焦辍学风险台账、劝返记录与学籍异动核对，剖析FastGPTMONGODB_URI与PG_URL连接池耗尽、日志共库膨胀及跨库备份脱节，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 义务教育控辍保学, 部署运维与应用交接, FastGPT数据库运维, DB_MAX_LINK, vectorRecallConcurrency
 ---
 
 # 义务教育控辍保学的部署运维与应用交接：数据库与运维

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Teacher Qualification Exams and Certification:
 slug: /en/industry/education-d003-c056-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Tool Calls | Intake
-meta_description: Teacher Qualifications: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Certification Intake
+meta_description: Engineering guide to FastGPT tool calling for teacher certification intake: mandatory parameter locking, tool description isolation, sandbox limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Intake, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Teacher Qualification Exams and Certification: Handle Questions and Collect Missing Information

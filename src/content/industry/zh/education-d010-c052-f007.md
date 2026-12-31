@@ -3,10 +3,11 @@ title: 普通高校招生录取投档的部署运维与应用交接：对话日�
 slug: /zh/industry/education-d010-c052-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高校招生录取投档｜会话记录·运维交接
-meta_description: 围绕普通高校招生录取投档的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合招生计划、投档规则确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校招生投档对话日志审计：FastGPT部署运维交接
+meta_description: 聚焦招生计划、投档规则与录取名册的日志审计，拆解FastGPT对话接口分页参数与主库复用权衡，给出报文核验与故障定位路径，拆解chatId与pageSize参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高校招生录取投档, 部署运维与应用交接, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 普通高校招生录取投档的部署运维与应用交接：对话日志与审计

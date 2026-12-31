@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Corporate Compliance and Safety T
 slug: /en/industry/education-d003-c041-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Conversation | Intake
-meta_description: Compliance Training: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Compliance Training Q&A: Multi-Turn Context Control
+meta_description: FastGPT architecture for compliance training Q&A: cross-table document conflicts, memory-turn truncation, variables key pinning, maxContext budgeting.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Compliance and Safety Training, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Corporate Compliance and Safety Training: Handle Questions and Collect Missing Information

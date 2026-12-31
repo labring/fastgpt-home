@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的问答受理与缺项�
 slug: /zh/industry/education-d003-c036-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜工作流·缺项补问
-meta_description: 围绕专业技术人员职业资格考试报名审核的问答受理与缺项补问，说明工作流编排的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：工作流编排实操
+meta_description: 针对报名表、学历证明、工作年限证明的跨表冲突与告知承诺制核查，剖析FastGPT工作流中确定性路由与意图分类的稳定性边界、variables类型契约与交互节点状态持久化机制。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 问答受理与缺项补问, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 专业技术人员职业资格考试报名审核的问答受理与缺项补问：工作流

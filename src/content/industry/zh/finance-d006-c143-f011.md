@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c143-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 软件开发投研知识库建设的文档解析与分块
-meta_description: 软件开发投研知识库建设的文档解析与分块：软件开发投研知识库建设的文档解析与分块，涵盖配置与验证建议
-keywords: 软件开发、投研知识库建设与治理、文档解析与分块
+meta_title: 软件开发投研知识库建设治理：FastGPT文档解析分块
+meta_description: 面向代码提交、架构稿、Issue与依赖日志的命名冲突、跨页表格及废止条款问题，拆解FastGPT解析链路、分块参数权衡、三态索引与排障核验路径。
+keywords: FastGPT, 软件开发, 投研知识库建设与治理, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

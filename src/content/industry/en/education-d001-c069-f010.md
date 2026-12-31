@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Journal Publication Licensing and A
 slug: /en/industry/education-d001-c069-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Citations | Evidence
-meta_description: Journal Licensing: review citations for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Traceability for Journal Publishing
+meta_description: Chunk conflicts between license scans and annual verification tables, FastGPT retrieval parameter trade-offs, and runtime checks for quoteList provenance.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing Licenses and Annual Verification Records, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Journal Publication Licensing and Annual Verification: Find Supporting Evidence

@@ -3,10 +3,11 @@ title: 幼儿园游戏活动组织的材料起草与责任交接：上下文与 
 slug: /zh/industry/education-d004-c002-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园游戏活动组织｜上下文·起草交接
-meta_description: 围绕幼儿园游戏活动组织的材料起草与责任交接，说明上下文与 token的配置前提与核对动作，结合游戏观察记录、区域活动计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园游戏活动组：上下文与Token实操
+meta_description: 针对游戏观察记录与区域活动计划起草，剖析FastGPT中maxContext、quoteMaxToken与maxResponse的预算博弈，给出跨单据核对与日志排障的工程验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园游戏活动组织, 材料起草与责任交接, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 幼儿园游戏活动组织的材料起草与责任交接：上下文与 token

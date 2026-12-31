@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的多语资料与术语处理：多轮�
 slug: /zh/industry/education-d009-c050-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜多轮对话·多语术语
-meta_description: 围绕外籍教师聘任与课程安排的多语资料与术语处理，说明多轮对话与提示词的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT外籍教师聘任与课：多轮对话编排实操
+meta_description: 聚焦外籍教师聘任与课程安排中的多语资料与术语处理，剖析聘任合同、工作许可材料与课程安排表的跨单据核对冲突，详解FastGPT记忆轮数截取与variables固化主键的权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 多语资料与术语处理, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 外籍教师聘任与课程安排的多语资料与术语处理：多轮对话与提示词

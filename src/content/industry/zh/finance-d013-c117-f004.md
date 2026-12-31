@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c117-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 纺织制造融资日报的向量模型与索引
-meta_description: 纺织制造融资日报的向量模型与索引：纺织制造融资日报的向量模型与索引，涵盖配置与验证建议
-keywords: 纺织制造、融资日报、向量模型与索引
+meta_title: 纺织制造融资日报：FastGPT向量索引
+meta_description: 针对报关单跨页表头、公告缩写混写与报价单版本并存等脏数据，剖析FastGPT分块参数与多向量映射的精度权衡，给出索引重建窗口期盲区与时间戳错位的日志排障路径。
+keywords: FastGPT, 纺织制造, 融资日报, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

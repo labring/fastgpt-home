@@ -3,10 +3,11 @@ title: Context and Token Budgets for National Key Research and Development Appli
 slug: /en/industry/education-d001-c057-f002
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Context & Tokens | Evidence
-meta_description: National R&D Grants: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context and Token Budgeting for Grant Submissions
+meta_description: Token budgeting for FastGPT retrieval over grant submission PDFs: quoteMaxToken, maxContext, maxResponse trade-offs, truncation logs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Business-Basis Retrieval in National Key R&D Program, FastGPT Context & Token Budget, quoteMaxToken, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for National Key Research and Development Applications: Find Supporting Evidence

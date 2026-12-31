@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的授权访问与对外服务：表�
 slug: /zh/industry/education-d008-c006-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜表单交互·授权访问
-meta_description: 围绕幼儿园办园行为与质量自评的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园办园行为与：表单交互编排实操
+meta_description: 围绕幼儿园办园行为与质量自评授权访问与对外服务核心单据与跨表冲突，结合formInput与formInputResult配置约束，拆解FastGPT私有化边界、报文排障与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 幼儿园办园行为与质量自评的授权访问与对外服务：表单与交互

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c025-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 农商行融资日报的文档解析与分块
-meta_description: 农商行融资日报的文档解析与分块：农商行融资日报的文档解析与分块，涵盖配置与验证建议
-keywords: 农商行、融资日报、文档解析与分块
+meta_title: 农商行融资日报：FastGPT文档解析分块
+meta_description: 针对农商行融资日报中监管政策文号时效误判、信贷台账与调研报告客户ID冲突、金额单位混用等非标痛点，拆解FastGPTparsed与indexing参数权衡与运行日志排障闭环。
+keywords: FastGPT, 农商行, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

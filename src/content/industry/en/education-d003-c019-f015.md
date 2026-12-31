@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Course Selection, Timetables and Classroom A
 slug: /en/industry/education-d003-c019-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Retrieval | Intake
-meta_description: Course Scheduling: review retrieval for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval Architecture for Course Scheduling
+meta_description: Engineering guide to FastGPT retrieval for course scheduling Q&A: heterogeneous document noise, hybrid search parameter trade-offs, quote budget.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Selection, Scheduling, and Classroom Resource Q&A, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Course Selection, Timetables and Classroom Allocation: Handle Questions and Collect Missing Information

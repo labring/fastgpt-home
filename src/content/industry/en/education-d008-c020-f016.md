@@ -3,10 +3,11 @@ title: Forms and User Interaction for Grade Entry and Credit Recognition: Manage
 slug: /en/industry/education-d008-c020-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Forms | Access
-meta_description: Grades and Credits: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Grade Entry and Credit Recognition
+meta_description: Field conflicts and non-standard documents in grade entry and credit recognition, FastGPT formInput and userSelect trade-offs, validation constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Form-Driven Grade Entry and Credit Recognition, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Grade Entry and Credit Recognition: Manage Authorized Access and External Services

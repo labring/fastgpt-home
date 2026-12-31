@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c143-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 软件开发营销内容的表单与交互
-meta_description: 软件开发营销内容的表单与交互：软件开发营销内容的表单与交互，涵盖配置与验证建议。
-keywords: 软件开发、营销内容与获客、表单与交互
+meta_title: 软件开发营销内容获客：FastGPT表单交互编排
+meta_description: 面向投研平台代码提交、架构稿、Issue与依赖日志的命名版本冲突，结合formInput与formInputResult配置约束，拆解FastGPT私有化边界、报文排障与上线回归核验路径。
+keywords: FastGPT, 软件开发, 营销内容与获客, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c019-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 免税研报检索的文档解析与分块
-meta_description: 免税研报检索的文档解析与分块：免税研报检索的文档解析与分块，涵盖配置与验证建议。
-keywords: 免税、研报检索与问答、文档解析与分块
+meta_title: 免税研报检索问答：FastGPT文档解析分块
+meta_description: 面向免税政策文件、海关报表、门店台账与品牌SKU清单，拆解跨页表头、印章遮挡、时间戳错位下的FastGPT解析分块参数权衡、三态索引核验与上线回归方法。
+keywords: FastGPT, 免税, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

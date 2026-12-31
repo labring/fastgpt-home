@@ -3,10 +3,11 @@ title: Sharing and Embedding for Daily Kindergarten Care Management: Manage Auth
 slug: /en/industry/education-d008-c001-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Sharing & Embeds | Access
-meta_description: Kindergarten Care: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links for Kindergarten Care Records
+meta_description: Covers FastGPT share & web embed for Kindergarten Daily Care Management, detailing shareId constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Daily Care Management, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Daily Kindergarten Care Management: Manage Authorized Access and External Services

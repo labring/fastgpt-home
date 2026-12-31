@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c148-f012
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Hotel and Catering
-meta_description: Model Access and Configuration for Hotel and Catering Industry Research Report Retrieval
+meta_title: FastGPT Model Setup for Hospitality F&B Research Retrieval
+meta_description: Production-grade FastGPT architecture guide for hospitality F&B research retrieval, covering multi-source data conflict resolution, model role binding.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Hospitality F&B Research Report Retrieval, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Hotel and Catering Industry Research Report Retrieval

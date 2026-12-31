@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Enrollment Changes and Graduation Eligi
 slug: /en/industry/education-d002-c021-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Parsing | Checks
-meta_description: Graduation Eligibility: review parsing for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Academic Records
+meta_description: Field conflicts across academic status systems, coarse parsing failures on stamped PDFs and cross-page tables, FastGPT chunkSize and chunkSplitter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Status Changes and Graduation Eligibility Review, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Enrollment Changes and Graduation Eligibility: Compare Documents and Locate Differences

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c013-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 保险融资日报的工具调用与插件
-meta_description: 保险融资日报的工具调用与插件：保险融资日报的工具调用与插件，涵盖配置与验证建议。
-keywords: 保险、融资日报、工具调用与插件
+meta_title: 保险融资日报：FastGPT工具调用插件
+meta_description: 围绕产品条款、精算报告、监管公告与行业统计的跨表冲突，拆解FastGPT工作流functionCall触发、必填参数追问、动态鉴权与沙盒额度权衡，并给出日志排障核验路径。
+keywords: FastGPT, 保险, 融资日报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

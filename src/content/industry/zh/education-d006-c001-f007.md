@@ -3,10 +3,11 @@ title: 幼儿园保育一日生活管理的进度记录与统计核对：对话�
 slug: /zh/industry/education-d006-c001-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园保育一日生活管理｜会话记录·进度核对
-meta_description: 围绕幼儿园保育一日生活管理的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合一日生活安排表、晨午检记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园保育一日生：对话日志审计实操
+meta_description: 聚焦保育一日生活单据跨表冲突与晨午检异常汇总，拆解FastGPT对话审计接口的chatId分页、total计量与detail溯源权衡，给出日志库拆分决策与线上故障定位核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园保育一日生活管理, 进度记录与统计核对, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 幼儿园保育一日生活管理的进度记录与统计核对：对话日志与审计

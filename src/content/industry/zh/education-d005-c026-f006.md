@@ -3,10 +3,11 @@ title: 学位授予与证书信息报送的资料版本与变更维护：定时�
 slug: /zh/industry/education-d005-c026-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 学位授予与证书信息报送｜任务触发·版本维护
-meta_description: 围绕学位授予与证书信息报送的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合学位申请表、论文评阅书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学位授予与证书信息报送：资料版本变更定时工作流
+meta_description: 面向学位授予与证书信息报送场景，剖析论文评阅书、答辩决议与学位授予信息表跨源核对痛点，详解FastGPT定时触发、variables批次幂等与toolChoice直出取舍。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学位授予与证书信息报送, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 学位授予与证书信息报送的资料版本与变更维护：定时任务与自动化

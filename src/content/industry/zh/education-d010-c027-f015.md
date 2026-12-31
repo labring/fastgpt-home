@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的部署运维与应用交接：�
 slug: /zh/industry/education-d010-c027-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜知识检索·运维交接
-meta_description: 围绕高校就业签约与毕业去向统计的部署运维与应用交接，说明知识库检索与召回的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校就业签约与毕：知识库召回实操
+meta_description: 聚焦就业协议书与毕业去向登记表的多源异构检索召回，剖析FastGPTsearchMode、similarity、limit与quoteMaxToken的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 部署运维与应用交接, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 高校就业签约与毕业去向统计的部署运维与应用交接：检索召回

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c059-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工业金属融资日报的向量模型与索引
-meta_description: 工业金属融资日报的向量模型与索引：工业金属融资日报的向量模型与索引，涵盖配置与验证建议
-keywords: 工业金属、融资日报、向量模型与索引
+meta_title: 工业金属融资日报：FastGPT向量索引
+meta_description: 围绕期货行情、协会供需报告、矿山公告与现货日报的品级口径冲突，拆解FastGPT分块参数、双库映射与模型切换重建盲区，给出日志核验与回归路径。
+keywords: FastGPT, 工业金属, 融资日报, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

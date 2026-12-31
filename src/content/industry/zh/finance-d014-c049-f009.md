@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c049-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 基建工程财报分析的引用来源与溯源
-meta_description: 基建工程财报分析的引用来源与溯源：基建工程财报分析的引用来源与溯源，涵盖配置与验证建议
-keywords: 基建工程、财报分析与报告生成、引用来源与溯源
+meta_title: 基建工程财报分析报告生成：FastGPT引用溯源
+meta_description: 围绕工程量清单、施工图、招投标文件、定额标准与进度台账，解析跨页表头、印章遮挡、版本并存和时序错位下的 FastGPT 引用链路、参数权衡及日志核验方法。
+keywords: FastGPT, 基建工程, 财报分析与报告生成, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

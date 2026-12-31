@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的异常追溯与人工复核：工作�
 slug: /zh/industry/education-d007-c013-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜工作流·异常追溯
-meta_description: 围绕中小学教师培训学分管理的异常追溯与人工复核，说明工作流编排的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学分管理：异常追溯人工工作流编排
+meta_description: 围绕中小学教师培训学分管理异常追溯与人工复核核心单据与跨表冲突，剖析FastGPT在responseData与selectResult上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 异常追溯与人工复核, FastGPT工作流编排, responseData, selectResult
 ---
 
 # 中小学教师培训学分管理的异常追溯与人工复核：工作流编排

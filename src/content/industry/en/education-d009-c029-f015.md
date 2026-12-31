@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational College Curriculum Planning: Hand
 slug: /en/industry/education-d009-c029-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Retrieval | Multilingual
-meta_description: Vocational Curricula: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Vocational Training Programs
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Talent-Training Programs on FastGPT, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational College Curriculum Planning: Handle Multilingual Materials and Terminology

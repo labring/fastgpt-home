@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c001-f012
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for IT Service Intelligent
-meta_description: Model Access and Configuration for IT Service Intelligent Due Diligence Reports
+meta_title: FastGPT Architecture Guide: IT Due Diligence Model Setup
+meta_description: Production-grade FastGPT architecture for IT service due diligence reports, covering heterogeneous document field conflicts, model gateway binding.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Intelligent IT Service Due Diligence Reporting, FastGPT Model Configuration, pricing.tiers, pricing.unitPrice, enterprise RAG
 ---
 
 # Model Access and Configuration for IT Service Intelligent Due Diligence Reports

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c092-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Consumer Electronics
-meta_description: Vector Models and Indexing for Consumer Electronics Marketing Content
+meta_title: FastGPT Vector Index Guide for Consumer Electronics Content
+meta_description: Production-grade FastGPT architecture guidance for consumer electronics marketing content, covering cross-system data drift risks, original chunk.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Consumer Electronics Marketing Content, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Consumer Electronics Marketing Content

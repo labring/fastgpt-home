@@ -4,11 +4,12 @@ slug: /en/guide/self-hosted-document-ai-operations-costs
 page_type: deep
 source: https://doc.fastgpt.io/self-host/upgrading/4-18/4181
 source_type: 深度场景内容
-meta_title: FastGPT Self-Hosted AI Document App Operations Guide
-meta_description: Explore FastGPT self-hosted document app operations, component data flows, v4.18.1 upgrade checks, permissions, vector stores, and cost structure.
+meta_title: FastGPT Self-Hosted Document App Ops & v4.18.1 Guide
+meta_description: Operate self-hosted FastGPT document applications across MONGODB_URI and PG_URL data flows, v4.18.1 upgrade checks, RBAC permissions, and cost planning.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-deep-03","article_id":"W22-deep-03-en","language":"en","content_type":"deep","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"self-hosted-document-ai-operations-costs","source_file":"深度内容-W22/英文/W22-deep-03-en.md","sha256":"f62d05b117ce6b45bdaef2a442d6954d3ad8dcccb1467ac1557bfc3ffe276995","meta_title":"FastGPT Self-Hosted AI Document App Operations Guide","meta_description":"Explore FastGPT self-hosted document app operations, component data flows, v4.18.1 upgrade checks, permissions, vector stores, and cost structure.","paired_zh_sha256":"877a454f45a80e50bcbf5dd8c6ee72a5241253f4c45463d4197c0d42659f5f71"},"editorial_notes":["**Source**: \"Operating Self-Hosted AI Document Applications: Component Flows, v4.18.1 Checks, and Cost Structure\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, self-hosted deployment, document app operations, v4.18.1 upgrade, MONGODB_URI, on-premises AI cost
 ---
 
 # Operating Self-Hosted AI Document Applications: Component Flows, v4.18.1 Checks, and Cost Structure

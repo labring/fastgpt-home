@@ -4,11 +4,12 @@ slug: /en/industry/finance-d003-c138-f015
 page_type: Industry scenario page
 article_section: Insurance Claim First-Level Review
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Expense List Insurance Claim
-meta_description: Deployment and Upgrade for Expense List Insurance Claim Initial Review
+meta_title: FastGPT Deployment and Upgrade Guide for Insurance Claims
+meta_description: Production-grade FastGPT architecture guide for medical expense list claims initial review, covering cross-page OCR field conflicts, private deployment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Insurance Claims Initial Review of Medical Expense, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Expense List Insurance Claim Initial Review

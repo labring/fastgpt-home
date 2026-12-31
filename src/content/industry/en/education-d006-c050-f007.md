@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Foreign Teacher Recruitment and
 slug: /en/industry/education-d006-c050-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Chat Records | Progress
-meta_description: Foreign Teachers: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Audit for Faculty Appointment Records
+meta_description: Cross-source field conflicts in faculty contracts and course schedules, FastGPT conversation audit pagination via chatId, detail snapshot restoration.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Faculty Appointments and Course Scheduling, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Foreign Teacher Recruitment and Course Scheduling: Track Progress and Check Statistics

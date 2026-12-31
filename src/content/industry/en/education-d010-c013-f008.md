@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Teacher Training Credits: Coordinate Op
 slug: /en/industry/education-d010-c013-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Workflows | Operations
-meta_description: Teacher Credits: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Credit Management
+meta_description: Field-level constraints, DAG state-machine contracts, and runtime verification for FastGPT workflows managing teacher training credits across conflicting.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training Credit Management, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Teacher Training Credits: Coordinate Operations and Application Handover

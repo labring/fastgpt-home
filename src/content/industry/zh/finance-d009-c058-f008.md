@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c058-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小金属研报检索的工具调用与插件
-meta_description: 小金属研报检索的工具调用与插件：小金属研报检索的工具调用与插件，涵盖配置与验证建议
-keywords: 小金属、研报检索与问答、工具调用与插件
+meta_title: 小金属研报检索问答：FastGPT工具调用插件
+meta_description: 围绕现货价格、供需报告、政策文件与企业披露PDF，拆解FastGPT工具描述、必填主键、鉴权变量及沙盒额度的工程权衡，并给出日志报文排障路径。
+keywords: FastGPT, 小金属, 研报检索与问答, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

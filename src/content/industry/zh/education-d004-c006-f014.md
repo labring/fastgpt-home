@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的材料起草与责任交接：模�
 slug: /zh/industry/education-d004-c006-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜模型配置·起草交接
-meta_description: 围绕幼儿园办园行为与质量自评的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园办园行为与：模型接入配置实操
+meta_description: 针对幼儿园办园行为自评中48个考查要点取证与跨表冲突，剖析FastGPT五类模型绑定、maxContext与toolChoice制约，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 幼儿园办园行为与质量自评的材料起草与责任交接：模型接入与配置

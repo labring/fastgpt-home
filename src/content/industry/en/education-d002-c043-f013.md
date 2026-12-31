@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Training Provider Admissions and Inqui
 slug: /en/industry/education-d002-c043-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Permissions | Checks
-meta_description: Training Admissions: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RBAC Data Isolation for Enrollment Consulting
+meta_description: Covers FastGPT rbac data isolation for Enrollment Consulting, detailing teamId and tmbId trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Consulting, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Training Provider Admissions and Inquiry Follow-Up: Compare Documents and Locate Differences

@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的业务依据查询：向量模型与索�
 slug: /zh/industry/education-d001-c030-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜向量索引·依据查询
-meta_description: 围绕职业学校学生实习管理的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业学校学生实习管理业务依据查询：FastGPT向量索引
+meta_description: 实习协议、日志与考核表跨源核对时，扫描印章与异构时序易致召回偏差，剖析FastGPT在MONGODB_URI与PG_URL上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 业务依据查询, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 职业学校学生实习管理的业务依据查询：向量模型与索引

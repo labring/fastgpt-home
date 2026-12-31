@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c034-1
 page_type: 行业作业环节页
 article_section: 信托
 is_part_of: FastGPT 技术中心
-meta_title: 慈善信托的审查项目及受益对象是否符合慈善目的：哪一部分能交给系统
-meta_description: 慈善信托的审查项目及受益对象是否符合慈善目的：哪一部分能交给系统：慈善信托的审查项目及受益对象是否符合慈善目的：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 慈善信托、信托、环节1
+meta_title: 慈善信托慈善目的审查：FastGPT工作流编排与单据核对
+meta_description: 慈善信托审查涉及备案文件跨页表头、受益对象名称混用、金额单位与时间戳错位等痛点。FastGPT工作流通过DAG编排与交互节点挂起，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 慈善信托, 审查项目及受益对象是否符合慈善目的, FastGPT工作流编排, variables, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

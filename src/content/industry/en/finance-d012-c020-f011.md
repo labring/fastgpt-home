@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c020-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Ordnance Equipment
-meta_description: Document Parsing and Chunking for Ordnance Equipment Marketing Content
+meta_title: FastGPT Document Chunking for Defense Marketing Content
+meta_description: Covers cross-source field conflicts, non-standard layout instability, FastGPT parsing pipeline trade-offs, runtime verification matrices, and log-based checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Defense Marketing Content in FastGPT, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Ordnance Equipment Marketing Content

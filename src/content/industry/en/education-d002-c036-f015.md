@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Professional Qualification Exam Applications
 slug: /en/industry/education-d002-c036-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Retrieval | Checks
-meta_description: Professional Exams: review retrieval for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Exam Enrollment Audits
+meta_description: Cross-document field reconciliation for exam enrollment audits on FastGPT: hybrid recall, RRF fusion, rerank thresholds, quote budgeting.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Enrollment Audits, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Professional Qualification Exam Applications: Compare Documents and Locate Differences

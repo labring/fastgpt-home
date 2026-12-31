@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c124-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 自动化设备财报分析的部署与升级
-meta_description: 自动化设备财报分析的部署与升级：自动化设备财报分析的部署与升级，涵盖配置与验证建议
-keywords: 自动化设备、财报分析与报告生成、部署与升级
+meta_title: 自动化设备财报分析报告生成：FastGPT私有部署升级
+meta_description: 围绕自动化设备非标单据与跨表冲突，拆解FastGPT在部署与升级中的OpenSandbox与fastAgent参数边界、内网权限控制及运行日志回归核验路径。
+keywords: FastGPT, 自动化设备, 财报分析与报告生成, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

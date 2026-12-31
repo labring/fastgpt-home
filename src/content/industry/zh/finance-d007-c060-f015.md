@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c060-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工程咨询收益率的部署与升级
-meta_description: 工程咨询收益率的部署与升级：工程咨询收益率的部署与升级，涵盖配置与验证建议。。。
-keywords: 工程咨询、收益率与行情日报播报、部署与升级
+meta_title: 工程咨询收益率行情日报播报：FastGPT私有部署升级
+meta_description: 围绕可研估算、概预算、招投标台账与施工日志，拆解FastGPT私有化镜像对齐、OpenSandbox收敛、历史索引迁移及收益率播报回归核验，详解部署与升级参数约束与日志核验路径。
+keywords: FastGPT, 工程咨询, 收益率与行情日报播报, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

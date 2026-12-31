@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c061-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工程机械营销内容的表单与交互
-meta_description: 工程机械营销内容的表单与交互：工程机械营销内容的表单与交互，涵盖配置与验证建议。
-keywords: 工程机械、营销内容与获客、表单与交互
+meta_title: 工程机械营销内容获客：FastGPT表单交互编排
+meta_description: 面向工程机械租赁、授信与保险获客，拆解规格书、工况日志、招投标公示及故障报告的字段冲突，说明FastGPT表单挂起恢复、结构化结果传递与下游校验边界。
+keywords: FastGPT, 工程机械, 营销内容与获客, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

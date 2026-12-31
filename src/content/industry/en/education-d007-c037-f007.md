@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Vocational Training Subsidy App
 slug: /en/industry/education-d007-c037-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Chat Records | Review
-meta_description: Training Subsidies: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Tracing for Subsidy Claim Review
+meta_description: Cross-system field conflicts, chat audit pagination, log database I/O contention, and regression verification for FastGPT-backed subsidy claim tracing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Claims, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Vocational Training Subsidy Applications: Trace Exceptions and Review Results

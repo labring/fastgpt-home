@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c095-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 热力研报检索的工作流编排
-meta_description: 热力研报检索的工作流编排：热力研报检索的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 热力、研报检索与问答、工作流编排
+meta_title: 热力研报检索问答：FastGPT工作流编排
+meta_description: 围绕管网SCADA、能耗结算、监管台账与缴费记录，拆解FastGPT工作流在单位换算、口径冲突、交互挂起、variables契约与日志回归中的编排边界。
+keywords: FastGPT, 热力, 研报检索与问答, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

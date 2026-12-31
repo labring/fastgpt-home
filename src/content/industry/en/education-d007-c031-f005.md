@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Modern Apprenticeships and Employ
 slug: /en/industry/education-d007-c031-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Conversation | Review
-meta_description: Apprenticeships: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Traceback for Apprenticeship Programs
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing messages constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Class Programs, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Modern Apprenticeships and Employer-Sponsored Classes: Trace Exceptions and Review Results

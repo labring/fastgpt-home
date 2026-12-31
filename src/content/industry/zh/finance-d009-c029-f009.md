@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c029-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 包装印刷研报检索的引用来源与溯源
-meta_description: 包装印刷研报检索的引用来源与溯源：包装印刷研报检索的引用来源与溯源，涵盖配置与验证建议
-keywords: 包装印刷、研报检索与问答、引用来源与溯源
+meta_title: 包装印刷研报检索问答：FastGPT引用溯源
+meta_description: 围绕生产工单、采购台账、工艺标准与合规文件，解析FastGPT异构字段冲突、quoteMaxToken与limit权衡、quoteList空数组阻断及接口溯源核验。
+keywords: FastGPT, 包装印刷, 研报检索与问答, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

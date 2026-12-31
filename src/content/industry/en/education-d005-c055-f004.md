@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Adult College Entrance Applications and Adm
 slug: /en/industry/education-d005-c055-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Vector Indexes | Versions
-meta_description: Adult Admissions: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Registration Record Versions
+meta_description: Field conflicts across registration and bonus-point forms degrade vector recall. FastGPT chunking, index state machines, model-switch windows.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Higher Education Registration and Admission Records, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Adult College Entrance Applications and Admissions: Maintain Document Versions and Changes

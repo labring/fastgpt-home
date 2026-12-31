@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c039-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 厨卫电器收益率的数据库与运维
-meta_description: 厨卫电器收益率的数据库与运维：厨卫电器收益率的数据库与运维，涵盖配置与验证建议。
-keywords: 厨卫电器、收益率与行情日报播报、数据库与运维
+meta_title: 厨卫电器收益率行情日报播报：FastGPT数据库运维
+meta_description: 围绕厨卫电器说明书、能效报告、电商详情页与元器件规格书的字段冲突，拆解FastGPT私有部署连接池、向量召回与备份一致性权衡及日志排障回归。
+keywords: FastGPT, 厨卫电器, 收益率与行情日报播报, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

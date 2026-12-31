@@ -3,10 +3,11 @@ title: Database Connections and Operations for Training Provider Admissions and 
 slug: /en/industry/education-d010-c043-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Databases | Operations
-meta_description: Training Admissions: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Enrollment Advisory: Database and Ops Handover
+meta_description: Field-level conflicts in enrollment advisory records, connection pool quotas, vector recall concurrency, and cross-store backup skew in FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Advisory Conversion, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Training Provider Admissions and Inquiry Follow-Up: Coordinate Operations and Application Handover

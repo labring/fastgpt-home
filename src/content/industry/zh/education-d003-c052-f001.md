@@ -3,10 +3,11 @@ title: 普通高校招生录取投档的问答受理与缺项补问：HTTP 接�
 slug: /zh/industry/education-d003-c052-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高校招生录取投档｜接口调用·缺项补问
-meta_description: 围绕普通高校招生录取投档的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合招生计划、投档规则确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高校招生录取：HTTP接口集成实操
+meta_description: 聚焦招生计划、投档规则与录取名册的跨系统核对，剖析FastGPT工作流HTTP节点在超时窗口、假成功识别与分页幂等上的参数权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高校招生录取投档, 问答受理与缺项补问, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 普通高校招生录取投档的问答受理与缺项补问：HTTP 接口

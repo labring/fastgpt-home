@@ -3,10 +3,11 @@ title: 幼儿园游戏活动组织的异常追溯与人工复核：HTTP 接口
 slug: /zh/industry/education-d007-c002-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园游戏活动组织｜接口调用·异常追溯
-meta_description: 围绕幼儿园游戏活动组织的异常追溯与人工复核，说明HTTP 接口与外部系统的配置前提与核对动作，结合游戏观察记录、区域活动计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园游戏活动组：HTTP接口集成实操
+meta_description: 聚焦游戏观察记录与区域活动计划跨单据核对，剖析FastGPT工作流HTTP节点在Bearer鉴权、分页拉取与假成功识别中的参数权衡，给出日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园游戏活动组织, 异常追溯与人工复核, FastGPTHTTP接口集成, variables, Content-Type
 ---
 
 # 幼儿园游戏活动组织的异常追溯与人工复核：HTTP 接口

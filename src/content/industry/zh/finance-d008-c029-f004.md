@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c029-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 包装印刷智能尽调报告的向量模型与索引
-meta_description: 包装印刷智能尽调报告的向量模型与索引：包装印刷智能尽调报告的向量模型与索引，涵盖配置与验证建议
-keywords: 包装印刷、智能尽调报告、向量模型与索引
+meta_title: 包装印刷智能尽调报告：FastGPT向量索引
+meta_description: 聚焦生产工单、采购台账、工艺标准与合规文件，解析字段异构、单位冲突、废止版本和FastGPT分块、向量库映射、重建窗口及日志核验。
+keywords: FastGPT, 包装印刷, 智能尽调报告, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

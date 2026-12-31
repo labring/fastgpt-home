@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Research Budget Adjustments and Rei
 slug: /en/industry/education-d005-c059-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Citations | Versions
-meta_description: Research Finance: review citations for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Grant Budget Documents
+meta_description: Engineering guide to FastGPT quoteList provenance for grant budget adjustments: heterogeneous document conflicts, quoteMaxToken and limit tuning.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Grant Budget Adjustments and Reimbursements, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Research Budget Adjustments and Reimbursement: Maintain Document Versions and Changes

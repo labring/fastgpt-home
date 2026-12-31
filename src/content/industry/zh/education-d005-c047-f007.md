@@ -3,10 +3,11 @@ title: 留学行前培训与境外安全提醒的资料版本与变更维护：�
 slug: /zh/industry/education-d005-c047-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 留学行前培训与境外安全提醒｜会话记录·版本维护
-meta_description: 围绕留学行前培训与境外安全提醒的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合行前培训课件、安全提示清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT留学行前培训与境：对话日志审计实操
+meta_description: 聚焦行前培训课件与安全清单的版本变更审计，拆解FastGPT对话日志接口的chatId分页、responseChatItemId溯源与MONGODB_URI共库权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 留学行前培训与境外安全提醒, 资料版本与变更维护, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 留学行前培训与境外安全提醒的资料版本与变更维护：日志审计

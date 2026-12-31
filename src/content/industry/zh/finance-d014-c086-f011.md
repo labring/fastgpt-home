@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c086-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 汽车服务财报分析的文档解析与分块
-meta_description: 汽车服务财报分析的文档解析与分块：汽车服务财报分析的文档解析与分块，涵盖配置与验证建议
-keywords: 汽车服务、财报分析与报告生成、文档解析与分块
+meta_title: 汽车服务财报分析报告生成：FastGPT文档解析分块
+meta_description: 聚焦主机厂报告、供应链报价、售后日志与协会监测四类单据，梳理跨页表格、SKU口径冲突下的FastGPT解析链路、chunkSize与chunkSplitter权衡及三态索引排障。
+keywords: FastGPT, 汽车服务, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

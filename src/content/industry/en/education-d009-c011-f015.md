@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Exam Question Setting and Grading: Ha
 slug: /en/industry/education-d009-c011-f015
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Retrieval | Multilingual
-meta_description: School Exams: review retrieval for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval Architecture for Exam Terminology Corpora
+meta_description: Terminology drift, cross-document field conflicts, and recall budget trade-offs in FastGPT knowledge bases for exam authoring, with parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Authoring and Grading, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Exam Question Setting and Grading: Handle Multilingual Materials and Terminology

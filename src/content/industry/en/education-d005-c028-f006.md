@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Vocational College Program Registratio
 slug: /en/industry/education-d005-c028-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Automation | Versions
-meta_description: Vocational Programs: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Batch Pipelines for Program Filing Records
+meta_description: Engineering guide for FastGPT scheduled filing batches: cross-source code drift, forced toolChoice, responseData field whitelists, batch cursor.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Vocational College Program Registration: Maintain Document Versions and Changes

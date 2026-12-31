@@ -3,10 +3,11 @@ title: Workflow Orchestration for Daily Kindergarten Care Management: Compare Do
 slug: /en/industry/education-d002-c001-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Workflows | Checks
-meta_description: Kindergarten Care: review workflows for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Childcare Daily-Life
+meta_description: Cross-table field conflicts and non-standard payloads in childcare material reconciliation, with FastGPT DAG routing, variable contracts, and log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Childcare Daily-Life Material Reconciliation, FastGPT Workflow Orchestration, formInputResult, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Daily Kindergarten Care Management: Compare Documents and Locate Differences

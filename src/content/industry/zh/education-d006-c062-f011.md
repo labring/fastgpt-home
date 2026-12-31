@@ -3,10 +3,11 @@ title: 科研伦理审查的进度记录与统计核对：数据库与运维
 slug: /zh/industry/education-d006-c062-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 科研伦理审查｜部署连接·进度核对
-meta_description: 围绕科研伦理审查的进度记录与统计核对，说明数据库与运维的配置前提与核对动作，结合伦理审查申请、知情同意书模板确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研伦理审查进度记录统计核对：FastGPT数据库运维
+meta_description: 针对伦理审查申请、知情同意书模板等单据的跨表冲突与脏数据，剖析FastGPT在私有化部署下MONGODB_URI、PG_URL，详解数据库与运维参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研伦理审查, 进度记录与统计核对, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 科研伦理审查的进度记录与统计核对：数据库与运维

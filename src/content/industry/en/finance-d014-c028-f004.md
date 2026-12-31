@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c028-f004
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Thermal Coal Financial
-meta_description: Vector Models and Indexing for Thermal Coal Financial Report Analysis
+meta_title: FastGPT Vector Indexing for Thermal Coal Financial Report
+meta_description: Production-grade FastGPT architecture guidance for thermal coal financial report RAG, covering cross-page header fragmentation, dual-store mapping.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Thermal Coal Financial Report Analysis, FastGPT Vector Indexing, PG_URL, defaultToken, enterprise RAG
 ---
 
 # Vector Models and Indexing for Thermal Coal Financial Report Analysis

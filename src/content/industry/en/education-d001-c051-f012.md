@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for College Entrance Exam Application Eligi
 slug: /en/industry/education-d001-c051-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Parsing | Evidence
-meta_description: Entrance Exam Eligibility: review parsing for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Eligibility Review
+meta_description: FastGPT parsing pipeline and chunking parameters for exam eligibility review: cross-page tables, stamped PDFs, index state transitions, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Registration Eligibility Review, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for College Entrance Exam Application Eligibility: Find Supporting Evidence

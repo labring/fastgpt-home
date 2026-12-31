@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c109-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电子元件收益率的对话日志与审计
-meta_description: 电子元件收益率的对话日志与审计：电子元件收益率的对话日志与审计，涵盖配置与验证建议
-keywords: 电子元件、收益率与行情日报播报、对话日志与审计
+meta_title: 电子元件收益率行情日报播报：FastGPT对话日志审计
+meta_description: 围绕规格书、报价单、协会报告、专利与测试报告的字段冲突，拆解FastGPT对话审计分页、溯源标识与日志库取舍，并给出报文核验及回归方法。
+keywords: FastGPT, 电子元件, 收益率与行情日报播报, FastGPT对话日志审计, chatId, pageSize
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

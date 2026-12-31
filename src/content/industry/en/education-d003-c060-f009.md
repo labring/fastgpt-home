@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Research Project Annual Progress and Acceptanc
 slug: /en/industry/education-d003-c060-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Tool Calls | Intake
-meta_description: Research Progress: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Research Progress Acceptance
+meta_description: FastGPT workflow tool nodes for annual research progress acceptance: functionCall required fields, toolChoice pinning, variables auth injection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Research Progress Acceptance, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Research Project Annual Progress and Acceptance: Handle Questions and Collect Missing Information

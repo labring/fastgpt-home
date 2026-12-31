@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Off-Campus Training Registration and Complian
 slug: /en/industry/education-d010-c045-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Upgrades | Operations
-meta_description: Training Compliance: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Upgrade Operations: Compliance Evidence Handover
+meta_description: FastGPT deployment and upgrade guide for compliance evidence handover: cross-table field conflicts, version alignment, snapshot rollback.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Evidence Handover, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrades for Off-Campus Training Registration and Compliance: Coordinate Operations and Application Handover

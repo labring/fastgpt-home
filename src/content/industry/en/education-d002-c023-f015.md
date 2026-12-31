@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Student Discipline and Appeals: Compare Docu
 slug: /en/industry/education-d002-c023-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Retrieval | Checks
-meta_description: Student Appeals: review retrieval for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for Student Disciplinary and Appeal
+meta_description: Cross-document evidence verification for disciplinary and appeal records on FastGPT: hybrid recall, RRF fusion, rerank thresholds, quote budgets.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Workflows, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Student Discipline and Appeals: Compare Documents and Locate Differences

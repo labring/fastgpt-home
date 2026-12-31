@@ -3,10 +3,11 @@ title: Workflow Orchestration for Corporate Compliance and Safety Training: Mana
 slug: /en/industry/education-d008-c041-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Workflows | Access
-meta_description: Compliance Training: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Architecture for Compliance Training
+meta_description: Field-level contracts, DAG suspend-resume determinism, and runtime verification for FastGPT workflows serving enterprise compliance and security training.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Compliance and Security Training, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Corporate Compliance and Safety Training: Manage Authorized Access and External Services

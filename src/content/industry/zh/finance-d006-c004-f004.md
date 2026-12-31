@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c004-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专用设备投研知识库建设的向量模型与索引
-meta_description: 专用设备投研知识库建设的向量模型与索引：专用设备投研知识库建设的向量模型与索引，涵盖配置与验证建议
-keywords: 专用设备、投研知识库建设与治理、向量模型与索引
+meta_title: 专用设备投研知识库建设治理：FastGPT向量索引
+meta_description: 面向设备白皮书、监管检测报告、第三方测试与协会标准，解析跨页表头、型号别名、单位量纲及废止条款下的FastGPT分块、向量索引同步、队列状态核验与故障回归方法。
+keywords: FastGPT, 专用设备, 投研知识库建设与治理, FastGPT向量索引, MILVUS_ADDRESS, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 培训机构招生咨询转化的资料版本与变更维护：定时任�
 slug: /zh/industry/education-d005-c043-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构招生咨询转化｜任务触发·版本维护
-meta_description: 围绕培训机构招生咨询转化的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合招生简章、咨询记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT培训机构招生咨询转化：资料版本变更定时工作流
+meta_description: 聚焦招生简章、咨询记录与合同退费条款的跨单据冲突，剖析FastGPT定时触发链路中variables批次游标与toolChoice直出取舍，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构招生咨询转化, 资料版本与变更维护, FastGPT定时工作流, toolChoice, variables
 ---
 
 # 培训机构招生咨询转化的资料版本与变更维护：定时任务与自动化

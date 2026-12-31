@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c111-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 畜禽养殖营销内容的文档解析与分块
-meta_description: 畜禽养殖营销内容的文档解析与分块：畜禽养殖营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 畜禽养殖、营销内容与获客、文档解析与分块
+meta_title: 畜禽养殖营销内容获客：FastGPT文档解析分块
+meta_description: 针对畜牧监测报告、养殖台账与疫病日志的跨页表头、单位混用与缩写歧义，剖析FastGPTchunkSize与chunkSplitter切分博弈及三态索引流转，给出日志核验与回归验证路径。
+keywords: FastGPT, 畜禽养殖, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

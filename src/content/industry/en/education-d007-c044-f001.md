@@ -3,10 +3,11 @@ title: HTTP Integrations for Training Provider Scheduling and Lesson Records: Tr
 slug: /en/industry/education-d007-c044-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | HTTP | Review
-meta_description: Training Schedules: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface: Scheduling Anomaly Tracing & Review
+meta_description: FastGPT HTTP node for cross-table conflict resolution in training institution scheduling: parameter trade-offs, engineering verification matrix.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Anomaly Tracing and Manual Review in Training, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Training Provider Scheduling and Lesson Records: Trace Exceptions and Review Results

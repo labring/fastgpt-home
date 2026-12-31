@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Sino-Foreign Education Establishmen
 slug: /en/industry/education-d006-c048-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Citations | Progress
-meta_description: Joint Education: review citations for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Institution Filings
+meta_description: Field-level conflicts across application and annual report documents, FastGPT retrieval node quoteList and quoteMaxToken trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Institution Filings and Annual, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Sino-Foreign Education Establishment and Annual Reports: Track Progress and Check Statistics

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Corporate Sales and Product Training: Compare 
 slug: /en/industry/education-d002-c042-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Tool Calls | Checks
-meta_description: Sales Training: review tool calls for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Calling for Sales Training Reconciliation
+meta_description: Field conflicts across product manuals, scripts, schedules, and quizzes; FastGPT functionCall constraints, toolChoice routing, sandbox boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sales Training Document Reconciliation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Corporate Sales and Product Training: Compare Documents and Locate Differences

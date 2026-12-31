@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Student Awards, Financial Aid and Hardship 
 slug: /en/industry/education-d001-c022-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Vector Indexes | Evidence
-meta_description: Student Financial Aid: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Student Aid Eligibility
+meta_description: Engineering guide for indexing student aid documents in FastGPT: chunking constraints, vector model switching, window gaps, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Financial Aid Eligibility, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Student Awards, Financial Aid and Hardship Assessment: Find Supporting Evidence

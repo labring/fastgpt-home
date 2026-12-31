@@ -3,10 +3,11 @@ title: 区县教研活动与听评课的授权访问与对外服务：分享与�
 slug: /zh/industry/education-d008-c012-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 区县教研活动与听评课｜分享嵌入·授权访问
-meta_description: 围绕区县教研活动与听评课的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合教研活动通知、听课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT区县教研活动与听评课：授权访问对外分享与嵌入
+meta_description: 针对教研活动通知、听课记录与评课纪要的跨校分享，剖析FastGPT发布渠道中shareId、customUid与QPM限流的工程权衡，给出免登录嵌入的日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 区县教研活动与听评课, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 区县教研活动与听评课的授权访问与对外服务：分享与嵌入

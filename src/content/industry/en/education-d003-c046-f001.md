@@ -3,10 +3,11 @@ title: HTTP Integrations for Self-Funded Study Abroad Application Services: Hand
 slug: /en/industry/education-d003-c046-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | HTTP | Intake
-meta_description: Study Abroad Services: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Study-Abroad Q&A Intake Architecture
+meta_description: Field-level provenance and version tagging for multi-source study-abroad documents, FastGPT HTTP node parameter trade-offs, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Study-Abroad Q&A Intake and Missing-Item Follow-Up, FastGPT HTTP API Integration, variables, customUid, enterprise RAG
 ---
 
 # HTTP Integrations for Self-Funded Study Abroad Application Services: Handle Questions and Collect Missing Information

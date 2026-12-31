@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c062-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 广告营销研报检索的向量模型与索引
-meta_description: 广告营销研报检索的向量模型与索引：广告营销研报检索的向量模型与索引，涵盖配置与验证建议
-keywords: 广告营销、研报检索与问答、向量模型与索引
+meta_title: 广告营销研报检索问答：FastGPT向量索引
+meta_description: 围绕投放报表、监测API、竞品素材、规则文档与研报图表，拆解FastGPT分块粒度、多向量映射、模型切换重建盲区及私有化部署中的排障核验路径。
+keywords: FastGPT, 广告营销, 研报检索与问答, FastGPT向量索引, MILVUS_ADDRESS, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

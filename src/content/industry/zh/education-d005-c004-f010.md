@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的资料版本与变更维护：引用来源�
 slug: /zh/industry/education-d005-c004-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜引用溯源·版本维护
-meta_description: 围绕幼儿园家园共育沟通的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园家园共育资料溯源：FastGPT引用数组与参数权衡落地
+meta_description: 拆解家长会记录与反馈表跨表冲突，剖析FastGPT检索节点quoteList空数组、quoteMaxToken裁剪与limit配比，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 资料版本与变更维护, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 幼儿园家园共育沟通的资料版本与变更维护：引用来源与溯源

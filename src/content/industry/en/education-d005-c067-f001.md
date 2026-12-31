@@ -3,10 +3,11 @@ title: HTTP Integrations for Peer Review Organization: Maintain Document Version
 slug: /en/industry/education-d005-c067-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | HTTP | Versions
-meta_description: Peer Review: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interfaces for Peer Review Versioning
+meta_description: Field conflicts and non-standard payloads in peer review document versioning, FastGPT workflow HTTP node trade-offs, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Document Versioning and Change Maintenance, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Peer Review Organization: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Student Discipline and Appeals: Find Suppor
 slug: /en/industry/education-d001-c023-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Vector Indexes | Evidence
-meta_description: Student Appeals: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Indexing for Disciplinary Evidence Retrieval
+meta_description: Field conflicts across disciplinary evidence and decision documents, FastGPT chunking and multi-vector mapping trade-offs, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary Evidence and Appeal Adjudication in, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Student Discipline and Appeals: Find Supporting Evidence

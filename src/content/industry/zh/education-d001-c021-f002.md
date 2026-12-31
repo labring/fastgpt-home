@@ -3,10 +3,11 @@ title: 学籍异动与毕业资格审核的业务依据查询：上下文与 tok
 slug: /zh/industry/education-d001-c021-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 学籍异动与毕业资格审核｜上下文·依据查询
-meta_description: 围绕学籍异动与毕业资格审核的业务依据查询，说明上下文与 token的配置前提与核对动作，结合休复学申请、转专业申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学籍异动与毕业资：上下文与Token实操
+meta_description: 休复学申请与毕业审核清单跨表核对时，扫描印章与历史条款挤占上下文。剖析FastGPTmaxContext与quoteMaxToken的预算博弈及maxResponse截断风险。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学籍异动与毕业资格审核, 业务依据查询, FastGPT上下文与Token, messages, maxContext
 ---
 
 # 学籍异动与毕业资格审核的业务依据查询：上下文与 token

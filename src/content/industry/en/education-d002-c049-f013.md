@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for International Student Admissions and E
 slug: /en/industry/education-d002-c049-f013
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Permissions | Checks
-meta_description: International Students: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT File-Level Authorization for Admissions Records
+meta_description: Field conflicts across admission documents, FastGPT file-level authorization filters, tmbId and pendingLeave constraints, plus log-driven verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Admissions Records in FastGPT, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for International Student Admissions and Enrollment Records: Compare Documents and Locate Differences

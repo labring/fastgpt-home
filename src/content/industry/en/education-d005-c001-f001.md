@@ -3,10 +3,11 @@ title: HTTP Integrations for Daily Kindergarten Care Management: Maintain Docume
 slug: /en/industry/education-d005-c001-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | HTTP | Versions
-meta_description: Kindergarten Care: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface Architecture for Kindergarten
+meta_description: Field conflicts and timing skew across childcare records erode version integrity. FastGPT HTTP node constraints, pagination, idempotency keys.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Childcare Daily-Life Record Versioning, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Daily Kindergarten Care Management: Maintain Document Versions and Changes

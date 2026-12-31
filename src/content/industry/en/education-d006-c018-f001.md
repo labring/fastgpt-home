@@ -3,10 +3,11 @@ title: HTTP Integrations for Undergraduate Curriculum Planning: Track Progress a
 slug: /en/industry/education-d006-c018-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | HTTP | Progress
-meta_description: Program Revision: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes for Program Revision Workflows
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Revision Workflows, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Undergraduate Curriculum Planning: Track Progress and Check Statistics

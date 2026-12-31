@@ -3,10 +3,11 @@ title: 成绩录入与学分认定的材料核对与差异定位：引用来源�
 slug: /zh/industry/education-d002-c020-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 成绩录入与学分认定｜引用溯源·材料核对
-meta_description: 围绕成绩录入与学分认定的材料核对与差异定位，说明引用来源与溯源的配置前提与核对动作，结合成绩单、缓考申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 成绩录入与学分认定材料核对差异定位：FastGPT引用溯源
+meta_description: 针对成绩单、缓考申请与学分认定表的多源核对，剖析FastGPT引用数组输出与参数权衡，结合日志报文定位差异，保障毕业审核与申诉可溯。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成绩录入与学分认定, 材料核对与差异定位, FastGPT引用溯源, quoteList, quoteMaxToken
 ---
 
 # 成绩录入与学分认定的材料核对与差异定位：引用来源与溯源

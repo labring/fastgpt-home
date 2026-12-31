@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c085-f013
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Cement Financial
-meta_description: Knowledge Base Retrieval and Recall for Cement Financial Report Analysis
+meta_title: FastGPT RAG Retrieval for Cement Financial Report Analysis
+meta_description: Production FastGPT retrieval design for cement financial reports, regional price tables, and policy clauses, covering hybrid recall, parameter trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cement Financial Report Analysis, FastGPT RAG Retrieval, usingReRank, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Cement Financial Report Analysis

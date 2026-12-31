@@ -3,10 +3,11 @@ title: 幼儿园安全防护与应急演练的授权访问与对外服务：分�
 slug: /zh/industry/education-d008-c005-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园安全防护与应急演练｜分享嵌入·授权访问
-meta_description: 围绕幼儿园安全防护与应急演练的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合安全隐患排查表、应急预案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园安全台账分享嵌入：FastGPT发布渠道鉴权与限流工程
+meta_description: 针对幼儿园安全巡检与演练记录，剖析FastGPT免登录分享中shareId与customUid的鉴权边界、QPM限流与原文暴露风险，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园安全防护与应急演练, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 幼儿园安全防护与应急演练的授权访问与对外服务：分享与嵌入

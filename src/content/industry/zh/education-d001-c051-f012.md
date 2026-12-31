@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的业务依据查询：文档解析与分�
 slug: /zh/industry/education-d001-c051-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜文档解析·依据查询
-meta_description: 围绕普通高考报名资格审核的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高考报名资格审核文档解析与分块：FastGPT参数权衡与排障
+meta_description: 聚焦高考报名表与随迁子女材料跨表冲突，剖析FastGPT分块参数与三态索引机制，给出户籍学籍核验的日志定位与回归验证方法，拆解parsed与indexing参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 普通高考报名资格审核的业务依据查询：文档解析与分块

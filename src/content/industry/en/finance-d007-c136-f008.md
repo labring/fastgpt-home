@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c136-f008
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Precious Metal Yields
-meta_description: Tool Calling and Plugins for Precious Metal Yields
+meta_title: FastGPT Tool Calling for Precious Metals Yield Reporting
+meta_description: Production-grade FastGPT architecture guide for precious metals yield workflows: covers heterogeneous document field conflicts, functionCall routing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Precious Metals Yield Reporting, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Precious Metal Yields

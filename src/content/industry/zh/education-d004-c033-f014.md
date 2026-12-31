@@ -3,10 +3,11 @@ title: 职业院校技能竞赛组织的材料起草与责任交接：模型接�
 slug: /zh/industry/education-d004-c033-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校技能竞赛组织｜模型配置·起草交接
-meta_description: 围绕职业院校技能竞赛组织的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合竞赛规程、报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校技能竞赛组织：材料起草责任模型接入配置
+meta_description: 聚焦竞赛规程与成绩确认单的跨表冲突，剖析FastGPT五类模型绑定与参数制约，给出私有化部署下的日志排障与回归验证路径，详解模型接入与配置参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校技能竞赛组织, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 职业院校技能竞赛组织的材料起草与责任交接：模型接入与配置

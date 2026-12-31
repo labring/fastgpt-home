@@ -3,10 +3,11 @@ title: 普通高校招生录取投档的材料核对与差异定位：引用来�
 slug: /zh/industry/education-d002-c052-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高校招生录取投档｜引用溯源·材料核对
-meta_description: 围绕普通高校招生录取投档的材料核对与差异定位，说明引用来源与溯源的配置前提与核对动作，结合招生计划、投档规则确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 普通高校招生录取投档材料核对差异定位：FastGPT引用溯源
+meta_description: 聚焦招生计划、投档规则与录取名册的跨单据核对，剖析FastGPT引用数组输出与参数配比，结合日志报文定位差异，保障投档结论可回指原文。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高校招生录取投档, 材料核对与差异定位, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 普通高校招生录取投档的材料核对与差异定位：引用来源与溯源

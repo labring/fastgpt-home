@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的异常追溯与人工�
 slug: /zh/industry/education-d007-c036-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜知识检索·异常追溯
-meta_description: 围绕专业技术人员职业资格考试报名审核的异常追溯与人工复核，说明知识库检索与召回的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：知识库召回实操
+meta_description: 基于FastGPT拆解报名表、学历证明与工作年限证明跨单据核对冲突，说明混合检索、相似度阈值与引用预算的取舍，并给出日志报文定位与回归核验路径，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 异常追溯与人工复核, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 专业技术人员职业资格考试报名审核的异常追溯与人工复核：检索召

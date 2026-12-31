@@ -3,10 +3,11 @@ title: 国家重点研发计划项目申报的多语资料与术语处理：文�
 slug: /zh/industry/education-d009-c057-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 国家重点研发计划项目申报｜文档解析·多语术语
-meta_description: 围绕国家重点研发计划项目申报的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合项目申报书、预算申报书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国家重点研发计划：文档解析分块实操
+meta_description: 聚焦项目申报书与预算书跨页表头、扫描印章等非标结构，剖析FastGPT分块切分与三态索引流转的工程约束，提供日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国家重点研发计划项目申报, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 国家重点研发计划项目申报的多语资料与术语处理：文档解析与分块

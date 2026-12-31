@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c120-f007
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Cybersecurity Financial Report
-meta_description: Workflow Orchestration for Cybersecurity Financial Report Analysis
+meta_title: FastGPT Workflow Orchestration for Cybersecurity Earnings
+meta_description: Production-grade FastGPT architecture guide for cybersecurity earnings report analysis, covering heterogeneous vulnerability input risks, DAG orchestration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cybersecurity Earnings Report Analysis, FastGPT Workflow Orchestration, variables, responseData, enterprise RAG
 ---
 
 # Workflow Orchestration for Cybersecurity Financial Report Analysis

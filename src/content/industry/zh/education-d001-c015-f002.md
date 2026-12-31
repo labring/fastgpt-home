@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的业务依据查询：上下文与 
 slug: /zh/industry/education-d001-c015-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜上下文·依据查询
-meta_description: 围绕中小学心理健康筛查与转介的业务依据查询，说明上下文与 token的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学心理健康筛：上下文与Token实操
+meta_description: 聚焦心理筛查方案、访谈记录与转介单的多源异构核对，剖析FastGPTmaxContext、quoteMaxToken与maxResponse的预算博弈，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 业务依据查询, FastGPT上下文与Token, messages, maxContext
 ---
 
 # 中小学心理健康筛查与转介的业务依据查询：上下文与 token

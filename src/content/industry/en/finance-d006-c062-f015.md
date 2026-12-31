@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c062-f015
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Advertising and Marketing
-meta_description: Deployment and Upgrade for Advertising and Marketing Research Knowledge Base Construction
+meta_title: FastGPT Deployment and Upgrade Guide for Ad Marketing
+meta_description: Production-grade FastGPT architecture guide for ad marketing research knowledge bases: covers cross-source data governance, private cluster dependency.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Ad Marketing Research Knowledge Bases, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Advertising and Marketing Research Knowledge Base Construction

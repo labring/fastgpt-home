@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Graduate Education Process Manage
 slug: /en/industry/education-d004-c025-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Model Setup | Handover
-meta_description: Graduate Education: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Graduate Training Documents
+meta_description: Heterogeneous training records, OCR-heavy scans, and version chains constrain FastGPT model channels. Covers five model roles, private deployment limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Document Drafting and Responsibility Handover, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Graduate Education Process Management: Draft Materials and Hand Over Responsibilities

@@ -3,10 +3,11 @@ title: Forms and User Interaction for Vocational College Program Registration: H
 slug: /en/industry/education-d003-c028-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Forms | Intake
-meta_description: Vocational Programs: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input State Machine for Filing
+meta_description: Engineering guide to FastGPT formInput suspension, formInputResult validation, userSelect branching, variables context retention, and timeout regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing Q&A, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Vocational College Program Registration: Handle Questions and Collect Missing Information

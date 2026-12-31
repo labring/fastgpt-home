@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d004-c073-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 操作规程合规的模型接入与配置
-meta_description: 操作规程合规的模型接入与配置：操作规程合规的模型接入与配置，涵盖配置与验证建议。
-keywords: 操作规程、合规与内部制度问答、模型接入与配置
+meta_title: 操作规程合规内部制度问答：FastGPT模型接入配置
+meta_description: 围绕制度手册、变更通知单与违规处置附件的文号、生效日期冲突，说明FastGPT五类模型绑定、上下文参数、向量重建与日志回归方法，详解模型接入与配置参数约束与日志核验路径。
+keywords: FastGPT, 操作规程, 合规与内部制度问答, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 区县教研活动与听评课的进度记录与统计核对：对话日�
 slug: /zh/industry/education-d006-c012-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 区县教研活动与听评课｜会话记录·进度核对
-meta_description: 围绕区县教研活动与听评课的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合教研活动通知、听课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 区县听评课对话日志审计：FastGPT分页参数与排障核验
+meta_description: 聚焦听评课记录与教研活动通知的跨单据核对，剖析FastGPT对话审计接口中chatId、responseChatItemId、detail，详解对话日志与审计参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 区县教研活动与听评课, 进度记录与统计核对, FastGPT对话日志审计, chatId, total
 ---
 
 # 区县教研活动与听评课的进度记录与统计核对：对话日志与审计

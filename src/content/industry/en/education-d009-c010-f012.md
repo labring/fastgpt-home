@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for School Timetables and After-School Sche
 slug: /en/industry/education-d009-c010-f012
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Parsing | Multilingual
-meta_description: School Timetables: review parsing for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Chunking for Curriculum and Scheduling Records
+meta_description: Heterogeneous timetable, enrollment, and substitution records stress FastGPT parsing: chunk boundary binding, scanned seal recovery.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Curriculum and After-School Scheduling Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for School Timetables and After-School Scheduling: Handle Multilingual Materials and Terminology

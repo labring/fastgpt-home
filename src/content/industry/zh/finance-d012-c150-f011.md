@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c150-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 铁矿石营销内容的文档解析与分块
-meta_description: 铁矿石营销内容的文档解析与分块：铁矿石营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 铁矿石、营销内容与获客、文档解析与分块
+meta_title: 铁矿石营销内容获客：FastGPT文档解析分块
+meta_description: 聚焦铁矿石现货日报、供需周报、航运日志等异构单据，解析跨页表格、口径冲突与时区错位，结合FastGPT分块参数权衡与三态索引核验，保障营销获客内容的数据一致性。
+keywords: FastGPT, 铁矿石, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

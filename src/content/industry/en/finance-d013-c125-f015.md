@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c125-f015
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of Aerospace Equipment Financing
-meta_description: Deployment and Upgrade of Aerospace Equipment Financing Daily Reports
+meta_title: FastGPT Deployment & Upgrade Guide for Aerospace Equipment
+meta_description: Production-grade FastGPT architecture guide covering heterogeneous document field conflicts, private cluster orchestration, versioned component validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Aerospace Equipment Financing Daily Reports, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade of Aerospace Equipment Financing Daily Reports

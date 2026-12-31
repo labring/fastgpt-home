@@ -3,10 +3,11 @@ title: 中小学招生入学组织的多语资料与术语处理：模型接入�
 slug: /zh/industry/education-d009-c008-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜模型配置·多语术语
-meta_description: 围绕中小学招生入学组织的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学招生多语资料模型接入与配置：FastGPT参数与排障
+meta_description: 聚焦招生方案、报名材料与录取名单的多语术语处理，剖析FastGPT五类模型绑定、上下文与计费参数权衡，以及私有化部署下的日志排障与回归验证。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 多语资料与术语处理, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 中小学招生入学组织的多语资料与术语处理：模型接入与配置

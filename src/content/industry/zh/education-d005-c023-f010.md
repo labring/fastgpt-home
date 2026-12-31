@@ -3,10 +3,11 @@ title: 学生处分与申诉处理的资料版本与变更维护：引用来源�
 slug: /zh/industry/education-d005-c023-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 学生处分与申诉处理｜引用溯源·版本维护
-meta_description: 围绕学生处分与申诉处理的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合违纪事实材料、处分决定书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生处分与申诉处理资料版本变更维护：FastGPT引用溯源
+meta_description: 聚焦违纪事实材料与处分决定书的跨单据冲突，拆解FastGPT检索节点quoteList输出与quoteMaxToken裁剪的配比权衡，给出空引用阻断与日志核验的排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生处分与申诉处理, 资料版本与变更维护, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 学生处分与申诉处理的资料版本与变更维护：引用来源与溯源

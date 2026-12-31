@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c085-f007
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Cement Financing Daily Reports
-meta_description: Workflow Orchestration for Cement Financing Daily Reports
+meta_title: FastGPT Workflow Orchestration for Cement Sector Daily
+meta_description: Production-grade FastGPT architecture guide for cement sector financing daily reports, covering cross-source metric definition noise, DAG orchestration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cement Sector Daily Financing Reports, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Cement Financing Daily Reports

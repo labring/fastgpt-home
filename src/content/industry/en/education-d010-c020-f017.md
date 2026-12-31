@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Grade Entry and Credit Recognition: Coordinat
 slug: /en/industry/education-d010-c020-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Upgrades | Operations
-meta_description: Grades and Credits: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Grade Entry Upgrade: Snapshots, Sandbox, Migration
+meta_description: Production guide for FastGPT grade entry and credit recognition upgrades: snapshot consistency across MONGODB_URI and PG_URL, OpenSandbox and fastAgent.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition Handover, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrades for Grade Entry and Credit Recognition: Coordinate Operations and Application Handover

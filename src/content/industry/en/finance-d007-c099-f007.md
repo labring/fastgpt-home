@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c099-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Gas Utility Yield Rates
-meta_description: Workflow Orchestration for Gas Utility Yield Rates
+meta_title: FastGPT Workflow Guide for Gas Margin Daily Reporting
+meta_description: Production architecture guide for FastGPT gas margin workflows: heterogeneous document reconciliation, DAG node contracts, controlled reentry.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Gas Margin Daily Reporting, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Gas Utility Yield Rates

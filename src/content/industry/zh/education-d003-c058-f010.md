@@ -3,10 +3,11 @@ title: 科研项目任务书签订的问答受理与缺项补问：引用来源�
 slug: /zh/industry/education-d003-c058-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜引用溯源·缺项补问
-meta_description: 围绕科研项目任务书签订的问答受理与缺项补问，说明引用来源与溯源的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研项目任务书签订问答受理缺项补问：FastGPT引用溯源
+meta_description: 针对任务书签订中预算书与绩效指标表跨表冲突，剖析FastGPT引用数组输出与参数权衡，给出空引用阻断与日志排障的落地验证路径，详解引用来源与溯源参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 问答受理与缺项补问, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 科研项目任务书签订的问答受理与缺项补问：引用来源与溯源

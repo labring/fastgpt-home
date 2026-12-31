@@ -4,11 +4,12 @@ slug: /en/industry/finance-d004-c073-f001
 page_type: Industry scenario page
 article_section: Compliance and Internal Policy Q&A
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Operating
-meta_description: HTTP Interfaces and External Systems for Operating Procedure Compliance
+meta_title: Production HTTP Integration Guide for FastGPT: Compliance
+meta_description: Production guide for FastGPT HTTP node integrations covering versioned policy data, auth binding, internal network boundaries, response validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Production HTTP Integration Guide for FastGPT, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Operating Procedure Compliance

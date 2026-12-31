@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Self-Funded Study Abroad Application Servic
 slug: /en/industry/education-d001-c046-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Vector Indexes | Evidence
-meta_description: Study Abroad Services: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Study Abroad Document Retrieval
+meta_description: Engineering guide to FastGPT vector indexing, state machine behavior, and recall validation for heterogeneous study abroad application document pipelines.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Cross-Source Study Abroad Application Document Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Self-Funded Study Abroad Application Services: Find Supporting Evidence

@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Self-Funded Study Abroad Applic
 slug: /en/industry/education-d010-c046-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Chat Records | Operations
-meta_description: Study Abroad Services: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Study-Abroad Application Ops
+meta_description: Field-level conflicts across study-abroad documents erode audit chains. FastGPT pagination limits, shared MONGODB_URI contention.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Study-Abroad Application Services, FastGPT Chat Log Auditing, chatId, responseChatItemId, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Self-Funded Study Abroad Application Services: Coordinate Operations and Application Handover

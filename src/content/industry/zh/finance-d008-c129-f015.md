@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c129-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 融资租赁智能尽调报告的部署与升级
-meta_description: 融资租赁智能尽调报告的部署与升级：融资租赁智能尽调报告的部署与升级，涵盖配置与验证建议
-keywords: 融资租赁、智能尽调报告、部署与升级
+meta_title: 融资租赁智能尽调报告：FastGPT私有部署升级
+meta_description: 围绕租赁台账、估值报告、监管公示与现金流明细表的错列、印章遮挡、条款并存问题，说明FastGPT私有化镜像编排、数据存储参数权衡、v4.18.0迁移顺序及日志报文核验方法。
+keywords: FastGPT, 融资租赁, 智能尽调报告, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c001-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for IT Service Profitability
-meta_description: Workflow Orchestration for IT Service Profitability
+meta_title: FastGPT Workflow Orchestration for IT Service Investment
+meta_description: Production FastGPT architecture guide covering heterogeneous document field conflicts, DAG scheduling, interaction state persistence, private deployment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, IT Service Investment Return Reporting, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for IT Service Profitability

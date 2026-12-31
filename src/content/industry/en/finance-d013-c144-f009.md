@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c144-f009
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Citing Sources and Traceability for Telecommunications
-meta_description: Citing Sources and Traceability for Telecommunications Service Financing Daily Reports
+meta_title: FastGPT Citation Traceability for Telecom Financing Daily
+meta_description: Production-grade FastGPT architecture guide for telecom financing daily report citations: covers heterogeneous source risks, quoteList traceability.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Telecom Financing Daily Reports, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citing Sources and Traceability for Telecommunications Service Financing Daily Reports

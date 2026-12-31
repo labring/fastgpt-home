@@ -3,10 +3,11 @@ title: 职业院校专业设置备案的进度记录与统计核对：HTTP 接�
 slug: /zh/industry/education-d006-c028-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校专业设置备案｜接口调用·进度核对
-meta_description: 围绕职业院校专业设置备案的进度记录与统计核对，说明HTTP 接口与外部系统的配置前提与核对动作，结合专业设置备案表、人才需求论证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校专业设置：HTTP接口集成实操
+meta_description: 聚焦专业设置备案表与省级系统对接，剖析FastGPTHTTP节点变量绑定、假成功识别与分页幂等，结合日志报文定位跨表冲突与超时故障，给出可回归的工程核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校专业设置备案, 进度记录与统计核对, FastGPTHTTP接口集成, variables, Content-Type
 ---
 
 # 职业院校专业设置备案的进度记录与统计核对：HTTP 接口

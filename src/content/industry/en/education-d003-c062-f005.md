@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Research Ethics Review: Handle Qu
 slug: /en/industry/education-d003-c062-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Conversation | Intake
-meta_description: Research Ethics: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Ethics Review: Multi-Turn Follow-Up Architecture
+meta_description: Engineering guide for FastGPT-based ethics review intake: cross-form field conflicts, memory truncation, variable pinning, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Research Ethics Review: Handle Questions and Collect Missing Information

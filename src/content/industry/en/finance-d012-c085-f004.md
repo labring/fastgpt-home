@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c085-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Cement Marketing Content
-meta_description: Vector Models and Indexing for Cement Marketing Content
+meta_title: FastGPT Vector Indexing for Cement Marketing Knowledge Bases
+meta_description: Production engineering guide for FastGPT vector indexing of cement industry reports, price tables, and policy documents, covering heterogeneous field.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cement Marketing Content, FastGPT Vector Indexing, PG_URL, defaultToken, enterprise RAG
 ---
 
 # Vector Models and Indexing for Cement Marketing Content

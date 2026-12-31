@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c155-f014
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Form and Interaction for Feed Yield Rates
-meta_description: Form and Interaction for Feed Yield Rates
+meta_title: FastGPT Form Nodes for Feed Yield Daily Reporting
+meta_description: Production FastGPT architecture guide for feed yield daily reporting: multi-source data reconciliation, formInput suspension recovery, field contract.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Feed Yield Daily Reporting, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Form and Interaction for Feed Yield Rates

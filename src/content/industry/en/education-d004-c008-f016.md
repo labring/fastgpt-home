@@ -3,10 +3,11 @@ title: Forms and User Interaction for School Admissions and Enrollment Organizat
 slug: /en/industry/education-d004-c008-f016
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Forms | Handover
-meta_description: School Admissions: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms for Enrollment Drafting and Handover
+meta_description: Enrollment drafting on FastGPT: cross-table field conflicts, non-standard payload parsing, formInput suspension and resume, downstream validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Material Drafting and Responsibility Handover, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for School Admissions and Enrollment Organization: Draft Materials and Hand Over Responsibilities

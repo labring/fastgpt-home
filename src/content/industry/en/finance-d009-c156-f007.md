@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c156-f007
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Black Home Appliance Research
-meta_description: Workflow Orchestration for Black Home Appliance Research Report Retrieval
+meta_title: FastGPT Workflow Orchestration for Black Appliance
+meta_description: Production FastGPT workflow architecture for black appliance research retrieval, covering cross-page table conflicts, DAG scheduling, node contract.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Black Appliance Research Report Retrieval, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Black Home Appliance Research Report Retrieval

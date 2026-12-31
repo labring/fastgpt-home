@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c109-f005
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Electronic
-meta_description: Multi-turn Dialogue and Prompt Engineering for Electronic Component Financing Daily Reports
+meta_title: FastGPT Multi-Turn Prompts for Electronic Component
+meta_description: Production-grade FastGPT architecture guide covering heterogeneous document field conflicts, memory truncation boundaries, pre-deployment verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Electronic Component Financing Daily Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Electronic Component Financing Daily Reports

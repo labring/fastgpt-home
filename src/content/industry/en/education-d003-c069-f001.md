@@ -3,10 +3,11 @@ title: HTTP Integrations for Journal Publication Licensing and Annual Verificati
 slug: /en/industry/education-d003-c069-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | HTTP | Intake
-meta_description: Journal Licensing: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Intake for Journal License Verification
+meta_description: Engineering guide for FastGPT HTTP nodes handling journal license and annual verification intake: cross-source field conflicts, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing License and Annual Verification Q&A, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Journal Publication Licensing and Annual Verification: Handle Questions and Collect Missing Information

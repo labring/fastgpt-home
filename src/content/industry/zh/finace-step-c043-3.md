@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c043-3
 page_type: 行业作业环节页
 article_section: 私募基金
 is_part_of: FastGPT 技术中心
-meta_title: 私募股权与创业投资基金的持续收集经营数据、处理后续融资并规划退出：哪一部分能交给系统
-meta_description: 私募股权与创业投资基金的持续收集经营数据、处理后续融资并规划退出：哪一部分能交给系统
-keywords: 私募股权与创业投资基金、私募基金、环节3
+meta_title: FastGPT私募股权与创业投资基金：持续收集经营工作流编排
+meta_description: 拆解项目BP与尽调报告财务口径冲突、协议印章遮挡条款等非标痛点，剖析FastGPT工作流中variables类型契约与selectResult分支路由的工程权衡。
+keywords: FastGPT, 私募股权与创业投资基金, 持续收集经营数据、处理后续融资并规划退出, FastGPT工作流编排, responseData, variables
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

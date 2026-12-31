@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c120-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 网络安全智能尽调报告的HTTP 接口与外部系统
-meta_description: 网络安全智能尽调报告的HTTP 接口与外部系统：网络安全智能尽调报告的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 网络安全、智能尽调报告、HTTP 接口与外部系统
+meta_title: 网络安全智能尽调报告：FastGPTHTTP接口集成
+meta_description: 围绕CVE漏洞、威胁情报、流量日志与主机配置跨源冲突，拆解FastGPT工作流HTTP节点鉴权、变量绑定、分页超时与假成功识别的工程权衡及排障验证。
+keywords: FastGPT, 网络安全, 智能尽调报告, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

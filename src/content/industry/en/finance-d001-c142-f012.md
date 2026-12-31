@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c142-f012
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for ID Document KYC
-meta_description: Model Integration and Configuration for ID Document KYC
+meta_title: FastGPT Model Configuration for ID Document KYC Workflows
+meta_description: Production architecture guidance for FastGPT ID document KYC workflows, covering heterogeneous source field conflicts, model gateway responsibility.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, ID Document KYC Workflows, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for ID Document KYC

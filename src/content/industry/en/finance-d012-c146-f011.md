@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c146-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for General Equipment
-meta_description: Document Parsing and Chunking for General Equipment Marketing Content
+meta_title: FastGPT Document Chunking for General Equipment Marketing
+meta_description: Covers FastGPT parsing, chunking, and indexing for equipment marketing documents, including field drift, table reconstruction, state checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, General Equipment Marketing Knowledge Bases, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for General Equipment Marketing Content

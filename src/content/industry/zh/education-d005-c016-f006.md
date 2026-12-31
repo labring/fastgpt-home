@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的资料版本与变更维�
 slug: /zh/industry/education-d005-c016-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜任务触发·版本维护
-meta_description: 围绕学校安全隐患排查与校园事件上报的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校安全隐患排查：定时工作流实操
+meta_description: 聚焦安全检查表与隐患整改台账的定时批处理，剖析FastGPT定时触发与工具终止链路中variables批次游标、toolChoice取舍及responseData核验。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 学校安全隐患排查与校园事件上报的资料版本与变更维护：定时任务

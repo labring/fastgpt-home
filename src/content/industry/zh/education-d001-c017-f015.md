@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的业务依据查询：知识库检索�
 slug: /zh/industry/education-d001-c017-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜知识检索·依据查询
-meta_description: 围绕本科专业设置与动态调整的业务依据查询，说明知识库检索与召回的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科专业设置与动态调整业务依据查询：FastGPT知识库召回
+meta_description: 聚焦专业设置申请表与目录条款核对，剖析多源单据冲突与脏数据，详解FastGPT检索链参数权衡，提供日志排障与回归验证方法，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 业务依据查询, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 本科专业设置与动态调整的业务依据查询：知识库检索与召回

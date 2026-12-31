@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c149-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 钢铁贸易智能尽调报告的文档解析与分块
-meta_description: 钢铁贸易智能尽调报告的文档解析与分块：钢铁贸易智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 钢铁贸易、智能尽调报告、文档解析与分块
+meta_title: 钢铁贸易智能尽调报告：FastGPT文档解析分块
+meta_description: 基于FastGPT围绕钢厂价台账、港口现货、协会PDF、海运运价与ERP成交记录，梳理跨页表格、口径冲突下的chunkSize与chunkSplitter权衡、三态索引核验及日志排障。
+keywords: FastGPT, 钢铁贸易, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

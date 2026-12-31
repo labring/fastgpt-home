@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Compulsory Education Dropout Preven
 slug: /en/industry/education-d004-c009-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Citations | Handover
-meta_description: Dropout Prevention: review citations for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Dropout-Control Records
+meta_description: Cross-system timestamp drift, scanned clauses, and FastGPT quoteList, similarity, limit, quoteMaxToken, detail, and responseData constraints for verifiable.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout-Control Records, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Compulsory Education Dropout Prevention: Draft Materials and Hand Over Responsibilities

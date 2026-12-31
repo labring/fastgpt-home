@@ -3,10 +3,11 @@ title: Database Connections and Operations for Undergraduate Curriculum Planning
 slug: /en/industry/education-d006-c018-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Databases | Progress
-meta_description: Program Revision: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Curriculum Revision: Multi-Store and Vector Ops
+meta_description: Field conflicts and version drift in curriculum revision documents, FastGPT multi-store connection pool and vector recall limits, plus log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Records, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Undergraduate Curriculum Planning: Track Progress and Check Statistics

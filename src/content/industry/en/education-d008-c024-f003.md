@@ -3,10 +3,11 @@ title: Sharing and Embedding for Graduate Admissions Interviews and Selection: M
 slug: /en/industry/education-d008-c024-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Sharing & Embeds | Access
-meta_description: Graduate Admissions: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Sharing and Embedding for Admissions Disclosure
+meta_description: FastGPT field-level trimming, shareId scoping, customUid identity callbacks, QPM quotas, and short-redirect HEAD probes for graduate admissions sharing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Review, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Graduate Admissions Interviews and Selection: Manage Authorized Access and External Services

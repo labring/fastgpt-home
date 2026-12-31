@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c119-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 综合服务融资日报的HTTP 接口与外部系统
-meta_description: 综合服务融资日报的HTTP 接口与外部系统：综合服务融资日报的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 综合服务、融资日报、HTTP 接口与外部系统
+meta_title: 综合服务融资日报：FastGPTHTTP接口集成
+meta_description: 围绕券商研报、监管文件、上市公司公告与行业库导出表，拆解跨页表格、版本冲突、评级映射及HTTP假成功，结合FastGPT工作流鉴权、变量绑定与日志核验给出排障方案。
+keywords: FastGPT, 综合服务, 融资日报, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

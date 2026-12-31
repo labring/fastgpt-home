@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Continuing Education Training Hour Recognitio
 slug: /en/industry/education-d010-c038-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Upgrades | Operations
-meta_description: Continuing Education: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Continuing-Education Credit Deployment
+meta_description: Field conflicts across course filing, learning proof, and HR archive sources, plus FastGPT v4.18.0 image alignment, queue-lock ordering, snapshot gates.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing-Education Credit Deployment, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Continuing Education Training Hour Recognition: Coordinate Operations and Application Handover

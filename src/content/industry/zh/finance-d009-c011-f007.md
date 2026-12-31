@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c011-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 休闲食品研报检索的工作流编排
-meta_description: 休闲食品研报检索的工作流编排：休闲食品研报检索的工作流编排，涵盖配置与验证建议。
-keywords: 休闲食品、研报检索与问答、工作流编排
+meta_title: 休闲食品研报检索问答：FastGPT工作流编排
+meta_description: 围绕协会产销表、报价单、电商脱敏数据与上市公司公告，拆解SKU错配、口径错位下的FastGPT DAG编排、交互状态持久化、variables契约及日志回归方法。
+keywords: FastGPT, 休闲食品, 研报检索与问答, FastGPT工作流编排, selectResult, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

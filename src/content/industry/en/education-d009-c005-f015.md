@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Kindergarten Safety and Emergency Drills: Ha
 slug: /en/industry/education-d009-c005-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Retrieval | Multilingual
-meta_description: Kindergarten Safety: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Kindergarten Safety Documents
+meta_description: FastGPT retrieval architecture for heterogeneous kindergarten safety documents: searchMode and similarity trade-offs, parameter constraints, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Safety Document Retrieval in FastGPT, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Kindergarten Safety and Emergency Drills: Handle Multilingual Materials and Terminology

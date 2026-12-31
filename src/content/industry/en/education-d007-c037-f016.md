@@ -3,10 +3,11 @@ title: Forms and User Interaction for Vocational Training Subsidy Applications: 
 slug: /en/industry/education-d007-c037-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Forms | Review
-meta_description: Training Subsidies: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms for Subsidy Claims: Traceability & Review
+meta_description: FastGPT form nodes for vocational subsidy claims: cross-table field conflicts, suspended session recovery, parameter constraints, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Claims, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Vocational Training Subsidy Applications: Trace Exceptions and Review Results

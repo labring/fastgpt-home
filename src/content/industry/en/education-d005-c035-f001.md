@@ -3,10 +3,11 @@ title: HTTP Integrations for Enterprise Employee Skills Assessment: Maintain Doc
 slug: /en/industry/education-d005-c035-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | HTTP | Versions
-meta_description: Employee Skills: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Evaluation Data Versioning
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise skills Evaluation Data, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Enterprise Employee Skills Assessment: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Initial Review of Academic Journa
 slug: /en/industry/education-d008-c066-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Conversation | Access
-meta_description: Journal Submissions: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Manuscript Pre-Screening Dialogue Architecture
+meta_description: Field conflicts across manuscript metadata, author records, and plagiarism reports in FastGPT pre-screening dialogues: memory truncation, variables key.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Manuscript Pre-Screening, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Initial Review of Academic Journal Submissions: Manage Authorized Access and External Services

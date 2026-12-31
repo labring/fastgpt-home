@@ -3,10 +3,11 @@ title: Database Connections and Operations for Research Ethics Review: Coordinat
 slug: /en/industry/education-d010-c062-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Databases | Operations
-meta_description: Research Ethics: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Storage Ops for Ethics Review Deployments
+meta_description: Field conflicts and heterogeneous timing across ethics review documents stress FastGPT storage. Covers MongoDB, pgvector, Redis, connection pool limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review Deployments, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Research Ethics Review: Coordinate Operations and Application Handover

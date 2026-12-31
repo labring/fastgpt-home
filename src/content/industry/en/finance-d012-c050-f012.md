@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c050-f012
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Plastics and Rubber
-meta_description: Model Integration and Configuration for Plastics and Rubber Marketing Content
+meta_title: FastGPT Model Integration for Plastics & Rubber Marketing
+meta_description: Production-grade FastGPT architecture guide for plastics and rubber marketing content, covering multi-source document governance, model gateway routing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Plastics and Rubber Marketing Content, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Plastics and Rubber Marketing Content

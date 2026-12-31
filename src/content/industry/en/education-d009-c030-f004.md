@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Vocational School Student Internships: Hand
 slug: /en/industry/education-d009-c030-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Vector Indexes | Multilingual
-meta_description: Student Internships: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Vocational Schools
+meta_description: FastGPT indexing for multilingual internship records: chunk granularity, multi-vector mapping, queue synchronization, and log-based verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Schools, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Vocational School Student Internships: Handle Multilingual Materials and Terminology

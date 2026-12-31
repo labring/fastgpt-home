@@ -3,10 +3,11 @@ title: Workflow Orchestration for Undergraduate Curriculum Planning: Draft Mater
 slug: /en/industry/education-d004-c018-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Workflows | Handover
-meta_description: Program Revision: review workflows for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Curriculum Revision
+meta_description: FastGPT DAG workflow for curriculum revision: cross-table field conflicts, variables type contracts, node-level constraints, and log-based troubleshooting.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Undergraduate Curriculum Planning: Draft Materials and Hand Over Responsibilities

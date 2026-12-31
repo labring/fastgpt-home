@@ -3,10 +3,11 @@ title: HTTP Integrations for National Key Research and Development Applications:
 slug: /en/industry/education-d006-c057-f001
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | HTTP | Progress
-meta_description: National R&D Grants: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface Architecture for National Key R&D
+meta_description: Field-level conflict handling, HTTP node parameter trade-offs, pagination cursors, and log-based verification for FastGPT workflows tracking national R&D.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National Key R&D Program Application Progress Tracking, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for National Key Research and Development Applications: Track Progress and Check Statistics

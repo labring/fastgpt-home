@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的部署运维与应用交接：引用�
 slug: /zh/industry/education-d010-c049-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜引用溯源·运维交接
-meta_description: 围绕国际学生招生与学籍管理的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国际学生招生与学籍管理：部署运维应用引用溯源
+meta_description: 聚焦录取通知书与签证表跨源核验，剖析FastGPT检索引用数组输出机制，解读quoteMaxToken与limit配比、空引用阻断策略及日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 部署运维与应用交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 国际学生招生与学籍管理的部署运维与应用交接：引用来源与溯源

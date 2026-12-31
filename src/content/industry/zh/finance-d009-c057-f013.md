@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c057-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小家电研报检索的知识库检索与召回
-meta_description: 小家电研报检索的知识库检索与召回：小家电研报检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 小家电、研报检索与问答、知识库检索与召回
+meta_title: 小家电研报检索问答：FastGPT知识库召回
+meta_description: 聚焦小家电产品参数、电商SKU、检测认证与投研报告冲突，拆解FastGPT混合检索、重排阈值、引用预算权衡及日志排障验证路径，详解知识库检索与召回参数约束与日志核验路径。
+keywords: FastGPT, 小家电, 研报检索与问答, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

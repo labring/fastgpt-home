@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Compulsory Education Dropout Prevention: Coor
 slug: /en/industry/education-d010-c009-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Upgrades | Operations
-meta_description: Dropout Prevention: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Dropout-Prevention Deployment and Upgrade Guide
+meta_description: Covers FastGPT deployment & upgrades in enterprise workloads, detailing OpenSandbox constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout Prevention, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Compulsory Education Dropout Prevention: Coordinate Operations and Application Handover

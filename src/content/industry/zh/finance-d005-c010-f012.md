@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d005-c010-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 产品咨询客户服务的模型接入与配置
-meta_description: 产品咨询客户服务的模型接入与配置：产品咨询客户服务的模型接入与配置，涵盖配置与验证建议
-keywords: 产品咨询、客户服务与账户咨询、模型接入与配置
+meta_title: 产品咨询客户服务账户咨询：FastGPT模型接入配置
+meta_description: 围绕产品条款、销售规则、备案文档与咨询记录的字段冲突，拆解FastGPT五类模型绑定、上下文与引用参数权衡、内网部署边界及日志排障回归。
+keywords: FastGPT, 产品咨询, 客户服务与账户咨询, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

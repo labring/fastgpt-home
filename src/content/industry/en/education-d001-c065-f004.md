@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Laboratory Hazardous Chemical Purchasing an
 slug: /en/industry/education-d001-c065-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | Vector Indexes | Evidence
-meta_description: Lab Chemicals: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Hazardous Chemical Ledgers
+meta_description: FastGPT vector model and index design for hazardous chemical procurement: chunking granularity, multi-vector mapping, index state transitions.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Hazardous Chemical Procurement and Ledger Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Laboratory Hazardous Chemical Purchasing and Records: Find Supporting Evidence

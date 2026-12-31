@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c037-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 卫星通信投研知识库建设的引用来源与溯源
-meta_description: 卫星通信投研知识库建设的引用来源与溯源：卫星通信投研知识库建设的引用来源与溯源，涵盖配置与验证建议
-keywords: 卫星通信、投研知识库建设与治理、引用来源与溯源
+meta_title: 卫星通信投研知识库建设治理：FastGPT引用溯源
+meta_description: 围绕星历、运营商报告、频段文件与链路测试单据，解析多级表头、扫描遮挡、跨页断表及跨源编号冲突，结合FastGPT引用参数权衡与空引用阻断、日志回归验证方法。
+keywords: FastGPT, 卫星通信, 投研知识库建设与治理, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c031-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化学制药财报分析的向量模型与索引
-meta_description: 化学制药财报分析的向量模型与索引：化学制药财报分析的向量模型与索引，涵盖配置与验证建议
-keywords: 化学制药、财报分析与报告生成、向量模型与索引
+meta_title: 化学制药财报分析报告生成：FastGPT向量索引
+meta_description: 聚焦药企年报、临床试验报告、专利文本与药典各论，拆解跨页表头、权利要求嵌套、版本错位等脏数据在FastGPT向量索引链路中的参数权衡、模型切换盲区与日志排障验证路径。
+keywords: FastGPT, 化学制药, 财报分析与报告生成, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

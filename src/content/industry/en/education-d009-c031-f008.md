@@ -3,10 +3,11 @@ title: Workflow Orchestration for Modern Apprenticeships and Employer-Sponsored 
 slug: /en/industry/education-d009-c031-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Workflows | Multilingual
-meta_description: Apprenticeships: review workflows for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Multilingual Terminology
+meta_description: Engineering guide to FastGPT DAG orchestration for cross-document terminology alignment in apprenticeship programs: parameter contracts, silent branch.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Terminology and Document Handling in Modern, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Modern Apprenticeships and Employer-Sponsored Classes: Handle Multilingual Materials and Terminology

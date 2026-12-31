@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Corporate Sales and Product Training: 
 slug: /en/industry/education-d001-c042-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Reranking | Evidence
-meta_description: Sales Training: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hybrid Search Re-ranking for Sales Training
+meta_description: FastGPT hybrid search with re-ranking for sales training: field conflicts, dirty data propagation, Cross-Encoder trade-offs, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training Evidence Retrieval, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Corporate Sales and Product Training: Find Supporting Evidence

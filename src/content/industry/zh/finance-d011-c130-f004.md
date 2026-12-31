@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d011-c130-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 行情数据终端内自然语言检索的向量模型与索引
-meta_description: 行情数据终端内自然语言检索的向量模型与索引：行情数据终端内自然语言检索的向量模型与索引，涵盖配置与验证建议
-keywords: 行情数据、终端内自然语言检索、向量模型与索引
+meta_title: 行情数据终端内自然语言检索：FastGPT向量索引
+meta_description: 面向行情快照、分时成交、历史K线与盘后报表，解析跨表代码、时间戳、成交量和复权价冲突，结合FastGPT分块、向量库与训练队列权衡，给出索引核验与线上排障路径。
+keywords: FastGPT, 行情数据, 终端内自然语言检索, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

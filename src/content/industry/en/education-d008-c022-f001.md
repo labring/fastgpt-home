@@ -3,10 +3,11 @@ title: HTTP Integrations for Student Awards, Financial Aid and Hardship Assessme
 slug: /en/industry/education-d008-c022-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | HTTP | Access
-meta_description: Student Financial Aid: review HTTP for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Interfaces for Student Aid and Loan Receipts
+meta_description: FastGPT cross-source field conflicts, HTTP node auth headers, variables binding, pagination limits, idempotency keys, and log-based regression checks for student.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid, Loans, and Hardship Determination, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Student Awards, Financial Aid and Hardship Assessment: Manage Authorized Access and External Services

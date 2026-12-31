@@ -4,11 +4,12 @@ slug: /zh/guide/crm-form-and-approval-workflow-integration
 page_type: hub
 source: https://doc.fastgpt.cn/guide/build/workflow/nodes/http
 source_type: 深度场景内容
-meta_title: CRM查询表单补全审批接口工作流入口
-meta_description: 面向CRM查询、表单解析、内部审批与数据回写场景，按输入材料、字段约定、处理路径和输出栏目分流，核对FastGPT工作流节点与官方接口文档。
+meta_title: FastGPT连接CRM查询、表单补全与审批工作流入口
+meta_description: 面向CRM资料查询、动态表单补全与审批回写场景，梳理FastGPT工作流在formInputResult采集、HTTP节点调用与responseData回执上的配置入口。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-hub-07","article_id":"W22-hub-07-zh","language":"zh","content_type":"hub","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"crm-form-and-approval-workflow-integration","source_file":"聚合导航-W22/中文/W22-hub-07-zh.md","sha256":"9385f438c177ff86f185c783de86d3d803edcdb9186fdd67d1a29e9a34676bf9","meta_title":"CRM查询表单补全审批接口工作流入口","meta_description":"面向CRM查询、表单解析、内部审批与数据回写场景，按输入材料、字段约定、处理路径和输出栏目分流，核对FastGPT工作流节点与官方接口文档。"},"editorial_notes":["**来源说明**：本文《连接CRM查询、表单补全与内部审批接口的业务工作流导航入口》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 业务工作流编排, CRM查询接口, 表单输入补全, formInputResult, 审批接口对接
 ---
 
 # 连接CRM查询、表单补全与内部审批接口的业务工作流导航入口

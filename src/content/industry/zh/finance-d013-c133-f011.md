@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c133-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 证券融资日报的文档解析与分块
-meta_description: 证券融资日报的文档解析与分块：证券融资日报的文档解析与分块，涵盖配置与验证建议。
-keywords: 证券、融资日报、文档解析与分块
+meta_title: 证券融资日报：FastGPT文档解析分块
+meta_description: 围绕定期报告、临时公告、券商研报、监管文件与行情快照，拆解跨页表格、印章遮挡、评级版本错位及时序冲突，说明FastGPT分块参数权衡、三态索引与日志核验方法。
+keywords: FastGPT, 证券, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

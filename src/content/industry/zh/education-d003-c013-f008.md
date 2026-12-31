@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的问答受理与缺项补问：工作�
 slug: /zh/industry/education-d003-c013-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜工作流·缺项补问
-meta_description: 围绕中小学教师培训学分管理的问答受理与缺项补问，说明工作流编排的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学分管理：问答受理缺项工作流编排
+meta_description: 围绕中小学教师培训学分管理非标单据与跨表冲突，拆解FastGPT在工作流编排中的selectResult与formInputResult参数边界、内网权限控制及运行日志回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 问答受理与缺项补问, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 中小学教师培训学分管理的问答受理与缺项补问：工作流编排

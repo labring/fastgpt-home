@@ -3,10 +3,11 @@ title: 研究生培养过程管理的多语资料与术语处理：文档解析�
 slug: /zh/industry/education-d009-c025-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜文档解析·多语术语
-meta_description: 围绕研究生培养过程管理的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生培养多语资料解析分块：FastGPT参数权衡与排障
+meta_description: 聚焦培养计划、开题报告等单据的跨页表头与扫描印章解析，剖析FastGPTchunkSize与chunkSplitter切分博弈、三态索引流转及日志排障路径，给出可核验的工程约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 研究生培养过程管理的多语资料与术语处理：文档解析与分块

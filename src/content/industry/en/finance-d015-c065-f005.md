@@ -4,11 +4,12 @@ slug: /en/industry/finance-d015-c065-f005
 page_type: Industry scenario page
 article_section: Risk Control and Credit Document Review
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompting for Credit Report Risk
-meta_description: Multi-turn Dialogue and Prompting for Credit Report Risk Control
+meta_title: FastGPT Architecture Guide for Credit Report Risk Control
+meta_description: Production FastGPT architecture for credit report risk control: parse cross-page schema conflicts, enforce context truncation rules, harden business keys.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Credit Report Risk Control Multi-Turn Workflows, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompting for Credit Report Risk Control

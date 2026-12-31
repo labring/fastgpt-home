@@ -3,10 +3,11 @@ title: Sharing and Embedding for Vocational School Student Internships: Draft Ma
 slug: /en/industry/education-d004-c030-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Sharing & Embeds | Handover
-meta_description: Student Internships: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links for Internship Document Workflows
+meta_description: FastGPT field conflicts across internship agreements and patrol logs, share-link exposure controls, QPM quotas, customUid callbacks, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Internship Document Drafting, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Vocational School Student Internships: Draft Materials and Hand Over Responsibilities

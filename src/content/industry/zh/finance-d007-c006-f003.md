@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c006-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 中药收益率的分享与嵌入
-meta_description: 中药收益率的分享与嵌入：中药收益率的分享与嵌入，涵盖配置与验证建议。。。。。。。
-keywords: 中药、收益率与行情日报播报、分享与嵌入
+meta_title: 中药收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 围绕药典标准、炮制规范、临床指南、检测报告与溯源档案，说明FastGPT免登录分享、iframe嵌入、SSO回调、QPM限流、引用下载边界及日志排障验证。
+keywords: FastGPT, 中药, 收益率与行情日报播报, FastGPT分享与嵌入, shareId, customUid
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

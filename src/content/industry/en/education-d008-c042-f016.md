@@ -3,10 +3,11 @@ title: Forms and User Interaction for Corporate Sales and Product Training: Mana
 slug: /en/industry/education-d008-c042-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Forms | Access
-meta_description: Sales Training: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms and Interaction for Sales Training Access
+meta_description: FastGPT formInput suspension, formInputResult propagation, and downstream validation for enterprise sales training: field constraints, CRM cross-checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Sales Product Training, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Corporate Sales and Product Training: Manage Authorized Access and External Services

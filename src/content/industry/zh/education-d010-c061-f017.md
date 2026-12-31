@@ -3,10 +3,11 @@ title: 科研成果登记与知识产权管理的部署运维与应用交接：�
 slug: /zh/industry/education-d010-c061-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 科研成果登记与知识产权管理｜部署升级·运维交接
-meta_description: 围绕科研成果登记与知识产权管理的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合成果登记表、专利交底书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研成果登记与知：私有部署升级实操
+meta_description: 聚焦成果登记表与专利交底书权属核对，剖析FastGPT跨版本升级中MONGODB_URI快照、OpenSandbox收敛与训练队列锁冲突，给出日志定位与回归验证动作。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研成果登记与知识产权管理, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 科研成果登记与知识产权管理的部署运维与应用交接：部署与升级

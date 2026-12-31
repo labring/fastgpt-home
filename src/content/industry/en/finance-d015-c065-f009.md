@@ -4,11 +4,12 @@ slug: /en/industry/finance-d015-c065-f009
 page_type: Industry scenario page
 article_section: Risk Control and Credit Document Review
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Credit Report Risk
-meta_description: Citation Sources and Traceability for Credit Report Risk Control
+meta_title: FastGPT Citation Traceability for Credit Risk Control
+meta_description: Production architecture guide for FastGPT citation traceability in credit report risk control: multi-document schema conflicts, retrieval parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Credit Report Risk Control Workflows, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Credit Report Risk Control

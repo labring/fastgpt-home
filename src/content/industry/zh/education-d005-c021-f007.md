@@ -3,10 +3,11 @@ title: 学籍异动与毕业资格审核的资料版本与变更维护：对话�
 slug: /zh/industry/education-d005-c021-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 学籍异动与毕业资格审核｜会话记录·版本维护
-meta_description: 围绕学籍异动与毕业资格审核的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合休复学申请、转专业申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学籍异动与毕业资：对话日志审计实操
+meta_description: 聚焦休复学、转专业与毕业审核清单的跨单据核对，剖析FastGPT对话审计接口中chatId、responseChatItemId与detail的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学籍异动与毕业资格审核, 资料版本与变更维护, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 学籍异动与毕业资格审核的资料版本与变更维护：对话日志与审计

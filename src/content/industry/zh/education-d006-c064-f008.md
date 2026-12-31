@@ -3,10 +3,11 @@ title: 高校实验室安全分级分类的进度记录与统计核对：工作�
 slug: /zh/industry/education-d006-c064-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 高校实验室安全分级分类｜工作流·进度核对
-meta_description: 围绕高校实验室安全分级分类的进度记录与统计核对，说明工作流编排的配置前提与核对动作，结合实验室分级分类表、危险源清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校实验室安全分级分类：进度记录统计工作流编排
+meta_description: 聚焦分级分类表与危险源清单跨表冲突，拆解FastGPT工作流节点变量契约与交互分支状态机，给出日志定位与回归验证的工程化路径，详解工作流编排参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校实验室安全分级分类, 进度记录与统计核对, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 高校实验室安全分级分类的进度记录与统计核对：工作流编排

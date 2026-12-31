@@ -3,10 +3,11 @@ title: Workflow Orchestration for Peer Review Organization: Compare Documents an
 slug: /en/industry/education-d002-c067-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Workflows | Checks
-meta_description: Peer Review: review workflows for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow: Peer Review Material Reconciliation
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing formInputResult constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Material Reconciliation and Discrepancy Localization, FastGPT Workflow Orchestration, formInputResult, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Peer Review Organization: Compare Documents and Locate Differences

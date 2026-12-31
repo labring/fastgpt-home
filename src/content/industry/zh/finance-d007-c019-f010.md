@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c019-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 免税收益率的数据库与运维
-meta_description: 免税收益率的数据库与运维：免税收益率的数据库与运维，涵盖配置与验证建议。。。。。
-keywords: 免税、收益率与行情日报播报、数据库与运维
+meta_title: 免税收益率行情日报播报：FastGPT数据库运维
+meta_description: 围绕海关监管报表、离岛门店台账、政策文件与品牌SKU清单，解析跨表时间戳、额度冲突、脏数据治理，以及FastGPT连接池、向量库与备份一致性排障。
+keywords: FastGPT, 免税, 收益率与行情日报播报, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

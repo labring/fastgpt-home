@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Professional Qualification Exam Applications: 
 slug: /en/industry/education-d003-c036-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Tool Calls | Intake
-meta_description: Professional Exams: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Exam Registration Review
+meta_description: Architecture guide for FastGPT tool-calling nodes in exam registration review: required-key locking, toolChoice routing, sandbox limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration Review, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Professional Qualification Exam Applications: Handle Questions and Collect Missing Information

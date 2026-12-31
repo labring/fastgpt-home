@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c100-f007
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Property Management Intelligent
-meta_description: Workflow Orchestration for Property Management Intelligent Due Diligence Reports
+meta_title: FastGPT Property Due Diligence Workflow Architecture Guide
+meta_description: Production-grade FastGPT architecture guide for property management due diligence workflows, covering cross-system data conflict resolution, DAG node.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Property Management Intelligent Due Diligence Reporting, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Property Management Intelligent Due Diligence Reports

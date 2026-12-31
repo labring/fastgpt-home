@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c102-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 特钢营销内容的文档解析与分块
-meta_description: 特钢营销内容的文档解析与分块：特钢营销内容的文档解析与分块，涵盖配置与验证建议。
-keywords: 特钢、营销内容与获客、文档解析与分块
+meta_title: 特钢营销内容获客：FastGPT文档解析分块
+meta_description: 围绕生产报表、质检报告、牌号标准库与现货报价单，梳理跨页表头、扫描遮挡、牌号别名和字段冲突，结合FastGPT分块参数、三态索引与日志核验给出落地方案。
+keywords: FastGPT, 特钢, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

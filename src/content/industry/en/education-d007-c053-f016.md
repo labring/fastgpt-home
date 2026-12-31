@@ -3,10 +3,11 @@ title: Forms and User Interaction for College Admissions Health Examination Orga
 slug: /en/industry/education-d007-c053-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Forms | Review
-meta_description: Admissions Health Exams: review forms for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Nodes for Admissions Physical Exam Review
+meta_description: Engineering guide to FastGPT formInput and userSelect nodes for admissions physical exam workflows: cross-document field conflicts, validation constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Physical Examination Traceability and Manual Review, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for College Admissions Health Examination Organization: Trace Exceptions and Review Results

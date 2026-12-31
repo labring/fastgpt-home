@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c128-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航运港口营销内容的文档解析与分块
-meta_description: 航运港口营销内容的文档解析与分块：航运港口营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 航运港口、营销内容与获客、文档解析与分块
+meta_title: 航运港口营销内容获客：FastGPT文档解析分块
+meta_description: 面向港口台账、船期、舱单、水文与政策公告，拆解跨页表头、印章遮挡、口径冲突下的FastGPT解析链路、chunkSize权衡及三态索引排障。
+keywords: FastGPT, 航运港口, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

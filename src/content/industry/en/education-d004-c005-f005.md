@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Kindergarten Safety and Emergency
 slug: /en/industry/education-d004-c005-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Conversation | Handover
-meta_description: Kindergarten Safety: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Drafting: Safety Records and Handover
+meta_description: Field conflicts across inspection and drill records in multi-turn FastGPT drafting, with variables pinning, memory-window limits, maxContext budgeting.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Records, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Kindergarten Safety and Emergency Drills: Draft Materials and Hand Over Responsibilities

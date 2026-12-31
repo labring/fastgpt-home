@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c055-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 大气治理融资日报的工具调用与插件
-meta_description: 大气治理融资日报的工具调用与插件：大气治理融资日报的工具调用与插件，涵盖配置与验证建议
-keywords: 大气治理、融资日报、工具调用与插件
+meta_title: 大气治理融资日报：FastGPT工具调用插件
+meta_description: 面向监测数据、企业排放报表、气象接口与政策文件的多源核对场景，拆解FastGPT工具调用链路、必填参数与鉴权权衡，并给出日志排障与回归验证方法。
+keywords: FastGPT, 大气治理, 融资日报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c148-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 酒店餐饮收益率的数据库与运维
-meta_description: 酒店餐饮收益率的数据库与运维：酒店餐饮收益率的数据库与运维，涵盖配置与验证建议。
-keywords: 酒店餐饮、收益率与行情日报播报、数据库与运维
+meta_title: 酒店餐饮收益率行情日报播报：FastGPT数据库运维
+meta_description: 围绕门店台账、客流报表、报价扫描件与政策文件，解析字段冲突、时序错位及FastGPT连接池、向量召回并发权衡，给出日志核验与回归排障路径。
+keywords: FastGPT, 酒店餐饮, 收益率与行情日报播报, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

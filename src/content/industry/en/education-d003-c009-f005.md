@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Compulsory Education Dropout Prev
 slug: /en/industry/education-d003-c009-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Conversation | Intake
-meta_description: Dropout Prevention: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Intake for Dropout Prevention Records
+meta_description: Cross-table field conflicts and heterogeneous timing in dropout-prevention ledgers, FastGPT memory and variable trade-offs, and log-based verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout Prevention, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Compulsory Education Dropout Prevention: Handle Questions and Collect Missing Information

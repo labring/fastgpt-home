@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Research Budget Adjustments and Reimbur
 slug: /en/industry/education-d005-c059-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Parsing | Versions
-meta_description: Research Finance: review parsing for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Grant Budget Documents
+meta_description: Parsing and chunking design for research grant budget adjustments and reimbursements in FastGPT: field conflicts, parsed/indexing/indexed state flow.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Grant Budget Adjustments and Reimbursements, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Research Budget Adjustments and Reimbursement: Maintain Document Versions and Changes

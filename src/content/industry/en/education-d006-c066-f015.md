@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Initial Review of Academic Journal Submissio
 slug: /en/industry/education-d006-c066-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Retrieval | Progress
-meta_description: Journal Submissions: review retrieval for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Journal Initial Screening
+meta_description: Field conflicts across manuscript metadata, author records, and plagiarism reports, plus FastGPT retrieval parameter trade-offs and log-based verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Initial Screening, FastGPT RAG Retrieval, similarity, searchMode, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Initial Review of Academic Journal Submissions: Track Progress and Check Statistics

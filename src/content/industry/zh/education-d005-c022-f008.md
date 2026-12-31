@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的资料版本与变更维护：工作流�
 slug: /zh/industry/education-d005-c022-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜工作流·版本维护
-meta_description: 围绕学生奖助贷与困难认定的资料版本与变更维护，说明工作流编排的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生奖助贷资料版本维护工作流编排与FastGPT参数契约
+meta_description: 聚焦困难认定表与贷款回执的跨表字段冲突，拆解FastGPT工作流中variables类型契约、交互节点挂起恢复与确定性分支路由的工程权衡，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 资料版本与变更维护, FastGPT工作流编排, formInputResult, variables
 ---
 
 # 学生奖助贷与困难认定的资料版本与变更维护：工作流编排

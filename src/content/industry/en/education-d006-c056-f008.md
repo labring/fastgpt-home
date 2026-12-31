@@ -3,10 +3,11 @@ title: Workflow Orchestration for Teacher Qualification Exams and Certification:
 slug: /en/industry/education-d006-c056-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Workflows | Progress
-meta_description: Teacher Qualifications: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Certification Records
+meta_description: Field-level reconciliation of heterogeneous certification documents in FastGPT DAG workflows: type contracts, deterministic routing, suspension recovery.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Progress Records and Statistical Reconciliat, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Teacher Qualification Exams and Certification: Track Progress and Check Statistics

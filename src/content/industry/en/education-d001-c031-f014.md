@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Modern Apprenticeships and Employ
 slug: /en/industry/education-d001-c031-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Model Setup | Evidence
-meta_description: Apprenticeships: review model setup for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Model Integration for Apprenticeship Queries
+meta_description: FastGPT model gateway configuration for cross-document business basis queries in apprenticeship programs: parameter trade-offs, channel binding checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Business Basis Queries in Modern Apprenticeship and, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Modern Apprenticeships and Employer-Sponsored Classes: Find Supporting Evidence

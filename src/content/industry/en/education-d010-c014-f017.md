@@ -3,10 +3,11 @@ title: Deployment and Upgrades for School Moral Education and Class Teacher Work
 slug: /en/industry/education-d010-c014-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Upgrades | Operations
-meta_description: Pastoral Education: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment and Upgrade for School Moral Education
+meta_description: FastGPT upgrade guide for school moral education: cross-table field conflicts, OpenSandbox alignment, manual migration triggers, and log-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Moral Education and Class Advisor Workflows, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for School Moral Education and Class Teacher Work: Coordinate Operations and Application Handover

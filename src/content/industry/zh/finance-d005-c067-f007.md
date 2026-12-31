@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d005-c067-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 投诉工单客户服务的工作流编排
-meta_description: 投诉工单客户服务的工作流编排：投诉工单客户服务的工作流编排，涵盖配置与验证建议。
-keywords: 投诉工单、客户服务与账户咨询、工作流编排
+meta_title: 保险投诉工单跨单据核对的FastGPT工作流编排实战
+meta_description: 围绕投诉工单客户服务与账户咨询核心单据与跨表冲突，剖析FastGPT在variables与selectResult上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 投诉工单, 客户服务与账户咨询, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c028-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Thermal Coal Research
-meta_description: Citation Source and Traceability for Thermal Coal Research Reports
+meta_title: FastGPT Citation Traceability for Thermal Coal Research
+meta_description: Production-grade FastGPT architecture guide for thermal coal research retrieval, covering multi-source document parsing edge cases, quoteList execution.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Thermal Coal Research Report Retrieval, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Thermal Coal Research Reports

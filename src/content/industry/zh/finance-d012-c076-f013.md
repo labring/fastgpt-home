@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c076-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 文娱用品营销内容的知识库检索与召回
-meta_description: 文娱用品营销内容的知识库检索与召回：文娱用品营销内容的知识库检索与召回，涵盖配置与验证建议
-keywords: 文娱用品、营销内容与获客、知识库检索与召回
+meta_title: 文娱用品营销内容获客：FastGPT知识库召回
+meta_description: 围绕协会监测、品牌公告、电商页、调研台账与版权公示，拆解别名混称、跨页表头、口径冲突下的 FastGPT 检索链路、参数权衡及日志回归方法。
+keywords: FastGPT, 文娱用品, 营销内容与获客, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

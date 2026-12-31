@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Graduate Education Process Management: Find
 slug: /en/industry/education-d001-c025-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Vector Indexes | Evidence
-meta_description: Graduate Education: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Graduate Training Documents
+meta_description: Engineering guide for FastGPT vector indexing of graduate training documents: chunking trade-offs, index rebuild blind spots, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Process Management, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Graduate Education Process Management: Find Supporting Evidence

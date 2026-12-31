@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for School Timetables and After-Schoo
 slug: /en/industry/education-d003-c010-f005
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Conversation | Intake
-meta_description: School Timetables: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for K-12 Timetables
+meta_description: FastGPT engineering guide for K-12 timetable and after-school scheduling Q&A: cross-table field conflicts, memory truncation, variables pinning, maxContext limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Timetables and After-School Scheduling, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for School Timetables and After-School Scheduling: Handle Questions and Collect Missing Information

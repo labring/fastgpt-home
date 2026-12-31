@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Training Provider Scheduling and Lesso
 slug: /en/industry/education-d001-c044-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Reranking | Evidence
-meta_description: Training Schedules: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Retrieval and Reranking for Audit Queries
+meta_description: Field conflicts and heterogeneous timing across enrollment contracts, schedules, and attendance records degrade coarse retrieval. FastGPT hybrid recall.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling and Lesson-Consumption Audit Queries in, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Training Provider Scheduling and Lesson Records: Find Supporting Evidence

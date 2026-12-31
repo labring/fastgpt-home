@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Initial Review of Academic Journal 
 slug: /en/industry/education-d007-c066-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Citations | Review
-meta_description: Journal Submissions: review citations for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Manuscript Pre-Screening
+meta_description: Field conflicts across submission, plagiarism, and author records, plus FastGPT quoteList boundaries, quoteMaxToken truncation, similarity gating.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Manuscript Pre-Screening, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Initial Review of Academic Journal Submissions: Trace Exceptions and Review Results

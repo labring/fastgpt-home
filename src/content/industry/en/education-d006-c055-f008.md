@@ -3,10 +3,11 @@ title: Workflow Orchestration for Adult College Entrance Applications and Admiss
 slug: /en/industry/education-d006-c055-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Workflows | Progress
-meta_description: Adult Admissions: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Enrollment Reconciliation
+meta_description: FastGPT workflow orchestration for adult education enrollment: cross-source field conflicts, DAG parameter contracts, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Education Enrollment and Admission Management, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Adult College Entrance Applications and Admissions: Track Progress and Check Statistics

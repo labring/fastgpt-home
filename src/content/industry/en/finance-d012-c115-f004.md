@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c115-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Crop Farming Marketing
-meta_description: Vector Models and Indexing for Crop Farming Marketing Content
+meta_title: FastGPT Vector Indexing for Crop Industry Marketing Content
+meta_description: Production architecture guide for FastGPT vector indexing, covering heterogeneous crop document field alignment, dual-database mapping boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Crop Industry Marketing Content, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Crop Farming Marketing Content

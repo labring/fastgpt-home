@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Vocational School Student Internships: Coordi
 slug: /en/industry/education-d010-c030-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Upgrades | Operations
-meta_description: Student Internships: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment and Upgrade for Internship Platforms
+meta_description: Field normalization, migration snapshots, and lock-safe rolling upgrades for FastGPT internship compliance workloads, with log-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Management, FastGPT Deployment & Upgrades, MONGODB_URI, OpenSandbox, enterprise RAG
 ---
 
 # Deployment and Upgrades for Vocational School Student Internships: Coordinate Operations and Application Handover

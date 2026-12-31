@@ -3,10 +3,11 @@ title: HTTP Integrations for Foreign Teacher Recruitment and Course Scheduling: 
 slug: /en/industry/education-d008-c050-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | HTTP | Access
-meta_description: Foreign Teachers: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Teacher Appointment Authorization
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Teacher Appointment and Course Scheduling Authorization, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Foreign Teacher Recruitment and Course Scheduling: Manage Authorized Access and External Services

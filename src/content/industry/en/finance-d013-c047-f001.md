@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c047-f001
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Large State-Owned
-meta_description: HTTP Interfaces and External Systems for Large State-Owned Bank Financing Daily Reports
+meta_title: FastGPT HTTP Node Architecture for State-Owned Bank
+meta_description: Production-grade FastGPT workflow HTTP node design for state-owned bank financing daily reports, covering external call boundaries, heterogeneous data.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, State-Owned Bank Financing Daily Reports, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Large State-Owned Bank Financing Daily Reports

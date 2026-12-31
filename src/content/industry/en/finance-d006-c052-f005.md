@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c052-f005
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Multi-round Dialogue and Prompt Engineering for Investment
-meta_description: Multi-round Dialogue and Prompt Engineering for Investment Research Knowledge Base Construction
+meta_title: FastGPT Multi-Turn Architecture for Multi-Holding Group
+meta_description: Production-grade FastGPT architecture guidance for multi-holding investment research knowledge bases, covering unstructured regulatory document.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Holding Group Investment Research Knowledge Bases, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-round Dialogue and Prompt Engineering for Investment Research Knowledge Base Construction

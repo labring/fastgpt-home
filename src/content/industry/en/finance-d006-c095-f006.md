@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c095-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Dialogue Logging and Auditing for Thermal Energy Investment
-meta_description: Dialogue Logging and Auditing for Thermal Energy Investment Research Knowledge Base Construction
+meta_title: FastGPT Audit Logging and Evidence Chain Architecture
+meta_description: Production FastGPT v4.17.3–v4.18.0 architecture guide covering multi-source district heating data reconciliation, paginated conversation log storage.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, District Heating Investment Research Knowledge Bases, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Dialogue Logging and Auditing for Thermal Energy Investment Research Knowledge Base Construction

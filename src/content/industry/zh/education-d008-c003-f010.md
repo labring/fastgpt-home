@@ -3,10 +3,11 @@ title: 幼儿园卫生保健与膳食管理的授权访问与对外服务：引�
 slug: /zh/industry/education-d008-c003-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园卫生保健与膳食管理｜引用溯源·授权访问
-meta_description: 围绕幼儿园卫生保健与膳食管理的授权访问与对外服务，说明引用来源与溯源的配置前提与核对动作，结合膳食食谱、食品留样记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园卫生保健膳食管理引用溯源与FastGPT参数工程实践
+meta_description: 聚焦膳食食谱、留样记录与健康检查表的跨单据核对冲突，剖析FastGPTquoteMaxToken与limit配比、quoteList空数组阻断策略，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园卫生保健与膳食管理, 授权访问与对外服务, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 幼儿园卫生保健与膳食管理的授权访问与对外服务：引用来源与溯源

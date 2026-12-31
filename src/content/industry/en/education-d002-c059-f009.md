@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Research Budget Adjustments and Reimbursement:
 slug: /en/industry/education-d002-c059-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Tool Calls | Checks
-meta_description: Research Finance: review tool calls for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Calling for Budget Reconciliation
+meta_description: Field-level reconciliation of budget adjustment requests, reimbursements, contracts, and spend ledgers in FastGPT workflows, covering tool node.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Budget Adjustment Verification, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Research Budget Adjustments and Reimbursement: Compare Documents and Locate Differences

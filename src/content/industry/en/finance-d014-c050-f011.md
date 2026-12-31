@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c050-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Plastics and Rubber
-meta_description: Document Parsing and Chunking for Plastics and Rubber Financial Report Analysis
+meta_title: FastGPT Plastics Rubber Parsing Chunking Index Guide
+meta_description: Covers cross-page table parsing, synonym and time-series boundaries, FastGPT chunk and index-state controls, plus log-based production verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Plastics and Rubber Financial Analysis, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Plastics and Rubber Financial Report Analysis

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c150-f005
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompting for Iron Ore Yield Rates
-meta_description: Multi-turn Dialogue and Prompting for Iron Ore Yield Rates
+meta_title: FastGPT Iron Ore Yield Prompt & Context Engineering Guide
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing messages constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Iron Ore Yield Multi-Turn Conversations and Prompt, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompting for Iron Ore Yield Rates

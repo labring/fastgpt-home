@@ -3,10 +3,11 @@ title: 企业新员工入职培训的材料起草与责任交接：引用来源�
 slug: /zh/industry/education-d004-c040-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 企业新员工入职培训｜引用溯源·起草交接
-meta_description: 围绕企业新员工入职培训的材料起草与责任交接，说明引用来源与溯源的配置前提与核对动作，结合入职培训计划、课程签到表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业入职培训材料引用溯源：FastGPT参数调优与排障
+meta_description: 针对入职培训计划、签到表、岗位说明书与试用期评估表的跨表冲突，剖析FastGPT检索节点中quoteMaxToken与limit的配比权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业新员工入职培训, 材料起草与责任交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 企业新员工入职培训的材料起草与责任交接：引用来源与溯源

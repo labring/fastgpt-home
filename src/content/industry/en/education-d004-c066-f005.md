@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Initial Review of Academic Journa
 slug: /en/industry/education-d004-c066-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Conversation | Handover
-meta_description: Journal Submissions: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Manuscript Triage Architecture Guide
+meta_description: Field misalignment across manuscript, author, and plagiarism reports; FastGPT memory-window truncation, variables key pinning, and log-based regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Manuscript Triage, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Initial Review of Academic Journal Submissions: Draft Materials and Hand Over Responsibilities

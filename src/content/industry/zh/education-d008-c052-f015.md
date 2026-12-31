@@ -3,10 +3,11 @@ title: 普通高校招生录取投档的授权访问与对外服务：知识库�
 slug: /zh/industry/education-d008-c052-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高校招生录取投档｜知识检索·授权访问
-meta_description: 围绕普通高校招生录取投档的授权访问与对外服务，说明知识库检索与召回的配置前提与核对动作，结合招生计划、投档规则确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高校招生录取投档：授权访问对外知识库召回
+meta_description: 面向省级招考院与高校招办，剖析FastGPT招生计划、投档规则、退档说明等单据在知识库检索中的字段冲突与脏数据，详解searchMode、similarity，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高校招生录取投档, 授权访问与对外服务, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 普通高校招生录取投档的授权访问与对外服务：知识库检索与召回

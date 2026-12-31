@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Initial Review of Academic Jour
 slug: /en/industry/education-d007-c066-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Chat Records | Review
-meta_description: Journal Submissions: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Trails for Manuscript Triage Review
+meta_description: Field-level provenance for journal triage: FastGPT conversation log pagination, detail and responseChatItemId tracing, log-store isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Manuscript Triage, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Initial Review of Academic Journal Submissions: Trace Exceptions and Review Results

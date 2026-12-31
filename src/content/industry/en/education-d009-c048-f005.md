@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Sino-Foreign Education Establishm
 slug: /en/industry/education-d009-c048-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Conversation | Multilingual
-meta_description: Joint Education: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Sino-Foreign Cooperative
+meta_description: Field conflicts, scanned-document drift, and memory-window trade-offs in FastGPT multi-turn verification of cooperative education filings, with variables.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Filings and Annual Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Sino-Foreign Education Establishment and Annual Reports: Handle Multilingual Materials and Terminology

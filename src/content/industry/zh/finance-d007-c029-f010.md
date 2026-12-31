@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c029-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 包装印刷收益率的数据库与运维
-meta_description: 包装印刷收益率的数据库与运维：包装印刷收益率的数据库与运维，涵盖配置与验证建议。
-keywords: 包装印刷、收益率与行情日报播报、数据库与运维
+meta_title: 包装印刷收益率行情日报播报：FastGPT数据库运维
+meta_description: 围绕生产工单、采购台账、客户订单与工艺合规文件，解析字段冲突、单位换算、版本失效及FastGPT连接池、向量召回与备份一致性的运维权衡。
+keywords: FastGPT, 包装印刷, 收益率与行情日报播报, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

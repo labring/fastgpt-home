@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Journal Publication Licensing and
 slug: /en/industry/education-d008-c069-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Conversation | Access
-meta_description: Journal Licensing: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue for Journal License Verification
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing Licenses and Annual Verification, FastGPT Multi-Turn Prompts, variables, messages, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Journal Publication Licensing and Annual Verification: Manage Authorized Access and External Services

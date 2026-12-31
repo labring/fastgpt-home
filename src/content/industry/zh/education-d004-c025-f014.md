@@ -3,10 +3,11 @@ title: 研究生培养过程管理的材料起草与责任交接：模型接入�
 slug: /zh/industry/education-d004-c025-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜模型配置·起草交接
-meta_description: 围绕研究生培养过程管理的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT研究生培养过程管理：材料起草责任模型接入配置
+meta_description: 针对培养计划、开题报告等单据的跨表冲突与脏数据，剖析FastGPT五类模型绑定、maxContext与toolChoice权衡，以及日志排障与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 材料起草与责任交接, FastGPT模型接入配置, maxContext, quoteMaxToken
 ---
 
 # 研究生培养过程管理的材料起草与责任交接：模型接入与配置

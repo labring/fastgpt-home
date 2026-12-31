@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Training Provider Scheduling and Lesson Reco
 slug: /en/industry/education-d009-c044-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Retrieval | Multilingual
-meta_description: Training Schedules: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for Academic Scheduling and Attendance
+meta_description: Engineering guide for FastGPT knowledge base retrieval in academic scheduling: cross-document field conflicts, multi-route recall with searchMode.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling and Attendance Reconciliation, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Training Provider Scheduling and Lesson Records: Handle Multilingual Materials and Terminology

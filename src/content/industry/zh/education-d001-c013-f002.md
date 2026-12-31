@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的业务依据查询：上下文与 tok
 slug: /zh/industry/education-d001-c013-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜上下文·依据查询
-meta_description: 围绕中小学教师培训学分管理的业务依据查询，说明上下文与 token的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学：上下文与Token实操
+meta_description: 针对培训通知、学分认定表等多源单据核对痛点，剖析FastGPT中maxContext、quoteMaxToken与maxResponse的预算博弈，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 业务依据查询, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 中小学教师培训学分管理的业务依据查询：上下文与 token

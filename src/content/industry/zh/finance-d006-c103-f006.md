@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c103-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 环境监测投研知识库建设的对话日志与审计
-meta_description: 环境监测投研知识库建设的对话日志与审计：环境监测投研知识库建设的对话日志与审计，涵盖配置与验证建议
-keywords: 环境监测、投研知识库建设与治理、对话日志与审计
+meta_title: 环境监测投研知识库建设治理：FastGPT对话日志审计
+meta_description: 围绕传感器记录、遥感报告、环评扫描件与排放台账的字段冲突，说明FastGPT按chatId分页审计、detail溯源及独立日志库权衡，沉淀排障回归方法。
+keywords: FastGPT, 环境监测, 投研知识库建设与治理, FastGPT对话日志审计, chatId, pageSize
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

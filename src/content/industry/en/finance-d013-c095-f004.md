@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c095-f004
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Heating Industry Financing
-meta_description: Vector Models and Indexing for Heating Industry Financing Daily Reports
+meta_title: FastGPT Vector Indexing for District Heating Financing Daily
+meta_description: Covers FastGPT vector indexing in enterprise workloads, detailing indexing constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, District Heating Financing Daily Reports, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Heating Industry Financing Daily Reports

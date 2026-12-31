@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c124-f015
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Automated Equipment Marketing
-meta_description: Deployment and Upgrade for Automated Equipment Marketing Content
+meta_title: FastGPT Deployment and Upgrade Guide for Industrial
+meta_description: Production FastGPT architecture guide for industrial automation marketing content: resolve cross-document data conflicts, orchestrate private deployments.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Automation Marketing Knowledge Bases, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Automated Equipment Marketing Content

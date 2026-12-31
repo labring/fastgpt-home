@@ -3,10 +3,11 @@ title: Workflow Orchestration for Graduate Employment Contracts and Destination 
 slug: /en/industry/education-d005-c027-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Workflows | Versions
-meta_description: Graduate Destinations: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for FastGPT Workflow
+meta_description: Version drift and field conflicts across heterogeneous employment documents impose rigid constraints on FastGPT DAG orchestration, covering parameter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Graduate Employment Contracts and Destination Statistics: Maintain Document Versions and Changes

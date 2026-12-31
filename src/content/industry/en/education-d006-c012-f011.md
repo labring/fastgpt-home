@@ -3,10 +3,11 @@ title: Database Connections and Operations for District Teaching Research and Cl
 slug: /en/industry/education-d006-c012-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Databases | Progress
-meta_description: Teaching Reviews: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Storage Architecture for Teaching-Research Records
+meta_description: FastGPT storage design for district teaching-research workflows: MongoDB and pgvector split, connection-pool limits, recall concurrency.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching-Research Workflows, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for District Teaching Research and Classroom Reviews: Track Progress and Check Statistics

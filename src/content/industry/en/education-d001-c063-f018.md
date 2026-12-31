@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Academic Misconduct Reports and Invest
 slug: /en/industry/education-d001-c063-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Reranking | Evidence
-meta_description: Research Misconduct: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Retrieval and Rerank for Case Evidence
+meta_description: Field conflicts across misconduct case documents pollute recall. FastGPT hybrid retrieval, Cross-Encoder rerank, and quoteMaxToken truncation are examined.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Case Evidence Queries, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Academic Misconduct Reports and Investigations: Find Supporting Evidence

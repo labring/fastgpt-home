@@ -3,10 +3,11 @@ title: 留学行前培训与境外安全提醒的进度记录与统计核对：�
 slug: /zh/industry/education-d006-c047-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 留学行前培训与境外安全提醒｜知识检索·进度核对
-meta_description: 围绕留学行前培训与境外安全提醒的进度记录与统计核对，说明知识库检索与召回的配置前提与核对动作，结合行前培训课件、安全提示清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT留学行前培训与境：知识库召回实操
+meta_description: 聚焦行前培训课件与安全提示清单的跨表冲突，剖析FastGPT检索链路中searchMode、similarity、limit与quoteMaxToken的制约权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 留学行前培训与境外安全提醒, 进度记录与统计核对, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 留学行前培训与境外安全提醒的进度记录与统计核对：检索召回

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Research Budget Adjustments and Reimbursement:
 slug: /en/industry/education-d003-c059-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Tool Calls | Intake
-meta_description: Research Finance: review tool calls for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Calling for Grant Budget
+meta_description: Covers FastGPT tool calling & plugins in enterprise workloads, detailing functionCall constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Grant Budget Adjustment and Reimbursement Q&A, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Research Budget Adjustments and Reimbursement: Handle Questions and Collect Missing Information

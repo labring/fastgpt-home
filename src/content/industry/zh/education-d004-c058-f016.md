@@ -3,10 +3,11 @@ title: 科研项目任务书签订的材料起草与责任交接：表单与交�
 slug: /zh/industry/education-d004-c058-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜表单交互·起草交接
-meta_description: 围绕科研项目任务书签订的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研任务书签订表单交互：FastGPT节点参数与排障
+meta_description: 科研任务书签订中表单交互节点如何衔接预算书与绩效指标表，剖析FastGPTformInput必填校验局限与下游代码沙盒核验路径，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 科研项目任务书签订的材料起草与责任交接：表单与交互

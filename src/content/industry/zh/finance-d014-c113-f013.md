@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c113-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 白酒财报分析的知识库检索与召回
-meta_description: 白酒财报分析的知识库检索与召回：白酒财报分析的知识库检索与召回，涵盖配置与验证建议
-keywords: 白酒、财报分析与报告生成、知识库检索与召回
+meta_title: 白酒财报分析报告生成：FastGPT知识库召回
+meta_description: 围绕券商研报、酒企财报、经销商周度库存与品鉴记录，解析跨页表格、口径错位、批次别名及时序冲突下的 FastGPT 检索链路、参数权衡、日志排障与回归核验。
+keywords: FastGPT, 白酒, 财报分析与报告生成, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Vocational School Student Internships: Track P
 slug: /en/industry/education-d006-c030-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Tool Calls | Progress
-meta_description: Student Internships: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calls for Internship Compliance Checks
+meta_description: FastGPT field normalization, functionCall parameter locking, OpenSandbox plugin limits, and log-driven regression for internship agreement and patrol-record.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Internship Compliance Verification Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Vocational School Student Internships: Track Progress and Check Statistics

@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Undergraduate Program Establishment
 slug: /en/industry/education-d006-c017-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Citations | Progress
-meta_description: Undergraduate Programs: review citations for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Program Approval Records
+meta_description: Engineering guide for FastGPT retrieval provenance across program catalogs, faculty ledgers, scanned expert opinions, and versioned clauses, with parameter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Approval Workflows in FastGPT, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Undergraduate Program Establishment and Adjustment: Track Progress and Check Statistics

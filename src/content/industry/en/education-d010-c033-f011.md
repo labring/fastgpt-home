@@ -3,10 +3,11 @@ title: Database Connections and Operations for Vocational College Skills Competi
 slug: /en/industry/education-d010-c033-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Databases | Operations
-meta_description: Skills Competitions: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Ops for Competition Document Retrieval
+meta_description: Cross-source field conflicts in competition records, FastGPT storage topology with MONGODB_URI and PG_URL, connection pool sizing, and log-driven recovery.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Workloads, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Vocational College Skills Competition Organization: Coordinate Operations and Application Handover

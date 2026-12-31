@@ -3,10 +3,11 @@ title: 校外培训合规备案与处罚应对的材料起草与责任交接：�
 slug: /zh/industry/education-d004-c045-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 校外培训合规备案与处罚应对｜表单交互·起草交接
-meta_description: 围绕校外培训合规备案与处罚应对的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合办学许可证、课程备案材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 校外培训合规备案表单交互：FastGPT工作流挂起与校验
+meta_description: 针对办学许可证、课程备案与整改报告等单据，剖析FastGPTformInput挂起恢复机制与formInputResult传递边界，给出跨表冲突定位与私有化集成下的回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 校外培训合规备案与处罚应对, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 校外培训合规备案与处罚应对的材料起草与责任交接：表单与交互

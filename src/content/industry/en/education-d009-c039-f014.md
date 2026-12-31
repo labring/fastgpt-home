@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Exam Organization and Misconduct 
 slug: /en/industry/education-d009-c039-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Model Setup | Multilingual
-meta_description: Exam Administration: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Binding for Exam Adjudication Pipelines
+meta_description: Model gateway binding, context-window sizing, and index rebuild rules for FastGPT pipelines that parse exam records, cite regulation clauses.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Exam Adjudication Pipelines, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Exam Organization and Misconduct Handling: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Corporate Compliance and Safety Trainin
 slug: /en/industry/education-d001-c041-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Parsing | Evidence
-meta_description: Compliance Training: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Document Chunking for Enterprise Compliance
+meta_description: Covers FastGPT document chunking in enterprise workloads, detailing indexing constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Compliance and Safety Training Evidence Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Corporate Compliance and Safety Training: Find Supporting Evidence

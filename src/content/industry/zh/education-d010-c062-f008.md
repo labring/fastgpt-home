@@ -3,10 +3,11 @@ title: 科研伦理审查的部署运维与应用交接：工作流编排
 slug: /zh/industry/education-d010-c062-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 科研伦理审查｜工作流·运维交接
-meta_description: 围绕科研伦理审查的部署运维与应用交接，说明工作流编排的配置前提与核对动作，结合伦理审查申请、知情同意书模板确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研伦理审查工作流编排：FastGPT部署运维与交接
+meta_description: 科研伦理审查涉及多源异构单据，工作流编排需处理跨表字段冲突与非标格式。FastGPT通过DAG引擎与交互节点挂起机制实现确定性路由，详解工作流编排参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研伦理审查, 部署运维与应用交接, FastGPT工作流编排, variables, selectResult
 ---
 
 # 科研伦理审查的部署运维与应用交接：工作流编排

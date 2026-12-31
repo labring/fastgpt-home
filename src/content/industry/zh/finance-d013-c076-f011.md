@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c076-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 文娱用品融资日报的文档解析与分块
-meta_description: 文娱用品融资日报的文档解析与分块：文娱用品融资日报的文档解析与分块，涵盖配置与验证建议
-keywords: 文娱用品、融资日报、文档解析与分块
+meta_title: 文娱用品融资日报：FastGPT文档解析分块
+meta_description: 围绕协会监测报告、品牌公告、电商页、调研台账与版权公示，拆解跨页表格、名称口径冲突下的FastGPT解析链路、chunkSize与chunkSplitter权衡及三态索引排障。
+keywords: FastGPT, 文娱用品, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

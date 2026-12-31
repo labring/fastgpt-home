@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Technical College Program Management: Find 
 slug: /en/industry/education-d001-c032-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Vector Indexes | Evidence
-meta_description: Technical Colleges: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Academic Records Retrieval
+meta_description: Chunking, multi-vector mapping, and index state constraints in FastGPT for vocational academic records: token limits, PG_URL isolation, parsed versus.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational School Academic Records Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Technical College Program Management: Find Supporting Evidence

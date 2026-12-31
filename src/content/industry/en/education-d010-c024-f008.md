@@ -3,10 +3,11 @@ title: Workflow Orchestration for Graduate Admissions Interviews and Selection: 
 slug: /en/industry/education-d010-c024-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Workflows | Operations
-meta_description: Graduate Admissions: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Admissions Handover
+meta_description: Deployment handover guide for FastGPT admissions workflows: non-standard PDF and CSV field conflicts, DAG state machine routing constraints, node-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Deployment Handover, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Graduate Admissions Interviews and Selection: Coordinate Operations and Application Handover

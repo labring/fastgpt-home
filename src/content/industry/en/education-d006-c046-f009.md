@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Self-Funded Study Abroad Application Services:
 slug: /en/industry/education-d006-c046-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Tool Calls | Progress
-meta_description: Study Abroad Services: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calls for Study-Abroad Case Reconciliation
+meta_description: Engineering guide to FastGPT tool invocation nodes, functionCall parameter binding, OpenSandbox plugin limits, and log-based verification for study-abroad.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Study-Abroad Application Progress Reconciliation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Self-Funded Study Abroad Application Services: Track Progress and Check Statistics

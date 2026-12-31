@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c017-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光学光电子融资日报的模型接入与配置
-meta_description: 光学光电子融资日报的模型接入与配置：光学光电子融资日报的模型接入与配置，涵盖配置与验证建议
-keywords: 光学光电子、融资日报、模型接入与配置
+meta_title: 光学光电子融资日报：FastGPT模型接入配置
+meta_description: 解析协会PDF、企业简报、产能公示与专利公报的跨页表头、单位口径冲突，结合FastGPT五类模型绑定、上下文与函数调用权衡及日志回归验证。
+keywords: FastGPT, 光学光电子, 融资日报, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 科研项目任务书签订的资料版本与变更维护：文档解析�
 slug: /zh/industry/education-d005-c058-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜文档解析·版本维护
-meta_description: 围绕科研项目任务书签订的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目任务书签订：资料版本变更文档解析分块
+meta_description: 针对科研项目任务书签订中预算书与绩效指标表跨表冲突，剖析FastGPT文档解析分块参数chunkSize与chunkSplitter的切分博弈，结合三态索引流转与日志排障。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 科研项目任务书签订的资料版本与变更维护：文档解析与分块

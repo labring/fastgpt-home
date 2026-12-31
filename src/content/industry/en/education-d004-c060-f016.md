@@ -3,10 +3,11 @@ title: Forms and User Interaction for Research Project Annual Progress and Accep
 slug: /en/industry/education-d004-c060-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Forms | Handover
-meta_description: Research Progress: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Interaction for Research Project Reporting
+meta_description: Engineering guide for FastGPT formInput state machine, formInputResult validation, and runtime verification in annual research project progress.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Research Project Progress and Acceptance Material, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Research Project Annual Progress and Acceptance: Draft Materials and Hand Over Responsibilities

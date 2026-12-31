@@ -3,10 +3,11 @@ title: Workflow Orchestration for Training Provider Scheduling and Lesson Record
 slug: /en/industry/education-d008-c044-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Workflows | Access
-meta_description: Training Schedules: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Academic Scheduling
+meta_description: FastGPT DAG orchestration for tutoring scheduling: field normalization across heterogeneous documents, variables type contracts, enum-gated exits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling and Lesson Consumption, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Training Provider Scheduling and Lesson Records: Manage Authorized Access and External Services

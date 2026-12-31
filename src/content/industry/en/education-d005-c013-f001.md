@@ -3,10 +3,11 @@ title: HTTP Integrations for School Teacher Training Credits: Maintain Document 
 slug: /en/industry/education-d005-c013-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | HTTP | Versions
-meta_description: Teacher Credits: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Credit Document Versioning Architecture
+meta_description: Cross-system field conflicts, pagination gaps, and false-success payloads in teacher training credit workflows, with FastGPT HTTP node constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training Credit Document Versioning, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for School Teacher Training Credits: Maintain Document Versions and Changes

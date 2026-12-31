@@ -3,10 +3,11 @@ title: HTTP Integrations for College Entrance Exam Application Eligibility: Mana
 slug: /en/industry/education-d008-c051-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | HTTP | Access
-meta_description: Entrance Exam Eligibility: review HTTP for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Interfaces for Exam Eligibility Review
+meta_description: Field conflicts across registration documents, FastGPT HTTP request node auth and payload trade-offs, responseData verification, and regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, General College Entrance Examination Registration Eligibility Revi, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for College Entrance Exam Application Eligibility: Manage Authorized Access and External Services

@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Kindergarten Play Activity Organizatio
 slug: /en/industry/education-d005-c002-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Automation | Versions
-meta_description: Kindergarten Play: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Tasks for Game Activity Records
+meta_description: FastGPT scheduled tasks for game activity records: batch idempotency, tool termination, field alignment, and regression verification for versioned change.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Versioned Game Activity Records and Change Maintenance, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Kindergarten Play Activity Organization: Maintain Document Versions and Changes

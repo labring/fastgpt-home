@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c052-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Conglomerate Yield and Market
-meta_description: Workflow Orchestration for Conglomerate Yield and Market Trend Daily Reporting: covering configuration and validation guidance.
+meta_title: FastGPT Workflow Guide for Multi-Subsidiary Yield Reporting
+meta_description: Production FastGPT architecture guide for multi-subsidiary holding yield reporting: covers cross-source field conflict boundaries, DAG scheduling.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Subsidiary Holding Yield Reporting, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Conglomerate Yield and Market Trend Daily Reporting

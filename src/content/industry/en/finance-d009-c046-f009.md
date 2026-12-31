@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c046-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Solid Waste Treatment
-meta_description: Citation Source and Traceability for Solid Waste Treatment Research Reports
+meta_title: FastGPT Citation Lineage for Solid Waste Retrieval Systems
+meta_description: Production architecture guide for FastGPT citation lineage in solid waste research retrieval, covering cross-page dirty data, quoteList token boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Solid Waste Research Retrieval, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Solid Waste Treatment Research Reports

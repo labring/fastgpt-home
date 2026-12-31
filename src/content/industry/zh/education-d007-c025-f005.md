@@ -3,10 +3,11 @@ title: 研究生培养过程管理的异常追溯与人工复核：多轮对话�
 slug: /zh/industry/education-d007-c025-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜多轮对话·异常追溯
-meta_description: 围绕研究生培养过程管理的异常追溯与人工复核，说明多轮对话与提示词的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT研究生培养过程管理：异常追溯人工多轮对话编排
+meta_description: 聚焦培养计划变更、开题中期节点催办与多源单据核对，剖析FastGPT记忆轮数截取与variables主键固化的权衡，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 异常追溯与人工复核, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 研究生培养过程管理的异常追溯与人工复核：多轮对话与提示词

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c046-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 固废处理投研知识库建设的数据库与运维
-meta_description: 固废处理投研知识库建设的数据库与运维：固废处理投研知识库建设的数据库与运维，涵盖配置与验证建议
-keywords: 固废处理、投研知识库建设与治理、数据库与运维
+meta_title: 固废处理投研知识库建设治理：FastGPT数据库运维
+meta_description: 围绕监测报表、运营日志、环评批复与设备参数的跨表口径冲突，拆解FastGPT多存储连接池、并发配额及备份一致性权衡，并给出日志报文核验与回归路径。
+keywords: FastGPT, 固废处理, 投研知识库建设与治理, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

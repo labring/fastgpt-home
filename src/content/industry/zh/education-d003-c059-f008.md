@@ -3,10 +3,11 @@ title: 科研经费预算调整与报销的问答受理与缺项补问：工作�
 slug: /zh/industry/education-d003-c059-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 科研经费预算调整与报销｜工作流·缺项补问
-meta_description: 围绕科研经费预算调整与报销的问答受理与缺项补问，说明工作流编排的配置前提与核对动作，结合预算调整申请、报销单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研经费预算调整与报销：问答受理缺项工作流编排
+meta_description: 科研经费预算调整与报销问答受理中，跨单据字段冲突与票据核验易致报销退回。FastGPT工作流以确定性分支与交互挂起机制实现缺项补问，详解工作流编排参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研经费预算调整与报销, 问答受理与缺项补问, FastGPT工作流编排, formInputResult, selectResult
 ---
 
 # 科研经费预算调整与报销的问答受理与缺项补问：工作流编排

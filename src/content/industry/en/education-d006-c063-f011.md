@@ -3,10 +3,11 @@ title: Database Connections and Operations for Academic Misconduct Reports and I
 slug: /en/industry/education-d006-c063-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Databases | Progress
-meta_description: Research Misconduct: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Misconduct Case Records: Cross-Store Consistency
+meta_description: FastGPT dirty-data tracing across report and investigation records, MongoDB and pgvector alignment, connection-pool trade-offs, and log-driven regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Case Records, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Academic Misconduct Reports and Investigations: Track Progress and Check Statistics

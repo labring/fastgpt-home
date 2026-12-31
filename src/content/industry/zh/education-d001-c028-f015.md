@@ -3,10 +3,11 @@ title: 职业院校专业设置备案的业务依据查询：知识库检索与�
 slug: /zh/industry/education-d001-c028-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校专业设置备案｜知识检索·依据查询
-meta_description: 围绕职业院校专业设置备案的业务依据查询，说明知识库检索与召回的配置前提与核对动作，结合专业设置备案表、人才需求论证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业院校专业设置备案业务依据查询：FastGPT知识库召回
+meta_description: 聚焦专业设置备案表与目录代码冲突，拆解FastGPT多路召回中searchMode、similarity、limit与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校专业设置备案, 业务依据查询, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 职业院校专业设置备案的业务依据查询：知识库检索与召回

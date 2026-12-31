@@ -3,10 +3,11 @@ title: 职业院校专业设置备案的资料版本与变更维护：引用来�
 slug: /zh/industry/education-d005-c028-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校专业设置备案｜引用溯源·版本维护
-meta_description: 围绕职业院校专业设置备案的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合专业设置备案表、人才需求论证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业院校专业设置备案资料版本变更维护：FastGPT引用溯源
+meta_description: 围绕职业院校专业设置备案资料版本与变更维护核心单据与跨表冲突，剖析FastGPT在quoteList与similarity上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校专业设置备案, 资料版本与变更维护, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 职业院校专业设置备案的资料版本与变更维护：引用来源与溯源

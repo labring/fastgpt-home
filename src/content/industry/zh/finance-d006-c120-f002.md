@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c120-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 网络安全投研知识库建设的上下文与 token
-meta_description: 网络安全投研知识库建设的上下文与 token：网络安全投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 网络安全、投研知识库建设与治理、上下文与 token
+meta_title: 网络安全投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕CVE详情、威胁情报告警、流量日志与厂商公告，解析FastGPTCVSS版本混用、组件别名及日期错位下的maxContext，给出messages与maxContext工程实操闭环。
+keywords: FastGPT, 网络安全, 投研知识库建设与治理, FastGPT上下文与Token, messages, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

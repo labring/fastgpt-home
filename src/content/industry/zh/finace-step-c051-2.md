@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c051-2
 page_type: 行业作业环节页
 article_section: 公募基金
 is_part_of: FastGPT 技术中心
-meta_title: 货币市场基金投资与运营的跟踪短期限资产到期、交易对手和组合流动性：哪一部分能交给系统
-meta_description: 货币市场基金投资与运营的跟踪短期限资产到期、交易对手和组合流动性：哪一部分能交给系统
-keywords: 货币市场基金投资与运营、公募基金、环节2
+meta_title: FastGPT货币市场基金投资与运营：跟踪短期限资工作流编排
+meta_description: 拆解货币基金到期结构表、交易指令单与流动性监测表的跨表字段冲突，剖析FastGPT工作流在确定性路由与交互挂起中的参数约束，给出日志定位与回归验证路径。
+keywords: FastGPT, 货币市场基金投资与运营, 跟踪短期限资产到期、交易对手和组合流动性, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

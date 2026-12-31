@@ -3,10 +3,11 @@ title: 科研成果登记与知识产权管理的授权访问与对外服务：�
 slug: /zh/industry/education-d008-c061-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 科研成果登记与知识产权管理｜分享嵌入·授权访问
-meta_description: 围绕科研成果登记与知识产权管理的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合成果登记表、专利交底书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研成果登记与知：分享与嵌入实操
+meta_description: 聚焦成果登记表、专利交底书等单据在免登录分享与嵌入时的权属核对与泄密风险，剖析FastGPT发布渠道的shareId、customUid、detail参数制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研成果登记与知识产权管理, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 科研成果登记与知识产权管理的授权访问与对外服务：分享与嵌入

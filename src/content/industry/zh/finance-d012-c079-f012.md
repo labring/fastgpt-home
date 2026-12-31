@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c079-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 普钢营销内容的模型接入与配置
-meta_description: 普钢营销内容的模型接入与配置：普钢营销内容的模型接入与配置，涵盖配置与验证建议。
-keywords: 普钢、营销内容与获客、模型接入与配置
+meta_title: 普钢营销内容获客：FastGPT模型接入配置
+meta_description: 围绕螺纹钢行情日报、供需报告、钢厂台账与现货报价单，拆解跨页表头、规格牌号、时序错位和价格冲突，说明FastGPT五类模型绑定、上下文参数权衡及日志回归验证。
+keywords: FastGPT, 普钢, 营销内容与获客, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

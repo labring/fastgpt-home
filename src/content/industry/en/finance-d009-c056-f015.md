@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c056-f015
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Home Goods Research Report
-meta_description: Deployment and Upgrade for Home Goods Research Report Retrieval
+meta_title: FastGPT Deployment and Upgrade Guide for Home Goods
+meta_description: Production-grade FastGPT architecture guide for home goods research retrieval, covering multi-source document field fragmentation, private deployment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Home Goods Research Retrieval, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Home Goods Research Report Retrieval

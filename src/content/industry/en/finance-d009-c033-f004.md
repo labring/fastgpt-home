@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c033-f004
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Chemical Fiber Research
-meta_description: Vector Models and Indexing for Chemical Fiber Research Report Retrieval
+meta_title: FastGPT Vector Indexing for Chemical Fiber Research Report
+meta_description: Production architecture guide for FastGPT v4.17.3–v4.18.0 covering chunking tradeoffs, vector mapping, index state flows, and runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chemical Fiber Research Report Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Chemical Fiber Research Report Retrieval

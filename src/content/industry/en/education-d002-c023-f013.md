@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Student Discipline and Appeals: Compar
 slug: /en/industry/education-d002-c023-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Permissions | Checks
-meta_description: Student Appeals: review permissions for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Permission Isolation for Disciplinary Reconciliation
+meta_description: Cross-table conflicts in disciplinary case materials, FastGPT team and file-level permission boundaries, retrieval filtering checks, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Disciplinary Material Reconciliation and Discrepancy Localization, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Student Discipline and Appeals: Compare Documents and Locate Differences

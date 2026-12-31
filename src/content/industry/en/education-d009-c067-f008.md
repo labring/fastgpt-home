@@ -3,10 +3,11 @@ title: Workflow Orchestration for Peer Review Organization: Handle Multilingual 
 slug: /en/industry/education-d009-c067-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Workflows | Multilingual
-meta_description: Peer Review: review workflows for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Peer Review Workflow Architecture Guide
+meta_description: Production architecture for multilingual peer review orchestration in FastGPT: DAG state machines, variable type contracts, terminology snapshots.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Peer Review Records and Terminology, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Peer Review Organization: Handle Multilingual Materials and Terminology

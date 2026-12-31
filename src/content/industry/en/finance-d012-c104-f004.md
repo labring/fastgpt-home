@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c104-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Glass Marketing Content
-meta_description: Vector Models and Indexing for Glass Marketing Content
+meta_title: FastGPT Vector Indexing for Glass Marketing Content
+meta_description: Production FastGPT vector indexing for glass marketing: cross-source field mismatch, document queue chunking, dual-store mapping, launch checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Glass Marketing Content, FastGPT Vector Indexing, MONGODB_URI, MILVUS_ADDRESS, enterprise RAG
 ---
 
 # Vector Models and Indexing for Glass Marketing Content

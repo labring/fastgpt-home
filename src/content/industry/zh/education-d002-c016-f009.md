@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的材料核对与差异定�
 slug: /zh/industry/education-d002-c016-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜工具调用·材料核对
-meta_description: 围绕学校安全隐患排查与校园事件上报的材料核对与差异定位，说明工具调用与插件的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校安全隐患排查：工具调用插件实操
+meta_description: 聚焦安全检查表、隐患台账与事件报告的多源异构核对，剖析FastGPT工具调用节点中必填主键与追问策略的制约，结合日志报文定位误触发与参数脑补故障，给出可回归的验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 材料核对与差异定位, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 学校安全隐患排查与校园事件上报的材料核对与差异定位：工具调用

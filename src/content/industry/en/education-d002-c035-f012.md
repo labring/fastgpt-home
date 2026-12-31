@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Enterprise Employee Skills Assessment: 
 slug: /en/industry/education-d002-c035-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Parsing | Checks
-meta_description: Employee Skills: review parsing for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Document Parsing for Talent Evaluation
+meta_description: Cross-table field conflicts and non-standard formats break parsing in talent evaluation. FastGPT chunking and three-state indexing demand strict parameter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Autonomous skills Talent Evaluation, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Enterprise Employee Skills Assessment: Compare Documents and Locate Differences

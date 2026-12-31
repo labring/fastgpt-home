@@ -3,10 +3,11 @@ title: HTTP Integrations for Graduate Education Process Management: Handle Quest
 slug: /en/industry/education-d003-c025-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | HTTP | Intake
-meta_description: Graduate Education: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interfaces for Graduate Training Q&A Intake
+meta_description: Field-level conflict resolution across training documents, FastGPT HTTP node authentication and pagination trade-offs, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Q&A Intake and Missing-Item Follow-Up, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Graduate Education Process Management: Handle Questions and Collect Missing Information

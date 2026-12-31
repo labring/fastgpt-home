@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c098-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 煤化工投研知识库建设的上下文与 token
-meta_description: 煤化工投研知识库建设的上下文与 token：煤化工投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 煤化工、投研知识库建设与治理、上下文与 token
+meta_title: 煤化工投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕可研报告、环评公示、期货报表与能源简报，解析FastGPT跨页表格、产能口径与时序错位下的maxContext、quoteMaxToken及回复长度权衡，并给出日志核验方法。
+keywords: FastGPT, 煤化工, 投研知识库建设与治理, FastGPT上下文与Token, messages, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

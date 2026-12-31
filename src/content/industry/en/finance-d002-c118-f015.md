@@ -4,11 +4,12 @@ slug: /en/industry/finance-d002-c118-f015
 page_type: Industry scenario page
 article_section: Unified AI Platform and Multi-App Orchestration
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of the Unified Entry All-in-One AI
-meta_description: Deployment and Upgrade of the Unified Entry All-in-One AI Platform
+meta_title: FastGPT Deployment & Upgrade Architecture Guide
+meta_description: Production-grade FastGPT deployment guidance covering multi-source log field conflicts, private image orchestration, connection dependency boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Unified Entry Deployment and Upgrade Architecture, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade of the Unified Entry All-in-One AI Platform

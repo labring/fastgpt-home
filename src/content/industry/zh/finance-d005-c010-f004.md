@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d005-c010-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 产品咨询客户服务的向量模型与索引
-meta_description: 产品咨询客户服务的向量模型与索引：产品咨询客户服务的向量模型与索引，涵盖配置与验证建议
-keywords: 产品咨询、客户服务与账户咨询、向量模型与索引
+meta_title: 产品咨询客户服务账户咨询：FastGPT向量索引
+meta_description: 围绕产品条款、销售规则、备案文档与咨询记录的字段冲突，拆解FastGPT分块、多向量映射、模型切换重建窗口及私有化集成边界，并给出日志核验与回归方法。
+keywords: FastGPT, 产品咨询, 客户服务与账户咨询, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

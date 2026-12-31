@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的问答受理与缺项�
 slug: /zh/industry/education-d003-c036-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜工具调用·缺项补问
-meta_description: 围绕专业技术人员职业资格考试报名审核的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：工具调用插件实操
+meta_description: 聚焦报名表与学历证明跨表冲突，拆解FastGPT工具调用节点必填主键锁死、toolChoice抑制误触发、OpenSandbox沙盒额度与动态鉴权变量的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 专业技术人员职业资格考试报名审核的问答受理与缺项补问：工具调

@@ -3,10 +3,11 @@ title: Model Integration and Configuration for College Admissions Health Examina
 slug: /en/industry/education-d004-c053-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Model Setup | Handover
-meta_description: Admissions Health Exams: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Admissions Medical Records
+meta_description: FastGPT field-level source isolation, five model roles, context window budgeting, index rebuild gating, and pre-release regression for admissions physical.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Physical Examination Materials, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for College Admissions Health Examination Organization: Draft Materials and Hand Over Responsibilities

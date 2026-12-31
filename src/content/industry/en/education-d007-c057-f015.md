@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for National Key Research and Development Applic
 slug: /en/industry/education-d007-c057-f015
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Retrieval | Review
-meta_description: National R&D Grants: review retrieval for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for R&D Submission Review
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Anomaly Traceability and Manual Review in National, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for National Key Research and Development Applications: Trace Exceptions and Review Results

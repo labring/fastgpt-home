@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的资料版本与变更维护：对话日�
 slug: /zh/industry/education-d005-c022-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜会话记录·版本维护
-meta_description: 围绕学生奖助贷与困难认定的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生奖助贷与困难认定：资料版本变更对话日志审计
+meta_description: 困难认定表与贷款回执跨源核验存在字段冲突与版本漂移，FastGPT对话审计接口按chatId分页拉取，pageSize上限500、offset优先，total为消息条目数。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 资料版本与变更维护, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 学生奖助贷与困难认定的资料版本与变更维护：对话日志与审计

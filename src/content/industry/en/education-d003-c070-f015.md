@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Academic Journal Business Partnerships: Hand
 slug: /en/industry/education-d003-c070-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Retrieval | Intake
-meta_description: Journal Partnerships: review retrieval for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Journal Cooperative Management
+meta_description: FastGPT retrieval architecture for academic journal cooperative management: cross-source field conflicts, multi-route recall merging, rerank budget.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Q&A Acceptance and Missing-Item Follow-Up in Academic, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Academic Journal Business Partnerships: Handle Questions and Collect Missing Information

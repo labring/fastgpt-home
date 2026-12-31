@@ -3,10 +3,11 @@ title: Context and Token Budgets for Enrollment Changes and Graduation Eligibili
 slug: /en/industry/education-d004-c021-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Context & Tokens | Handover
-meta_description: Graduation Eligibility: review context & tokens for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Budgets for Graduation Audit Pipelines
+meta_description: Covers FastGPT context & token budget in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, FastGPT Graduation Eligibility Workflows, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Enrollment Changes and Graduation Eligibility: Draft Materials and Hand Over Responsibilities

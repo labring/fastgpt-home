@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c096-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Coke Marketing Content
-meta_description: Vector Models and Indexing for Coke Marketing Content
+meta_title: FastGPT Vector Indexing for Coke Marketing Content
+meta_description: Production architecture guide for FastGPT coke marketing content: heterogeneous field conflicts, chunking tradeoffs, vector state verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coke Marketing Content, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Coke Marketing Content

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c079-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Carbon Steel Yield Data
-meta_description: Sharing and Embedding for Carbon Steel Yield Data
+meta_title: FastGPT Architecture for Steel Yield Broadcast Sharing
+meta_description: Production FastGPT architecture for steel yield broadcast sharing, embedding, identity mapping, citation exposure, quota enforcement.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Steel Yield Broadcast Sharing and Embedding, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Carbon Steel Yield Data

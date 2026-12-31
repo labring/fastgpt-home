@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c052-f004
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Financial Report Analysis
-meta_description: Vector Models and Indexing for Financial Report Analysis
+meta_title: FastGPT Vector Indexing for Diversified Holding Group
+meta_description: Covers heterogeneous financial corpus conflicts, FastGPT dual-store mapping, chunking tradeoffs, index state validation, and regression paths.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Diversified Holding Group Financial Report Analysis, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Financial Report Analysis

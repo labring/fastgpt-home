@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c003-f001
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Professional Chain
-meta_description: HTTP Interfaces and External Systems for Professional Chain Franchise Financing Daily Reports
+meta_title: FastGPT HTTP Integration Architecture for Chain Retail
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chain Retail Financing Daily Reports, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Professional Chain Franchise Financing Daily Reports

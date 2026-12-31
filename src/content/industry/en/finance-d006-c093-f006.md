@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c093-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Game Investment Research
-meta_description: Conversation Logs and Auditing for Game Investment Research Knowledge Base Construction
+meta_title: FastGPT Audit Architecture for Game Investment Research
+meta_description: Production-grade FastGPT audit design for game investment research knowledge bases, covering non-standard evidence ingestion, paginated conversation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Game Investment Research Knowledge Bases, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Game Investment Research Knowledge Base Construction

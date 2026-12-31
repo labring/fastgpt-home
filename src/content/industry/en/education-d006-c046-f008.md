@@ -3,10 +3,11 @@ title: Workflow Orchestration for Self-Funded Study Abroad Application Services:
 slug: /en/industry/education-d006-c046-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Workflows | Progress
-meta_description: Study Abroad Services: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Self-Funded Study Abroad
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing formInputResult constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Funded Study Abroad Application Progress Tracking and, FastGPT Workflow Orchestration, formInputResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Self-Funded Study Abroad Application Services: Track Progress and Check Statistics

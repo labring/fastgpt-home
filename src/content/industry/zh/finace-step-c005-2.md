@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c005-2
 page_type: 行业作业环节页
 article_section: 其他非银金融
 is_part_of: FastGPT 技术中心
-meta_title: 不良资产收购与处置的估算抵押物、企业重整：哪一部分能交给系统
-meta_description: 不良资产收购与处置的估算抵押物、企业重整：哪一部分能交给系统：不良资产收购与处置的估算抵押物、企业重整：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 不良资产收购与处置、其他非银金融、环节2
+meta_title: FastGPT不良资产收购与处置：估算抵押物、工作流编排
+meta_description: 拆解资产包清单与债权合同跨表冲突、扫描印章与废止条款非标格式，剖析FastGPT工作流在确定性路由与交互挂起中的参数权衡，给出日志定位与回归验证路径。
+keywords: FastGPT, 不良资产收购与处置, 估算抵押物、企业重整, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

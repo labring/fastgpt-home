@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c087-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 汽车零部件投研知识库建设的上下文与 token
-meta_description: 汽车零部件投研知识库建设的上下文与 token：汽车零部件投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 汽车零部件、投研知识库建设与治理、上下文与 token
+meta_title: FastGPT汽车零部件：投研知识库建上下文与Token
+meta_description: 围绕主机厂财报、协会报告、厂商公告与专利文档，解析跨页表格、印章扫描件、术语混用和口径冲突下，FastGPT上下文组装、引用Token预算、回复长度的参数权衡及日志排障验证。
+keywords: FastGPT, 汽车零部件, 投研知识库建设与治理, FastGPT上下文与Token, messages, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

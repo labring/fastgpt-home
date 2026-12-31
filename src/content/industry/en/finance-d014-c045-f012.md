@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c045-f012
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Commercial Vehicle
-meta_description: Model Access and Configuration for Commercial Vehicle Financial Report Analysis
+meta_title: FastGPT Model Configuration for Commercial Vehicle
+meta_description: Production-grade FastGPT architecture guide for commercial vehicle financial analysis, covering cross-source field conflict boundaries, model gateway.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Vehicle Financial Report Analysis, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Commercial Vehicle Financial Report Analysis

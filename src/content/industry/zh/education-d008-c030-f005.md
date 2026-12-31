@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的授权访问与对外服务：多轮对�
 slug: /zh/industry/education-d008-c030-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜多轮对话·授权访问
-meta_description: 围绕职业学校学生实习管理的授权访问与对外服务，说明多轮对话与提示词的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业学校学生实习管理：授权访问对外多轮对话编排
+meta_description: 聚焦实习协议、日志与考核表跨源核对，剖析FastGPT记忆轮数截取与全局变量固化主键的制约，给出日志报文定位与回归验证路径，拆解chatId与messages参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 授权访问与对外服务, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 职业学校学生实习管理的授权访问与对外服务：多轮对话与提示词

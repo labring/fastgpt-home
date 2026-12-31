@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的资料版本与变更维护：文档解析与�
 slug: /zh/industry/education-d005-c066-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜文档解析·版本维护
-meta_description: 围绕学术期刊来稿初审的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊来稿初审资料版本变更维护：FastGPT文档解析分块
+meta_description: 针对期刊初审中扫描印章PDF、跨页表格与多源单据冲突，剖析FastGPT分块参数与三态索引机制，提供日志定位与回归验证方法，给出parsed与indexing工程约束与报文核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 学术期刊来稿初审的资料版本与变更维护：文档解析与分块

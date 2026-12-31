@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Undergraduate Program Establishment an
 slug: /en/industry/education-d001-c017-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Reranking | Evidence
-meta_description: Undergraduate Programs: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Reranking for Undergraduate Program Setup
+meta_description: Cross-document field conflicts, hybrid recall merging, and Cross-Encoder rerank trade-offs in FastGPT v4.17.3, with a verification matrix and regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Setup and Dynamic Adjustment Queries, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Undergraduate Program Establishment and Adjustment: Find Supporting Evidence

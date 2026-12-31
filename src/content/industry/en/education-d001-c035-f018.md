@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Enterprise Employee Skills Assessment:
 slug: /en/industry/education-d001-c035-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Reranking | Evidence
-meta_description: Employee Skills: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hybrid Reranking for Enterprise skills Talent
+meta_description: FastGPT hybrid retrieval with re-ranking for enterprise skills evaluation: cross-source field conflicts, parameter trade-offs, log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise skills Talent Evaluation Query, FastGPT Hybrid Reranking, similarity, limit, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Enterprise Employee Skills Assessment: Find Supporting Evidence

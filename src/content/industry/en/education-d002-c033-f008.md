@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational College Skills Competition Organiza
 slug: /en/industry/education-d002-c033-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Workflows | Checks
-meta_description: Skills Competitions: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Vocational Skills
+meta_description: Cross-source field conflicts in competition materials, FastGPT DAG suspension and variable contracts, discrepancy node checks, and pre-release regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Material Verification and Discrepanc, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational College Skills Competition Organization: Compare Documents and Locate Differences

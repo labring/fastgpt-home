@@ -3,10 +3,11 @@ title: 同行评议组织的资料版本与变更维护：文档解析与分块
 slug: /zh/industry/education-d005-c067-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜文档解析·版本维护
-meta_description: 围绕同行评议组织的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议组织资料版本变更维护：FastGPT文档解析分块
+meta_description: 针对审稿邀请、专家意见与修改说明的跨单据冲突，剖析FastGPT文档解析管线中chunkSize与chunkSplitter的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 同行评议组织的资料版本与变更维护：文档解析与分块

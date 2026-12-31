@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c088-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 油服工程财报分析的知识库检索与召回
-meta_description: 油服工程财报分析的知识库检索与召回：油服工程财报分析的知识库检索与召回，涵盖配置与验证建议
-keywords: 油服工程、财报分析与报告生成、知识库检索与召回
+meta_title: 油服工程财报分析报告生成：FastGPT知识库召回
+meta_description: 围绕钻井压裂文档、油气藏评估报告与行业标准，解析井号编码、深度基准、版本错位对召回的影响，落地FastGPT检索模式、阈值、重排与引用预算权衡及日志排障。
+keywords: FastGPT, 油服工程, 财报分析与报告生成, FastGPT知识库召回, usingReRank, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

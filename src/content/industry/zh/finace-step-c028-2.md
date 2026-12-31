@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c028-2
 page_type: 行业作业环节页
 article_section: 保险
 is_part_of: FastGPT 技术中心
-meta_title: 寿险核保与承保的根据产品规则和风险因素完成补充调查/医学：哪一部分能交给系统
-meta_description: 寿险核保与承保的根据产品规则和风险因素完成补充调查/医学：哪一部分能交给系统：寿险核保与承保的根据产品规则和风险因素完成补充调查/医学：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 寿险核保与承保、保险、环节2
+meta_title: FastGPT寿险核保与承保：根据产品规则工作流编排
+meta_description: 聚焦投保单、体检报告与产品规则库的跨表冲突，拆解FastGPT工作流中variables类型契约、selectResult分支路由与responseData回写约束。
+keywords: FastGPT, 寿险核保与承保, 根据产品规则和风险因素完成补充调查/医学, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c032-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Chemical Raw Material
-meta_description: Document Parsing and Chunking for Chemical Raw Material Financial Report Analysis
+meta_title: FastGPT Document Chunking for Chemical Raw Materials
+meta_description: Production-grade FastGPT architecture guide covering heterogeneous chemical document parsing, three-state indexing, chunk parameter tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chemical Raw Materials Financial Report Analysis, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Chemical Raw Material Financial Report Analysis

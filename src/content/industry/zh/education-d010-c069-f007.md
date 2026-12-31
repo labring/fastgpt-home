@@ -3,10 +3,11 @@ title: 期刊出版许可与年度核验的部署运维与应用交接：对话�
 slug: /zh/industry/education-d010-c069-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊出版许可与年度核验｜会话记录·运维交接
-meta_description: 围绕期刊出版许可与年度核验的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合期刊出版许可证、年度核验表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊出版许可与年：对话日志审计实操
+meta_description: 针对期刊出版许可证与年度核验材料的多源异构核对，剖析FastGPT对话审计接口的chatId分页、total消息计数与detail溯源机制，给出日志库拆分决策与线上故障定位路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊出版许可与年度核验, 部署运维与应用交接, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 期刊出版许可与年度核验的部署运维与应用交接：对话日志与审计

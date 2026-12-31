@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c104-f014
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Form and Interaction for Glass Yield Rates
-meta_description: Form and Interaction for Glass Yield Rates
+meta_title: FastGPT Interactive Form Nodes for Glass Margin Calculation
+meta_description: Production-grade FastGPT architecture guide for glass margin calculation workflows, covering cross-source document conflict resolution, form state machine.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Glass Margin Calculation Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Form and Interaction for Glass Yield Rates

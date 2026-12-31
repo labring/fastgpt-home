@@ -3,10 +3,11 @@ title: HTTP Integrations for Sino-Foreign Education Establishment and Annual Rep
 slug: /en/industry/education-d005-c048-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | HTTP | Versions
-meta_description: Joint Education: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Version Anchoring for Filing Documents
+meta_description: Engineering guide for version anchoring, pagination limits, idempotency keys, and false-success detection when FastGPT HTTP request nodes pull.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Filings over FastGPT HTTP, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Sino-Foreign Education Establishment and Annual Reports: Maintain Document Versions and Changes

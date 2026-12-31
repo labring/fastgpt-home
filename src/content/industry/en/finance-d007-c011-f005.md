@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c011-f005
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Snack Food
-meta_description: Multi-turn Dialogue and Prompt Engineering for Snack Food Yield Rates
+meta_title: FastGPT Snack Margin Multi-Turn Q&A Architecture Guide
+meta_description: Production FastGPT architecture guidance for snack margin daily report workflows, covering heterogeneous data source alignment, multi-turn context.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Snack Margin Multi-Turn Q&A Workflows, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Snack Food Yield Rates

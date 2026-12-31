@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c147-f005
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Papermaking
-meta_description: Multi-turn Dialogue and Prompt Engineering for Papermaking Industry Intelligent Due Diligence Reports
+meta_title: FastGPT Pulp Due Diligence Context & Prompt Architecture
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing messages constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Pulp & Paper Intelligent Due Diligence, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Papermaking Industry Intelligent Due Diligence Reports

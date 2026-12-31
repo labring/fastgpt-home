@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c039-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 厨卫电器营销内容的知识库检索与召回
-meta_description: 厨卫电器营销内容的知识库检索与召回：厨卫电器营销内容的知识库检索与召回，涵盖配置与验证建议
-keywords: 厨卫电器、营销内容与获客、知识库检索与召回
+meta_title: 厨卫电器营销内容获客：FastGPT知识库召回
+meta_description: 围绕整机说明书、电商详情页、能效报告与元器件规格书，解析跨页表格、扫描遮挡、废止版本和型号别名对召回的影响，结合FastGPT检索参数权衡、权限集成与日志回归验证。
+keywords: FastGPT, 厨卫电器, 营销内容与获客, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

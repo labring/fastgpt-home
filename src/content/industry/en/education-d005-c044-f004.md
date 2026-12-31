@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Training Provider Scheduling and Lesson Rec
 slug: /en/industry/education-d005-c044-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Vector Indexes | Versions
-meta_description: Training Schedules: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Training Institution Scheduling
+meta_description: FastGPT examines class timetables, attendance deduction logs, reschedule requests, defaultToken and maxToken sizing, and parsed-to-indexed window diagnostics.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Training Institution Scheduling and Course-Hour Records, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Training Provider Scheduling and Lesson Records: Maintain Document Versions and Changes

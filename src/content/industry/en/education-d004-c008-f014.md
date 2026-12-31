@@ -3,10 +3,11 @@ title: Model Integration and Configuration for School Admissions and Enrollment 
 slug: /en/industry/education-d004-c008-f014
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Model Setup | Handover
-meta_description: School Admissions: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Access for Admissions Document Workflows
+meta_description: Model channel binding, context limits, and index rebuild rules for FastGPT in K-12 admissions drafting, with log-level verification and regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Admissions Document Drafting and Responsibility Handover, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for School Admissions and Enrollment Organization: Draft Materials and Hand Over Responsibilities

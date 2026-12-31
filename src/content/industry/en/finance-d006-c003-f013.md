@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c003-f013
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Professional Chain
-meta_description: Knowledge Base Retrieval and Recall for Professional Chain Investment Research Knowledge Base Construction
+meta_title: FastGPT Retrieval Architecture for Multi-Sector Retail
+meta_description: Production-grade FastGPT retrieval design for retail investment research: covers heterogeneous field conflicts, hybrid recall tuning, citation budget.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Sector Retail Investment Research Knowledge Bases, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Professional Chain Investment Research Knowledge Base Construction

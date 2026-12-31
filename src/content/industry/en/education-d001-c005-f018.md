@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Kindergarten Safety and Emergency Dril
 slug: /en/industry/education-d001-c005-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Reranking | Evidence
-meta_description: Kindergarten Safety: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Re-ranking for Safety Compliance Queries
+meta_description: FastGPT hybrid retrieval with Cross-Encoder re-ranking for kindergarten safety documents: field conflicts, merge-layer constraints, parameter checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Compliance Queries, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Kindergarten Safety and Emergency Drills: Find Supporting Evidence

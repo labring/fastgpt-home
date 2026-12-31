@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Research Project Task Agreement S
 slug: /en/industry/education-d009-c058-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Conversation | Multilingual
-meta_description: Research Agreements: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Research Project Task
+meta_description: Engineering guide for FastGPT multi-turn dialogue in research task agreements: cross-table field conflicts, variables anchoring, memory truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Agreements, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Research Project Task Agreement Signing: Handle Multilingual Materials and Terminology

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c017-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光学光电子投研知识库建设的多轮对话与提示词
-meta_description: 光学光电子投研知识库建设的多轮对话与提示词：光学光电子投研知识库建设的多轮对话与提示词，涵盖配置与验证建议
-keywords: 光学光电子、投研知识库建设与治理、多轮对话与提示词
+meta_title: 光学光电子投研知识库建设治理：FastGPT多轮对话编排
+meta_description: 解析协会报告、企业简报、产能公示、专利公报中的跨页表头与单位冲突，结合FastGPTchatId记忆截取、variables主键固化权衡，给出日志核验与回归路径。
+keywords: FastGPT, 光学光电子, 投研知识库建设与治理, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

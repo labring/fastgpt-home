@@ -3,10 +3,11 @@ title: 中小学课程表与课后服务排课的问答受理与缺项补问：�
 slug: /zh/industry/education-d003-c010-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学课程表与课后服务排课｜工具调用·缺项补问
-meta_description: 围绕中小学课程表与课后服务排课的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合总课表、教师任课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学课程表与课：工具调用插件实操
+meta_description: 聚焦总课表与课后服务项目表跨表冲突，剖析FastGPT工具调用节点中functionCall触发、必填主键追问策略与OpenSandbox插件超时边界，给出日志报文级排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学课程表与课后服务排课, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 中小学课程表与课后服务排课的问答受理与缺项补问：工具调用

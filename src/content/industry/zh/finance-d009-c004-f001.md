@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c004-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专用设备研报检索的HTTP 接口与外部系统
-meta_description: 专用设备研报检索的HTTP 接口与外部系统：专用设备研报检索的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 专用设备、研报检索与问答、HTTP 接口与外部系统
+meta_title: 专用设备研报检索问答：FastGPTHTTP接口集成
+meta_description: 围绕设备白皮书、监管报告、第三方测试报告与协会标准，拆解跨页表头、印章遮挡、型号命名及单位冲突下的 FastGPT HTTP 节点鉴权、变量绑定、分页超时与报文核验。
+keywords: FastGPT, 专用设备, 研报检索与问答, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

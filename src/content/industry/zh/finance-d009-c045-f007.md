@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c045-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商用车研报检索的工作流编排
-meta_description: 商用车研报检索的工作流编排：商用车研报检索的工作流编排，涵盖配置与验证建议。。。
-keywords: 商用车、研报检索与问答、工作流编排
+meta_title: 商用车研报检索问答：FastGPT工作流编排
+meta_description: 围绕工信部公告、中汽协月报、VIN上牌与TMS台账，拆解FastGPT DAG编排、交互挂起、variables契约及私有化集成中的路由权衡与日志回归方法。
+keywords: FastGPT, 商用车, 研报检索与问答, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

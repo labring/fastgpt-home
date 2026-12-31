@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Ethics Review: Coordinate Operation
 slug: /en/industry/education-d010-c062-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Retrieval | Operations
-meta_description: Research Ethics: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Ethics Review: Deployment and Handover
+meta_description: Field conflicts and retrieval noise across heterogeneous ethics documents, FastGPT multi-channel recall trade-offs, parameter constraints, and log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Ethics Review: Coordinate Operations and Application Handover

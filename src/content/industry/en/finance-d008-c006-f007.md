@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c006-f007
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Traditional Chinese Medicine
-meta_description: Workflow Orchestration for Traditional Chinese Medicine Intelligent Due Diligence Reports
+meta_title: FastGPT TCM Due Diligence Workflow Architecture Guide
+meta_description: Production-grade FastGPT architecture for TCM due diligence: heterogeneous data conflict resolution, DAG orchestration, human-in-the-loop controls.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Intelligent Due Diligence Reports on Traditional Chinese, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Traditional Chinese Medicine Intelligent Due Diligence Reports

@@ -3,10 +3,11 @@ title: HTTP Integrations for National Key Research and Development Applications:
 slug: /en/industry/education-d005-c057-f001
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | HTTP | Versions
-meta_description: National R&D Grants: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP API Integration for National Key R&D Program
+meta_description: FastGPT HTTP node architecture for cross-system version drift, non-standard attachment parsing, pagination idempotency, and false-success troubleshooting.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National Key R&D Program Project Declarations, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for National Key Research and Development Applications: Maintain Document Versions and Changes

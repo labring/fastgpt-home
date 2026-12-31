@@ -3,10 +3,11 @@ title: Database Connections and Operations for Kindergarten and Family Communica
 slug: /en/industry/education-d010-c004-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Databases | Operations
-meta_description: Family Communication: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Database and Ops Handover for Home-School Workflows
+meta_description: Cross-table field conflicts, MONGODB_URI and PG_URL connection trade-offs, pool quotas, backup consistency, and log-driven regression checks for FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Kindergarten and Family Communication: Coordinate Operations and Application Handover

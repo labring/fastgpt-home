@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的资料版本与变更维护：定时�
 slug: /zh/industry/education-d005-c054-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜任务触发·版本维护
-meta_description: 围绕自学考试考籍与毕业审核的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自学考试考籍与毕业审核：资料版本变更定时工作流
+meta_description: 基于FastGPT自考毕业审核按课程合格累计，考籍档案与成绩库时序错位、课程替代规则非标，定时批处理须用variables传批次游标、toolChoice收敛直出，日志核验幂等与窗口错位。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 资料版本与变更维护, FastGPT定时工作流, variables, responseData
 ---
 
 # 自学考试考籍与毕业审核的资料版本与变更维护：定时任务与自动化

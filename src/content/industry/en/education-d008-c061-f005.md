@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Research Outcome Registration and
 slug: /en/industry/education-d008-c061-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Conversation | Access
-meta_description: Research IP: review conversation for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Multi-Turn Access for Research IP Management
+meta_description: Cross-table field conflicts, memory-window trade-offs, variables primary-key pinning, and log-based regression checks for FastGPT multi-turn IP review.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Authorized Access and External Services in Research, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Research Outcome Registration and Intellectual Property: Manage Authorized Access and External Services

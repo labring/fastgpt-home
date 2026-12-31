@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c076-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 文娱用品投研知识库建设的文档解析与分块
-meta_description: 文娱用品投研知识库建设的文档解析与分块：文娱用品投研知识库建设的文档解析与分块，涵盖配置与验证建议
-keywords: 文娱用品、投研知识库建设与治理、文档解析与分块
+meta_title: 文娱用品投研知识库建设治理：FastGPT文档解析分块
+meta_description: 围绕协会监测报告、品牌公告、电商页、渠道台账与版权公示，拆解跨页表格、名称口径冲突及FastGPT分块参数权衡，给出索引状态核验与排障路径。
+keywords: FastGPT, 文娱用品, 投研知识库建设与治理, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的资料版本与变更维护：知识库检索�
 slug: /zh/industry/education-d005-c066-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜知识检索·版本维护
-meta_description: 围绕学术期刊来稿初审的资料版本与变更维护，说明知识库检索与召回的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊来稿初审资料版本变更维护：FastGPT知识库召回
+meta_description: 针对期刊初审中稿件、查重报告与栏目设置的多源冲突，剖析FastGPT检索链路中searchMode、similarity、limit与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 资料版本与变更维护, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 学术期刊来稿初审的资料版本与变更维护：知识库检索与召回

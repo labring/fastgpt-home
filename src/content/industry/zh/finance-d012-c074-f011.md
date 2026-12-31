@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c074-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 教育服务营销内容的文档解析与分块
-meta_description: 教育服务营销内容的文档解析与分块：教育服务营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 教育服务、营销内容与获客、文档解析与分块
+meta_title: 教育服务营销内容获客：FastGPT文档解析分块
+meta_description: 面向教育研报、政策文件、运营报表与师资材料，拆解跨页表格、多版本条款、实体编码冲突下的FastGPT解析分块参数权衡、三态索引核验与排障路径。
+keywords: FastGPT, 教育服务, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

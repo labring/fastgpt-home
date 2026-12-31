@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Student Discipline and Appeals: Find S
 slug: /en/industry/education-d001-c023-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Reranking | Evidence
-meta_description: Student Appeals: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hybrid Reranking for Student Disciplinary and Appeal
+meta_description: Field conflicts and non-standard OCR structures across disciplinary and appeal documents, FastGPT hybrid retrieval and Cross-Encoder reranking trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Evidence Queries, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Student Discipline and Appeals: Find Supporting Evidence

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c107-f013
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Power Marketing
-meta_description: Knowledge Base Retrieval and Recall for Power Marketing Content
+meta_title: FastGPT Knowledge Base Retrieval for Power Marketing
+meta_description: Production FastGPT retrieval design for power marketing, trading, and research knowledge bases: heterogeneous document parsing, multi-path RRF recall.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Power Marketing & Trading Workloads, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Power Marketing Content

@@ -3,10 +3,11 @@ title: 同行评议组织的问答受理与缺项补问：HTTP 接口与外部�
 slug: /zh/industry/education-d003-c067-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜接口调用·缺项补问
-meta_description: 围绕同行评议组织的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议组织问答受理缺项补问：FastGPTHTTP接口集成
+meta_description: 针对审稿邀请、专家意见等单据，剖析FastGPT工作流HTTP节点与外部投稿系统集成时，Authorization鉴权、分页拉取与假成功识别等工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 问答受理与缺项补问, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 同行评议组织的问答受理与缺项补问：HTTP 接口与外部系统

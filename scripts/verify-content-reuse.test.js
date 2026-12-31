@@ -375,8 +375,14 @@ Research workflow for ${slug}. ${'Research knowledge workflow. '.repeat(30)}
   assert.equal(content.getIndustrySitemapEntries('cn').length, 3);
   assert.equal(content.getIndustrySitemapEntries('io').length, 2);
   const seo = load('@/lib/industrySeo');
+  const shared = content.getIndustryArticle('zh', 'shared');
+  const metadata = seo.getIndustryArticleMetadata(shared);
+  for (const channel of [metadata, metadata.openGraph, metadata.twitter]) {
+    assert.equal(channel.title, shared.metaTitle);
+    assert.equal(channel.description, shared.metaDescription);
+  }
   assert.equal(
-    seo.getIndustryArticleMetadata(content.getIndustryArticle('zh', 'shared')).robots.index,
+    metadata.robots.index,
     true,
     'industry metadata must not use a quality threshold'
   );

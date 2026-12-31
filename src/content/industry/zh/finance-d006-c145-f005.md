@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c145-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通信设备投研知识库建设的多轮对话与提示词
-meta_description: 通信设备投研知识库建设的多轮对话与提示词：通信设备投研知识库建设的多轮对话与提示词，涵盖配置与验证建议
-keywords: 通信设备、投研知识库建设与治理、多轮对话与提示词
+meta_title: 通信设备投研知识库建设治理：FastGPT多轮对话编排
+meta_description: 围绕集采公告、3GPP标准、白皮书与运维日志的跨表冲突，拆解FastGPT记忆截取、变量固化与提示词装配边界，给出日志报文核验及回归路径。
+keywords: FastGPT, 通信设备, 投研知识库建设与治理, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

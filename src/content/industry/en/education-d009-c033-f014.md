@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Vocational College Skills Competi
 slug: /en/industry/education-d009-c033-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Model Setup | Multilingual
-meta_description: Skills Competitions: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Competition Documents
+meta_description: Model gateway binding, context budgeting, and index rebuild constraints for FastGPT deployments handling competition regulations, scoring sheets.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Competition Documents and Terminology, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Vocational College Skills Competition Organization: Handle Multilingual Materials and Terminology

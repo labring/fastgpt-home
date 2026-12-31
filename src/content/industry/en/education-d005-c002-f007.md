@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Kindergarten Play Activity Orga
 slug: /en/industry/education-d005-c002-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Chat Records | Versions
-meta_description: Kindergarten Play: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Kindergarten Activity Records
+meta_description: FastGPT field conflicts across observation records and area plans, chatId pagination limits, detail snapshot recovery, MONGODB_URI log isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game Activity Records on FastGPT, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Kindergarten Play Activity Organization: Maintain Document Versions and Changes

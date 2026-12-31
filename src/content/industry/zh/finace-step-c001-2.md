@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c001-2
 page_type: 行业作业环节页
 article_section: 公募基金
 is_part_of: FastGPT 技术中心
-meta_title: ETF 投资与运营的执行指数成分调整并处理停牌/公司行动：哪一部分能交给系统
-meta_description: ETF 投资与运营的执行指数成分调整并处理停牌/公司行动：哪一部分能交给系统：ETF 投资与运营的执行指数成分调整并处理停牌/公司行动：哪一部分能交给系统，涵盖配置与验证建议
-keywords: ETF 投资与运营、公募基金、环节2
+meta_title: FastGPTETF 投资与运营：执行指数成分工作流编排
+meta_description: 拆解ETF指数成分调整中PCF、现金替代与公司行动的多源单据冲突，剖析FastGPT工作流DAG的variables类型契约，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, ETF 投资与运营, 执行指数成分调整并处理停牌/公司行动, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d004-c073-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 操作规程合规的多轮对话与提示词
-meta_description: 操作规程合规的多轮对话与提示词：操作规程合规的多轮对话与提示词，涵盖配置与验证建议
-keywords: 操作规程、合规与内部制度问答、多轮对话与提示词
+meta_title: 操作规程合规内部制度问答：FastGPT多轮对话编排
+meta_description: 围绕制度手册、变更通知单与违规处置附件的版本冲突，拆解FastGPT记忆截取、变量固化与提示词装配边界，给出日志核验与回归验证路径。
+keywords: FastGPT, 操作规程, 合规与内部制度问答, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

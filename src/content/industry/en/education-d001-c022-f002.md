@@ -3,10 +3,11 @@ title: Context and Token Budgets for Student Awards, Financial Aid and Hardship 
 slug: /en/industry/education-d001-c022-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Context & Tokens | Evidence
-meta_description: Student Financial Aid: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Token Budgets for Aid Eligibility Retrieval
+meta_description: Token budgeting for FastGPT retrieval over heterogeneous student aid documents: quoteMaxToken, maxContext, maxResponse, and messages truncation behavior.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid Eligibility Retrieval in FastGPT, FastGPT Context & Token Budget, maxContext, messages, enterprise RAG
 ---
 
 # Context and Token Budgets for Student Awards, Financial Aid and Hardship Assessment: Find Supporting Evidence

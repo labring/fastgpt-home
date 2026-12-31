@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c131-f013
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Decoration
-meta_description: Knowledge Base Retrieval and Recall for Decoration and Fitment Financial Report Analysis
+meta_title: FastGPT RAG Retrieval for Decoration and Fit-Out
+meta_description: Production FastGPT retrieval design for decoration financial reporting: cross-source document heterogeneity, multi-path recall tuning, field-level checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Decoration and Fit-Out Financial Reporting Analysis, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Decoration and Fitment Financial Report Analysis

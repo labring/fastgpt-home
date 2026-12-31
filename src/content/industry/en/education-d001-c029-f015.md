@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational College Curriculum Planning: Find
 slug: /en/industry/education-d001-c029-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Retrieval | Evidence
-meta_description: Vocational Curricula: review retrieval for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Vocational Talent Plan Evidence
+meta_description: Cross-document field conflicts, multi-path recall merging, rerank budget trimming, and log-driven verification for FastGPT knowledge base retrieval.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Talent Development Plan Evidence Queries, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational College Curriculum Planning: Find Supporting Evidence

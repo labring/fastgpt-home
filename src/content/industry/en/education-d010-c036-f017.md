@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Professional Qualification Exam Applications:
 slug: /en/industry/education-d010-c036-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Upgrades | Operations
-meta_description: Professional Exams: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment & Upgrades for Professional Qualification
+meta_description: Engineering guide for cross-source field conflicts, version alignment in private clusters, and runtime verification of FastGPT-based exam registration.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Professional Qualification Exam Registration Auditing, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Professional Qualification Exam Applications: Coordinate Operations and Application Handover

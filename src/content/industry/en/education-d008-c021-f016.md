@@ -3,10 +3,11 @@ title: Forms and User Interaction for Enrollment Changes and Graduation Eligibil
 slug: /en/industry/education-d008-c021-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Forms | Access
-meta_description: Graduation Eligibility: review forms for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Interactive Form Nodes for Student Status Changes
+meta_description: FastGPT form interaction for student status changes and graduation review: cross-table field conflicts, heterogeneous timing gaps, parameter trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Status Changes and Graduation Eligibility Review, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Enrollment Changes and Graduation Eligibility: Manage Authorized Access and External Services

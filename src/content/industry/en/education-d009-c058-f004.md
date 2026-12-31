@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Research Project Task Agreement Signing: Ha
 slug: /en/industry/education-d009-c058-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Vector Indexes | Multilingual
-meta_description: Research Agreements: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Research Task Books
+meta_description: Field conflicts and heterogeneous reports constrain chunk granularity in FastGPT. Covers training queues, multi-vector mapping, index state verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Books, FastGPT Vector Indexing, defaultToken, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for Research Project Task Agreement Signing: Handle Multilingual Materials and Terminology

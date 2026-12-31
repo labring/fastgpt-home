@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d001-c140-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 资金来源KYC 的引用来源与溯源
-meta_description: 资金来源KYC 的引用来源与溯源：资金来源KYC 的引用来源与溯源，涵盖配置与验证建议
-keywords: 资金来源、KYC 与反洗钱资料核验、引用来源与溯源
+meta_title: 资金来源KYC引用溯源与FastGPT核验链路配置
+meta_description: 覆盖银行流水、纳税证明、资产权属与合同扫描件的字段冲突治理，解析FastGPTquoteList空数组、quoteMaxToken截断与limit条数配比。
+keywords: FastGPT, 资金来源, KYC 与反洗钱资料核验, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

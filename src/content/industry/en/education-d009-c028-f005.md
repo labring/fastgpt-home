@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Vocational College Program Regist
 slug: /en/industry/education-d009-c028-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Conversation | Multilingual
-meta_description: Vocational Programs: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Prompt Assembly for Program Filing Verification
+meta_description: Cross-table field drift, memory-window truncation, and variable pinning in FastGPT program filing verification: prompt assembly constraints, log checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing Verification on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Vocational College Program Registration: Handle Multilingual Materials and Terminology

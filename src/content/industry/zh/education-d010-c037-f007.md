@@ -3,10 +3,11 @@ title: 职业培训补贴申领的部署运维与应用交接：对话日志与�
 slug: /zh/industry/education-d010-c037-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 职业培训补贴申领｜会话记录·运维交接
-meta_description: 围绕职业培训补贴申领的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合培训开班备案、签到记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业培训补贴申领部署运维应用交接：FastGPT对话日志审计
+meta_description: 聚焦开班备案与签到记录跨表核验，剖析FastGPT对话审计接口按chatId分页拉取消息明细时total计量陷阱、detail引用溯源与MONGODB_URI共库I/O争抢。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业培训补贴申领, 部署运维与应用交接, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 职业培训补贴申领的部署运维与应用交接：对话日志与审计

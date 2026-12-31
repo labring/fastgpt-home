@@ -3,10 +3,11 @@ title: Sharing and Embedding for School Admissions and Enrollment Organization: 
 slug: /en/industry/education-d004-c008-f003
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Sharing & Embeds | Handover
-meta_description: School Admissions: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed Architecture for Enrollment Intake
+meta_description: FastGPT field conflicts across enrollment plans and admission rosters, unauthenticated share boundaries, QPM quotas, customUid callback ordering.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Intake Document Drafting and Responsibility Handover, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for School Admissions and Enrollment Organization: Draft Materials and Hand Over Responsibilities

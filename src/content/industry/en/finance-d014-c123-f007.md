@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c123-f007
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Energy Metal Financial Report
-meta_description: Workflow Orchestration for Energy Metal Financial Report Analysis
+meta_title: FastGPT Architecture for Energy Metals Research Workflows
+meta_description: Production FastGPT architecture for energy metals research, covering cross-source field conflict resolution, DAG orchestration, private deployment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Energy Metals Earnings and Spot Price Analysis, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Energy Metal Financial Report Analysis

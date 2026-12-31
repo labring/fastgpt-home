@@ -3,10 +3,11 @@ title: HTTP Integrations for School Enrollment Records and Status Changes: Maint
 slug: /en/industry/education-d005-c007-f001
 page_type: 行业问题页
 application_area: education
-meta_title: School Enrollment | HTTP | Versions
-meta_description: School Enrollment: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Student Status Change Integration
+meta_description: Field-level normalization, pagination idempotency, and response-code gating for FastGPT HTTP node integrations that synchronize student status change.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Status Records, FastGPT HTTP API Integration, variables, Authorization, enterprise RAG
 ---
 
 # HTTP Integrations for School Enrollment Records and Status Changes: Maintain Document Versions and Changes

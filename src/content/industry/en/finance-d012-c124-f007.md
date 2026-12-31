@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c124-f007
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Automated Equipment Marketing
-meta_description: Workflow Orchestration for Automated Equipment Marketing Content
+meta_title: FastGPT Workflow Orchestration for Industrial Automation
+meta_description: Production architecture guide for FastGPT workflow orchestration for industrial automation marketing content, covering unstructured multi-source document.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Automation Equipment Marketing Content, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Automated Equipment Marketing Content

@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Student Discipline and Appeals: Mainta
 slug: /en/industry/education-d005-c023-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Automation | Versions
-meta_description: Student Appeals: review automation for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Scheduled Version Control for Disciplinary Records
+meta_description: Engineering guide to FastGPT scheduled workflows for disciplinary and appeal record versioning: batch cursors, forced tool calls, idempotent reruns.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Processing, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Student Discipline and Appeals: Maintain Document Versions and Changes

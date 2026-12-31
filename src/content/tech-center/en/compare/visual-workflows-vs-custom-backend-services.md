@@ -4,11 +4,12 @@ slug: /en/compare/visual-workflows-vs-custom-backend-services
 page_type: matrix
 source: https://doc.fastgpt.io/guide/build/workflow/intro
 source_type: 深度场景内容
-meta_title: Workflow vs Custom Service Responsibility Matrix
-meta_description: Compare FastGPT visual workflows with custom backend services across inputs, fields, processing, outputs, maintenance, and deployment decisions.
+meta_title: FastGPT Visual Workflow vs Custom Backend Matrix
+meta_description: Compare FastGPT visual workflow orchestration with custom backend services across field contracts, HTTP node integration, transactions, and maintenance.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-matrix-02","article_id":"W22-matrix-02-en","language":"en","content_type":"matrix","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"visual-workflows-vs-custom-backend-services","source_file":"决策矩阵-W22/英文/W22-matrix-02-en.md","sha256":"bc0bd17a1c21a11f539cbf4a0038eec86f786e30f9bf36413dbbd647820f2480","meta_title":"Workflow vs Custom Service Responsibility Matrix","meta_description":"Compare FastGPT visual workflows with custom backend services across inputs, fields, processing, outputs, maintenance, and deployment decisions.","paired_zh_sha256":"59ed8572a3e271a25d0ce882c4926985f5df8d6eeb9d7e2a30d77bf7002883da"},"editorial_notes":["**Source**: \"Visual Workflow Orchestration vs. Custom Backend Service Development: Responsibility Matrix\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, visual workflow orchestration, custom backend service, HTTP node boundary, system integration matrix, enterprise AI
 ---
 
 # Visual Workflow Orchestration vs. Custom Backend Service Development: Responsibility Matrix

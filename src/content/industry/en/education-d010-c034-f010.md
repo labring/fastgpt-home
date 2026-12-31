@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Public Vocational Skills Level Asse
 slug: /en/industry/education-d010-c034-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Citations | Operations
-meta_description: Skills Certification: review citations for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Certification Deployments
+meta_description: Covers FastGPT citation traceability in enterprise workloads, detailing quoteList constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Level Certification, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citations and Source Traceability for Public Vocational Skills Level Assessment: Coordinate Operations and Application Handover

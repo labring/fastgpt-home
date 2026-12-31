@@ -3,10 +3,11 @@ title: Forms and User Interaction for New Employee Onboarding and Training: Trac
 slug: /en/industry/education-d007-c040-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Forms | Review
-meta_description: Employee Onboarding: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Interactive Form Nodes for Enterprise Onboarding
+meta_description: Covers FastGPT interactive form nodes for Enterprise Onboarding Training, detailing formInput constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Onboarding Training, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for New Employee Onboarding and Training: Trace Exceptions and Review Results

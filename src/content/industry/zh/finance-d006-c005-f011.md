@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c005-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 个护用品投研知识库建设的文档解析与分块
-meta_description: 个护用品投研知识库建设的文档解析与分块：个护用品投研知识库建设的文档解析与分块，涵盖配置与验证建议
-keywords: 个护用品、投研知识库建设与治理、文档解析与分块
+meta_title: 个护用品投研知识库建设治理：FastGPT文档解析分块
+meta_description: 面向备案文档、供应商白皮书、电商评价与检测报告，处理别名混用、跨页表格、印章遮挡和单位冲突，结合FastGPTchunkSize与chunkSplitter权衡及三态索引排障。
+keywords: FastGPT, 个护用品, 投研知识库建设与治理, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

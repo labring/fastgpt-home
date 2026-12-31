@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Vocational College Skills Competi
 slug: /en/industry/education-d008-c033-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Conversation | Access
-meta_description: Skills Competitions: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Vocational Skills Competition
+meta_description: Engineering guide for FastGPT multi-turn dialogue in vocational skills competitions: handling cross-table field conflicts, non-standard scanned documents.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Organization, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Vocational College Skills Competition Organization: Manage Authorized Access and External Services

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c152-f005
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompting for Footwear Yield Rates
-meta_description: Multi-turn Dialogue and Prompting for Footwear Yield Rates
+meta_title: FastGPT Footwear Yield Multi-Turn Prompt Architecture Guide
+meta_description: Production FastGPT architecture guidance for footwear yield rate workflows: multi-source document alignment, memory slicing boundaries, runtime parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Footwear Yield Rate Reporting, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompting for Footwear Yield Rates

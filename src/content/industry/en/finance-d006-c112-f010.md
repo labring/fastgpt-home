@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c112-f010
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for White Goods Investment Research
-meta_description: Database and Operations for White Goods Investment Research Knowledge Base Construction
+meta_title: FastGPT White Goods Research KB: DB & Ops Architecture Guide
+meta_description: Production-grade FastGPT architecture guide for white goods investment research knowledge bases, covering unstructured document normalization.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, White Goods Investment Research Knowledge Base Deployment, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for White Goods Investment Research Knowledge Base Construction

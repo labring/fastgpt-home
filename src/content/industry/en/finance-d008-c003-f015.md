@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c003-f015
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Specialized Chain Intelligent
-meta_description: Deployment and Upgrade for Specialized Chain Intelligent Due Diligence Reports
+meta_title: FastGPT Deployment and Upgrade Guide for Professional
+meta_description: Production-grade FastGPT architecture guide for chain retail due diligence, covering heterogeneous document input governance, private deployment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Professional Chain Retail Intelligent Due Diligence Reporting, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Specialized Chain Intelligent Due Diligence Reports

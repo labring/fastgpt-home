@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Sino-Foreign Education Establishment and Annua
 slug: /en/industry/education-d002-c048-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Tool Calls | Checks
-meta_description: Joint Education: review tool calls for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Calling & Plugins for Sino-Foreign Cooperative
+meta_description: Engineering guide to FastGPT tool invocation for cross-document verification: required-parameter locks, toolChoice enforcement, variables scoping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Institution Filing and Annual Report, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Sino-Foreign Education Establishment and Annual Reports: Compare Documents and Locate Differences

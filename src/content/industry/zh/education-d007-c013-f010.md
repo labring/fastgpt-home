@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的异常追溯与人工复核：引用�
 slug: /zh/industry/education-d007-c013-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜引用溯源·异常追溯
-meta_description: 围绕中小学教师培训学分管理的异常追溯与人工复核，说明引用来源与溯源的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学分管理：异常追溯人工引用溯源
+meta_description: 聚焦学分认定表与参训名单跨表冲突，剖析FastGPT引用数组与参数配比，结合日志报文定位空引用与截断故障，构建可回指原文的复核链路。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 异常追溯与人工复核, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 中小学教师培训学分管理的异常追溯与人工复核：引用来源与溯源

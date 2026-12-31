@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Kindergarten Operations and Quali
 slug: /en/industry/education-d009-c006-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Conversation | Multilingual
-meta_description: Kindergarten Quality: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Self-Assessment: Field Conflicts & Memory
+meta_description: FastGPT architecture guide for multi-turn dialogue in kindergarten self-assessment: cross-document field conflicts, memory truncation, variables injection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Kindergarten Operations and Quality Self-Assessment: Handle Multilingual Materials and Terminology

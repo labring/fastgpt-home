@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c044-f009
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Commercial Real Estate
-meta_description: Citation Source and Traceability for Commercial Real Estate Investment Research Knowledge Base Construction
+meta_title: FastGPT Citation Traceability for Commercial Property
+meta_description: Production-grade guide to mitigating field misalignment risks, configuring FastGPT retrieval citation parameters, validating traceability payloads.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Property Investment Research Knowledge Bases, FastGPT Citation Traceability, detail, responseData, enterprise RAG
 ---
 
 # Citation Source and Traceability for Commercial Real Estate Investment Research Knowledge Base Construction

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c007-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 乳制品融资日报的知识库检索与召回
-meta_description: 乳制品融资日报的知识库检索与召回：乳制品融资日报的知识库检索与召回，涵盖配置与验证建议
-keywords: 乳制品、融资日报、知识库检索与召回
+meta_title: 乳制品融资日报：FastGPT知识库召回
+meta_description: 围绕产销监测、财报、质检、现货报价与零售周度数据，解析单位混用、批次错位、跨页缺表头下的FastGPT检索链路、参数权衡及日志排障。
+keywords: FastGPT, 乳制品, 融资日报, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

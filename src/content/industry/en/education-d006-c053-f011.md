@@ -3,10 +3,11 @@ title: Database Connections and Operations for College Admissions Health Examina
 slug: /en/industry/education-d006-c053-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Databases | Progress
-meta_description: Admissions Health Exams: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Storage and Operations for Admissions Physical
+meta_description: Cross-source field conflicts and heterogeneous timing across physical examination records erode reconciliation. FastGPT storage connections, vector recall.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Physical Examination Progress Records and Statistical, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for College Admissions Health Examination Organization: Track Progress and Check Statistics

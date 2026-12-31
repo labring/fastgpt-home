@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c109-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电子元件研报检索的文档解析与分块
-meta_description: 电子元件研报检索的文档解析与分块：电子元件研报检索的文档解析与分块，涵盖配置与验证建议
-keywords: 电子元件、研报检索与问答、文档解析与分块
+meta_title: 电子元件研报检索问答：FastGPT文档解析分块
+meta_description: 围绕原厂规格书、报价单、协会报告、专利与测试报告，解析跨页表格、印章遮挡、参数别名和版本冲突，结合FastGPT分块参数、索引三态与日志核验降低检索误判。
+keywords: FastGPT, 电子元件, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

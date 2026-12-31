@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c010-3
 page_type: 行业作业环节页
 article_section: 证券投行
 is_part_of: FastGPT 技术中心
-meta_title: 企业资产证券化 ABS的存续期核对资产池、账户归集、触发机制：哪一部分能交给系统
-meta_description: 企业资产证券化 ABS的存续期核对资产池、账户归集、触发机制：哪一部分能交给系统
-keywords: 企业资产证券化 ABS、证券投行、环节3
+meta_title: FastGPT企业资产证券化 ABS：存续期核对资工作流编排
+meta_description: 解析企业ABS存续期核对中基础资产清单跨页表头、合同编号错位、现金流口径冲突等脏数据痛点，拆解FastGPTvariables与selectResult参数权衡与运行日志排障闭环。
+keywords: FastGPT, 企业资产证券化 ABS, 存续期核对资产池、账户归集、触发机制, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

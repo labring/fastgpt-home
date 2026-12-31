@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c152-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Footwear Investment
-meta_description: Conversation Logs and Auditing for Footwear Investment Research Knowledge Base Construction
+meta_title: FastGPT Chat Log Auditing for Footwear Investment Research
+meta_description: Production architecture guidance for FastGPT v4.17.3–v4.18.0 covering heterogeneous footwear document parsing risks, chatId-scoped audit pagination.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Footwear Investment Research Knowledge Bases on FastGPT, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Footwear Investment Research Knowledge Base Construction

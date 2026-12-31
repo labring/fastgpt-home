@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Initial Review of Academic Journa
 slug: /en/industry/education-d009-c066-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Conversation | Multilingual
-meta_description: Journal Submissions: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Academic Journal Initial
+meta_description: Covers FastGPT multi-turn prompts for Academic Journal Initial Screening, detailing messages constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Initial Screening, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Initial Review of Academic Journal Submissions: Handle Multilingual Materials and Terminology

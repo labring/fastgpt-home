@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for University Laboratory Safety Clas
 slug: /en/industry/education-d009-c064-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Conversation | Multilingual
-meta_description: Lab Safety Categories: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Laboratory Safety
+meta_description: Engineering guide to FastGPT multi-turn prompt assembly for lab safety classification: cross-table field conflicts, variables pinning, memory truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Safety Classification, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for University Laboratory Safety Classification: Handle Multilingual Materials and Terminology

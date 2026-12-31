@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c153-f005
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Wind Power Research Report Retrieval: Multi-turn Dialogue
-meta_description: Wind Power Research Report Retrieval: Multi-turn Dialogue and Prompt Engineering
+meta_title: FastGPT Multi-Turn Prompts for Wind Energy Research
+meta_description: Production-grade FastGPT architecture guide for wind energy research retrieval: heterogeneous data drift, context boundary control, component verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Wind Energy Research Retrieval on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Wind Power Research Report Retrieval: Multi-turn Dialogue and Prompt Engineering

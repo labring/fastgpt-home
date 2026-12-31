@@ -3,10 +3,11 @@ title: 幼儿园游戏活动组织的授权访问与对外服务：引用来源�
 slug: /zh/industry/education-d008-c002-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园游戏活动组织｜引用溯源·授权访问
-meta_description: 围绕幼儿园游戏活动组织的授权访问与对外服务，说明引用来源与溯源的配置前提与核对动作，结合游戏观察记录、区域活动计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园游戏活动组织授权访问对外服务：FastGPT引用溯源
+meta_description: 聚焦游戏观察记录与区域活动计划的引用溯源，剖析FastGPTquoteMaxToken与limit配比、quoteList空数组阻断策略，详解引用来源与溯源参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园游戏活动组织, 授权访问与对外服务, FastGPT引用溯源, quoteList, quoteMaxToken
 ---
 
 # 幼儿园游戏活动组织的授权访问与对外服务：引用来源与溯源

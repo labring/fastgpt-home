@@ -3,10 +3,11 @@ title: 研究生培养过程管理的部署运维与应用交接：引用来源�
 slug: /zh/industry/education-d010-c025-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜引用溯源·运维交接
-meta_description: 围绕研究生培养过程管理的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生培养过程管理部署运维应用交接：FastGPT引用溯源
+meta_description: 聚焦培养计划变更、开题与中期节点单据的引用溯源部署，剖析FastGPTquoteList空数组阻断、quoteMaxToken与limit配比及私有化集成边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 部署运维与应用交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 研究生培养过程管理的部署运维与应用交接：引用来源与溯源

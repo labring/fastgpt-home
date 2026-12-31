@@ -3,10 +3,11 @@ title: 职业培训补贴申领的材料起草与责任交接：分享与嵌入
 slug: /zh/industry/education-d004-c037-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 职业培训补贴申领｜分享嵌入·起草交接
-meta_description: 围绕职业培训补贴申领的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合培训开班备案、签到记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业培训补贴申领材料起草责任交接：FastGPT分享与嵌入
+meta_description: 聚焦开班备案、签到记录与补贴申请表跨表核验冲突，剖析FastGPT免登录分享与嵌入的QPM限流、身份回调及原文暴露风险，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业培训补贴申领, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 职业培训补贴申领的材料起草与责任交接：分享与嵌入

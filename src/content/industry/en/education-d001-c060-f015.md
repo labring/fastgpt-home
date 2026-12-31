@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Project Annual Progress and Accepta
 slug: /en/industry/education-d001-c060-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Retrieval | Evidence
-meta_description: Research Progress: review retrieval for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval for Research Acceptance Evidence
+meta_description: Heterogeneous field conflicts, hybrid recall, RRF merging, and quote budget trimming in FastGPT knowledge base retrieval for research project acceptance.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Research Project Progress and Acceptance Evidence, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Project Annual Progress and Acceptance: Find Supporting Evidence

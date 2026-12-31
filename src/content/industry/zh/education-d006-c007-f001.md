@@ -3,10 +3,11 @@ title: 中小学学籍建立与异动的进度记录与统计核对：HTTP 接�
 slug: /zh/industry/education-d006-c007-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学学籍建立与异动｜接口调用·进度核对
-meta_description: 围绕中小学学籍建立与异动的进度记录与统计核对，说明HTTP 接口与外部系统的配置前提与核对动作，结合学籍档案、转学申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学学籍建立与：HTTP接口集成实操
+meta_description: 聚焦学籍档案、转学申请与毕业生名册的跨系统核对，剖析FastGPT HTTP节点在Authorization鉴权、分页拉取与假成功识别中的参数权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学学籍建立与异动, 进度记录与统计核对, FastGPTHTTP接口集成, responseData, variables
 ---
 
 # 中小学学籍建立与异动的进度记录与统计核对：HTTP 接口

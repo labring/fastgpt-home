@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的业务依据查询：重排与混合检�
 slug: /zh/industry/education-d001-c051-f018
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜重排检索·依据查询
-meta_description: 围绕普通高考报名资格审核的业务依据查询，说明重排与混合检索的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 普通高考报名资格审核业务依据查询：FastGPT混合检索重排
+meta_description: 围绕普通高考报名资格审核业务依据查询核心单据与跨表冲突，剖析FastGPT在similarity与searchMode上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 业务依据查询, FastGPT混合检索重排, similarity, searchMode
 ---
 
 # 普通高考报名资格审核的业务依据查询：重排与混合检索

@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Exam Organization and Misconduct Handling: Tra
 slug: /en/industry/education-d006-c039-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Tool Calls | Progress
-meta_description: Exam Administration: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Invocation for Exam Violation Records
+meta_description: Heterogeneous exam document parsing, FastGPT tool-call parameter constraints, sandbox plugin quotas, and runtime log verification for violation-handling.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Operations and Violation Handling, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Exam Organization and Misconduct Handling: Track Progress and Check Statistics

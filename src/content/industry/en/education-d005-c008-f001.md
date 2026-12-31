@@ -3,10 +3,11 @@ title: HTTP Integrations for School Admissions and Enrollment Organization: Main
 slug: /en/industry/education-d005-c008-f001
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | HTTP | Versions
-meta_description: School Admissions: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Enrollment Document Versioning
+meta_description: FastGPT payload conflicts in enrollment plans and admission rosters, HTTP node variable binding and transaction boundaries, interface constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Document Versioning, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for School Admissions and Enrollment Organization: Maintain Document Versions and Changes

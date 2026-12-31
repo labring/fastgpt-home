@@ -3,10 +3,11 @@ title: Sharing and Embedding for Exam Organization and Misconduct Handling: Mana
 slug: /en/industry/education-d008-c039-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Sharing & Embeds | Access
-meta_description: Exam Administration: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share & Web Embed for Exam Operations and Violation
+meta_description: FastGPT sharing and embedding for exam operations: cross-source field conflicts, shareId/customUid/detail trade-offs, short-redirect isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Operations and Violation Handling, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Exam Organization and Misconduct Handling: Manage Authorized Access and External Services

@@ -3,10 +3,11 @@ title: 成人高考报名与录取管理的资料版本与变更维护：定时�
 slug: /zh/industry/education-d005-c055-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 成人高考报名与录取管理｜任务触发·版本维护
-meta_description: 围绕成人高考报名与录取管理的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合成人高考报名表、照顾加分材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT成人高考报名与录取管理：资料版本变更定时工作流
+meta_description: 聚焦成人高考报名表、加分材料与录取名册的版本变更，拆解FastGPT定时触发链路中variables批次游标、toolChoice直出与responseData核验的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成人高考报名与录取管理, 资料版本与变更维护, FastGPT定时工作流, toolChoice, responseData
 ---
 
 # 成人高考报名与录取管理的资料版本与变更维护：定时任务与自动化

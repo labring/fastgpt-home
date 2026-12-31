@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Exam Question Setting and Grading: Tr
 slug: /en/industry/education-d007-c011-f015
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Retrieval | Review
-meta_description: School Exams: review retrieval for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval Architecture for Exam Anomaly Traceability
+meta_description: Covers FastGPT rag retrieval for K-12 Exam Authoring and Grading, detailing searchMode constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Exam Authoring and Grading, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Exam Question Setting and Grading: Trace Exceptions and Review Results

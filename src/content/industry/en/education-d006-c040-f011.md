@@ -3,10 +3,11 @@ title: Database Connections and Operations for New Employee Onboarding and Train
 slug: /en/industry/education-d006-c040-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Databases | Progress
-meta_description: Employee Onboarding: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Onboarding Training Data Architecture and Ops
+meta_description: Field conflicts across onboarding training documents, FastGPT metadata and pgvector constraints, connection pool sizing, and log-driven reconciliation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Training Progress Records and Statistical Reconciliation, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for New Employee Onboarding and Training: Track Progress and Check Statistics

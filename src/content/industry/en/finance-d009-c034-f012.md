@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c034-f012
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Medical Device
-meta_description: Model Integration and Configuration for Medical Device Research Report Retrieval
+meta_title: FastGPT Model Integration and Configuration for Medical
+meta_description: Production FastGPT architecture guide for medical device research retrieval: cross-source field conflict baselines, model gateway parameter constraints.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Medical Device Research Report Retrieval, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Medical Device Research Report Retrieval

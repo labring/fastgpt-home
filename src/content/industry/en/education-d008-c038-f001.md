@@ -3,10 +3,11 @@ title: HTTP Integrations for Continuing Education Training Hour Recognition: Man
 slug: /en/industry/education-d008-c038-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | HTTP | Access
-meta_description: Continuing Education: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interfaces for Credit Recognition
+meta_description: Field conflicts across credit recognition tables and learning certificates, FastGPT HTTP request node execution semantics, tenant-scoped Authorization.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing Education Credit Recognition, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Continuing Education Training Hour Recognition: Manage Authorized Access and External Services

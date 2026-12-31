@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c149-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 钢铁贸易收益率的对话日志与审计
-meta_description: 钢铁贸易收益率的对话日志与审计：钢铁贸易收益率的对话日志与审计，涵盖配置与验证建议
-keywords: 钢铁贸易、收益率与行情日报播报、对话日志与审计
+meta_title: 钢铁贸易收益率行情日报播报：FastGPT对话日志审计
+meta_description: 围绕钢厂价、港口成交、协会库存与海运运价等异构单据，拆解FastGPT对话审计接口分页、溯源标识与日志库共库权衡，给出报文核验及回归方法。
+keywords: FastGPT, 钢铁贸易, 收益率与行情日报播报, FastGPT对话日志审计, chatId, total
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

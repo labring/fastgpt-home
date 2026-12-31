@@ -3,10 +3,11 @@ title: Context and Token Budgets for Exam Organization and Misconduct Handling: 
 slug: /en/industry/education-d001-c039-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Context & Tokens | Evidence
-meta_description: Exam Administration: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context & Token Budget: Enterprise Architecture Guid
+meta_description: Token budgeting for exam-manual and violation-record retrieval in FastGPT: quoteMaxToken, maxContext, and maxResponse trade-offs, field alignment.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam-Administration and Violation-Record Evidence Retrieval in Fas, FastGPT Context & Token Budget, quoteMaxToken, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for Exam Organization and Misconduct Handling: Find Supporting Evidence

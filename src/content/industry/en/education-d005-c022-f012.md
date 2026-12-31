@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Student Awards, Financial Aid and Hards
 slug: /en/industry/education-d005-c022-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Parsing | Versions
-meta_description: Student Financial Aid: review parsing for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Aid Document Versioning
+meta_description: Field conflicts, scanned-seal PDFs, and version drift in student aid records: FastGPT parsing states, chunkSize and chunkSplitter trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Financial Aid and Hardship Determination, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Student Awards, Financial Aid and Hardship Assessment: Maintain Document Versions and Changes

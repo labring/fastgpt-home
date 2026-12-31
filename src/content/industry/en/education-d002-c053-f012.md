@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for College Admissions Health Examination O
 slug: /en/industry/education-d002-c053-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Parsing | Checks
-meta_description: Admissions Health Exams: review parsing for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Document Chunking for Cross-Document Reconciliation
+meta_description: Engineering guide to FastGPT parsing state transitions, chunking tradeoffs, index coverage gaps, and runtime verification for admissions physical.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Cross-Document Reconciliation in College Admissions Physical Exami, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for College Admissions Health Examination Organization: Compare Documents and Locate Differences

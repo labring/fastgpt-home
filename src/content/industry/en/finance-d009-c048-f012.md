@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c048-f012
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for City Commercial Bank
-meta_description: Model Access and Configuration for City Commercial Bank Research Report Retrieval
+meta_title: FastGPT Model Access and Configuration for City Commercial
+meta_description: Production FastGPT architecture guide for city commercial bank research retrieval, covering heterogeneous field conflict resolution, server-side model.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, City Commercial Bank Research Report Retrieval, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for City Commercial Bank Research Report Retrieval

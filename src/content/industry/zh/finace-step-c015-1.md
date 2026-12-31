@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c015-1
 page_type: 行业作业环节页
 article_section: 保险
 is_part_of: FastGPT 技术中心
-meta_title: 健康保险承保与理赔的从病历提取疾病、症状、检查和治疗时间线：哪一部分能交给系统
-meta_description: 健康保险承保与理赔的从病历提取疾病、症状、检查和治疗时间线：哪一部分能交给系统：健康保险承保与理赔的从病历提取疾病、症状、检查和治疗时间线：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 健康保险承保与理赔、保险、环节1
+meta_title: 健康险病历时间线提取的工作流编排边界与FastGPT参数权衡
+meta_description: 针对健康告知与病历诊断名称混用、跨页表头错位、印章遮挡日期等脏数据，拆解FastGPT DAG中variables类型契约与selectResult分支路由的工程约束。
+keywords: FastGPT, 健康保险承保与理赔, 从病历提取疾病、症状、检查和治疗时间线, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

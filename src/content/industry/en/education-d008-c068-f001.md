@@ -3,10 +3,11 @@ title: HTTP Integrations for Journal Review, Proofreading and Editorial Quality:
 slug: /en/industry/education-d008-c068-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | HTTP | Access
-meta_description: Journal Editing: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Journal Review Authorization Architecture
+meta_description: Field conflicts and false-success payloads across three-stage review slips, proofs, and editorial quality checks; FastGPT HTTP node constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Three-Stage Review and Editorial Quality Interfaces, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Journal Review, Proofreading and Editorial Quality: Manage Authorized Access and External Services

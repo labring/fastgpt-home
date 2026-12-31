@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的异常追溯与人工复核：HTTP 接口
 slug: /zh/industry/education-d007-c066-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜接口调用·异常追溯
-meta_description: 围绕学术期刊来稿初审的异常追溯与人工复核，说明HTTP 接口与外部系统的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术期刊来稿初审：异常追溯人工HTTP接口集成
+meta_description: 针对期刊来稿初审中栏目范围判定、作者基金核查与查重报告比对，剖析FastGPT工作流HTTP节点在variables绑定，详解HTTP 接口与外部系统参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 异常追溯与人工复核, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 学术期刊来稿初审的异常追溯与人工复核：HTTP 接口

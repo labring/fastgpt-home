@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Peer Review Organization: Track Progress and
 slug: /en/industry/education-d006-c067-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Retrieval | Progress
-meta_description: Peer Review: review retrieval for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval Architecture for Peer Review Records
+meta_description: Covers FastGPT rag retrieval for Peer Review Records, detailing searchMode and usingReRank trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Records, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Peer Review Organization: Track Progress and Check Statistics

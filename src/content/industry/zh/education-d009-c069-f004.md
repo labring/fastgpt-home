@@ -3,10 +3,11 @@ title: 期刊出版许可与年度核验的多语资料与术语处理：向量�
 slug: /zh/industry/education-d009-c069-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊出版许可与年度核验｜向量索引·多语术语
-meta_description: 围绕期刊出版许可与年度核验的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合期刊出版许可证、年度核验表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊出版许可与年度核验：多语资料术语向量索引
+meta_description: 聚焦许可证与年度核验表跨源核对，拆解FastGPT分块粒度与多向量映射权衡，给出索引重建窗口期盲区与日志排障的实测验证路径，详解向量模型与索引参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊出版许可与年度核验, 多语资料与术语处理, FastGPT向量索引, defaultToken, MONGODB_URI
 ---
 
 # 期刊出版许可与年度核验的多语资料与术语处理：向量模型与索引

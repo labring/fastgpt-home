@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Compulsory Education Dropout Prevention: Man
 slug: /en/industry/education-d008-c009-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Retrieval | Access
-meta_description: Dropout Prevention: review retrieval for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Dropout Prevention Knowledge Bases
+meta_description: Engineering guide for FastGPT knowledge base retrieval in dropout prevention: field conflicts, searchMode and budget trade-offs, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout Prevention, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Compulsory Education Dropout Prevention: Manage Authorized Access and External Services

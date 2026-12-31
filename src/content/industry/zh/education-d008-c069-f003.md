@@ -3,10 +3,11 @@ title: 期刊出版许可与年度核验的授权访问与对外服务：分享�
 slug: /zh/industry/education-d008-c069-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊出版许可与年度核验｜分享嵌入·授权访问
-meta_description: 围绕期刊出版许可与年度核验的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合期刊出版许可证、年度核验表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 期刊出版许可核验的分享嵌入：FastGPT授权访问与防泄密
+meta_description: 针对期刊出版许可证与年度核验表的多源异构核对，剖析FastGPT分享嵌入中shareId、customUid，拆解shareId与customUid参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊出版许可与年度核验, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 期刊出版许可与年度核验的授权访问与对外服务：分享与嵌入

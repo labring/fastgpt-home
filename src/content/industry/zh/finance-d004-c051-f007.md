@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d004-c051-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 处罚案例合规的工作流编排
-meta_description: 处罚案例合规的工作流编排：处罚案例合规的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 处罚案例、合规与内部制度问答、工作流编排
+meta_title: 处罚案例合规内部制度问答：FastGPT工作流编排
+meta_description: 围绕监管通报、处罚决定书、内部记录与制度条款冲突，拆解FastGPT DAG编排、variables契约、交互挂起及日志排障验证。
+keywords: FastGPT, 处罚案例, 合规与内部制度问答, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

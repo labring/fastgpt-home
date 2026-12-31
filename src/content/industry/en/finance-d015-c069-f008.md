@@ -4,11 +4,12 @@ slug: /en/industry/finance-d015-c069-f008
 page_type: Industry scenario page
 article_section: Risk Control and Credit Document Review
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Collateral Material Risk
-meta_description: Tool Calling and Plugins for Collateral Material Risk Control
+meta_title: FastGPT Tool Calling and Plugin Architecture
+meta_description: Production-grade FastGPT architecture guide for collateral risk control workflows: covers unstructured field conflicts, tool node execution chains.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Collateral Risk Control, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Collateral Material Risk Control

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c122-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 股份制银行财报分析的工作流编排
-meta_description: 股份制银行财报分析的工作流编排：股份制银行财报分析的工作流编排，涵盖配置与验证建议
-keywords: 股份制银行、财报分析与报告生成、工作流编排
+meta_title: 股份制银行财报分析报告生成：FastGPT工作流编排
+meta_description: 围绕研报、监管文件、行情表与同业报告，解析跨页表头、印章遮挡、条款版本和时间戳冲突，结合FastGPT DAG状态契约、人工分支与日志回归给出落地方案。
+keywords: FastGPT, 股份制银行, 财报分析与报告生成, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

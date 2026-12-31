@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的业务依据查询：文档解析�
 slug: /zh/industry/education-d001-c029-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜文档解析·依据查询
-meta_description: 围绕职业院校人才培养方案制定的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校人才培养：文档解析分块实操
+meta_description: 针对人才培养方案、课程标准与岗位能力分析表的跨页表格与扫描印章解析，剖析FastGPT分块参数与三态索引流转的制约关系，给出日志定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 职业院校人才培养方案制定的业务依据查询：文档解析与分块

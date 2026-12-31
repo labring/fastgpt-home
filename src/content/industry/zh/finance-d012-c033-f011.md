@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c033-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化纤营销内容的文档解析与分块
-meta_description: 化纤营销内容的文档解析与分块：化纤营销内容的文档解析与分块，涵盖配置与验证建议。
-keywords: 化纤、营销内容与获客、文档解析与分块
+meta_title: 化纤营销内容获客：FastGPT文档解析分块
+meta_description: 围绕涤纶报价单、协会统计、研报长表与库存CSV，拆解跨源税口径、规格混排、断表与时区错位，结合FastGPT分块参数权衡与三态索引排障验证。
+keywords: FastGPT, 化纤, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

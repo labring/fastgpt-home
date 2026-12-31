@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c052-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 多元控股营销内容的文档解析与分块
-meta_description: 多元控股营销内容的文档解析与分块：多元控股营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 多元控股、营销内容与获客、文档解析与分块
+meta_title: 多元控股营销内容获客：FastGPT文档解析分块
+meta_description: 围绕子公司财报、合并报表、监管批复与跨板块研报，拆解脏数据治理、FastGPT分块参数权衡、三态索引核验及线上排障回归路径，给出parsed与indexing工程约束与报文核验路径。
+keywords: FastGPT, 多元控股, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

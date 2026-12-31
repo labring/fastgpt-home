@@ -3,10 +3,11 @@ title: 自费出国留学申请服务的问答受理与缺项补问：HTTP 接�
 slug: /zh/industry/education-d003-c046-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 自费出国留学申请服务｜接口调用·缺项补问
-meta_description: 围绕自费出国留学申请服务的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合留学服务合同、学校申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自费出国留学申请：HTTP接口集成实操
+meta_description: 聚焦留学服务合同、学校申请表与签证材料清单的跨单据核对冲突，拆解FastGPT工作流HTTP节点在variables绑定，详解HTTP 接口与外部系统参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自费出国留学申请服务, 问答受理与缺项补问, FastGPTHTTP接口集成, variables, customUid
 ---
 
 # 自费出国留学申请服务的问答受理与缺项补问：HTTP 接口

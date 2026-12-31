@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for School Admissions and Enrollmen
 slug: /en/industry/education-d006-c008-f007
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Chat Records | Progress
-meta_description: School Admissions: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for K-12 Admissions Enrollment
+meta_description: Cross-table field conflicts, chatId pagination, detail citation tracing, and MONGODB_URI log store isolation for K-12 admissions audit workflows on FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Admissions Enrollment, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for School Admissions and Enrollment Organization: Track Progress and Check Statistics

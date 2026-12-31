@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c151-f002
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Context and Token for Railway and Highway Investment
-meta_description: Context and Token for Railway and Highway Investment Research Knowledge Base Construction
+meta_title: FastGPT Context & Token Budget for Railway and Highway
+meta_description: Covers cross-source field misalignment, FastGPT token budget boundaries, field-level validation, and log-based troubleshooting for production railway.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Railway and Highway Investment Research Knowledge Bases, FastGPT Context & Token Budget, messages, maxContext, enterprise RAG
 ---
 
 # Context and Token for Railway and Highway Investment Research Knowledge Base Construction

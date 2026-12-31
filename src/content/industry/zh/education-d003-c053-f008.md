@@ -3,10 +3,11 @@ title: 高校招生体检组织的问答受理与缺项补问：工作流编排
 slug: /zh/industry/education-d003-c053-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜工作流·缺项补问
-meta_description: 围绕高校招生体检组织的问答受理与缺项补问，说明工作流编排的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校招生体检问答补问工作流编排与FastGPT参数契约
+meta_description: 剖析体检表、复检申请与受限专业告知的跨表冲突，详解FastGPT交互节点挂起恢复、selectResult分支路由与variables类型契约，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 问答受理与缺项补问, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 高校招生体检组织的问答受理与缺项补问：工作流编排

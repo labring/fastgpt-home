@@ -3,10 +3,11 @@ title: 幼儿园卫生保健与膳食管理的资料版本与变更维护：对�
 slug: /zh/industry/education-d005-c003-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园卫生保健与膳食管理｜会话记录·版本维护
-meta_description: 围绕幼儿园卫生保健与膳食管理的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合膳食食谱、食品留样记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园卫生保健与：对话日志审计实操
+meta_description: 聚焦膳食食谱、留样与消毒台账的跨单据核对冲突，拆解FastGPT对话审计接口按chatId分页拉取、total消息计数与responseChatItemId溯源快照的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园卫生保健与膳食管理, 资料版本与变更维护, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 幼儿园卫生保健与膳食管理的资料版本与变更维护：对话日志与审计

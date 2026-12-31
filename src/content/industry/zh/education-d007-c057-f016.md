@@ -3,10 +3,11 @@ title: 国家重点研发计划项目申报的异常追溯与人工复核：表�
 slug: /zh/industry/education-d007-c057-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 国家重点研发计划项目申报｜表单交互·异常追溯
-meta_description: 围绕国家重点研发计划项目申报的异常追溯与人工复核，说明表单与交互的配置前提与核对动作，结合项目申报书、预算申报书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国家重点研发计划：表单交互编排实操
+meta_description: 围绕国家重点研发计划项目申报异常追溯与人工复核核心单据与跨表冲突，结合formInput与formInputResult配置约束，拆解FastGPT私有化边界、报文排障与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国家重点研发计划项目申报, 异常追溯与人工复核, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 国家重点研发计划项目申报的异常追溯与人工复核：表单与交互

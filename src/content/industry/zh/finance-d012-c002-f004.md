@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c002-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专业服务营销内容的向量模型与索引
-meta_description: 专业服务营销内容的向量模型与索引：专业服务营销内容的向量模型与索引，涵盖配置与验证建议
-keywords: 专业服务、营销内容与获客、向量模型与索引
+meta_title: 专业服务营销内容获客：FastGPT向量索引
+meta_description: 围绕研报、监管披露、公告、调研纪要与数据库导出表，拆解FastGPT跨源口径冲突、分块粒度、多向量映射及模型切换盲区，给出日志核验与回归方法，详解向量模型与索引参数约束与日志核验路径。
+keywords: FastGPT, 专业服务, 营销内容与获客, FastGPT向量索引, MONGODB_URI, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

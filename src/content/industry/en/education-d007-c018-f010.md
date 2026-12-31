@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Undergraduate Curriculum Planning: 
 slug: /en/industry/education-d007-c018-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Citations | Review
-meta_description: Program Revision: review citations for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Curriculum Revision Tracing
+meta_description: Covers FastGPT citation traceability in enterprise workloads, detailing quoteList constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Anomaly Tracing, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Undergraduate Curriculum Planning: Trace Exceptions and Review Results

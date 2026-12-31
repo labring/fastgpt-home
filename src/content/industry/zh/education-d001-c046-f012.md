@@ -3,10 +3,11 @@ title: 自费出国留学申请服务的业务依据查询：文档解析与分�
 slug: /zh/industry/education-d001-c046-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 自费出国留学申请服务｜文档解析·依据查询
-meta_description: 围绕自费出国留学申请服务的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合留学服务合同、学校申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 自费留学申请文档解析与分块：FastGPT参数调优与排障
+meta_description: 针对留学服务合同、成绩单等非标单据，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的权衡，结合三态索引流转与日志核验。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自费出国留学申请服务, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 自费出国留学申请服务的业务依据查询：文档解析与分块

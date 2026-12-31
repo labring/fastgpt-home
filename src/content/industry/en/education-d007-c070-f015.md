@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Academic Journal Business Partnerships: Trac
 slug: /en/industry/education-d007-c070-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Retrieval | Review
-meta_description: Journal Partnerships: review retrieval for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Journal Compliance Review
+meta_description: FastGPT field-level retrieval design for journal cooperative-operation audits: cross-source conflicts, multi-channel recall, rerank budgets, quote truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Cooperative-Operation Compliance Review, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Academic Journal Business Partnerships: Trace Exceptions and Review Results

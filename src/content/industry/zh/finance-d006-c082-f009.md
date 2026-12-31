@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c082-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水产养殖投研知识库建设的引用来源与溯源
-meta_description: 水产养殖投研知识库建设的引用来源与溯源：水产养殖投研知识库建设的引用来源与溯源，涵盖配置与验证建议
-keywords: 水产养殖、投研知识库建设与治理、引用来源与溯源
+meta_title: 水产养殖投研知识库建设治理：FastGPT引用溯源
+meta_description: 围绕监测记录、投喂日志、苗种繁育与病害档案，梳理单位口径、时间戳、标准条款冲突下的 FastGPT 引用链路、参数权衡、空引用阻断及报文核验方法。
+keywords: FastGPT, 水产养殖, 投研知识库建设与治理, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

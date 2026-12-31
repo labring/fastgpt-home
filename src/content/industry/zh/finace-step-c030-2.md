@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c030-2
 page_type: 行业作业环节页
 article_section: 保险
 is_part_of: FastGPT 技术中心
-meta_title: 工程保险承保与理赔的随工程阶段核对保险标的、风险暴露：哪一部分能交给系统
-meta_description: 工程保险承保与理赔的随工程阶段核对保险标的、风险暴露：哪一部分能交给系统：工程保险承保与理赔的随工程阶段核对保险标的、风险暴露：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 工程保险承保与理赔、保险、环节2
+meta_title: FastGPT工程保险承保与理赔：随工程阶段核工作流编排
+meta_description: 围绕工程保险承保与理赔随工程阶段核对保险标的、单据冲突，剖析FastGPT 工作流编排参数权衡与日志报文核验路径，覆盖私有化权限边界与负向样本回归验证闭环。
+keywords: FastGPT, 工程保险承保与理赔, 随工程阶段核对保险标的、风险暴露, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

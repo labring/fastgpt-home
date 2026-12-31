@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Research Project Annual Progress 
 slug: /en/industry/education-d009-c060-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Conversation | Multilingual
-meta_description: Research Progress: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue for Grant Acceptance Materials
+meta_description: Field conflicts and OCR noise across grant progress and acceptance documents: FastGPT chatId derivation, variables pinning, memory truncation limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Grant Progress and Acceptance Materials, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Research Project Annual Progress and Acceptance: Handle Multilingual Materials and Terminology

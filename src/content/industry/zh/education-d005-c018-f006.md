@@ -3,10 +3,11 @@ title: 本科培养方案修订的资料版本与变更维护：定时任务与�
 slug: /zh/industry/education-d005-c018-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 本科培养方案修订｜任务触发·版本维护
-meta_description: 围绕本科培养方案修订的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合培养方案、课程大纲确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科培养方案修订资料版本变更维护：FastGPT定时工作流
+meta_description: 聚焦培养方案修订中课程矩阵与学分结构表的跨表冲突，剖析FastGPT定时触发与工具终止链路的参数权衡，给出批次幂等与日志核验的排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科培养方案修订, 资料版本与变更维护, FastGPT定时工作流, toolChoice, responseData
 ---
 
 # 本科培养方案修订的资料版本与变更维护：定时任务与自动化

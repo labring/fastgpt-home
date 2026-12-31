@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Self-Funded Study Abroad Application Servic
 slug: /en/industry/education-d005-c046-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Vector Indexes | Versions
-meta_description: Study Abroad Services: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Versioned Application Documents
+meta_description: Field conflicts and temporal drift across study abroad documents erode vector index granularity. FastGPT queue, pgvector mapping, and rebuild-window checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Funded Study Abroad Application Services, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Self-Funded Study Abroad Application Services: Maintain Document Versions and Changes

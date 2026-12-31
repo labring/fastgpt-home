@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c088-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 油服工程研报检索的多轮对话与提示词
-meta_description: 油服工程研报检索的多轮对话与提示词：油服工程研报检索的多轮对话与提示词，涵盖配置与验证建议
-keywords: 油服工程、研报检索与问答、多轮对话与提示词
+meta_title: 油服工程研报检索问答：FastGPT多轮对话编排
+meta_description: 围绕钻井压裂文档、油气藏评估与行业标准的跨源冲突，拆解FastGPT记忆截取、变量固化与提示词装配权衡，给出日志报文核验及回归验证路径。
+keywords: FastGPT, 油服工程, 研报检索与问答, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

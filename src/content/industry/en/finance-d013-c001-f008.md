@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c001-f008
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for IT Services Financing Daily
-meta_description: Tool Calling and Plugins for IT Services Financing Daily Reports
+meta_title: FastGPT Tool Call and Plugin Architecture for IT Service
+meta_description: Production guide for FastGPT tool nodes, plugin triggers, sandbox boundaries, and regression checks for IT service financing daily report workflows.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, IT Service Financing Daily Report Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for IT Services Financing Daily Reports

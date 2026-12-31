@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Student Discipline and Appeals:
 slug: /en/industry/education-d010-c023-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Chat Records | Operations
-meta_description: Student Appeals: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Chat Log Auditing for Student Disciplinary
+meta_description: Engineering guide for FastGPT conversation audit in student disciplinary appeals: cross-source field conflicts, pagination constraints, log DB isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Processing, FastGPT Chat Log Auditing, chatId, total, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Student Discipline and Appeals: Coordinate Operations and Application Handover

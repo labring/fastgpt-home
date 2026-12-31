@@ -3,10 +3,11 @@ title: 学术期刊经营合作管理的进度记录与统计核对：工作流�
 slug: /zh/industry/education-d006-c070-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊经营合作管理｜工作流·进度核对
-meta_description: 围绕学术期刊经营合作管理的进度记录与统计核对，说明工作流编排的配置前提与核对动作，结合经营合作协议、广告审查表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术期刊经营合作管理：进度记录统计工作流编排
+meta_description: 拆解经营合作协议、广告审查表与合规自查报告的跨表冲突，剖析FastGPT工作流编排中selectResult分支路由与variables类型契约的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊经营合作管理, 进度记录与统计核对, FastGPT工作流编排, formInputResult, variables
 ---
 
 # 学术期刊经营合作管理的进度记录与统计核对：工作流编排

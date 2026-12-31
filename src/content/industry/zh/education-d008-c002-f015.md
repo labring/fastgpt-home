@@ -3,10 +3,11 @@ title: 幼儿园游戏活动组织的授权访问与对外服务：知识库检�
 slug: /zh/industry/education-d008-c002-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园游戏活动组织｜知识检索·授权访问
-meta_description: 围绕幼儿园游戏活动组织的授权访问与对外服务，说明知识库检索与召回的配置前提与核对动作，结合游戏观察记录、区域活动计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园游戏活动组织授权访问对外服务：FastGPT知识库召回
+meta_description: 聚焦游戏观察记录、区域活动计划等单据的检索召回难题，剖析FastGPT多路召回与重排参数权衡，提供日志级排障与回归验证方法，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园游戏活动组织, 授权访问与对外服务, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 幼儿园游戏活动组织的授权访问与对外服务：知识库检索与召回

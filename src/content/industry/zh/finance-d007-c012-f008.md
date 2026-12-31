@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c012-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 住宅开发收益率的工具调用与插件
-meta_description: 住宅开发收益率的工具调用与插件：住宅开发收益率的工具调用与插件，涵盖配置与验证建议
-keywords: 住宅开发、收益率与行情日报播报、工具调用与插件
+meta_title: 住宅开发收益率行情日报播报：FastGPT工具调用插件
+meta_description: 围绕土地公告、规划文件、施工日志与备案数据的跨表冲突，拆解FastGPT工具节点functionCall触发、必填追问、动态鉴权与沙盒边界，并给出日志排障与回归核验方法。
+keywords: FastGPT, 住宅开发, 收益率与行情日报播报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

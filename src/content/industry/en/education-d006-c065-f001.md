@@ -3,10 +3,11 @@ title: HTTP Integrations for Laboratory Hazardous Chemical Purchasing and Record
 slug: /en/industry/education-d006-c065-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | HTTP | Progress
-meta_description: Lab Chemicals: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Chemical Procurement Ledger Integration
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Hazardous Chemical Procurement and Ledger Reconciliation, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Laboratory Hazardous Chemical Purchasing and Records: Track Progress and Check Statistics

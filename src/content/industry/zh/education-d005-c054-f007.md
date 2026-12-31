@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的资料版本与变更维护：对话�
 slug: /zh/industry/education-d005-c054-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜会话记录·版本维护
-meta_description: 围绕自学考试考籍与毕业审核的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 自学考试毕业审核对话日志审计：FastGPT参数权衡与排障
+meta_description: 自考毕业审核涉及考籍档案、课程合格证与论文成绩多源核对，FastGPT对话审计接口以chatId分页拉取消息明细，total计量消息条目，有别于会话数，detail控制引用溯源。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 资料版本与变更维护, FastGPT对话日志审计, chatId, total
 ---
 
 # 自学考试考籍与毕业审核的资料版本与变更维护：对话日志与审计

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c095-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 热力融资日报的文档解析与分块
-meta_description: 热力融资日报的文档解析与分块：热力融资日报的文档解析与分块，涵盖配置与验证建议。
-keywords: 热力、融资日报、文档解析与分块
+meta_title: 热力融资日报：FastGPT文档解析分块
+meta_description: 围绕管网监测、能耗结算、监管台账与缴费记录，拆解跨页表头、印章遮挡、口径冲突及编码错位下的FastGPT解析链路、chunkSize与chunkSplitter权衡。
+keywords: FastGPT, 热力, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c025-f014
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Form and Interaction for Rural Commercial Bank Yield Data
-meta_description: Form and Interaction for Rural Commercial Bank Yield Data
+meta_title: FastGPT Form Architecture for Rural Bank Yield Reporting
+meta_description: Production FastGPT workflow design for rural commercial bank yield reporting, covering cross-source field conflict resolution, form state machine.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Rural Commercial Bank Yield Reporting, FastGPT Interactive Form Nodes, formInputResult, selectResult, enterprise RAG
 ---
 
 # Form and Interaction for Rural Commercial Bank Yield Data

@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Degree Awards and Certificate Inf
 slug: /en/industry/education-d004-c026-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Model Setup | Handover
-meta_description: Degree Certificates: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Access for Degree Reporting Pipelines
+meta_description: Covers FastGPT model configuration in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Award and Certificate Reporting, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Degree Awards and Certificate Information Reporting: Draft Materials and Hand Over Responsibilities

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Graduate Education Process Management: Manag
 slug: /en/industry/education-d008-c025-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Retrieval | Access
-meta_description: Graduate Education: review retrieval for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Graduate Training Records
+meta_description: Field conflicts and retrieval noise in graduate training documents, FastGPT multi-route recall parameter constraints, engineering verification of quoteList.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Process Management, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Graduate Education Process Management: Manage Authorized Access and External Services

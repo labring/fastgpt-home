@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Academic Journal Business Partn
 slug: /en/industry/education-d006-c070-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Chat Records | Progress
-meta_description: Journal Partnerships: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Chat Log Auditing for Academic Journal Cooperative
+meta_description: Engineering guide for FastGPT audit logging in journal operations: pagination semantics, traceability via responseChatItemId, and log database isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Cooperative Operations, FastGPT Chat Log Auditing, chatId, total, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Academic Journal Business Partnerships: Track Progress and Check Statistics

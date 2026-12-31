@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c036-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 半导体财报分析的工作流编排
-meta_description: 半导体财报分析的工作流编排：半导体财报分析的工作流编排，涵盖配置与验证建议。。。
-keywords: 半导体、财报分析与报告生成、工作流编排
+meta_title: 半导体财报分析报告生成：FastGPT工作流编排
+meta_description: 围绕工艺规范、EDA网表、供需报告与券商研报，拆解跨页表头、口径冲突和主体错配，结合FastGPT变量契约、交互分支与日志排障建立发布前回归。
+keywords: FastGPT, 半导体, 财报分析与报告生成, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

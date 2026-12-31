@@ -3,10 +3,11 @@ title: 幼儿园安全防护与应急演练的异常追溯与人工复核：工�
 slug: /zh/industry/education-d007-c005-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园安全防护与应急演练｜工作流·异常追溯
-meta_description: 围绕幼儿园安全防护与应急演练的异常追溯与人工复核，说明工作流编排的配置前提与核对动作，结合安全隐患排查表、应急预案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园安全防护异常追溯与人工复核的FastGPT工作流编排
+meta_description: 针对幼儿园安全隐患排查表、演练记录与门禁检查记录的多源异构冲突，剖析FastGPT工作流编排中variables类型契约，详解工作流编排参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园安全防护与应急演练, 异常追溯与人工复核, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 幼儿园安全防护与应急演练的异常追溯与人工复核：工作流编排

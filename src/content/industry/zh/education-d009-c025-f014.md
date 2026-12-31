@@ -3,10 +3,11 @@ title: 研究生培养过程管理的多语资料与术语处理：模型接入�
 slug: /zh/industry/education-d009-c025-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜模型配置·多语术语
-meta_description: 围绕研究生培养过程管理的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生培养多语术语处理：FastGPT模型接入与配置工程指南
+meta_description: 针对培养计划变更、开题报告与中期考核表的多语术语处理，剖析FastGPT五类模型职责绑定下maxContext、toolChoice与索引重建的工程制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 多语资料与术语处理, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 研究生培养过程管理的多语资料与术语处理：模型接入与配置

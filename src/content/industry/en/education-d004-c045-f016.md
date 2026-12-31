@@ -3,10 +3,11 @@ title: Forms and User Interaction for Off-Campus Training Registration and Compl
 slug: /en/industry/education-d004-c045-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Forms | Handover
-meta_description: Training Compliance: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Architecture for Compliance Filing
+meta_description: FastGPT formInput state machines, cross-table validation, HTTP verification nodes, timeout circuit breakers, and regression checks for compliance filing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Filing and Penalty Response, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Off-Campus Training Registration and Compliance: Draft Materials and Hand Over Responsibilities

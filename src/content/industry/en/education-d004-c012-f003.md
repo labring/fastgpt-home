@@ -3,10 +3,11 @@ title: Sharing and Embedding for District Teaching Research and Classroom Review
 slug: /en/industry/education-d004-c012-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Sharing & Embeds | Handover
-meta_description: Teaching Reviews: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links for Cross-School Lesson Review
+meta_description: Field drift across lesson observation records, FastGPT shareId and customUid boundaries, QPM throttling, short-redirect checks, and log-driven regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Cross-School Lesson Observation Material Handover, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for District Teaching Research and Classroom Reviews: Draft Materials and Hand Over Responsibilities

@@ -4,11 +4,12 @@ slug: /en/compare/report-section-drafts-vs-formatted-delivery
 page_type: matrix
 source: https://doc.fastgpt.io/guide/build/workflow/nodes/text_editor
 source_type: 深度场景内容
-meta_title: FastGPT Workflow: Section Draft vs Formatted Report
-meta_description: Compare FastGPT structured reporting and chapter-writing workflows, covering inputs, nodes, formatting, writeback, model setup, and maintenance duties.
+meta_title: FastGPT Section Draft vs Formatted Report Matrix
+meta_description: Compare FastGPT structured HTTP metric reporting routes with quoteList chapter-drafting workflows and external layout engines for business reports.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-matrix-10","article_id":"W22-matrix-10-en","language":"en","content_type":"matrix","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"report-section-drafts-vs-formatted-delivery","source_file":"决策矩阵-W22/英文/W22-matrix-10-en.md","sha256":"e0803108b4db57a9aa99abcd281bbcfa665c1ca77b3e0a241e4613db50b52cc1","meta_title":"FastGPT Workflow: Section Draft vs Formatted Report","meta_description":"Compare FastGPT structured reporting and chapter-writing workflows, covering inputs, nodes, formatting, writeback, model setup, and maintenance duties.","paired_zh_sha256":"634f1f53c54857fe64a4524c758fafbfe5afc7398dc22b46670ed9e2cbe6a8f3"},"editorial_notes":["**Source**: \"Workflow Section Draft Generation vs. Formatted Final Business Report Delivery Matrix\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, report generation workflow, section draft automation, formatted business report, HTTP responseData, quoteList
 ---
 
 # Workflow Section Draft Generation vs. Formatted Final Business Report Delivery Matrix

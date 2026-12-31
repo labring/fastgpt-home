@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的部署运维与应用交接：部署与�
 slug: /zh/industry/education-d010-c030-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜部署升级·运维交接
-meta_description: 围绕职业学校学生实习管理的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业学校实习管理部署升级：FastGPT镜像编排与迁移排障
+meta_description: 聚焦实习协议、日志与考核表跨源核对痛点，剖析FastGPT私有化集群升级中主服务、Pro、插件与OpenSandbox版本对齐，详解部署与升级参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 部署运维与应用交接, FastGPT私有部署升级, MONGODB_URI, OpenSandbox
 ---
 
 # 职业学校学生实习管理的部署运维与应用交接：部署与升级

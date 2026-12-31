@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c140-f011
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Funding Source KYC
-meta_description: Document Parsing and Chunking for Funding Source KYC
+meta_title: FastGPT Document Parsing for Source-of-Funds KYC
+meta_description: Production guide to FastGPT server-side parsing, three-state indexing, chunk parameter tuning, and runtime verification for cross-format source-of-funds.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Source-of-Funds KYC Workflows, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Funding Source KYC

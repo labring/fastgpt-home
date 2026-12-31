@@ -4,11 +4,12 @@ slug: /en/industry/finance-d003-c078-f011
 page_type: Industry scenario page
 article_section: Insurance Claim First-Level Review
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Pre-existing Condition
-meta_description: Document Parsing and Chunking for Pre-existing Condition Determination in Insurance Claim Initial Review
+meta_title: FastGPT Document Parsing for Insurance Claims Initial Review
+meta_description: Production guide for FastGPT document parsing, chunking, and state indexing for insurance pre-existing condition determination, covering field alignment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Pre-Existing Condition Determination in Insurance Claims Initial, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Pre-existing Condition Determination in Insurance Claim Initial Review

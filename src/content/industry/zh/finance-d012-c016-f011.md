@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c016-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光伏营销内容的文档解析与分块
-meta_description: 光伏营销内容的文档解析与分块：光伏营销内容的文档解析与分块，涵盖配置与验证建议。
-keywords: 光伏、营销内容与获客、文档解析与分块
+meta_title: 光伏营销内容获客：FastGPT文档解析分块
+meta_description: 面向光伏投研、核保与组件评估场景，拆解研报截图、跨页财报表、政策版本与监测时序的解析分块策略，权衡FastGPT参数并给出日志核验路径。
+keywords: FastGPT, 光伏, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

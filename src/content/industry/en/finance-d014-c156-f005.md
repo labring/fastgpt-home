@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c156-f005
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompting for Black Home Appliance
-meta_description: Multi-turn Dialogue and Prompting for Black Home Appliance Financial Report Analysis
+meta_title: Multi-Turn Context Contamination Controls for FastGPT
+meta_description: Engineering guide to FastGPT context contamination, memory truncation, variable boundaries, runtime verification, and regression testing for black goods.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, FastGPT Black Goods Financial Report Analysis, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompting for Black Home Appliance Financial Report Analysis

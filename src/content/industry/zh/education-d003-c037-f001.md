@@ -3,10 +3,11 @@ title: 职业培训补贴申领的问答受理与缺项补问：HTTP 接口
 slug: /zh/industry/education-d003-c037-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 职业培训补贴申领｜接口调用·缺项补问
-meta_description: 围绕职业培训补贴申领的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合培训开班备案、签到记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业培训补贴申领：问答受理缺项HTTP接口集成
+meta_description: 聚焦培训开班备案、签到记录与补贴申请表的多源核对，拆解FastGPT工作流HTTP节点在Bearer鉴权、variables绑定与responseData解析上的参数权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业培训补贴申领, 问答受理与缺项补问, FastGPTHTTP接口集成, variables, Content-Type
 ---
 
 # 职业培训补贴申领的问答受理与缺项补问：HTTP 接口

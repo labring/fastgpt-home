@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c146-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通用设备营销内容的模型接入与配置
-meta_description: 通用设备营销内容的模型接入与配置：通用设备营销内容的模型接入与配置，涵盖配置与验证建议
-keywords: 通用设备、营销内容与获客、模型接入与配置
+meta_title: 通用设备营销内容获客：FastGPT模型接入配置
+meta_description: 围绕设备产品文档、运维日志、专利文献、扫描报价单与跨页行业报告，拆解FastGPT五类模型绑定、上下文参数、函数调用兼容、计费核算及故障回归验证。
+keywords: FastGPT, 通用设备, 营销内容与获客, FastGPT模型接入配置, maxContext, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

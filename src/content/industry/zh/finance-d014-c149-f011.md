@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c149-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 钢铁贸易财报分析的文档解析与分块
-meta_description: 钢铁贸易财报分析的文档解析与分块：钢铁贸易财报分析的文档解析与分块，涵盖配置与验证建议
-keywords: 钢铁贸易、财报分析与报告生成、文档解析与分块
+meta_title: 钢铁贸易财报分析文档解析与分块：FastGPT参数权衡与排障
+meta_description: 聚焦钢铁贸易财报分析中出厂价台账、港口现货记录等非标单据的解析分块痛点，拆解FastGPT的chunkSize与chunkSplitter权衡、三态索引流转及重建覆盖边界。
+keywords: FastGPT, 钢铁贸易, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

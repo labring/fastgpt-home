@@ -3,10 +3,11 @@ title: 中小学招生入学组织的部署运维与应用交接：引用来源�
 slug: /zh/industry/education-d010-c008-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜引用溯源·运维交接
-meta_description: 围绕中小学招生入学组织的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学招生入学组织部署运维应用交接：FastGPT引用溯源
+meta_description: 聚焦招生方案与录取名单的引用溯源难题，剖析FastGPT的quoteMaxToken与limit配比、空引用阻断策略，并给出日志核验与回归验证的工程路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 部署运维与应用交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 中小学招生入学组织的部署运维与应用交接：引用来源与溯源

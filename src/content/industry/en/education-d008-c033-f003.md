@@ -3,10 +3,11 @@ title: Sharing and Embedding for Vocational College Skills Competition Organizat
 slug: /en/industry/education-d008-c033-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Sharing & Embeds | Access
-meta_description: Skills Competitions: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links for Competition Documents
+meta_description: Field-level version anchoring, shareId and customUid callback constraints, and short-redirect exposure controls for FastGPT share links serving competition.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Workflows, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Vocational College Skills Competition Organization: Manage Authorized Access and External Services

@@ -3,10 +3,11 @@ title: 企业销售产品培训的业务依据查询：上下文与 token
 slug: /zh/industry/education-d001-c042-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 企业销售产品培训｜上下文·依据查询
-meta_description: 围绕企业销售产品培训的业务依据查询，说明上下文与 token的配置前提与核对动作，结合产品手册、销售话术确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业销售产品培训：上下文与Token实操
+meta_description: 销售产品培训依据查询面临手册跨页条款、话术版本分叉与题库时序差，FastGPT的quoteMaxToken与maxContext额度博弈易致引用截断。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业销售产品培训, 业务依据查询, FastGPT上下文与Token, quoteMaxToken, messages
 ---
 
 # 企业销售产品培训的业务依据查询：上下文与 token

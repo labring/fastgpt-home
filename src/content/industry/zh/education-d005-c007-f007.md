@@ -3,10 +3,11 @@ title: 中小学学籍建立与异动的资料版本与变更维护：对话日�
 slug: /zh/industry/education-d005-c007-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学学籍建立与异动｜会话记录·版本维护
-meta_description: 围绕中小学学籍建立与异动的资料版本与变更维护，说明对话日志与审计的配置前提与核对动作，结合学籍档案、转学申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学学籍建立与异动：资料版本变更对话日志审计
+meta_description: 聚焦学籍档案、转学申请等单据的版本变更与审计，剖析FastGPT对话日志接口中chatId、responseChatItemId、detail等参数在私有化部署下的权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学学籍建立与异动, 资料版本与变更维护, FastGPT对话日志审计, chatId, responseChatItemId
 ---
 
 # 中小学学籍建立与异动的资料版本与变更维护：对话日志与审计

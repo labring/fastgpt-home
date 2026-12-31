@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c031-f015
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Chemical Pharmaceutical
-meta_description: Deployment and Upgrade for Chemical Pharmaceutical Marketing Content
+meta_title: FastGPT Deployment and Upgrade Guide for Pharmaceutical
+meta_description: Production-grade FastGPT architecture guidance for pharmaceutical marketing content: covers heterogeneous document conflict resolution, air-gapped cluster.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Pharmaceutical Marketing Content Workflows, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Chemical Pharmaceutical Marketing Content

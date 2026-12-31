@@ -3,10 +3,11 @@ title: Sharing and Embedding for Research Ethics Review: Manage Authorized Acces
 slug: /en/industry/education-d008-c062-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Sharing & Embeds | Access
-meta_description: Research Ethics: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Sharing and Embedding for Ethics Review Records
+meta_description: Field conflicts across ethics review documents and their impact on FastGPT share and embed links: parameter constraints, QPM isolation, identity callbacks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Research Ethics Review: Manage Authorized Access and External Services

@@ -3,10 +3,11 @@ title: HTTP Integrations for Journal Publication Licensing and Annual Verificati
 slug: /en/industry/education-d005-c069-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | HTTP | Versions
-meta_description: Journal Licensing: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface Architecture for Journal Publishing
+meta_description: Field-level conflict propagation across journal license and annual verification records, FastGPT HTTP node auth and pagination constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing License and Annual Verification Material, FastGPT HTTP API Integration, customUid, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Journal Publication Licensing and Annual Verification: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Grade Entry and Credit Recognition:
 slug: /en/industry/education-d004-c020-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Citations | Handover
-meta_description: Grades and Credits: review citations for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Grade and Credit Records
+meta_description: Covers FastGPT citation traceability in enterprise workloads, detailing quoteList constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition Workflows, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Grade Entry and Credit Recognition: Draft Materials and Hand Over Responsibilities

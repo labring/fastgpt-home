@@ -3,10 +3,11 @@ title: Workflow Orchestration for Student Discipline and Appeals: Handle Questio
 slug: /en/industry/education-d003-c023-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Workflows | Intake
-meta_description: Student Appeals: review workflows for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Appeal Intake Workflow: Gap Follow-Up Orchestration
+meta_description: Field conflicts and procedural gaps across appeal documents, FastGPT DAG suspension state, variable contracts, branch routing, and log-level regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Disciplinary Appeal Intake and Procedural Gap Follow-Up, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Student Discipline and Appeals: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: 实验室危化品采购与台账的授权访问与对外服务：表单�
 slug: /zh/industry/education-d008-c065-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 实验室危化品采购与台账｜表单交互·授权访问
-meta_description: 围绕实验室危化品采购与台账的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合危化品采购申请、领用登记确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT实验室危化品采购：表单交互编排实操
+meta_description: 围绕实验室危化品采购与台账授权访问与对外服务核心单据与跨表冲突，剖析FastGPT在formInput与formInputResult上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 实验室危化品采购与台账, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 实验室危化品采购与台账的授权访问与对外服务：表单与交互

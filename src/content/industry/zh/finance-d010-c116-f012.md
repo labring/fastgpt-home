@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d010-c116-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 竞对报价竞价的模型接入与配置
-meta_description: 竞对报价竞价的模型接入与配置：竞对报价竞价的模型接入与配置，涵盖配置与验证建议。
-keywords: 竞对报价、竞价与投标报告、模型接入与配置
+meta_title: 竞对报价竞价投标报告：FastGPT模型接入配置
+meta_description: 围绕招标公告、中标公示、分项报价与第三方接口，拆解跨页表头、主体别名、含税口径冲突下的FastGPT五类模型绑定、参数权衡、向量重建与日志排障验证。
+keywords: FastGPT, 竞对报价, 竞价与投标报告, FastGPT模型接入配置, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

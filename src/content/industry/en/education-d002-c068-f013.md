@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Journal Review, Proofreading and Edito
 slug: /en/industry/education-d002-c068-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Permissions | Checks
-meta_description: Journal Editing: review permissions for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RBAC Data Isolation for Journal Three-Stage Review
+meta_description: Field conflicts across review forms, proofs, and reference databases require source-tagged discrepancy localization; FastGPT team scoping, file-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Three-Stage Review and Proofreading Quality Control, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Journal Review, Proofreading and Editorial Quality: Compare Documents and Locate Differences

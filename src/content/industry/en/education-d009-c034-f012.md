@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Public Vocational Skills Level Assessme
 slug: /en/industry/education-d009-c034-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Parsing | Multilingual
-meta_description: Skills Certification: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Certification Corpora
+meta_description: Field conflicts and non-standard layouts in certification documents, FastGPT parsed-indexing-indexed state transitions, chunkSize and chunkSplitter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Certification Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Public Vocational Skills Level Assessment: Handle Multilingual Materials and Terminology

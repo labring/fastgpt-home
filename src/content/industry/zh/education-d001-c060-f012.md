@@ -3,10 +3,11 @@ title: 科研项目年度进展与验收的业务依据查询：文档解析与�
 slug: /zh/industry/education-d001-c060-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目年度进展与验收｜文档解析·依据查询
-meta_description: 围绕科研项目年度进展与验收的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合年度进展报告、中期检查材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目年度进展：文档解析分块实操
+meta_description: 针对年度进展报告、中期检查材料与验收报告的多源异构单据，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目年度进展与验收, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 科研项目年度进展与验收的业务依据查询：文档解析与分块

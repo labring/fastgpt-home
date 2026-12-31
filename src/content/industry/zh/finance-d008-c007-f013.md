@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c007-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 乳制品智能尽调报告的知识库检索与召回
-meta_description: 乳制品智能尽调报告的知识库检索与召回：乳制品智能尽调报告的知识库检索与召回，涵盖配置与验证建议
-keywords: 乳制品、智能尽调报告、知识库检索与召回
+meta_title: 乳制品智能尽调报告：FastGPT知识库召回
+meta_description: 覆盖产销月报、季度财报、质检报告、现货报价与零售监测，解析单位混用、批次错位及印章遮挡，结合FastGPT检索参数权衡、私有化权限边界与日志回归验证。
+keywords: FastGPT, 乳制品, 智能尽调报告, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

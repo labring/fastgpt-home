@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c104-f001
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Glass Industry
-meta_description: HTTP Interfaces and External Systems for Glass Industry Research Report Retrieval
+meta_title: FastGPT Glass Research Retrieval HTTP Architecture Guide
+meta_description: Production FastGPT architecture guide for glass research retrieval, covering cross-source data schema conflicts, workflow HTTP node execution boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Glass Research Retrieval HTTP Interfaces and, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Glass Industry Research Report Retrieval

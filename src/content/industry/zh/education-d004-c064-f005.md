@@ -3,10 +3,11 @@ title: 高校实验室安全分级分类的材料起草与责任交接：多轮�
 slug: /zh/industry/education-d004-c064-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 高校实验室安全分级分类｜多轮对话·起草交接
-meta_description: 围绕高校实验室安全分级分类的材料起草与责任交接，说明多轮对话与提示词的配置前提与核对动作，结合实验室分级分类表、危险源清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校实验室安全分：多轮对话编排实操
+meta_description: 针对实验室分级分类表与责任书交接中的危险源识别与责任人落实痛点，剖析FastGPT记忆轮数截取与variables固化主键的权衡，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校实验室安全分级分类, 材料起草与责任交接, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 高校实验室安全分级分类的材料起草与责任交接：多轮对话与提示词

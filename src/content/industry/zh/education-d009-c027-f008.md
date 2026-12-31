@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的多语资料与术语处理：�
 slug: /zh/industry/education-d009-c027-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜工作流·多语术语
-meta_description: 围绕高校就业签约与毕业去向统计的多语资料与术语处理，说明工作流编排的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校就业签约多语资料工作流编排：FastGPT参数契约与排障
+meta_description: 针对就业协议书与去向登记表的多语核验，剖析FastGPT工作流中variables类型契约、selectResult分支路由与responseData回写边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 多语资料与术语处理, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 高校就业签约与毕业去向统计的多语资料与术语处理：工作流编排

@@ -3,10 +3,11 @@ title: HTTP Integrations for Public Vocational Skills Level Assessment: Manage A
 slug: /en/industry/education-d008-c034-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | HTTP | Access
-meta_description: Skills Certification: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP API Integration for Vocational skills Level
+meta_description: Engineering guide for FastGPT HTTP request nodes in vocational certification: Bearer auth, offset pagination, business status validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Level Certification Social Evaluation, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Public Vocational Skills Level Assessment: Manage Authorized Access and External Services

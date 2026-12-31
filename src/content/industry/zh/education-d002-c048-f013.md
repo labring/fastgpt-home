@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的材料核对与差异定位：�
 slug: /zh/industry/education-d002-c048-f013
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜文件权限·材料核对
-meta_description: 围绕中外合作办学机构设立与年报的材料核对与差异定位，说明权限与数据隔离的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中外合作办学材料核对与差异定位：FastGPT权限隔离实战
+meta_description: 聚焦设立申请书与年报材料核对，剖析跨单据字段冲突与脏数据痛点，详解FastGPT基于teamId与tmbId的权限隔离机制及文件级过滤边界，提供日志排障与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 材料核对与差异定位, FastGPT权限数据隔离, teamId, tmbId
 ---
 
 # 中外合作办学机构设立与年报的材料核对与差异定位：权限隔离

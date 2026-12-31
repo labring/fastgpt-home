@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c099-f008
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Gas Intelligent Due Diligence
-meta_description: Tool Calling and Plugins for Gas Intelligent Due Diligence Reports
+meta_title: FastGPT Tool Calling for Gas Due Diligence Reports
+meta_description: Production architecture guide for FastGPT tool calling, MCP authentication, OpenSandbox execution, cross-source field conflict resolution.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Gas Intelligent Due Diligence Reports, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Gas Intelligent Due Diligence Reports

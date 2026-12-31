@@ -4,11 +4,12 @@ slug: /en/industry/finance-d005-c008-f008
 page_type: Industry scenario page
 article_section: Customer Service and Account Enquiries
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Trading Rules Customer Service
-meta_description: Tool Calling and Plugins for Trading Rules Customer Service
+meta_title: FastGPT Tool Calling for Trading Rule Customer Service
+meta_description: Covers heterogeneous trading rule document drift, FastGPT workflow tool invocation, dynamic auth variables, sandbox boundaries, and production verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Trading Rule Customer Service Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Trading Rules Customer Service

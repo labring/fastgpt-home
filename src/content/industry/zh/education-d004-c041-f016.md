@@ -3,10 +3,11 @@ title: 企业合规与安全培训的材料起草与责任交接：表单与交�
 slug: /zh/industry/education-d004-c041-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜表单交互·起草交接
-meta_description: 围绕企业合规与安全培训的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业合规与安全培训：材料起草责任表单交互编排
+meta_description: 针对合规培训课件与考试记录跨表冲突，剖析FastGPT表单节点formInput挂起恢复机制、formInputResult传递边界，及下游代码沙盒与HTTP查验的排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 企业合规与安全培训的材料起草与责任交接：表单与交互

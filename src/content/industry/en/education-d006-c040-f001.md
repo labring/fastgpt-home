@@ -3,10 +3,11 @@ title: HTTP Integrations for New Employee Onboarding and Training: Track Progres
 slug: /en/industry/education-d006-c040-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | HTTP | Progress
-meta_description: Employee Onboarding: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node Onboarding Reconciliation Architecture
+meta_description: Heterogeneous onboarding records reconciled through FastGPT HTTP nodes: auth headers, offset pagination, batch idempotency, and false-success detection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Training Progress Reconciliation via HTTP, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for New Employee Onboarding and Training: Track Progress and Check Statistics

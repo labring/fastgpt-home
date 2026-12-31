@@ -3,10 +3,11 @@ title: 幼儿园保育一日生活管理的部署运维与应用交接：数据�
 slug: /zh/industry/education-d010-c001-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园保育一日生活管理｜部署连接·运维交接
-meta_description: 围绕幼儿园保育一日生活管理的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合一日生活安排表、晨午检记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园保育一日生活管理：部署运维应用数据库运维
+meta_description: 聚焦晨午检记录与交接班单据的跨表冲突，剖析FastGPT私有化部署中MONGODB_URI、PG_URL连接池与备份时间点一致性权衡，给出日志报文级排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园保育一日生活管理, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 幼儿园保育一日生活管理的部署运维与应用交接：数据库与运维

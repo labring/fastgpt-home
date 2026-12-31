@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c121-f008
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Refractory Materials Marketing
-meta_description: Tool Calling and Plugins for Refractory Materials Marketing and Customer Acquisition
+meta_title: FastGPT Tool Calling Architecture for Refractory Marketing
+meta_description: Production FastGPT architecture guide for refractory marketing content: evidence chain conflicts, workflow tool orchestration, runtime validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Refractory Marketing Content, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Refractory Materials Marketing and Customer Acquisition

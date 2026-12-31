@@ -3,10 +3,11 @@ title: 自费出国留学申请服务的业务依据查询：引用来源与溯�
 slug: /zh/industry/education-d001-c046-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 自费出国留学申请服务｜引用溯源·依据查询
-meta_description: 围绕自费出国留学申请服务的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合留学服务合同、学校申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 自费留学申请依据溯源：FastGPT引用数组与长条款裁剪工程
+meta_description: 留学合同与院校要求跨源核对中，FastGPT检索节点输出quoteList引用数组，quoteMaxToken裁剪与limit条数配比决定长条款完整性。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自费出国留学申请服务, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 自费出国留学申请服务的业务依据查询：引用来源与溯源

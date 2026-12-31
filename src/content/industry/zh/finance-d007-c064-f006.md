@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c064-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 影视院线收益率的对话日志与审计
-meta_description: 影视院线收益率的对话日志与审计：影视院线收益率的对话日志与审计，涵盖配置与验证建议
-keywords: 影视院线、收益率与行情日报播报、对话日志与审计
+meta_title: 影视院线收益率行情日报播报：FastGPT对话日志审计
+meta_description: 围绕院线日报、票房导出、排期日志与备案公示，解析跨页表头、编码错列、时点错位及FastGPT分页审计、溯源快照与库资源权衡，给出chatId与pageSize工程约束与报文核验路径。
+keywords: FastGPT, 影视院线, 收益率与行情日报播报, FastGPT对话日志审计, chatId, pageSize
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

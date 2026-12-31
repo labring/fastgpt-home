@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c035-f004
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Medical Beauty Financing
-meta_description: Vector Models and Indexing for Medical Beauty Financing Daily Reports: covering configuration and validation guidance.
+meta_title: FastGPT Vector Indexing for Medical Aesthetics Financing
+meta_description: Production FastGPT architecture guide covering heterogeneous medical aesthetics document indexing, dual-store mapping, chunking tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Medical Aesthetics Financing Daily Reports, FastGPT Vector Indexing, indexing, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Medical Beauty Financing Daily Reports

@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Vocational College Curriculum Pla
 slug: /en/industry/education-d009-c029-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Model Setup | Multilingual
-meta_description: Vocational Curricula: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Multilingual Terminology
+meta_description: Covers FastGPT model configuration in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Terminology in Vocational Training Program Developmen, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Vocational College Curriculum Planning: Handle Multilingual Materials and Terminology

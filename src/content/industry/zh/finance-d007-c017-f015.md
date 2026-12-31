@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c017-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光学光电子收益率的部署与升级
-meta_description: 光学光电子收益率的部署与升级：光学光电子收益率的部署与升级，涵盖配置与验证建议。
-keywords: 光学光电子、收益率与行情日报播报、部署与升级
+meta_title: 光学光电子收益率行情日报播报：FastGPT私有部署升级
+meta_description: 围绕协会PDF、跨页季报、产能截图与专利公报的口径冲突，拆解FastGPT私有化镜像编排、OpenSandbox收敛及MONGODB_URI快照回滚的升级权衡与日志核验路径。
+keywords: FastGPT, 光学光电子, 收益率与行情日报播报, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

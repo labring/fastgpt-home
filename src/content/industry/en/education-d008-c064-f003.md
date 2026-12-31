@@ -3,10 +3,11 @@ title: Sharing and Embedding for University Laboratory Safety Classification: Ma
 slug: /en/industry/education-d008-c064-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Sharing & Embeds | Access
-meta_description: Lab Safety Categories: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share & Web Embed for University Laboratory Safety
+meta_description: Covers FastGPT share & web embed in enterprise workloads, detailing shareId constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Laboratory Safety Classification, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for University Laboratory Safety Classification: Manage Authorized Access and External Services

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c147-f005
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Papermaking
-meta_description: Multi-turn Dialogue and Prompt Engineering for Papermaking Marketing Content
+meta_title: FastGPT Multi-Turn Context & Prompt Architecture for Pulp
+meta_description: Production FastGPT architecture guide for pulp and paper marketing multi-turn conversations: resolve heterogeneous document conflicts, configure context.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Pulp & Paper Marketing Workflows, FastGPT Multi-Turn Prompts, variables, messages, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Papermaking Marketing Content

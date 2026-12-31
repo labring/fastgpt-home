@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Academic Misconduct Reports and Investi
 slug: /en/industry/education-d002-c063-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Parsing | Checks
-meta_description: Research Misconduct: review parsing for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Misconduct Case Records
+meta_description: Field conflicts across heterogeneous misconduct case documents, FastGPT parsed-to-indexed state transitions, chunkSize and chunkSplitter trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigation Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Academic Misconduct Reports and Investigations: Compare Documents and Locate Differences

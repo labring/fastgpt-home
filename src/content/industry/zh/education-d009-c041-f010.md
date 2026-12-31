@@ -3,10 +3,11 @@ title: 企业合规与安全培训的多语资料与术语处理：引用来源�
 slug: /zh/industry/education-d009-c041-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜引用溯源·多语术语
-meta_description: 围绕企业合规与安全培训的多语资料与术语处理，说明引用来源与溯源的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业合规安全培训多语溯源：FastGPT引用数组与参数权衡
+meta_description: 聚焦合规培训课件与安全规程的多语术语溯源，剖析FastGPTquoteList空数组阻断、quoteMaxToken与limit配比及detail报文核验，给出私有化部署下的排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 多语资料与术语处理, FastGPT引用溯源, quoteList, quoteMaxToken
 ---
 
 # 企业合规与安全培训的多语资料与术语处理：引用来源与溯源

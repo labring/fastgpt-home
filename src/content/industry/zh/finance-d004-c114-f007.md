@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d004-c114-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 监管办法合规的工作流编排
-meta_description: 监管办法合规的工作流编排：监管办法合规的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 监管办法、合规与内部制度问答、工作流编排
+meta_title: 监管办法合规问答的FastGPT工作流编排与冲突校验
+meta_description: 面向监管规范性文件、处罚决定书与监管问答，解析FastGPT扫描遮挡、文号错位、失效条款等脏数据，依托DAG状态机与variables契约设计确定性路由及日志排障回归。
+keywords: FastGPT, 监管办法, 合规与内部制度问答, FastGPT工作流编排, selectResult, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

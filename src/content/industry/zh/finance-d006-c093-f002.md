@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c093-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 游戏投研知识库建设的上下文与 token
-meta_description: 游戏投研知识库建设的上下文与 token：游戏投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 游戏、投研知识库建设与治理、上下文与 token
+meta_title: 游戏投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕版号公示、财报、渠道流水、社区舆情与研报口径冲突，拆解FastGPT上下文窗口、引用预算和生成长度的参数博弈，结合日志报文核验与回归验证控制投研差错。
+keywords: FastGPT, 游戏, 投研知识库建设与治理, FastGPT上下文与Token, messages, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

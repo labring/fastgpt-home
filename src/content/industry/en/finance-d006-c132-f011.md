@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c132-f011
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Computer Equipment
-meta_description: Document Parsing and Chunking for Computer Equipment Investment Research Knowledge Base Construction
+meta_title: FastGPT Document Chunking for Computer Hardware Investment
+meta_description: Production-grade guide to FastGPT document parsing, chunking, three-state indexing, and verification for computer hardware investment research knowledge.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Computer Hardware Investment Research Knowledge Bases, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Computer Equipment Investment Research Knowledge Base Construction

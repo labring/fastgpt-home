@@ -3,10 +3,11 @@ title: HTTP Integrations for Research Ethics Review: Handle Questions and Collec
 slug: /en/industry/education-d003-c062-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | HTTP | Intake
-meta_description: Research Ethics: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes for Ethics Review Intake
+meta_description: Field conflicts, non-standard payloads, auth headers, pagination idempotency, and false-success detection for FastGPT HTTP nodes in ethics review intake.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Ethics Review Q&A Intake and Missing-Item Follow-Up, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Research Ethics Review: Handle Questions and Collect Missing Information

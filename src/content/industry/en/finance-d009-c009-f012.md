@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c009-f012
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Industrial Park Research
-meta_description: Model Access and Configuration for Industrial Park Research Report Retrieval
+meta_title: FastGPT Architecture Guide for Industrial Park Research
+meta_description: Production FastGPT configuration for industrial park research retrieval, covering cross-source field conflict resolution, model responsibility binding.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Park Research Retrieval, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Industrial Park Research Report Retrieval

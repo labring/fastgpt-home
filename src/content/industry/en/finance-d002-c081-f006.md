@@ -4,11 +4,12 @@ slug: /en/industry/finance-d002-c081-f006
 page_type: Industry scenario page
 article_section: Unified AI Platform and Multi-App Orchestration
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Unified AI Platforms
-meta_description: Conversation Logs and Auditing for Unified AI Platforms with Model Allocation
+meta_title: FastGPT Conversation Logging and Audit for Unified Model
+meta_description: Production-grade guide to FastGPT conversation logging, audit pagination, model allocation field normalization, and runtime verification for on-premises checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Unified Model Allocation Workflows, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Unified AI Platforms with Model Allocation

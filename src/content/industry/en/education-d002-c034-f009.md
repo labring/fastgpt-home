@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Public Vocational Skills Level Assessment: Com
 slug: /en/industry/education-d002-c034-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Tool Calls | Checks
-meta_description: Skills Certification: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling & Plugins for Vocational skills Level
+meta_description: FastGPT tool calling and plugins for vocational certification material reconciliation: cross-table key drift, parameter constraints, sandbox limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Level Certification, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Public Vocational Skills Level Assessment: Compare Documents and Locate Differences

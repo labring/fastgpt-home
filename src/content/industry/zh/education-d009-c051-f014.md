@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的多语资料与术语处理：模型接�
 slug: /zh/industry/education-d009-c051-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜模型配置·多语术语
-meta_description: 围绕普通高考报名资格审核的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高考报名资格审核：多语资料术语模型接入配置
+meta_description: 围绕普通高考报名资格审核跨表单据冲突，拆解FastGPT在模型接入与配置中的pricing.tiers参数权衡、内网隔离约束及运行日志回归核验闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 多语资料与术语处理, FastGPT模型接入配置, pricing.tiers, pricing.unitPrice
 ---
 
 # 普通高考报名资格审核的多语资料与术语处理：模型接入与配置

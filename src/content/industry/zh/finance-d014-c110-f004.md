@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c110-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电网设备财报分析的向量模型与索引
-meta_description: 电网设备财报分析的向量模型与索引：电网设备财报分析的向量模型与索引，涵盖配置与验证建议
-keywords: 电网设备、财报分析与报告生成、向量模型与索引
+meta_title: 电网设备财报分析报告生成：FastGPT向量索引
+meta_description: 聚焦产品手册、运维日志、标准条款与招投标文件的跨表冲突，拆解FastGPT分块粒度、多向量映射、模型切换窗口期及内网部署边界，给出索引核验与排障回归方法。
+keywords: FastGPT, 电网设备, 财报分析与报告生成, FastGPT向量索引, MILVUS_ADDRESS, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 义务教育控辍保学的授权访问与对外服务：知识库检索�
 slug: /zh/industry/education-d008-c009-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 义务教育控辍保学｜知识检索·授权访问
-meta_description: 围绕义务教育控辍保学的授权访问与对外服务，说明知识库检索与召回的配置前提与核对动作，结合辍学风险台账、劝返记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 义务教育控辍保学授权访问对外服务：FastGPT知识库召回
+meta_description: 聚焦辍学风险台账与劝返记录的多源冲突，剖析FastGPTsearchMode、similarity与quoteMaxToken的工程权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 义务教育控辍保学, 授权访问与对外服务, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 义务教育控辍保学的授权访问与对外服务：知识库检索与召回

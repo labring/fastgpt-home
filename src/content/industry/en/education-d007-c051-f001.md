@@ -3,10 +3,11 @@ title: HTTP Integrations for College Entrance Exam Application Eligibility: Trac
 slug: /en/industry/education-d007-c051-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | HTTP | Review
-meta_description: Entrance Exam Eligibility: review HTTP for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Node for Exam Qualification Audits
+meta_description: FastGPT HTTP node integration for exam qualification audits: cross-table field conflicts, parameter binding, false-success detection, cursor misalignment.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, General College Entrance Examination Registration Qualification Au, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for College Entrance Exam Application Eligibility: Trace Exceptions and Review Results

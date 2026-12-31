@@ -3,10 +3,11 @@ title: Sharing and Embedding for Graduate Employment Contracts and Destination S
 slug: /en/industry/education-d008-c027-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Sharing & Embeds | Access
-meta_description: Graduate Destinations: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share & Web Embed for University Employment
+meta_description: Engineering guide for FastGPT share links and iframe embedding in university employment systems: shareId, customUid, detail levels, QPM limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Employment Contracts and Destination Statistics, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Graduate Employment Contracts and Destination Statistics: Manage Authorized Access and External Services

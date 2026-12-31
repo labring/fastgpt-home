@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c017-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光学光电子收益率的对话日志与审计
-meta_description: 光学光电子收益率的对话日志与审计：光学光电子收益率的对话日志与审计，涵盖配置与验证建议
-keywords: 光学光电子、收益率与行情日报播报、对话日志与审计
+meta_title: 光学光电子收益率行情日报播报：FastGPT对话日志审计
+meta_description: 解析协会报告、企业简报、产能公示与专利公报的跨页表头、单位口径冲突，结合FastGPT分页审计参数权衡及日志排障验证方法，拆解chatId与detail参数权衡与运行日志排障闭环。
+keywords: FastGPT, 光学光电子, 收益率与行情日报播报, FastGPT对话日志审计, chatId, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

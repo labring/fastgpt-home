@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for School Exam Question Setting and Grading: Comp
 slug: /en/industry/education-d002-c011-f009
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Tool Calls | Checks
-meta_description: School Exams: review tool calls for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Calls for Exam Document Verification
+meta_description: Engineering guide for cross-document verification in exam authoring: FastGPT tool call constraints, sandbox limits, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Item Authoring and Grading, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for School Exam Question Setting and Grading: Compare Documents and Locate Differences

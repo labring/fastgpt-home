@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c127-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航空装备投研知识库建设的部署与升级
-meta_description: 航空装备投研知识库建设的部署与升级：航空装备投研知识库建设的部署与升级，涵盖配置与验证建议
-keywords: 航空装备、投研知识库建设与治理、部署与升级
+meta_title: 航空装备投研知识库建设治理：FastGPT私有部署升级
+meta_description: 覆盖主机厂年报、型号节点公告、军工研报与航材报价的跨页表头、单位混用、印章遮挡及版本冲突治理，详解FastGPT私有化部署、镜像对齐、迁移顺序与日志排障验证。
+keywords: FastGPT, 航空装备, 投研知识库建设与治理, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

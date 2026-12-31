@@ -3,10 +3,11 @@ title: Forms and User Interaction for Exam Organization and Misconduct Handling:
 slug: /en/industry/education-d003-c039-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Forms | Intake
-meta_description: Exam Administration: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Exam Intake: Form Nodes and Cross-Table Validation
+meta_description: FastGPT form intake for exam violation cases: formInput suspension, userSelect enums, cross-table validation, and runtime log verification for on-premises checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Administration Q&A Intake and Missing-Field Follow-Up, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Exam Organization and Misconduct Handling: Handle Questions and Collect Missing Information

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c077-f002
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Context and Token for Investment Research Knowledge Base
-meta_description: Context and Token for Investment Research Knowledge Base Construction in Tourist Attractions
+meta_title: FastGPT Context & Token Budget for Scenic Area Investment
+meta_description: Production architecture guide for FastGPT scenic area research knowledge bases: covers multi-source document pollution paths, context window parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Scenic Area Investment Research Knowledge Bases, FastGPT Context & Token Budget, quoteMaxToken, messages, enterprise RAG
 ---
 
 # Context and Token for Investment Research Knowledge Base Construction in Tourist Attractions

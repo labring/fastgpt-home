@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c128-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Shipping Port Yield
-meta_description: Conversation Logging and Auditing for Shipping Port Yield Rates
+meta_title: FastGPT Audit Logging for Port Shipping Yield Workflows
+meta_description: Production FastGPT architecture guide for port shipping yield audit: covers heterogeneous ledger reconciliation, pagination parameters, MongoDB storage.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Port Shipping Yield Reporting, FastGPT Chat Log Auditing, chatId, total, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Shipping Port Yield Rates

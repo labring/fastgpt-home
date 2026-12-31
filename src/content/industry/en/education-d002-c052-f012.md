@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for College Admissions and Application Plac
 slug: /en/industry/education-d002-c052-f012
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Parsing | Checks
-meta_description: College Admissions: review parsing for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Document Chunking for Admissions Document Parsing
+meta_description: Admissions document parsing with FastGPT: cross-page headers, clause splitting, OXR scans, and parsed-to-indexed state transitions for reliable cross-table.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Document Parsing and Chunking, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for College Admissions and Application Placement: Compare Documents and Locate Differences

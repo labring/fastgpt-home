@@ -3,10 +3,11 @@ title: 职业技能等级认定社会评价的异常追溯与人工复核：工�
 slug: /zh/industry/education-d007-c034-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 职业技能等级认定社会评价｜工作流·异常追溯
-meta_description: 围绕职业技能等级认定社会评价的异常追溯与人工复核，说明工作流编排的配置前提与核对动作，结合评价实施方案、考生报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业技能等级认定：工作流编排实操
+meta_description: 针对社会评价组织多源单据核对与证书数据复核，拆解FastGPT工作流中variables类型契约、selectResult分支路由与responseData回写约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业技能等级认定社会评价, 异常追溯与人工复核, FastGPT工作流编排, variables, nodeId
 ---
 
 # 职业技能等级认定社会评价的异常追溯与人工复核：工作流编排

@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的材料起草与责任交�
 slug: /zh/industry/education-d004-c016-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜表单交互·起草交接
-meta_description: 围绕学校安全隐患排查与校园事件上报的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校安全隐患排查：表单交互编排实操
+meta_description: 围绕学校安全隐患排查与校园事件上报非标单据与跨表冲突，拆解FastGPT在表单与交互中的formInput与formInputResult参数边界、内网权限控制及运行日志回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 学校安全隐患排查与校园事件上报的材料起草与责任交接：表单交互

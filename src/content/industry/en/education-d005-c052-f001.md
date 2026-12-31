@@ -3,10 +3,11 @@ title: HTTP Integrations for College Admissions and Application Placement: Maint
 slug: /en/industry/education-d005-c052-f001
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | HTTP | Versions
-meta_description: College Admissions: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes for Admissions Enrollment Integration
+meta_description: Engineering guide for FastGPT HTTP request nodes in provincial admissions systems: versioned plan comparison, idempotency boundaries, pagination integrity.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Enrollment Systems, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for College Admissions and Application Placement: Maintain Document Versions and Changes

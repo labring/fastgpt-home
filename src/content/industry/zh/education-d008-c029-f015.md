@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的授权访问与对外服务：检�
 slug: /zh/industry/education-d008-c029-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜知识检索·授权访问
-meta_description: 围绕职业院校人才培养方案制定的授权访问与对外服务，说明知识库检索与召回的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业院校人才培养方案检索召回：FastGPT参数调优与排障
+meta_description: 针对人才培养方案多源异构单据，剖析FastGPT检索链路中searchMode、similarity、limit与quoteMaxToken的工程权衡，给出日志核验与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 授权访问与对外服务, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 职业院校人才培养方案制定的授权访问与对外服务：检索召回

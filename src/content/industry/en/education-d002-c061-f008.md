@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Outcome Registration and Intellectual
 slug: /en/industry/education-d002-c061-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Workflows | Checks
-meta_description: Research IP: review workflows for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Research Output
+meta_description: Field-level reconciliation of research registration, patent disclosure, and software copyright materials on FastGPT DAG orchestration, covering variables.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Material Reconciliation, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Outcome Registration and Intellectual Property: Compare Documents and Locate Differences

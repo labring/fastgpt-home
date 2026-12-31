@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c076-f004
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Cultural and Entertainment
-meta_description: Vector Models and Indexing for Cultural and Entertainment Products Investment Research Knowledge Base
+meta_title: FastGPT Vector Indexing for Cultural & Entertainment Product
+meta_description: Production guide for FastGPT vector indexing, covering heterogeneous field handling, dual-store mapping, chunk size tradeoffs, and runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cultural & Entertainment Product Investment Research Knowledge, FastGPT Vector Indexing, indexing, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Cultural and Entertainment Products Investment Research Knowledge Base

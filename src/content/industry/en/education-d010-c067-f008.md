@@ -3,10 +3,11 @@ title: Workflow Orchestration for Peer Review Organization: Coordinate Operation
 slug: /en/industry/education-d010-c067-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Workflows | Operations
-meta_description: Peer Review: review workflows for operational handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Peer Review Workflow Orchestration Architecture
+meta_description: Production guide to FastGPT DAG orchestration for peer review handoff: cross-system field contracts, selectResult routing, responseData write-back mapping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Handoff, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Peer Review Organization: Coordinate Operations and Application Handover

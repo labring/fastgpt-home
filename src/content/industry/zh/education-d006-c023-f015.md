@@ -3,10 +3,11 @@ title: 学生处分与申诉处理的进度记录与统计核对：知识库检�
 slug: /zh/industry/education-d006-c023-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 学生处分与申诉处理｜知识检索·进度核对
-meta_description: 围绕学生处分与申诉处理的进度记录与统计核对，说明知识库检索与召回的配置前提与核对动作，结合违纪事实材料、处分决定书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生处分申诉知识库检索召回：FastGPT参数权衡与排障
+meta_description: 聚焦处分申诉多源单据检索，剖析FastGPTsearchMode、similarity、limit与quoteMaxToken的工程制约，结合日志报文定位召回噪声与截断故障。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生处分与申诉处理, 进度记录与统计核对, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 学生处分与申诉处理的进度记录与统计核对：知识库检索与召回

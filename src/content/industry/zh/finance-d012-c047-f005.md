@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c047-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 国有大行营销内容的多轮对话与提示词
-meta_description: 国有大行营销内容的多轮对话与提示词：国有大行营销内容的多轮对话与提示词，涵盖配置与验证建议
-keywords: 国有大行、营销内容与获客、多轮对话与提示词
+meta_title: 国有大行营销内容获客：FastGPT多轮对话编排
+meta_description: 面向研报、监管文件、同业披露与宏观指标四类单据，拆解FastGPT跨页表头、版本错配、口径冲突下的记忆轮数取舍、variables固化主键及日志排障路径。
+keywords: FastGPT, 国有大行, 营销内容与获客, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

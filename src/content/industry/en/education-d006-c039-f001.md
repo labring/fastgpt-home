@@ -3,10 +3,11 @@ title: HTTP Integrations for Exam Organization and Misconduct Handling: Track Pr
 slug: /en/industry/education-d006-c039-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | HTTP | Progress
-meta_description: Exam Administration: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node for Exam Operations Reconciliation
+meta_description: Field conflicts across exam manuals and violation records, FastGPT HTTP request node constraints, parameter verification matrix, and packet-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Operations and Violation Handling, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Exam Organization and Misconduct Handling: Track Progress and Check Statistics

@@ -3,10 +3,11 @@ title: 高校招生体检组织的进度记录与统计核对：HTTP 接口
 slug: /zh/industry/education-d006-c053-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜接口调用·进度核对
-meta_description: 围绕高校招生体检组织的进度记录与统计核对，说明HTTP 接口与外部系统的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校招生体检组织：进度记录统计HTTP接口集成
+meta_description: 高校招生体检进度统计中体检表跨系统字段冲突与异构报文干扰，FastGPT HTTP节点鉴权、分页与假成功识别，附日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 进度记录与统计核对, FastGPTHTTP接口集成, variables, Content-Type
 ---
 
 # 高校招生体检组织的进度记录与统计核对：HTTP 接口

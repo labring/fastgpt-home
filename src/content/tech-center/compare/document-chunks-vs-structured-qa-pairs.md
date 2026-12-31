@@ -4,11 +4,12 @@ slug: /zh/compare/document-chunks-vs-structured-qa-pairs
 page_type: matrix
 source: https://doc.fastgpt.cn/guide/build/workflow/nodes/dataset_search
 source_type: 深度场景内容
-meta_title: 原始长文档分片入库与结构化QA问答对对照
-meta_description: 企业知识组织有两种路径：制度合同等原件需回到页码段落版本时，用原始长文档分片入库保留原貌与引用；客服话术、入职答疑、报销口径等边界稳定问题，用结构化QA问答对压缩成可审核记录。
+meta_title: FastGPT长文档分片入库与结构化QA问答对选型对照
+meta_description: 对比FastGPT知识库中原始长文档chunkSize分片入库与结构化QA问答对两种组织方式，明确制度合同原文页码溯源与高频标准客服口径定稿的适用边界与维护成本。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-matrix-03","article_id":"W22-matrix-03-zh","language":"zh","content_type":"matrix","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"document-chunks-vs-structured-qa-pairs","source_file":"决策矩阵-W22/中文/W22-matrix-03-zh.md","sha256":"f1878648885225d6b34f9d7c93ce8d6e3ee5bf95a14eda9d133f12aaa34b5cc8","meta_title":"原始长文档分片入库与结构化QA问答对对照","meta_description":"企业知识组织有两种路径：制度合同等原件需回到页码段落版本时，用原始长文档分片入库保留原貌与引用；客服话术、入职答疑、报销口径等边界稳定问题，用结构化QA问答对压缩成可审核记录。"},"editorial_notes":["**来源说明**：本文《原始长文档分片入库与结构化QA问答对在企业知识组织中的对照》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 长文档分片入库, 结构化QA问答对, chunkSize, 企业知识库组织, AI知识库搭建
 ---
 
 # 原始长文档分片入库与结构化QA问答对在企业知识组织中的对照

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c117-f005
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Textile
-meta_description: Multi-turn Dialogue and Prompt Engineering for Textile Manufacturing Yield Rates
+meta_title: FastGPT Textile Yield Multi-Turn Prompt Architecture Guide
+meta_description: Production FastGPT architecture for textile yield calculation workflows, covering heterogeneous document field conflicts, memory truncation boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Textile Manufacturing Yield Calculations, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Textile Manufacturing Yield Rates

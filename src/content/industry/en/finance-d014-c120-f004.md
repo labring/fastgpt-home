@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c120-f004
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Cybersecurity Financial
-meta_description: Vector Models and Indexing for Cybersecurity Financial Report Analysis
+meta_title: FastGPT Vector Indexing for Cybersecurity Earnings Report
+meta_description: Covers FastGPT vector indexing in enterprise workloads, detailing MONGODB_URI constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cybersecurity Earnings Report Analysis, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Cybersecurity Financial Report Analysis

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c104-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 玻璃研报检索的部署与升级
-meta_description: 玻璃研报检索的部署与升级：玻璃研报检索的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 玻璃、研报检索与问答、部署与升级
+meta_title: 玻璃研报检索问答：FastGPT私有部署升级
+meta_description: 围绕浮法玻璃产能表、行情日报、光伏研报与订单统计的跨页表头、单位口径冲突，拆解FastGPT私有化镜像编排、OpenSandbox收敛、历史租约与迁移顺序控制及日志核验。
+keywords: FastGPT, 玻璃, 研报检索与问答, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Grade Entry and Credit Recognition: Find Suppo
 slug: /en/industry/education-d001-c020-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Workflows | Evidence
-meta_description: Grades and Credits: review workflows for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Grade and Credit Evidence
+meta_description: FastGPT deterministic DAG routing for grade entry and credit recognition: variables type contracts, enum branch guards, formInputResult suspension.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition Evidence Queries, FastGPT Workflow Orchestration, variables, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Grade Entry and Credit Recognition: Find Supporting Evidence

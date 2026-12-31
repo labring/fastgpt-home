@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c104-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 玻璃营销内容的向量模型与索引
-meta_description: 玻璃营销内容的向量模型与索引：玻璃营销内容的向量模型与索引，涵盖配置与验证建议。
-keywords: 玻璃、营销内容与获客、向量模型与索引
+meta_title: 玻璃营销内容获客：FastGPT向量索引
+meta_description: 围绕浮法玻璃产能表、行情日报、光伏研报与下游订单，拆解FastGPT跨页表头、单位口径冲突下的分块参数权衡、模型切换盲区及日志核验路径，详解向量模型与索引参数约束与日志核验路径。
+keywords: FastGPT, 玻璃, 营销内容与获客, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

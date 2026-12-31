@@ -3,10 +3,11 @@ title: 幼儿园保育一日生活管理的资料版本与变更维护：HTTP �
 slug: /zh/industry/education-d005-c001-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园保育一日生活管理｜接口调用·版本维护
-meta_description: 围绕幼儿园保育一日生活管理的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合一日生活安排表、晨午检记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园保育一日生：HTTP接口集成实操
+meta_description: 聚焦晨午检记录与一日生活安排表的跨系统版本同步，剖析FastGPT工作流HTTP节点在Bearer鉴权、分页拉取与假成功识别中的参数权衡，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园保育一日生活管理, 资料版本与变更维护, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 幼儿园保育一日生活管理的资料版本与变更维护：HTTP 接口

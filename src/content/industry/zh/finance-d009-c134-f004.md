@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c134-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 调味品研报检索的向量模型与索引
-meta_description: 调味品研报检索的向量模型与索引：调味品研报检索的向量模型与索引，涵盖配置与验证建议
-keywords: 调味品、研报检索与问答、向量模型与索引
+meta_title: 调味品研报检索问答：FastGPT向量索引
+meta_description: 聚焦券商研报、定期报告、协会月报、终端监测与调研纪要，拆解FastGPT跨页表头、口径错位、缩写混用下的分块粒度、向量映射、索引重建盲区及日志核验方法。
+keywords: FastGPT, 调味品, 研报检索与问答, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

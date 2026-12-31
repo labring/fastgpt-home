@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c017-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光学光电子研报检索的文档解析与分块
-meta_description: 光学光电子研报检索的文档解析与分块：光学光电子研报检索的文档解析与分块，涵盖配置与验证建议
-keywords: 光学光电子、研报检索与问答、文档解析与分块
+meta_title: 光学光电子研报检索问答：FastGPT文档解析分块
+meta_description: 聚焦协会报告、季度简报、产能公示、新品参数与专利公报，拆解跨页表头、单位口径、型号别名及同族专利在FastGPT解析分块、索引状态核验与排障回归中的处理。
+keywords: FastGPT, 光学光电子, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

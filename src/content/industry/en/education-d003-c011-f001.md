@@ -3,10 +3,11 @@ title: HTTP Integrations for School Exam Question Setting and Grading: Handle Qu
 slug: /en/industry/education-d003-c011-f001
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | HTTP | Intake
-meta_description: School Exams: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Intake for Exam Q&A: Missing-Item Follow-Up
+meta_description: FastGPT HTTP node intake for exam Q&A: cross-table field conflicts, variable binding, pagination, idempotency, and runtime verification of missing-item.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Q&A Intake and Missing-Item Follow-Up in Primary, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for School Exam Question Setting and Grading: Handle Questions and Collect Missing Information

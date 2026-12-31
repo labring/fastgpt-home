@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational Training Subsidy Applications: Trace Exc
 slug: /en/industry/education-d007-c037-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | HTTP | Review
-meta_description: Training Subsidies: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes for Subsidy Anomaly Tracing
+meta_description: Field conflicts, auth and pagination constraints, and runtime verification for FastGPT HTTP workflow nodes tracing vocational training subsidy claims.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Anomaly Tracing, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational Training Subsidy Applications: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: Database Connections and Operations for Vocational Training Subsidy Appli
 slug: /en/industry/education-d010-c037-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Databases | Operations
-meta_description: Training Subsidies: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Database & Ops for Vocational Training Subsidy Claim
+meta_description: Production guide for FastGPT in vocational subsidy claims: cross-table field conflicts in vector ingestion, MongoDB/pgvector connection pool trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Claim Deployment, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Vocational Training Subsidy Applications: Coordinate Operations and Application Handover

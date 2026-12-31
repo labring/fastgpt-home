@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c146-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通用设备研报检索的知识库检索与召回
-meta_description: 通用设备研报检索的知识库检索与召回：通用设备研报检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 通用设备、研报检索与问答、知识库检索与召回
+meta_title: 通用设备研报检索问答：FastGPT知识库召回
+meta_description: 面向行业报告、产品文档、运维日志、专利与报价单，拆解型号别名、单位混用、扫描跨页表引发的召回偏差，说明FastGPT混合检索、重排、阈值与引用预算权衡及报文核验。
+keywords: FastGPT, 通用设备, 研报检索与问答, FastGPT知识库召回, usingReRank, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

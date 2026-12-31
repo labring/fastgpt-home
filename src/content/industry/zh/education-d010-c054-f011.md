@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的部署运维与应用交接：数据�
 slug: /zh/industry/education-d010-c054-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜部署连接·运维交接
-meta_description: 围绕自学考试考籍与毕业审核的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 自考考籍毕业审核数据库运维：FastGPT连接池与备份一致性
+meta_description: 自考考籍毕业审核涉及课程合格证、论文成绩与免考规则核对，FastGPT私有化部署需权衡DB_MAX_LINK连接池，详解数据库与运维参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 部署运维与应用交接, FastGPT数据库运维, DB_MAX_LINK, vectorRecallConcurrency
 ---
 
 # 自学考试考籍与毕业审核的部署运维与应用交接：数据库与运维

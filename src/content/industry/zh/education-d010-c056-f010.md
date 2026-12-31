@@ -3,10 +3,11 @@ title: 教师资格考试与认定的部署运维与应用交接：引用来源�
 slug: /zh/industry/education-d010-c056-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜引用溯源·运维交接
-meta_description: 围绕教师资格考试与认定的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 教师资格考试与认定部署运维应用交接：FastGPT引用溯源
+meta_description: 聚焦认定申请表、体检表与普通话证书的多源核验，拆解FastGPTquoteList空数组、quoteMaxToken截断与limit配比的工程边界，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 部署运维与应用交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 教师资格考试与认定的部署运维与应用交接：引用来源与溯源

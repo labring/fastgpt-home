@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的业务依据查询：向量模型与索引
 slug: /zh/industry/education-d001-c011-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜向量索引·依据查询
-meta_description: 围绕中小学考试命题阅卷的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学考试命题阅卷业务依据查询：FastGPT向量索引
+meta_description: 围绕中小学考试命题阅卷业务依据查询核心单据与跨表冲突，剖析FastGPT在defaultToken与MONGODB_URI上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 业务依据查询, FastGPT向量索引, defaultToken, MONGODB_URI
 ---
 
 # 中小学考试命题阅卷的业务依据查询：向量模型与索引

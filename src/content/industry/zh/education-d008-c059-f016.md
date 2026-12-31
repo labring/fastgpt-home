@@ -3,10 +3,11 @@ title: 科研经费预算调整与报销的授权访问与对外服务：表单�
 slug: /zh/industry/education-d008-c059-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 科研经费预算调整与报销｜表单交互·授权访问
-meta_description: 围绕科研经费预算调整与报销的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合预算调整申请、报销单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研经费预算调整与报销表单交互：FastGPT挂起恢复与校验
+meta_description: 科研经费预算调整与报销场景中，表单节点仅校验非空，需下游代码沙盒与主数据查验补位。剖析FastGPTformInput挂起恢复、formInputResult传递与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研经费预算调整与报销, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 科研经费预算调整与报销的授权访问与对外服务：表单与交互

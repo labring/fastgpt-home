@@ -4,11 +4,12 @@ slug: /en/guide/cross-department-agent-input-and-output-contracts
 page_type: deep
 source: https://doc.fastgpt.io/guide/build/workflow/intro
 source_type: 深度场景内容
-meta_title: Designing Reusable Multi-Department AI Agents
-meta_description: Learn how to design reusable multi-department AI agents using input field contracts and structured document outputs to avoid duplicated applications.
+meta_title: FastGPT Multi-Department AI Agent Field Contracts Guide
+meta_description: Design reusable multi-department AI agents in FastGPT using formInputResult field contracts, workflow variables, and structured document outputs at scale.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-deep-01","article_id":"W22-deep-01-en","language":"en","content_type":"deep","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"cross-department-agent-input-and-output-contracts","source_file":"深度内容-W22/英文/W22-deep-01-en.md","sha256":"8e07abca074305d87df75dd93ac2721e113facc7542157fe36d4d09099853362","meta_title":"Designing Reusable Multi-Department AI Agents","meta_description":"Learn how to design reusable multi-department AI agents using input field contracts and structured document outputs to avoid duplicated applications.","paired_zh_sha256":"173529127238acc8d6dbbeb91c31ed4eb76fd5651698bf5f3b4cbe44c26d08f5"},"editorial_notes":["**Source**: \"Designing Reusable Multi-Department AI Agents: Input Field Contracts and Structured Document Outputs\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, multi-department AI agent, workflow field contract, formInputResult, structured document output, agent reuse
 ---
 
 # Designing Reusable Multi-Department AI Agents: Input Field Contracts and Structured Document Outputs

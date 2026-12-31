@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c122-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 股份制银行营销内容的知识库检索与召回
-meta_description: 股份制银行营销内容的知识库检索与召回：股份制银行营销内容的知识库检索与召回，涵盖配置与验证建议
-keywords: 股份制银行、营销内容与获客、知识库检索与召回
+meta_title: 股份制银行营销内容获客：FastGPT知识库召回
+meta_description: 面向研报、监管文件、同业报告与行情表，解析跨页表头、条款版本、代码映射和时序错位下的 FastGPT 检索参数权衡、私有化边界及日志回归方法。
+keywords: FastGPT, 股份制银行, 营销内容与获客, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

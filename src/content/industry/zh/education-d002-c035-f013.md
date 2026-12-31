@@ -3,10 +3,11 @@ title: 企业自主技能人才评价的材料核对与差异定位：权限与�
 slug: /zh/industry/education-d002-c035-f013
 page_type: 行业问题页
 application_area: education
-meta_title: 企业自主技能人才评价｜文件权限·材料核对
-meta_description: 围绕企业自主技能人才评价的材料核对与差异定位，说明权限与数据隔离的配置前提与核对动作，结合企业评价备案表、评价规范确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业自主技能人才评价：材料核对差异权限数据隔离
+meta_description: 聚焦企业评价备案表、考生花名册与结果公示的跨表冲突，剖析FastGPT团队空间teamId与tmbId文件级鉴权在材料核对中的执行链路。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业自主技能人才评价, 材料核对与差异定位, FastGPT权限数据隔离, teamId, tmbId
 ---
 
 # 企业自主技能人才评价的材料核对与差异定位：权限与数据隔离

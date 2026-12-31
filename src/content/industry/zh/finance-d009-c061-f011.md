@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c061-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工程机械研报检索的文档解析与分块
-meta_description: 工程机械研报检索的文档解析与分块：工程机械研报检索的文档解析与分块，涵盖配置与验证建议
-keywords: 工程机械、研报检索与问答、文档解析与分块
+meta_title: 工程机械研报检索问答：FastGPT文档解析分块
+meta_description: 面向整机规格书、工况日志、招投标公示与故障报告，拆解跨页表头、印章遮挡、一机多码等解析难题，权衡FastGPT分块参数与索引三态，并给出报文级排障验证路径。
+keywords: FastGPT, 工程机械, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

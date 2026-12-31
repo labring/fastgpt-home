@@ -3,10 +3,11 @@ title: 科研项目年度进展与验收的授权访问与对外服务：分享�
 slug: /zh/industry/education-d008-c060-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目年度进展与验收｜分享嵌入·授权访问
-meta_description: 围绕科研项目年度进展与验收的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合年度进展报告、中期检查材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研项目年度进展验收的分享嵌入授权与FastGPT参数排障
+meta_description: 科研年度进展报告与验收材料的跨表冲突如何影响分享嵌入？拆解FastGPT分享链接的shareId、customUid、chatId参数约束与QPM限流。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目年度进展与验收, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 科研项目年度进展与验收的授权访问与对外服务：分享与嵌入

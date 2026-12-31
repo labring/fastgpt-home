@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c062-f009
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Advertising
-meta_description: Citation Source and Traceability for Advertising and Marketing Research Knowledge Base Construction
+meta_title: FastGPT Citation Traceability for Ad Marketing Research
+meta_description: Production architecture guide for FastGPT citation provenance in ad marketing research: cross-system metric conflicts, quoteList parameter boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Ad Marketing Research Knowledge Bases, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Advertising and Marketing Research Knowledge Base Construction

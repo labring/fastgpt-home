@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c110-f012
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Power Grid Equipment
-meta_description: Model Access and Configuration for Power Grid Equipment Marketing Content
+meta_title: FastGPT Model Integration and Configuration for Power Grid
+meta_description: Production-grade FastGPT architecture guide for power grid equipment marketing content: resolves semi-structured field conflicts, defines model gateway.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Power Grid Equipment Marketing Content, FastGPT Model Configuration, pricing.tiers, pricing.unitPrice, enterprise RAG
 ---
 
 # Model Access and Configuration for Power Grid Equipment Marketing Content

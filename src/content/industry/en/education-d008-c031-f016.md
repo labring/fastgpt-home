@@ -3,10 +3,11 @@ title: Forms and User Interaction for Modern Apprenticeships and Employer-Sponso
 slug: /en/industry/education-d008-c031-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Forms | Access
-meta_description: Apprenticeships: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input for Apprenticeship Management
+meta_description: Covers FastGPT interactive form nodes in enterprise workloads, detailing formInput constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Authorized Access and External Services in Modern, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Modern Apprenticeships and Employer-Sponsored Classes: Manage Authorized Access and External Services

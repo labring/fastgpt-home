@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c021-f015
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Other Comprehensive Financial
-meta_description: Deployment and Upgrade for Other Comprehensive Financial Report Analysis
+meta_title: FastGPT Financial Report Analysis Deployment & Upgrade Guide
+meta_description: Production-grade FastGPT architecture for non-standard financial report analysis, covering cross-page document parsing, state storage, sandbox version.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Non-Standard Financial Report Analysis on FastGPT, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Other Comprehensive Financial Report Analysis

@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Undergraduate Program Establish
 slug: /en/industry/education-d007-c017-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Chat Records | Review
-meta_description: Undergraduate Programs: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Log Auditing for Program Configuration
+meta_description: Field conflicts and non-standard reports erode audit chains. FastGPT pagination, snapshot provenance, and log-store isolation are examined with regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Program Configuration, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Undergraduate Program Establishment and Adjustment: Trace Exceptions and Review Results

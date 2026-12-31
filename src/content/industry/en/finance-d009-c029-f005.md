@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c029-f005
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Packaging
-meta_description: Multi-turn Dialogue and Prompt Engineering for Packaging and Printing Research Report Retrieval
+meta_title: FastGPT Multi-Turn Prompts for Packaging & Printing Research
+meta_description: Production FastGPT architecture guide for packaging printing research retrieval: heterogeneous document pollution, memory window trade-offs, variable key.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Packaging & Printing Research Retrieval on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Packaging and Printing Research Report Retrieval

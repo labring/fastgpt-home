@@ -4,11 +4,12 @@ slug: /en/industry/finance-d004-c073-f004
 page_type: Industry scenario page
 article_section: Compliance and Internal Policy Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexes for Operational Procedure
-meta_description: Vector Models and Indexes for Operational Procedure Compliance
+meta_title: FastGPT Vector Indexing for SOP & Policy Compliance
+meta_description: Production FastGPT architecture guide for policy and SOP knowledge bases: raw data conflict handling, storage mapping, chunking parameters, index state.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Compliant SOP and Policy Knowledge Bases, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Operational Procedure Compliance

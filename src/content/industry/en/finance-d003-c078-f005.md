@@ -4,11 +4,12 @@ slug: /en/industry/finance-d003-c078-f005
 page_type: Industry scenario page
 article_section: Insurance Claim First-Level Review
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Pre-existing
-meta_description: Multi-turn Dialogue and Prompt Engineering for Pre-existing Condition Determination in Insurance Claim Initial Review
+meta_title: FastGPT Multi-Turn Prompts for Pre-existing Condition
+meta_description: Production architecture guide for FastGPT-powered insurance claims pre-existing condition adjudication, covering cross-source data conflict resolution.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Pre-existing Condition Adjudication in FastGPT Insurance Claims, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Pre-existing Condition Determination in Insurance Claim Initial Review

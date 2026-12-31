@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c115-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 种植业财报分析的多轮对话与提示词
-meta_description: 种植业财报分析的多轮对话与提示词：种植业财报分析的多轮对话与提示词，涵盖配置与验证建议
-keywords: 种植业、财报分析与报告生成、多轮对话与提示词
+meta_title: 种植业财报分析报告生成：FastGPT多轮对话编排
+meta_description: 拆解农情周报、地方报送表、种业年报与期货库存日报的跨页表头、扫描件、口径错位问题，说明FastGPT记忆截取、变量固化与上下文污染权衡及日志核验方法。
+keywords: FastGPT, 种植业, 财报分析与报告生成, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

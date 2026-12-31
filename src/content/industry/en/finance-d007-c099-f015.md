@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c099-f015
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Gas Yield Rate
-meta_description: Deployment and Upgrade for Gas Yield Rate
+meta_title: FastGPT Gas Yield Deployment & Upgrade Architecture Guide
+meta_description: Production-grade FastGPT architecture guide for gas revenue yield workflows, covering heterogeneous document conflict resolution, private cluster state.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Gas Revenue Yield Workflows, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Gas Yield Rate

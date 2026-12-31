@@ -3,10 +3,11 @@ title: Context and Token Budgets for Vocational College Skills Competition Organ
 slug: /en/industry/education-d001-c033-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Context & Tokens | Evidence
-meta_description: Skills Competitions: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context & Token Budget for Vocational Skills
+meta_description: Field conflicts across competition regulations, registration forms, and scoring sheets, plus FastGPT context assembly trade-offs across maxContext.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Evidence Retrieval in FastGPT, FastGPT Context & Token Budget, messages, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for Vocational College Skills Competition Organization: Find Supporting Evidence

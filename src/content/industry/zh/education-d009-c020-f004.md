@@ -3,10 +3,11 @@ title: 成绩录入与学分认定的多语资料与术语处理：向量模型�
 slug: /zh/industry/education-d009-c020-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 成绩录入与学分认定｜向量索引·多语术语
-meta_description: 围绕成绩录入与学分认定的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合成绩单、缓考申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 成绩录入与学分认定多语资料术语处理：FastGPT向量索引
+meta_description: 聚焦成绩单、缓考申请与学分认定表的多语术语处理，剖析FastGPT分块粒度与多向量映射的召回权衡，给出索引重建窗口期盲区与语义坍缩的日志定位及回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成绩录入与学分认定, 多语资料与术语处理, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 成绩录入与学分认定的多语资料与术语处理：向量模型与索引

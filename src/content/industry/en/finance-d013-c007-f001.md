@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c007-f001
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Dairy Product
-meta_description: HTTP Interfaces and External Systems for Dairy Product Financing Daily Reports
+meta_title: FastGPT HTTP Node Guide for Dairy Financing Data Workflows
+meta_description: Production architecture guide for FastGPT HTTP nodes covering multi-source dairy document ingestion, cross-system conflict mitigation, private deployment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Dairy Financing Daily Report Data Ingestion, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Dairy Product Financing Daily Reports

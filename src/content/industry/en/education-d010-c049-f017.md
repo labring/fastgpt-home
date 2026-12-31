@@ -3,10 +3,11 @@ title: Deployment and Upgrades for International Student Admissions and Enrollme
 slug: /en/industry/education-d010-c049-f017
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Upgrades | Operations
-meta_description: International Students: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Upgrade Architecture for Admissions Records
+meta_description: FastGPT private-cluster upgrade guide for international student admissions: image version alignment, OpenSandbox and fastAgent migration boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Student Admissions and Enrollment Records, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for International Student Admissions and Enrollment Records: Coordinate Operations and Application Handover

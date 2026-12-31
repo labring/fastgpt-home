@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Teacher Qualification Exams and C
 slug: /en/industry/education-d003-c056-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Conversation | Intake
-meta_description: Teacher Qualifications: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Question Answering for Teacher
+meta_description: FastGPT multi-turn QA for teacher certification: cross-document field conflicts, memory truncation trade-offs, variables pinning, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Teacher Qualification Exams and Certification: Handle Questions and Collect Missing Information

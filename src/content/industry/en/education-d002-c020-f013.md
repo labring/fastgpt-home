@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Grade Entry and Credit Recognition: Co
 slug: /en/industry/education-d002-c020-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Permissions | Checks
-meta_description: Grades and Credits: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RBAC Data Isolation for Grade Entry and Credit
+meta_description: Engineering guide for grade entry and credit recognition reconciliation in FastGPT: cross-document field conflicts, non-standard materials, teamId/tmbId.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Grade Entry and Credit Recognition: Compare Documents and Locate Differences

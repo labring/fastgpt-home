@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的进度记录与统计核对：对话�
 slug: /zh/industry/education-d006-c054-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜会话记录·进度核对
-meta_description: 围绕自学考试考籍与毕业审核的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自学考试考籍与毕：对话日志审计实操
+meta_description: 面向自考考籍与毕业审核场景，拆解课程替代核对、实践论文成绩汇总中的多源单据冲突，给出FastGPT对话审计接口的chatId分页、detail溯源与total计量边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 进度记录与统计核对, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 自学考试考籍与毕业审核的进度记录与统计核对：对话日志与审计

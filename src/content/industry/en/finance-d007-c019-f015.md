@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c019-f015
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Duty-Free Yield Rates
-meta_description: Deployment and Upgrade for Duty-Free Yield Rates
+meta_title: FastGPT Deployment & Upgrades for Duty-Free Yield Reporting
+meta_description: Production FastGPT architecture for duty-free yield reporting: resolve non-standard data field conflicts, align private deployment version dependencies.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Duty-Free Yield Reporting Deployment and Upgrade, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Duty-Free Yield Rates

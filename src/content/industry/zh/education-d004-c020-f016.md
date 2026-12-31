@@ -3,10 +3,11 @@ title: 成绩录入与学分认定的材料起草与责任交接：表单与交�
 slug: /zh/industry/education-d004-c020-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 成绩录入与学分认定｜表单交互·起草交接
-meta_description: 围绕成绩录入与学分认定的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合成绩单、缓考申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT成绩录入与学分认定：材料起草责任表单交互编排
+meta_description: 聚焦成绩单、缓考申请与学分认定表跨表冲突，拆解FastGPTformInput挂起恢复与formInputResult传递的工程权衡，给出正则校验、主数据查验及日志排障的实测核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成绩录入与学分认定, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 成绩录入与学分认定的材料起草与责任交接：表单与交互

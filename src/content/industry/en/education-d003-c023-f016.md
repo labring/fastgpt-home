@@ -3,10 +3,11 @@ title: Forms and User Interaction for Student Discipline and Appeals: Handle Que
 slug: /en/industry/education-d003-c023-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Forms | Intake
-meta_description: Student Appeals: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input Nodes for Disciplinary Appeal Intake
+meta_description: Covers FastGPT interactive form nodes in enterprise workloads, detailing formInput constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary Appeal Intake, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Student Discipline and Appeals: Handle Questions and Collect Missing Information

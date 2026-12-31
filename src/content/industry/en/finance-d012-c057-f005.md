@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c057-f005
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompting for Small Home Appliance
-meta_description: Multi-turn Dialogue and Prompting for Small Home Appliance Marketing Content
+meta_title: FastGPT Multi-Turn Prompts for Small Home Appliance
+meta_description: Engineering guide for FastGPT multi-turn context, prompt assembly, variable key binding, and runtime verification for small home appliance marketing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Small Home Appliance Marketing Content on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompting for Small Home Appliance Marketing Content

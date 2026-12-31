@@ -3,10 +3,11 @@ title: 中小学招生入学组织的多语资料与术语处理：引用来源�
 slug: /zh/industry/education-d009-c008-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜引用溯源·多语术语
-meta_description: 围绕中小学招生入学组织的多语资料与术语处理，说明引用来源与溯源的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学招生多语资料溯源：FastGPT引用数组与参数裁剪工程
+meta_description: 招生方案与录取名单跨表冲突下，FastGPT检索节点quoteList空数组阻断无据生成，quoteMaxToken与limit配比决定长条款完整性，日志定位与回归验证闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 多语资料与术语处理, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 中小学招生入学组织的多语资料与术语处理：引用来源与溯源

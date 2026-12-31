@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c061-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工程机械融资日报的知识库检索与召回
-meta_description: 工程机械融资日报的知识库检索与召回：工程机械融资日报的知识库检索与召回，涵盖配置与验证建议
-keywords: 工程机械、融资日报、知识库检索与召回
+meta_title: 工程机械融资日报：FastGPT知识库召回
+meta_description: 面向整机规格书、工况日志、招投标公示与故障报告，拆解跨页表头、编号错配及废止参数下的FastGPT检索模式、阈值、重排与引用预算权衡。
+keywords: FastGPT, 工程机械, 融资日报, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

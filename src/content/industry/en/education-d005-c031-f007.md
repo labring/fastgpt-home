@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Modern Apprenticeships and Empl
 slug: /en/industry/education-d005-c031-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Chat Records | Versions
-meta_description: Apprenticeships: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Apprenticeship Record Versions
+meta_description: Cross-table field drift and asynchronous timestamps erode version control in apprenticeship records. FastGPT pagination, detail snapshots.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Class Records, FastGPT Chat Log Auditing, responseChatItemId, chatId, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Modern Apprenticeships and Employer-Sponsored Classes: Maintain Document Versions and Changes

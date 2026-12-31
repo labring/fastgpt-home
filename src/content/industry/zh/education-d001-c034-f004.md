@@ -3,10 +3,11 @@ title: 职业技能等级认定社会评价的业务依据查询：向量模型�
 slug: /zh/industry/education-d001-c034-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 职业技能等级认定社会评价｜向量索引·依据查询
-meta_description: 围绕职业技能等级认定社会评价的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合评价实施方案、考生报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业技能等级认定社会评价业务依据查询：FastGPT向量索引
+meta_description: 针对评价实施方案与报名表跨表冲突、证书数据上报复核等痛点，剖析FastGPT分块粒度与多向量映射权衡，给出索引重建窗口期盲区与语义坍缩的排障核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业技能等级认定社会评价, 业务依据查询, FastGPT向量索引, defaultToken, maxToken
 ---
 
 # 职业技能等级认定社会评价的业务依据查询：向量模型与索引

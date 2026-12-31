@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Enrollment Changes and Graduation
 slug: /en/industry/education-d007-c021-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Graduation Eligibility | Conversation | Review
-meta_description: Graduation Eligibility: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue and Prompt Assembly
+meta_description: Field conflicts across status-change forms, enrollment records, and certificate tables, plus FastGPT memory, variables, and prompt assembly trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Status Change and Graduation Eligibility Audit, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Enrollment Changes and Graduation Eligibility: Trace Exceptions and Review Results

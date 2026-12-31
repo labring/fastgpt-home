@@ -3,10 +3,11 @@ title: Workflow Orchestration for Public Vocational Skills Level Assessment: Com
 slug: /en/industry/education-d002-c034-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Workflows | Checks
-meta_description: Skills Certification: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Vocational skills
+meta_description: Cross-document field conflicts, variables type contracts, and interaction branch state machines in FastGPT workflows for vocational certification material.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Certification Material Reconciliation, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Public Vocational Skills Level Assessment: Compare Documents and Locate Differences

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Self-Funded Study Abroad Application Services:
 slug: /en/industry/education-d005-c046-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Workflows | Versions
-meta_description: Study Abroad Services: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Document Versioning
+meta_description: FastGPT DAG orchestration for study abroad document versioning: cross-source field conflicts, type contract trade-offs, node-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Document Versioning and Change Maintenance in Self-Funded, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Self-Funded Study Abroad Application Services: Maintain Document Versions and Changes

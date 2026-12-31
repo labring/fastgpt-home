@@ -3,10 +3,11 @@ title: HTTP Integrations for Training Provider Scheduling and Lesson Records: Ma
 slug: /en/industry/education-d005-c044-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | HTTP | Versions
-meta_description: Training Schedules: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Scheduling Record Version Control
+meta_description: Field conflict mechanics, HTTP node auth and pagination constraints, version and idempotency checks, and log-based diagnosis for FastGPT scheduling.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling and Attendance Reconciliation, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Training Provider Scheduling and Lesson Records: Maintain Document Versions and Changes

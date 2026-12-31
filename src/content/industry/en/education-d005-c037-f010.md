@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Vocational Training Subsidy Applica
 slug: /en/industry/education-d005-c037-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Citations | Versions
-meta_description: Training Subsidies: review citations for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Subsidy Claims
+meta_description: Field conflicts across enrollment, attendance, and certificate records require versioned citation provenance in FastGPT retrieval nodes, with quoteList.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Claims, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Vocational Training Subsidy Applications: Maintain Document Versions and Changes

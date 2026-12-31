@@ -3,10 +3,11 @@ title: 中小学招生入学组织的异常追溯与人工复核：HTTP 接口
 slug: /zh/industry/education-d007-c008-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜接口调用·异常追溯
-meta_description: 围绕中小学招生入学组织的异常追溯与人工复核，说明HTTP 接口与外部系统的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学招生入学组：HTTP接口集成实操
+meta_description: 聚焦招生方案、报名材料与录取名单的跨系统核对，拆解FastGPTHTTP节点变量绑定、假成功识别与分页幂等，给出日志定位与回归验证路径，详解HTTP 接口与外部系统参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 异常追溯与人工复核, FastGPTHTTP接口集成, responseData, variables
 ---
 
 # 中小学招生入学组织的异常追溯与人工复核：HTTP 接口

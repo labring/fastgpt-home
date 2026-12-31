@@ -3,10 +3,11 @@ title: 企业自主技能人才评价的业务依据查询：引用来源与溯�
 slug: /zh/industry/education-d001-c035-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 企业自主技能人才评价｜引用溯源·依据查询
-meta_description: 围绕企业自主技能人才评价的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合企业评价备案表、评价规范确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业自主技能人才评价业务依据查询：FastGPT引用溯源
+meta_description: 企业评价备案表与岗位能力映射时，FastGPT引用数组quoteList与quoteMaxToken裁剪影响溯源完整性，结合detail参数与相似度阈值排障。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业自主技能人才评价, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 企业自主技能人才评价的业务依据查询：引用来源与溯源

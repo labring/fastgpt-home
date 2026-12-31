@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Peer Review Organization: Draft Materials an
 slug: /en/industry/education-d004-c067-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Retrieval | Handover
-meta_description: Peer Review: review retrieval for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for Peer Review Document Drafting
+meta_description: Engineering guide for FastGPT retrieval in peer review: field conflicts, searchMode and similarity trade-offs, quoteMaxToken truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Document Drafting and Responsibility Handover, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Peer Review Organization: Draft Materials and Hand Over Responsibilities

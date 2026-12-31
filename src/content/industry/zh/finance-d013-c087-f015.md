@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c087-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 汽车零部件融资日报的部署与升级
-meta_description: 汽车零部件融资日报的部署与升级：汽车零部件融资日报的部署与升级，涵盖配置与验证建议
-keywords: 汽车零部件、融资日报、部署与升级
+meta_title: 汽车零部件融资日报：FastGPT私有部署升级
+meta_description: 围绕主机厂财报、协会报告、厂商公告与专利文档的跨页表头、印章遮挡及口径冲突，拆解FastGPT镜像对齐、迁移顺序、队列锁与回滚验证。
+keywords: FastGPT, 汽车零部件, 融资日报, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

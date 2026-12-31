@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for School Timetables and After-School Sch
 slug: /en/industry/education-d001-c010-f018
 page_type: 行业问题页
 application_area: education
-meta_title: School Timetables | Reranking | Evidence
-meta_description: School Timetables: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hybrid Reranking for K-12 Timetable and After-School
+meta_description: Cross-source field conflicts in timetable and after-school scheduling corpora, FastGPT hybrid retrieval merge semantics, Cross-Encoder rerank latency.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Timetable and After-School Scheduling Evidence Queries, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for School Timetables and After-School Scheduling: Find Supporting Evidence

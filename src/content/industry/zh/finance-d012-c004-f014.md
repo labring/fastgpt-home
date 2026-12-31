@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c004-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专用设备营销内容的表单与交互
-meta_description: 专用设备营销内容的表单与交互：专用设备营销内容的表单与交互，涵盖配置与验证建议。
-keywords: 专用设备、营销内容与获客、表单与交互
+meta_title: 专用设备营销内容获客：FastGPT表单交互编排
+meta_description: 围绕技术白皮书、合规检测报告、第三方测试报告与协会标准，拆解跨页表头、印章遮挡、型号命名和单位冲突，说明FastGPT表单挂起、结果传递、下游校验及日志回归方法。
+keywords: FastGPT, 专用设备, 营销内容与获客, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

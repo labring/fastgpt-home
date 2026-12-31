@@ -3,10 +3,11 @@ title: 职业院校技能竞赛组织的业务依据查询：模型接入与配�
 slug: /zh/industry/education-d001-c033-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校技能竞赛组织｜模型配置·依据查询
-meta_description: 围绕职业院校技能竞赛组织的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合竞赛规程、报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业院校技能竞赛组织业务依据查询：FastGPT模型接入配置
+meta_description: 聚焦竞赛规程、报名表与成绩确认单的跨源核对，剖析FastGPT五类模型绑定与maxContext、toolChoice等参数制约，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校技能竞赛组织, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 职业院校技能竞赛组织的业务依据查询：模型接入与配置

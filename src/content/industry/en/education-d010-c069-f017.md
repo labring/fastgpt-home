@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Journal Publication Licensing and Annual Veri
 slug: /en/industry/education-d010-c069-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Upgrades | Operations
-meta_description: Journal Licensing: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Private Cluster Upgrade Architecture: License
+meta_description: FastGPT private cluster upgrade guide covering license scan field conflicts, OpenSandbox and fastAgent image alignment, migration script ordering.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Private Cluster Upgrade Architecture, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Journal Publication Licensing and Annual Verification: Coordinate Operations and Application Handover

@@ -3,10 +3,11 @@ title: 企业销售产品培训的多语资料与术语处理：向量模型与�
 slug: /zh/industry/education-d009-c042-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 企业销售产品培训｜向量索引·多语术语
-meta_description: 围绕企业销售产品培训的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合产品手册、销售话术确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业销售产品培训多语资料术语处理：FastGPT向量索引
+meta_description: 拆解产品手册与话术跨表冲突，剖析FastGPT分块粒度与多向量映射权衡，给出索引重建窗口期盲区与日志排障路径，拆解MONGODB_URI与PG_URL参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业销售产品培训, 多语资料与术语处理, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 企业销售产品培训的多语资料与术语处理：向量模型与索引

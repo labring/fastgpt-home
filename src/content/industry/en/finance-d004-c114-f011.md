@@ -4,11 +4,12 @@ slug: /en/industry/finance-d004-c114-f011
 page_type: Industry scenario page
 article_section: Compliance and Internal Policy Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Regulatory Compliance
-meta_description: Document Parsing and Chunking for Regulatory Compliance
+meta_title: FastGPT Document Chunking for Regulatory Knowledge Bases
+meta_description: Production engineering guide for FastGPT regulatory document pipelines: covers heterogeneous layout parsing, chunking trade-offs, three-state indexing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Regulatory Knowledge Bases, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Regulatory Compliance

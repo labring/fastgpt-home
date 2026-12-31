@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Project Annual Progress and Acceptanc
 slug: /en/industry/education-d003-c060-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Workflows | Intake
-meta_description: Research Progress: review workflows for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Research QA
+meta_description: Field-level conflicts across annual progress and acceptance documents, FastGPT DAG state machines, deterministic branch routing, and log-based verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Research Progress and Acceptance QA with, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Project Annual Progress and Acceptance: Handle Questions and Collect Missing Information

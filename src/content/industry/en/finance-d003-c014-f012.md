@@ -4,11 +4,12 @@ slug: /en/industry/finance-d003-c014-f012
 page_type: Industry scenario page
 article_section: Insurance Claim First-Level Review
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Insurance Liability
-meta_description: Model Access and Configuration for Insurance Liability Claim Initial Review
+meta_title: FastGPT Model Integration and Configuration for Liability
+meta_description: Production-grade FastGPT architecture guide for liability insurance claims initial review, covering cross-page clause parsing, model gateway routing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Liability Insurance Claims Initial Review, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Insurance Liability Claim Initial Review

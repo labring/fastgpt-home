@@ -3,10 +3,11 @@ title: 留学行前培训与境外安全提醒的授权访问与对外服务：�
 slug: /zh/industry/education-d008-c047-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 留学行前培训与境外安全提醒｜知识检索·授权访问
-meta_description: 围绕留学行前培训与境外安全提醒的授权访问与对外服务，说明知识库检索与召回的配置前提与核对动作，结合行前培训课件、安全提示清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT留学行前培训与境：知识库召回实操
+meta_description: 针对行前培训课件、安全清单与紧急联系人表的多源异构冲突，剖析FastGPT检索链中searchMode、similarity，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 留学行前培训与境外安全提醒, 授权访问与对外服务, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 留学行前培训与境外安全提醒的授权访问与对外服务：检索召回

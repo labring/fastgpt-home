@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Journal Review, Proofreading and Edito
 slug: /en/industry/education-d005-c068-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Automation | Versions
-meta_description: Journal Editing: review automation for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Scheduled Workflows for Journal Proofreading QC
+meta_description: Field conflicts, batch cursors, tool-direct output, and archive-delay handling in FastGPT scheduled workflows for journal three-stage review.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Three-Stage Review and Proofreading Quality Control, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Journal Review, Proofreading and Editorial Quality: Maintain Document Versions and Changes

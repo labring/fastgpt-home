@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Vocational College Curriculum Planning:
 slug: /en/industry/education-d009-c029-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Parsing | Multilingual
-meta_description: Vocational Curricula: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Document Parsing and Chunking for Vocational
+meta_description: Production FastGPT architecture guide for vocational training program RAG, covering non-standard document parsing, chunk parameter tuning, state machine.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Education Training Program Knowledge Bases, FastGPT Document Chunking, chunkSplitter, indexing, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Vocational College Curriculum Planning: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: 校外培训合规备案与处罚应对的资料版本与变更维护：�
 slug: /zh/industry/education-d005-c045-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 校外培训合规备案与处罚应对｜文档解析·版本维护
-meta_description: 围绕校外培训合规备案与处罚应对的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合办学许可证、课程备案材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT校外培训合规备案：文档解析分块实操
+meta_description: 聚焦办学许可证、课程备案与整改报告的非标分块难题，拆解FastGPTchunkSize与chunkSplitter在跨页表格与扫描印章PDF中的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 校外培训合规备案与处罚应对, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 校外培训合规备案与处罚应对的资料版本与变更维护：文档分块

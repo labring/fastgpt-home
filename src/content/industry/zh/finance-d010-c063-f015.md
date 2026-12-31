@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d010-c063-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 废标项竞价的部署与升级
-meta_description: 废标项竞价的部署与升级：废标项竞价的部署与升级，涵盖配置与验证建议。。。。。。。
-keywords: 废标项、竞价与投标报告、部署与升级
+meta_title: 废标项竞价投标报告：FastGPT私有部署升级
+meta_description: 围绕废标公示、原招标公告与重新招标计划的多轮归并和时间冲突，说明FastGPT私有化部署、镜像对齐、数据快照、队列锁控制及日志报文核验方法。
+keywords: FastGPT, 废标项, 竞价与投标报告, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

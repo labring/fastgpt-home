@@ -3,10 +3,11 @@ title: 科研项目任务书签订的业务依据查询：上下文与 token
 slug: /zh/industry/education-d001-c058-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜上下文·依据查询
-meta_description: 围绕科研项目任务书签订的业务依据查询，说明上下文与 token的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目任务书签：上下文与Token实操
+meta_description: 聚焦任务书签订中多源单据核对与印章扫描件解析，剖析FastGPT的maxContext、quoteMaxToken与maxResponse在长条款注入时的预算博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 业务依据查询, FastGPT上下文与Token, quoteMaxToken, messages
 ---
 
 # 科研项目任务书签订的业务依据查询：上下文与 token

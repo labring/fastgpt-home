@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的材料起草与责任交接：表单与交�
 slug: /zh/industry/education-d004-c039-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜表单交互·起草交接
-meta_description: 围绕考务组织与违纪处理的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT考务组织与违纪处理：材料起草责任表单交互编排
+meta_description: 聚焦考务手册与违纪记录单的跨表冲突，剖析FastGPTformInput挂起恢复机制与formInputResult传递边界，给出代码沙盒校验与日志排障的落地路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 考务组织与违纪处理的材料起草与责任交接：表单与交互

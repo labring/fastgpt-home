@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c097-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 焦煤财报分析的文档解析与分块
-meta_description: 焦煤财报分析的文档解析与分块：焦煤财报分析的文档解析与分块，涵盖配置与验证建议。
-keywords: 焦煤、财报分析与报告生成、文档解析与分块
+meta_title: 焦煤财报分析文档解析与分块：FastGPT参数权衡与排障
+meta_description: 聚焦焦煤供需报告跨页表头、政策扫描件印章遮挡与煤种混用痛点，拆解FastGPT分块参数与三态索引机制，给出日志定位与回归验证路径。
+keywords: FastGPT, 焦煤, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

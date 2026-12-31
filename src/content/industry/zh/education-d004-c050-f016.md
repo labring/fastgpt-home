@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的材料起草与责任交接：表单�
 slug: /zh/industry/education-d004-c050-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜表单交互·起草交接
-meta_description: 围绕外籍教师聘任与课程安排的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 外籍教师聘任表单交互：FastGPT工作流挂起恢复与跨表核验
+meta_description: 聚焦外籍教师聘任与课程安排中的表单交互环节，剖析FastGPT工作流表单节点挂起恢复机制与跨表字段冲突，给出参数约束、日志核验与回归验证的工程实践。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 材料起草与责任交接, FastGPT表单交互编排, formInputResult, formInput
 ---
 
 # 外籍教师聘任与课程安排的材料起草与责任交接：表单与交互

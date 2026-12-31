@@ -4,11 +4,12 @@ slug: /en/industry/finance-d011-c071-f014
 page_type: Industry scenario page
 article_section: In-App Natural Language Search
 is_part_of: FastGPT Tech Center
-meta_title: Form and Interaction for In-Application Natural Language
-meta_description: Form and Interaction for In-Application Natural Language Retrieval of Indicator Calibers
+meta_title: FastGPT Interactive Form Nodes: Enterprise Architecture Guid
+meta_description: Production FastGPT architecture guide covering cross-source primary key mismatch, form state machine boundaries, runtime field verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Natural-Language Retrieval of Metric Definition Definitions, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Form and Interaction for In-Application Natural Language Retrieval of Indicator Calibers

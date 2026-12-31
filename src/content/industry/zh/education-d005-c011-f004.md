@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的资料版本与变更维护：向量模型�
 slug: /zh/industry/education-d005-c011-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜向量索引·版本维护
-meta_description: 围绕中小学考试命题阅卷的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学考试命题阅卷资料版本变更维护：FastGPT向量索引
+meta_description: 聚焦双向细目表与评分细则的版本变更，剖析FastGPT分块粒度与多向量映射的召回权衡，揭示重建索引时parsed数据漏召回盲区，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 资料版本与变更维护, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 中小学考试命题阅卷的资料版本与变更维护：向量模型与索引

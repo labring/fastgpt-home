@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的资料版本与变更维护：向量模�
 slug: /zh/industry/education-d005-c063-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜向量索引·版本维护
-meta_description: 围绕学术不端举报调查处理的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术不端举报调查处理资料版本变更维护：FastGPT向量索引
+meta_description: 针对举报材料、调查报告、专家鉴定意见与处理决定的多源异构冲突，剖析FastGPT分块粒度、多向量映射与索引同步窗口期盲区，给出日志级排障与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 资料版本与变更维护, FastGPT向量索引, defaultToken, maxToken
 ---
 
 # 学术不端举报调查处理的资料版本与变更维护：向量模型与索引

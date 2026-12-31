@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d004-c114-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 监管办法合规的文档解析与分块
-meta_description: 监管办法合规的文档解析与分块：监管办法合规的文档解析与分块，涵盖配置与验证建议。
-keywords: 监管办法、合规与内部制度问答、文档解析与分块
+meta_title: 监管办法合规内部制度问答：FastGPT文档解析分块
+meta_description: 面向监管规范性文件、处罚决定书与监管问答，梳理扫描遮挡、文号冲突、废止条款并存等解析风险，结合 FastGPT 分块参数、索引三态与日志核验给出落地方案。
+keywords: FastGPT, 监管办法, 合规与内部制度问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

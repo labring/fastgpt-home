@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c099-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 燃气营销内容的部署与升级
-meta_description: 燃气营销内容的部署与升级：燃气营销内容的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 燃气、营销内容与获客、部署与升级
+meta_title: 燃气营销内容部署升级：多源财报台账与FastGPT迁移实战
+meta_description: 围绕燃气财报PDF、管网台账、气源指导价与政策文件，解析跨页表头、口径冲突和时间戳错位，结合FastGPT私有化镜像、数据存储参数与手动迁移顺序，给出升级排障和回归核验方法。
+keywords: FastGPT, 燃气, 营销内容与获客, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

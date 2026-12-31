@@ -3,10 +3,11 @@ title: Workflow Orchestration for Student Discipline and Appeals: Manage Authori
 slug: /en/industry/education-d008-c023-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Workflows | Access
-meta_description: Student Appeals: review workflows for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Disciplinary Appeals
+meta_description: FastGPT DAG orchestration for disciplinary decisions and appeals: cross-source field conflicts, enum-gated branch routing, variables type contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Disciplinary Decisions and Appeal Handling, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Student Discipline and Appeals: Manage Authorized Access and External Services

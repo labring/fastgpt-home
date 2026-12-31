@@ -3,10 +3,11 @@ title: Workflow Orchestration for Student Awards, Financial Aid and Hardship Ass
 slug: /en/industry/education-d001-c022-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Workflows | Evidence
-meta_description: Student Financial Aid: review workflows for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Student Aid Verification
+meta_description: Engineering guide for FastGPT workflow orchestration in student aid verification: field normalization, enum branching, type contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid, Loan, and Hardship Determination Business, FastGPT Workflow Orchestration, variables, responseData, enterprise RAG
 ---
 
 # Workflow Orchestration for Student Awards, Financial Aid and Hardship Assessment: Find Supporting Evidence

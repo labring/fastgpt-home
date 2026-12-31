@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Project Annual Progress and Acceptanc
 slug: /en/industry/education-d010-c060-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Workflows | Operations
-meta_description: Research Progress: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Research Acceptance
+meta_description: Field conflicts, non-standard formats, and cross-node type mismatches in FastGPT DAG orchestration for annual research progress and acceptance.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Research Progress and Acceptance Handover, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Project Annual Progress and Acceptance: Coordinate Operations and Application Handover

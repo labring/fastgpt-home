@@ -3,10 +3,11 @@ title: 技工院校学制教育管理的问答受理与缺项补问：工具调�
 slug: /zh/industry/education-d003-c032-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 技工院校学制教育管理｜工具调用·缺项补问
-meta_description: 围绕技工院校学制教育管理的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合学籍注册表、教学计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT技工院校学制教育管理：问答受理缺项工具调用插件
+meta_description: 针对技工院校学籍注册、教学计划与毕业审核单证冲突，剖析FastGPT工具调用节点必填参数锁死、多工具语义撞车抑制及OpenSandbox沙盒边界，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 技工院校学制教育管理, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 技工院校学制教育管理的问答受理与缺项补问：工具调用与插件

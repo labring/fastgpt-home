@@ -3,10 +3,11 @@ title: HTTP Integrations for Off-Campus Training Registration and Compliance: Tr
 slug: /en/industry/education-d007-c045-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | HTTP | Review
-meta_description: Training Compliance: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Compliance Filing Trace and Review
+meta_description: Architecture guide for FastGPT HTTP request nodes in compliance filing reconciliation: heterogeneous payload conflicts, pagination and timeout trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Off-Campus Training Compliance Filings, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Off-Campus Training Registration and Compliance: Trace Exceptions and Review Results

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c111-f004
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Livestock and Poultry
-meta_description: Vector Models and Indexing for Livestock and Poultry Farming Investment Research Knowledge Base Construction
+meta_title: FastGPT Vector Indexing for Livestock Farming Research
+meta_description: Production FastGPT architecture guide for livestock farming research knowledge bases, covering heterogeneous field reconciliation, dual-store mapping.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Livestock Farming Research Knowledge Bases, FastGPT Vector Indexing, PG_URL, indexing, enterprise RAG
 ---
 
 # Vector Models and Indexing for Livestock and Poultry Farming Investment Research Knowledge Base Construction

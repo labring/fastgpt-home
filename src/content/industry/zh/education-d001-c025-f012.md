@@ -3,10 +3,11 @@ title: 研究生培养过程管理的业务依据查询：文档解析与分块
 slug: /zh/industry/education-d001-c025-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜文档解析·依据查询
-meta_description: 围绕研究生培养过程管理的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生培养过程管理业务依据查询：FastGPT文档解析分块
+meta_description: 针对培养计划、开题报告等单据的跨页表头与扫描印章痛点，剖析FastGPT分块参数与三态索引机制，给出日志核验与回归验证路径，给出parsed与indexing工程约束与报文核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 研究生培养过程管理的业务依据查询：文档解析与分块

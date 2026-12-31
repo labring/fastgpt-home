@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Adult College Entrance Applications
 slug: /en/industry/education-d003-c055-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | Citations | Intake
-meta_description: Adult Admissions: review citations for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Enrollment
+meta_description: FastGPT field conflicts across registration forms and admission rosters, quoteList and quoteMaxToken trade-offs, batch-tag filtering, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Higher Education Enrollment Q&A, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citations and Source Traceability for Adult College Entrance Applications and Admissions: Handle Questions and Collect Missing Information

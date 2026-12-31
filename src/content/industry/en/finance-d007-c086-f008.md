@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c086-f008
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Auto Service Yield Rates
-meta_description: Tool Calling and Plugins for Auto Service Yield Rates
+meta_title: FastGPT Tool Calling for Automotive Service Margin Workflows
+meta_description: Production FastGPT architecture guide for automotive service margin reporting: multi-source data alignment, functionCall tool routing, private deployment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automotive Service Margin Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Auto Service Yield Rates

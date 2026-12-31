@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d015-c072-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 授信申请风控的工作流编排
-meta_description: 授信申请风控的工作流编排：授信申请风控的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 授信申请、风控与授信材料审核、工作流编排
+meta_title: 授信申请风控授信材料审核：FastGPT工作流编排
+meta_description: 围绕授信申请表、征信报告、银行流水、资产证明与工商备案的跨页、遮挡、编码与时序冲突，拆解FastGPT DAG编排、交互挂起、variables契约及日志排障验证。
+keywords: FastGPT, 授信申请, 风控与授信材料审核, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

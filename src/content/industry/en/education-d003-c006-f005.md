@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Kindergarten Operations and Quali
 slug: /en/industry/education-d003-c006-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Conversation | Intake
-meta_description: Kindergarten Quality: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Self-Assessment Intake Architecture
+meta_description: Multi-turn intake design for kindergarten self-assessment on FastGPT: variables pinning, memory truncation, chatId role isolation, maxContext budgeting.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Practice and Quality Self-Assessment, FastGPT Multi-Turn Prompts, variables, messages, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Kindergarten Operations and Quality Self-Assessment: Handle Questions and Collect Missing Information

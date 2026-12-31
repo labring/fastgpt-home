@@ -3,10 +3,11 @@ title: 幼儿园卫生保健与膳食管理的业务依据查询：上下文与 
 slug: /zh/industry/education-d001-c003-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园卫生保健与膳食管理｜上下文·依据查询
-meta_description: 围绕幼儿园卫生保健与膳食管理的业务依据查询，说明上下文与 token的配置前提与核对动作，结合膳食食谱、食品留样记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园卫生保健与：上下文与Token实操
+meta_description: 针对幼儿园保健医与食堂管理员在膳食食谱、留样记录、消毒台账等单据核对中的非标痛点，剖析FastGPT中maxContext，详解上下文与 token参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园卫生保健与膳食管理, 业务依据查询, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 幼儿园卫生保健与膳食管理的业务依据查询：上下文与 token

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c009-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding for Industrial Park Yield Data
-meta_description: Sharing and Embedding for Industrial Park Yield Data
+meta_title: FastGPT Sharing and Embedding for Industrial Park Yield
+meta_description: Production-grade FastGPT architecture guide for industrial park yield reporting: cross-source ledger conflicts, shareId/customUid/chatId parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Park Yield Reporting, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Industrial Park Yield Data

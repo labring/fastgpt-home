@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c003-f009
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Specialized Chain
-meta_description: Citation Source and Traceability for Specialized Chain Investment Research Knowledge Base Construction
+meta_title: FastGPT Citation Traceability for Chain Retail Investment
+meta_description: Covers field conflict, timestamp pollution, FastGPT quoteList architecture, parameter tradeoffs, runtime verification, and regression troubleshooting.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chain Retail Investment Research Knowledge Bases, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Specialized Chain Investment Research Knowledge Base Construction

@@ -3,10 +3,11 @@ title: 区县教研活动与听评课的多语资料与术语处理：多轮对�
 slug: /zh/industry/education-d009-c012-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 区县教研活动与听评课｜多轮对话·多语术语
-meta_description: 围绕区县教研活动与听评课的多语资料与术语处理，说明多轮对话与提示词的配置前提与核对动作，结合教研活动通知、听课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT区县教研活动与听评课：多语资料术语多轮对话编排
+meta_description: 聚焦教研活动通知、听课记录与评课纪要的跨单据核对，剖析FastGPT记忆轮数与variables主键固化权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 区县教研活动与听评课, 多语资料与术语处理, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 区县教研活动与听评课的多语资料与术语处理：多轮对话与提示词

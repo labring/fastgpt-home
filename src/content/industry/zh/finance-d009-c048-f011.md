@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c048-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 城商行研报检索的文档解析与分块
-meta_description: 城商行研报检索的文档解析与分块：城商行研报检索的文档解析与分块，涵盖配置与验证建议
-keywords: 城商行、研报检索与问答、文档解析与分块
+meta_title: 城商行研报检索问答：FastGPT文档解析分块
+meta_description: 面向信贷台账、1104报表、区域经济月报、征信档案与同业研报，拆解FastGPT跨页表头、口径冲突、单位混用及废止条款的解析分块、索引状态核验与日志排障。
+keywords: FastGPT, 城商行, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

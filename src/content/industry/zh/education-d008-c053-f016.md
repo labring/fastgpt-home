@@ -3,10 +3,11 @@ title: 高校招生体检组织的授权访问与对外服务：表单与交互
 slug: /zh/industry/education-d008-c053-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜表单交互·授权访问
-meta_description: 围绕高校招生体检组织的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校招生体检表单交互：FastGPT授权访问落地
+meta_description: 拆解体检表、复检申请与受限专业告知的表单交互链路，剖析FastGPTformInput挂起恢复、formInputResult校验边界与私有化集成约束，给出日志报文排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 高校招生体检组织的授权访问与对外服务：表单与交互

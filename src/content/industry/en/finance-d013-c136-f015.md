@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c136-f015
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of Precious Metal Financing Daily
-meta_description: Deployment and Upgrade of Precious Metal Financing Daily Reports
+meta_title: FastGPT Deployment and Upgrade Guide for Precious Metals
+meta_description: Production-grade FastGPT architecture guide covering multi-source precious metals document field conflict resolution, private cluster stateful dependency.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Precious Metals Financing Daily Reports, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade of Precious Metal Financing Daily Reports

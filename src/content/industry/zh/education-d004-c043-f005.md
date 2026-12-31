@@ -3,10 +3,11 @@ title: 培训机构招生咨询转化的材料起草与责任交接：多轮对�
 slug: /zh/industry/education-d004-c043-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构招生咨询转化｜多轮对话·起草交接
-meta_description: 围绕培训机构招生咨询转化的材料起草与责任交接，说明多轮对话与提示词的配置前提与核对动作，结合招生简章、咨询记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT培训机构招生咨询转化：材料起草责任多轮对话编排
+meta_description: 针对招生简章、咨询记录、试听课安排与报名合同的多源异构核对，剖析FastGPT记忆轮数截取与variables固化主键的权衡，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构招生咨询转化, 材料起草与责任交接, FastGPT多轮对话编排, chatId, variables
 ---
 
 # 培训机构招生咨询转化的材料起草与责任交接：多轮对话与提示词

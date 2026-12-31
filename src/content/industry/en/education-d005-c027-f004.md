@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Graduate Employment Contracts and Destinati
 slug: /en/industry/education-d005-c027-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Vector Indexes | Versions
-meta_description: Graduate Destinations: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Index Versioning for Employment Records
+meta_description: Chunking constraints, vector mapping, index state machines, and rebuild-window troubleshooting for FastGPT retrieval over employment contracts and graduate.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Employment Contracts and Graduate Destination Records, FastGPT Vector Indexing, defaultToken, maxToken, enterprise RAG
 ---
 
 # Vector Models and Indexes for Graduate Employment Contracts and Destination Statistics: Maintain Document Versions and Changes

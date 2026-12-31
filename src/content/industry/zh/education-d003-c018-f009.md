@@ -3,10 +3,11 @@ title: 本科培养方案修订的问答受理与缺项补问：工具调用与�
 slug: /zh/industry/education-d003-c018-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 本科培养方案修订｜工具调用·缺项补问
-meta_description: 围绕本科培养方案修订的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合培养方案、课程大纲确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科培养方案修订问答受理缺项补问：FastGPT工具调用插件
+meta_description: 聚焦培养方案修订中课程矩阵对齐、学分结构冲突与新旧方案适用边界，拆解FastGPT工具调用节点必填主键追问策略、多工具语义撞车抑制与OpenSandbox沙盒额度约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科培养方案修订, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 本科培养方案修订的问答受理与缺项补问：工具调用与插件

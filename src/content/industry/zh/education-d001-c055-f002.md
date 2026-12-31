@@ -3,10 +3,11 @@ title: 成人高考报名与录取管理的业务依据查询：上下文与 tok
 slug: /zh/industry/education-d001-c055-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 成人高考报名与录取管理｜上下文·依据查询
-meta_description: 围绕成人高考报名与录取管理的业务依据查询，说明上下文与 token的配置前提与核对动作，结合成人高考报名表、照顾加分材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT成人高考报名与录：上下文与Token实操
+meta_description: 聚焦成人高考报名表、加分材料与录取名册的跨源核对，拆解FastGPT中maxContext、quoteMaxToken与maxResponse的预算博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成人高考报名与录取管理, 业务依据查询, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 成人高考报名与录取管理的业务依据查询：上下文与 token

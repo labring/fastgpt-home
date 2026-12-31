@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Technical College Program Management: Track Pr
 slug: /en/industry/education-d006-c032-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Tool Calls | Progress
-meta_description: Technical Colleges: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Vocational Education Records
+meta_description: FastGPT tool calling and plugin architecture for reconciling vocational student status, training records, and graduation audits, covering parameter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Education Progress Records and Statistical Reconciliati, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Technical College Program Management: Track Progress and Check Statistics

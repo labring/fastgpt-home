@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c053-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Diversified Financial
-meta_description: Document Parsing and Chunking for Diversified Financial Sector Financial Report Analysis
+meta_title: FastGPT Document Chunking: Enterprise Architecture Guide
+meta_description: Production-grade FastGPT architecture guidance for parsing mixed regulatory filings, research reports, and trading logs, covering pipeline state.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Source Financial Earnings Analysis Workflows, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Diversified Financial Sector Financial Report Analysis

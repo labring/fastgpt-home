@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Exam Organization and Misconduc
 slug: /en/industry/education-d006-c039-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Chat Records | Progress
-meta_description: Exam Administration: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Exam Violation Handling
+meta_description: FastGPT audit logging for exam violation handling: cross-table field conflicts, chatId pagination semantics, detail snapshot restoration.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Administration and Violation Handling, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Exam Organization and Misconduct Handling: Track Progress and Check Statistics

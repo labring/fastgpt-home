@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c143-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 软件开发收益率的对话日志与审计
-meta_description: 软件开发收益率的对话日志与审计：软件开发收益率的对话日志与审计，涵盖配置与验证建议
-keywords: 软件开发、收益率与行情日报播报、对话日志与审计
+meta_title: 软件开发收益率行情日报播报：FastGPT对话日志审计
+meta_description: 围绕提交记录、架构稿、Issue与依赖日志的命名版本冲突，说明FastGPT对话审计接口分页、溯源明细与MongoDB共库权衡，给出报文核验和上线回归路径。
+keywords: FastGPT, 软件开发, 收益率与行情日报播报, FastGPT对话日志审计, chatId, pageSize
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

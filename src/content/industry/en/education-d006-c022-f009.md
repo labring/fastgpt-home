@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Student Awards, Financial Aid and Hardship Ass
 slug: /en/industry/education-d006-c022-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Tool Calls | Progress
-meta_description: Student Financial Aid: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calls for Student Aid Verification
+meta_description: FastGPT architecture for student aid verification: tool call constraints, sandbox plugins, and log-based reconciliation across aid forms, loan receipts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid, Loan, and Hardship Verification, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Student Awards, Financial Aid and Hardship Assessment: Track Progress and Check Statistics

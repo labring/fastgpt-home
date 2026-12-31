@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c055-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 大气治理财报分析的多轮对话与提示词
-meta_description: 大气治理财报分析的多轮对话与提示词：大气治理财报分析的多轮对话与提示词，涵盖配置与验证建议
-keywords: 大气治理、财报分析与报告生成、多轮对话与提示词
+meta_title: 大气治理财报分析报告生成：FastGPT多轮对话编排
+meta_description: 围绕监测数据、排放月报、政策文件与气象接口的字段错位、印章遮挡及版本冲突，拆解FastGPT记忆截取、变量固化与上下文污染权衡，给出日志排障路径。
+keywords: FastGPT, 大气治理, 财报分析与报告生成, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

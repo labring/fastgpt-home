@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c079-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 普钢投研知识库建设的文档解析与分块
-meta_description: 普钢投研知识库建设的文档解析与分块：普钢投研知识库建设的文档解析与分块，涵盖配置与验证建议
-keywords: 普钢、投研知识库建设与治理、文档解析与分块
+meta_title: 普钢投研知识库建设治理：FastGPT文档解析分块
+meta_description: 围绕行情日报、供需月报、钢厂台账与现货报价单，处理跨页表头、印章遮挡、口径冲突，结合FastGPT分块参数与索引三态完成排障核验。
+keywords: FastGPT, 普钢, 投研知识库建设与治理, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Forms and User Interaction for Peer Review Organization: Draft Materials 
 slug: /en/industry/education-d004-c067-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Forms | Handover
-meta_description: Peer Review: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms for Peer Review Handoff
+meta_description: Cross-source field conflicts in review invitations and opinion receipts, FastGPT formInput suspension and resume semantics, downstream master-data.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Material Drafting and Responsibility Handoff, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Peer Review Organization: Draft Materials and Hand Over Responsibilities

@@ -3,10 +3,11 @@ title: 区县教研活动与听评课的资料版本与变更维护：向量模�
 slug: /zh/industry/education-d005-c012-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 区县教研活动与听评课｜向量索引·版本维护
-meta_description: 围绕区县教研活动与听评课的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合教研活动通知、听课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 区县听评课资料版本维护：FastGPT向量模型与索引工程实践
+meta_description: 聚焦教研通知、听课记录与评课纪要的跨单据版本冲突，剖析FastGPT分块粒度、多向量映射与索引重建窗口期盲区，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 区县教研活动与听评课, 资料版本与变更维护, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 区县教研活动与听评课的资料版本与变更维护：向量模型与索引

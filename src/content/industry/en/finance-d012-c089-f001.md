@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c089-f001
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Oil and Gas
-meta_description: HTTP Interfaces and External Systems for Oil and Gas Extraction Marketing Content
+meta_title: FastGPT HTTP API Integration for Oil and Gas Marketing
+meta_description: Production engineering guide for FastGPT HTTP node integration with oil and gas upstream systems, covering multi-source data conflict resolution.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Oil and Gas Marketing Content in FastGPT, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Oil and Gas Extraction Marketing Content

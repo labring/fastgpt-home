@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Corporate Compliance and Safety Training: Coo
 slug: /en/industry/education-d010-c041-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Upgrades | Operations
-meta_description: Compliance Training: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment & Upgrades for Enterprise Compliance
+meta_description: FastGPT upgrade operations for compliance training: cross-table conflicts, image alignment, manual migration triggers, snapshot rollback.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Compliance and Security Training Handover, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Corporate Compliance and Safety Training: Coordinate Operations and Application Handover

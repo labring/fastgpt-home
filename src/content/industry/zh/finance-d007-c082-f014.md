@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c082-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水产养殖收益率的表单与交互
-meta_description: 水产养殖收益率的表单与交互：水产养殖收益率的表单与交互，涵盖配置与验证建议。。。
-keywords: 水产养殖、收益率与行情日报播报、表单与交互
+meta_title: 水产养殖收益率行情日报播报：FastGPT表单交互编排
+meta_description: 围绕监测记录、投喂日志、苗种繁育与病害档案，解析FastGPTformInput挂起恢复、formInputResult下游校验、variables映射边界及日志报文排障方法。
+keywords: FastGPT, 水产养殖, 收益率与行情日报播报, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

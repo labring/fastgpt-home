@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的异常追溯与人工复核：HTTP �
 slug: /zh/industry/education-d007-c054-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜接口调用·异常追溯
-meta_description: 围绕自学考试考籍与毕业审核的异常追溯与人工复核，说明HTTP 接口与外部系统的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自学考试考籍与毕：HTTP接口集成实操
+meta_description: 聚焦自考考籍毕业审核中课程替代免考核对、实践论文成绩汇总等单据冲突，剖析FastGPT工作流HTTP节点在Authorization鉴权，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 异常追溯与人工复核, FastGPTHTTP接口集成, variables, customUid
 ---
 
 # 自学考试考籍与毕业审核的异常追溯与人工复核：HTTP 接口

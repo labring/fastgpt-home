@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c013-3
 page_type: 行业作业环节页
 article_section: 银行信贷
 is_part_of: FastGPT 技术中心
-meta_title: 信用卡的处理拒付、分期、息费、盗刷和催收争议：哪一部分能交给系统
-meta_description: 信用卡的处理拒付、分期、息费、盗刷和催收争议：哪一部分能交给系统：信用卡的处理拒付、分期、息费、盗刷和催收争议：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 信用卡、银行信贷、环节3
+meta_title: 信用卡争议处理工作流编排：FastGPT参数契约与排障验证
+meta_description: 拆解信用卡拒付、分期、息费、盗刷与催收争议中多源单据字段冲突，剖析FastGPT工作流DAG编排的variables类型契约，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 信用卡, 处理拒付、分期、息费、盗刷和催收争议, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

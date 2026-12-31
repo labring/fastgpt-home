@@ -3,10 +3,11 @@ title: 幼儿园游戏活动组织的业务依据查询：向量模型与索引
 slug: /zh/industry/education-d001-c002-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园游戏活动组织｜向量索引·依据查询
-meta_description: 围绕幼儿园游戏活动组织的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合游戏观察记录、区域活动计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园游戏活动组织业务依据查询：FastGPT向量索引
+meta_description: 针对幼儿园游戏活动组织非标单据与跨表口径冲突，剖析FastGPT在向量模型与索引环节的defaultToken、maxToken约束权衡及运行日志报文验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园游戏活动组织, 业务依据查询, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 幼儿园游戏活动组织的业务依据查询：向量模型与索引

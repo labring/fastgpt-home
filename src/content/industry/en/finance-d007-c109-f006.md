@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c109-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Electronic Component
-meta_description: Conversation Logs and Auditing for Electronic Component Yield Rates
+meta_title: FastGPT Audit Architecture for Electronic Component Yield
+meta_description: Production-grade FastGPT audit architecture for electronic component yield workflows, covering multi-source spec reconciliation, paginated conversation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Electronic Component Yield Conversation Logs, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Electronic Component Yield Rates

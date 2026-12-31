@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten Safety and Emergency Drills: Trac
 slug: /en/industry/education-d007-c005-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Workflows | Review
-meta_description: Kindergarten Safety: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT DAG Orchestration for Safety Incident Traceability
+meta_description: Field-level alignment, variables type contracts, and deterministic branch routing in FastGPT DAGs for kindergarten safety document traceability and manual.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Incident Traceability and Manual Review, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten Safety and Emergency Drills: Trace Exceptions and Review Results

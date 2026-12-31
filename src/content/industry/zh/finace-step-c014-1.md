@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c014-1
 page_type: 行业作业环节页
 article_section: 公募基金
 is_part_of: FastGPT 技术中心
-meta_title: 债券基金投资与运营的分析发行人财务、债务结构和偿债资源：哪一部分能交给系统
-meta_description: 债券基金投资与运营的分析发行人财务、债务结构和偿债资源：哪一部分能交给系统：债券基金投资与运营的分析发行人财务、债务结构和偿债资源：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 债券基金投资与运营、公募基金、环节1
+meta_title: 债券基金信用分析工作流编排：单据冲突与FastGPT参数边界
+meta_description: 拆解信用报告、估值表与成交单的字段冲突与脏数据，剖析FastGPT工作流在确定性路由与变量契约上的工程权衡，给出日志级排障与回归验证路径。
+keywords: FastGPT, 债券基金投资与运营, 分析发行人财务、债务结构和偿债资源, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

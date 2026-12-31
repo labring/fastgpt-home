@@ -3,10 +3,11 @@ title: Sharing and Embedding for Self-Study Exam Records and Graduation Review: 
 slug: /en/industry/education-d004-c054-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Sharing & Embeds | Handover
-meta_description: Self-Study Exams: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed: Exam Records and Graduation Review
+meta_description: Covers FastGPT share & web embed in enterprise workloads, detailing shareId constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Taught Examination Records and Graduation Review Material, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Self-Study Exam Records and Graduation Review: Draft Materials and Hand Over Responsibilities

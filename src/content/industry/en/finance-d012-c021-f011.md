@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c021-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Miscellaneous General
-meta_description: Document Parsing and Chunking for Miscellaneous General Marketing Content: covering configuration and validation guidance.
+meta_title: FastGPT Document Chunking for Heterogeneous Marketing
+meta_description: Production guide for FastGPT document parsing, chunking, and index state handling for mixed marketing reports, regulatory filings.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Heterogeneous Marketing and Regulatory Content in FastGPT, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Miscellaneous General Marketing Content

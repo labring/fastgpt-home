@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Undergraduate Program Establishme
 slug: /en/industry/education-d003-c017-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Conversation | Intake
-meta_description: Undergraduate Programs: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Intake for Program Approval
+meta_description: Field conflicts across program application forms and training plans, FastGPT memory and maxContext trade-offs, variables keying, and log-level regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Approval, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Undergraduate Program Establishment and Adjustment: Handle Questions and Collect Missing Information

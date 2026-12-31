@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c021-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 其他综合融资日报的引用来源与溯源
-meta_description: 其他综合融资日报的引用来源与溯源：其他综合融资日报的引用来源与溯源，涵盖配置与验证建议
-keywords: 其他综合、融资日报、引用来源与溯源
+meta_title: 其他综合融资日报：FastGPT引用溯源
+meta_description: 围绕第三方指标库、地方监管文件、调研笔记与跨品类报告，解析混合格式、口径冲突和时序错位下的 FastGPT 引用检索、参数裁剪、空引用阻断及报文核验方法。
+keywords: FastGPT, 其他综合, 融资日报, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

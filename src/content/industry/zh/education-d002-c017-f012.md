@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的材料核对与差异定位：文档�
 slug: /zh/industry/education-d002-c017-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜文档解析·材料核对
-meta_description: 围绕本科专业设置与动态调整的材料核对与差异定位，说明文档解析与分块的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科专业设置材料核对：FastGPT文档解析与分块工程实践
+meta_description: 针对专业设置申请表与培养方案等异构单据，剖析FastGPT分块参数与解析管线在跨页表格、扫描印章场景下的切分博弈，给出三态索引核验与排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 材料核对与差异定位, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 本科专业设置与动态调整的材料核对与差异定位：文档解析与分块

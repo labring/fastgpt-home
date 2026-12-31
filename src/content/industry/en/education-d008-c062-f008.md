@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Ethics Review: Manage Authorized Acce
 slug: /en/industry/education-d008-c062-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Workflows | Access
-meta_description: Research Ethics: review workflows for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Ethics Review Workflow Orchestration Architecture
+meta_description: Field conflicts, non-standard OCR formats, and type contract failures in FastGPT ethics review workflows, with node constraints, log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review, FastGPT Workflow Orchestration, formInputResult, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Ethics Review: Manage Authorized Access and External Services

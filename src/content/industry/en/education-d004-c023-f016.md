@@ -3,10 +3,11 @@ title: Forms and User Interaction for Student Discipline and Appeals: Draft Mate
 slug: /en/industry/education-d004-c023-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Forms | Handover
-meta_description: Student Appeals: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Interactive Form Nodes for Disciplinary Case
+meta_description: Field conflicts across disciplinary records and appeals, FastGPT formInput suspension semantics, downstream validation gates, and log-based regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Disciplinary Case Drafting and Appeal Handover, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Student Discipline and Appeals: Draft Materials and Hand Over Responsibilities

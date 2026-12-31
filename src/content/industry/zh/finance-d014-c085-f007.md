@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c085-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水泥财报分析的工作流编排
-meta_description: 水泥财报分析的工作流编排：水泥财报分析的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 水泥、财报分析与报告生成、工作流编排
+meta_title: 水泥财报分析报告生成：FastGPT工作流编排
+meta_description: 针对水泥行业简报跨页表头、财报PDF断行、价格口径混用与政策条款修订，拆解FastGPT DAG编排、variables契约、交互挂起及日志回归验证方法。
+keywords: FastGPT, 水泥, 财报分析与报告生成, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

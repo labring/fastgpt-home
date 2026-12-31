@@ -3,10 +3,11 @@ title: 幼儿园安全防护与应急演练的授权访问与对外服务：检�
 slug: /zh/industry/education-d008-c005-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园安全防护与应急演练｜知识检索·授权访问
-meta_description: 围绕幼儿园安全防护与应急演练的授权访问与对外服务，说明知识库检索与召回的配置前提与核对动作，结合安全隐患排查表、应急预案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园安全防护与：知识库召回实操
+meta_description: 幼儿园安全防护与应急演练场景下，安全隐患排查表、应急预案与演练记录跨单据检索召回面临非标结构与脏数据冲突，拆解FastGPTsearchMode与usingReRank参数权衡实操闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园安全防护与应急演练, 授权访问与对外服务, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 幼儿园安全防护与应急演练的授权访问与对外服务：检索召回

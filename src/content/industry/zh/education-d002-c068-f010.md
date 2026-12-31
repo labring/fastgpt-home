@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的材料核对与差异定位：引用�
 slug: /zh/industry/education-d002-c068-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜引用溯源·材料核对
-meta_description: 围绕期刊三审三校与编校质量的材料核对与差异定位，说明引用来源与溯源的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 期刊三审三校引用溯源：FastGPT参数权衡与排障
+meta_description: 针对三审单与校样核对，剖析FastGPTquoteList空数组阻断、quoteMaxToken与limit配比，结合detail参数与日志定位差异，保障编校质量可回指原文。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 材料核对与差异定位, FastGPT引用溯源, similarity, quoteList
 ---
 
 # 期刊三审三校与编校质量的材料核对与差异定位：引用来源与溯源

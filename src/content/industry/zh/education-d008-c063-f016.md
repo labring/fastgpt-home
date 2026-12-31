@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的授权访问与对外服务：表单与�
 slug: /zh/industry/education-d008-c063-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜表单交互·授权访问
-meta_description: 围绕学术不端举报调查处理的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术不端举报调查表单交互：FastGPT工作流挂起恢复与校验
+meta_description: 学术不端举报调查涉及举报材料、调查报告等多源异构单据，表单节点仅校验非空，需下游代码沙盒或HTTP节点核验单据号与跨表逻辑，本文剖析FastGPT挂起恢复状态机与排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 学术不端举报调查处理的授权访问与对外服务：表单与交互

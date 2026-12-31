@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c024-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 农化制品营销内容的文档解析与分块
-meta_description: 农化制品营销内容的文档解析与分块：农化制品营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 农化制品、营销内容与获客、文档解析与分块
+meta_title: 农化制品营销内容获客：FastGPT文档解析分块
+meta_description: 围绕行业月报、上市财报、专利文档与田间试验集，处理跨页表头、单位混用、证号冲突及标准时效，结合 FastGPT 三态索引与分块参数权衡，给出日志核验和回归方法。
+keywords: FastGPT, 农化制品, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

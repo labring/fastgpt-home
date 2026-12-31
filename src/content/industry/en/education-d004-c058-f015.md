@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Project Task Agreement Signing: Dra
 slug: /en/industry/education-d004-c058-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Retrieval | Handover
-meta_description: Research Agreements: review retrieval for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Task Book Signing
+meta_description: Field conflicts and retrieval noise across heterogeneous task book documents, FastGPT multi-route recall parameters, component verification matrix.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Book Signing, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Project Task Agreement Signing: Draft Materials and Hand Over Responsibilities

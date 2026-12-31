@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c079-f001
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Carbon Steel Yield
-meta_description: HTTP Interfaces and External Systems for Carbon Steel Yield Rates
+meta_title: FastGPT HTTP API Integration for Rebar Yield Rate Workflows
+meta_description: Production-grade FastGPT architecture guide for rebar yield rate workflows, covering heterogeneous market data ingestion, HTTP node integration boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Rebar Yield Rate Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Carbon Steel Yield Rates

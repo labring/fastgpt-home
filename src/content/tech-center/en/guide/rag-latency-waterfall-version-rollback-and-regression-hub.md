@@ -9,6 +9,7 @@ meta_description: Learn how FastGPT performance analysis, retrieval waterfalls, 
 delivery_metadata: {"source_front_matter":{"task_id":"W23-hub-03","article_id":"W23-hub-03-en","language":"en","content_type":"hub","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"rag-latency-waterfall-version-rollback-and-regression-hub","source_file":"聚合导航-W23/英文/W23-hub-03-en.md","sha256":"747c9c08cd197ab42886f6e23f8185e571765e65daced5cd71f3012dd28d8080","meta_title":"FastGPT Observability and Controlled Release Guide","meta_description":"Learn how FastGPT performance analysis, retrieval waterfalls, rerank tuning, prompt rollback, and downvoted chat exports support controlled releases.","paired_zh_sha256":"296537cab05d6e9757692493a2de2a7a0df649b6f24d127af8775e1347169a0e","suggested_path":"/guide/rag-latency-waterfall-version-rollback-and-regression-hub","length":"1115","length_unit":"en_words"},"editorial_notes":["**Source**: \"FastGPT Observability and Controlled Release Hub: Retrieval Latency Waterfalls, Prompt Version Rollback, and Downvoted Chat Regression\" is compiled and verified against FastGPT v4.18.3 official documentation as of 2026-12-21; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, RAG latency waterfall, retrieval observability, workflow version rollback, downvoted chat regression, controlled release
 ---
 
 # FastGPT Observability and Controlled Release Hub: Retrieval Latency Waterfalls, Prompt Version Rollback, and Downvoted Chat Regression

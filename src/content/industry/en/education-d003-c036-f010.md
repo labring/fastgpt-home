@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Professional Qualification Exam App
 slug: /en/industry/education-d003-c036-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Professional Exams | Citations | Intake
-meta_description: Professional Exams: review citations for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Traceability for Audit Q&A Intake
+meta_description: Cross-table field conflicts in exam registration audits stress FastGPT retrieval: quoteList provenance, quoteMaxToken truncation, similarity thresholds.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Qualification Audit Q&A Intake and Missing-Item Follow-Up, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Professional Qualification Exam Applications: Handle Questions and Collect Missing Information

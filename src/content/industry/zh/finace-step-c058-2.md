@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c058-2
 page_type: 行业作业环节页
 article_section: 银行理财
 is_part_of: FastGPT 技术中心
-meta_title: 非现金管理类理财投资与运营的对信用、权益、跨资产或衍生品头寸完成研究：哪一部分能交给系统
-meta_description: 非现金管理类理财投资与运营的对信用、权益、跨资产或衍生品头寸完成研究：哪一部分能交给系统
-keywords: 非现金管理类理财投资与运营、银行理财、环节2
+meta_title: FastGPT非现金管理类理财：工作流编排实操
+meta_description: 拆解估值表、衍生品确认书与交易指令的跨表字段冲突，剖析FastGPT工作流中variables类型契约、selectResult分支路由与responseData回写的工程约束。
+keywords: FastGPT, 非现金管理类理财投资与运营, 对信用、权益、跨资产或衍生品头寸完成研究, FastGPT工作流编排, formInputResult, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

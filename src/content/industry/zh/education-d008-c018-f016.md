@@ -3,10 +3,11 @@ title: 本科培养方案修订的授权访问与对外服务：表单与交互
 slug: /zh/industry/education-d008-c018-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 本科培养方案修订｜表单交互·授权访问
-meta_description: 围绕本科培养方案修订的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合培养方案、课程大纲确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 本科培养方案修订授权访问对外服务：FastGPT表单交互编排
+meta_description: 聚焦培养方案修订中课程矩阵与学分结构表冲突，剖析FastGPT表单节点formInput与formInputResult的暂停恢复机制，给出私有化部署下的校验边界与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科培养方案修订, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 本科培养方案修订的授权访问与对外服务：表单与交互

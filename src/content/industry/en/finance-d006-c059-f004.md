@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c059-f004
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Industrial Metals Investment
-meta_description: Vector Models and Indexing for Industrial Metals Investment Research Knowledge Base Construction
+meta_title: FastGPT Vector Indexing for Industrial Metals Research
+meta_description: Covers field semantic drift across heterogeneous metal documents, FastGPT dual-store index mapping, chunk parameter boundaries, and runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Metals Investment Research Knowledge Bases, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Industrial Metals Investment Research Knowledge Base Construction

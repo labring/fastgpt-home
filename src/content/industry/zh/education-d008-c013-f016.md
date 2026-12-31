@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的授权访问与对外服务：表单�
 slug: /zh/industry/education-d008-c013-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜表单交互·授权访问
-meta_description: 围绕中小学教师培训学分管理的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学：表单交互编排实操
+meta_description: 聚焦培训通知与学分认定表的跨表冲突，拆解FastGPT表单节点挂起恢复机制与参数边界，给出私有化集成下的日志排障与回归验证路径，详解表单与交互参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 中小学教师培训学分管理的授权访问与对外服务：表单与交互

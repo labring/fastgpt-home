@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for New Employee Onboarding and Tra
 slug: /en/industry/education-d010-c040-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Chat Records | Operations
-meta_description: Employee Onboarding: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs: chatId Pagination and detail Snapshots
+meta_description: FastGPT audit logging for onboarding training: chatId pagination, detail snapshot traceability, MONGODB_URI log store I/O contention.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Training, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for New Employee Onboarding and Training: Coordinate Operations and Application Handover

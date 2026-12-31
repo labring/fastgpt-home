@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten Play Activity Organization: Compa
 slug: /en/industry/education-d002-c002-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Workflows | Checks
-meta_description: Kindergarten Play: review workflows for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Kindergarten Game
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing selectResult constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game Material Reconciliation and Discrepancy Localiza, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten Play Activity Organization: Compare Documents and Locate Differences

@@ -3,10 +3,11 @@ title: 企业新员工入职培训的问答受理与缺项补问：表单与交�
 slug: /zh/industry/education-d003-c040-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 企业新员工入职培训｜表单交互·缺项补问
-meta_description: 围绕企业新员工入职培训的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合入职培训计划、课程签到表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业新员工入职培训：问答受理缺项表单交互编排
+meta_description: 针对入职培训计划、签到表与试用期评估的跨表冲突，剖析FastGPT表单输入节点formInput与formInputResult的挂起恢复机制。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业新员工入职培训, 问答受理与缺项补问, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 企业新员工入职培训的问答受理与缺项补问：表单与交互

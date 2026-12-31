@@ -3,10 +3,11 @@ title: Context and Token Budgets for Daily Kindergarten Care Management: Find Su
 slug: /en/industry/education-d001-c001-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Context & Tokens | Evidence
-meta_description: Kindergarten Care: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context & Token Budgeting for Childcare Queries
+meta_description: Heterogeneous childcare documents strain FastGPT context assembly. This guide covers token parameter trade-offs, a verification matrix, and log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Childcare Daily-Life Management Queries in FastGPT, FastGPT Context & Token Budget, messages, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for Daily Kindergarten Care Management: Find Supporting Evidence

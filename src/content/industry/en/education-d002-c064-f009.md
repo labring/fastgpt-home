@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for University Laboratory Safety Classification: C
 slug: /en/industry/education-d002-c064-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | Tool Calls | Checks
-meta_description: Lab Safety Categories: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Lab Safety Classification Audits
+meta_description: Covers FastGPT tool calling & plugins in enterprise workloads, detailing functionCall constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Safety Classification Cross-Source Verification, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for University Laboratory Safety Classification: Compare Documents and Locate Differences

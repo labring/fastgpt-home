@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Self-Study Exam Records and Graduation Revi
 slug: /en/industry/education-d009-c054-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Vector Indexes | Multilingual
-meta_description: Self-Study Exams: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Exam Registration Records
+meta_description: Cross-source field conflicts in registration archives and graduation forms stress vector pipelines. FastGPT chunking, multi-vector mapping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Records and Terminology in Self-Study Examination, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Self-Study Exam Records and Graduation Review: Handle Multilingual Materials and Terminology

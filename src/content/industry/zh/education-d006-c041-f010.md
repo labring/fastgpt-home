@@ -3,10 +3,11 @@ title: 企业合规与安全培训的进度记录与统计核对：引用来源�
 slug: /zh/industry/education-d006-c041-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 企业合规与安全培训｜引用溯源·进度核对
-meta_description: 围绕企业合规与安全培训的进度记录与统计核对，说明引用来源与溯源的配置前提与核对动作，结合合规培训课件、安全操作规程确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业合规安全培训进度核对：FastGPT引用溯源与参数权衡
+meta_description: 拆解合规培训课件、考试记录与法规清单的跨表冲突，剖析FastGPT检索节点quoteList空数组阻断，拆解quoteList与similarity参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业合规与安全培训, 进度记录与统计核对, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 企业合规与安全培训的进度记录与统计核对：引用来源与溯源

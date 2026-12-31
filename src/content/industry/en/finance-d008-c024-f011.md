@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c024-f011
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Agrochemical Product
-meta_description: Document Parsing and Chunking for Agrochemical Product Smart Due Diligence Reports
+meta_title: FastGPT Document Chunking for Agrochemical Due Diligence RAG
+meta_description: Production-grade FastGPT architecture guidance for agrochemical due diligence RAG: non-standard document structure challenges, server-side parsing pipeline.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Agrochemical Due Diligence RAG Workflows on FastGPT, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Agrochemical Product Smart Due Diligence Reports

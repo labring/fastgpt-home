@@ -3,10 +3,11 @@ title: Database Connections and Operations for School Teacher Training Credits: 
 slug: /en/industry/education-d010-c013-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Databases | Operations
-meta_description: Teacher Credits: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Credit Management: Database and Ops Architecture
+meta_description: Cross-source field conflicts, connection-pool quotas, cross-database backup windows, and log-driven verification for FastGPT credit-management deployments.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Credit-Management Deployment, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for School Teacher Training Credits: Coordinate Operations and Application Handover

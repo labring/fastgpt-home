@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c110-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电网设备收益率的工具调用与插件
-meta_description: 电网设备收益率的工具调用与插件：电网设备收益率的工具调用与插件，涵盖配置与验证建议
-keywords: 电网设备、收益率与行情日报播报、工具调用与插件
+meta_title: 电网设备收益率行情日报播报：FastGPT工具调用插件
+meta_description: 围绕产品手册、运维日志、招投标与故障工单的跨表冲突，拆解FastGPT工具节点functionCall触发、必填追问、动态鉴权与沙盒额度权衡及报文级排障验证。
+keywords: FastGPT, 电网设备, 收益率与行情日报播报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

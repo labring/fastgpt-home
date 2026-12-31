@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c079-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 普钢融资日报的多轮对话与提示词
-meta_description: 普钢融资日报的多轮对话与提示词：普钢融资日报的多轮对话与提示词，涵盖配置与验证建议
-keywords: 普钢、融资日报、多轮对话与提示词
+meta_title: 普钢融资日报：FastGPT多轮对话编排
+meta_description: 围绕交易所行情、协会供需报告、钢厂台账与贸易商报价单，解析规格口径冲突、脏数据治理、FastGPT记忆截取与变量固化权衡及日志排障验证。
+keywords: FastGPT, 普钢, 融资日报, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

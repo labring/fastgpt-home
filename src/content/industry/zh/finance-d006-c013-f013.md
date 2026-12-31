@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c013-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 保险投研知识库建设的知识库检索与召回
-meta_description: 保险投研知识库建设的知识库检索与召回：保险投研知识库建设的知识库检索与召回，涵盖配置与验证建议
-keywords: 保险、投研知识库建设与治理、知识库检索与召回
+meta_title: 保险投研知识库建设治理：FastGPT知识库召回
+meta_description: 围绕产品条款、精算报告、监管公告与行业统计，解析FastGPT跨页表格、废止条款、编码错位下的检索链路、参数裁剪及日志回归方法，详解知识库检索与召回参数约束与日志核验路径。
+keywords: FastGPT, 保险, 投研知识库建设与治理, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

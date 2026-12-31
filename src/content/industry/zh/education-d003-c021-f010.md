@@ -3,10 +3,11 @@ title: 学籍异动与毕业资格审核的问答受理与缺项补问：引用�
 slug: /zh/industry/education-d003-c021-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 学籍异动与毕业资格审核｜引用溯源·缺项补问
-meta_description: 围绕学籍异动与毕业资格审核的问答受理与缺项补问，说明引用来源与溯源的配置前提与核对动作，结合休复学申请、转专业申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学籍异动与毕业资格审核：问答受理缺项引用溯源
+meta_description: 拆解休复学与毕业审核单据跨表冲突，剖析FastGPTquoteMaxToken与limit配比、quoteList空数组阻断策略，给出日志定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学籍异动与毕业资格审核, 问答受理与缺项补问, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 学籍异动与毕业资格审核的问答受理与缺项补问：引用来源与溯源

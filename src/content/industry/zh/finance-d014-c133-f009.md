@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c133-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 证券财报分析的引用来源与溯源
-meta_description: 证券财报分析的引用来源与溯源：证券财报分析的引用来源与溯源，涵盖配置与验证建议。
-keywords: 证券、财报分析与报告生成、引用来源与溯源
+meta_title: 证券财报分析报告生成：FastGPT引用溯源
+meta_description: 围绕定期报告、临时公告、券商研报、监管文件与行情快照，解析跨页表头、版本错位、时间戳冲突下的FastGPT引用参数权衡、空引用阻断及日志回归核验。
+keywords: FastGPT, 证券, 财报分析与报告生成, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

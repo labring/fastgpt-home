@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c146-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 通用设备投研知识库建设的多轮对话与提示词
-meta_description: 通用设备投研知识库建设的多轮对话与提示词：通用设备投研知识库建设的多轮对话与提示词，涵盖配置与验证建议
-keywords: 通用设备、投研知识库建设与治理、多轮对话与提示词
+meta_title: 通用设备投研知识库建设治理：FastGPT多轮对话编排
+meta_description: 围绕设备型号混排、扫描报价单、跨页行业报告与运维日志冲突，拆解FastGPT记忆截取、变量固化及上下文污染治理的参数权衡与排障验证路径。
+keywords: FastGPT, 通用设备, 投研知识库建设与治理, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

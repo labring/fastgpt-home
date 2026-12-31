@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Self-Study Exam Records and Gra
 slug: /en/industry/education-d006-c054-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Chat Records | Progress
-meta_description: Self-Study Exams: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Graduation Review Reconciliation
+meta_description: FastGPT conversation audit architecture for graduation review: chatId pagination, detail provenance snapshots, MONGODB_URI log isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Taught Examination Records and Graduation Review, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Self-Study Exam Records and Graduation Review: Track Progress and Check Statistics

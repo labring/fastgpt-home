@@ -3,10 +3,11 @@ title: HTTP Integrations for Research Outcome Registration and Intellectual Prop
 slug: /en/industry/education-d008-c061-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | HTTP | Access
-meta_description: Research IP: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Research Output & IP Management
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Management, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Research Outcome Registration and Intellectual Property: Manage Authorized Access and External Services

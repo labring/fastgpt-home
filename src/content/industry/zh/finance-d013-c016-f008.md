@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c016-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光伏融资日报的工具调用与插件
-meta_description: 光伏融资日报的工具调用与插件：光伏融资日报的工具调用与插件，涵盖配置与验证建议。
-keywords: 光伏、融资日报、工具调用与插件
+meta_title: 光伏融资日报：FastGPT工具调用插件
+meta_description: 围绕券商研报、财报、组件规格书、能源政策与电站监测报表，拆解FastGPT工具调用参数权衡、内网鉴权边界、字段冲突核验及线上报文排障。
+keywords: FastGPT, 光伏, 融资日报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

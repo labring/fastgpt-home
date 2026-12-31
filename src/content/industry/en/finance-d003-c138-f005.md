@@ -4,11 +4,12 @@ slug: /en/industry/finance-d003-c138-f005
 page_type: Industry scenario page
 article_section: Insurance Claim First-Level Review
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Insurance
-meta_description: Multi-turn Dialogue and Prompt Engineering for Insurance Claim Initial Review of Expense Lists
+meta_title: FastGPT Guide for Insurance Claims Initial Review Workflows
+meta_description: Production-grade FastGPT architecture guide for insurance claims initial review, covering cross-page expense statement field conflicts, memory truncation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Insurance Claims Initial Review, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Insurance Claim Initial Review of Expense Lists

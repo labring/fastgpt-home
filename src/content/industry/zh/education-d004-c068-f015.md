@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的材料起草与责任交接：知识�
 slug: /zh/industry/education-d004-c068-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜知识检索·起草交接
-meta_description: 围绕期刊三审三校与编校质量的材料起草与责任交接，说明知识库检索与召回的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 期刊三审三校知识库检索召回：FastGPT参数权衡与排障
+meta_description: 聚焦三审单、校样与付印清样的跨单据核对，拆解FastGPTsearchMode、similarity、limit与quoteMaxToken在编校质量检索中的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 材料起草与责任交接, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 期刊三审三校与编校质量的材料起草与责任交接：知识库检索与召回

@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Undergraduate Program Establishment an
 slug: /en/industry/education-d005-c017-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Automation | Versions
-meta_description: Undergraduate Programs: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Workflows for Undergraduate Program
+meta_description: Cross-table field conflicts, non-standard OCR payloads, and batch idempotency in FastGPT scheduled workflows for program catalog version maintenance.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Catalog Versioning and Change Maintenance, FastGPT Scheduled Workflows, variables, responseData, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Undergraduate Program Establishment and Adjustment: Maintain Document Versions and Changes

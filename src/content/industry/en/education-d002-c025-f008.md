@@ -3,10 +3,11 @@ title: Workflow Orchestration for Graduate Education Process Management: Compare
 slug: /en/industry/education-d002-c025-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Workflows | Checks
-meta_description: Graduate Education: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Material Reconciliation
+meta_description: Cross-source field conflicts and heterogeneous timing gaps in graduate training documents, FastGPT DAG routing and variable contracts, plus runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Material Reconciliation and Discrepancy Localiza, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Graduate Education Process Management: Compare Documents and Locate Differences

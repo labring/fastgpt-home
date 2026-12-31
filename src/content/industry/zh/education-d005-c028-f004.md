@@ -3,10 +3,11 @@ title: 职业院校专业设置备案的资料版本与变更维护：向量模�
 slug: /zh/industry/education-d005-c028-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校专业设置备案｜向量索引·版本维护
-meta_description: 围绕职业院校专业设置备案的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合专业设置备案表、人才需求论证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业院校专业设置备案资料版本变更维护：FastGPT向量索引
+meta_description: 针对专业设置备案表与人才需求论证等单据的跨表冲突与脏数据，剖析FastGPT分块粒度、索引重建窗口期与向量语义坍缩的工程权衡，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校专业设置备案, 资料版本与变更维护, FastGPT向量索引, defaultToken, MONGODB_URI
 ---
 
 # 职业院校专业设置备案的资料版本与变更维护：向量模型与索引

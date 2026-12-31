@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c052-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 多元控股投研知识库建设的向量模型与索引
-meta_description: 多元控股投研知识库建设的向量模型与索引：多元控股投研知识库建设的向量模型与索引，涵盖配置与验证建议
-keywords: 多元控股、投研知识库建设与治理、向量模型与索引
+meta_title: 多元控股投研知识库建设治理：FastGPT向量索引
+meta_description: 围绕子公司财报、合并报表、监管批复与行业研报，拆解FastGPT跨页表头、印章遮挡、版本并存与时序错位下的分块粒度、多向量映射及模型切换重建盲区排障。
+keywords: FastGPT, 多元控股, 投研知识库建设与治理, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

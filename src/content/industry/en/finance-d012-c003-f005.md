@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c003-f005
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Conversation and Prompt Engineering
-meta_description: Multi-turn Conversation and Prompt Engineering for Professional Chain Marketing Content
+meta_title: FastGPT Multi-Turn Prompts for Chain Retail Marketing
+meta_description: Production FastGPT architecture guide for chain retail marketing: mitigates heterogeneous data pollution, defines memory and variable execution boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chain Retail Marketing Content Generation on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Conversation and Prompt Engineering for Professional Chain Marketing Content

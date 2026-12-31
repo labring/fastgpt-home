@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Vocational Training Subsidy Appli
 slug: /en/industry/education-d001-c037-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Training Subsidies | Model Setup | Evidence
-meta_description: Training Subsidies: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Subsidy Eligibility Queries
+meta_description: Field normalization, five model roles, channel binding, and log-driven regression for FastGPT subsidy eligibility queries across heterogeneous training.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Training Subsidy Eligibility Queries, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Vocational Training Subsidy Applications: Find Supporting Evidence

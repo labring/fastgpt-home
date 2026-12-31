@@ -3,10 +3,11 @@ title: 同行评议组织的材料核对与差异定位：文档解析与分块
 slug: /zh/industry/education-d002-c067-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜文档解析·材料核对
-meta_description: 围绕同行评议组织的材料核对与差异定位，说明文档解析与分块的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议组织材料核对差异定位：FastGPT文档解析分块
+meta_description: 针对审稿意见与修改说明的跨页表格、扫描印章等非标结构，剖析FastGPT的chunkSize与chunkSplitter切分博弈、三态索引流转及私有化集成边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 材料核对与差异定位, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 同行评议组织的材料核对与差异定位：文档解析与分块

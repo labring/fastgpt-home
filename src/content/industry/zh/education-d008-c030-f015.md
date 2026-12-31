@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的授权访问与对外服务：知识库�
 slug: /zh/industry/education-d008-c030-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜知识检索·授权访问
-meta_description: 围绕职业学校学生实习管理的授权访问与对外服务，说明知识库检索与召回的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业学校学生实习管理：授权访问对外知识库召回
+meta_description: 聚焦实习协议、日志与考核表的多源异构检索，剖析FastGPTsearchMode、similarity与quoteMaxToken的工程取舍，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 授权访问与对外服务, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 职业学校学生实习管理的授权访问与对外服务：知识库检索与召回

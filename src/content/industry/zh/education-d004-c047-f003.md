@@ -3,10 +3,11 @@ title: 留学行前培训与境外安全提醒的材料起草与责任交接：�
 slug: /zh/industry/education-d004-c047-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 留学行前培训与境外安全提醒｜分享嵌入·起草交接
-meta_description: 围绕留学行前培训与境外安全提醒的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合行前培训课件、安全提示清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 留学行前培训材料分享嵌入：FastGPT参数权衡与排障验证
+meta_description: 针对行前培训课件与安全清单的跨表冲突，剖析FastGPT分享嵌入中shareId、customUid与QPM的制约，给出日志核验与回归闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 留学行前培训与境外安全提醒, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 留学行前培训与境外安全提醒的材料起草与责任交接：分享与嵌入

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c007-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 乳制品营销内容的向量模型与索引
-meta_description: 乳制品营销内容的向量模型与索引：乳制品营销内容的向量模型与索引，涵盖配置与验证建议
-keywords: 乳制品、营销内容与获客、向量模型与索引
+meta_title: 乳制品营销内容获客：FastGPT向量索引
+meta_description: 围绕乳企财报、质检报告、现货报价与零售监测，拆解FastGPT单位混用、批次错位、PDF图表缺失下的分块粒度、多向量映射与索引重建盲区核验，详解向量模型与索引参数约束与日志核验路径。
+keywords: FastGPT, 乳制品, 营销内容与获客, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

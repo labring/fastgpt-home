@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c104-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Glass Intelligent Due
-meta_description: Vector Models and Indexing for Glass Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Glass Due Diligence RAG
+meta_description: Production FastGPT architecture guide for glass industry due diligence RAG, covering heterogeneous data semantic collapse risks, training queue indexing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Glass Industry Due Diligence Workflows, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Glass Intelligent Due Diligence Reports

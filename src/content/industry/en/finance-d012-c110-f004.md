@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c110-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Power Grid Equipment
-meta_description: Vector Models and Indexing for Power Grid Equipment Marketing Content
+meta_title: FastGPT Vector Indexing for Power Grid Marketing Content
+meta_description: Production FastGPT architecture for power grid equipment RAG: covers semi-structured input risks, two-layer storage, chunking trade-offs, queue state.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Power Grid Equipment Marketing Content, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Power Grid Equipment Marketing Content

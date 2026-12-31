@@ -3,10 +3,11 @@ title: 中小学招生入学组织的业务依据查询：文档解析与分块
 slug: /zh/industry/education-d001-c008-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜文档解析·依据查询
-meta_description: 围绕中小学招生入学组织的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学招生入学组织业务依据查询：FastGPT文档解析分块
+meta_description: 聚焦招生方案、报名材料与录取名单的跨单据核验，拆解FastGPTchunkSize与chunkSplitter在扫描印章PDF、跨页表格中的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 中小学招生入学组织的业务依据查询：文档解析与分块

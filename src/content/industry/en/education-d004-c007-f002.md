@@ -3,10 +3,11 @@ title: Context and Token Budgets for School Enrollment Records and Status Change
 slug: /en/industry/education-d004-c007-f002
 page_type: 行业问题页
 application_area: education
-meta_title: School Enrollment | Context & Tokens | Handover
-meta_description: School Enrollment: review context & tokens for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Token Budgets for Student Record Drafting
+meta_description: Field conflicts and timing skew across student record systems erode context assembly. FastGPT token budgets, parameter trade-offs, and regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Record Drafting and Transfer Workflows on, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for School Enrollment Records and Status Changes: Draft Materials and Hand Over Responsibilities

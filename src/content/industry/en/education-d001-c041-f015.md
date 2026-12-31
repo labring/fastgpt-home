@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Corporate Compliance and Safety Training: Fi
 slug: /en/industry/education-d001-c041-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Retrieval | Evidence
-meta_description: Compliance Training: review retrieval for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Compliance Retrieval Architecture and Verification
+meta_description: Field conflicts across regulatory, incident, role-risk, and exam records, plus FastGPT multi-route recall tuning, metadata filtering, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Compliance and Safety Training Evidence Retrieval, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Corporate Compliance and Safety Training: Find Supporting Evidence

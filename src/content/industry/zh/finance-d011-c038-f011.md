@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d011-c038-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 历史查询记录终端内自然语言检索的文档解析与分块
-meta_description: 历史查询记录终端内自然语言检索的文档解析与分块：历史查询记录终端内自然语言检索的文档解析与分块，涵盖配置与验证建议
-keywords: 历史查询记录、终端内自然语言检索、文档解析与分块
+meta_title: 历史查询记录终端内自然语言检索：FastGPT文档解析分块
+meta_description: 围绕会话检索日志、查看内容记录与操作流水，梳理跨表标识、时序和产品别名冲突，说明FastGPT解析分块参数权衡、索引状态边界及报文级排障验证。
+keywords: FastGPT, 历史查询记录, 终端内自然语言检索, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c152-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 鞋类智能尽调报告的模型接入与配置
-meta_description: 鞋类智能尽调报告的模型接入与配置：鞋类智能尽调报告的模型接入与配置，涵盖配置与验证建议
-keywords: 鞋类、智能尽调报告、模型接入与配置
+meta_title: 鞋类智能尽调报告：FastGPT模型接入配置
+meta_description: 解析供应链文档、质检报告、电商台账与设计规范的跨表冲突，结合FastGPT五类模型绑定、上下文与函数调用参数权衡，给出日志排障与回归验证路径。
+keywords: FastGPT, 鞋类, 智能尽调报告, FastGPT模型接入配置, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

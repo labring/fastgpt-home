@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c020-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 兵器装备投研知识库建设的文档解析与分块
-meta_description: 兵器装备投研知识库建设的文档解析与分块：兵器装备投研知识库建设的文档解析与分块，涵盖配置与验证建议
-keywords: 兵器装备、投研知识库建设与治理、文档解析与分块
+meta_title: 兵器装备投研知识库建设治理：FastGPT文档解析分块
+meta_description: 围绕军工年报、定型公报、行业动态与招标公告，治理跨页表格、型号别名、废止条款和日期错位，结合 FastGPT 分块参数、索引状态与日志核验形成可回归方案。
+keywords: FastGPT, 兵器装备, 投研知识库建设与治理, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

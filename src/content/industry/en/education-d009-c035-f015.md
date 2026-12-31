@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Enterprise Employee Skills Assessment: Handl
 slug: /en/industry/education-d009-c035-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Retrieval | Multilingual
-meta_description: Employee Skills: review retrieval for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Multilingual Evaluation Retrieval Architecture
+meta_description: Covers FastGPT rag retrieval in enterprise workloads, detailing searchMode constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Competency Evaluation Retrieval, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Enterprise Employee Skills Assessment: Handle Multilingual Materials and Terminology

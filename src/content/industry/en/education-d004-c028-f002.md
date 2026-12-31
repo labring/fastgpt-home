@@ -3,10 +3,11 @@ title: Context and Token Budgets for Vocational College Program Registration: Dr
 slug: /en/industry/education-d004-c028-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Context & Tokens | Handover
-meta_description: Vocational Programs: review context & tokens for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Token Budgeting for Filing Pipelines
+meta_description: Token budget control for FastGPT filing pipelines: maxContext, quoteMaxToken, and maxResponse trade-offs, field alignment, citation truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Vocational College Program Registration: Draft Materials and Hand Over Responsibilities

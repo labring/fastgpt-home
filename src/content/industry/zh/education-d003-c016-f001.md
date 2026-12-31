@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的问答受理与缺项补�
 slug: /zh/industry/education-d003-c016-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜接口调用·缺项补问
-meta_description: 围绕学校安全隐患排查与校园事件上报的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校安全隐患排查：HTTP接口集成实操
+meta_description: 聚焦安全检查表与隐患整改台账跨系统对接，剖析FastGPTHTTP节点变量绑定、假成功识别与分页幂等，给出日志定位与回归验证路径，详解HTTP 接口与外部系统参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 问答受理与缺项补问, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 学校安全隐患排查与校园事件上报的问答受理与缺项补问：HTTP

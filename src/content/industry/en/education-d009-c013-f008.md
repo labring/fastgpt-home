@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Teacher Training Credits: Handle Multil
 slug: /en/industry/education-d009-c013-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Workflows | Multilingual
-meta_description: Teacher Credits: review workflows for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Teacher Credit Records
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing selectResult constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Credit-Recognition Records in K-12 Teacher Training, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Teacher Training Credits: Handle Multilingual Materials and Terminology

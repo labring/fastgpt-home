@@ -3,10 +3,11 @@ title: 教师资格考试与认定的问答受理与缺项补问：表单与交�
 slug: /zh/industry/education-d003-c056-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜表单交互·缺项补问
-meta_description: 围绕教师资格考试与认定的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT教师资格考试与认定：问答受理缺项表单交互编排
+meta_description: 聚焦认定申请表与体检表跨源核验，拆解FastGPTformInput挂起恢复、formInputResult传递与正则校验衔接，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 问答受理与缺项补问, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 教师资格考试与认定的问答受理与缺项补问：表单与交互

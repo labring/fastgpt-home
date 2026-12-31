@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Laboratory Hazardous Chemical Purchasing and 
 slug: /en/industry/education-d010-c065-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | Upgrades | Operations
-meta_description: Lab Chemicals: review upgrades for operational handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Deployment and Upgrade Operations for Hazardous
+meta_description: Production guide for FastGPT v4.18.0 upgrades: OpenSandbox and fastAgent alignment, manual migration sequencing, MONGODB_URI and PG_URL snapshots.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Hazardous Chemical Procurement and Ledger Handover, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Laboratory Hazardous Chemical Purchasing and Records: Coordinate Operations and Application Handover

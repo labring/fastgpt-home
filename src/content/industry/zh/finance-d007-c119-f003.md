@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c119-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 综合服务收益率的分享与嵌入
-meta_description: 综合服务收益率的分享与嵌入：综合服务收益率的分享与嵌入，涵盖配置与验证建议。。。
-keywords: 综合服务、收益率与行情日报播报、分享与嵌入
+meta_title: 综合服务收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 围绕券商研报、监管文件、定期报告与行业导出表的跨页表格、版本废止、口径冲突，拆解FastGPT免登录分享、iframe嵌入、SSO回调、QPM配额及引用下载边界的排障验证。
+keywords: FastGPT, 综合服务, 收益率与行情日报播报, FastGPT分享与嵌入, shareId, customUid
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

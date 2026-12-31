@@ -3,10 +3,11 @@ title: Workflow Orchestration for Enterprise Employee Skills Assessment: Manage 
 slug: /en/industry/education-d008-c035-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Workflows | Access
-meta_description: Employee Skills: review workflows for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for skills Evaluation Access
+meta_description: Cross-source field conflicts, DAG branch routing, variable contracts, and runtime verification for FastGPT workflows serving enterprise skills evaluation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Authorized Access and External Service of Enterprise, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Enterprise Employee Skills Assessment: Manage Authorized Access and External Services

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Corporate Sales and Product Training: Handle
 slug: /en/industry/education-d009-c042-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Retrieval | Multilingual
-meta_description: Sales Training: review retrieval for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Multilingual Sales Retrieval Architecture
+meta_description: Covers FastGPT rag retrieval for Multilingual Sales Training Retrieval, detailing searchMode constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Sales Training Retrieval in FastGPT, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Corporate Sales and Product Training: Handle Multilingual Materials and Terminology

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c025-f014
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interaction for Marketing Content and Customer
-meta_description: Forms and Interaction for Marketing Content and Customer Acquisition
+meta_title: FastGPT Form Nodes for Rural Credit Marketing Workflows
+meta_description: Production FastGPT architecture guide for rural agricultural credit marketing workflows: covers heterogeneous field conflict risks, form suspension.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Rural Agricultural Credit Marketing Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and Interaction for Marketing Content and Customer Acquisition

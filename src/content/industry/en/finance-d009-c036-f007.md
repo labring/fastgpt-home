@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c036-f007
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Semiconductor Research Report
-meta_description: Workflow Orchestration for Semiconductor Research Report Retrieval
+meta_title: FastGPT Workflow Orchestration for Semiconductor Research
+meta_description: Production FastGPT workflow design for semiconductor research retrieval, covering mixed-format data conflict resolution, DAG scheduling, field contract.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Semiconductor Research Retrieval, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Semiconductor Research Report Retrieval

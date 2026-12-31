@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c113-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 白酒收益率的表单与交互
-meta_description: 白酒收益率的表单与交互：白酒收益率的表单与交互，涵盖配置与验证建议。。。。。。。
-keywords: 白酒、收益率与行情日报播报、表单与交互
+meta_title: 白酒收益率行情日报播报：FastGPT表单交互编排
+meta_description: 围绕研报、财报、流通监测与品鉴单据，拆解FastGPT表单挂起恢复、主键收集权衡及日志报文排障验证路径，给出formInputResult与userSelect工程约束与报文核验路径。
+keywords: FastGPT, 白酒, 收益率与行情日报播报, FastGPT表单交互编排, formInputResult, userSelect
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

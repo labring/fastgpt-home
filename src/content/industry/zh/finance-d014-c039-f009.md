@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c039-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 厨卫电器财报分析的引用来源与溯源
-meta_description: 厨卫电器财报分析的引用来源与溯源：厨卫电器财报分析的引用来源与溯源，涵盖配置与验证建议
-keywords: 厨卫电器、财报分析与报告生成、引用来源与溯源
+meta_title: 厨卫电器财报分析报告生成：FastGPT引用溯源
+meta_description: 围绕整机说明书、能效检测报告、电商详情页与元器件规格书，解析跨页表格、废止版本、参数冲突下的FastGPT引用数组、裁剪条数权衡及日志回归核验。
+keywords: FastGPT, 厨卫电器, 财报分析与报告生成, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c119-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 综合服务融资日报的向量模型与索引
-meta_description: 综合服务融资日报的向量模型与索引：综合服务融资日报的向量模型与索引，涵盖配置与验证建议
-keywords: 综合服务、融资日报、向量模型与索引
+meta_title: 综合服务融资日报：FastGPT向量索引
+meta_description: 围绕券商研报、监管文件、定期报告与行业导出表，拆解FastGPT跨页表格、版本废止、评级别名等脏数据在分块、向量召回与索引重建中的工程权衡及日志核验路径。
+keywords: FastGPT, 综合服务, 融资日报, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

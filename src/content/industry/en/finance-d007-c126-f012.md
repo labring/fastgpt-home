@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c126-f012
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Airport Aviation Yield
-meta_description: Model Access and Configuration for Airport Aviation Yield Rates
+meta_title: FastGPT Architecture Guide for Airport Yield LLM Workflows
+meta_description: Production FastGPT architecture guide for airport yield reporting: covers heterogeneous aviation data conflict domains, model gateway parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Airport Yield Reporting Workflows, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Airport Aviation Yield Rates

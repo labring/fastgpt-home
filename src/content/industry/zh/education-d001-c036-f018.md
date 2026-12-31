@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的业务依据查询：�
 slug: /zh/industry/education-d001-c036-f018
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜重排检索·依据查询
-meta_description: 围绕专业技术人员职业资格考试报名审核的业务依据查询，说明重排与混合检索的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：混合检索重排实操
+meta_description: 聚焦报名表与学历证明跨表核对、告知承诺核查等非标单据，剖析FastGPT混合检索合并候选后启用重排的精度与延迟权衡，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 业务依据查询, FastGPT混合检索重排, similarity, searchMode
 ---
 
 # 专业技术人员职业资格考试报名审核的业务依据查询：重排检索

@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的材料起草与责任交接：模型接入与�
 slug: /zh/industry/education-d004-c066-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜模型配置·起草交接
-meta_description: 围绕学术期刊来稿初审的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊来稿初审材料起草责任交接：FastGPT模型接入配置
+meta_description: 针对期刊初审中稿件、作者信息与查重报告的多源冲突，剖析FastGPT五类模型绑定、maxContext与toolChoice制约，并给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 学术期刊来稿初审的材料起草与责任交接：模型接入与配置

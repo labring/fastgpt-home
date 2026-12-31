@@ -4,11 +4,12 @@ slug: /en/reference/self-hosted-document-media-and-upgrade-record
 page_type: baseline
 source: https://doc.fastgpt.io/self-host/deploy/docker
 source_type: 深度场景内容
-meta_title: Self-Hosted Document QA App: Upgrade Verification Record
-meta_description: Review runtime objects and version baselines for a self-hosted document QA app, covering containers, storage paths, indexing, model channels, and owners.
+meta_title: FastGPT Self-Hosted Component & Upgrade Record
+meta_description: Track FastGPT self-hosted container images, MONGODB_URI and PG_URL stores, object-storage media paths, model channels, and v4.18.1 upgrade verification.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-baseline-02","article_id":"W22-baseline-02-en","language":"en","content_type":"baseline","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"self-hosted-document-media-and-upgrade-record","source_file":"基准数据页-W22/英文/W22-baseline-02-en.md","sha256":"a2b45a64111df48ff399544576e68bf5d7b83a1d32615433daa4ae053dc63a9c","meta_title":"Self-Hosted Document QA App: Upgrade Verification Record","meta_description":"Review runtime objects and version baselines for a self-hosted document QA app, covering containers, storage paths, indexing, model channels, and owners.","paired_zh_sha256":"142dc31bc98b4e03f3ca77f30d85247892aa858a39252d226b0433de9b1fe411"},"editorial_notes":["**Source**: \"Self-Hosted Document Application Component, Media Path, and Version Upgrade Verification Record\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, self-hosted upgrade checklist, container baseline record, object storage media path, v4.18.1 verification, on-premises ops
 ---
 
 # Self-Hosted Document Application Component, Media Path, and Version Upgrade Verification Record

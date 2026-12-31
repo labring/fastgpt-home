@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的材料起草与责任�
 slug: /zh/industry/education-d004-c036-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜表单交互·起草交接
-meta_description: 围绕专业技术人员职业资格考试报名审核的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：表单交互编排实操
+meta_description: 聚焦报名表与工作年限证明跨表冲突，拆解FastGPT表单节点挂起恢复机制与formInputResult传递边界，给出代码沙盒校验与主数据查验的排障路径及回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 专业技术人员职业资格考试报名审核的材料起草与责任交接：表单交

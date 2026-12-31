@@ -4,11 +4,12 @@ slug: /en/industry/finance-d011-c038-f011
 page_type: Industry scenario page
 article_section: In-App Natural Language Search
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for In-Terminal Natural
-meta_description: Document Parsing and Chunking for In-Terminal Natural Language Search of Historical Query Records
+meta_title: FastGPT Parsing & Chunking for Historical Query Retrieval
+meta_description: Production-grade guide to FastGPT document parsing, chunking parameters, three-state indexing, and runtime verification for historical query log retrieval.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Natural Language Retrieval of Historical Query Logs, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for In-Terminal Natural Language Search of Historical Query Records

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c080-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 服装家纺研报检索的HTTP 接口与外部系统
-meta_description: 服装家纺研报检索的HTTP 接口与外部系统：服装家纺研报检索的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 服装家纺、研报检索与问答、HTTP 接口与外部系统
+meta_title: 服装家纺研报检索问答：FastGPTHTTP接口集成
+meta_description: 聚焦POS日报、供应链台账、报关单与行业报告的字段冲突，说明FastGPT工作流HTTP节点鉴权、变量绑定、分页超时权衡及报文日志排障验证。
+keywords: FastGPT, 服装家纺, 研报检索与问答, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

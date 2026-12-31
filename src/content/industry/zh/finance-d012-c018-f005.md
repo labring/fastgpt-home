@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c018-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光模块营销内容的多轮对话与提示词
-meta_description: 光模块营销内容的多轮对话与提示词：光模块营销内容的多轮对话与提示词，涵盖配置与验证建议
-keywords: 光模块、营销内容与获客、多轮对话与提示词
+meta_title: 光模块营销内容获客：FastGPT多轮对话编排
+meta_description: 围绕规格书跨页表头、集采印章遮挡、研报图表嵌入与出货时序错位，拆解FastGPT记忆截取、变量固化及日志回归的工程边界，拆解chatId与messages参数权衡与运行日志排障闭环。
+keywords: FastGPT, 光模块, 营销内容与获客, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

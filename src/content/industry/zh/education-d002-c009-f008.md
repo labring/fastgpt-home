@@ -3,10 +3,11 @@ title: 义务教育控辍保学的材料核对与差异定位：工作流编排
 slug: /zh/industry/education-d002-c009-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 义务教育控辍保学｜工作流·材料核对
-meta_description: 围绕义务教育控辍保学的材料核对与差异定位，说明工作流编排的配置前提与核对动作，结合辍学风险台账、劝返记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 控辍保学材料核对工作流编排：FastGPT差异定位工程实践
+meta_description: 围绕义务教育控辍保学材料核对与差异定位核心单据与跨表冲突，剖析FastGPT在selectResult与formInputResult上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 义务教育控辍保学, 材料核对与差异定位, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 义务教育控辍保学的材料核对与差异定位：工作流编排

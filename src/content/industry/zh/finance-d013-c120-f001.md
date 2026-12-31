@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c120-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 网络安全融资日报的HTTP 接口与外部系统
-meta_description: 网络安全融资日报的HTTP 接口与外部系统：网络安全融资日报的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 网络安全、融资日报、HTTP 接口与外部系统
+meta_title: 网络安全融资日报：FastGPTHTTP接口集成
+meta_description: 围绕CVE详情、威胁情报告警与厂商公告的跨源字段冲突，拆解FastGPT工作流HTTP节点鉴权、变量绑定、超时权衡及假成功识别与排障核验路径。
+keywords: FastGPT, 网络安全, 融资日报, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

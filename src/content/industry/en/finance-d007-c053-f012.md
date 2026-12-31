@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c053-f012
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Multi-Financial Yield
-meta_description: Model Access and Configuration for Multi-Financial Yield Rates
+meta_title: FastGPT Architecture Guide: Multi-Source Financial Yield
+meta_description: Production FastGPT architecture guide for multi-source financial yield report workflows, covering heterogeneous data conflicts, model gateway role binding.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Architecture Guide, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Multi-Financial Yield Rates

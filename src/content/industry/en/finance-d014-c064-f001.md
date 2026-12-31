@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c064-f001
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Film Theater
-meta_description: HTTP Interfaces and External Systems for Film Theater Financial Report Analysis
+meta_title: FastGPT HTTP Node Architecture for Film Exhibition Box
+meta_description: Production-grade FastGPT architecture guide for film exhibition financial reporting: multi-source dirty data normalization, HTTP node outbound call.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Film Exhibition Box Office Financial Reporting Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Film Theater Financial Report Analysis

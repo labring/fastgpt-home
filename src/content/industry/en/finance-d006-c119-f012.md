@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c119-f012
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Comprehensive
-meta_description: Model Integration and Configuration for Comprehensive Service Investment Research Knowledge Base Construction
+meta_title: FastGPT Model Configuration for Institutional Research
+meta_description: Production architecture guide for FastGPT covering heterogeneous research document ingestion, model role binding, gateway parameter tuning.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Institutional Research Knowledge Base Deployment on FastGPT, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Comprehensive Service Investment Research Knowledge Base Construction

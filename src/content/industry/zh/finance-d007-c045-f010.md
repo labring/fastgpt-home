@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c045-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商用车收益率的数据库与运维
-meta_description: 商用车收益率的数据库与运维：商用车收益率的数据库与运维，涵盖配置与验证建议。。。
-keywords: 商用车、收益率与行情日报播报、数据库与运维
+meta_title: 商用车收益率行情日报播报：FastGPT数据库运维
+meta_description: 围绕工信部公告、协会统计、上牌溯源与TMS台账，解析PDF脏数据、口径冲突及FastGPT连接池、向量召回并发权衡与日志排障验证。
+keywords: FastGPT, 商用车, 收益率与行情日报播报, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

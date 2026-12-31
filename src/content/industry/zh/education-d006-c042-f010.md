@@ -3,10 +3,11 @@ title: 企业销售产品培训的进度记录与统计核对：引用来源与�
 slug: /zh/industry/education-d006-c042-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 企业销售产品培训｜引用溯源·进度核对
-meta_description: 围绕企业销售产品培训的进度记录与统计核对，说明引用来源与溯源的配置前提与核对动作，结合产品手册、销售话术确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业销售产品培训进度记录统计核对：FastGPT引用溯源
+meta_description: 针对产品手册、话术与题库的多源冲突，剖析FastGPT检索节点quoteList空数组阻断、quoteMaxToken与limit配比，及日志报文排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业销售产品培训, 进度记录与统计核对, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 企业销售产品培训的进度记录与统计核对：引用来源与溯源

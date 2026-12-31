@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Journal Review, Proofreading and Editorial Q
 slug: /en/industry/education-d002-c068-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Retrieval | Checks
-meta_description: Journal Editing: review retrieval for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval for Journal Review and Proofreading QA
+meta_description: Cross-document field conflicts, multi-path recall merging, rerank budget trimming, and log-level verification for FastGPT retrieval in journal proofreading.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Three-Stage Review and Proofreading Quality Control, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Journal Review, Proofreading and Editorial Quality: Compare Documents and Locate Differences

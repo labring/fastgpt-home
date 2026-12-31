@@ -4,11 +4,12 @@ slug: /en/industry/finance-d011-c071-f007
 page_type: Industry scenario page
 article_section: In-App Natural Language Search
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for In-App Natural Language
-meta_description: Workflow Orchestration for In-App Natural Language Retrieval of Metric Calibration
+meta_title: FastGPT Workflow Orchestration for Natural-Language Metric
+meta_description: Production FastGPT workflow architecture for regulated metric definition retrieval: resolve cross-source field conflicts, enforce deterministic DAG.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Natural-Language Metric Definition Retrieval, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for In-App Natural Language Retrieval of Metric Calibration

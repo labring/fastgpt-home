@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c119-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 综合服务财报分析的引用来源与溯源
-meta_description: 综合服务财报分析的引用来源与溯源：综合服务财报分析的引用来源与溯源，涵盖配置与验证建议
-keywords: 综合服务、财报分析与报告生成、引用来源与溯源
+meta_title: 综合服务财报分析报告生成：FastGPT引用溯源
+meta_description: 聚焦券商研报、定期报告、监管文件与行业导出表的字段冲突，拆解FastGPT quoteList、quoteMaxToken 与 limit 的引用边界。
+keywords: FastGPT, 综合服务, 财报分析与报告生成, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

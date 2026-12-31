@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c082-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水产养殖财报分析的工作流编排
-meta_description: 水产养殖财报分析的工作流编排：水产养殖财报分析的工作流编排，涵盖配置与验证建议。
-keywords: 水产养殖、财报分析与报告生成、工作流编排
+meta_title: 水产养殖财报分析的FastGPT工作流编排与多源核对
+meta_description: 围绕监测记录、投喂日志、苗种繁育与病害档案，解析单位、时序、术语和存塘量冲突下的FastGPT DAG编排、variables契约、人工分支及日志回归验证。
+keywords: FastGPT, 水产养殖, 财报分析与报告生成, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

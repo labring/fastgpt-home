@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c035-f011
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Medical Aesthetics
-meta_description: Document Parsing and Chunking for Medical Aesthetics Intelligent Due Diligence Reports
+meta_title: FastGPT Document Chunking for Medical Aesthetic
+meta_description: Engineering guide for FastGPT document parsing, chunking, and three-state indexing for medical aesthetic due diligence, covering heterogeneous source.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Medical Aesthetic Intelligent Due Diligence Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Medical Aesthetics Intelligent Due Diligence Reports

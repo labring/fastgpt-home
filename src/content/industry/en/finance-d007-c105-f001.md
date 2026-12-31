@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c105-f001
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interface and External Systems for Biologics Yield
-meta_description: HTTP Interface and External Systems for Biologics Yield Rates
+meta_title: FastGPT HTTP Node Architecture for Biologics Yield Reporting
+meta_description: Production-grade FastGPT HTTP integration guide for biologics yield workflows, covering cross-source data conflict resolution, execution boundary rules.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Biologics Yield Reporting Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interface and External Systems for Biologics Yield Rates

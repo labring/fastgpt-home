@@ -3,10 +3,11 @@ title: Forms and User Interaction for Vocational School Student Internships: Dra
 slug: /en/industry/education-d004-c030-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Forms | Handover
-meta_description: Student Internships: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input and Selection for Internship Records
+meta_description: FastGPT formInput suspension, formInputResult validation, and userSelect routing for internship agreement intake, with field mapping, timeout handling.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Internship Agreement Workflows, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Vocational School Student Internships: Draft Materials and Hand Over Responsibilities

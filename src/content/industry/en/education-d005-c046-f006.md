@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Self-Funded Study Abroad Application S
 slug: /en/industry/education-d005-c046-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Automation | Versions
-meta_description: Study Abroad Services: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Batch Architecture for Application Records
+meta_description: Field-level conflicts across contract, school, and visa documents in scheduled FastGPT batches, with tool-termination trade-offs, isolation constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Study-Abroad Application Records, FastGPT Scheduled Workflows, toolChoice, variables, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Self-Funded Study Abroad Application Services: Maintain Document Versions and Changes

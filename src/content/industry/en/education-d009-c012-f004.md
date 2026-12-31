@@ -3,10 +3,11 @@ title: Vector Models and Indexes for District Teaching Research and Classroom Re
 slug: /en/industry/education-d009-c012-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Vector Indexes | Multilingual
-meta_description: Teaching Reviews: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for District Teaching Research
+meta_description: Covers FastGPT vector indexing in enterprise workloads, detailing MONGODB_URI constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching Research and Lesson Observation, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for District Teaching Research and Classroom Reviews: Handle Multilingual Materials and Terminology

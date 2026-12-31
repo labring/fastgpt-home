@@ -9,6 +9,7 @@ meta_description: 基于FastGPT v4.18.3官方文档，拆解确定性工作流�
 delivery_metadata: {"source_front_matter":{"task_id":"W23-deep-03","article_id":"W23-deep-03-zh","language":"zh","content_type":"deep","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"hybrid-workflow-and-chatagent-approval-pause-resume","source_file":"深度内容-W23/中文/W23-deep-03-zh.md","sha256":"15508e5e121d6237de003105fabcbecab362ac854cec5a9151532c68440bcac2","meta_title":"FastGPT工作流混合编排审批暂停恢复实操","meta_description":"基于FastGPT v4.18.3官方文档，拆解确定性工作流嵌入只读ChatAgent、跨天审批恢复、改口清值与并行分支合并的节点配置与日志核对方法。","suggested_path":"/guide/hybrid-workflow-and-chatagent-approval-pause-resume","length":"2293","length_unit":"叙述汉字"},"editorial_notes":["**来源说明**：本文《FastGPT确定性工作流与只读ChatAgent混合编排：跨天审批暂停恢复、多轮改口清旧值与并行分支合并》依据 FastGPT v4.18.3 对应官方文档及官方发布资料于 2026-12-21 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, 工作流编排, ChatAgent混合编排, 跨天审批暂停恢复, 表单输入节点, 并行分支合并
 ---
 
 # FastGPT确定性工作流与只读ChatAgent混合编排：跨天审批暂停恢复、多轮改口清旧值与并行分支合并

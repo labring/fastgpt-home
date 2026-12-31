@@ -3,10 +3,11 @@ title: 企业销售产品培训的授权访问与对外服务：表单与交互
 slug: /zh/industry/education-d008-c042-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 企业销售产品培训｜表单交互·授权访问
-meta_description: 围绕企业销售产品培训的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合产品手册、销售话术确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业销售产品培训表单交互：FastGPT授权访问与报文核验
+meta_description: 聚焦产品手册与渠道课表跨表冲突，拆解FastGPTformInput挂起恢复与formInputResult传递边界，给出正则校验与日志排障路径，覆盖私有化集成约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业销售产品培训, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 企业销售产品培训的授权访问与对外服务：表单与交互

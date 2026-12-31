@@ -3,10 +3,11 @@ title: 幼儿园安全防护与应急演练的材料起草与责任交接：模�
 slug: /zh/industry/education-d004-c005-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园安全防护与应急演练｜模型配置·起草交接
-meta_description: 围绕幼儿园安全防护与应急演练的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合安全隐患排查表、应急预案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园安全防护与：模型接入配置实操
+meta_description: 针对幼儿园安全防护与应急演练的材料起草与责任交接：模型接入与配置，剖析FastGPT在maxContext与maxTokens上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园安全防护与应急演练, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 幼儿园安全防护与应急演练的材料起草与责任交接：模型接入与配置

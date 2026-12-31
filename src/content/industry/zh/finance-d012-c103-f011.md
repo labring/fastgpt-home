@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c103-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 环境监测营销内容的文档解析与分块
-meta_description: 环境监测营销内容的文档解析与分块：环境监测营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 环境监测、营销内容与获客、文档解析与分块
+meta_title: 环境监测营销内容获客：FastGPT文档解析分块
+meta_description: 围绕传感器记录、遥感报告、环评扫描件与排放台账，拆解跨页表格、编码单位冲突和版本混杂问题，结合FastGPT分块参数、索引状态与日志核验建立上线回归方法。
+keywords: FastGPT, 环境监测, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

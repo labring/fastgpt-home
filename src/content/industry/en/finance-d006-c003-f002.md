@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c003-f002
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Context and Token for Professional Chain Investment
-meta_description: Context and Token for Professional Chain Investment Research Knowledge Base Construction
+meta_title: FastGPT Context & Token Governance for Chain Retail Research
+meta_description: Production engineering guidance for FastGPT context assembly, token budgeting, and runtime verification for multi-source chain retail investment research.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chain Retail Investment Research Knowledge Bases on, FastGPT Context & Token Budget, messages, maxContext, enterprise RAG
 ---
 
 # Context and Token for Professional Chain Investment Research Knowledge Base Construction

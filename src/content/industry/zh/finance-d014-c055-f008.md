@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c055-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 大气治理财报分析的工具调用与插件
-meta_description: 大气治理财报分析的工具调用与插件：大气治理财报分析的工具调用与插件，涵盖配置与验证建议
-keywords: 大气治理、财报分析与报告生成、工具调用与插件
+meta_title: 大气治理财报分析报告生成：FastGPT工具调用插件
+meta_description: 面向监测报表、排放月报、气象接口与政策文件的多源核对，拆解FastGPT工作流工具节点的functionCall触发、必填追问、鉴权变量与沙盒额度权衡及日志排障。
+keywords: FastGPT, 大气治理, 财报分析与报告生成, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c046-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 固废处理研报检索的知识库检索与召回
-meta_description: 固废处理研报检索的知识库检索与召回：固废处理研报检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 固废处理、研报检索与问答、知识库检索与召回
+meta_title: 固废处理研报检索问答：FastGPT知识库召回
+meta_description: 面向环评批复、监测报表、运营日志与设备参数文档，解析跨页表头、印章遮挡、废止标准及口径冲突下的FastGPT检索召回参数权衡、日志定位与回归核验。
+keywords: FastGPT, 固废处理, 研报检索与问答, FastGPT知识库召回, usingReRank, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

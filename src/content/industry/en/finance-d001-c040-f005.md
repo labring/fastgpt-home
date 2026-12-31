@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c040-f005
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Beneficial Owner KYC Multi-turn Dialogue and Prompting
-meta_description: Beneficial Owner KYC Multi-turn Dialogue and Prompting: covering configuration and validation guidance.
+meta_title: FastGPT Architecture Guide: Multi-Turn Prompt Engineering
+meta_description: Production-grade FastGPT architecture for beneficial owner KYC: resolve scanned document conflicts, configure chatId history truncation, lock variables.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Beneficial Owner KYC Workflows, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Beneficial Owner KYC Multi-turn Dialogue and Prompting

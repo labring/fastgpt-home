@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的材料起草与责任交接：�
 slug: /zh/industry/education-d004-c048-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜知识检索·起草交接
-meta_description: 围绕中外合作办学机构设立与年报的材料起草与责任交接，说明知识库检索与召回的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中外合作办学机构：知识库召回实操
+meta_description: 聚焦设立申请书与年报材料起草，剖析FastGPT多源异构单据检索召回中searchMode、similarity、limit与quoteMaxToken的权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 材料起草与责任交接, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 中外合作办学机构设立与年报的材料起草与责任交接：检索召回

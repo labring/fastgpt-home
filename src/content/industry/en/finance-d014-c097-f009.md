@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c097-f009
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Metallurgical Coal
-meta_description: Citation Sources and Traceability for Metallurgical Coal Financial Report Analysis
+meta_title: FastGPT Citation Traceability for Coking Coal
+meta_description: Production-grade architecture guide for FastGPT citation traceability in coking coal financial reporting, covering multi-source data schema drift.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coking Coal Financial Report Citation Provenance, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Metallurgical Coal Financial Report Analysis

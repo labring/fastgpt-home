@@ -3,10 +3,11 @@ title: 高校就业签约与毕业去向统计的部署运维与应用交接：�
 slug: /zh/industry/education-d010-c027-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 高校就业签约与毕业去向统计｜部署升级·运维交接
-meta_description: 围绕高校就业签约与毕业去向统计的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合就业协议书、毕业去向登记表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校就业签约统计部署升级：FastGPT镜像编排与迁移排障
+meta_description: 针对就业协议书、去向登记表等单据核验痛点，剖析FastGPT私有化集群跨版本升级中主服务、插件与OpenSandbox镜像对齐，详解部署与升级参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校就业签约与毕业去向统计, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 高校就业签约与毕业去向统计的部署运维与应用交接：部署与升级

@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Research Ethics Review: Compare Documen
 slug: /en/industry/education-d002-c062-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Parsing | Checks
-meta_description: Research Ethics: review parsing for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Ethics Review Documents
+meta_description: Parse and chunk ethics review packets in FastGPT: cross-page table headers, OCR seal noise, chunkSplitter and chunkSize trade-offs, parsed to indexing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Ethics Review Materials, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Research Ethics Review: Compare Documents and Locate Differences

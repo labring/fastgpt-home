@@ -3,10 +3,11 @@ title: 教师资格考试与认定的授权访问与对外服务：分享与嵌�
 slug: /zh/industry/education-d008-c056-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜分享嵌入·授权访问
-meta_description: 围绕教师资格考试与认定的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 教师资格考试与认定授权访问对外服务：FastGPT分享与嵌入
+meta_description: 聚焦教师资格认定多源单据核验与免登录分享嵌入的权限冲突，剖析FastGPTshareId、customUid与QPM配额制约，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 教师资格考试与认定的授权访问与对外服务：分享与嵌入

@@ -3,10 +3,11 @@ title: 科研伦理审查的多语资料与术语处理：文档解析与分块
 slug: /zh/industry/education-d009-c062-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 科研伦理审查｜文档解析·多语术语
-meta_description: 围绕科研伦理审查的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合伦理审查申请、知情同意书模板确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研伦理审查多语资料解析与分块：FastGPT参数权衡与排障
+meta_description: 科研伦理审查多语资料解析分块指南：拆解知情同意书扫描印章与跨页表头切分博弈，剖析FastGPTchunkSize与chunkSplitter制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研伦理审查, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 科研伦理审查的多语资料与术语处理：文档解析与分块

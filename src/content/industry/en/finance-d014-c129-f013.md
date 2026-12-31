@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c129-f013
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Financial Lease
-meta_description: Knowledge Base Retrieval and Recall for Financial Lease Financial Statement Analysis
+meta_title: FastGPT RAG Retrieval for Financial Leasing
+meta_description: Production FastGPT retrieval architecture for financial leasing financial statement analysis, covering heterogeneous document ingestion, multi-mode RRF.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Financial Leasing Financial Statement Analysis, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Financial Lease Financial Statement Analysis

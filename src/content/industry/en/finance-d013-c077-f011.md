@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c077-f011
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Tourist Attraction
-meta_description: Document Parsing and Chunking for Tourist Attraction Financing Daily Reports
+meta_title: FastGPT Document Chunking for Scenic Area Financing Daily
+meta_description: Production architecture guide for FastGPT document parsing, chunking, three-state indexing, and runtime verification for scenic area financing daily report.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Scenic Area Financing Daily Reports on FastGPT, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Tourist Attraction Financing Daily Reports

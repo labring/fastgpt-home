@@ -3,10 +3,11 @@ title: 高校实验室安全分级分类的业务依据查询：向量模型与�
 slug: /zh/industry/education-d001-c064-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 高校实验室安全分级分类｜向量索引·依据查询
-meta_description: 围绕高校实验室安全分级分类的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合实验室分级分类表、危险源清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校实验室安全分级分类业务依据查询：FastGPT向量索引
+meta_description: 拆解实验室分级分类表与危化品台账的字段冲突，剖析FastGPT分块参数与索引重建窗口期盲区，给出日志定位与回归验证路径，给出MONGODB_URI与PG_URL工程约束与报文核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校实验室安全分级分类, 业务依据查询, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 高校实验室安全分级分类的业务依据查询：向量模型与索引

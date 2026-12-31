@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for National Key Research and Develop
 slug: /en/industry/education-d004-c057-f005
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Conversation | Handover
-meta_description: National R&D Grants: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue for Grant Application Review
+meta_description: Field conflicts across application and budget forms, OCR timing gaps, and stale guideline clauses in multi-turn FastGPT dialogue: memory truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National Key R&D Program Application Drafting and, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for National Key Research and Development Applications: Draft Materials and Hand Over Responsibilities

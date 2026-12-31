@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c125-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航天装备研报检索的HTTP 接口与外部系统
-meta_description: 航天装备研报检索的HTTP 接口与外部系统：航天装备研报检索的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 航天装备、研报检索与问答、HTTP 接口与外部系统
+meta_title: 航天装备研报检索问答：FastGPTHTTP接口集成
+meta_description: 围绕军工研报、院所披露、发射通报、标准规范与试验报告，说明FastGPT工作流HTTP节点鉴权、变量绑定、分页超时、假成功识别及日志排障验证。
+keywords: FastGPT, 航天装备, 研报检索与问答, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

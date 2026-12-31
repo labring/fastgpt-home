@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d003-c138-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 费用清单保险理赔初审的知识库检索与召回
-meta_description: 费用清单保险理赔初审的知识库检索与召回：费用清单保险理赔初审的知识库检索与召回，涵盖配置与验证建议
-keywords: 费用清单、保险理赔初审、知识库检索与召回
+meta_title: 费用清单保险理赔初审：FastGPT知识库召回
+meta_description: 围绕医院收费清单、医保结算单与核赔审批单的跨页表头、编码错配和时序冲突，拆解FastGPT混合检索、重排阈值与引用预算权衡，并给出日志排障方法。
+keywords: FastGPT, 费用清单, 保险理赔初审, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

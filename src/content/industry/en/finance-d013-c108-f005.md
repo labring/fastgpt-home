@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c108-f005
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Conversation and Prompt Engineering
-meta_description: Multi-turn Conversation and Prompt Engineering for E-commerce Service Financing Daily Reports
+meta_title: FastGPT Multi-Turn Prompt Architecture for E-Commerce
+meta_description: Production FastGPT architecture guidance for e-commerce financing daily report workflows, covering multi-source data reconciliation, context window.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, E-Commerce Financing Daily Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Conversation and Prompt Engineering for E-commerce Service Financing Daily Reports

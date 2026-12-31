@@ -3,10 +3,11 @@ title: 幼儿园游戏活动组织的业务依据查询：模型接入与配置
 slug: /zh/industry/education-d001-c002-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园游戏活动组织｜模型配置·依据查询
-meta_description: 围绕幼儿园游戏活动组织的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合游戏观察记录、区域活动计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园游戏活动组织业务依据查询：FastGPT模型接入配置
+meta_description: 聚焦游戏观察记录与区域活动计划的非标单据，剖析FastGPT五类模型绑定、maxContext与toolChoice权衡，及索引重建与日志排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园游戏活动组织, 业务依据查询, FastGPT模型接入配置, maxContext, quoteMaxToken
 ---
 
 # 幼儿园游戏活动组织的业务依据查询：模型接入与配置

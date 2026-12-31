@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c024-f012
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Agrochemical Product
-meta_description: Model Access and Configuration for Agrochemical Product Research Report Retrieval
+meta_title: FastGPT Model Configuration for Agrochemical Research Report
+meta_description: Production FastGPT configuration for agrochemical research retrieval: multi-source document parsing, model gateway binding, context budget tuning.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Agrochemical Research Report Retrieval Workflows, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Agrochemical Product Research Report Retrieval

@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c056-1
 page_type: 行业作业环节页
 article_section: 银行运营与支付
 is_part_of: FastGPT 技术中心
-meta_title: 银行账户开户与客户尽职调查的核验客户身份、开户意愿和业务目的：哪一部分能交给系统
-meta_description: 银行账户开户与客户尽职调查的核验客户身份、开户意愿和业务目的：哪一部分能交给系统
-keywords: 银行账户开户与客户尽职调查、银行运营与支付、环节1
+meta_title: 银行开户尽调工作流编排：FastGPT核验身份意愿目的
+meta_description: 拆解开户申请书与工商登记字段冲突、受益所有人缩写混用等脏数据，用FastGPT的variables契约与selectResult分支路由实现确定性核验，附日志排障与回归验证方法。
+keywords: FastGPT, 银行账户开户与客户尽职调查, 核验客户身份、开户意愿和业务目的, FastGPT工作流编排, variables, responseData
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

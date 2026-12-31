@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c044-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业物业融资日报的向量模型与索引
-meta_description: 商业物业融资日报的向量模型与索引：商业物业融资日报的向量模型与索引，涵盖配置与验证建议
-keywords: 商业物业、融资日报、向量模型与索引
+meta_title: 商业物业融资日报：FastGPT向量索引
+meta_description: 聚焦租赁合同扫描件、租金台账编码冲突与运维日志时序错位，拆解FastGPT分块参数、多向量映射及模型切换重建盲区，给出日志报文核验与回归路径。
+keywords: FastGPT, 商业物业, 融资日报, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

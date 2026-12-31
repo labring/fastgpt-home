@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Vocational College Curriculum Pla
 slug: /en/industry/education-d008-c029-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Conversation | Access
-meta_description: Vocational Curricula: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue for Talent Plan Authoring
+meta_description: Field conflicts across job competency tables and curriculum standards pollute multi-turn dialogue context. FastGPT memory truncation, variables pinning.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational College Talent Development Plans, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Vocational College Curriculum Planning: Manage Authorized Access and External Services

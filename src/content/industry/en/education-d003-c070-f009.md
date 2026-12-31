@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Academic Journal Business Partnerships: Handle
 slug: /en/industry/education-d003-c070-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Tool Calls | Intake
-meta_description: Journal Partnerships: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Journal Q&A Intake
+meta_description: FastGPT workflow design for journal cooperation Q&A intake: mandatory primary keys, tool description isolation, Authorization variable injection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Q&A Intake in Journal Business Cooperation Management, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Academic Journal Business Partnerships: Handle Questions and Collect Missing Information

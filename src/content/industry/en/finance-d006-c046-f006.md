@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c046-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Solid Waste Treatment
-meta_description: Conversation Logging and Auditing for Solid Waste Treatment Investment Research Knowledge Base Construction
+meta_title: FastGPT Audit and Conversation Log Architecture for Solid
+meta_description: Production-grade FastGPT guidance for conversation log pagination, citation traceability, heterogeneous document normalization, and MongoDB storage.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Solid Waste Research Knowledge Bases, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Solid Waste Treatment Investment Research Knowledge Base Construction

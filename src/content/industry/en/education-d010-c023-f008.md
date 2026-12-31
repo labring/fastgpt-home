@@ -3,10 +3,11 @@ title: Workflow Orchestration for Student Discipline and Appeals: Coordinate Ope
 slug: /en/industry/education-d010-c023-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Workflows | Operations
-meta_description: Student Appeals: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Disciplinary Appeals
+meta_description: Deployment guide for FastGPT workflows handling student disciplinary appeals: field conflicts, DAG state machine boundaries, type contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Processing, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Student Discipline and Appeals: Coordinate Operations and Application Handover

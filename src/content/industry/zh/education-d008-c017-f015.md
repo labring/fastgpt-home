@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的授权访问与对外服务：知识�
 slug: /zh/industry/education-d008-c017-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜知识检索·授权访问
-meta_description: 围绕本科专业设置与动态调整的授权访问与对外服务，说明知识库检索与召回的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT本科专业设置与动态调整：授权访问对外知识库召回
+meta_description: 围绕本科专业设置与动态调整授权访问与对外服务核心单据与跨表冲突，剖析FastGPT在searchMode与similarity上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 授权访问与对外服务, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 本科专业设置与动态调整的授权访问与对外服务：知识库检索与召回

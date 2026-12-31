@@ -3,10 +3,11 @@ title: Model Integration and Configuration for National Key Research and Develop
 slug: /en/industry/education-d009-c057-f014
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Model Setup | Multilingual
-meta_description: National R&D Grants: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Configuration for Multilingual Grant
+meta_description: FastGPT model gateway configuration for national R&D grant applications: context window trade-offs, index rebuild constraints, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Grant Application Processing, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for National Key Research and Development Applications: Handle Multilingual Materials and Terminology

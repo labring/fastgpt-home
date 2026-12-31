@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的授权访问与对外服务：多轮对�
 slug: /zh/industry/education-d008-c051-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜多轮对话·授权访问
-meta_description: 围绕普通高考报名资格审核的授权访问与对外服务，说明多轮对话与提示词的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高考报名资格审核：授权访问对外多轮对话编排
+meta_description: 聚焦高考报名资格审核中户籍学籍跨表冲突与随迁子女材料非标痛点，拆解FastGPT记忆轮数截取与variables主键固化权衡，给出日志定位与回归验证闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 授权访问与对外服务, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 普通高考报名资格审核的授权访问与对外服务：多轮对话与提示词

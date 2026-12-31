@@ -3,10 +3,11 @@ title: 国家重点研发计划项目申报的异常追溯与人工复核：对�
 slug: /zh/industry/education-d007-c057-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 国家重点研发计划项目申报｜会话记录·异常追溯
-meta_description: 围绕国家重点研发计划项目申报的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合项目申报书、预算申报书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国家重点研发计划：对话日志审计实操
+meta_description: 围绕国家重点研发计划项目申报异常追溯与人工复核核心单据与跨表冲突，剖析FastGPT在chatId与total上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国家重点研发计划项目申报, 异常追溯与人工复核, FastGPT对话日志审计, chatId, total
 ---
 
 # 国家重点研发计划项目申报的异常追溯与人工复核：对话日志与审计

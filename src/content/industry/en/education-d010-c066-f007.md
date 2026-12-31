@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Initial Review of Academic Jour
 slug: /en/industry/education-d010-c066-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Chat Records | Operations
-meta_description: Journal Submissions: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Journal Manuscript Triage
+meta_description: Deployment guide for FastGPT manuscript triage audit: chatId pagination limits, detail traceability, log database isolation, and regression checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Manuscript Triage, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Initial Review of Academic Journal Submissions: Coordinate Operations and Application Handover

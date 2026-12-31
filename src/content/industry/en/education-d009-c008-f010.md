@@ -3,10 +3,11 @@ title: Citations and Source Traceability for School Admissions and Enrollment Or
 slug: /en/industry/education-d009-c008-f010
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Citations | Multilingual
-meta_description: School Admissions: review citations for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for K-12 Admissions
+meta_description: Engineering guide for FastGPT retrieval nodes in K-12 admissions: quoteList empty-array handling, quoteMaxToken vs limit trade-offs, detail-based citation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual K-12 Admissions Workflows, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for School Admissions and Enrollment Organization: Handle Multilingual Materials and Terminology

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c154-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 饰品收益率的对话日志与审计
-meta_description: 饰品收益率的对话日志与审计：饰品收益率的对话日志与审计，涵盖配置与验证建议。。。
-keywords: 饰品、收益率与行情日报播报、对话日志与审计
+meta_title: 饰品收益率行情日报播报：FastGPT对话日志审计
+meta_description: 围绕供应商报价、新品公告、电商SKU与专利文档冲突，梳理FastGPT按chatId分页审计、detail溯源、MongoDB共库权衡及线上排障验证。
+keywords: FastGPT, 饰品, 收益率与行情日报播报, FastGPT对话日志审计, chatId, pageSize
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

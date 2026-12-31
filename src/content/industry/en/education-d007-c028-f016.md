@@ -3,10 +3,11 @@ title: Forms and User Interaction for Vocational College Program Registration: T
 slug: /en/industry/education-d007-c028-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Forms | Review
-meta_description: Vocational Programs: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Filing Workflows: Form Input and Review Traceability
+meta_description: Architecture guide for FastGPT formInput suspension and resume, downstream validation nodes, variables context isolation, and log-based regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Vocational College Program Registration: Trace Exceptions and Review Results

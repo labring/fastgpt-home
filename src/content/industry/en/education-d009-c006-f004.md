@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Kindergarten Operations and Quality Self-As
 slug: /en/industry/education-d009-c006-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Vector Indexes | Multilingual
-meta_description: Kindergarten Quality: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Kindergarten Self-Assessment
+meta_description: Chunking constraints, multi-vector mapping, and index training queue behavior in FastGPT for kindergarten self-assessment evidence, with log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Kindergarten Operations and Quality Self-Assessment: Handle Multilingual Materials and Terminology

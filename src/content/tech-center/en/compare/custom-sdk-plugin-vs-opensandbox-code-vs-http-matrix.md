@@ -9,6 +9,7 @@ meta_description: Compare FastGPT system plugins, stateless code execution, stat
 delivery_metadata: {"source_front_matter":{"task_id":"W23-matrix-04","article_id":"W23-matrix-04-en","language":"en","content_type":"matrix","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"custom-sdk-plugin-vs-opensandbox-code-vs-http-matrix","source_file":"决策矩阵-W23/英文/W23-matrix-04-en.md","sha256":"90fdc72026d3869b0a7d08669cf6c62cc18c88e04aa0dd9475b5d816d6cee3d8","meta_title":"FastGPT Tools, Sandboxes, and HTTP Nodes Matrix","meta_description":"Compare FastGPT system plugins, stateless code execution, stateful Agent OpenSandbox, HTTP nodes, and workflow tools by scope, permissions, and upkeep.","paired_zh_sha256":"a583fb9e87efe96509f00fb4e1f4031587f2aa1f63add577c14113b00cab4257","suggested_path":"/guide/custom-sdk-plugin-vs-opensandbox-code-vs-http-matrix","length":"1258","length_unit":"en_words"},"editorial_notes":["**Source**: \"FastGPT System Tool Plugins, Code Execution Sandbox, Agent OpenSandbox, and HTTP Nodes: Integration Matrix\" is compiled and verified against FastGPT v4.18.3 official documentation as of 2026-12-21; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, fastgpt-plugin system tools, code execution sandbox, OpenSandbox, HTTP request node, workflow integration matrix
 ---
 
 # FastGPT System Tool Plugins, Code Execution Sandbox, Agent OpenSandbox, and HTTP Nodes: Integration Matrix

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c111-f008
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Livestock and Poultry Farming
-meta_description: Tool Calling and Plugins for Livestock and Poultry Farming Profitability
+meta_title: FastGPT Tool Calling for Livestock Yield Rate Reporting
+meta_description: Production-grade FastGPT architecture guide for livestock yield rate workflows, covering unit normalization, functionCall triggering, sandbox boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Livestock Yield Rate Reporting, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Livestock and Poultry Farming Profitability

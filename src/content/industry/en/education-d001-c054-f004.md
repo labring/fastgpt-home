@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Self-Study Exam Records and Graduation Revi
 slug: /en/industry/education-d001-c054-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Vector Indexes | Evidence
-meta_description: Self-Study Exams: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Academic Record Retrieval
+meta_description: Production-grade FastGPT vector indexing guidance for cross-source academic record retrieval, covering schema conflicts, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Cross-Source Academic Record Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Self-Study Exam Records and Graduation Review: Find Supporting Evidence

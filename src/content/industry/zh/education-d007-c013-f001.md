@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的异常追溯与人工复核：HTTP �
 slug: /zh/industry/education-d007-c013-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜接口调用·异常追溯
-meta_description: 围绕中小学教师培训学分管理的异常追溯与人工复核，说明HTTP 接口与外部系统的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学：HTTP接口集成实操
+meta_description: 聚焦培训通知、学分认定表与参训名单的跨系统核对，剖析FastGPT工作流HTTP节点在超时、假成功与分页拉取中的参数权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 异常追溯与人工复核, FastGPTHTTP接口集成, responseData, variables
 ---
 
 # 中小学教师培训学分管理的异常追溯与人工复核：HTTP 接口

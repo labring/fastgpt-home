@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的进度记录与统计核对：对话�
 slug: /zh/industry/education-d006-c050-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜会话记录·进度核对
-meta_description: 围绕外籍教师聘任与课程安排的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 外籍教师聘任课程安排对话日志审计与FastGPT参数核验
+meta_description: 聚焦外籍教师聘任与课程安排中合同、许可、课表与评教的多源核对，拆解FastGPT对话审计接口的chatId分页、total消息计量与detail引用快照还原。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 进度记录与统计核对, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 外籍教师聘任与课程安排的进度记录与统计核对：对话日志与审计

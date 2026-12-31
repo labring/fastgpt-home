@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c062-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 广告营销营销内容的表单与交互
-meta_description: 广告营销营销内容的表单与交互：广告营销营销内容的表单与交互，涵盖配置与验证建议。
-keywords: 广告营销、营销内容与获客、表单与交互
+meta_title: 广告营销营销内容获客：FastGPT表单交互编排
+meta_description: 覆盖投放报表、监测API、竞品素材库与平台规则的字段口径冲突，解析FastGPTformInput会话挂起、结构化结果传递及必填校验边界，给出日志报文排障与回归核验方法。
+keywords: FastGPT, 广告营销, 营销内容与获客, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

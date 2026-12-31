@@ -3,10 +3,11 @@ title: 职业院校技能竞赛组织的授权访问与对外服务：分享与�
 slug: /zh/industry/education-d008-c033-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校技能竞赛组织｜分享嵌入·授权访问
-meta_description: 围绕职业院校技能竞赛组织的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合竞赛规程、报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业院校技能竞赛分享嵌入：FastGPT授权访问与排障
+meta_description: 竞赛规程与成绩确认单跨表冲突下，FastGPT分享嵌入的shareId、customUid、chatId参数权衡与QPM限流、SSO回调、原文暴露风险及日志排障验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校技能竞赛组织, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 职业院校技能竞赛组织的授权访问与对外服务：分享与嵌入

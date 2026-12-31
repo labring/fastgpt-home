@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Ethics Review: Maintain Document Ve
 slug: /en/industry/education-d005-c062-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Retrieval | Versions
-meta_description: Research Ethics: review retrieval for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval for Ethics Review: Versioned Docs
+meta_description: FastGPT retrieval architecture for versioned ethics review documents: cross-table conflicts, hybrid recall parameter constraints, and log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Ethics Review: Maintain Document Versions and Changes

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c017-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光学光电子融资日报的部署与升级
-meta_description: 光学光电子融资日报的部署与升级：光学光电子融资日报的部署与升级，涵盖配置与验证建议
-keywords: 光学光电子、融资日报、部署与升级
+meta_title: 光学光电子融资日报：FastGPT私有部署升级
+meta_description: 解析协会跨页PDF、产能公示与专利公报的字段冲突，说明FastGPT镜像编排、存储连接与沙盒参数权衡，覆盖停机迁移、内网回滚和日志核验。
+keywords: FastGPT, 光学光电子, 融资日报, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

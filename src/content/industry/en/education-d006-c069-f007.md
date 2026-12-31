@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Journal Publication Licensing a
 slug: /en/industry/education-d006-c069-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Chat Records | Progress
-meta_description: Journal Licensing: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for License Verification
+meta_description: Field-level audit logging for journal license and annual verification workflows in FastGPT: chatId pagination, total semantics, responseChatItemId citation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing License and Annual Verification Workflows, FastGPT Chat Log Auditing, offset, chatId, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Journal Publication Licensing and Annual Verification: Track Progress and Check Statistics

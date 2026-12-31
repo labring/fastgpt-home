@@ -3,10 +3,11 @@ title: Context and Token Budgets for National Key Research and Development Appli
 slug: /en/industry/education-d002-c057-f002
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Context & Tokens | Checks
-meta_description: National R&D Grants: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Tokens for R&D Application Review
+meta_description: Field conflicts across R&D application documents, FastGPT context window truncation via maxContext, quoteMaxToken, and maxResponse, plus log-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National R&D Program Application Review in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for National Key Research and Development Applications: Compare Documents and Locate Differences

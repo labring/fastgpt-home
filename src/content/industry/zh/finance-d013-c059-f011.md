@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c059-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工业金属融资日报的文档解析与分块
-meta_description: 工业金属融资日报的文档解析与分块：工业金属融资日报的文档解析与分块，涵盖配置与验证建议
-keywords: 工业金属、融资日报、文档解析与分块
+meta_title: 工业金属融资日报：FastGPT文档解析分块
+meta_description: 面向期货行情、协会供需报告、矿山公告与现货日报，拆解跨页表头、印章遮挡、口径错位下的FastGPT分块参数权衡、三态索引流转及日志排障验证。
+keywords: FastGPT, 工业金属, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

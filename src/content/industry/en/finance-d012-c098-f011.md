@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c098-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Coal Chemical Marketing
-meta_description: Document Parsing and Chunking for Coal Chemical Marketing Content: covering configuration and validation guidance.
+meta_title: FastGPT Document Parsing for Coal Chemical Marketing
+meta_description: Covers FastGPT document chunking for Coal Chemical Marketing Content, detailing indexing constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coal Chemical Marketing Content, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Coal Chemical Marketing Content

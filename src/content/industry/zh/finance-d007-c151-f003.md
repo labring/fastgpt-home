@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c151-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 铁路公路收益率的分享与嵌入
-meta_description: 铁路公路收益率的分享与嵌入：铁路公路收益率的分享与嵌入，涵盖配置与验证建议。。。
-keywords: 铁路公路、收益率与行情日报播报、分享与嵌入
+meta_title: 铁路公路收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 围绕年度运营报告、养护台账、招投标公示与政策PDF，解析FastGPT跨页表头、印章遮挡、口径冲突下的免登录分享、SSO回调、QPM限流、引用下载控制及日志排障。
+keywords: FastGPT, 铁路公路, 收益率与行情日报播报, FastGPT分享与嵌入, shareId, customUid
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

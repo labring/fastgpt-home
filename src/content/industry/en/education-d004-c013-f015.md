@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Teacher Training Credits: Draft Mater
 slug: /en/industry/education-d004-c013-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Retrieval | Handover
-meta_description: Teacher Credits: review retrieval for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval and Recall for Teacher Credit
+meta_description: Engineering guide for FastGPT retrieval in teacher credit management: heterogeneous document field conflicts, parameter constraints for multi-route recall.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Credit Management, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Teacher Training Credits: Draft Materials and Hand Over Responsibilities

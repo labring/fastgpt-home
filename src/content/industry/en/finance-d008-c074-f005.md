@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c074-f005
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Education
-meta_description: Multi-turn Dialogue and Prompt Engineering for Education Service Intelligent Due Diligence Reports
+meta_title: FastGPT Multi-Turn Prompts for Education Service
+meta_description: Production-grade FastGPT architecture guide for education service due diligence: covers heterogeneous source data conflicts, memory truncation boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Education Service Intelligent Due Diligence on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Education Service Intelligent Due Diligence Reports

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c031-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 化学制药营销内容的文档解析与分块
-meta_description: 化学制药营销内容的文档解析与分块：化学制药营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 化学制药、营销内容与获客、文档解析与分块
+meta_title: 化学制药营销内容获客：FastGPT文档解析分块
+meta_description: 围绕临床试验报告、药企年报、专利文本与药典各论，拆解FastGPT跨页表头、印章遮挡、权利要求嵌套及版本时序冲突，结合chunkSize与chunkSplitter权衡、三态索引日志核验。
+keywords: FastGPT, 化学制药, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

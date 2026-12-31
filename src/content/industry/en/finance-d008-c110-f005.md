@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c110-f005
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Power Grid
-meta_description: Multi-turn Dialogue and Prompt Engineering for Power Grid Equipment Intelligent Due Diligence Reports
+meta_title: FastGPT Multi-Turn Prompts for Grid Equipment Due Diligence
+meta_description: Production architecture guide for FastGPT covering heterogeneous grid due diligence data inputs, chatId context truncation, variables-based primary key.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Grid Equipment Due Diligence Workflows on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Power Grid Equipment Intelligent Due Diligence Reports

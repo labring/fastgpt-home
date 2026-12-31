@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c122-f005
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Joint-stock
-meta_description: Multi-turn Dialogue and Prompt Engineering for Joint-stock Bank Financing Daily Reports
+meta_title: FastGPT Multi-Turn Financing Daily Report Architecture Guide
+meta_description: Production FastGPT architecture for joint-stock bank financing daily reports, covering non-standard multi-source document structures, context assembly.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Turn Financing Daily Reports in Joint-Stock Banking, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Joint-stock Bank Financing Daily Reports

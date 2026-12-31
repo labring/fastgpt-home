@@ -3,10 +3,11 @@ title: Workflow Orchestration for Graduate Education Process Management: Maintai
 slug: /en/industry/education-d005-c025-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Workflows | Versions
-meta_description: Graduate Education: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Graduate Training Process
+meta_description: FastGPT workflow orchestration for graduate training data versioning: field-level contracts, cross-table conflict resolution, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Process Management, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Graduate Education Process Management: Maintain Document Versions and Changes

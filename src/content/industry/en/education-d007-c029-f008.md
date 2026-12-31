@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational College Curriculum Planning: Trace 
 slug: /en/industry/education-d007-c029-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Workflows | Review
-meta_description: Vocational Curricula: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Plan Exception Tracing
+meta_description: Cross-table field conflicts in vocational talent plans, FastGPT DAG suspend and variable contracts, node-level review constraints, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Talent Development Plans, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational College Curriculum Planning: Trace Exceptions and Review Results

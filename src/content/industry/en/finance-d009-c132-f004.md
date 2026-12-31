@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c132-f004
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Computer Equipment Research
-meta_description: Vector Models and Indexing for Computer Equipment Research Report Retrieval
+meta_title: FastGPT Vector Indexing for Computer Equipment Research
+meta_description: Production-grade FastGPT architecture guide for computer equipment research retrieval, covering multi-source document noise, vector-index execution paths.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Computer Equipment Research Report Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Computer Equipment Research Report Retrieval

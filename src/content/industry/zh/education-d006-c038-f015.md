@@ -3,10 +3,11 @@ title: 继续教育学时认定的进度记录与统计核对：知识库检索�
 slug: /zh/industry/education-d006-c038-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 继续教育学时认定｜知识检索·进度核对
-meta_description: 围绕继续教育学时认定的进度记录与统计核对，说明知识库检索与召回的配置前提与核对动作，结合课程备案表、学习证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 继续教育学时认定进度记录统计核对：FastGPT知识库召回
+meta_description: 针对学时认定表与学习证明的跨源核对，剖析FastGPT混合检索中searchMode、similarity与quoteMaxToken的制约关系，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 继续教育学时认定, 进度记录与统计核对, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 继续教育学时认定的进度记录与统计核对：知识库检索与召回

@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Compulsory Education Dropout Preventio
 slug: /en/industry/education-d002-c009-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Permissions | Checks
-meta_description: Dropout Prevention: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RBAC Data Isolation for Compulsory Education Dropout
+meta_description: Engineering guide for FastGPT-based dropout prevention knowledge bases: cross-system field conflicts, multi-tenant RBAC, file-level authorization filters.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout Prevention Knowledge Bases, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Compulsory Education Dropout Prevention: Compare Documents and Locate Differences

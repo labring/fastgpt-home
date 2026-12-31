@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c102-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 特钢研报检索的知识库检索与召回
-meta_description: 特钢研报检索的知识库检索与召回：特钢研报检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 特钢、研报检索与问答、知识库检索与召回
+meta_title: 特钢研报检索问答：FastGPT知识库召回
+meta_description: 面向生产报表、质检报告、牌号标准与现货报价的字段冲突、扫描遮挡和时序错位，拆解FastGPT混合检索、重排阈值、引用预算权衡及日志回归验证。
+keywords: FastGPT, 特钢, 研报检索与问答, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

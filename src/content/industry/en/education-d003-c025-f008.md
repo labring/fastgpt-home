@@ -3,10 +3,11 @@ title: Workflow Orchestration for Graduate Education Process Management: Handle 
 slug: /en/industry/education-d003-c025-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Workflows | Intake
-meta_description: Graduate Education: review workflows for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Graduate Q&A Intake
+meta_description: FastGPT workflow design for graduate program Q&A: field-level contracts, interactive node suspension, deterministic routing, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Q&A Intake and Missing-Item Follow-Up in Graduate, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Graduate Education Process Management: Handle Questions and Collect Missing Information

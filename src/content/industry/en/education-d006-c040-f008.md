@@ -3,10 +3,11 @@ title: Workflow Orchestration for New Employee Onboarding and Training: Track Pr
 slug: /en/industry/education-d006-c040-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Workflows | Progress
-meta_description: Employee Onboarding: review workflows for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Onboarding Training
+meta_description: Engineering guide for FastGPT workflow orchestration in onboarding training: multi-source field conflicts, DAG state machines, variable contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Training Progress Tracking and Statistical Reconciliati, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for New Employee Onboarding and Training: Track Progress and Check Statistics

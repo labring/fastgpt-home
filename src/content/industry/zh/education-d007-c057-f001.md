@@ -3,10 +3,11 @@ title: 国家重点研发计划项目申报的异常追溯与人工复核：HTTP
 slug: /zh/industry/education-d007-c057-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 国家重点研发计划项目申报｜接口调用·异常追溯
-meta_description: 围绕国家重点研发计划项目申报的异常追溯与人工复核，说明HTTP 接口与外部系统的配置前提与核对动作，结合项目申报书、预算申报书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国家重点研发计划：HTTP接口集成实操
+meta_description: 针对国家重点研发计划项目申报的异常追溯与人工复核：HTTP 接口，剖析FastGPT在variables与Authorization上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国家重点研发计划项目申报, 异常追溯与人工复核, FastGPTHTTP接口集成, variables, Authorization
 ---
 
 # 国家重点研发计划项目申报的异常追溯与人工复核：HTTP 接口

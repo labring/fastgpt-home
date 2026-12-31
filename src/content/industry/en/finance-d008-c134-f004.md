@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c134-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Condiment Smart Due
-meta_description: Vector Models and Indexing for Condiment Smart Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Condiment Due Diligence RAG
+meta_description: Production FastGPT architecture guidance for condiment industry due diligence RAG, covering heterogeneous document field handling, index synchronization.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Condiment Industry Due Diligence RAG Workflows on, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Condiment Smart Due Diligence Reports

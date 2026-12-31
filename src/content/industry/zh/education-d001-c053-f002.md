@@ -3,10 +3,11 @@ title: 高校招生体检组织的业务依据查询：上下文与 token
 slug: /zh/industry/education-d001-c053-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜上下文·依据查询
-meta_description: 围绕高校招生体检组织的业务依据查询，说明上下文与 token的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT高校招生体检组织：上下文与Token实操
+meta_description: 聚焦体检表、复检申请与受限专业告知的跨源核对，剖析FastGPTmaxContext、quoteMaxToken与maxResponse在长条款注入时的预算博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 业务依据查询, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 高校招生体检组织的业务依据查询：上下文与 token

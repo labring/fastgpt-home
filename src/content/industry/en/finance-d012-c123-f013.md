@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c123-f013
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Energy Metals
-meta_description: Knowledge Base Retrieval and Recall for Energy Metals Marketing Content
+meta_title: FastGPT Retrieval Architecture for Energy Metals Marketing
+meta_description: Production FastGPT retrieval design for energy metals marketing content: mixed search, RRF merge, rerank, quote budget, timestamp controls.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Energy Metals Marketing Knowledge Bases, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Energy Metals Marketing Content

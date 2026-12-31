@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for National Key Research and Development 
 slug: /en/industry/education-d001-c057-f018
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Reranking | Evidence
-meta_description: National R&D Grants: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Retrieval and Reranking Architecture Guide
+meta_description: Field-conflict recall erosion in grant applications, FastGPT hybrid recall merge with Cross-Encoder reranking trade-offs, candidate pool and truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National R&D Program Application Evidence Queries, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for National Key Research and Development Applications: Find Supporting Evidence

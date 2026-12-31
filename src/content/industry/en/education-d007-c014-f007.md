@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for School Moral Education and Clas
 slug: /en/industry/education-d007-c014-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Chat Records | Review
-meta_description: Pastoral Education: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Trails for Moral Education Records
+meta_description: Cross-document field drift, chatId pagination semantics, log store I/O contention, and runtime verification for FastGPT-based moral education audit trails.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Moral Education Records in FastGPT, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for School Moral Education and Class Teacher Work: Trace Exceptions and Review Results

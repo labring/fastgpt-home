@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的多语资料与术语处理：模型�
 slug: /zh/industry/education-d009-c049-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜模型配置·多语术语
-meta_description: 围绕国际学生招生与学籍管理的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国际学生招生与学：模型接入配置实操
+meta_description: 聚焦招生简章、录取通知书与签证表的多语字段冲突，剖析FastGPT五类模型绑定、上下文窗口与计费参数制约，给出日志级排障与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 多语资料与术语处理, FastGPT模型接入配置, maxContext, pricing.tiers
 ---
 
 # 国际学生招生与学籍管理的多语资料与术语处理：模型接入与配置

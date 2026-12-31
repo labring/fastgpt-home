@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c053-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Multi-Financial
-meta_description: Citation Source and Traceability for Multi-Financial Research Report Retrieval
+meta_title: FastGPT Citation Traceability: Enterprise Architecture Guide
+meta_description: Engineering guide for FastGPT multi-source financial retrieval: citation arrays, token budgets, empty evidence branches, and traceability failure isolation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Source Financial Research Retrieval, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Multi-Financial Research Report Retrieval

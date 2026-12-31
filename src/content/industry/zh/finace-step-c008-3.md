@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c008-3
 page_type: 行业作业环节页
 article_section: 公募基金
 is_part_of: FastGPT 技术中心
-meta_title: 主动权益基金投资与运营的核对交易、持仓、估值及披露数据：哪一部分能交给系统
-meta_description: 主动权益基金投资与运营的核对交易、持仓、估值及披露数据：哪一部分能交给系统：主动权益基金投资与运营的核对交易、持仓、估值及披露数据：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 主动权益基金投资与运营、公募基金、环节3
+meta_title: FastGPT主动权益基金投资与运营：核对交易、持工作流编排
+meta_description: 解析主动权益基金核对交易、持仓、估值与披露数据时，跨页表头、印章遮挡、代码错位等脏数据痛点，拆解FastGPT工作流编排中variables契约，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 主动权益基金投资与运营, 核对交易、持仓、估值及披露数据, FastGPT工作流编排, variables, nodeId
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

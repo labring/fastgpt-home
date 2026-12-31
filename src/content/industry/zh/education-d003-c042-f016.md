@@ -3,10 +3,11 @@ title: 企业销售产品培训的问答受理与缺项补问：表单与交互
 slug: /zh/industry/education-d003-c042-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 企业销售产品培训｜表单交互·缺项补问
-meta_description: 围绕企业销售产品培训的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合产品手册、销售话术确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业销售产品培训问答受理缺项补问：FastGPT表单交互编排
+meta_description: 针对产品手册、销售话术与渠道课表的多源冲突，剖析FastGPT工作流表单节点formInput挂起恢复机制与formInputResult传递约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业销售产品培训, 问答受理与缺项补问, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 企业销售产品培训的问答受理与缺项补问：表单与交互

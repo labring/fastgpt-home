@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for School Exam Question Setting an
 slug: /en/industry/education-d006-c011-f007
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Chat Records | Progress
-meta_description: School Exams: review chat records for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Audit Logs for Exam Authoring and Grading
+meta_description: Field alignment, pagination limits, and shared MongoDB trade-offs for FastGPT conversation audit logs in exam authoring and grading reconciliation workflows.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Examination Authoring and Grading Workflows, FastGPT Chat Log Auditing, chatId, offset, enterprise RAG
 ---
 
 # Conversation Records and Traceability for School Exam Question Setting and Grading: Track Progress and Check Statistics

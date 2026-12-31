@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c033-f006
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Chemical Fiber
-meta_description: Conversation Logging and Auditing for Chemical Fiber Investment Research Knowledge Base Construction
+meta_title: FastGPT Chat Log Auditing for Chemical Fiber Investment
+meta_description: Production-grade FastGPT architecture guide for chemical fiber investment research knowledge bases, covering heterogeneous document field conflicts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chemical Fiber Investment Research Knowledge Bases, FastGPT Chat Log Auditing, chatId, detail, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Chemical Fiber Investment Research Knowledge Base Construction

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c075-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 整车智能尽调报告的向量模型与索引
-meta_description: 整车智能尽调报告的向量模型与索引：整车智能尽调报告的向量模型与索引，涵盖配置与验证建议
-keywords: 整车、智能尽调报告、向量模型与索引
+meta_title: 整车智能尽调报告：FastGPT向量索引
+meta_description: 围绕车企公告、工信部参数表、测试报告与财报，解析跨页表头、续航口径和车型代码冲突，结合FastGPT分块、向量库映射与训练队列给出索引重建和排障验证方法。
+keywords: FastGPT, 整车, 智能尽调报告, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

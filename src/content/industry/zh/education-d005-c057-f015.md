@@ -3,10 +3,11 @@ title: 国家重点研发计划项目申报的资料版本与变更维护：检�
 slug: /zh/industry/education-d005-c057-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 国家重点研发计划项目申报｜知识检索·版本维护
-meta_description: 围绕国家重点研发计划项目申报的资料版本与变更维护，说明知识库检索与召回的配置前提与核对动作，结合项目申报书、预算申报书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 国家重点研发申报资料检索召回：FastGPT参数权衡与排障
+meta_description: 面向国家重点研发申报资料版本维护，剖析FastGPT申报书与指南跨表冲突、扫描件脏数据对检索召回的影响，详解searchMode、similarity。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国家重点研发计划项目申报, 资料版本与变更维护, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 国家重点研发计划项目申报的资料版本与变更维护：检索召回

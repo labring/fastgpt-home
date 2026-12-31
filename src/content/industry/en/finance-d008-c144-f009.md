@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c144-f009
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Telecommunications
-meta_description: Citation Sources and Traceability for Telecommunications Services Intelligent Due Diligence Reports
+meta_title: FastGPT Citation Tracing for Telecom Due Diligence
+meta_description: Production-grade FastGPT architecture guide for telecom due diligence citation integrity, covering heterogeneous document parsing, quote output parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Telecom Service Due Diligence Workflows, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Telecommunications Services Intelligent Due Diligence Reports

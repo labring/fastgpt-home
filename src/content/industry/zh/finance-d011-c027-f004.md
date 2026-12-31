@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d011-c027-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 功能入口终端内自然语言检索的向量模型与索引
-meta_description: 功能入口终端内自然语言检索的向量模型与索引：功能入口终端内自然语言检索的向量模型与索引，涵盖配置与验证建议
-keywords: 功能入口、终端内自然语言检索、向量模型与索引
+meta_title: 功能入口终端内自然语言检索：FastGPT向量索引
+meta_description: 围绕功能入口配置清单、数据集绑定关系与终端查询日志，梳理字段异构、阈值口径、密钥脱敏及向量索引同步风险，结合FastGPT分块参数权衡与队列状态核验形成排障方法。
+keywords: FastGPT, 功能入口, 终端内自然语言检索, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

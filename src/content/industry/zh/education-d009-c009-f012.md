@@ -3,10 +3,11 @@ title: 义务教育控辍保学的多语资料与术语处理：文档解析与�
 slug: /zh/industry/education-d009-c009-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 义务教育控辍保学｜文档解析·多语术语
-meta_description: 围绕义务教育控辍保学的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合辍学风险台账、劝返记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 义务教育控辍保学多语资料术语处理：FastGPT文档解析分块
+meta_description: 聚焦控辍保学台账、劝返记录等单据的跨页表格与扫描印章解析，剖析FastGPT分块参数与三态索引机制，提供日志定位与回归验证方法，详解文档解析与分块参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 义务教育控辍保学, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 义务教育控辍保学的多语资料与术语处理：文档解析与分块

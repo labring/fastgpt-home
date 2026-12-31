@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Modern Apprenticeships and Employer-Sponsore
 slug: /en/industry/education-d005-c031-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Retrieval | Versions
-meta_description: Apprenticeships: review retrieval for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval for Apprenticeship Document Versions
+meta_description: Field conflicts across school-enterprise agreements and training plans distort FastGPT recall. Covers searchMode routing, similarity and usingReRank.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Class Programs, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Modern Apprenticeships and Employer-Sponsored Classes: Maintain Document Versions and Changes

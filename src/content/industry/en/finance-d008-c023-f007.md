@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c023-f007
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Military Electronic Intelligent
-meta_description: Workflow Orchestration for Military Electronic Intelligent Due Diligence Reports
+meta_title: FastGPT Workflow Orchestration for Military Electronics
+meta_description: Production-grade FastGPT workflow design for military electronics due diligence, covering heterogeneous document conflict domains, DAG state machine.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Military Electronics Due Diligence, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Military Electronic Intelligent Due Diligence Reports

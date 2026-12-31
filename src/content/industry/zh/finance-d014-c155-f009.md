@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c155-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 饲料财报分析的引用来源与溯源
-meta_description: 饲料财报分析的引用来源与溯源：饲料财报分析的引用来源与溯源，涵盖配置与验证建议。
-keywords: 饲料、财报分析与报告生成、引用来源与溯源
+meta_title: 饲料财报分析报告生成：FastGPT引用溯源
+meta_description: 围绕农业农村部监测、协会月报、上市财报与期货行情四类单据，解析口径冲突、时间戳错位及FastGPT引用参数权衡，结合日志报文完成溯源回归验证。
+keywords: FastGPT, 饲料, 财报分析与报告生成, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

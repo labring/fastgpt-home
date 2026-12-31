@@ -3,10 +3,11 @@ title: Database Connections and Operations for Sino-Foreign Education Establishm
 slug: /en/industry/education-d006-c048-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Databases | Progress
-meta_description: Joint Education: review databases for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT for Cooperative Education: Storage & Verification
+meta_description: Architecture guide for FastGPT in Sino-foreign cooperative education: cross-document field conflicts, multi-store mounting, connection pool quotas.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Sino-Foreign Education Establishment and Annual Reports: Track Progress and Check Statistics

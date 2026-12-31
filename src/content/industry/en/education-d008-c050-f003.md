@@ -3,10 +3,11 @@ title: Sharing and Embedding for Foreign Teacher Recruitment and Course Scheduli
 slug: /en/industry/education-d008-c050-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Sharing & Embeds | Access
-meta_description: Foreign Teachers: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Sharing and Embedding for Appointment Records
+meta_description: Field conflicts across appointment contracts, work permits, and course schedules propagate into FastGPT share links. Covers shareId/customUid boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Teacher Appointments and Course Scheduling, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Foreign Teacher Recruitment and Course Scheduling: Manage Authorized Access and External Services

@@ -4,11 +4,12 @@ slug: /zh/guide/sdk-upload-poll-indexed-and-openai-compatibility-hub
 page_type: hub
 source: https://doc.fastgpt.cn/openapi/dataset
 source_type: 深度场景内容
-meta_title: FastGPT SDK与OpenAPI集成入口指南
-meta_description: FastGPT v4.18.3 官方 SDK 与 OpenAPI 集成入口，覆盖知识库上传密钥权限、集合训练状态轮询、工作流交互续跑及 OpenAI 客户端迁移要点。
+meta_title: FastGPT官方SDK与OpenAPI集成入口指南
+meta_description: FastGPT官方SDK与OpenAPI集成入口详解：区分应用Key与个人密钥，知识库上传需写权限，应用Key仅服务绑定应用对话，并说明训练状态轮询与OpenAI SDK迁移。
 delivery_metadata: {"source_front_matter":{"task_id":"W23-hub-01","article_id":"W23-hub-01-zh","language":"zh","content_type":"hub","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"sdk-upload-poll-indexed-and-openai-compatibility-hub","source_file":"聚合导航-W23/中文/W23-hub-01-zh.md","sha256":"a273921f89832eb6349ba5c9a7701905eb0bb726728b02e68989b95b99bcdbad","meta_title":"FastGPT SDK与OpenAPI集成入口指南","meta_description":"FastGPT v4.18.3 官方 SDK 与 OpenAPI 集成入口，覆盖知识库上传密钥权限、集合训练状态轮询、工作流交互续跑及 OpenAI 客户端迁移要点。","suggested_path":"/api/sdk-upload-poll-indexed-and-openai-compatibility-hub","length":"1398","length_unit":"叙述汉字"},"editorial_notes":["**来源说明**：本文《FastGPT官方SDK与OpenAPI集成入口：知识库上传权限、训练状态轮询、交互续跑与OpenAI SDK迁移》依据 FastGPT v4.18.3 对应官方文档及官方发布资料于 2026-12-21 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, 官方SDK, OpenAPI集成, 知识库上传轮询, slowestTrainingStatus, OpenAI SDK迁移
 ---
 
 # FastGPT官方SDK与OpenAPI集成入口：知识库上传权限、训练状态轮询、交互续跑与OpenAI SDK迁移

@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的材料核对与差异定位：文档解析�
 slug: /zh/industry/education-d002-c011-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜文档解析·材料核对
-meta_description: 围绕中小学考试命题阅卷的材料核对与差异定位，说明文档解析与分块的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学考试命题阅卷：材料核对差异文档解析分块
+meta_description: 聚焦双向细目表与评分细则的跨页表格、扫描印章解析难题，剖析FastGPT分块参数与三态索引的制约关系，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 材料核对与差异定位, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 中小学考试命题阅卷的材料核对与差异定位：文档解析与分块

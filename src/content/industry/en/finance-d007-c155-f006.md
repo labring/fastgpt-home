@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c155-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Feed Yield Rates
-meta_description: Conversation Logging and Auditing for Feed Yield Rates
+meta_title: FastGPT Audit Logging for Feed Yield Knowledge Workflows
+meta_description: Production guide for FastGPT v4.17.3–v4.18.0 audit logging, multi-source feed data conflict resolution, OpenAPI pagination controls, field-level checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Feed Yield Knowledge Workflows, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Feed Yield Rates

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c125-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航天装备研报检索的工作流编排
-meta_description: 航天装备研报检索的工作流编排：航天装备研报检索的工作流编排，涵盖配置与验证建议。
-keywords: 航天装备、研报检索与问答、工作流编排
+meta_title: 航天装备研报检索问答：FastGPT工作流编排
+meta_description: 围绕军工研报、发射通报、院所披露与标准规范，解析跨页表头、印章遮挡、版本废止和时序错位下的FastGPT DAG编排、variables契约、交互挂起及日志回归方法。
+keywords: FastGPT, 航天装备, 研报检索与问答, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

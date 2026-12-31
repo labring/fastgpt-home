@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c050-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Plastics and Rubber
-meta_description: Vector Models and Indexing for Plastics and Rubber Marketing Content
+meta_title: FastGPT Vector Index Guide for Plastics & Rubber Marketing
+meta_description: Production FastGPT architecture guide for plastics and rubber marketing retrieval, covering heterogeneous document parsing, vector storage isolation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Plastics & Rubber Marketing Content, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Plastics and Rubber Marketing Content

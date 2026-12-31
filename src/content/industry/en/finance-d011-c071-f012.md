@@ -4,11 +4,12 @@ slug: /en/industry/finance-d011-c071-f012
 page_type: Industry scenario page
 article_section: In-App Natural Language Search
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for In-Application Natural
-meta_description: Model Access and Configuration for In-Application Natural Language Retrieval of Indicator Calibers
+meta_title: FastGPT Model Config for Regulatory Metric NL Retrieval
+meta_description: Production guide for FastGPT serving natural language retrieval of regulatory metric definitions, covering cross-source field conflicts, model gateway.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Natural Language Retrieval of Regulatory Metric Definitions, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for In-Application Natural Language Retrieval of Indicator Calibers

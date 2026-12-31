@@ -3,10 +3,11 @@ title: 成绩录入与学分认定的材料起草与责任交接：分享与嵌�
 slug: /zh/industry/education-d004-c020-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 成绩录入与学分认定｜分享嵌入·起草交接
-meta_description: 围绕成绩录入与学分认定的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合成绩单、缓考申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 成绩学分认定材料分享嵌入：FastGPT发布渠道参数与排障
+meta_description: 成绩单与学分认定表跨系统核对易错，FastGPT分享嵌入需权衡免登录便利与底稿防泄密，通过shareId、customUid与QPM配额约束定位日志异常并回归验证。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成绩录入与学分认定, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 成绩录入与学分认定的材料起草与责任交接：分享与嵌入

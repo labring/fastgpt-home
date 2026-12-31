@@ -3,10 +3,11 @@ title: 幼儿园安全防护与应急演练的材料核对与差异定位：权�
 slug: /zh/industry/education-d002-c005-f013
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园安全防护与应急演练｜文件权限·材料核对
-meta_description: 围绕幼儿园安全防护与应急演练的材料核对与差异定位，说明权限与数据隔离的配置前提与核对动作，结合安全隐患排查表、应急预案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园安全防护与：权限数据隔离实操
+meta_description: 聚焦幼儿园安全隐患排查表、应急预案与演练记录的跨单据核对，剖析FastGPT基于teamId与tmbId的文件级鉴权过滤机制，拆解teamId与tmbId参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园安全防护与应急演练, 材料核对与差异定位, FastGPT权限数据隔离, teamId, tmbId
 ---
 
 # 幼儿园安全防护与应急演练的材料核对与差异定位：权限与数据隔离

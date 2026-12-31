@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Research Outcome Registration and Intellectual
 slug: /en/industry/education-d003-c061-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Tool Calls | Intake
-meta_description: Research IP: review tool calls for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Invocation: IP Q&A Missing-Field Follow-Up
+meta_description: Engineering guide for FastGPT tool invocation in research output registration and IP management: cross-form field conflicts, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Q&A, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Research Outcome Registration and Intellectual Property: Handle Questions and Collect Missing Information

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c055-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 大气治理研报检索的向量模型与索引
-meta_description: 大气治理研报检索的向量模型与索引：大气治理研报检索的向量模型与索引，涵盖配置与验证建议
-keywords: 大气治理、研报检索与问答、向量模型与索引
+meta_title: 大气治理研报检索问答：FastGPT向量索引
+meta_description: 面向监测数据、排放报表、政策文件与科研论文，解析FastGPT多源时序对齐、脏数据清洗、分块粒度与多向量映射权衡，给出索引重建盲区与日志排障验证路径。
+keywords: FastGPT, 大气治理, 研报检索与问答, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

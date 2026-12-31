@@ -3,10 +3,11 @@ title: 教师资格考试与认定的材料起草与责任交接：知识库检�
 slug: /zh/industry/education-d004-c056-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜知识检索·起草交接
-meta_description: 围绕教师资格考试与认定的材料起草与责任交接，说明知识库检索与召回的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 教师资格考试与认定材料起草责任交接：FastGPT知识库召回
+meta_description: 教师资格认定材料起草面临跨系统成绩、普通话、体检结论的异构核对。本文剖析FastGPT多路检索中searchMode、similarity，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 材料起草与责任交接, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 教师资格考试与认定的材料起草与责任交接：知识库检索与召回

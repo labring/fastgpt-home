@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的材料起草与责任交接：模型接�
 slug: /zh/industry/education-d004-c022-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜模型配置·起草交接
-meta_description: 围绕学生奖助贷与困难认定的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生奖助贷与困难认定：材料起草责任模型接入配置
+meta_description: 困难认定表与贷款回执跨系统核验常因扫描印章、时序差导致字段冲突，FastGPT语言与向量模型职责分离，拆解maxContext与maxTokens参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 材料起草与责任交接, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 学生奖助贷与困难认定的材料起草与责任交接：模型接入与配置

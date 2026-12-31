@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c149-f004
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Steel Trade Investment
-meta_description: Vector Models and Indexing for Steel Trade Investment Research Knowledge Base Construction
+meta_title: FastGPT Vector Indexing for Steel Trade Research Knowledge
+meta_description: Production FastGPT architecture for steel trade research knowledge bases, covering heterogeneous document semantic pollution, dual-store index boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Steel Trade Research Knowledge Bases, FastGPT Vector Indexing, PG_URL, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Steel Trade Investment Research Knowledge Base Construction

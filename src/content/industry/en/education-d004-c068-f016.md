@@ -3,10 +3,11 @@ title: Forms and User Interaction for Journal Review, Proofreading and Editorial
 slug: /en/industry/education-d004-c068-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Editing | Forms | Handover
-meta_description: Journal Editing: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes: Review Workflow Architecture
+meta_description: Architecture guide for FastGPT formInput and userSelect nodes in journal review workflows: cross-form field conflicts, non-standard message parsing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Three-Stage Review and Proof Correction, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Journal Review, Proofreading and Editorial Quality: Draft Materials and Hand Over Responsibilities

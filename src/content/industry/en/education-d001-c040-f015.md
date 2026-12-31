@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for New Employee Onboarding and Training: Find S
 slug: /en/industry/education-d001-c040-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Retrieval | Evidence
-meta_description: Employee Onboarding: review retrieval for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Onboarding Training Compliance
+meta_description: FastGPT retrieval architecture for onboarding training: field conflicts, searchMode trade-offs, usingReRank and similarity tuning, quoteMaxToken budget.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Training Compliance Queries, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for New Employee Onboarding and Training: Find Supporting Evidence

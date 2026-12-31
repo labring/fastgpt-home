@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for School Mental Health Screening and Refe
 slug: /en/industry/education-d009-c015-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Parsing | Multilingual
-meta_description: Student Mental Health: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Chunking for Screening and Referral Documents
+meta_description: Cross-page headers, scanned-seal PDFs, and clause hierarchies in screening and referral records: FastGPT parsing, chunkSize and chunkSplitter trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening and Referral Pipelines, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for School Mental Health Screening and Referrals: Handle Multilingual Materials and Terminology

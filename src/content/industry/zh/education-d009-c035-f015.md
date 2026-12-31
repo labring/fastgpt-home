@@ -3,10 +3,11 @@ title: 企业自主技能人才评价的多语资料与术语处理：知识库�
 slug: /zh/industry/education-d009-c035-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 企业自主技能人才评价｜知识检索·多语术语
-meta_description: 围绕企业自主技能人才评价的多语资料与术语处理，说明知识库检索与召回的配置前提与核对动作，结合企业评价备案表、评价规范确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业自主技能人才评价：多语资料术语知识库召回
+meta_description: 针对企业自主技能人才评价中多语资料与术语处理，剖析评价规范、花名册等单据的检索召回痛点，详解FastGPT的searchMode、similarity，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业自主技能人才评价, 多语资料与术语处理, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 企业自主技能人才评价的多语资料与术语处理：知识库检索与召回

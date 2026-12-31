@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d011-c071-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 指标口径终端内自然语言检索的知识库检索与召回
-meta_description: 指标口径终端内自然语言检索的知识库检索与召回：指标口径终端内自然语言检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 指标口径、终端内自然语言检索、知识库检索与召回
+meta_title: 指标口径终端内自然语言检索：FastGPT知识库召回
+meta_description: 面向监管统计口径、内部指标登记与交易字段说明的冲突治理，拆解FastGPT混合检索、重排阈值与引用预算权衡，并给出日志核验与回归方法。
+keywords: FastGPT, 指标口径, 终端内自然语言检索, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

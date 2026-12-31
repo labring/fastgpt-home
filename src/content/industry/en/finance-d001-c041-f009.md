@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c041-f009
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for List Screening KYC
-meta_description: Citation Sources and Traceability for List Screening KYC
+meta_title: FastGPT KYC Sanctions Screening Citation Traceability Guide
+meta_description: Production architecture guidance for FastGPT-powered KYC sanctions screening, covering entity identifier mismatch risks, quoteList citation parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, FastGPT-Powered KYC Sanctions Screening, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for List Screening KYC

@@ -3,10 +3,11 @@ title: 教师资格考试与认定的材料起草与责任交接：分享与嵌�
 slug: /zh/industry/education-d004-c056-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜分享嵌入·起草交接
-meta_description: 围绕教师资格考试与认定的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 教师资格考试与认定材料起草责任交接：FastGPT分享与嵌入
+meta_description: 聚焦教师资格认定多源单据核验与免登录分享嵌入，剖析FastGPTshareId、customUid、chatId、detail、short-redirect参数制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 教师资格考试与认定的材料起草与责任交接：分享与嵌入

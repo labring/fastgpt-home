@@ -3,10 +3,11 @@ title: Workflow Orchestration for Compulsory Education Dropout Prevention: Coord
 slug: /en/industry/education-d010-c009-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Workflows | Operations
-meta_description: Dropout Prevention: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Dropout-Prevention Workflow Architecture
+meta_description: FastGPT field conflicts and dirty-data propagation across four source systems, DAG interaction state machines, deterministic routing trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout Prevention, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Compulsory Education Dropout Prevention: Coordinate Operations and Application Handover

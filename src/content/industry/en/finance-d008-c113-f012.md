@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c113-f012
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Baijiu Intelligent
-meta_description: Model Integration and Configuration for Baijiu Intelligent Due Diligence Reports
+meta_title: FastGPT Model Integration Architecture for Baijiu
+meta_description: Production-grade FastGPT architecture guide for baijiu due diligence: multi-source document conflict mitigation, model gateway binding, parameter tuning.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Baijiu Intelligent Due Diligence Reporting, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Baijiu Intelligent Due Diligence Reports

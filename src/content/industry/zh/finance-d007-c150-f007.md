@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c150-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 铁矿石收益率的工作流编排
-meta_description: 铁矿石收益率的工作流编排：铁矿石收益率的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 铁矿石、收益率与行情日报播报、工作流编排
+meta_title: 铁矿石收益率日报的FastGPT工作流编排与多源核对
+meta_description: 围绕铁矿石收益率与行情日报播报核心单据与跨表冲突，剖析FastGPT在variables与OpenSandbox上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 铁矿石, 收益率与行情日报播报, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

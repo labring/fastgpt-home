@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的多语资料与术语处理：引用�
 slug: /zh/industry/education-d009-c068-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜引用溯源·多语术语
-meta_description: 围绕期刊三审三校与编校质量的多语资料与术语处理，说明引用来源与溯源的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 期刊三审三校引用溯源：FastGPT参数权衡与排障
+meta_description: 针对三审单、校样与付印清样的多语术语核对，剖析FastGPT检索节点quoteList空数组、quoteMaxToken截断与limit配比。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 多语资料与术语处理, FastGPT引用溯源, quoteList, detail
 ---
 
 # 期刊三审三校与编校质量的多语资料与术语处理：引用来源与溯源

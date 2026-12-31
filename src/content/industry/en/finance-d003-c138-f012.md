@@ -4,11 +4,12 @@ slug: /en/industry/finance-d003-c138-f012
 page_type: Industry scenario page
 article_section: Insurance Claim First-Level Review
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Expense Statement
-meta_description: Model Access and Configuration for Expense Statement Insurance Claim Initial Review
+meta_title: FastGPT Model Integration and Configuration for Medical
+meta_description: Production-grade FastGPT architecture guide for medical expense claim initial review, covering multi-source document field drift, model slot binding.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Medical Expense Claim Initial Review, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Expense Statement Insurance Claim Initial Review

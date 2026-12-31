@@ -3,10 +3,11 @@ title: 成人高考报名与录取管理的资料版本与变更维护：知识�
 slug: /zh/industry/education-d005-c055-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 成人高考报名与录取管理｜知识检索·版本维护
-meta_description: 围绕成人高考报名与录取管理的资料版本与变更维护，说明知识库检索与召回的配置前提与核对动作，结合成人高考报名表、照顾加分材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT成人高考报名与录取管理：资料版本变更知识库召回
+meta_description: 聚焦成人高考报名表、加分材料与录取名册的版本冲突，剖析FastGPT多路检索中searchMode、similarity与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 成人高考报名与录取管理, 资料版本与变更维护, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 成人高考报名与录取管理的资料版本与变更维护：知识库检索与召回

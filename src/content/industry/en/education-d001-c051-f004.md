@@ -3,10 +3,11 @@ title: Vector Models and Indexes for College Entrance Exam Application Eligibili
 slug: /en/industry/education-d001-c051-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Vector Indexes | Evidence
-meta_description: Entrance Exam Eligibility: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Eligibility Document Retrieval
+meta_description: Cross-source field conflicts, chunk granularity, and index state machines in FastGPT eligibility retrieval: MongoDB and pgvector topology, token bounds.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Examination Registration Eligibility Verification, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for College Entrance Exam Application Eligibility: Find Supporting Evidence

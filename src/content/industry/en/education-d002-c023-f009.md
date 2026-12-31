@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Student Discipline and Appeals: Compare Docume
 slug: /en/industry/education-d002-c023-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Tool Calls | Checks
-meta_description: Student Appeals: review tool calls for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Calling for Disciplinary Material Verification
+meta_description: Field-level reconciliation of disciplinary records in FastGPT: functionCall routing, toolChoice locking, variables version injection, OpenSandbox parsing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Student Discipline and Appeals: Compare Documents and Locate Differences

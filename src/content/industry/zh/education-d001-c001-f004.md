@@ -3,10 +3,11 @@ title: 幼儿园保育一日生活管理的业务依据查询：向量模型与�
 slug: /zh/industry/education-d001-c001-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园保育一日生活管理｜向量索引·依据查询
-meta_description: 围绕幼儿园保育一日生活管理的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合一日生活安排表、晨午检记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园保育一日生活管理业务依据查询：FastGPT向量索引
+meta_description: 解析保育一日生活安排表、晨午检记录等单据的跨表冲突与脏数据，结合FastGPT索引队列、defaultToken与maxToken粒度权衡及重建索引窗口期盲区。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园保育一日生活管理, 业务依据查询, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 幼儿园保育一日生活管理的业务依据查询：向量模型与索引

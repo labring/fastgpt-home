@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c022-3
 page_type: 行业作业环节页
 article_section: 银行信贷
 is_part_of: FastGPT 技术中心
-meta_title: 国际贸易融资的完成外汇、制裁和异常交易筛查并处理不符点：哪一部分能交给系统
-meta_description: 国际贸易融资的完成外汇、制裁和异常交易筛查并处理不符点：哪一部分能交给系统：国际贸易融资的完成外汇、制裁和异常交易筛查并处理不符点：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 国际贸易融资、银行信贷、环节3
+meta_title: FastGPT国际贸易融资：完成外汇、制工作流编排
+meta_description: 围绕国际贸易融资完成外汇、制裁和异常交易筛查并处理不符点核心单据与跨表冲突，拆解FastGPTselectResult与formInputResult参数权衡与运行日志排障闭环。
+keywords: FastGPT, 国际贸易融资, 完成外汇、制裁和异常交易筛查并处理不符点, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

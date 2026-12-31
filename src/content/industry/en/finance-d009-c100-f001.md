@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c100-f001
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Property
-meta_description: HTTP Interfaces and External Systems for Property Management Research Report Retrieval
+meta_title: FastGPT HTTP Node Guide for Property Research Retrieval
+meta_description: Production FastGPT HTTP node architecture for property management research retrieval, covering multi-source field conflict mitigation, private deployment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Property Management Research Retrieval Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Property Management Research Report Retrieval

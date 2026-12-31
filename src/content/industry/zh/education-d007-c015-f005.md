@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的异常追溯与人工复核：多�
 slug: /zh/industry/education-d007-c015-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜多轮对话·异常追溯
-meta_description: 围绕中小学心理健康筛查与转介的异常追溯与人工复核，说明多轮对话与提示词的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学心理健康筛：多轮对话编排实操
+meta_description: 围绕中小学心理健康筛查与转介异常追溯与人工复核核心单据与跨表冲突，剖析FastGPT在chatId与messages上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 异常追溯与人工复核, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 中小学心理健康筛查与转介的异常追溯与人工复核：多轮对话

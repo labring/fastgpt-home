@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c088-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 油服工程财报分析的向量模型与索引
-meta_description: 油服工程财报分析的向量模型与索引：油服工程财报分析的向量模型与索引，涵盖配置与验证建议
-keywords: 油服工程、财报分析与报告生成、向量模型与索引
+meta_title: 油服工程财报分析报告生成：FastGPT向量索引
+meta_description: 聚焦钻井压裂文档、油气藏评估及行业标准的扫描脏数据与跨表口径冲突，拆解FastGPT分块参数、多向量映射及索引重建盲区，给出日志排障路径。
+keywords: FastGPT, 油服工程, 财报分析与报告生成, FastGPT向量索引, MONGODB_URI, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

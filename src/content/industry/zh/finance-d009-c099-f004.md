@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c099-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 燃气研报检索的向量模型与索引
-meta_description: 燃气研报检索的向量模型与索引：燃气研报检索的向量模型与索引，涵盖配置与验证建议。
-keywords: 燃气、研报检索与问答、向量模型与索引
+meta_title: 燃气研报检索问答：FastGPT向量索引
+meta_description: 解析财报、管网台账、气源价格与政策文件的跨表口径冲突，说明FastGPT分块参数、向量库映射与训练队列权衡，给出索引状态核验和线上召回故障定位方法。
+keywords: FastGPT, 燃气, 研报检索与问答, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

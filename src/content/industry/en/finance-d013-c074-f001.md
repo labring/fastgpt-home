@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c074-f001
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Education Service
-meta_description: HTTP Interfaces and External Systems for Education Service Financing Daily Reports
+meta_title: FastGPT HTTP Node Architecture for Education Financing
+meta_description: Production-grade FastGPT workflow architecture for education financing daily reports, covering heterogeneous document integration, HTTP node call chains.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Education Financing Daily Report Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Education Service Financing Daily Reports

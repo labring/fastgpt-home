@@ -4,11 +4,12 @@ slug: /en/industry/finance-d002-c106-f003
 page_type: Industry scenario page
 article_section: Unified AI Platform and Multi-App Orchestration
 is_part_of: FastGPT Tech Center
-meta_title: Usage Statistics for Unified AI Platforms: Sharing
-meta_description: Usage Statistics for Unified AI Platforms: Sharing and Embedding
+meta_title: FastGPT Sharing and Embedding Architecture for Unified
+meta_description: Covers FastGPT share & web embed for Unified Usage Metering, detailing customUid and chatId trade-offs, deployment boundaries, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Unified Usage Metering, FastGPT Share & Web Embed, customUid, chatId, enterprise RAG
 ---
 
 # Usage Statistics for Unified AI Platforms: Sharing and Embedding

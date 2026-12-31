@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c131-f007
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Decoration and Renovation
-meta_description: Workflow Orchestration for Decoration and Renovation Marketing Content
+meta_title: FastGPT Workflow Orchestration for Decoration Marketing
+meta_description: Production FastGPT workflow architecture for decoration marketing content, covering heterogeneous field standardization, visual DAG execution trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Decoration Marketing Content, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Decoration and Renovation Marketing Content

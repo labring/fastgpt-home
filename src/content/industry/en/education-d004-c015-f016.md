@@ -3,10 +3,11 @@ title: Forms and User Interaction for School Mental Health Screening and Referra
 slug: /en/industry/education-d004-c015-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Forms | Handover
-meta_description: Student Mental Health: review forms for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Input: Screening Referral Workflow Architecture
+meta_description: FastGPT formInput state machine and downstream validation for psychological screening referrals: field conflicts, schema constraints, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Psychological Screening Referral Workflows, FastGPT Interactive Form Nodes, formInputResult, formInput, enterprise RAG
 ---
 
 # Forms and User Interaction for School Mental Health Screening and Referrals: Draft Materials and Hand Over Responsibilities

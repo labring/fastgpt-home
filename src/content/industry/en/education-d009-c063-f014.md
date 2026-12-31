@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Academic Misconduct Reports and I
 slug: /en/industry/education-d009-c063-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Model Setup | Multilingual
-meta_description: Research Misconduct: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Configuration for Academic Misconduct
+meta_description: FastGPT architecture guide for binding language, embedding, and rerank models to misconduct investigation workflows, with parameter constraints, channel isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigations, FastGPT Model Configuration, quoteMaxToken, maxContext, enterprise RAG
 ---
 
 # Model Integration and Configuration for Academic Misconduct Reports and Investigations: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的资料版本与变更维护：工作流编�
 slug: /zh/industry/education-d005-c039-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜工作流·版本维护
-meta_description: 围绕考务组织与违纪处理的资料版本与变更维护，说明工作流编排的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 考务违纪处理资料版本维护与FastGPT工作流编排工程实践
+meta_description: 聚焦考务手册与违纪记录单的版本冲突与脏数据，拆解FastGPT工作流编排中variables契约、selectResult分支与responseData回写的工程约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 资料版本与变更维护, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 考务组织与违纪处理的资料版本与变更维护：工作流编排

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Sino-Foreign Education Establishment and Annua
 slug: /en/industry/education-d003-c048-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Workflows | Intake
-meta_description: Joint Education: review workflows for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Q&A Intake
+meta_description: FastGPT workflow orchestration for cross-document field conflicts, interactive node suspension, variable type contracts, and silent no-op branch drift.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Q&A Intake and Missing-Item Follow-Up in Sino-Foreign, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Sino-Foreign Education Establishment and Annual Reports: Handle Questions and Collect Missing Information

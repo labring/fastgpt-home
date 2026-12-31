@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c058-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小金属融资日报的知识库检索与召回
-meta_description: 小金属融资日报的知识库检索与召回：小金属融资日报的知识库检索与召回，涵盖配置与验证建议
-keywords: 小金属、融资日报、知识库检索与召回
+meta_title: 小金属融资日报：FastGPT知识库召回
+meta_description: 围绕现货价格、供需报告、政策文件与企业披露资料，解析跨表口径冲突下的 FastGPT 检索链路、参数权衡、日志定位与回归核验方法。
+keywords: FastGPT, 小金属, 融资日报, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

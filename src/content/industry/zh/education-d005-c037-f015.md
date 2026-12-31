@@ -3,10 +3,11 @@ title: 职业培训补贴申领的资料版本与变更维护：知识库检索�
 slug: /zh/industry/education-d005-c037-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 职业培训补贴申领｜知识检索·版本维护
-meta_description: 围绕职业培训补贴申领的资料版本与变更维护，说明知识库检索与召回的配置前提与核对动作，结合培训开班备案、签到记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业培训补贴申领资料版本变更维护：FastGPT知识库召回
+meta_description: 针对开班备案、签到记录等单据的版本冲突与异构数据，剖析FastGPT检索链中searchMode、similarity、limit与quoteMaxToken的权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业培训补贴申领, 资料版本与变更维护, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 职业培训补贴申领的资料版本与变更维护：知识库检索与召回

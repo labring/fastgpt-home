@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的异常追溯与人工复核：工作流�
 slug: /zh/industry/education-d007-c022-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜工作流·异常追溯
-meta_description: 围绕学生奖助贷与困难认定的异常追溯与人工复核，说明工作流编排的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生奖助贷与困难认定：异常追溯人工工作流编排
+meta_description: 聚焦困难认定表与贷款回执跨源核验的字段冲突，剖析FastGPT工作流中交互节点挂起、变量契约与分支路由的工程权衡，给出日志定位与负向样本回归的实操路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 异常追溯与人工复核, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 学生奖助贷与困难认定的异常追溯与人工复核：工作流编排

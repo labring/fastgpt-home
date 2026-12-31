@@ -3,10 +3,11 @@ title: HTTP Integrations for Modern Apprenticeships and Employer-Sponsored Class
 slug: /en/industry/education-d006-c031-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | HTTP | Progress
-meta_description: Apprenticeships: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface for Apprenticeship Reconciliation
+meta_description: Architecture guide for FastGPT HTTP nodes reconciling apprenticeship and order-class records: auth constraints, pagination offset, responseData validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Modern Apprenticeship and Order-Class Programs, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Modern Apprenticeships and Employer-Sponsored Classes: Track Progress and Check Statistics

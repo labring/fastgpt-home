@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for School Teacher Training Credits: 
 slug: /en/industry/education-d004-c013-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Conversation | Handover
-meta_description: Teacher Credits: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for K-12 Teacher Training
+meta_description: Field conflicts, OCR seal misreads, and memory-turn truncation pollute teacher credit recognition chains. FastGPT variables, customUid locking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Teacher Training, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for School Teacher Training Credits: Draft Materials and Hand Over Responsibilities

@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c009-3
 page_type: 行业作业环节页
 article_section: 保险
 is_part_of: FastGPT 技术中心
-meta_title: 企业财产保险承保与理赔的出险后将台账、购置凭证、残值：哪一部分能交给系统
-meta_description: 企业财产保险承保与理赔的出险后将台账、购置凭证、残值：哪一部分能交给系统：企业财产保险承保与理赔的出险后将台账、购置凭证、残值：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 企业财产保险承保与理赔、保险、环节3
+meta_title: FastGPT企业财产保险承保与理赔：出险后将台账工作流编排
+meta_description: 拆解资产清单跨页表头、财务凭证模糊与残值核算冲突，剖析FastGPT工作流在variables类型契约，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 企业财产保险承保与理赔, 出险后将台账、购置凭证、残值, FastGPT工作流编排, formInputResult, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

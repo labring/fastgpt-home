@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c031-f015
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of Chemical Pharmaceutical
-meta_description: Deployment and Upgrade of Chemical Pharmaceutical Investment Research Knowledge Bases
+meta_title: FastGPT Deployment and Upgrade Guide for Chemical
+meta_description: Production-grade FastGPT architecture guidance for chemical pharmaceutical investment research knowledge bases, covering heterogeneous document conflict.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chemical Pharmaceutical Investment Research Knowledge Bases, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade of Chemical Pharmaceutical Investment Research Knowledge Bases

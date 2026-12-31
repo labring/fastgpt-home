@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c087-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Sharing and Embedding of Auto Parts Yield Data
-meta_description: Sharing and Embedding of Auto Parts Yield Data
+meta_title: FastGPT Sharing and Embedding Architecture for Automotive
+meta_description: Production FastGPT architecture guide for automotive component yield research: covers cross-source document risk, shareId/customUid/chatId parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automotive Component Yield Research Workflows, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding of Auto Parts Yield Data

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c058-f011
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Minor Metals Intelligent
-meta_description: Document Parsing and Chunking for Minor Metals Intelligent Due Diligence Reports
+meta_title: FastGPT Parsing & Chunking for Minor Metals Due Diligence
+meta_description: Production guide for FastGPT document parsing, chunking, and indexing state management for fragmented minor metals due diligence datasets, with runtime.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Minor Metals Due Diligence Knowledge Bases, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Minor Metals Intelligent Due Diligence Reports

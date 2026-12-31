@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Exam Question Setting and Grading: Dr
 slug: /en/industry/education-d004-c011-f015
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Retrieval | Handover
-meta_description: School Exams: review retrieval for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval Architecture for Exam Authoring Pipelines
+meta_description: FastGPT retrieval design for exam authoring: hybrid search trade-offs, rerank gating, quote truncation boundaries, and log-driven verification of recall.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Authoring and Grading Pipelines, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Exam Question Setting and Grading: Draft Materials and Hand Over Responsibilities

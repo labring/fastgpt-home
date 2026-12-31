@@ -3,10 +3,11 @@ title: HTTP Integrations for Training Provider Admissions and Inquiry Follow-Up:
 slug: /en/industry/education-d007-c043-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | HTTP | Review
-meta_description: Training Admissions: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface for Enrollment Traceability
+meta_description: Heterogeneous enrollment records reconciled through FastGPT HTTP request nodes: auth headers, offset pagination, idempotent customUid retries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Consultation Traceability and Manual Review, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Training Provider Admissions and Inquiry Follow-Up: Trace Exceptions and Review Results

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Exam Question Setting and Grading: Co
 slug: /en/industry/education-d010-c011-f015
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Retrieval | Operations
-meta_description: School Exams: review retrieval for operational handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval and Recall for Exam Authoring
+meta_description: Covers FastGPT rag retrieval for Exam Authoring and Grading Workflows, detailing limit constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Authoring and Grading Workflows, FastGPT RAG Retrieval, limit, searchMode, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Exam Question Setting and Grading: Coordinate Operations and Application Handover

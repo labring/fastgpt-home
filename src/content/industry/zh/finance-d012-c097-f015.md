@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c097-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 焦煤营销内容的部署与升级
-meta_description: 焦煤营销内容的部署与升级：焦煤营销内容的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 焦煤、营销内容与获客、部署与升级
+meta_title: 焦煤营销内容获客：FastGPT私有部署升级
+meta_description: 围绕焦煤供需报告、期货行情、港口库存、质检与政策文件，拆解跨页表头、口径冲突和时间戳错位，说明FastGPT私有化部署、镜像对齐、参数约束、手动迁移与日志核验方法。
+keywords: FastGPT, 焦煤, 营销内容与获客, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

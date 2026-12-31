@@ -3,10 +3,11 @@ title: Model Integration and Configuration for College Admissions Health Examina
 slug: /en/industry/education-d001-c053-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Model Setup | Evidence
-meta_description: Admissions Health Exams: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration and Configuration for Admissions
+meta_description: Model binding, context and billing parameters, field-level verification, and troubleshooting for FastGPT deployments processing cross-page physical.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Physical Examination Record Verification, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for College Admissions Health Examination Organization: Find Supporting Evidence

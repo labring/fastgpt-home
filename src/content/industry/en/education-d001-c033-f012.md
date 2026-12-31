@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Vocational College Skills Competition O
 slug: /en/industry/education-d001-c033-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Parsing | Evidence
-meta_description: Skills Competitions: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Competition Rulebooks
+meta_description: FastGPT parsing and chunking for competition rulebooks: cross-page table headers, scanned seals, three-state indexing, chunkSize and chunkSplitter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Rulebooks, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Vocational College Skills Competition Organization: Find Supporting Evidence

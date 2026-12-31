@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c109-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电子元件智能尽调报告的文档解析与分块
-meta_description: 电子元件智能尽调报告的文档解析与分块：电子元件智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 电子元件、智能尽调报告、文档解析与分块
+meta_title: 电子元件智能尽调报告：FastGPT文档解析分块
+meta_description: 面向规格书、报价单、专利与测试报告，处理跨页表格、印章遮挡、参数别名和版本冲突，结合 FastGPT 分块参数、索引状态与日志核验建立可回归的尽调知识库。
+keywords: FastGPT, 电子元件, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

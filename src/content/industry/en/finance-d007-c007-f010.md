@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c007-f010
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Dairy Product Yield Rate Daily
-meta_description: Database and Operations for Dairy Product Yield Rate Daily Reports
+meta_title: FastGPT Dairy Yield Architecture: Data, Storage, Ops Guide
+meta_description: Covers FastGPT database & ops for Dairy Yield Analytics, detailing MONGODB_URI and PG_URL trade-offs, deployment boundaries, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Dairy Yield Analytics, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for Dairy Product Yield Rate Daily Reports

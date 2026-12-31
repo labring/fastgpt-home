@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c155-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 饲料收益率的分享与嵌入
-meta_description: 饲料收益率的分享与嵌入：饲料收益率的分享与嵌入，涵盖配置与验证建议。。。。。。。
-keywords: 饲料、收益率与行情日报播报、分享与嵌入
+meta_title: 饲料收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 解析饲料期货现货基差、协会跨页表、财报口径冲突，结合FastGPT分享链接、SSO回调、QPM限流与引用下载控制，给出嵌入排障验证路径。
+keywords: FastGPT, 饲料, 收益率与行情日报播报, FastGPT分享与嵌入, customUid, chatId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

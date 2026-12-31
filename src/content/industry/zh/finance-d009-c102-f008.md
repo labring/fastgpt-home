@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c102-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 特钢研报检索的工具调用与插件
-meta_description: 特钢研报检索的工具调用与插件：特钢研报检索的工具调用与插件，涵盖配置与验证建议。
-keywords: 特钢、研报检索与问答、工具调用与插件
+meta_title: 特钢研报检索问答：FastGPT工具调用插件
+meta_description: 围绕生产报表、质检报告、牌号标准库与现货报价单的字段冲突，拆解FastGPT工作流工具调用、MCP插件鉴权、沙盒边界及日志排障回归方法。
+keywords: FastGPT, 特钢, 研报检索与问答, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

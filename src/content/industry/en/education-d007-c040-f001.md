@@ -3,10 +3,11 @@ title: HTTP Integrations for New Employee Onboarding and Training: Trace Excepti
 slug: /en/industry/education-d007-c040-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | HTTP | Review
-meta_description: Employee Onboarding: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP API Integration for Enterprise Onboarding
+meta_description: Engineering guide for cross-system onboarding training traceability using FastGPT HTTP nodes: field conflicts, auth, pagination, false-success detection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Onboarding Training, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for New Employee Onboarding and Training: Trace Exceptions and Review Results

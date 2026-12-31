@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c007-2
 page_type: 行业作业环节页
 article_section: 银行信贷
 is_part_of: FastGPT 技术中心
-meta_title: 个人消费贷款的合并征信、收入负债和内部行为判断授信额度：哪一部分能交给系统
-meta_description: 个人消费贷款的合并征信、收入负债和内部行为判断授信额度：哪一部分能交给系统：个人消费贷款的合并征信、收入负债和内部行为判断授信额度：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 个人消费贷款、银行信贷、环节2
+meta_title: FastGPT个人消费贷款：合并征信、收工作流编排
+meta_description: 拆解借款申请自由文本收入、征信多级表头与废止协议并存等单据冲突，剖析FastGPT工作流中variables契约与selectResult分支稳定性。
+keywords: FastGPT, 个人消费贷款, 合并征信、收入负债和内部行为判断授信额度, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

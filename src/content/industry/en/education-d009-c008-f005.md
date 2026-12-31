@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for School Admissions and Enrollment 
 slug: /en/industry/education-d009-c008-f005
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Conversation | Multilingual
-meta_description: School Admissions: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Admissions Verification Architecture
+meta_description: Field conflicts across admission plans and rosters pollute multi-turn verification chains. FastGPT memory truncation, variables key pinning.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Enrollment Terminology in K-12 Admissions, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for School Admissions and Enrollment Organization: Handle Multilingual Materials and Terminology

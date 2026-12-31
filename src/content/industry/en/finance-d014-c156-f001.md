@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c156-f001
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Black Home
-meta_description: HTTP Interfaces and External Systems for Black Home Appliance Financial Report Analysis
+meta_title: FastGPT HTTP Integration Architecture for Black Appliance
+meta_description: Production-grade FastGPT architecture guide for black appliance financial report analysis, covering non-standard multi-source data conflicts, HTTP node.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Black Appliance Financial Report Analysis, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Black Home Appliance Financial Report Analysis

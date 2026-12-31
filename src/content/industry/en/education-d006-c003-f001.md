@@ -3,10 +3,11 @@ title: HTTP Integrations for Kindergarten Healthcare and Meal Management: Track 
 slug: /en/industry/education-d006-c003-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | HTTP | Progress
-meta_description: Child Health and Meals: review HTTP for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Interfaces for Health and Meal Records
+meta_description: Field conflicts across meal sampling and health ledgers, FastGPT HTTP node auth and pagination constraints, interface field checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Meal Management Records, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Kindergarten Healthcare and Meal Management: Track Progress and Check Statistics

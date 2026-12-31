@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c119-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 综合服务收益率的工作流编排
-meta_description: 综合服务收益率的工作流编排：综合服务收益率的工作流编排，涵盖配置与验证建议。。。
-keywords: 综合服务、收益率与行情日报播报、工作流编排
+meta_title: 综合服务收益率行情日报播报：FastGPT工作流编排
+meta_description: 围绕券商研报、监管文件、定期报告与行情导出表，拆解跨页表格、版本废止、评级别名和口径冲突，说明FastGPT DAG状态持久化、variables契约及日志回归方法。
+keywords: FastGPT, 综合服务, 收益率与行情日报播报, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

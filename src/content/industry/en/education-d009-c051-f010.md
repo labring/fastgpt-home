@@ -3,10 +3,11 @@ title: Citations and Source Traceability for College Entrance Exam Application E
 slug: /en/industry/education-d009-c051-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Citations | Multilingual
-meta_description: Entrance Exam Eligibility: review citations for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Eligibility Review
+meta_description: Covers FastGPT citation traceability for Multi-Source Eligibility Review, detailing quoteList constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Source Eligibility Review, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for College Entrance Exam Application Eligibility: Handle Multilingual Materials and Terminology

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d005-c008-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 交易规则客户服务的表单与交互
-meta_description: 交易规则客户服务的表单与交互：交易规则客户服务的表单与交互，涵盖配置与验证建议。
-keywords: 交易规则、客户服务与账户咨询、表单与交互
+meta_title: 交易规则客户服务账户咨询：FastGPT表单交互编排
+meta_description: 围绕交易规则文档、合规文档、配置表与咨询口径的字段错位、版本并存问题，拆解FastGPT表单挂起恢复机制、必填校验边界及下游代码沙盒与主数据查验排障路径。
+keywords: FastGPT, 交易规则, 客户服务与账户咨询, FastGPT表单交互编排, formInput, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

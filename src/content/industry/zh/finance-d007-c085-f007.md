@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c085-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 水泥收益率的工作流编排
-meta_description: 水泥收益率的工作流编排：水泥收益率的工作流编排，涵盖配置与验证建议。。。。。。。
-keywords: 水泥、收益率与行情日报播报、工作流编排
+meta_title: 水泥收益率日报的FastGPT工作流编排与跨单据校验
+meta_description: 围绕水泥行业月报、财报、区域价格与政策文件，解析跨页表头、口径冲突和废止条款，结合FastGPT DAG变量契约、交互分支及日志报文核验，形成收益率播报排障方案。
+keywords: FastGPT, 水泥, 收益率与行情日报播报, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

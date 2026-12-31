@@ -3,10 +3,11 @@ title: Workflow Orchestration for Daily Kindergarten Care Management: Trace Exce
 slug: /en/industry/education-d007-c001-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Workflows | Review
-meta_description: Kindergarten Care: review workflows for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Childcare Anomaly Review
+meta_description: Field conflicts and non-standard records in childcare anomaly traceability: FastGPT DAG variable contracts, routing boundaries, component constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Anomaly Traceability and Manual Review in Daily, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Daily Kindergarten Care Management: Trace Exceptions and Review Results

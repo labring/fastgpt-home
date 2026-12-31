@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c149-f015
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade of Steel Trade Marketing Content
-meta_description: Deployment and Upgrade of Steel Trade Marketing Content
+meta_title: FastGPT Steel Trade Deployment & Upgrade Guide
+meta_description: Covers FastGPT deployment & upgrades for Steel Trade Marketing Content, detailing OpenSandbox constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Steel Trade Marketing Content, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade of Steel Trade Marketing Content

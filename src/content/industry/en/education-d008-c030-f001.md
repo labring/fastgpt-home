@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational School Student Internships: Manage Autho
 slug: /en/industry/education-d008-c030-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | HTTP | Access
-meta_description: Student Internships: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface for Internship Management
+meta_description: Architecture guide for FastGPT HTTP nodes in internship management: cross-source field conflicts, pagination and auth trade-offs, runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational School Internship Management, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational School Student Internships: Manage Authorized Access and External Services

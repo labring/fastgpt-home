@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的多语资料与术语处�
 slug: /zh/industry/education-d009-c016-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜向量索引·多语术语
-meta_description: 围绕学校安全隐患排查与校园事件上报的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校安全隐患排查：向量索引实操
+meta_description: 聚焦安全检查表与隐患整改台账的多语术语处理，剖析FastGPT分块粒度与向量模型切换盲区，给出日志核验与回归验证路径，给出MONGODB_URI与PG_URL工程约束与报文核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 多语资料与术语处理, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 学校安全隐患排查与校园事件上报的多语资料与术语处理：向量索引

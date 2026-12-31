@@ -3,10 +3,11 @@ title: Workflow Orchestration for Initial Review of Academic Journal Submissions
 slug: /en/industry/education-d010-c066-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Workflows | Operations
-meta_description: Journal Submissions: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Journal Manuscript
+meta_description: FastGPT workflow orchestration for journal initial review: DAG branching, variables contracts, node persistence, and runtime verification for production.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Manuscript Initial Review, FastGPT Workflow Orchestration, variables, responseData, enterprise RAG
 ---
 
 # Workflow Orchestration for Initial Review of Academic Journal Submissions: Coordinate Operations and Application Handover

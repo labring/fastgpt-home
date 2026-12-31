@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Kindergarten and Family Communi
 slug: /en/industry/education-d010-c004-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Chat Records | Operations
-meta_description: Family Communication: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Logs and Audit for Kindergarten
+meta_description: FastGPT audit design for home-school communication: chatId pagination limits, detail snapshot retrieval, dedicated log database isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication Handover, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Kindergarten and Family Communication: Coordinate Operations and Application Handover

@@ -3,10 +3,11 @@ title: Database Connections and Operations for College Admissions Health Examina
 slug: /en/industry/education-d010-c053-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Databases | Operations
-meta_description: Admissions Health Exams: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Admissions Physical Exam: Database & Ops Guide
+meta_description: Production guide for FastGPT in admissions physical exam systems: cross-page header parsing, recheck version chains, MONGODB_URI/PG_URL consistency.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Physical Examination, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for College Admissions Health Examination Organization: Coordinate Operations and Application Handover

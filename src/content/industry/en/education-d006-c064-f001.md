@@ -3,10 +3,11 @@ title: HTTP Integrations for University Laboratory Safety Classification: Track 
 slug: /en/industry/education-d006-c064-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | HTTP | Progress
-meta_description: Lab Safety Categories: review HTTP for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Node: Lab Safety Classification Reconciliation
+meta_description: Field conflicts and dirty data propagation in cross-source reconciliation of lab classification tables and hazardous chemical ledgers. FastGPT HTTP node.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Laboratory Safety Classification, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for University Laboratory Safety Classification: Track Progress and Check Statistics

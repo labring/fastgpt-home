@@ -3,10 +3,11 @@ title: 科研伦理审查的业务依据查询：模型接入与配置
 slug: /zh/industry/education-d001-c062-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 科研伦理审查｜模型配置·依据查询
-meta_description: 围绕科研伦理审查的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合伦理审查申请、知情同意书模板确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研伦理审查业务依据查询：FastGPT模型接入配置
+meta_description: 面向高校伦理委员会与课题负责人，剖析伦理审查申请、知情同意书与批件跟踪中的多源单据核对痛点，详解FastGPT五类模型职责绑定，详解模型接入与配置参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研伦理审查, 业务依据查询, FastGPT模型接入配置, maxContext, quoteMaxToken
 ---
 
 # 科研伦理审查的业务依据查询：模型接入与配置

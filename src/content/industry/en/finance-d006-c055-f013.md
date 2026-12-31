@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c055-f013
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Air Pollution
-meta_description: Knowledge Base Retrieval and Recall for Air Pollution Control Investment Research Knowledge Base Construction
+meta_title: FastGPT RAG Retrieval for Atmospheric Governance Investment
+meta_description: Production-grade FastGPT retrieval design for atmospheric governance research: multi-source document alignment, RRF reranking, parameter trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Atmospheric Governance Investment Research, FastGPT RAG Retrieval, usingReRank, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Air Pollution Control Investment Research Knowledge Base Construction

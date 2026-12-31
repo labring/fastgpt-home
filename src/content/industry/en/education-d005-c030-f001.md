@@ -3,10 +3,11 @@ title: HTTP Integrations for Vocational School Student Internships: Maintain Doc
 slug: /en/industry/education-d005-c030-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | HTTP | Versions
-meta_description: Student Internships: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Internship Record Version Control
+meta_description: Architecture guide for FastGPT HTTP request nodes synchronizing vocational internship agreements, postings, and inspection records, covering auth headers.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Internship Record Versioning and Change Maintenance, FastGPT HTTP API Integration, variables, Authorization, enterprise RAG
 ---
 
 # HTTP Integrations for Vocational School Student Internships: Maintain Document Versions and Changes

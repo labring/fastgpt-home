@@ -3,10 +3,11 @@ title: 企业销售产品培训的部署运维与应用交接：数据库与运�
 slug: /zh/industry/education-d010-c042-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 企业销售产品培训｜部署连接·运维交接
-meta_description: 围绕企业销售产品培训的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合产品手册、销售话术确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业销售产品培训部署运维应用交接：FastGPT数据库运维
+meta_description: 销售产品培训涉及产品手册、话术与考核题库多源异构单据，FastGPT私有化部署需权衡MONGODB_URI主库与PG_URL向量库连接池DB_MAX_LINK耗尽风险。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业销售产品培训, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 企业销售产品培训的部署运维与应用交接：数据库与运维

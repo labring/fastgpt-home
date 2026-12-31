@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c006-f013
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Traditional Chinese
-meta_description: Knowledge Base Retrieval and Recall for Traditional Chinese Medicine (TCM) Marketing Content
+meta_title: FastGPT RAG Retrieval for Traditional Chinese Medicine
+meta_description: Production-grade FastGPT architecture guide for TCM marketing knowledge retrieval, covering cross-source field mismatch risks, RRF hybrid recall parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Traditional Chinese Medicine Marketing Content, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Traditional Chinese Medicine (TCM) Marketing Content

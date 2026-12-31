@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Budget Adjustments and Reimbursement:
 slug: /en/industry/education-d005-c059-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Workflows | Versions
-meta_description: Research Finance: review workflows for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Budget Adjustment
+meta_description: Engineering guide for FastGPT DAG orchestration in research funding: cross-table field conflicts, OCR alias mapping, variables type contracts, silent no-op.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Budget Adjustment and Reimbursement, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Budget Adjustments and Reimbursement: Maintain Document Versions and Changes

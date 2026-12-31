@@ -3,10 +3,11 @@ title: Workflow Orchestration for Graduate Admissions Interviews and Selection: 
 slug: /en/industry/education-d001-c024-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Workflows | Evidence
-meta_description: Graduate Admissions: review workflows for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Graduate Admissions
+meta_description: Cross-source semantic alignment, DAG branch routing boundaries, node contracts, and log-based regression verification for FastGPT admissions evidence.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Re-Examination Evidence Retrieval, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Graduate Admissions Interviews and Selection: Find Supporting Evidence

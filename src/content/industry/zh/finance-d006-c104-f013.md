@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c104-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 玻璃投研知识库建设的知识库检索与召回
-meta_description: 玻璃投研知识库建设的知识库检索与召回：玻璃投研知识库建设的知识库检索与召回，涵盖配置与验证建议
-keywords: 玻璃、投研知识库建设与治理、知识库检索与召回
+meta_title: 玻璃投研知识库建设治理：FastGPT知识库召回
+meta_description: 围绕浮法产能表、价格日报、光伏研报与订单统计，解析跨页表头、单位口径、政策版本冲突下的FastGPT检索链路、参数裁剪与日志排障验证。
+keywords: FastGPT, 玻璃, 投研知识库建设与治理, FastGPT知识库召回, usingReRank, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

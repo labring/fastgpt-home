@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c003-f014
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Forms and Interactions for Specialized Chain Store Profit
-meta_description: Forms and Interactions for Specialized Chain Store Profit Margins
+meta_title: FastGPT Form & Interaction Architecture for Multi-Site
+meta_description: Production FastGPT architecture for multi-site retail yield reporting, covering heterogeneous source data conflicts, form node state machine trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Site Retail Yield Reporting, FastGPT Interactive Form Nodes, formInputResult, userSelect, enterprise RAG
 ---
 
 # Forms and Interactions for Specialized Chain Store Profit Margins

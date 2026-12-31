@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Kindergarten Safety and Emergen
 slug: /en/industry/education-d006-c005-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Chat Records | Progress
-meta_description: Kindergarten Safety: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Safety Drill Records
+meta_description: FastGPT conversation audit design for kindergarten safety records: chatId pagination, total semantics, detail provenance snapshots, and MONGODB_URI.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Records, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Kindergarten Safety and Emergency Drills: Track Progress and Check Statistics

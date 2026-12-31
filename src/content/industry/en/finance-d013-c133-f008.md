@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c133-f008
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calls and Plugins for Securities Financing Daily
-meta_description: Tool Calls and Plugins for Securities Financing Daily Reports
+meta_title: FastGPT Tool Call Architecture for Securities Financing
+meta_description: Production FastGPT workflow design for securities financing daily reports, covering heterogeneous data conflict mitigation, tool node decision boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Securities Financing Daily Reports, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Securities Financing Daily Reports

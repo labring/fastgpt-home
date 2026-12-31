@@ -3,10 +3,11 @@ title: 幼儿园安全防护与应急演练的异常追溯与人工复核：多�
 slug: /zh/industry/education-d007-c005-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园安全防护与应急演练｜多轮对话·异常追溯
-meta_description: 围绕幼儿园安全防护与应急演练的异常追溯与人工复核，说明多轮对话与提示词的配置前提与核对动作，结合安全隐患排查表、应急预案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园安全防护与：多轮对话编排实操
+meta_description: 针对幼儿园安全巡查与演练记录的多源异构单据，剖析FastGPT多轮对话中记忆轮数截取与variables固化主键的工程权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园安全防护与应急演练, 异常追溯与人工复核, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 幼儿园安全防护与应急演练的异常追溯与人工复核：多轮对话

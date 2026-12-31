@@ -4,11 +4,12 @@ slug: /en/industry/finance-d004-c073-f007
 page_type: Industry scenario page
 article_section: Compliance and Internal Policy Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Operating Procedure Compliance
-meta_description: Workflow Orchestration for Operating Procedure Compliance
+meta_title: Compliance Workflow Orchestration for FastGPT: Version
+meta_description: Production-grade FastGPT architecture for compliance Q&A: resolve document version conflicts, enforce deterministic DAG routing, validate field contracts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Compliance Workflow Orchestration for FastGPT, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Operating Procedure Compliance

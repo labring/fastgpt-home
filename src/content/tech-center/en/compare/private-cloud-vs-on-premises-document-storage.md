@@ -4,11 +4,12 @@ slug: /en/compare/private-cloud-vs-on-premises-document-storage
 page_type: matrix
 source: https://doc.fastgpt.io/self-host/deploy/docker
 source_type: 深度场景内容
-meta_title: Private Cloud vs On-Prem FastGPT Matrix
-meta_description: Compare FastGPT private cloud hosting and on-premises deployment across containers, object storage, vector databases, model routing, and operations.
+meta_title: FastGPT Private Cloud vs On-Premises Deployment Matrix
+meta_description: Compare FastGPT private cloud hosting and on-premises deployment across Docker containers, object storage, MONGODB_URI and PG_URL stores, and model paths.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-matrix-06","article_id":"W22-matrix-06-en","language":"en","content_type":"matrix","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"private-cloud-vs-on-premises-document-storage","source_file":"决策矩阵-W22/英文/W22-matrix-06-en.md","sha256":"8d9a7d6c3454d00224f3f471bff5089cc56bd586d3b0bc58e12889663b1d0038","meta_title":"Private Cloud vs On-Prem FastGPT Matrix","meta_description":"Compare FastGPT private cloud hosting and on-premises deployment across containers, object storage, vector databases, model routing, and operations.","paired_zh_sha256":"c644d7475d25506cae22abf43afd4deb79a40ac3d59de1b5a669a0e7b841559f"},"editorial_notes":["**Source**: \"Private Cloud Hosting vs. On-Premises Deployment: Container, Object Storage, and Model Path Matrix\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, private cloud vs on-premises, self-hosted Docker, object storage path, MONGODB_URI, enterprise deployment
 ---
 
 # Private Cloud Hosting vs. On-Premises Deployment: Container, Object Storage, and Model Path Matrix

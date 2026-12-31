@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的问答受理与缺项补问：HTTP 接口
 slug: /zh/industry/education-d003-c039-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜接口调用·缺项补问
-meta_description: 围绕考务组织与违纪处理的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT考务组织与违纪处：HTTP接口集成实操
+meta_description: 聚焦考场记录单与违纪事实记录跨表冲突，拆解FastGPT工作流HTTP节点在variables绑定、responseData假成功识别与分页幂等上的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 问答受理与缺项补问, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 考务组织与违纪处理的问答受理与缺项补问：HTTP 接口

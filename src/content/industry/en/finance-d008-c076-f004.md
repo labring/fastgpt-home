@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c076-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Cultural and Entertainment
-meta_description: Vector Models and Indexing for Cultural and Entertainment Goods Intelligent Due Diligence Reports
+meta_title: FastGPT Vector Indexing for Cultural Product Due Diligence
+meta_description: Production FastGPT architecture for cultural product due diligence: covers heterogeneous document field conflicts, chunking tradeoffs, dual-store index.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cultural & Entertainment Product Due Diligence Workflows, FastGPT Vector Indexing, PG_URL, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Cultural and Entertainment Goods Intelligent Due Diligence Reports

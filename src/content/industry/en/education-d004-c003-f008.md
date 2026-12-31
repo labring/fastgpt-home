@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten Healthcare and Meal Management: D
 slug: /en/industry/education-d004-c003-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Workflows | Handover
-meta_description: Child Health and Meals: review workflows for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Kindergarten Health
+meta_description: Field-level contracts, DAG state-machine control, and runtime verification for FastGPT workflows that draft kindergarten health and meal-plan records.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Meal-Plan Documentation Handover, FastGPT Workflow Orchestration, responseData, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten Healthcare and Meal Management: Draft Materials and Hand Over Responsibilities

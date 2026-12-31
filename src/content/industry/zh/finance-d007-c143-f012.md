@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c143-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 软件开发收益率的模型接入与配置
-meta_description: 软件开发收益率的模型接入与配置：软件开发收益率的模型接入与配置，涵盖配置与验证建议
-keywords: 软件开发、收益率与行情日报播报、模型接入与配置
+meta_title: 软件开发收益率行情日报播报：FastGPT模型接入配置
+meta_description: 面向代码提交、合并请求、架构稿与依赖变更日志的命名冲突和废止条款，拆解FastGPT五类模型绑定、上下文参数权衡、向量重建及日报排障验证。
+keywords: FastGPT, 软件开发, 收益率与行情日报播报, FastGPT模型接入配置, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c155-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 饲料财报分析的工作流编排
-meta_description: 饲料财报分析的工作流编排：饲料财报分析的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 饲料、财报分析与报告生成、工作流编排
+meta_title: 饲料财报分析报告生成：FastGPT工作流编排
+meta_description: 聚焦饲料企业财报、协会月报、畜禽存栏与期货行情四类单据，治理跨页表头、夜盘时间戳、内部抵销等冲突，拆解FastGPT的variables契约，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 饲料, 财报分析与报告生成, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

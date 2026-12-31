@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c005-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 个护用品营销内容的模型接入与配置
-meta_description: 个护用品营销内容的模型接入与配置：个护用品营销内容的模型接入与配置，涵盖配置与验证建议
-keywords: 个护用品、营销内容与获客、模型接入与配置
+meta_title: 个护用品营销内容获客：FastGPT模型接入配置
+meta_description: 围绕个护用品营销内容与获客核心单据与跨表冲突，剖析FastGPT在indexed与quoteMaxToken上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 个护用品, 营销内容与获客, FastGPT模型接入配置, quoteMaxToken, maxTokens
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 高校招生体检组织的业务依据查询：文档解析与分块
 slug: /zh/industry/education-d001-c053-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 高校招生体检组织｜文档解析·依据查询
-meta_description: 围绕高校招生体检组织的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合体检表、复检申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高校招生体检文档解析与分块：FastGPT参数权衡与排障
+meta_description: 针对体检表、复检申请等非标单据，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的制约，结合parsed到indexed状态机与重建覆盖边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 高校招生体检组织, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 高校招生体检组织的业务依据查询：文档解析与分块

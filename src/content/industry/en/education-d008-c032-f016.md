@@ -3,10 +3,11 @@ title: Forms and User Interaction for Technical College Program Management: Mana
 slug: /en/industry/education-d008-c032-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Forms | Access
-meta_description: Technical Colleges: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Academic Records Workflows
+meta_description: FastGPT formInput suspension and resume state machine for student registration and graduation review: field constraints, downstream validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Technical College Academic Records, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Technical College Program Management: Manage Authorized Access and External Services

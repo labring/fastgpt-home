@@ -3,10 +3,11 @@ title: HTTP Integrations for Self-Study Exam Records and Graduation Review: Main
 slug: /en/industry/education-d005-c054-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | HTTP | Versions
-meta_description: Self-Study Exams: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Exam Records and Graduation Audit
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Taught Examination Records and Graduation Audit, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Self-Study Exam Records and Graduation Review: Maintain Document Versions and Changes

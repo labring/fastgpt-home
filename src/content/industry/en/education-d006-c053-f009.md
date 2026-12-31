@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for College Admissions Health Examination Organiza
 slug: /en/industry/education-d006-c053-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Tool Calls | Progress
-meta_description: Admissions Health Exams: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling & Plugins for University Admissions
+meta_description: Field conflicts and dirty data propagation across physical exam forms, re-examination requests, and electronic archives; FastGPT tool call constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Admissions Physical Examinations, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for College Admissions Health Examination Organization: Track Progress and Check Statistics

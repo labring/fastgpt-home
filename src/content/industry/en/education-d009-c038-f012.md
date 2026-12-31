@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Continuing Education Training Hour Reco
 slug: /en/industry/education-d009-c038-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Parsing | Multilingual
-meta_description: Continuing Education: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Credit Documents
+meta_description: Cross-page headers, stamped scans, and multi-level clauses break naive chunking. FastGPT parsed, indexing, and indexed states, chunkSize and chunkSplitter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Parsing and Chunking Heterogeneous Continuing-Education Credit, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Continuing Education Training Hour Recognition: Handle Multilingual Materials and Terminology

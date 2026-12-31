@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c047-f013
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for State-owned Large
-meta_description: Knowledge Base Retrieval and Recall for State-owned Large Bank Marketing Content
+meta_title: FastGPT Knowledge Base Retrieval for State-Owned Bank
+meta_description: Covers FastGPT rag retrieval for State-Owned Bank Marketing Content, detailing searchMode constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, State-Owned Bank Marketing Content, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for State-owned Large Bank Marketing Content

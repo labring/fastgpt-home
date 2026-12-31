@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c015-f001
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Energy Storage
-meta_description: HTTP Interfaces and External Systems for Energy Storage Intelligent Due Diligence Reports
+meta_title: FastGPT HTTP Integration Architecture for Energy Storage
+meta_description: Production architecture guide for FastGPT HTTP node integration with energy storage due diligence systems, covering heterogeneous data normalization.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Energy Storage Intelligent Due Diligence Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Energy Storage Intelligent Due Diligence Reports

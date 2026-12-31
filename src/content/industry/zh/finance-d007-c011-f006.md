@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c011-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 休闲食品收益率的对话日志与审计
-meta_description: 休闲食品收益率的对话日志与审计：休闲食品收益率的对话日志与审计，涵盖配置与验证建议
-keywords: 休闲食品、收益率与行情日报播报、对话日志与审计
+meta_title: 休闲食品收益率行情日报播报：FastGPT对话日志审计
+meta_description: 围绕协会产销报告、品牌报价、电商脱敏销售与上市公司公告，拆解SKU错配、口径错位和印章遮挡下的FastGPT对话审计链路、分页参数权衡及故障回归方法。
+keywords: FastGPT, 休闲食品, 收益率与行情日报播报, FastGPT对话日志审计, chatId, pageSize
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

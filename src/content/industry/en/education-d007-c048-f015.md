@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Sino-Foreign Education Establishment and Ann
 slug: /en/industry/education-d007-c048-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Retrieval | Review
-meta_description: Joint Education: review retrieval for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for Anomaly Tracing and Manual Review
+meta_description: Engineering guide to FastGPT retrieval recall for Sino-foreign cooperative education filings: cross-document field conflicts, multi-path recall parameters.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Anomaly Tracing and Manual Review in Sino-Foreign, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Sino-Foreign Education Establishment and Annual Reports: Trace Exceptions and Review Results

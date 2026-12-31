@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的异常追溯与人工复核：检�
 slug: /zh/industry/education-d007-c015-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜知识检索·异常追溯
-meta_description: 围绕中小学心理健康筛查与转介的异常追溯与人工复核，说明知识库检索与召回的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学心理健康筛：知识库召回实操
+meta_description: 心理筛查方案、访谈记录与转介单跨源核对时，检索召回面临术语边界模糊与条款误杀。本文剖析FastGPT的searchMode，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 异常追溯与人工复核, FastGPT知识库召回, searchMode, similarity
 ---
 
 # 中小学心理健康筛查与转介的异常追溯与人工复核：检索召回

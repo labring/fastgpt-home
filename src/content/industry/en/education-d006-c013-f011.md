@@ -3,10 +3,11 @@ title: Database Connections and Operations for School Teacher Training Credits: 
 slug: /en/industry/education-d006-c013-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Databases | Progress
-meta_description: Teacher Credits: review databases for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Database & Ops for K-12 Teacher Training
+meta_description: Covers FastGPT database & ops for K-12 Teacher Training, detailing MONGODB_URI and PG_URL trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Teacher Training, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for School Teacher Training Credits: Track Progress and Check Statistics

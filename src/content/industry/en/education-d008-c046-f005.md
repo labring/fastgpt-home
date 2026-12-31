@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Self-Funded Study Abroad Applicat
 slug: /en/industry/education-d008-c046-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Services | Conversation | Access
-meta_description: Study Abroad Services: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Self-Funded Study Abroad
+meta_description: Engineering guide for FastGPT multi-turn dialogue in study abroad applications: cross-document field conflicts, context pollution, memory turn trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Funded Study Abroad Application Services, FastGPT Multi-Turn Prompts, messages, variables, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Self-Funded Study Abroad Application Services: Manage Authorized Access and External Services

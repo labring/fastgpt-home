@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for College Entrance Exam Applicati
 slug: /en/industry/education-d007-c051-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Chat Records | Review
-meta_description: Entrance Exam Eligibility: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Trails for Exam Eligibility Review
+meta_description: Field conflicts and non-standard documents stress audit chains. FastGPT chat logs, pagination parameters, and trace snapshots enable verifiable eligibility.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, College Entrance Examination Registration Eligibility, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for College Entrance Exam Application Eligibility: Trace Exceptions and Review Results

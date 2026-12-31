@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c057-f001
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Small Home
-meta_description: HTTP Interfaces and External Systems for Small Home Appliance Marketing Content
+meta_title: FastGPT HTTP API Integration for Small Home Appliance
+meta_description: Production-grade FastGPT HTTP node architecture for small home appliance marketing data pipelines, covering schema drift, Bearer auth boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Small Home Appliance Marketing Workflows in FastGPT, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Small Home Appliance Marketing Content

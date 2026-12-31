@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c143-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Software Development Revenue
-meta_description: Workflow Orchestration for Software Development Revenue Yield
+meta_title: FastGPT Workflow Orchestration for Yield Rate Dev Pipelines
+meta_description: Production-grade FastGPT architecture guide for yield rate development workflows: cross-document field conflict handling, DAG execution boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Software Development Yield Rate Pipelines, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Software Development Revenue Yield

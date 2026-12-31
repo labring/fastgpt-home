@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Public Vocational Skills Level Assessment: Tra
 slug: /en/industry/education-d006-c034-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Certification | Tool Calls | Progress
-meta_description: Skills Certification: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Evaluation Data Reconciliation
+meta_description: Field conflicts across heterogeneous evaluation documents, FastGPT tool-calling constraints, sandbox plugin limits, and log-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational skills Evaluation Progress Records and Statistical, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Public Vocational Skills Level Assessment: Track Progress and Check Statistics

@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for School Exam Question Setting and Gradin
 slug: /en/industry/education-d002-c011-f012
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Parsing | Checks
-meta_description: School Exams: review parsing for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Exam Grading Pipelines
+meta_description: Heterogeneous exam documents break naive parsing. FastGPT chunking parameters, three-state indexing, and log-level verification for reliable retrieval.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Authoring and Grading Materials, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for School Exam Question Setting and Grading: Compare Documents and Locate Differences

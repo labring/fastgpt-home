@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Undergraduate Program Establishment and Adjust
 slug: /en/industry/education-d002-c017-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Tool Calls | Checks
-meta_description: Undergraduate Programs: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling & Plugins for Undergraduate Program
+meta_description: Resolve cross-document field conflicts in undergraduate program setup using FastGPT tool calling. Enforce required keys, sandbox plugins, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Setup, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Undergraduate Program Establishment and Adjustment: Compare Documents and Locate Differences

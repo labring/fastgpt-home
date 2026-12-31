@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d015-c137-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 贷后台账风控的工具调用与插件
-meta_description: 贷后台账风控的工具调用与插件：贷后台账风控的工具调用与插件，涵盖配置与验证建议。
-keywords: 贷后台账、风控与授信材料审核、工具调用与插件
+meta_title: 贷后台账风控授信材料审核：FastGPT工具调用插件
+meta_description: 围绕放款台账、还款流水、催收记录与渠道对账单的主键错配和口径冲突，拆解FastGPT工具调用链路、必填参数约束、沙盒边界及日志排障验证方法。
+keywords: FastGPT, 贷后台账, 风控与授信材料审核, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

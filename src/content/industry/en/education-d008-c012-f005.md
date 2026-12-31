@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for District Teaching Research and Cl
 slug: /en/industry/education-d008-c012-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Conversation | Access
-meta_description: Teaching Reviews: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue for Teaching-Research Records
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing messages constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching-Research Activities and Lesson Observations, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for District Teaching Research and Classroom Reviews: Manage Authorized Access and External Services

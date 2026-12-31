@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c002-f013
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Professional
-meta_description: Knowledge Base Retrieval and Recall for Professional Services Marketing Content
+meta_title: FastGPT RAG Retrieval for Professional Services Marketing
+meta_description: Production-grade FastGPT retrieval architecture for professional services marketing content: unstructured document handling, multi-path recall tuning.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Professional Services Marketing Content, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Professional Services Marketing Content

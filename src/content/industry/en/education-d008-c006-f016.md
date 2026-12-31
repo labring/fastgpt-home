@@ -3,10 +3,11 @@ title: Forms and User Interaction for Kindergarten Operations and Quality Self-A
 slug: /en/industry/education-d008-c006-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Forms | Access
-meta_description: Kindergarten Quality: review forms for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Interactive Form Nodes for Kindergarten Practice
+meta_description: Field conflicts across self-assessment reports and issue lists, FastGPT formInput and userSelect trade-offs, downstream regex and HTTP validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Practice and Quality Self-Assessment, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Kindergarten Operations and Quality Self-Assessment: Manage Authorized Access and External Services

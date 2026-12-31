@@ -3,10 +3,11 @@ title: Sharing and Embedding for Research Project Annual Progress and Acceptance
 slug: /en/industry/education-d008-c060-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Sharing & Embeds | Access
-meta_description: Research Progress: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed Architecture for Research Acceptance
+meta_description: Field conflicts across heterogeneous acceptance documents, share-link authentication boundaries, QPM quotas, and runtime verification for FastGPT share.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Research Project Progress and Acceptance, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Research Project Annual Progress and Acceptance: Manage Authorized Access and External Services

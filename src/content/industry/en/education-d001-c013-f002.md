@@ -3,10 +3,11 @@ title: Context and Token Budgets for School Teacher Training Credits: Find Suppo
 slug: /en/industry/education-d001-c013-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Context & Tokens | Evidence
-meta_description: Teacher Credits: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context & Token Budget for Credit-Bearing Teacher
+meta_description: Field conflicts in multi-source training records, FastGPT maxContext/quoteMaxToken/maxResponse trade-offs, and log-based verification of truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Credit-Bearing Teacher Training Queries, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for School Teacher Training Credits: Find Supporting Evidence

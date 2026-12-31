@@ -3,10 +3,11 @@ title: 期刊出版许可与年度核验的进度记录与统计核对：引用�
 slug: /zh/industry/education-d006-c069-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊出版许可与年度核验｜引用溯源·进度核对
-meta_description: 围绕期刊出版许可与年度核验的进度记录与统计核对，说明引用来源与溯源的配置前提与核对动作，结合期刊出版许可证、年度核验表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 期刊出版许可核验溯源：FastGPT引用数组与参数权衡
+meta_description: 针对期刊出版许可证与年度核验表跨单据核对，剖析FastGPT检索节点quoteList空数组、quoteMaxToken裁剪与limit配比，结合detail参数与日志报文定位。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊出版许可与年度核验, 进度记录与统计核对, FastGPT引用溯源, similarity, quoteList
 ---
 
 # 期刊出版许可与年度核验的进度记录与统计核对：引用来源与溯源

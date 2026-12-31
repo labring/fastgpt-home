@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c147-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 造纸投研知识库建设的数据库与运维
-meta_description: 造纸投研知识库建设的数据库与运维：造纸投研知识库建设的数据库与运维，涵盖配置与验证建议
-keywords: 造纸、投研知识库建设与治理、数据库与运维
+meta_title: 造纸投研知识库建设治理：FastGPT数据库运维
+meta_description: 围绕木浆报价扫描件、跨页行业报告、纸企财报与环保政策文件，梳理FastGPT多库连接、向量召回并发、备份一致性及日志排障的工程权衡。
+keywords: FastGPT, 造纸, 投研知识库建设与治理, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

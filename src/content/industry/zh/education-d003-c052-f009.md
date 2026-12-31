@@ -3,10 +3,11 @@ title: 普通高校招生录取投档的问答受理与缺项补问：工具调�
 slug: /zh/industry/education-d003-c052-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高校招生录取投档｜工具调用·缺项补问
-meta_description: 围绕普通高校招生录取投档的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合招生计划、投档规则确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高校招生录取投档：问答受理缺项工具调用插件
+meta_description: 面向省级招考院与高校录取场，拆解招生计划、投档规则、录取名册与退档说明的跨单据冲突，剖析FastGPT工具调用节点必填锁与追问策略、插件沙盒边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高校招生录取投档, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 普通高校招生录取投档的问答受理与缺项补问：工具调用与插件

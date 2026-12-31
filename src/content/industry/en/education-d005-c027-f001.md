@@ -3,10 +3,11 @@ title: HTTP Integrations for Graduate Employment Contracts and Destination Stati
 slug: /en/industry/education-d005-c027-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | HTTP | Versions
-meta_description: Graduate Destinations: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Ingestion: Employment Document Versioning
+meta_description: Field drift and version skew across employment documents in FastGPT HTTP nodes: parameter binding, pagination limits, auth header rules.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Employment Statistics, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Graduate Employment Contracts and Destination Statistics: Maintain Document Versions and Changes

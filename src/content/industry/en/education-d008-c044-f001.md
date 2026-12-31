@@ -3,10 +3,11 @@ title: HTTP Integrations for Training Provider Scheduling and Lesson Records: Ma
 slug: /en/industry/education-d008-c044-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | HTTP | Access
-meta_description: Training Schedules: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node for Scheduling and Deduction APIs
+meta_description: Cross-table field conflicts, pagination truncation, and auth constraints in FastGPT HTTP nodes for academic scheduling, attendance deduction.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling and Attendance Deduction, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Training Provider Scheduling and Lesson Records: Manage Authorized Access and External Services

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c092-f005
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Consumer
-meta_description: Multi-turn Dialogue and Prompt Engineering for Consumer Electronics Financing Daily Reports
+meta_title: FastGPT Multi-Turn Orchestration for Consumer Electronics
+meta_description: Production FastGPT architecture guide for consumer electronics financing daily reports, covering multi-turn context boundaries, field-level validation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Consumer Electronics Financing Daily Reports, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Consumer Electronics Financing Daily Reports

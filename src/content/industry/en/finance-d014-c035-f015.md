@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c035-f015
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Medical Aesthetics Financial
-meta_description: Deployment and Upgrade for Medical Aesthetics Financial Report Analysis
+meta_title: FastGPT Production Deployment and Upgrade Guide
+meta_description: Production FastGPT architecture guidance for medical aesthetics financial reporting, covering heterogeneous document field alignment, private cluster.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Medical Aesthetics Financial Reporting, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Medical Aesthetics Financial Report Analysis

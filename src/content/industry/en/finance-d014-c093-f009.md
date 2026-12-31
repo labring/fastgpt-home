@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c093-f009
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Game Financial Report Analysis: Citation Sources
-meta_description: Game Financial Report Analysis: Citation Sources and Traceability
+meta_title: FastGPT Citation Traceability for Game Earnings Analysis
+meta_description: Production FastGPT engineering guide for game earnings RAG: cross-source field conflict mitigation, quoteList traceability execution, parameter trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Game Earnings Analysis Workflows, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Game Financial Report Analysis: Citation Sources and Traceability

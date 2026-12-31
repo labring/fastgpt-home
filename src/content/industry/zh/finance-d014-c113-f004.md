@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c113-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 白酒财报分析的向量模型与索引
-meta_description: 白酒财报分析的向量模型与索引：白酒财报分析的向量模型与索引，涵盖配置与验证建议。
-keywords: 白酒、财报分析与报告生成、向量模型与索引
+meta_title: 白酒财报分析报告生成：FastGPT向量索引
+meta_description: 聚焦白酒研报、定期财报、经销商周度监测与品鉴文档的口径冲突，拆解FastGPT分块参数、向量库映射、模型切换重建窗口及日志核验路径。
+keywords: FastGPT, 白酒, 财报分析与报告生成, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

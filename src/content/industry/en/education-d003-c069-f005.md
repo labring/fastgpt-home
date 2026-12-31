@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Journal Publication Licensing and
 slug: /en/industry/education-d003-c069-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Licensing | Conversation | Intake
-meta_description: Journal Licensing: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Intake for Journal License Verification
+meta_description: Field conflicts and non-standard filings in journal license verification, plus FastGPT memory-window, variables, maxContext, and customUid constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Publishing Licenses and Annual Verification, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Journal Publication Licensing and Annual Verification: Handle Questions and Collect Missing Information

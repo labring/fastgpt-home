@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c044-f007
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Commercial Property Research
-meta_description: Workflow Orchestration for Commercial Property Research Report Retrieval
+meta_title: FastGPT Workflow Orchestration for Commercial Property
+meta_description: Production-grade FastGPT architecture guide for commercial property research retrieval, covering cross-source field conflict resolution, DAG orchestration.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Property Research Report Retrieval, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Commercial Property Research Report Retrieval

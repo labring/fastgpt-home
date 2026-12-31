@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Kindergarten Safety and Emergency Drill
 slug: /en/industry/education-d001-c005-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | Parsing | Evidence
-meta_description: Kindergarten Safety: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Chunking for Kindergarten Safety Documents
+meta_description: Cross-page tables, scanned seals, and merged cells break naive chunking in FastGPT. Covers chunkSplitter and chunkSize trade-offs, three-state indexing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Kindergarten Safety and Emergency Drills: Find Supporting Evidence

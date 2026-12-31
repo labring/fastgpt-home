@@ -3,10 +3,11 @@ title: Deployment and Upgrades for College Admissions Health Examination Organiz
 slug: /en/industry/education-d010-c053-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Upgrades | Operations
-meta_description: Admissions Health Exams: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment and Upgrade for Admissions Physical Exams
+meta_description: Covers FastGPT deployment & upgrades in enterprise workloads, detailing OpenSandbox constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Admissions Physical Examination Systems on FastGPT, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for College Admissions Health Examination Organization: Coordinate Operations and Application Handover

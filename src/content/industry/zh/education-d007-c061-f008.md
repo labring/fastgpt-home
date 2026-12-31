@@ -3,10 +3,11 @@ title: 科研成果登记与知识产权管理的异常追溯与人工复核：�
 slug: /zh/industry/education-d007-c061-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 科研成果登记与知识产权管理｜工作流·异常追溯
-meta_description: 围绕科研成果登记与知识产权管理的异常追溯与人工复核，说明工作流编排的配置前提与核对动作，结合成果登记表、专利交底书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研成果登记与知：工作流编排实操
+meta_description: 针对成果登记表、专利交底书等单据的权属冲突与脏数据，用FastGPT工作流编排实现异常追溯与人工复核，剖析variables类型契约与selectResult分支路由的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研成果登记与知识产权管理, 异常追溯与人工复核, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 科研成果登记与知识产权管理的异常追溯与人工复核：工作流编排

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c056-f011
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Home Goods Smart Due
-meta_description: Document Parsing and Chunking for Home Goods Smart Due Diligence Reports
+meta_title: FastGPT Document Parsing for Home Goods Due Diligence
+meta_description: Production-grade FastGPT architecture guide for home goods due diligence document parsing, covering non-standard multi-source document structures.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Home Goods Intelligent Due Diligence Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Home Goods Smart Due Diligence Reports

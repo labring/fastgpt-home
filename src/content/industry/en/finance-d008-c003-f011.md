@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c003-f011
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Professional Chain
-meta_description: Document Parsing and Chunking for Professional Chain Intelligent Due Diligence Reports
+meta_title: FastGPT Parsing & Chunking for Chain Due Diligence Reports
+meta_description: Production architecture for FastGPT document parsing, chunking, three-state indexing, and cross-document reconciliation for chain retail due diligence.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Professional Chain Intelligent Due Diligence Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Professional Chain Intelligent Due Diligence Reports

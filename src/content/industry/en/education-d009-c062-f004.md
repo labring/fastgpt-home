@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Research Ethics Review: Handle Multilingual
 slug: /en/industry/education-d009-c062-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Vector Indexes | Multilingual
-meta_description: Research Ethics: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Multilingual Ethics Review
+meta_description: Cross-form field conflicts and non-standard reports constrain index granularity in FastGPT. Vector model trade-offs, indexing state verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Ethics Review Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Research Ethics Review: Handle Multilingual Materials and Terminology

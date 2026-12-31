@@ -3,10 +3,11 @@ title: 职业院校专业设置备案的问答受理与缺项补问：知识库�
 slug: /zh/industry/education-d003-c028-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校专业设置备案｜知识检索·缺项补问
-meta_description: 围绕职业院校专业设置备案的问答受理与缺项补问，说明知识库检索与召回的配置前提与核对动作，结合专业设置备案表、人才需求论证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校专业设置备案：问答受理缺项知识库召回
+meta_description: 剖析专业设置备案表与目录代码冲突下的检索召回难题，拆解FastGPTsearchMode、similarity与quoteMaxToken的工程制约，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校专业设置备案, 问答受理与缺项补问, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 职业院校专业设置备案的问答受理与缺项补问：知识库检索与召回

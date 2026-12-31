@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c059-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工业金属财报分析的工作流编排
-meta_description: 工业金属财报分析的工作流编排：工业金属财报分析的工作流编排，涵盖配置与验证建议。
-keywords: 工业金属、财报分析与报告生成、工作流编排
+meta_title: 工业金属财报分析报告生成：FastGPT工作流编排
+meta_description: 围绕期货行情、协会供需、矿山公告与现货日报，拆解品级口径、跨页表格和时间戳冲突，说明FastGPT DAG状态、variables契约与交互分支的权衡及日志回归方法。
+keywords: FastGPT, 工业金属, 财报分析与报告生成, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

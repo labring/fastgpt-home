@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational School Student Internships: Track
 slug: /en/industry/education-d006-c030-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Retrieval | Progress
-meta_description: Student Internships: review retrieval for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Internship Record Reconciliation
+meta_description: FastGPT retrieval design for internship records: cross-source field conflicts, hybrid recall trade-offs, parameter constraints, and log-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Progress Records and Statistical Reconciliat, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational School Student Internships: Track Progress and Check Statistics

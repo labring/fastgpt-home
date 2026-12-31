@@ -3,10 +3,11 @@ title: 现代学徒制与订单班管理的多语资料与术语处理：文档�
 slug: /zh/industry/education-d009-c031-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 现代学徒制与订单班管理｜文档解析·多语术语
-meta_description: 围绕现代学徒制与订单班管理的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合校企合作协议、订单班培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT现代学徒制与订单：文档解析分块实操
+meta_description: 针对校企合作协议、培养方案等非标单据，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的切分博弈，详解文档解析与分块参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 现代学徒制与订单班管理, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 现代学徒制与订单班管理的多语资料与术语处理：文档解析与分块

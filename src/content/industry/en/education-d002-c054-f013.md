@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Self-Study Exam Records and Graduation
 slug: /en/industry/education-d002-c054-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Permissions | Checks
-meta_description: Self-Study Exams: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Permission Isolation for Exam Record Audits
+meta_description: Cross-document field conflicts in self-taught exam graduation audits, FastGPT teamId and tmbId isolation trade-offs, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Taught Examination Records and Graduation Audit Material, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Self-Study Exam Records and Graduation Review: Compare Documents and Locate Differences

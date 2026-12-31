@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c080-f001
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Apparel and Home
-meta_description: HTTP Interfaces and External Systems for Apparel and Home Textile Research Report Retrieval
+meta_title: FastGPT HTTP Node Architecture for Apparel & Home Textile
+meta_description: Production FastGPT architecture guide for apparel and home textile research retrieval, covering multi-source document conflict boundaries, HTTP node call.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Apparel & Home Textile Research Retrieval, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Apparel and Home Textile Research Report Retrieval

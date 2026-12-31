@@ -3,10 +3,11 @@ title: 培训机构招生咨询转化的进度记录与统计核对：工具调�
 slug: /zh/industry/education-d006-c043-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构招生咨询转化｜工具调用·进度核对
-meta_description: 围绕培训机构招生咨询转化的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合招生简章、咨询记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT培训机构招生咨询转化：进度记录统计工具调用插件
+meta_description: 聚焦招生咨询单、试听安排与合同退费条款的跨系统核对，拆解FastGPT工具调用节点中必填主键锁死、工具描述语义隔离与OpenSandbox沙盒额度边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构招生咨询转化, 进度记录与统计核对, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 培训机构招生咨询转化的进度记录与统计核对：工具调用与插件

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c120-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Dialogue Logging and Auditing for Cybersecurity Yield Rates
-meta_description: Dialogue Logging and Auditing for Cybersecurity Yield Rates
+meta_title: FastGPT Audit Log and Conversation Architecture
+meta_description: Production-grade FastGPT architecture guide for cybersecurity risk reporting, covering multi-source vulnerability data conflicts, paginated audit.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Cybersecurity Risk Reporting, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Dialogue Logging and Auditing for Cybersecurity Yield Rates

@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c024-2
 page_type: 行业作业环节页
 article_section: 公募基金
 is_part_of: FastGPT 技术中心
-meta_title: 基金估值核算与托管对账的逐项比对管理人、托管人、银行：哪一部分能交给系统
-meta_description: 基金估值核算与托管对账的逐项比对管理人、托管人、银行：哪一部分能交给系统：基金估值核算与托管对账的逐项比对管理人、托管人、银行：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 基金估值核算与托管对账、公募基金、环节2
+meta_title: 基金估值对账工作流编排：FastGPT参数边界与排障路径
+meta_description: 拆解估值表跨页表头、对账单印章遮挡与TA时序错位，剖析FastGPT工作流variables契约与selectResult分支稳定性，给出日志定位与回归验证方法。
+keywords: FastGPT, 基金估值核算与托管对账, 逐项比对管理人、托管人、银行, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

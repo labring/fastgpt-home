@@ -3,10 +3,11 @@ title: Sharing and Embedding for College Admissions Health Examination Organizat
 slug: /en/industry/education-d004-c053-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Sharing & Embeds | Handover
-meta_description: Admissions Health Exams: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed for Admissions Physicals
+meta_description: Covers FastGPT share & web embed in enterprise workloads, detailing shareId constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Physical Examination Workflows, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for College Admissions Health Examination Organization: Draft Materials and Hand Over Responsibilities

@@ -3,10 +3,11 @@ title: 教师资格考试与认定的进度记录与统计核对：工具调用�
 slug: /zh/industry/education-d006-c056-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 教师资格考试与认定｜工具调用·进度核对
-meta_description: 围绕教师资格考试与认定的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合笔试面试报名表、普通话证书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 教师资格认定进度核对：FastGPT工具调用与插件工程实践
+meta_description: 针对教师资格认定多源单据核验，剖析FastGPT工具调用节点参数约束与插件沙盒边界，给出成绩、普通话、体检结论的字段级核对与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 教师资格考试与认定, 进度记录与统计核对, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 教师资格考试与认定的进度记录与统计核对：工具调用与插件

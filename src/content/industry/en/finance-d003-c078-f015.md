@@ -4,11 +4,12 @@ slug: /en/industry/finance-d003-c078-f015
 page_type: Industry scenario page
 article_section: Insurance Claim First-Level Review
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Pre-existing Condition
-meta_description: Deployment and Upgrade for Pre-existing Condition Determination in Insurance Claim Initial Review
+meta_title: FastGPT Deployment and Upgrade Guide for Pre-Existing
+meta_description: Covers FastGPT deployment & upgrades in enterprise workloads, detailing OpenSandbox constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Pre-Existing Condition Insurance Claims Initial Review, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Pre-existing Condition Determination in Insurance Claim Initial Review

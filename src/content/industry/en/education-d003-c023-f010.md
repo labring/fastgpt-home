@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Student Discipline and Appeals: Han
 slug: /en/industry/education-d003-c023-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Citations | Intake
-meta_description: Student Appeals: review citations for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Sourcing for Disciplinary Appeal Intake
+meta_description: Engineering constraints for FastGPT retrieval citations in student disciplinary and appeal intake: quoteList emptiness, quoteMaxToken truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Q&A Intake, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Student Discipline and Appeals: Handle Questions and Collect Missing Information

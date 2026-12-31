@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c112-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 白色家电研报检索的部署与升级
-meta_description: 白色家电研报检索的部署与升级：白色家电研报检索的部署与升级，涵盖配置与验证建议。
-keywords: 白色家电、研报检索与问答、部署与升级
+meta_title: 白色家电研报检索问答：FastGPT私有部署升级
+meta_description: 聚焦财报跨页表、扫描铺货单、SKU标题与专利权利要求异构冲突，拆解FastGPT镜像对齐、队列锁、迁移顺序及日志回归核验，详解部署与升级参数约束与日志核验路径。
+keywords: FastGPT, 白色家电, 研报检索与问答, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Context and Token Budgets for School Admissions and Enrollment Organizati
 slug: /en/industry/education-d001-c008-f002
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Context & Tokens | Evidence
-meta_description: School Admissions: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context and Token Budgeting for Enrollment Queries
+meta_description: Engineering guide for FastGPT context and token budgeting in K-12 enrollment basis queries: parameter trade-offs, log verification, and regression testing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Basis Queries in FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for School Admissions and Enrollment Organization: Find Supporting Evidence

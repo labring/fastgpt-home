@@ -3,10 +3,11 @@ title: 同行评议组织的授权访问与对外服务：HTTP 接口与外部�
 slug: /zh/industry/education-d008-c067-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 同行评议组织｜接口调用·授权访问
-meta_description: 围绕同行评议组织的授权访问与对外服务，说明HTTP 接口与外部系统的配置前提与核对动作，结合审稿邀请、专家审稿意见确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 同行评议组织授权访问对外服务：FastGPTHTTP接口集成
+meta_description: 聚焦审稿邀请、专家意见与修改说明的单据冲突，剖析FastGPT HTTP节点在variables绑定、responseData解析与分页幂等上的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 同行评议组织, 授权访问与对外服务, FastGPTHTTP接口集成, responseData, variables
 ---
 
 # 同行评议组织的授权访问与对外服务：HTTP 接口与外部系统

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c105-f004
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Biologics Smart Due
-meta_description: Vector Models and Indexing for Biologics Smart Due Diligence Reports
+meta_title: FastGPT Vector Index Guide for Biologics Due Diligence
+meta_description: Production FastGPT architecture guide for biologics due diligence RAG: covers scan OCR noise, cross-source field mapping, index state workflows.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Biologics Intelligent Due Diligence Reports, FastGPT Vector Indexing, indexing, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Biologics Smart Due Diligence Reports

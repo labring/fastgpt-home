@@ -3,10 +3,11 @@ title: Vector Models and Indexes for School Admissions and Enrollment Organizati
 slug: /en/industry/education-d005-c008-f004
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Vector Indexes | Versions
-meta_description: School Admissions: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Admission Document Versions
+meta_description: Admission document versioning on FastGPT: chunk granularity, index rebuild windows, pgvector and MongoDB constraints, batch isolation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Admission Document Versions, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for School Admissions and Enrollment Organization: Maintain Document Versions and Changes

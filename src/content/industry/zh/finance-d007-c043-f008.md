@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c043-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业地产收益率的工具调用与插件
-meta_description: 商业地产收益率的工具调用与插件：商业地产收益率的工具调用与插件，涵盖配置与验证建议
-keywords: 商业地产、收益率与行情日报播报、工具调用与插件
+meta_title: 商业地产收益率行情日报播报：FastGPT工具调用插件
+meta_description: 围绕项目备案、商圈监测、物业台账、租约与运维档案，拆解FastGPT工具调用参数权衡、内网鉴权边界、沙盒额度及多源字段冲突排障验证。
+keywords: FastGPT, 商业地产, 收益率与行情日报播报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

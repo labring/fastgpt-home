@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c003-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专业连锁融资日报的模型接入与配置
-meta_description: 专业连锁融资日报的模型接入与配置：专业连锁融资日报的模型接入与配置，涵盖配置与验证建议
-keywords: 专业连锁、融资日报、模型接入与配置
+meta_title: 专业连锁融资日报：FastGPT模型接入配置
+meta_description: 围绕门店报表、补货单、会员流水与商圈调研的字段错位和时序冲突，说明FastGPT五类模型绑定、参数制约、私有部署权衡及日志排障验证方法。
+keywords: FastGPT, 专业连锁, 融资日报, FastGPT模型接入配置, quoteMaxToken, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

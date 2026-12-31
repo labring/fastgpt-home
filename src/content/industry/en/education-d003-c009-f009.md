@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Compulsory Education Dropout Prevention: Handl
 slug: /en/industry/education-d003-c009-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Tool Calls | Intake
-meta_description: Dropout Prevention: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Dropout Risk
+meta_description: FastGPT workflow design for dropout-risk Q&A: typed tool arguments, mandatory-key follow-up, plugin semantic isolation, OpenSandbox limits, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout Risk Q&A, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Compulsory Education Dropout Prevention: Handle Questions and Collect Missing Information

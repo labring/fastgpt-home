@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c048-f007
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Urban Commercial Bank Financing
-meta_description: Workflow Orchestration for Urban Commercial Bank Financing Daily Reports
+meta_title: FastGPT Workflow Orchestration for City Commercial Bank
+meta_description: Production FastGPT workflow architecture for city commercial bank financing daily reports, covering multi-source data reconciliation, DAG scheduling.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, City Commercial Bank Financing Daily Reports, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Urban Commercial Bank Financing Daily Reports

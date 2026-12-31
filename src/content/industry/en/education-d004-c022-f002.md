@@ -3,10 +3,11 @@ title: Context and Token Budgets for Student Awards, Financial Aid and Hardship 
 slug: /en/industry/education-d004-c022-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Context & Tokens | Handover
-meta_description: Student Financial Aid: review context & tokens for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Tokens for Student Aid Drafting
+meta_description: FastGPT context token governance for student aid drafting: cross-form field conflicts, maxContext/quoteMaxToken/maxResponse trade-offs, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid and Loan Document Drafting, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Student Awards, Financial Aid and Hardship Assessment: Draft Materials and Hand Over Responsibilities

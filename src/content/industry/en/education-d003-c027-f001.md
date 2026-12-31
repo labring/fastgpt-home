@@ -3,10 +3,11 @@ title: HTTP Integrations for Graduate Employment Contracts and Destination Stati
 slug: /en/industry/education-d003-c027-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | HTTP | Intake
-meta_description: Graduate Destinations: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes: Employment Q&A Architecture
+meta_description: Cross-source verification of employment contracts and destination forms in FastGPT workflows: HTTP node auth, pagination limits, missing-field follow-up.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Employment Contract Q&A and Missing-Field Follow-Up, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Graduate Employment Contracts and Destination Statistics: Handle Questions and Collect Missing Information

@@ -3,10 +3,11 @@ title: Sharing and Embedding for Academic Journal Business Partnerships: Draft M
 slug: /en/industry/education-d004-c070-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Sharing & Embeds | Handover
-meta_description: Journal Partnerships: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share & Embedding for Journal Operations
+meta_description: FastGPT share and embedding architecture for journal operations: cross-source field conflicts, shareId auth boundaries, customUid callbacks, detail-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Operations, FastGPT Share & Web Embed, shareId, detail, enterprise RAG
 ---
 
 # Sharing and Embedding for Academic Journal Business Partnerships: Draft Materials and Hand Over Responsibilities

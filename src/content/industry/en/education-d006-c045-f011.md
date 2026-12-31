@@ -3,10 +3,11 @@ title: Database Connections and Operations for Off-Campus Training Registration 
 slug: /en/industry/education-d006-c045-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Databases | Progress
-meta_description: Training Compliance: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Compliance Architecture: Vector Retrieval and Backup
+meta_description: FastGPT architecture for training compliance: cross-table evidence ingestion, pgvector and MongoDB backup alignment, DB_MAX_LINK pool limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Off-Campus Training Compliance, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Off-Campus Training Registration and Compliance: Track Progress and Check Statistics

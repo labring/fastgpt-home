@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c020-f011
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Defense Research Report
-meta_description: Document Parsing and Chunking for Defense Research Report Retrieval
+meta_title: FastGPT Chunking for Defense Research Report Retrieval
+meta_description: Engineering guide to FastGPT chunking, state machine, and verification for defense equipment research report retrieval pipelines.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Defense Equipment Research Report Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Defense Research Report Retrieval

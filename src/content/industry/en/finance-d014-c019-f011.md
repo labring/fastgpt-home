@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c019-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Duty-Free Financial
-meta_description: Document Parsing and Chunking for Duty-Free Financial Report Analysis
+meta_title: FastGPT Parsing & Chunking for Duty-Free Financial Analytics
+meta_description: Production FastGPT architecture guidance for duty-free financial analytics, covering parsing constraints, chunk parameter tradeoffs, state machine.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Duty-Free Financial Analytics, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Duty-Free Financial Report Analysis

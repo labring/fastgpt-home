@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Technical College Program Managem
 slug: /en/industry/education-d009-c032-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Conversation | Multilingual
-meta_description: Technical Colleges: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue for Academic Records
+meta_description: Engineering guide for FastGPT multi-turn dialogue in vocational school academic management: field conflict propagation, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational School Academic Management, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Technical College Program Management: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Kindergarten Play Activity Organization: Manag
 slug: /en/industry/education-d008-c002-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Play | Workflows | Access
-meta_description: Kindergarten Play: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Kindergarten Game
+meta_description: FastGPT DAG orchestration for kindergarten game activity records: cross-document field conflicts, variables type contracts, selectResult routing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Game Activity Authorization and External Services, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Kindergarten Play Activity Organization: Manage Authorized Access and External Services

@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的业务依据查询：文档解析与分�
 slug: /zh/industry/education-d001-c030-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜文档解析·依据查询
-meta_description: 围绕职业学校学生实习管理的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业学校学生实习管理业务依据查询：FastGPT文档解析分块
+meta_description: 聚焦实习协议与考核表跨页表格、扫描印章等非标结构，剖析FastGPT分块参数与三态索引流转的制约关系，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 职业学校学生实习管理的业务依据查询：文档解析与分块

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Project Annual Progress and Accepta
 slug: /en/industry/education-d006-c060-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Retrieval | Progress
-meta_description: Research Progress: review retrieval for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Knowledge Base Retrieval for Annual Research
+meta_description: Field conflicts, non-standard formats, and multi-path recall tuning in FastGPT knowledge bases for annual research progress and acceptance audits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Research Project Progress and Acceptance Audits, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Project Annual Progress and Acceptance: Track Progress and Check Statistics

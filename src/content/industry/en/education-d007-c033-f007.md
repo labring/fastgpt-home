@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Vocational College Skills Compe
 slug: /en/industry/education-d007-c033-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Chat Records | Review
-meta_description: Skills Competitions: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Trails for Competition Scoring Review
+meta_description: Message-level conflict tracing across competition rules and score sheets, FastGPT conversation audit pagination, log store I/O isolation, and packet-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Workflows on FastGPT, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Vocational College Skills Competition Organization: Trace Exceptions and Review Results

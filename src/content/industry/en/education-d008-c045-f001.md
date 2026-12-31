@@ -3,10 +3,11 @@ title: HTTP Integrations for Off-Campus Training Registration and Compliance: Ma
 slug: /en/industry/education-d008-c045-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | HTTP | Access
-meta_description: Training Compliance: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP API Integration for Compliance Filing
+meta_description: Field-level constraints, auth headers, and pagination semantics for FastGPT HTTP nodes pulling regulatory filing data, with runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Filing and Penalty Response, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Off-Campus Training Registration and Compliance: Manage Authorized Access and External Services

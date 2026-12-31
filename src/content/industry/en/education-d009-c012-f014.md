@@ -3,10 +3,11 @@ title: Model Integration and Configuration for District Teaching Research and Cl
 slug: /en/industry/education-d009-c012-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Model Setup | Multilingual
-meta_description: Teaching Reviews: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Gateway for Teaching-Research Documents
+meta_description: Field conflicts across teaching-research forms, five model-role bindings, channel isolation, and log-driven verification for FastGPT model gateway.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching-Research Documents, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for District Teaching Research and Classroom Reviews: Handle Multilingual Materials and Terminology

@@ -9,6 +9,7 @@ meta_description: FastGPT v4.18.3升级核对：本地配置迁入系统配置�
 delivery_metadata: {"source_front_matter":{"task_id":"W23-matrix-05","article_id":"W23-matrix-05-zh","language":"zh","content_type":"matrix","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"docker-upgrade-env-upload-check-and-citation-domain-migration","source_file":"决策矩阵-W23/中文/W23-matrix-05-zh.md","sha256":"5a0d8ee5be1d44b03ebedeb98e7f887507d71da84dbcfd81542c4904a1aaf44c","meta_title":"FastGPT v4.18升级与域名改版运维矩阵","meta_description":"FastGPT v4.18.3升级核对：本地配置迁入系统配置、STORAGE变量保留、文件上传与短链排查、旧域名引用兼容及历史草稿手动恢复。","suggested_path":"/troubleshoot/docker-upgrade-env-upload-check-and-citation-domain-migration","length":"1431","length_unit":"叙述汉字"},"editorial_notes":["**来源说明**：本文《FastGPT版本升级与域名改版运维矩阵：v4.18环境变量迁移、上传失效排查与历史聊天引用地址兼容》依据 FastGPT v4.18.3 对应官方文档及官方发布资料于 2026-12-21 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, v4.18版本升级, 环境变量迁移, 文件上传排障, 历史引用域名兼容, 私有云运维
 ---
 
 # FastGPT版本升级与域名改版运维矩阵：v4.18环境变量迁移、上传失效排查与历史聊天引用地址兼容

@@ -3,10 +3,11 @@ title: 继续教育学时认定的资料版本与变更维护：引用来源与�
 slug: /zh/industry/education-d005-c038-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 继续教育学时认定｜引用溯源·版本维护
-meta_description: 围绕继续教育学时认定的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合课程备案表、学习证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 继续教育学时认定资料版本变更维护：FastGPT引用溯源
+meta_description: 针对课程备案表与学习证明的跨表冲突，剖析FastGPT引用数组quoteList与quoteMaxToken的裁剪权衡，给出空引用阻断与日志核验的工程路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 继续教育学时认定, 资料版本与变更维护, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 继续教育学时认定的资料版本与变更维护：引用来源与溯源

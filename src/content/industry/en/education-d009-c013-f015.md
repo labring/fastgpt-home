@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for School Teacher Training Credits: Handle Mult
 slug: /en/industry/education-d009-c013-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Retrieval | Multilingual
-meta_description: Teacher Credits: review retrieval for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT RAG Retrieval for Teacher Credit Management
+meta_description: Field conflicts, terminology drift, and hybrid retrieval tuning in FastGPT knowledge bases for teacher credit management, with parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Credit Management, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for School Teacher Training Credits: Handle Multilingual Materials and Terminology

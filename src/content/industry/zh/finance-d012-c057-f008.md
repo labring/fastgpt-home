@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c057-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小家电营销内容的工具调用与插件
-meta_description: 小家电营销内容的工具调用与插件：小家电营销内容的工具调用与插件，涵盖配置与验证建议
-keywords: 小家电、营销内容与获客、工具调用与插件
+meta_title: 小家电营销内容获客：FastGPT工具调用插件
+meta_description: 围绕产品参数、电商销售、检测认证、协会监测与投研报告五类单据，拆解型号错配、印章遮挡与口径错位下的 FastGPT 工具调用、鉴权变量、沙盒边界及日志回归方法。
+keywords: FastGPT, 小家电, 营销内容与获客, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

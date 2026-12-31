@@ -3,10 +3,11 @@ title: Forms and User Interaction for Vocational College Program Registration: D
 slug: /en/industry/education-d004-c028-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Forms | Handover
-meta_description: Vocational Programs: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Nodes for Program Filing Workflows
+meta_description: Architecture guide for FastGPT formInput and userSelect nodes in vocational program filing: cross-document field conflicts, downstream validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing Workflows, FastGPT Interactive Form Nodes, formInputResult, formInput, enterprise RAG
 ---
 
 # Forms and User Interaction for Vocational College Program Registration: Draft Materials and Hand Over Responsibilities

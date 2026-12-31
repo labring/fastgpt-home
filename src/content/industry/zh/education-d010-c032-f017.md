@@ -3,10 +3,11 @@ title: 技工院校学制教育管理的部署运维与应用交接：部署与�
 slug: /zh/industry/education-d010-c032-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 技工院校学制教育管理｜部署升级·运维交接
-meta_description: 围绕技工院校学制教育管理的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合学籍注册表、教学计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT技工院校学制教育管理：部署运维应用私有部署升级
+meta_description: 聚焦技工院校学籍注册、教学计划与技能训练记录跨表冲突，剖析FastGPT私有化部署中MONGODB_URI、PG_URL与OpenSandbox版本对齐的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 技工院校学制教育管理, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 技工院校学制教育管理的部署运维与应用交接：部署与升级

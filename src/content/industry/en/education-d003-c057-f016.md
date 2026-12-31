@@ -3,10 +3,11 @@ title: Forms and User Interaction for National Key Research and Development Appl
 slug: /en/industry/education-d003-c057-f016
 page_type: 行业问题页
 application_area: education
-meta_title: National R&D Grants | Forms | Intake
-meta_description: National R&D Grants: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Intake for R&D Grant Applications
+meta_description: Field-level intake design for grant applications on FastGPT: formInput suspension state, cross-document validation, log forensics.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, National Key R&D Program Applications, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for National Key Research and Development Applications: Handle Questions and Collect Missing Information

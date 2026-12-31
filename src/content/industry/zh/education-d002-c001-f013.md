@@ -3,10 +3,11 @@ title: 幼儿园保育一日生活管理的材料核对与差异定位：权限�
 slug: /zh/industry/education-d002-c001-f013
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园保育一日生活管理｜文件权限·材料核对
-meta_description: 围绕幼儿园保育一日生活管理的材料核对与差异定位，说明权限与数据隔离的配置前提与核对动作，结合一日生活安排表、晨午检记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园保育材料核对与差异定位：FastGPT权限隔离实战
+meta_description: 聚焦保育一日生活单据核对，拆解晨午检与观察记录跨表冲突，剖析FastGPT团队权限与文件级鉴权在私有化部署中的参数制约，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园保育一日生活管理, 材料核对与差异定位, FastGPT权限数据隔离, teamId, tmbId
 ---
 
 # 幼儿园保育一日生活管理的材料核对与差异定位：权限与数据隔离

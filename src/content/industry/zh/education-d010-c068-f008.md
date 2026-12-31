@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的部署运维与应用交接：工作�
 slug: /zh/industry/education-d010-c068-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜工作流·运维交接
-meta_description: 围绕期刊三审三校与编校质量的部署运维与应用交接，说明工作流编排的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 期刊三审三校工作流编排：FastGPT部署运维与交接实战
+meta_description: 聚焦三审单、校样与付印清样的跨单据冲突，拆解FastGPT工作流编排中variables类型契约、selectResult分支路由与responseData回传的工程边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 部署运维与应用交接, FastGPT工作流编排, variables, selectResult
 ---
 
 # 期刊三审三校与编校质量的部署运维与应用交接：工作流编排

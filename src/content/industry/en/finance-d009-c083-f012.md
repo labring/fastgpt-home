@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c083-f012
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Water Industry Research
-meta_description: Model Access and Configuration for Water Industry Research Report Retrieval
+meta_title: FastGPT Model Integration and Configuration for Water
+meta_description: Covers FastGPT model configuration for Water Utility Research Retrieval, detailing maxContext constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Water Utility Research Retrieval, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Water Industry Research Report Retrieval

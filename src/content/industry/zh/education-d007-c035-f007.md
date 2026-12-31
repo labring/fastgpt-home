@@ -3,10 +3,11 @@ title: 企业自主技能人才评价的异常追溯与人工复核：对话日�
 slug: /zh/industry/education-d007-c035-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 企业自主技能人才评价｜会话记录·异常追溯
-meta_description: 围绕企业自主技能人才评价的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合企业评价备案表、评价规范确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT企业自主技能人才评价：异常追溯人工对话日志审计
+meta_description: 针对企业自主技能人才评价中备案表、花名册与结果公示的跨单据冲突，剖析FastGPT对话审计接口的chatId分页、total消息计量与detail溯源机制。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业自主技能人才评价, 异常追溯与人工复核, FastGPT对话日志审计, chatId, total
 ---
 
 # 企业自主技能人才评价的异常追溯与人工复核：对话日志与审计

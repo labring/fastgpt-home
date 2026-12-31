@@ -3,10 +3,11 @@ title: 研究生培养过程管理的异常追溯与人工复核：工作流编�
 slug: /zh/industry/education-d007-c025-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生培养过程管理｜工作流·异常追溯
-meta_description: 围绕研究生培养过程管理的异常追溯与人工复核，说明工作流编排的配置前提与核对动作，结合培养计划、开题报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生培养过程管理异常追溯人工复核：FastGPT工作流编排
+meta_description: 聚焦培养计划变更、开题中期节点跟踪与多源单据核对，拆解FastGPT工作流中variables类型契约、selectResult分支路由与responseData回传的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生培养过程管理, 异常追溯与人工复核, FastGPT工作流编排, responseData, formInputResult
 ---
 
 # 研究生培养过程管理的异常追溯与人工复核：工作流编排

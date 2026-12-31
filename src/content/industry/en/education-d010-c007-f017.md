@@ -3,10 +3,11 @@ title: Deployment and Upgrades for School Enrollment Records and Status Changes:
 slug: /en/industry/education-d010-c007-f017
 page_type: 行业问题页
 application_area: education
-meta_title: School Enrollment | Upgrades | Operations
-meta_description: School Enrollment: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT v4.18.0 Upgrade for Student Record Systems
+meta_description: Field-conflict constraints, FastGPT v4.18.0 upgrade sequencing, OpenSandbox and fastAgent alignment, dependency snapshots, queue-lock contention.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Record Enrollment and Status-Change Deployment, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for School Enrollment Records and Status Changes: Coordinate Operations and Application Handover

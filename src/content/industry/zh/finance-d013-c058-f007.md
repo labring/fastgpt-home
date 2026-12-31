@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c058-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小金属融资日报的工作流编排
-meta_description: 小金属融资日报的工作流编排：小金属融资日报的工作流编排，涵盖配置与验证建议。。。
-keywords: 小金属、融资日报、工作流编排
+meta_title: 小金属融资日报：FastGPT工作流编排
+meta_description: 围绕现货价格、供需报告、政策文件与矿山披露，拆解FastGPT DAG编排、交互挂起、variables契约及冲突分支的日志排障与回归方法。
+keywords: FastGPT, 小金属, 融资日报, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Database Connections and Operations for Research Ethics Review: Track Pro
 slug: /en/industry/education-d006-c062-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Databases | Progress
-meta_description: Research Ethics: review databases for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Ethics Review: DB Ops & Reconciliation
+meta_description: FastGPT private deployment for ethics review: cross-table field conflicts, connection pool limits, vector recall concurrency, backup consistency.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Ethics Review Progress Tracking and Statistical Reconciliation, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Research Ethics Review: Track Progress and Check Statistics

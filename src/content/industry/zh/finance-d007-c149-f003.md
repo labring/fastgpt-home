@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c149-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 钢铁贸易收益率的分享与嵌入
-meta_description: 钢铁贸易收益率的分享与嵌入：钢铁贸易收益率的分享与嵌入，涵盖配置与验证建议。。。
-keywords: 钢铁贸易、收益率与行情日报播报、分享与嵌入
+meta_title: 钢铁贸易收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 围绕钢厂出厂价、港口现货、协会PDF、海运运价与ERP成交冲突，说明FastGPT免登录分享、iframe嵌入、SSO回调、QPM配额及引用下载控制的排障验证。
+keywords: FastGPT, 钢铁贸易, 收益率与行情日报播报, FastGPT分享与嵌入, shareId, customUid
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

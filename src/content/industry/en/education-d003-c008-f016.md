@@ -3,10 +3,11 @@ title: Forms and User Interaction for School Admissions and Enrollment Organizat
 slug: /en/industry/education-d003-c008-f016
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Forms | Intake
-meta_description: School Admissions: review forms for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form and Interaction Architecture for K-12
+meta_description: FastGPT workflow design for admissions Q&A intake: formInput suspension and resume, userSelect missing-item follow-up, variables batch refresh.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Admissions Q&A Intake and Missing-Item Follow-Up, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for School Admissions and Enrollment Organization: Handle Questions and Collect Missing Information

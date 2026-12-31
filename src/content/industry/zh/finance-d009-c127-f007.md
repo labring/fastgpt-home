@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c127-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航空装备研报检索的工作流编排
-meta_description: 航空装备研报检索的工作流编排：航空装备研报检索的工作流编排，涵盖配置与验证建议。
-keywords: 航空装备、研报检索与问答、工作流编排
+meta_title: 航空装备研报检索问答：FastGPT工作流编排
+meta_description: 围绕主机厂年报、型号节点公告、公开研报与航材报价单，拆解跨页表头、单位混用、型号别名和时间戳错位下的FastGPT DAG编排、变量契约、人工分支及日志回归方法。
+keywords: FastGPT, 航空装备, 研报检索与问答, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

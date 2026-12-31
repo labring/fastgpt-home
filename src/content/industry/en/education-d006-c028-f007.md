@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Vocational College Program Regi
 slug: /en/industry/education-d006-c028-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Chat Records | Progress
-meta_description: Vocational Programs: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Program Filing Reconciliation
+meta_description: Covers FastGPT chat log auditing in enterprise workloads, detailing chatId constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing Workflows on FastGPT, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Vocational College Program Registration: Track Progress and Check Statistics

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c050-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 塑料橡胶收益率的HTTP 接口与外部系统
-meta_description: 塑料橡胶收益率的HTTP 接口与外部系统：塑料橡胶收益率的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 塑料橡胶、收益率与行情日报播报、HTTP 接口与外部系统
+meta_title: 塑料橡胶收益率行情日报播报：FastGPTHTTP接口集成
+meta_description: 围绕交易所交割表、现货报价、研报PDF、海关统计与企业财报，解析多源字段错位、假成功、分页幂等及FastGPT HTTP节点鉴权、变量绑定与日志回归。
+keywords: FastGPT, 塑料橡胶, 收益率与行情日报播报, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

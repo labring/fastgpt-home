@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的授权访问与对外服务：表单与交�
 slug: /zh/industry/education-d008-c039-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜表单交互·授权访问
-meta_description: 围绕考务组织与违纪处理的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 考务违纪处理表单交互：FastGPT授权访问与排障
+meta_description: 聚焦考务手册与违纪记录单跨表冲突，解析FastGPTformInput挂起恢复与formInputResult传递的工程权衡，给出日志报文定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 考务组织与违纪处理的授权访问与对外服务：表单与交互

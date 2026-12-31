@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Undergraduate Curriculum Planning: Compare D
 slug: /en/industry/education-d002-c018-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Retrieval | Checks
-meta_description: Program Revision: review retrieval for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval for Curriculum Revision Reconciliation
+meta_description: Field conflicts and non-standard documents in curriculum revision break retrieval recall. FastGPT hybrid search, RRF merge, rerank budgets.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Revision Material Reconciliation, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Undergraduate Curriculum Planning: Compare Documents and Locate Differences

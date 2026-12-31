@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for International Student Admissions and E
 slug: /en/industry/education-d005-c049-f006
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Automation | Versions
-meta_description: International Students: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Workflows for Student Record Versioning
+meta_description: Engineering guide to FastGPT scheduled workflows for international student admissions: batch cursors, tool termination, idempotency checks, and log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Student Admissions and Enrollment Records, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for International Student Admissions and Enrollment Records: Maintain Document Versions and Changes

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c132-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 计算机设备研报检索的知识库检索与召回
-meta_description: 计算机设备研报检索的知识库检索与召回：计算机设备研报检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 计算机设备、研报检索与问答、知识库检索与召回
+meta_title: 计算机设备研报检索问答：FastGPT知识库召回
+meta_description: 围绕原厂规格、第三方测试、固件日志与标准文件，解析型号、制程、功耗冲突下的FastGPT混合检索、重排阈值、引用预算裁剪及报文级回归验证。
+keywords: FastGPT, 计算机设备, 研报检索与问答, FastGPT知识库召回, usingReRank, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

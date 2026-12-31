@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c099-f002
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Context and Token Management for Gas Industry Investment
-meta_description: Context and Token Management for Gas Industry Investment Research Knowledge Base Construction
+meta_title: FastGPT Context & Token Budget for Gas Sector Investment
+meta_description: FastGPT context assembly, token budgeting, and runtime verification for gas investment research knowledge bases, covering heterogeneous document conflicts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Gas Sector Investment Research Knowledge Bases, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Management for Gas Industry Investment Research Knowledge Base Construction

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Ethics Review: Coordinate Operations 
 slug: /en/industry/education-d010-c062-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Workflows | Operations
-meta_description: Research Ethics: review workflows for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Ethics Review
+meta_description: Engineering guide for FastGPT DAG orchestration in research ethics review: field conflicts, state machine trade-offs, node constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Ethics Review: Coordinate Operations and Application Handover

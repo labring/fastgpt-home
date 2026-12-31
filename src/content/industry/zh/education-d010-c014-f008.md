@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的部署运维与应用交接：工作流�
 slug: /zh/industry/education-d010-c014-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜工作流·运维交接
-meta_description: 围绕学校德育与班主任工作的部署运维与应用交接，说明工作流编排的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校德育与班主任工作：部署运维应用工作流编排
+meta_description: 聚焦主题班会、综合素质记录与家访单据的DAG编排，剖析FastGPTvariables类型契约与selectResult分支路由的稳定性边界，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 部署运维与应用交接, FastGPT工作流编排, variables, selectResult
 ---
 
 # 学校德育与班主任工作的部署运维与应用交接：工作流编排

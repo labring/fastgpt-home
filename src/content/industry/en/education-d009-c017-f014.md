@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Undergraduate Program Establishme
 slug: /en/industry/education-d009-c017-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Model Setup | Multilingual
-meta_description: Undergraduate Programs: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Configuration for Multilingual Terminology
+meta_description: Engineering guide for FastGPT model integration in multilingual program setup: field conflicts, model role binding, parameter constraints, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Terminology in Undergraduate Program Setup and, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Undergraduate Program Establishment and Adjustment: Handle Multilingual Materials and Terminology

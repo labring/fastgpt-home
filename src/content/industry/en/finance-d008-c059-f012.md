@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c059-f012
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Industrial Metal
-meta_description: Model Integration and Configuration for Industrial Metal Intelligent Due Diligence Reports
+meta_title: FastGPT Configuration for Industrial Metal Due Diligence RAG
+meta_description: Covers FastGPT model configuration in enterprise workloads, detailing maxContext constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Industrial Metal Intelligent Due Diligence Workflows, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Industrial Metal Intelligent Due Diligence Reports

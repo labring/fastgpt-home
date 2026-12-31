@@ -3,10 +3,11 @@ title: Workflow Orchestration for Modern Apprenticeships and Employer-Sponsored 
 slug: /en/industry/education-d002-c031-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Apprenticeships | Workflows | Checks
-meta_description: Apprenticeships: review workflows for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Material Reconciliation
+meta_description: FastGPT field-level contract comparison across heterogeneous school-enterprise documents, deterministic DAG routing, variable type defenses.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Material Reconciliation and Discrepancy Localization in Modern, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Modern Apprenticeships and Employer-Sponsored Classes: Compare Documents and Locate Differences

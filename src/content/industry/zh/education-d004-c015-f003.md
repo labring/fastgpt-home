@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的材料起草与责任交接：分�
 slug: /zh/industry/education-d004-c015-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜分享嵌入·起草交接
-meta_description: 围绕中小学心理健康筛查与转介的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学心理健康筛：分享与嵌入实操
+meta_description: 聚焦心理筛查方案、访谈记录与转介单的跨表冲突，剖析FastGPT分享嵌入中shareId、customUid与detail的权限权衡，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 材料起草与责任交接, FastGPT分享与嵌入, customUid, shareId
 ---
 
 # 中小学心理健康筛查与转介的材料起草与责任交接：分享与嵌入

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c043-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业地产投研知识库建设的引用来源与溯源
-meta_description: 商业地产投研知识库建设的引用来源与溯源：商业地产投研知识库建设的引用来源与溯源，涵盖配置与验证建议
-keywords: 商业地产、投研知识库建设与治理、引用来源与溯源
+meta_title: 商业地产投研知识库建设治理：FastGPT引用溯源
+meta_description: 围绕项目备案、商圈监测、租赁台账与运维档案，解析多源口径冲突下的引用裁剪、空数组阻断、角标核验及日志排障方法，拆解FastGPTquoteList与detail参数权衡与运行日志排障闭环。
+keywords: FastGPT, 商业地产, 投研知识库建设与治理, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

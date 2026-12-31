@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Vocational School Student Internships: 
 slug: /en/industry/education-d002-c030-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Parsing | Checks
-meta_description: Student Internships: review parsing for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Internship Records
+meta_description: FastGPT parsing and chunking design for internship agreements, enterprise JSON feeds, and inspection logs: chunkSplitter and chunkSize constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Internship Management, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Vocational School Student Internships: Compare Documents and Locate Differences

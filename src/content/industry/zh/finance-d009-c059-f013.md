@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c059-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工业金属研报检索的知识库检索与召回
-meta_description: 工业金属研报检索的知识库检索与召回：工业金属研报检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 工业金属、研报检索与问答、知识库检索与召回
+meta_title: 工业金属研报检索问答：FastGPT知识库召回
+meta_description: 聚焦期货行情、协会供需、矿山公告与现货日报，拆解品级、库存、产量和时间戳冲突，结合FastGPT混合检索、重排、阈值与引用预算给出排障验证方法。
+keywords: FastGPT, 工业金属, 研报检索与问答, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

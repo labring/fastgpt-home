@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c087-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 汽车零部件研报检索的工具调用与插件
-meta_description: 汽车零部件研报检索的工具调用与插件：汽车零部件研报检索的工具调用与插件，涵盖配置与验证建议
-keywords: 汽车零部件、研报检索与问答、工具调用与插件
+meta_title: 汽车零部件研报检索问答：FastGPT工具调用插件
+meta_description: 聚焦主机厂财报、协会报告、厂商公告、专利与供应链单据，拆解FastGPT工具描述、必填参数、鉴权变量与沙盒边界，给出日志排障与回归核验方法。
+keywords: FastGPT, 汽车零部件, 研报检索与问答, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

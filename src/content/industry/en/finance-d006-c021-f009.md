@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c021-f009
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Provenance for General Investment
-meta_description: Citation Sources and Provenance for General Investment Research Knowledge Base Construction
+meta_title: FastGPT Citation Traceability for Comprehensive Cross-Asset
+meta_description: Covers FastGPT citation traceability in enterprise workloads, detailing quoteList constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Comprehensive Cross-Asset Investment Research Knowledge Bases, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Provenance for General Investment Research Knowledge Base Construction

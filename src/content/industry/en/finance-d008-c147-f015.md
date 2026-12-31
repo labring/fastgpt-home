@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c147-f015
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Papermaking Industry Intelligent
-meta_description: Deployment and Upgrade for Papermaking Industry Intelligent Due Diligence Reports
+meta_title: FastGPT Deployment and Upgrade Guide for Pulp & Paper
+meta_description: Production architecture guidance for FastGPT deployments supporting pulp and paper due diligence, covering heterogeneous document conflict resolution.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Pulp & Paper Intelligent Due Diligence Workflows, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Papermaking Industry Intelligent Due Diligence Reports

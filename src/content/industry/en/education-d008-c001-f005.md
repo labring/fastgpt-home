@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Daily Kindergarten Care Managemen
 slug: /en/industry/education-d008-c001-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Conversation | Access
-meta_description: Kindergarten Care: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Childcare Multi-Turn Dialogue Architecture Guide
+meta_description: Field-level conflicts across childcare records, memory-turn truncation trade-offs, variables primary-key pinning, and runtime log verification for FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Childcare Daily Life Management, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Daily Kindergarten Care Management: Manage Authorized Access and External Services

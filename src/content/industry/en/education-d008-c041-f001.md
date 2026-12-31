@@ -3,10 +3,11 @@ title: HTTP Integrations for Corporate Compliance and Safety Training: Manage Au
 slug: /en/industry/education-d008-c041-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | HTTP | Access
-meta_description: Compliance Training: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interfaces for Compliance Training Integration
+meta_description: Field conflicts and non-standard payload parsing across compliance training document chains, FastGPT HTTP node authentication and pagination limits.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise Compliance and Security Training, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Corporate Compliance and Safety Training: Manage Authorized Access and External Services

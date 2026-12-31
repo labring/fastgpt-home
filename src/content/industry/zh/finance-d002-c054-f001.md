@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d002-c054-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 多应用路由一体化 AI 平台的HTTP 接口与外部系统
-meta_description: 多应用路由一体化 AI 平台的HTTP 接口与外部系统：多应用路由一体化 AI 平台的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 多应用路由、一体化 AI 平台与多应用编排、HTTP 接口与外部系统
+meta_title: FastGPT多应用路由：一体化 AIHTTP接口集成
+meta_description: 围绕应用关联规则JSON、注册信息表、变更工单与流量占比单，拆解字段冲突治理、FastGPT HTTP节点鉴权变量绑定、超时分页幂等权衡及日志报文回归核验。
+keywords: FastGPT, 多应用路由, 一体化 AI 平台与多应用编排, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

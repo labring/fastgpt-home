@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c091-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 消费建材研报检索的文档解析与分块
-meta_description: 消费建材研报检索的文档解析与分块：消费建材研报检索的文档解析与分块，涵盖配置与验证建议
-keywords: 消费建材、研报检索与问答、文档解析与分块
+meta_title: 消费建材研报检索问答：FastGPT文档解析分块
+meta_description: 围绕产能周报、年报季报、经销商台账与调价通知单，拆解型号混写、印章遮挡、跨页表头及口径冲突下的 FastGPT 解析、分块参数权衡、三态索引核验与故障回归。
+keywords: FastGPT, 消费建材, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

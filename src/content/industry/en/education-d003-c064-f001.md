@@ -3,10 +3,11 @@ title: HTTP Integrations for University Laboratory Safety Classification: Handle
 slug: /en/industry/education-d003-c064-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Safety Categories | HTTP | Intake
-meta_description: Lab Safety Categories: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Lab Safety Q&A Intake Architecture
+meta_description: FastGPT HTTP node architecture for lab safety grading Q&A: cross-source field conflicts, variable binding, idempotency, pagination, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Laboratory Safety Grading Q&A Intake and Missing-Item, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for University Laboratory Safety Classification: Handle Questions and Collect Missing Information

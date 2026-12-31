@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Student Discipline and Appeals: Com
 slug: /en/industry/education-d002-c023-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Citations | Checks
-meta_description: Student Appeals: review citations for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Disciplinary Appeals
+meta_description: Engineering guide for cross-document field conflicts in student disciplinary appeals, covering FastGPT retrieval node parameters, quoteList validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Case File Reconciliation, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Student Discipline and Appeals: Compare Documents and Locate Differences

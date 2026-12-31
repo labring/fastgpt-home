@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c049-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 基建工程营销内容的部署与升级
-meta_description: 基建工程营销内容的部署与升级：基建工程营销内容的部署与升级，涵盖配置与验证建议。
-keywords: 基建工程、营销内容与获客、部署与升级
+meta_title: 基建工程营销内容获客：FastGPT私有部署升级
+meta_description: 围绕定额标准、施工图、招投标、造价报告与进度台账，解析FastGPT跨页表头、印章遮挡、材料别名和时序冲突，给出私有化部署、版本对齐、迁移回滚与日志核验路径。
+keywords: FastGPT, 基建工程, 营销内容与获客, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: HTTP Integrations for Kindergarten Operations and Quality Self-Assessment
 slug: /en/industry/education-d008-c006-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | HTTP | Access
-meta_description: Kindergarten Quality: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interfaces for Kindergarten Self-Assessment
+meta_description: Field conflicts, auth header constraints, pagination idempotency, and runtime verification for FastGPT HTTP request nodes serving kindergarten.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment, FastGPT HTTP API Integration, variables, Authorization, enterprise RAG
 ---
 
 # HTTP Integrations for Kindergarten Operations and Quality Self-Assessment: Manage Authorized Access and External Services

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c052-f003
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Share and Embed for Multi-Holdings Yield Data
-meta_description: Share and Embed for Multi-Holdings Yield Data
+meta_title: FastGPT Share & Web Embed for Multi-Holding Yield Report
+meta_description: Production engineering guide for FastGPT share and embed workflows for multi-holding yield reports, covering heterogeneous financial data conflicts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Holding Yield Report Sharing and Embedding, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Share and Embed for Multi-Holdings Yield Data

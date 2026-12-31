@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的部署运维与应用交接：知识�
 slug: /zh/industry/education-d010-c017-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜知识检索·运维交接
-meta_description: 围绕本科专业设置与动态调整的部署运维与应用交接，说明知识库检索与召回的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT本科专业设置与动态调整：部署运维应用知识库召回
+meta_description: 聚焦专业设置申请表与培养方案跨单据核对，剖析FastGPTsearchMode选型、similarity误杀与quoteMaxToken截断权衡，给出日志报文排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 部署运维与应用交接, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 本科专业设置与动态调整的部署运维与应用交接：知识库检索与召回

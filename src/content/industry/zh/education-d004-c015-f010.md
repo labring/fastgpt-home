@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的材料起草与责任交接：引�
 slug: /zh/industry/education-d004-c015-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜引用溯源·起草交接
-meta_description: 围绕中小学心理健康筛查与转介的材料起草与责任交接，说明引用来源与溯源的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学心理筛查转介材料溯源：FastGPT引用数组与参数权衡
+meta_description: 心理筛查方案、访谈记录与转介单跨源核对时，FastGPT检索节点通过quoteList输出引用数组，quoteMaxToken与limit配比决定长条款完整性。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 材料起草与责任交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 中小学心理健康筛查与转介的材料起草与责任交接：引用来源与溯源

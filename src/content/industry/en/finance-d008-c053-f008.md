@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c053-f008
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Diversified Financial
-meta_description: Tool Calling and Plugins for Diversified Financial Intelligent Due Diligence Reports
+meta_title: FastGPT Tool Calling for Financial Due Diligence Workflows
+meta_description: Production engineering guide for FastGPT tool orchestration, functionCall routing, schema validation, and runtime verification for multi-source financial.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Source Financial Due Diligence, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Diversified Financial Intelligent Due Diligence Reports

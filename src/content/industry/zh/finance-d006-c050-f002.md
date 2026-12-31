@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c050-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 塑料橡胶投研知识库建设的上下文与 token
-meta_description: 塑料橡胶投研知识库建设的上下文与 token：塑料橡胶投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 塑料橡胶、投研知识库建设与治理、上下文与 token
+meta_title: 塑料橡胶投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕交割表、协会研报、现货报价、海关统计与企业财报，解析多源字段错位、别名混用及时序错配下的maxContext，拆解FastGPTmessages与maxContext参数权实操闭环。
+keywords: FastGPT, 塑料橡胶, 投研知识库建设与治理, FastGPT上下文与Token, messages, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

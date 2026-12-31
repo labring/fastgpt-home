@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Grade Entry and Credit Recognition: Compare Do
 slug: /en/industry/education-d002-c020-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Tool Calls | Checks
-meta_description: Grades and Credits: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calls for Grade and Credit Reconciliation
+meta_description: Field-level reconciliation of grade sheets and credit recognition forms in FastGPT workflows: required keys, toolChoice constraints, OpenSandbox parsing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Grade Entry and Credit Recognition: Compare Documents and Locate Differences

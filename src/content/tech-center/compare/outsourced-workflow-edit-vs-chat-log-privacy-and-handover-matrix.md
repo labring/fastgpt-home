@@ -9,6 +9,7 @@ meta_description: 面向外包实施与人员离职场景，核对 FastGPT 协�
 delivery_metadata: {"source_front_matter":{"task_id":"W23-matrix-03","article_id":"W23-matrix-03-zh","language":"zh","content_type":"matrix","product_version":"v4.18.3","review_date":"2026-12-21","translation_group":"outsourced-workflow-edit-vs-chat-log-privacy-and-handover-matrix","source_file":"决策矩阵-W23/中文/W23-matrix-03-zh.md","sha256":"2abd975d4ef729ef464b10f9f3a56a8a3a66f0083caa791cd8d032fe4abaeadf","meta_title":"FastGPT外包权限与离职交接矩阵","meta_description":"面向外包实施与人员离职场景，核对 FastGPT 协作者授权、对话日志隔离、系统审计超管校验、pendingLeave 资源交接及 API Key 与 MCP 服务失效边界。","suggested_path":"/guide/outsourced-workflow-edit-vs-chat-log-privacy-and-handover-matrix","length":"1143","length_unit":"叙述汉字"},"editorial_notes":["**来源说明**：本文《FastGPT团队权限分工与离职交接矩阵：外包工作流编辑权与对话日志隔离、系统审计收紧及pendingLeave交接》依据 FastGPT v4.18.3 对应官方文档及官方发布资料于 2026-12-21 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-21
+keywords: FastGPT, 团队权限管理, 工作流编辑权隔离, 对话日志隐私, pendingLeave离职交接, 系统审计日志
 ---
 
 # FastGPT团队权限分工与离职交接矩阵：外包工作流编辑权与对话日志隔离、系统审计收紧及pendingLeave交接

@@ -3,10 +3,11 @@ title: Sharing and Embedding for Undergraduate Program Establishment and Adjustm
 slug: /en/industry/education-d008-c017-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Sharing & Embeds | Access
-meta_description: Undergraduate Programs: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share and Embed Architecture for Program Records
+meta_description: Cross-source field conflicts in program applications, FastGPT shareId and customUid trade-offs, QPM isolation, short-redirect HEAD leakage, and log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Configuration, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Undergraduate Program Establishment and Adjustment: Manage Authorized Access and External Services

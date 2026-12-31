@@ -3,10 +3,11 @@ title: Forms and User Interaction for Research Outcome Registration and Intellec
 slug: /en/industry/education-d007-c061-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Research IP | Forms | Review
-meta_description: Research IP: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms for IP Registration Traceability
+meta_description: Field-level conflict tracing for research output registration in FastGPT: formInput suspension, downstream validation, log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Output Registration and IP Management, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Research Outcome Registration and Intellectual Property: Trace Exceptions and Review Results

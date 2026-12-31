@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c086-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 汽车服务财报分析的知识库检索与召回
-meta_description: 汽车服务财报分析的知识库检索与召回：汽车服务财报分析的知识库检索与召回，涵盖配置与验证建议
-keywords: 汽车服务、财报分析与报告生成、知识库检索与召回
+meta_title: 汽车服务财报分析报告生成：FastGPT知识库召回
+meta_description: 围绕主机厂报告、供应链报价、DMS售后日志与协会监测表，拆解SKU多码、口径冲突和跨页错列下的FastGPT检索参数权衡、日志排障与回归核验。
+keywords: FastGPT, 汽车服务, 财报分析与报告生成, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

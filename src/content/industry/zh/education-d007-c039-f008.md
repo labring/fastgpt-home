@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的异常追溯与人工复核：工作流编�
 slug: /zh/industry/education-d007-c039-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜工作流·异常追溯
-meta_description: 围绕考务组织与违纪处理的异常追溯与人工复核，说明工作流编排的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 考务组织与违纪处理异常追溯人工复核：FastGPT工作流编排
+meta_description: 针对考务违纪处理中多源异构单据核对与日志异常定位，拆解FastGPT工作流在确定性分支、交互挂起与变量契约上的工程权衡，给出可落地的参数约束与报文核验方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 异常追溯与人工复核, FastGPT工作流编排, variables, responseData
 ---
 
 # 考务组织与违纪处理的异常追溯与人工复核：工作流编排

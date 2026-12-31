@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Kindergarten and Family Communication: Handle 
 slug: /en/industry/education-d003-c004-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Tool Calls | Intake
-meta_description: Family Communication: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calls for Kindergarten Q&A Intake
+meta_description: FastGPT workflow tool-call nodes handle cross-source field conflicts, mandatory primary keys, dynamic auth variables, and sandbox limits for kindergarten.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Kindergarten and Family Communication: Handle Questions and Collect Missing Information

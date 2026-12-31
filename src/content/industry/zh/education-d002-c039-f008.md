@@ -3,10 +3,11 @@ title: 考务组织与违纪处理的材料核对与差异定位：工作流编�
 slug: /zh/industry/education-d002-c039-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 考务组织与违纪处理｜工作流·材料核对
-meta_description: 围绕考务组织与违纪处理的材料核对与差异定位，说明工作流编排的配置前提与核对动作，结合考务手册、考场记录单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 考务违纪材料核对与差异定位：FastGPT工作流编排工程指南
+meta_description: 围绕考务组织与违纪处理材料核对与差异定位核心单据与跨表冲突，结合selectResult与formInputResult配置约束，拆解FastGPT私有化边界、报文排障与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 考务组织与违纪处理, 材料核对与差异定位, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 考务组织与违纪处理的材料核对与差异定位：工作流编排

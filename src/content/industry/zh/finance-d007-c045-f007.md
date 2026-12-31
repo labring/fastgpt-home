@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c045-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商用车收益率的工作流编排
-meta_description: 商用车收益率的工作流编排：商用车收益率的工作流编排，涵盖配置与验证建议。。。。。
-keywords: 商用车、收益率与行情日报播报、工作流编排
+meta_title: 商用车收益率日报的FastGPT工作流编排与多源核对
+meta_description: 围绕工信部公告、协会月报、VIN上牌与TMS台账冲突，拆解FastGPTDAG分支路由、variables契约、交互挂起及日志报文排障回归，详解工作流编排参数约束与日志核验路径。
+keywords: FastGPT, 商用车, 收益率与行情日报播报, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

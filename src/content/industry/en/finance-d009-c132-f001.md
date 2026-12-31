@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c132-f001
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Computer Equipment
-meta_description: HTTP Interfaces and External Systems for Computer Equipment Research Report Retrieval
+meta_title: FastGPT HTTP API Integration for Computer Hardware Research
+meta_description: Production-grade FastGPT workflow architecture for computer hardware research retrieval, covering multi-source data normalization, HTTP node.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Computer Hardware Research Retrieval Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Computer Equipment Research Report Retrieval

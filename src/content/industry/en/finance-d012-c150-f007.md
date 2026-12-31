@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c150-f007
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Iron Ore Marketing Content
-meta_description: Workflow Orchestration for Iron Ore Marketing Content
+meta_title: FastGPT Iron Ore Marketing Workflow Architecture Guide
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Iron Ore Marketing Content Generation, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Iron Ore Marketing Content

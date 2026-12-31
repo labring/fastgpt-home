@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c035-f013
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Reranking for Medical
-meta_description: Knowledge Base Retrieval and Reranking for Medical Aesthetics Research Report Search
+meta_title: FastGPT RAG Retrieval for Medical Aesthetics Research Report
+meta_description: Production FastGPT retrieval design for medical aesthetics research reports: multi-source field conflicts, hybrid recall tuning, component-level checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Medical Aesthetics Research Report Queries, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Reranking for Medical Aesthetics Research Report Search

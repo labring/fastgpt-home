@@ -3,10 +3,11 @@ title: Workflow Orchestration for Graduate Admissions Interviews and Selection: 
 slug: /en/industry/education-d002-c024-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Workflows | Checks
-meta_description: Graduate Admissions: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT DAG Workflows for Admissions Material Verification
+meta_description: FastGPT DAG orchestration for graduate admissions: cross-source field conflicts, suspended interaction state machines, typed variables contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Material Verification and Discrepancy Localiza, FastGPT Workflow Orchestration, nodeId, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for Graduate Admissions Interviews and Selection: Compare Documents and Locate Differences

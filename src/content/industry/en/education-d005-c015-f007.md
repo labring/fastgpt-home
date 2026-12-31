@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for School Mental Health Screening 
 slug: /en/industry/education-d005-c015-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Chat Records | Versions
-meta_description: Student Mental Health: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Screening and Referral Pipelines
+meta_description: Version drift, heterogeneous timing skew, and pagination constraints in FastGPT conversation audit logs for school mental health screening.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening and Referral Pipelines, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for School Mental Health Screening and Referrals: Maintain Document Versions and Changes

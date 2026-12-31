@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的问答受理与缺项补问：知识库�
 slug: /zh/industry/education-d003-c014-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜知识检索·缺项补问
-meta_description: 围绕学校德育与班主任工作的问答受理与缺项补问，说明知识库检索与召回的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学校德育问答检索召回：FastGPT参数权衡与排障
+meta_description: 聚焦德育与班主任单据检索召回，剖析FastGPT跨表冲突与非标格式痛点，详解searchMode、similarity、limit、quoteMaxToken参数制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 问答受理与缺项补问, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 学校德育与班主任工作的问答受理与缺项补问：知识库检索与召回

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c020-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 兵器装备研报检索的引用来源与溯源
-meta_description: 兵器装备研报检索的引用来源与溯源：兵器装备研报检索的引用来源与溯源，涵盖配置与验证建议
-keywords: 兵器装备、研报检索与问答、引用来源与溯源
+meta_title: 兵器装备研报检索问答：FastGPT引用溯源
+meta_description: 围绕军工年报、定型公报、招标公告等异构单据，解析型号混写、条款版本冲突与时间戳错位，结合FastGPT引用参数权衡、空数组阻断及日志报文核验方法。
+keywords: FastGPT, 兵器装备, 研报检索与问答, FastGPT引用溯源, quoteList, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

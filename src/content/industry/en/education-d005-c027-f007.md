@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Graduate Employment Contracts a
 slug: /en/industry/education-d005-c027-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Destinations | Chat Records | Versions
-meta_description: Graduate Destinations: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Employment Statistics
+meta_description: Field conflicts across employment agreements and destination forms, FastGPT conversation log pagination parameters, shared-database I/O contention.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Employment Agreement and Graduate Destination Statistics, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Graduate Employment Contracts and Destination Statistics: Maintain Document Versions and Changes

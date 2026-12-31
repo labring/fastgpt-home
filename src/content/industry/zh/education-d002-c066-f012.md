@@ -3,10 +3,11 @@ title: 学术期刊来稿初审的材料核对与差异定位：文档解析与�
 slug: /zh/industry/education-d002-c066-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊来稿初审｜文档解析·材料核对
-meta_description: 围绕学术期刊来稿初审的材料核对与差异定位，说明文档解析与分块的配置前提与核对动作，结合投稿稿件、作者信息表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊来稿初审材料核对差异定位：FastGPT文档解析分块
+meta_description: 针对期刊初审多源单据冲突与扫描件脏数据，剖析FastGPT文档解析分块参数chunkSize与chunkSplitter的权衡，结合三态索引与日志定位。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊来稿初审, 材料核对与差异定位, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 学术期刊来稿初审的材料核对与差异定位：文档解析与分块

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c035-f005
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Multiturn Dialogue and Prompting for Medical Aesthetic
-meta_description: Multiturn Dialogue and Prompting for Medical Aesthetic Profit Yield and Market Trends: covering configuration and validation guidance.
+meta_title: FastGPT Multi-Turn Prompts for Medical Aesthetic Yield
+meta_description: Production FastGPT architecture guide for medical aesthetic yield workflows: heterogeneous document parsing boundaries, multi-turn context window tuning.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Medical Aesthetic Yield Calculations on FastGPT, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multiturn Dialogue and Prompting for Medical Aesthetic Profit Yield and Market Trends

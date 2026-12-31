@@ -3,10 +3,11 @@ title: HTTP Integrations for International Student Admissions and Enrollment Rec
 slug: /en/industry/education-d007-c049-f001
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | HTTP | Review
-meta_description: International Students: review HTTP for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Node: Admissions Exception Tracing
+meta_description: Field-level tracing for international admissions: FastGPT HTTP node auth, payload boundaries, pagination drift, false-success detection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Student Admissions and Enrollment Records, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for International Student Admissions and Enrollment Records: Trace Exceptions and Review Results

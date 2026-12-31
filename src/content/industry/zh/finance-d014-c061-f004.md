@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c061-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 工程机械财报分析的向量模型与索引
-meta_description: 工程机械财报分析的向量模型与索引：工程机械财报分析的向量模型与索引，涵盖配置与验证建议
-keywords: 工程机械、财报分析与报告生成、向量模型与索引
+meta_title: 工程机械财报分析报告生成：FastGPT向量索引
+meta_description: 围绕技术规格书、工况日志、招投标公示与故障报告的非标冲突，拆解FastGPT分块、向量库映射、模型重建窗口及索引核验排障路径，详解向量模型与索引参数约束与日志核验路径。
+keywords: FastGPT, 工程机械, 财报分析与报告生成, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: 企业销售产品培训的进度记录与统计核对：工作流编排
 slug: /zh/industry/education-d006-c042-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 企业销售产品培训｜工作流·进度核对
-meta_description: 围绕企业销售产品培训的进度记录与统计核对，说明工作流编排的配置前提与核对动作，结合产品手册、销售话术确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业销售产品培训进度记录统计核对：FastGPT工作流编排
+meta_description: 解析产品手册、话术与考核题库跨表冲突，用FastGPT的variables类型契约、selectResult分支与responseData回写实现进度核对，给出参数约束与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业销售产品培训, 进度记录与统计核对, FastGPT工作流编排, variables, selectResult
 ---
 
 # 企业销售产品培训的进度记录与统计核对：工作流编排

@@ -3,10 +3,11 @@ title: 培训机构招生咨询转化的资料版本与变更维护：向量模�
 slug: /zh/industry/education-d005-c043-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构招生咨询转化｜向量索引·版本维护
-meta_description: 围绕培训机构招生咨询转化的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合招生简章、咨询记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 培训机构招生咨询转化资料版本变更维护：FastGPT向量索引
+meta_description: 聚焦招生简章与咨询记录跨表冲突，拆解FastGPT分块参数与索引重建窗口期盲区，给出日志核验与回归验证路径，规避虚假宣传与退费纠纷。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构招生咨询转化, 资料版本与变更维护, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 培训机构招生咨询转化的资料版本与变更维护：向量模型与索引

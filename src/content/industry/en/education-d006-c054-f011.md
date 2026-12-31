@@ -3,10 +3,11 @@ title: Database Connections and Operations for Self-Study Exam Records and Gradu
 slug: /en/industry/education-d006-c054-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Databases | Progress
-meta_description: Self-Study Exams: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Graduation Audit: Records, Retrieval, and Ops
+meta_description: FastGPT deployment for self-taught exam graduation audits: cross-table record conflicts, non-standard OCR payloads, MongoDB and PG vector trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Taught Examination Records and Graduation Audit, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Self-Study Exam Records and Graduation Review: Track Progress and Check Statistics

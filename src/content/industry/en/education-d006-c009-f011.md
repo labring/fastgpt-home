@@ -3,10 +3,11 @@ title: Database Connections and Operations for Compulsory Education Dropout Prev
 slug: /en/industry/education-d006-c009-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Databases | Progress
-meta_description: Dropout Prevention: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Dropout-Risk Ledger Architecture and Verification
+meta_description: Cross-database field conflicts, OCR chunk ordering, and connection-pool exhaustion in FastGPT dropout-risk deployments, with parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Dropout-Risk Case Ledgers, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Compulsory Education Dropout Prevention: Track Progress and Check Statistics

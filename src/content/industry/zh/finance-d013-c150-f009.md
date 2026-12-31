@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c150-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 铁矿石融资日报的引用来源与溯源
-meta_description: 铁矿石融资日报的引用来源与溯源：铁矿石融资日报的引用来源与溯源，涵盖配置与验证建议
-keywords: 铁矿石、融资日报、引用来源与溯源
+meta_title: 铁矿石融资日报引用溯源与FastGPT知识库核验
+meta_description: 围绕现货日报、供需周报、航运日志与持仓报告的口径冲突，拆解FastGPTquoteList空数组、quoteMaxToken截断、limit条数及similarity阈值的工程实操闭环。
+keywords: FastGPT, 铁矿石, 融资日报, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

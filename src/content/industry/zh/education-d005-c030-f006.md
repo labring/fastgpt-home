@@ -3,10 +3,11 @@ title: 职业学校学生实习管理的资料版本与变更维护：定时任�
 slug: /zh/industry/education-d005-c030-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 职业学校学生实习管理｜任务触发·版本维护
-meta_description: 围绕职业学校学生实习管理的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合实习协议、实习计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业学校学生实习管理：资料版本变更定时工作流
+meta_description: 聚焦实习协议、日志与考核表跨源核对痛点，拆解FastGPT定时触发与工具终止链路的批次幂等、窗口错位防护及日志排障路径，提供可落地的参数约束与核验方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业学校学生实习管理, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 职业学校学生实习管理的资料版本与变更维护：定时任务与自动化

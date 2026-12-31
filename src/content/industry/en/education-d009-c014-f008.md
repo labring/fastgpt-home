@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Moral Education and Class Teacher Work:
 slug: /en/industry/education-d009-c014-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Workflows | Multilingual
-meta_description: Pastoral Education: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT DAG Contracts for Moral-Education Workflows
+meta_description: Field-level contracts, variables typing, and responseData verification for FastGPT DAG workflows orchestrating moral-education records across checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Moral-Education Records and Term Normalization, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Moral Education and Class Teacher Work: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Self-Study Exam Records and Graduation Revie
 slug: /en/industry/education-d009-c054-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Retrieval | Multilingual
-meta_description: Self-Study Exams: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Exam Records and Graduation Audit
+meta_description: Covers FastGPT rag retrieval for Self-Taught Examination Audit, detailing searchMode constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Taught Examination Audit, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Self-Study Exam Records and Graduation Review: Handle Multilingual Materials and Terminology

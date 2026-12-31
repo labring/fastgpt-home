@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for College Entrance Exam Application Eligibility:
 slug: /en/industry/education-d003-c051-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Tool Calls | Intake
-meta_description: Entrance Exam Eligibility: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Exam Registration
+meta_description: Engineering guide for FastGPT tool calling in exam registration Q&A: mandatory parameter locks, plugin sandbox boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Registration Q&A, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for College Entrance Exam Application Eligibility: Handle Questions and Collect Missing Information

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c105-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 生物制品融资日报的部署与升级
-meta_description: 生物制品融资日报的部署与升级：生物制品融资日报的部署与升级，涵盖配置与验证建议。
-keywords: 生物制品、融资日报、部署与升级
+meta_title: 生物制品融资日报：FastGPT私有部署升级
+meta_description: 围绕药审扫描件、年报、临床试验库与药典版本冲突，拆解FastGPT私有化镜像编排、数据存储参数权衡、手动迁移顺序及日志排障回归，详解部署与升级参数约束与日志核验路径。
+keywords: FastGPT, 生物制品, 融资日报, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

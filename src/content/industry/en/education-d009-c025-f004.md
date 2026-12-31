@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Graduate Education Process Management: Hand
 slug: /en/industry/education-d009-c025-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Vector Indexes | Multilingual
-meta_description: Graduate Education: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Graduate Program Records
+meta_description: Covers FastGPT vector indexing for Graduate Program Process Management, detailing MONGODB_URI constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Program Process Management, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Graduate Education Process Management: Handle Multilingual Materials and Terminology

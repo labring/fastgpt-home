@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c006-1
 page_type: 行业作业环节页
 article_section: 银行信贷
 is_part_of: FastGPT 技术中心
-meta_title: 个人住房贷款的核验住房交易、借款主体和首付款等关键事实：哪一部分能交给系统
-meta_description: 个人住房贷款的核验住房交易、借款主体和首付款等关键事实：哪一部分能交给系统：个人住房贷款的核验住房交易、借款主体和首付款等关键事实：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 个人住房贷款、银行信贷、环节1
+meta_title: 个人住房贷款核验工作流编排：FastGPT参数契约与排障验证
+meta_description: 聚焦购房合同多级表头、征信跨页错行与首付款凭证冲突，拆解FastGPT工作流变量契约、分支路由与日志排障，给出可落地的工程判定与回归验证方法。
+keywords: FastGPT, 个人住房贷款, 核验住房交易、借款主体和首付款等关键事实, FastGPT工作流编排, variables, nodeId
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

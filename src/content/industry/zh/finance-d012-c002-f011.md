@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c002-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 专业服务营销内容的文档解析与分块
-meta_description: 专业服务营销内容的文档解析与分块：专业服务营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 专业服务、营销内容与获客、文档解析与分块
+meta_title: 金融研报监管文件解析分块与FastGPT索引排障
+meta_description: 覆盖研报、监管披露、定期公告、调研纪要与数据库导出表的跨页表格、废止条款、口径冲突治理，拆解FastGPTchunkSize、chunkSplitter权衡及三态索引核验。
+keywords: FastGPT, 专业服务, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

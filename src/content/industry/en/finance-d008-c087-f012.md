@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c087-f012
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Auto Parts Intelligent
-meta_description: Model Access and Configuration for Auto Parts Intelligent Due Diligence Reports
+meta_title: FastGPT Model Configuration for Automotive Due Diligence
+meta_description: Production-grade FastGPT architecture guide for automotive component due diligence, covering heterogeneous document mismatch, model gateway routing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automotive Component Due Diligence Reports, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Access and Configuration for Auto Parts Intelligent Due Diligence Reports

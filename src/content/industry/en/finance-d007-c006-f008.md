@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c006-f008
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Traditional Chinese Medicine
-meta_description: Tool Calling and Plugins for Traditional Chinese Medicine (TCM) Yield Rates
+meta_title: FastGPT Tool Calling and Plugin Architecture for TCM Yield
+meta_description: Production FastGPT architecture guide for TCM yield reporting pipelines, covering cross-document field mismatch risks, tool call execution trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, TCM Yield Reporting Pipelines, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Traditional Chinese Medicine (TCM) Yield Rates

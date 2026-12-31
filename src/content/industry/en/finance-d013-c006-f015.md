@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c006-f015
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Traditional Chinese Medicine
-meta_description: Deployment and Upgrade for Traditional Chinese Medicine (TCM) Financing Daily Reports
+meta_title: FastGPT Production Deployment and Upgrade Guide
+meta_description: Production-grade FastGPT architecture guidance for TCM financing daily report workflows, covering multi-source evidence parsing, stateful storage.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Traditional Chinese Medicine Financing Daily Report Workflows, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Traditional Chinese Medicine (TCM) Financing Daily Reports

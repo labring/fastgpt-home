@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c117-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 纺织制造智能尽调报告的向量模型与索引
-meta_description: 纺织制造智能尽调报告的向量模型与索引：纺织制造智能尽调报告的向量模型与索引，涵盖配置与验证建议
-keywords: 纺织制造、智能尽调报告、向量模型与索引
+meta_title: 纺织制造智能尽调报告：FastGPT向量索引
+meta_description: 围绕纺织协会月报、海关报关单、上市纺企公告与原料报价单，拆解跨页表头、编码冲突、时间戳错位下的FastGPT分块、向量库映射、重建窗口盲区及日志核验路径。
+keywords: FastGPT, 纺织制造, 智能尽调报告, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

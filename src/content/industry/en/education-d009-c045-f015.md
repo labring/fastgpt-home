@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Off-Campus Training Registration and Complia
 slug: /en/industry/education-d009-c045-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Retrieval | Multilingual
-meta_description: Training Compliance: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Compliance Terminology
+meta_description: Covers FastGPT rag retrieval for Compliance Filing and Penalty Response, detailing searchMode constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Filing and Penalty Response, FastGPT RAG Retrieval, searchMode, similarity, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Off-Campus Training Registration and Compliance: Handle Multilingual Materials and Terminology

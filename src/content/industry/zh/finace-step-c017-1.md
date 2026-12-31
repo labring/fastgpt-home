@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c017-1
 page_type: 行业作业环节页
 article_section: 证券投行
 is_part_of: FastGPT 技术中心
-meta_title: 公司债券承销的重建现金流、债务结构和偿债压力：哪一部分能交给系统
-meta_description: 公司债券承销的重建现金流、债务结构和偿债压力：哪一部分能交给系统：公司债券承销的重建现金流、债务结构和偿债压力：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 公司债券承销、证券投行、环节1
+meta_title: FastGPT公司债券承销：重建现金流、工作流编排
+meta_description: 拆解募集说明书跨页表头、财报口径冲突与评级符号混用，用FastGPT工作流编排实现确定性路由与变量契约校验，附日志排障与回归验证路径。
+keywords: FastGPT, 公司债券承销, 重建现金流、债务结构和偿债压力, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

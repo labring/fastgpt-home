@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c090-f010
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Paint and Ink Yield and Market
-meta_description: Database and Operations for Paint and Ink Yield and Market Data
+meta_title: FastGPT Database and Operations Architecture for Coating
+meta_description: Production FastGPT architecture guide for coating and ink yield rate reporting, covering multi-source document ingestion risks, private deployment storage.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coating and Ink Yield Rate Reporting, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for Paint and Ink Yield and Market Data

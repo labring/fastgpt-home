@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c103-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 环境监测智能尽调报告的工具调用与插件
-meta_description: 环境监测智能尽调报告的工具调用与插件：环境监测智能尽调报告的工具调用与插件，涵盖配置与验证建议
-keywords: 环境监测、智能尽调报告、工具调用与插件
+meta_title: 环境监测智能尽调报告：FastGPT工具调用插件
+meta_description: 围绕传感器记录、遥感影像、环评扫描件与排放台账，拆解FastGPT工作流functionCall触发、必填主键约束、沙盒额度及鉴权变量权衡，并给出日志排障与回归核验方法。
+keywords: FastGPT, 环境监测, 智能尽调报告, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

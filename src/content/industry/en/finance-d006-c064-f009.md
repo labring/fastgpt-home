@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c064-f009
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Film and Theater
-meta_description: Citation Source and Traceability for Film and Theater Investment Research Knowledge Base Construction
+meta_title: FastGPT Architecture Guide for Film Exhibition Investment
+meta_description: Production FastGPT architecture guide for film exhibition investment research knowledge bases, covering heterogeneous data ingestion, quote array output.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Film Exhibition Investment Research Knowledge Base Cite, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Film and Theater Investment Research Knowledge Base Construction

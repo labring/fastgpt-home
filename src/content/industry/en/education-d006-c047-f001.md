@@ -3,10 +3,11 @@ title: HTTP Integrations for Pre-Departure Training and Overseas Safety: Track P
 slug: /en/industry/education-d006-c047-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | HTTP | Progress
-meta_description: Study Abroad Safety: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Pre-Departure Training Integration
+meta_description: Engineering guide for FastGPT HTTP request node integration with pre-departure training systems: heterogeneous document parsing, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training and Overseas Safety Reminder Progress, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Pre-Departure Training and Overseas Safety: Track Progress and Check Statistics

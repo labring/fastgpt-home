@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Kindergarten Healthcare and Meal Management: H
 slug: /en/industry/education-d003-c003-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Child Health and Meals | Tool Calls | Intake
-meta_description: Child Health and Meals: review tool calls for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Kindergarten Ledger QA
+meta_description: FastGPT workflow tool nodes for kindergarten meal and health ledgers: mandatory business keys, toolChoice narrowing, variables-based Authorization.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Health and Meal-Plan QA, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Kindergarten Healthcare and Meal Management: Handle Questions and Collect Missing Information

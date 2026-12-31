@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d002-c054-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 多应用路由一体化 AI 平台的部署与升级
-meta_description: 多应用路由一体化 AI 平台的部署与升级：多应用路由一体化 AI 平台的部署与升级，涵盖配置与验证建议
-keywords: 多应用路由、一体化 AI 平台与多应用编排、部署与升级
+meta_title: FastGPT多应用路由：一体化 AI私有部署升级
+meta_description: 围绕路由规则JSON、应用映射与注册信息的字段错配，拆解FastGPT私有化部署、镜像对齐、手动迁移顺序及流量回归核验路径，详解部署与升级参数约束与日志核验路径。
+keywords: FastGPT, 多应用路由, 一体化 AI 平台与多应用编排, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

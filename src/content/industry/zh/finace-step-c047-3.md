@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c047-3
 page_type: 行业作业环节页
 article_section: 证券交易与服务
 is_part_of: FastGPT 技术中心
-meta_title: 证券投资顾问的检查产品/建议风险与客户情况匹配并复核营：哪一部分能交给系统
-meta_description: 证券投资顾问的检查产品/建议风险与客户情况匹配并复核营：哪一部分能交给系统：证券投资顾问的检查产品/建议风险与客户情况匹配并复核营：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 证券投资顾问、证券交易与服务、环节3
+meta_title: FastGPT证券投资顾问：检查产品/建工作流编排
+meta_description: 拆解投顾适当性匹配中风险测评、协议、建议记录单的跨表冲突，详解FastGPT DAG分支路由、variables契约与交互挂起机制，附日志排障与回归验证路径。
+keywords: FastGPT, 证券投资顾问, 检查产品/建议风险与客户情况匹配并复核营, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

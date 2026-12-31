@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的业务依据查询：模型接入与�
 slug: /zh/industry/education-d001-c050-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜模型配置·依据查询
-meta_description: 围绕外籍教师聘任与课程安排的业务依据查询，说明模型接入与配置的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT外籍教师聘任与课：模型接入配置实操
+meta_description: 聚焦聘任合同、工作许可与课程安排表的多源核验，剖析FastGPT五类模型绑定与maxContext、toolChoice等参数制约，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 业务依据查询, FastGPT模型接入配置, maxContext, maxTokens
 ---
 
 # 外籍教师聘任与课程安排的业务依据查询：模型接入与配置

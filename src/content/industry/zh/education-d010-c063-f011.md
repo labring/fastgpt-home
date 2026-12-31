@@ -3,10 +3,11 @@ title: 学术不端举报调查处理的部署运维与应用交接：数据库�
 slug: /zh/industry/education-d010-c063-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 学术不端举报调查处理｜部署连接·运维交接
-meta_description: 围绕学术不端举报调查处理的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合举报材料、调查报告确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学术不端举报调查处理：部署运维应用数据库运维
+meta_description: 学术不端调查单据跨库核对与日志膨胀痛点，FastGPT环境变量挂载与连接池上限权衡，排障定位与回归验证方法，拆解MONGODB_URI与PG_URL参数权衡与运行日志排障闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术不端举报调查处理, 部署运维与应用交接, FastGPT数据库运维, MONGODB_URI, PG_URL
 ---
 
 # 学术不端举报调查处理的部署运维与应用交接：数据库与运维

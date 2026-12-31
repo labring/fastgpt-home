@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c115-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 种植业收益率的HTTP 接口与外部系统
-meta_description: 种植业收益率的HTTP 接口与外部系统：种植业收益率的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 种植业、收益率与行情日报播报、HTTP 接口与外部系统
+meta_title: 种植业收益率行情日报播报：FastGPTHTTP接口集成
+meta_description: 围绕农情周报、地方报送、种业年报与期货库存接口，拆解跨页表头、单位口径、时间戳错位及假成功识别，结合FastGPT工作流鉴权、变量绑定与日志核验给出排障路径。
+keywords: FastGPT, 种植业, 收益率与行情日报播报, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

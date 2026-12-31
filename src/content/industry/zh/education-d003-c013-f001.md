@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的问答受理与缺项补问：HTTP �
 slug: /zh/industry/education-d003-c013-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜接口调用·缺项补问
-meta_description: 围绕中小学教师培训学分管理的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学：HTTP接口集成实操
+meta_description: 聚焦培训通知、学分认定表与参训名单的跨源核对，拆解FastGPT工作流HTTP节点在鉴权头、变量绑定与分页拉取上的参数制约，给出假成功识别与幂等防重的日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 问答受理与缺项补问, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 中小学教师培训学分管理的问答受理与缺项补问：HTTP 接口

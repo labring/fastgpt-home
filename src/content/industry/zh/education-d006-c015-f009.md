@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的进度记录与统计核对：工�
 slug: /zh/industry/education-d006-c015-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜工具调用·进度核对
-meta_description: 围绕中小学心理健康筛查与转介的进度记录与统计核对，说明工具调用与插件的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学心理健康筛：工具调用插件实操
+meta_description: 聚焦心理筛查方案、访谈记录与转介单的跨表冲突，剖析FastGPT工具调用节点中必填主键与追问策略的权衡，给出日志核验与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 进度记录与统计核对, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 中小学心理健康筛查与转介的进度记录与统计核对：工具调用与插件

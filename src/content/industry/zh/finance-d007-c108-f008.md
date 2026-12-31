@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c108-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电商服务收益率的工具调用与插件
-meta_description: 电商服务收益率的工具调用与插件：电商服务收益率的工具调用与插件，涵盖配置与验证建议
-keywords: 电商服务、收益率与行情日报播报、工具调用与插件
+meta_title: 电商服务收益率行情日报播报：FastGPT工具调用插件
+meta_description: 围绕电商服务收益率与行情日报播报核心单据与跨表冲突，剖析FastGPT在functionCall与toolChoice上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 电商服务, 收益率与行情日报播报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

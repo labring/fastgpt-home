@@ -3,10 +3,11 @@ title: 科研伦理审查的多语资料与术语处理：模型接入与配置
 slug: /zh/industry/education-d009-c062-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 科研伦理审查｜模型配置·多语术语
-meta_description: 围绕科研伦理审查的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合伦理审查申请、知情同意书模板确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研伦理审查多语资料术语处理：FastGPT模型接入配置
+meta_description: 针对伦理审查申请、知情同意书等单据的多语术语处理，剖析FastGPT五类模型绑定、vLLM私有化部署的上下文与工具调用权衡，给出参数约束与日志排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研伦理审查, 多语资料与术语处理, FastGPT模型接入配置, maxContext, pricing.tiers
 ---
 
 # 科研伦理审查的多语资料与术语处理：模型接入与配置

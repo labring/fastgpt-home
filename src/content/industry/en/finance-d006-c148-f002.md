@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c148-f002
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Context and Token for Hotel and Catering Investment
-meta_description: Context and Token for Hotel and Catering Investment Research Knowledge Base Construction
+meta_title: FastGPT Context & Token Budget for Hospitality & F&B
+meta_description: Covers non-standard multi-source research document structures, cross-table semantic conflicts, FastGPT token budget boundaries, field-level capacity.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Hospitality & F&B Investment Research Knowledge Bases, FastGPT Context & Token Budget, quoteMaxToken, messages, enterprise RAG
 ---
 
 # Context and Token for Hotel and Catering Investment Research Knowledge Base Construction

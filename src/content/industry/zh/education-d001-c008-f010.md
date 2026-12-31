@@ -3,10 +3,11 @@ title: 中小学招生入学组织的业务依据查询：引用来源与溯源
 slug: /zh/industry/education-d001-c008-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜引用溯源·依据查询
-meta_description: 围绕中小学招生入学组织的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学招生入学业务依据查询：FastGPT引用溯源与参数权衡
+meta_description: 聚焦招生方案与录取名单的跨表冲突，剖析FastGPT检索节点quoteList与quoteMaxToken的工程制约，给出私有化部署下的排障验证路径与日志核验方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 中小学招生入学组织的业务依据查询：引用来源与溯源

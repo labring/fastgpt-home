@@ -3,10 +3,11 @@ title: 中小学学籍建立与异动的材料起草与责任交接：分享与�
 slug: /zh/industry/education-d004-c007-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学学籍建立与异动｜分享嵌入·起草交接
-meta_description: 围绕中小学学籍建立与异动的材料起草与责任交接，说明分享与嵌入的配置前提与核对动作，结合学籍档案、转学申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学学籍建立与异动：材料起草责任分享与嵌入
+meta_description: 围绕中小学学籍建立与异动非标单据与跨表冲突，拆解FastGPT在分享与嵌入中的shareId与customUid参数边界、内网权限控制及运行日志回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学学籍建立与异动, 材料起草与责任交接, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 中小学学籍建立与异动的材料起草与责任交接：分享与嵌入

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Kindergarten and Family Communication: Manag
 slug: /en/industry/education-d008-c004-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Retrieval | Access
-meta_description: Family Communication: review retrieval for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Home-School Records: Auth and Recall
+meta_description: Covers FastGPT rag retrieval for Kindergarten Home-School Communication, detailing searchMode constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Kindergarten and Family Communication: Manage Authorized Access and External Services

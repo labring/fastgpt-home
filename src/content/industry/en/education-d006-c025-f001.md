@@ -3,10 +3,11 @@ title: HTTP Integrations for Graduate Education Process Management: Track Progre
 slug: /en/industry/education-d006-c025-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | HTTP | Progress
-meta_description: Graduate Education: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface for Graduate Progress Reconciliation
+meta_description: FastGPT HTTP node architecture for graduate progress reconciliation: cross-table field conflicts, parameter trade-offs, component-level checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Process Management, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Graduate Education Process Management: Track Progress and Check Statistics

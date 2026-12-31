@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c112-f012
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for White Goods Yield
-meta_description: Model Integration and Configuration for White Goods Yield Rates
+meta_title: FastGPT Integration and Configuration for White Goods
+meta_description: Production-grade FastGPT architecture guide for white goods yield reporting, covering multi-source data reconciliation, model gateway parameter boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, White Goods Yield Reporting Workflows, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for White Goods Yield Rates

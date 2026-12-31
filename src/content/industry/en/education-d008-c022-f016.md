@@ -3,10 +3,11 @@ title: Forms and User Interaction for Student Awards, Financial Aid and Hardship
 slug: /en/industry/education-d008-c022-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Forms | Access
-meta_description: Student Financial Aid: review forms for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Forms for Student Aid: Hardship and Loan Validation
+meta_description: FastGPT formInput suspension, cross-table validation, and audit-safe recovery for student hardship determination and loan receipts, with deterministic.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid, Loans, and Hardship Determination, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Student Awards, Financial Aid and Hardship Assessment: Manage Authorized Access and External Services

@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c042-2
 page_type: 行业作业环节页
 article_section: 财富管理
 is_part_of: FastGPT 技术中心
-meta_title: 私人银行综合财富管理的把风险、流动性、期限：哪一部分能交给系统
-meta_description: 私人银行综合财富管理的把风险、流动性、期限：哪一部分能交给系统：私人银行综合财富管理的把风险、流动性、期限：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 私人银行综合财富管理、财富管理、环节2
+meta_title: FastGPT私人银行综合财富管理：把风险、流动工作流编排
+meta_description: 拆解KYC扫描件印章遮挡、跨页表头错位与产品代码冲突，用FastGPT的variables契约、selectResult分支与responseData回写构建可核验的编排链路。
+keywords: FastGPT, 私人银行综合财富管理, 把风险、流动性、期限, FastGPT工作流编排, selectResult, formInputResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

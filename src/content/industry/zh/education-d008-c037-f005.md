@@ -3,10 +3,11 @@ title: 职业培训补贴申领的授权访问与对外服务：多轮对话与�
 slug: /zh/industry/education-d008-c037-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 职业培训补贴申领｜多轮对话·授权访问
-meta_description: 围绕职业培训补贴申领的授权访问与对外服务，说明多轮对话与提示词的配置前提与核对动作，结合培训开班备案、签到记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业培训补贴申领授权访问对外服务：FastGPT多轮对话编排
+meta_description: 聚焦开班备案、签到记录与补贴目录匹配，剖析FastGPT多轮对话中记忆轮数截取与结构化变量固化的参数权衡，给出异构单据核对的日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业培训补贴申领, 授权访问与对外服务, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 职业培训补贴申领的授权访问与对外服务：多轮对话与提示词

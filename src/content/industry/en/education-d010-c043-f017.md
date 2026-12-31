@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Training Provider Admissions and Inquiry Foll
 slug: /en/industry/education-d010-c043-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Upgrades | Operations
-meta_description: Training Admissions: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Deployment and Upgrade Operations for Enrollment
+meta_description: Field normalization, image alignment, and manual migration triggers for FastGPT enrollment consultation upgrades, with runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Consultation Pipelines, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Training Provider Admissions and Inquiry Follow-Up: Coordinate Operations and Application Handover

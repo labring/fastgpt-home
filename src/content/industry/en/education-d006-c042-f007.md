@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Corporate Sales and Product Tra
 slug: /en/industry/education-d006-c042-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Sales Training | Chat Records | Progress
-meta_description: Sales Training: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Log Auditing for Sales Training
+meta_description: Covers FastGPT chat log auditing for Sales Training Progress, detailing chatId and pageSize trade-offs, deployment boundaries, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sales Training Progress, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Corporate Sales and Product Training: Track Progress and Check Statistics

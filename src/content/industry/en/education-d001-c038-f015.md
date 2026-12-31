@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Continuing Education Training Hour Recogniti
 slug: /en/industry/education-d001-c038-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Retrieval | Evidence
-meta_description: Continuing Education: review retrieval for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Continuing Education Credit Evidence
+meta_description: Field-level recall constraints for continuing education credit evidence in FastGPT: multi-source document conflicts, hybrid search tuning, quote budget.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing Education Credit Evidence Retrieval, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Continuing Education Training Hour Recognition: Find Supporting Evidence

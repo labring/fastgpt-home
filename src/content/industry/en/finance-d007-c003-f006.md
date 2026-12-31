@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c003-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logs and Auditing for Specialty Chain Profit
-meta_description: Conversation Logs and Auditing for Specialty Chain Profit Yields
+meta_title: FastGPT Audit Logs for Retail Yield Reporting
+meta_description: FastGPT covers multi-source retail data conflict boundaries, chatId-based audit pagination, log database isolation tradeoffs, field validation matrices.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Location Retail Yield Reporting, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Logs and Auditing for Specialty Chain Profit Yields

@@ -3,10 +3,11 @@ title: 期刊出版许可与年度核验的多语资料与术语处理：工作�
 slug: /zh/industry/education-d009-c069-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊出版许可与年度核验｜工作流·多语术语
-meta_description: 围绕期刊出版许可与年度核验的多语资料与术语处理，说明工作流编排的配置前提与核对动作，结合期刊出版许可证、年度核验表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 期刊出版许可核验多语资料工作流编排与FastGPT参数契约
+meta_description: 针对许可证与年度核验表跨源字段冲突、扫描印章与历史废止条款非标结构，剖析FastGPT DAG中variables类型契约，详解工作流编排参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊出版许可与年度核验, 多语资料与术语处理, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 期刊出版许可与年度核验的多语资料与术语处理：工作流编排

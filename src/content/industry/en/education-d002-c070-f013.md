@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Academic Journal Business Partnerships
 slug: /en/industry/education-d002-c070-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Permissions | Checks
-meta_description: Journal Partnerships: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RBAC Data Isolation for Journal Business Cooperation
+meta_description: Cross-table reconciliation of journal cooperation records under FastGPT multi-tenant RBAC, file-level authorization, pendingLeave handover.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Business Cooperation Records, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Academic Journal Business Partnerships: Compare Documents and Locate Differences

@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Pre-Departure Training and Overseas Safety:
 slug: /en/industry/education-d009-c047-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Vector Indexes | Multilingual
-meta_description: Study Abroad Safety: review vector indexes for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Multilingual Safety Advisories
+meta_description: Cross-table field conflicts, chunk granularity, multi-vector mapping, and index state verification for FastGPT retrieval over multilingual pre-departure.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Pre-Departure Training and Overseas Safety Advisories, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Pre-Departure Training and Overseas Safety: Handle Multilingual Materials and Terminology

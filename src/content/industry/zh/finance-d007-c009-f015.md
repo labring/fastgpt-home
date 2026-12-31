@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c009-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 产业园区收益率的部署与升级
-meta_description: 产业园区收益率的部署与升级：产业园区收益率的部署与升级，涵盖配置与验证建议。。。
-keywords: 产业园区、收益率与行情日报播报、部署与升级
+meta_title: 产业园区收益率行情日报播报：FastGPT私有部署升级
+meta_description: 围绕招商台账、运营月报、政策文件与土地公示的字段冲突，梳理FastGPT私有化部署、镜像对齐、迁移顺序、参数权衡及日志排障验证路径。
+keywords: FastGPT, 产业园区, 收益率与行情日报播报, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

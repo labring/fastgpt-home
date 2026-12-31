@@ -3,10 +3,11 @@ title: Sharing and Embedding for International Student Admissions and Enrollment
 slug: /en/industry/education-d004-c049-f003
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Sharing & Embeds | Handover
-meta_description: International Students: review sharing & embeds for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share Links for Admissions Records
+meta_description: Field conflicts in scanned admissions documents propagate into FastGPT share links. Covers shareId expiry, customUid callbacks, detail exposure.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, International Admissions Records, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for International Student Admissions and Enrollment Records: Draft Materials and Hand Over Responsibilities

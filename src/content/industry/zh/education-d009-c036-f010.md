@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的多语资料与术语�
 slug: /zh/industry/education-d009-c036-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜引用溯源·多语术语
-meta_description: 围绕专业技术人员职业资格考试报名审核的多语资料与术语处理，说明引用来源与溯源的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：引用溯源实操
+meta_description: 围绕专业技术人员职业资格考试报名审核多语资料与术语处理核心单据与跨表冲突，剖析FastGPT在quoteList与similarity上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 多语资料与术语处理, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 专业技术人员职业资格考试报名审核的多语资料与术语处理：引用溯

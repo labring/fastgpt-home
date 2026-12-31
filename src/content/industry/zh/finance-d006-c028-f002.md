@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c028-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 动力煤投研知识库建设的上下文与 token
-meta_description: 动力煤投研知识库建设的上下文与 token：动力煤投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 动力煤、投研知识库建设与治理、上下文与 token
+meta_title: 动力煤投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕秦皇岛现货报价、供需平衡表、港口库存与交割结算单，解析FastGPT跨页表头、口径冲突和时间错位下的maxContext、quoteMaxToken、maxResponse实操闭环。
+keywords: FastGPT, 动力煤, 投研知识库建设与治理, FastGPT上下文与Token, messages, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

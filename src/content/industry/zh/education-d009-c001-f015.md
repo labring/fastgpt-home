@@ -3,10 +3,11 @@ title: 幼儿园保育一日生活管理的多语资料与术语处理：知识�
 slug: /zh/industry/education-d009-c001-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园保育一日生活管理｜知识检索·多语术语
-meta_description: 围绕幼儿园保育一日生活管理的多语资料与术语处理，说明知识库检索与召回的配置前提与核对动作，结合一日生活安排表、晨午检记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园保育一日生活管理：多语资料术语知识库召回
+meta_description: 针对保育一日生活单据的跨表冲突与多语术语，剖析FastGPT检索链中searchMode、similarity、limit与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园保育一日生活管理, 多语资料与术语处理, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 幼儿园保育一日生活管理的多语资料与术语处理：知识库检索与召回

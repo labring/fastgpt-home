@@ -3,10 +3,11 @@ title: HTTP Integrations for Kindergarten Safety and Emergency Drills: Manage Au
 slug: /en/industry/education-d008-c005-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Safety | HTTP | Access
-meta_description: Kindergarten Safety: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Interface for Safety Records and Drill Logs
+meta_description: Field conflicts and heterogeneous timing across multi-source safety documents, FastGPT HTTP node auth header binding and pagination idempotency.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Safety Records and Drill Logs, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Kindergarten Safety and Emergency Drills: Manage Authorized Access and External Services

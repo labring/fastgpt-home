@@ -3,10 +3,11 @@ title: Model Integration and Configuration for New Employee Onboarding and Train
 slug: /en/industry/education-d004-c040-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Model Setup | Handover
-meta_description: Employee Onboarding: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Onboarding Document Pipelines
+meta_description: FastGPT heterogeneous onboarding records, five model roles, and parameter constraints across maxContext, maxTokens, quoteMaxToken, toolChoice, and pricing tiers.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Document Drafting and Responsibility Handover, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for New Employee Onboarding and Training: Draft Materials and Hand Over Responsibilities

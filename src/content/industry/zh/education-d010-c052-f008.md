@@ -3,10 +3,11 @@ title: 普通高校招生录取投档的部署运维与应用交接：工作流�
 slug: /zh/industry/education-d010-c052-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高校招生录取投档｜工作流·运维交接
-meta_description: 围绕普通高校招生录取投档的部署运维与应用交接，说明工作流编排的配置前提与核对动作，结合招生计划、投档规则确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT普通高校招生录取投档：部署运维应用工作流编排
+meta_description: 聚焦招生计划与投档规则单据冲突，拆解FastGPT工作流编排中variables类型契约与selectResult分支路由的工程权衡，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高校招生录取投档, 部署运维与应用交接, FastGPT工作流编排, variables, responseData
 ---
 
 # 普通高校招生录取投档的部署运维与应用交接：工作流编排

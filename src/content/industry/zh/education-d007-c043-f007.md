@@ -3,10 +3,11 @@ title: 培训机构招生咨询转化的异常追溯与人工复核：对话日�
 slug: /zh/industry/education-d007-c043-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构招生咨询转化｜会话记录·异常追溯
-meta_description: 围绕培训机构招生咨询转化的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合招生简章、咨询记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT培训机构招生咨询转化：异常追溯人工对话日志审计
+meta_description: 基于FastGPT招生咨询跨CRM、广告后台与合同系统核对时，对话日志审计需处理chatId分页、total消息计数与detail溯源明细，并权衡日志库与主库I/O争抢及合规抽检还原。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构招生咨询转化, 异常追溯与人工复核, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 培训机构招生咨询转化的异常追溯与人工复核：对话日志与审计

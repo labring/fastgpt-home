@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的材料核对与差异�
 slug: /zh/industry/education-d002-c036-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜知识检索·材料核对
-meta_description: 围绕专业技术人员职业资格考试报名审核的材料核对与差异定位，说明知识库检索与召回的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：知识库召回实操
+meta_description: 聚焦报名表、学历证明与工作年限证明的跨单据冲突，拆解FastGPT混合检索中searchMode、similarity、limit与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 材料核对与差异定位, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 专业技术人员职业资格考试报名审核的材料核对与差异定位：检索召

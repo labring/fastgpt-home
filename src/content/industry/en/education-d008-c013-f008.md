@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Teacher Training Credits: Manage Author
 slug: /en/industry/education-d008-c013-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Workflows | Access
-meta_description: Teacher Credits: review workflows for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Credit Recognition Workflow Architecture
+meta_description: Cross-table field conflicts, DAG state-machine variables contracts, and runtime log verification for FastGPT-orchestrated teacher training credit.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, K-12 Teacher Training, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Teacher Training Credits: Manage Authorized Access and External Services

@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的材料起草与责任交接：表单与�
 slug: /zh/industry/education-d004-c014-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜表单交互·起草交接
-meta_description: 围绕学校德育与班主任工作的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学校德育表单交互：FastGPT工作流挂起恢复与校验边界
+meta_description: 德育材料起草常遇跨表字段冲突与脏数据，FastGPT表单节点挂起恢复机制需权衡一次性收集与多轮追问，下游须衔接代码沙盒校验与主数据查验，排障聚焦日志报文定位。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 学校德育与班主任工作的材料起草与责任交接：表单与交互

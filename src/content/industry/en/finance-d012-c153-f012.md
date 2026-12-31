@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c153-f012
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Wind Power Marketing
-meta_description: Model Access and Configuration for Wind Power Marketing Content
+meta_title: FastGPT Wind Power Marketing Model Configuration Guide
+meta_description: Production FastGPT architecture guide for wind power marketing content: covers heterogeneous input risks, gateway model binding, parameter trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Wind Power Marketing Content, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Wind Power Marketing Content

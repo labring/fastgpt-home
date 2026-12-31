@@ -3,10 +3,11 @@ title: Sharing and Embedding for Compulsory Education Dropout Prevention: Manage
 slug: /en/industry/education-d008-c009-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Dropout Prevention | Sharing & Embeds | Access
-meta_description: Dropout Prevention: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share & Web Embed for Compulsory Education Dropout
+meta_description: Field-level redaction, shareId scoping, customUid identity callbacks, QPM quotas, and short-redirect verification for FastGPT public share and iframe.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compulsory Education Dropout Prevention, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Compulsory Education Dropout Prevention: Manage Authorized Access and External Services

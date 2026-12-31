@@ -3,10 +3,11 @@ title: 学校德育与班主任工作的材料核对与差异定位：工具调�
 slug: /zh/industry/education-d002-c014-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 学校德育与班主任工作｜工具调用·材料核对
-meta_description: 围绕学校德育与班主任工作的材料核对与差异定位，说明工具调用与插件的配置前提与核对动作，结合主题班会方案、学生综合素质记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校德育与班主任工作：材料核对差异工具调用插件
+meta_description: 聚焦主题班会方案、综合素质记录等单据的跨表冲突与脏数据，剖析FastGPT工具调用节点中toolChoice、functionCall，详解工具调用与插件参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校德育与班主任工作, 材料核对与差异定位, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 学校德育与班主任工作的材料核对与差异定位：工具调用与插件

@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Training Provider Admissions and Inquiry Fo
 slug: /en/industry/education-d001-c043-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Vector Indexes | Evidence
-meta_description: Training Admissions: review vector indexes for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Enrollment Advisory Retrieval
+meta_description: Engineering guide to FastGPT vector indexing for enrollment advisory: cross-document field conflicts, temporal drift, chunking trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enrollment Advisory Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Training Provider Admissions and Inquiry Follow-Up: Find Supporting Evidence

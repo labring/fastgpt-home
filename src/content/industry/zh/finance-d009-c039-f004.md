@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c039-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 厨卫电器研报检索的向量模型与索引
-meta_description: 厨卫电器研报检索的向量模型与索引：厨卫电器研报检索的向量模型与索引，涵盖配置与验证建议
-keywords: 厨卫电器、研报检索与问答、向量模型与索引
+meta_title: 厨卫电器研报检索问答：FastGPT向量索引
+meta_description: 聚焦说明书、能效报告与元器件规格书的跨源参数冲突，拆解FastGPT分块粒度、向量映射与训练队列权衡，给出日志核验与回归路径，详解向量模型与索引参数约束与日志核验路径。
+keywords: FastGPT, 厨卫电器, 研报检索与问答, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

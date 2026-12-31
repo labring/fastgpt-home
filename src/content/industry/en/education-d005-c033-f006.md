@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Vocational College Skills Competition 
 slug: /en/industry/education-d005-c033-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Automation | Versions
-meta_description: Skills Competitions: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Batch Pipelines for Competition Document Versioning
+meta_description: FastGPT scheduled workflows for vocational skills competition documents: heterogeneous regulation parsing, batch cursor constraints, idempotency keys.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Document Version Control, FastGPT Scheduled Workflows, variables, toolChoice, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Vocational College Skills Competition Organization: Maintain Document Versions and Changes

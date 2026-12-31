@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Training Provider Scheduling and 
 slug: /en/industry/education-d003-c044-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Conversation | Intake
-meta_description: Training Schedules: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Academic Scheduling
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing messages constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Scheduling and Attendance Deduction, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Training Provider Scheduling and Lesson Records: Handle Questions and Collect Missing Information

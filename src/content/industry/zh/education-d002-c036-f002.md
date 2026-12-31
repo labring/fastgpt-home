@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的材料核对与差异�
 slug: /zh/industry/education-d002-c036-f002
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜上下文·材料核对
-meta_description: 围绕专业技术人员职业资格考试报名审核的材料核对与差异定位，说明上下文与 token的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：上下文与Token实操
+meta_description: 聚焦报名表、学历证明与工作年限证明的跨单据核对，剖析FastGPT中maxContext、quoteMaxToken与maxResponse的预算博弈，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 材料核对与差异定位, FastGPT上下文与Token, maxContext, quoteMaxToken
 ---
 
 # 专业技术人员职业资格考试报名审核的材料核对与差异定位：上下文

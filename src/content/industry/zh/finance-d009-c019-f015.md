@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c019-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 免税研报检索的部署与升级
-meta_description: 免税研报检索的部署与升级：免税研报检索的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 免税、研报检索与问答、部署与升级
+meta_title: 免税研报检索问答：FastGPT私有部署升级
+meta_description: 围绕海关监管报表、离岛免税台账、政策文件与品牌SKU清单的字段冲突，剖析FastGPT在MONGODB_URI与PG_URL上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 免税, 研报检索与问答, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

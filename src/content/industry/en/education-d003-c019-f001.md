@@ -3,10 +3,11 @@ title: HTTP Integrations for Course Selection, Timetables and Classroom Allocati
 slug: /en/industry/education-d003-c019-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | HTTP | Intake
-meta_description: Course Scheduling: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Course Scheduling Q&A Architecture
+meta_description: FastGPT field-level conflict handling across heterogeneous academic documents, HTTP node parameter constraints, timeout trade-offs, missing-field follow-up checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Classroom Resource Q&A, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Course Selection, Timetables and Classroom Allocation: Handle Questions and Collect Missing Information

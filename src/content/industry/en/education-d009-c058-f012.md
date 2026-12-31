@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Research Project Task Agreement Signing
 slug: /en/industry/education-d009-c058-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Parsing | Multilingual
-meta_description: Research Agreements: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Document Chunking for Multilingual Materials
+meta_description: Covers FastGPT document chunking in enterprise workloads, detailing indexing constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Materials and Terminology in Research Project, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Research Project Task Agreement Signing: Handle Multilingual Materials and Terminology

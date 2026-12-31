@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c050-f015
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Plastics and Rubber Yield Rates
-meta_description: Deployment and Upgrade for Plastics and Rubber Yield Rates
+meta_title: FastGPT Deployment Guide for Plastic/Rubber Yield Workflows
+meta_description: Production-grade FastGPT architecture guidance for plastic and rubber yield reporting, covering cross-page field mismatch risks, air-gapped mirror.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Plastic and Rubber Yield Reporting Workflows, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Plastics and Rubber Yield Rates

@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Vocational College Skills Competi
 slug: /en/industry/education-d004-c033-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Skills Competitions | Model Setup | Handover
-meta_description: Skills Competitions: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Access for Competition Documentation
+meta_description: Cross-source field conflicts in competition regulations and score confirmations, FastGPT five-model role binding, private deployment parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Skills Competition Documentation, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Vocational College Skills Competition Organization: Draft Materials and Hand Over Responsibilities

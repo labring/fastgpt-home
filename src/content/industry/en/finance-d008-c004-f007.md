@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c004-f007
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Specialized Equipment
-meta_description: Workflow Orchestration for Specialized Equipment Intelligent Due Diligence Reports
+meta_title: FastGPT Workflow Orchestration for Dedicated Equipment
+meta_description: Engineering guide for FastGPT-based due diligence report workflows, covering multi-source document drift, DAG state persistence, evidence verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Dedicated Equipment Due Diligence Reports, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Specialized Equipment Intelligent Due Diligence Reports

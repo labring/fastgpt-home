@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c152-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 鞋类收益率的多轮对话与提示词
-meta_description: 鞋类收益率的多轮对话与提示词：鞋类收益率的多轮对话与提示词，涵盖配置与验证建议。
-keywords: 鞋类、收益率与行情日报播报、多轮对话与提示词
+meta_title: 鞋类收益率日报多轮对话提示词与FastGPT记忆配置
+meta_description: 围绕供应链文档、质检报告、电商台账与设计规范的型号、批次、价格冲突，说明FastGPT记忆截取、变量固化及日志排障验证路径，给出chatId与messages工程约束与报文核验路径。
+keywords: FastGPT, 鞋类, 收益率与行情日报播报, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

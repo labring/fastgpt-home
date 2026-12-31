@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational School Student Internships: Compare
 slug: /en/industry/education-d002-c030-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Workflows | Checks
-meta_description: Student Internships: review workflows for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Internship Material
+meta_description: FastGPT workflow orchestration for internship material verification: field normalization, DAG routing stability, node constraints, and runtime fault.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Internship Material Verification and Discrepancy Localization, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational School Student Internships: Compare Documents and Locate Differences

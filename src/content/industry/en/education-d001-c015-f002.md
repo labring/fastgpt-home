@@ -3,10 +3,11 @@ title: Context and Token Budgets for School Mental Health Screening and Referral
 slug: /en/industry/education-d001-c015-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Student Mental Health | Context & Tokens | Evidence
-meta_description: Student Mental Health: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context and Token Budgeting for Referral Retrieval
+meta_description: Field conflicts across screening, interview, and referral records, FastGPT context window budgeting for private deployment, and log-driven verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Mental Health Screening and Referral Retrieval, FastGPT Context & Token Budget, messages, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for School Mental Health Screening and Referrals: Find Supporting Evidence

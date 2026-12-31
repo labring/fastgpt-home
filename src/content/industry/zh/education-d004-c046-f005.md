@@ -3,10 +3,11 @@ title: 自费出国留学申请服务的材料起草与责任交接：多轮对�
 slug: /zh/industry/education-d004-c046-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 自费出国留学申请服务｜多轮对话·起草交接
-meta_description: 围绕自费出国留学申请服务的材料起草与责任交接，说明多轮对话与提示词的配置前提与核对动作，结合留学服务合同、学校申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT自费出国留学申请服务：材料起草责任多轮对话编排
+meta_description: 聚焦留学服务合同、个人陈述与签证清单的跨单据核对，剖析FastGPT记忆轮数截取与variables固化主键的工程权衡，给出日志报文核验与回归验证闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自费出国留学申请服务, 材料起草与责任交接, FastGPT多轮对话编排, messages, chatId
 ---
 
 # 自费出国留学申请服务的材料起草与责任交接：多轮对话与提示词

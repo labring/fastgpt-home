@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c039-f013
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Kitchen and Bath
-meta_description: Knowledge Base Retrieval and Recall for Kitchen and Bath Appliance Financing Daily Reports
+meta_title: FastGPT Knowledge Base Retrieval for Kitchen & Bathroom
+meta_description: This guide covers multi-source document drift, FastGPT retrieval routing, parameter trade-offs, evidence verification, and regression workflows.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Kitchen & Bathroom Appliance Financing Daily Reports, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Kitchen and Bath Appliance Financing Daily Reports

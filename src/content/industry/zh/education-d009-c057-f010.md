@@ -3,10 +3,11 @@ title: 国家重点研发计划项目申报的多语资料与术语处理：引�
 slug: /zh/industry/education-d009-c057-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 国家重点研发计划项目申报｜引用溯源·多语术语
-meta_description: 围绕国家重点研发计划项目申报的多语资料与术语处理，说明引用来源与溯源的配置前提与核对动作，结合项目申报书、预算申报书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 国家重点研发计划申报多语术语溯源与FastGPT引用机制
+meta_description: 面向高校科研院与项目办，剖析申报书多语资料术语冲突与引用溯源难题，拆解FastGPT检索节点quoteList与quoteMaxToken参数权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国家重点研发计划项目申报, 多语资料与术语处理, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 国家重点研发计划项目申报的多语资料与术语处理：引用来源与溯源

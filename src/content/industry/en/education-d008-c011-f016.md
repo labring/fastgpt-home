@@ -3,10 +3,11 @@ title: Forms and User Interaction for School Exam Question Setting and Grading: 
 slug: /en/industry/education-d008-c011-f016
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Forms | Access
-meta_description: School Exams: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Interactive Form Nodes for Exam Authoring
+meta_description: FastGPT formInput and userSelect nodes for exam authoring workflows: cross-table field conflicts, LDAP-scoped variables, downstream validation boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Exam Authoring and Grading, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for School Exam Question Setting and Grading: Manage Authorized Access and External Services

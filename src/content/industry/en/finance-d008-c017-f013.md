@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c017-f013
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Optoelectronics
-meta_description: Knowledge Base Retrieval and Recall for Optoelectronics Industry Due Diligence Reports
+meta_title: FastGPT Retrieval for Optoelectronics Due Diligence Evidence
+meta_description: Production FastGPT retrieval architecture for optoelectronics due diligence, covering cross-page table parsing, unit normalization, multi-mode recall.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Optoelectronics Due Diligence, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Optoelectronics Industry Due Diligence Reports

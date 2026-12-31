@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for College Admissions Health Examina
 slug: /en/industry/education-d003-c053-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Conversation | Intake
-meta_description: Admissions Health Exams: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Admissions Physical Exam Q&A Architecture
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing messages constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Turn Admissions Physical Examination Q&A, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for College Admissions Health Examination Organization: Handle Questions and Collect Missing Information

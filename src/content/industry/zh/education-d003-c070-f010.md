@@ -3,10 +3,11 @@ title: 学术期刊经营合作管理的问答受理与缺项补问：引用来�
 slug: /zh/industry/education-d003-c070-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊经营合作管理｜引用溯源·缺项补问
-meta_description: 围绕学术期刊经营合作管理的问答受理与缺项补问，说明引用来源与溯源的配置前提与核对动作，结合经营合作协议、广告审查表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊经营合作管理问答受理缺项补问：FastGPT引用溯源
+meta_description: 聚焦经营合作协议与广告审查表跨单据冲突，拆解FastGPT检索节点quoteList与quoteMaxToken的裁剪权衡，给出空引用阻断与日志核验的排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊经营合作管理, 问答受理与缺项补问, FastGPT引用溯源, similarity, quoteList
 ---
 
 # 学术期刊经营合作管理的问答受理与缺项补问：引用来源与溯源

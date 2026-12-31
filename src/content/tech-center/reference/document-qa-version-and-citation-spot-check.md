@@ -4,11 +4,12 @@ slug: /zh/reference/document-qa-version-and-citation-spot-check
 page_type: baseline
 source: https://doc.fastgpt.cn/guide/build/workflow/nodes/dataset_search
 source_type: 深度场景内容
-meta_title: 企业文档问答输入材料版本与引用抽检记录表
-meta_description: 面向企业文档问答落地，给出两类输入材料的版本登记、字段约定、工作流处理路径与引用输出样式，并提供空白可填写的人工抽检核对记录表，用于登记预期来源、实际引用与复核结论。
+meta_title: FastGPT企业文档问答材料版本与引用抽检记录表
+meta_description: 提供FastGPT企业文档问答落地的标准核对模板，涵盖输入文件版本登记、集合标签约定、quoteList引用分块阅读器定位核查与人工抽检结论空白记录表，支撑上线验收。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-baseline-01","article_id":"W22-baseline-01-zh","language":"zh","content_type":"baseline","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"document-qa-version-and-citation-spot-check","source_file":"基准数据页-W22/中文/W22-baseline-01-zh.md","sha256":"95a4ffede22ff62bcb661e8ce3192128f08ff2c9247666a878d115d614986ff8","meta_title":"企业文档问答输入材料版本与引用抽检记录表","meta_description":"面向企业文档问答落地，给出两类输入材料的版本登记、字段约定、工作流处理路径与引用输出样式，并提供空白可填写的人工抽检核对记录表，用于登记预期来源、实际引用与复核结论。"},"editorial_notes":["**来源说明**：本文《企业文档问答的输入材料版本、引用段落与人工抽检记录表》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 企业文档问答验收表, 知识库版本登记, quoteList引用抽检, 分块阅读器, 企业知识库
 ---
 
 # 企业文档问答的输入材料版本、引用段落与人工抽检记录表

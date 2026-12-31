@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c052-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 多元控股营销内容的部署与升级
-meta_description: 多元控股营销内容的部署与升级：多元控股营销内容的部署与升级，涵盖配置与验证建议。
-keywords: 多元控股、营销内容与获客、部署与升级
+meta_title: 多元控股营销内容获客：FastGPT私有部署升级
+meta_description: 围绕子公司财报、合并报表、监管批复与行业研报的非标冲突，拆解FastGPT私有化镜像编排、OpenSandbox沙盒收敛、Mongo与PG快照及迁移锁排障路径。
+keywords: FastGPT, 多元控股, 营销内容与获客, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

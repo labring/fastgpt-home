@@ -3,10 +3,11 @@ title: 国家重点研发计划项目申报的资料版本与变更维护：HTTP
 slug: /zh/industry/education-d005-c057-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 国家重点研发计划项目申报｜接口调用·版本维护
-meta_description: 围绕国家重点研发计划项目申报的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合项目申报书、预算申报书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国家重点研发计划：HTTP接口集成实操
+meta_description: 聚焦申报书与预算书跨系统版本核对，剖析FastGPTHTTP节点变量绑定、分页幂等与假成功识别，结合日志报文定位多源异构单据冲突与回归验证。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国家重点研发计划项目申报, 资料版本与变更维护, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 国家重点研发计划项目申报的资料版本与变更维护：HTTP 接口

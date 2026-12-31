@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Undergraduate Program Establishment and
 slug: /en/industry/education-d002-c017-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Parsing | Checks
-meta_description: Undergraduate Programs: review parsing for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Program Setup Materials
+meta_description: Parsing and chunking architecture for scanned program setup filings in FastGPT: cross-page table headers, seal OCR noise, chunkSize and chunkSplitter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Program Setup Materials, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Undergraduate Program Establishment and Adjustment: Compare Documents and Locate Differences

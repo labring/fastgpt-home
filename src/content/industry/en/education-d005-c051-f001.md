@@ -3,10 +3,11 @@ title: HTTP Integrations for College Entrance Exam Application Eligibility: Main
 slug: /en/industry/education-d005-c051-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | HTTP | Versions
-meta_description: Entrance Exam Eligibility: review HTTP for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT HTTP Node: Credential Versioning for Gaokao Review
+meta_description: Field conflicts across enrollment, household, and residency systems erode credential versioning. FastGPT HTTP node constraints, responseData verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Credential Versioning and Change Maintenance in Gaokao, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for College Entrance Exam Application Eligibility: Maintain Document Versions and Changes

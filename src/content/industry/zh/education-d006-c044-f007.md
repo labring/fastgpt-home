@@ -3,10 +3,11 @@ title: 培训机构教务排课与消课的进度记录与统计核对：对话�
 slug: /zh/industry/education-d006-c044-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构教务排课与消课｜会话记录·进度核对
-meta_description: 围绕培训机构教务排课与消课的进度记录与统计核对，说明对话日志与审计的配置前提与核对动作，结合课表、消课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 培训机构排课消课审计：FastGPT对话日志分页与溯源核验
+meta_description: 聚焦课表、消课记录与课酬表跨单据核对，拆解FastGPT对话审计接口的chatId分页、total消息计量与responseChatItemId溯源快照。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构教务排课与消课, 进度记录与统计核对, FastGPT对话日志审计, chatId, offset
 ---
 
 # 培训机构教务排课与消课的进度记录与统计核对：对话日志与审计

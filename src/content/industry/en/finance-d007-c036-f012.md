@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c036-f012
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Semiconductor Yield
-meta_description: Model Integration and Configuration for Semiconductor Yield Rates
+meta_title: FastGPT Semiconductor Yield Report Model Architecture Guide
+meta_description: Production-grade FastGPT architecture guide for semiconductor yield report pipelines, covering heterogeneous document parsing, model gateway routing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Semiconductor Yield Report Model Integration and, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Semiconductor Yield Rates

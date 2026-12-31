@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c154-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 饰品投研知识库建设的数据库与运维
-meta_description: 饰品投研知识库建设的数据库与运维：饰品投研知识库建设的数据库与运维，涵盖配置与验证建议
-keywords: 饰品、投研知识库建设与治理、数据库与运维
+meta_title: 饰品投研知识库建设治理：FastGPT数据库运维
+meta_description: 覆盖贵金属报价、新品公告、电商SKU与专利PDF的字段错位治理，解析FastGPTMongoDB、pgvector、Redis连接池及并发配额权衡，给出日志核验与故障回归方法。
+keywords: FastGPT, 饰品, 投研知识库建设与治理, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

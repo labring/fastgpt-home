@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Vocational College Program Registra
 slug: /en/industry/education-d002-c028-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Citations | Checks
-meta_description: Vocational Programs: review citations for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Filing Review
+meta_description: Cross-document code drift and OCR timing gaps break filing review. FastGPT quoteList, quoteMaxToken, limit, similarity, and detail parameters are tuned.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing Review, FastGPT Citation Traceability, quoteList, quoteMaxToken, enterprise RAG
 ---
 
 # Citations and Source Traceability for Vocational College Program Registration: Compare Documents and Locate Differences

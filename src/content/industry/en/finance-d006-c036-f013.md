@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c036-f013
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Semiconductor
-meta_description: Knowledge Base Retrieval and Recall for Semiconductor Investment Research Knowledge Base Construction
+meta_title: FastGPT Retrieval Architecture for Semiconductor
+meta_description: Production guide to FastGPT retrieval for semiconductor research: fix heterogeneous document recall drift, tune RRF rerank parameters.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Semiconductor Investment Research Knowledge Bases, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Semiconductor Investment Research Knowledge Base Construction

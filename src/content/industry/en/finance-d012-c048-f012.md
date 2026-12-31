@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c048-f012
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Model Access and Configuration for Urban Commercial Bank
-meta_description: Model Access and Configuration for Urban Commercial Bank Marketing Content: covering configuration and validation guidance.
+meta_title: FastGPT Model Integration and Configuration for Commercial
+meta_description: Production-grade FastGPT architecture for commercial bank marketing content: heterogeneous report conflict boundaries, model gateway responsibility.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Bank Marketing Content Generation, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Access and Configuration for Urban Commercial Bank Marketing Content

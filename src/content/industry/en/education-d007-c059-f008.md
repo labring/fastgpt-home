@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Budget Adjustments and Reimbursement:
 slug: /en/industry/education-d007-c059-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Workflows | Review
-meta_description: Research Finance: review workflows for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Grant Anomaly Traceback
+meta_description: FastGPT DAG orchestration for grant budget adjustment and reimbursement anomaly traceback: cross-table field conflicts, deterministic branch contracts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Grant Budget Adjustments and Reimbursements, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Budget Adjustments and Reimbursement: Trace Exceptions and Review Results

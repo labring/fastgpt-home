@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Peer Review Organization: Handle 
 slug: /en/industry/education-d009-c067-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Conversation | Multilingual
-meta_description: Peer Review: review conversation for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Peer Review Prompt Assembly Architecture
+meta_description: Field conflicts and heterogeneous timestamps in peer review documents disrupt FastGPT prompt assembly. Covers memory truncation, variables pinning.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Prompt Assembly, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Peer Review Organization: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Undergraduate Program Establishme
 slug: /en/industry/education-d007-c017-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Conversation | Review
-meta_description: Undergraduate Programs: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Prompts for Undergraduate Program Setup
+meta_description: Technical guide for tracing exceptions in undergraduate program setup using FastGPT multi-turn dialogue. Covers field conflicts, prompt execution.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Undergraduate Program Setup and Dynamic Adjustment, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Undergraduate Program Establishment and Adjustment: Trace Exceptions and Review Results

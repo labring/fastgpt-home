@@ -4,11 +4,12 @@ slug: /en/industry/finance-d010-c139-f015
 page_type: Industry scenario page
 article_section: Bidding and Tender Reports
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Qualification Compliance Bidding
-meta_description: Deployment and Upgrade for Qualification Compliance Bidding
+meta_title: FastGPT Deployment & Upgrade Guide for Qualification Bidding
+meta_description: Production architecture guide for FastGPT on private clusters: resolve cross-source qualification field conflicts, align component versions.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Qualification-Compliant Bidding Workflows, FastGPT Deployment & Upgrades, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Deployment and Upgrade for Qualification Compliance Bidding

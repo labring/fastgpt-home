@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c111-f006
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Conversation Logging and Auditing for Livestock and Poultry
-meta_description: Conversation Logging and Auditing for Livestock and Poultry Farming Yield Rates
+meta_title: FastGPT Conversation Logging and Audit Architecture
+meta_description: Covers FastGPT chat log auditing for Livestock Production Yield Reporting, detailing chatId constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Livestock Production Yield Reporting, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Logging and Auditing for Livestock and Poultry Farming Yield Rates

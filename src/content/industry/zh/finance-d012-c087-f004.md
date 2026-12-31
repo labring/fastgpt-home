@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c087-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 汽车零部件营销内容的向量模型与索引
-meta_description: 汽车零部件营销内容的向量模型与索引：汽车零部件营销内容的向量模型与索引，涵盖配置与验证建议
-keywords: 汽车零部件、营销内容与获客、向量模型与索引
+meta_title: 汽车零部件营销内容获客：FastGPT向量索引
+meta_description: 围绕财报、协会报告、厂商公告、专利与供应链单据，解析FastGPT跨页表格、术语别名、税价口径冲突下的分块粒度、多向量映射、模型切换重建盲区及日志排障验证。
+keywords: FastGPT, 汽车零部件, 营销内容与获客, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

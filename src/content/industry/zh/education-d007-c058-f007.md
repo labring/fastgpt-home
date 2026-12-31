@@ -3,10 +3,11 @@ title: 科研项目任务书签订的异常追溯与人工复核：对话日志�
 slug: /zh/industry/education-d007-c058-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜会话记录·异常追溯
-meta_description: 围绕科研项目任务书签订的异常追溯与人工复核，说明对话日志与审计的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研任务书签订异常追溯：对话日志审计与FastGPT参数权衡
+meta_description: 科研任务书签订涉及多源单据核对，对话日志审计需权衡分页参数与库隔离。剖析FastGPT审计接口的chatId、responseChatItemId、detail与total约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 异常追溯与人工复核, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 科研项目任务书签订的异常追溯与人工复核：对话日志与审计

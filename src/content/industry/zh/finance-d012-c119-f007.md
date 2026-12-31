@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c119-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 综合服务营销内容的工作流编排
-meta_description: 综合服务营销内容的工作流编排：综合服务营销内容的工作流编排，涵盖配置与验证建议。
-keywords: 综合服务、营销内容与获客、工作流编排
+meta_title: 综合服务营销内容获客：FastGPT工作流编排
+meta_description: 面向券商研报、监管文件、上市公司公告与行业库导出表，解析跨页表头、版本废止、评级别名及口径冲突，说明FastGPT的DAG状态机、variables契约、人工分支与日志回归方法。
+keywords: FastGPT, 综合服务, 营销内容与获客, FastGPT工作流编排, selectResult, formInputResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

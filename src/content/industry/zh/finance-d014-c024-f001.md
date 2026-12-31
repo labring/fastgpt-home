@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c024-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 农化制品财报分析的HTTP 接口与外部系统
-meta_description: 农化制品财报分析的HTTP 接口与外部系统：农化制品财报分析的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 农化制品、财报分析与报告生成、HTTP 接口与外部系统
+meta_title: 农化制品财报分析报告生成：FastGPTHTTP接口集成
+meta_description: 围绕农化企业财报、协会月报、专利与田间试验单据，拆解跨页表格、单位口径和证照冲突，结合FastGPT HTTP节点鉴权、变量绑定、分页幂等给出排障验证方法。
+keywords: FastGPT, 农化制品, 财报分析与报告生成, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

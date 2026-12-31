@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Research Ethics Review: Manage Auth
 slug: /en/industry/education-d008-c062-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Research Ethics | Citations | Access
-meta_description: Research Ethics: review citations for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Ethics Review Retrieval
+meta_description: Covers FastGPT citation traceability for Research Ethics Review, detailing quoteList constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Ethics Review, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Research Ethics Review: Manage Authorized Access and External Services

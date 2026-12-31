@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c133-f011
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Securities Financing
-meta_description: Document Parsing and Chunking for Securities Financing Daily Reports
+meta_title: FastGPT Document Chunking for Securities Financing Daily
+meta_description: Production-grade FastGPT architecture guide for securities financing daily report parsing, chunking trade-offs, three-state indexing.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Securities Financing Daily Reports on FastGPT, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Securities Financing Daily Reports

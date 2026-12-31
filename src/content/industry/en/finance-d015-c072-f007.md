@@ -4,11 +4,12 @@ slug: /en/industry/finance-d015-c072-f007
 page_type: Industry scenario page
 article_section: Risk Control and Credit Document Review
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Credit Application Risk Control
-meta_description: Workflow Orchestration for Credit Application Risk Control
+meta_title: FastGPT Workflow Orchestration for Credit Application Risk
+meta_description: Production-grade FastGPT workflow design for credit risk control, covering cross-page document parsing, identity standardization, time alignment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Credit Application Risk Control, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Credit Application Risk Control

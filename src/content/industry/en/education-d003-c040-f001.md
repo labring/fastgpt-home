@@ -3,10 +3,11 @@ title: HTTP Integrations for New Employee Onboarding and Training: Handle Questi
 slug: /en/industry/education-d003-c040-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | HTTP | Intake
-meta_description: Employee Onboarding: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Onboarding Q&A: HTTP Interface Architecture
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Q&A Intake and Missing-Item Follow-Up, FastGPT HTTP API Integration, variables, Authorization, enterprise RAG
 ---
 
 # HTTP Integrations for New Employee Onboarding and Training: Handle Questions and Collect Missing Information

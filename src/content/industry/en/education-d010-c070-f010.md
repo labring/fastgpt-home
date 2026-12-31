@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Academic Journal Business Partnersh
 slug: /en/industry/education-d010-c070-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Citations | Operations
-meta_description: Journal Partnerships: review citations for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Journal Operations Handover
+meta_description: Engineering guide for FastGPT citation provenance in academic journal cooperative operations: cross-source field conflicts, quoteList and similarity.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Cooperative Operations, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Academic Journal Business Partnerships: Coordinate Operations and Application Handover

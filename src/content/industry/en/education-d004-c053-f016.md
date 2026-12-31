@@ -3,10 +3,11 @@ title: Forms and User Interaction for College Admissions Health Examination Orga
 slug: /en/industry/education-d004-c053-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Forms | Handover
-meta_description: Admissions Health Exams: review forms for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Nodes for Admissions Physical Exam Workflows
+meta_description: Heterogeneous exam-form fields, FastGPT formInput suspension and resume semantics, variables handover boundaries, and negative-sample regression gates.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Admissions Physical Examinations, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for College Admissions Health Examination Organization: Draft Materials and Hand Over Responsibilities

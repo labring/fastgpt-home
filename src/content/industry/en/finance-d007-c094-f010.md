@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c094-f010
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Refinery Yield Rates
-meta_description: Database and Operations for Refinery Yield Rates
+meta_title: FastGPT for Refinery Yield: Data, Storage, Ops Guide
+meta_description: Production FastGPT architecture for refinery yield reporting: source field mismatch, MongoDB/pgvector/Redis boundaries, verification baselines.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Refinery Yield Reporting, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for Refinery Yield Rates

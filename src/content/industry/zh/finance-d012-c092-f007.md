@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c092-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 消费电子营销内容的工作流编排
-meta_description: 消费电子营销内容的工作流编排：消费电子营销内容的工作流编排，涵盖配置与验证建议。
-keywords: 消费电子、营销内容与获客、工作流编排
+meta_title: 消费电子营销内容获客：FastGPT工作流编排
+meta_description: 围绕供应链报价、规格书、电商周报、专利与行业报告的型号口径冲突，拆解FastGPT工作流变量契约、交互挂起与分支路由权衡，并给出日志排障及回归验证方法。
+keywords: FastGPT, 消费电子, 营销内容与获客, FastGPT工作流编排, variables, nodeId
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

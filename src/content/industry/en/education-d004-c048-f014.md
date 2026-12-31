@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Sino-Foreign Education Establishm
 slug: /en/industry/education-d004-c048-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Model Setup | Handover
-meta_description: Joint Education: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Configuration for Sino-Foreign Cooperative
+meta_description: Engineering guide for FastGPT model configuration in Sino-foreign education institution applications and annual reports: cross-source field conflicts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Institution Applications, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Sino-Foreign Education Establishment and Annual Reports: Draft Materials and Hand Over Responsibilities

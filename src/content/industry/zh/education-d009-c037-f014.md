@@ -3,10 +3,11 @@ title: 职业培训补贴申领的多语资料与术语处理：模型接入与�
 slug: /zh/industry/education-d009-c037-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 职业培训补贴申领｜模型配置·多语术语
-meta_description: 围绕职业培训补贴申领的多语资料与术语处理，说明模型接入与配置的配置前提与核对动作，结合培训开班备案、签到记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业培训补贴申领多语资料术语处理：FastGPT模型接入配置
+meta_description: 聚焦开班备案、签到记录与补贴申请表的多语术语处理，剖析FastGPT五类模型绑定、上下文窗口与计费核算的配置权衡，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业培训补贴申领, 多语资料与术语处理, FastGPT模型接入配置, maxContext, quoteMaxToken
 ---
 
 # 职业培训补贴申领的多语资料与术语处理：模型接入与配置

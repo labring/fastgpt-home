@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Initial Review of Academic Journal Sub
 slug: /en/industry/education-d001-c066-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Reranking | Evidence
-meta_description: Journal Submissions: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Reranking for Journal Pre-Screening Evidence
+meta_description: Field conflicts across submission, author, and plagiarism records break pre-screening evidence queries. FastGPT hybrid recall, Cross-Encoder reranking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Journal Pre-Screening Evidence Queries, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Initial Review of Academic Journal Submissions: Find Supporting Evidence

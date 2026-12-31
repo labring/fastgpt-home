@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c049-f005
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering
-meta_description: Multi-turn Dialogue and Prompt Engineering for Infrastructure Construction Marketing Content
+meta_title: FastGPT Architecture Guide for Construction Engineering
+meta_description: Production FastGPT architecture for construction marketing: resolve document conflicts, configure memory windows, enforce variable boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Construction Engineering Marketing Conversations, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Infrastructure Construction Marketing Content

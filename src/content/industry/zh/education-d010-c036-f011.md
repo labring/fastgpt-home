@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的部署运维与应用�
 slug: /zh/industry/education-d010-c036-f011
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜部署连接·运维交接
-meta_description: 围绕专业技术人员职业资格考试报名审核的部署运维与应用交接，说明数据库与运维的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：数据库运维实操
+meta_description: 聚焦报名表、学历证明与工作年限证明的跨库核对，剖析FastGPTMONGODB_URI与PG_URL连接池耗尽、审计日志共库膨胀及备份时间点一致性风险，给出日志报文定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 部署运维与应用交接, FastGPT数据库运维, DB_MAX_LINK, vectorRecallConcurrency
 ---
 
 # 专业技术人员职业资格考试报名审核的部署运维与应用交接：数据库

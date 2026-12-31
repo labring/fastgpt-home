@@ -3,10 +3,11 @@ title: 继续教育学时认定的资料版本与变更维护：文档解析与�
 slug: /zh/industry/education-d005-c038-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 继续教育学时认定｜文档解析·版本维护
-meta_description: 围绕继续教育学时认定的资料版本与变更维护，说明文档解析与分块的配置前提与核对动作，结合课程备案表、学习证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 继续教育学时认定资料版本变更维护：FastGPT文档解析分块
+meta_description: 聚焦课程备案表与学时认定表跨页表头、扫描印章等非标解析，剖析FastGPTchunkSize与chunkSplitter切分博弈及parsed到indexed三态流转。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 继续教育学时认定, 资料版本与变更维护, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 继续教育学时认定的资料版本与变更维护：文档解析与分块

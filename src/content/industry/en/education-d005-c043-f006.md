@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Training Provider Admissions and Inqui
 slug: /en/industry/education-d005-c043-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Training Admissions | Automation | Versions
-meta_description: Training Admissions: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Scheduled Workflows for Versioned Enrollment Inquiry
+meta_description: Engineering guide for FastGPT scheduled batch pipelines: business-window cursors, forced toolChoice convergence, idempotent write-back, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Versioned Enrollment Inquiry Data and Scheduled, FastGPT Scheduled Workflows, toolChoice, variables, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Training Provider Admissions and Inquiry Follow-Up: Maintain Document Versions and Changes

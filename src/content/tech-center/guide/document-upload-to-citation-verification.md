@@ -4,11 +4,12 @@ slug: /zh/guide/document-upload-to-citation-verification
 page_type: hub
 source: https://doc.fastgpt.cn/guide/build/workflow/nodes/dataset_search
 source_type: 深度场景内容
-meta_title: 企业文档问答配置入口：上传解析到引用核验
-meta_description: 企业文档问答按材料形态分流：PDF版式文件走知识库导入与分段索引，Word可编辑材料走字段抽取与接口校验；检索结果统一收敛为引用数组，答案区展示命中片段、来源名称与可核对定位信息。
+meta_title: FastGPT企业文档问答配置入口：上传解析到引用核验
+meta_description: 梳理FastGPT企业文档问答全链路配置入口，按PDF版式导入分段索引与Word字段抽取分流，检索结果收敛为quoteList引用数组并提供分块阅读器原文定位核验。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-hub-03","article_id":"W22-hub-03-zh","language":"zh","content_type":"hub","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"document-upload-to-citation-verification","source_file":"聚合导航-W22/中文/W22-hub-03-zh.md","sha256":"ab2a773a2dfb242bf66ad8bb247c9e1771e0d5ccaa365ed5476a600cbfae304c","meta_title":"企业文档问答配置入口：上传解析到引用核验","meta_description":"企业文档问答按材料形态分流：PDF版式文件走知识库导入与分段索引，Word可编辑材料走字段抽取与接口校验；检索结果统一收敛为引用数组，答案区展示命中片段、来源名称与可核对定位信息。"},"editorial_notes":["**来源说明**：本文《企业文档问答从文件上传解析到原文引用核验的配置入口》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 企业文档问答, PDF上传解析, chunkSize分段索引, quoteList引用核验, AI知识库搭建
 ---
 
 # 企业文档问答从文件上传解析到原文引用核验的配置入口

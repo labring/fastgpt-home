@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Technical College Program Management: Handle
 slug: /en/industry/education-d009-c032-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Retrieval | Multilingual
-meta_description: Technical Colleges: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RAG Retrieval for Technical School Academic
+meta_description: Covers FastGPT rag retrieval for Technical School Academic Management, detailing searchMode constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Technical School Academic Management, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Technical College Program Management: Handle Multilingual Materials and Terminology

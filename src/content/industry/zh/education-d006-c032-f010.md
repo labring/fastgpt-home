@@ -3,10 +3,11 @@ title: 技工院校学制教育管理的进度记录与统计核对：引用来�
 slug: /zh/industry/education-d006-c032-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 技工院校学制教育管理｜引用溯源·进度核对
-meta_description: 围绕技工院校学制教育管理的进度记录与统计核对，说明引用来源与溯源的配置前提与核对动作，结合学籍注册表、教学计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 技工院校学制教育管理进度记录统计核对：FastGPT引用溯源
+meta_description: 针对技工院校学籍注册、教学计划与技能训练记录跨表核对痛点，剖析FastGPT检索节点quoteList与quoteMaxToken参数权衡，给出空引用阻断与日志排障验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 技工院校学制教育管理, 进度记录与统计核对, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 技工院校学制教育管理的进度记录与统计核对：引用来源与溯源

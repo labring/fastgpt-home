@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c013-f007
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Insurance Financing Daily Reports
-meta_description: Workflow Orchestration for Insurance Financing Daily Reports
+meta_title: FastGPT Workflow Orchestration for Insurance Financing
+meta_description: Production-grade FastGPT architecture for insurance financing daily reports, covering cross-document field conflict boundaries, DAG execution constraints.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Insurance Financing Daily Reports, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Insurance Financing Daily Reports

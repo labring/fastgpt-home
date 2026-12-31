@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d002-c081-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 模型分配一体化 AI 平台的数据库与运维
-meta_description: 模型分配一体化 AI 平台的数据库与运维：模型分配一体化 AI 平台的数据库与运维，涵盖配置与验证建议
-keywords: 模型分配、一体化 AI 平台与多应用编排、数据库与运维
+meta_title: FastGPT模型分配：一体化 AI数据库运维
+meta_description: 围绕模型元数据、应用配置、规则变更单与实时流量报表的字段冲突，解析FastGPTMongoDB、pgvector、Redis连接池权衡、备份一致性及日志排障回归。
+keywords: FastGPT, 模型分配, 一体化 AI 平台与多应用编排, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

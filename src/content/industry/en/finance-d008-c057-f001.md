@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c057-f001
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Small Home
-meta_description: HTTP Interfaces and External Systems for Small Home Appliance Smart Due Diligence Reports
+meta_title: FastGPT HTTP Node Architecture for Small Home Appliance
+meta_description: Production-grade FastGPT workflow architecture for small home appliance due diligence, covering multi-source data reconciliation, HTTP node boundary.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Small Home Appliance Due Diligence Report Automation, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Small Home Appliance Smart Due Diligence Reports

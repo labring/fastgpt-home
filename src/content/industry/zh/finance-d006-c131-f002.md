@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c131-f002
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 装修装饰投研知识库建设的上下文与 token
-meta_description: 装修装饰投研知识库建设的上下文与 token：装修装饰投研知识库建设的上下文与 token，涵盖配置与验证建议
-keywords: 装修装饰、投研知识库建设与治理、上下文与 token
+meta_title: 装修装饰投研知识库建设治理：FastGPT上下文与Token
+meta_description: 围绕招投标公告、施工日志、报价库与结算台账冲突，拆解FastGPT引用预算、历史消息与回复长度的截断边界，并给出日志核验与回归方法。
+keywords: FastGPT, 装修装饰, 投研知识库建设与治理, FastGPT上下文与Token, messages, maxContext
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

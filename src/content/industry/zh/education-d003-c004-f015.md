@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的问答受理与缺项补问：知识库检�
 slug: /zh/industry/education-d003-c004-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜知识检索·缺项补问
-meta_description: 围绕幼儿园家园共育沟通的问答受理与缺项补问，说明知识库检索与召回的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园家园共育沟通问答受理缺项补问：FastGPT知识库召回
+meta_description: 针对家园联系册与家长反馈表的多源冲突，剖析FastGPT混合检索中searchMode、similarity与quoteMaxToken的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 问答受理与缺项补问, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 幼儿园家园共育沟通的问答受理与缺项补问：知识库检索与召回

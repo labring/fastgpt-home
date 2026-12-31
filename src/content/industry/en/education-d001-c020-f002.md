@@ -3,10 +3,11 @@ title: Context and Token Budgets for Grade Entry and Credit Recognition: Find Su
 slug: /en/industry/education-d001-c020-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Context & Tokens | Evidence
-meta_description: Grades and Credits: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context & Token for Grade Entry Queries
+meta_description: Engineering guide for FastGPT context and token parameters in grade entry and credit recognition: heterogeneous document noise, parameter trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition Queries, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Grade Entry and Credit Recognition: Find Supporting Evidence

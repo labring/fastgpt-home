@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c124-f003
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 自动化设备收益率的分享与嵌入
-meta_description: 自动化设备收益率的分享与嵌入：自动化设备收益率的分享与嵌入，涵盖配置与验证建议。
-keywords: 自动化设备、收益率与行情日报播报、分享与嵌入
+meta_title: 自动化设备收益率行情日报播报：FastGPT分享与嵌入
+meta_description: 围绕自动化设备收益率与行情日报播报核心单据与跨表冲突，剖析FastGPT在shareId与customUid上的约束权衡，给出运行日志定位与上线回归核验路径。
+keywords: FastGPT, 自动化设备, 收益率与行情日报播报, FastGPT分享与嵌入, shareId, customUid
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

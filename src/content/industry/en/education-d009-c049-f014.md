@@ -3,10 +3,11 @@ title: Model Integration and Configuration for International Student Admissions 
 slug: /en/industry/education-d009-c049-f014
 page_type: 行业问题页
 application_area: education
-meta_title: International Students | Model Setup | Multilingual
-meta_description: International Students: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Gateway for Multilingual Student Records
+meta_description: FastGPT model gateway configuration for multilingual admissions documents: channel binding, vector index rebuilds, rerank token limits, toolChoice extraction.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual International Student Admissions and Enrollment Recor, FastGPT Model Configuration, maxContext, pricing.tiers, enterprise RAG
 ---
 
 # Model Integration and Configuration for International Student Admissions and Enrollment Records: Handle Multilingual Materials and Terminology

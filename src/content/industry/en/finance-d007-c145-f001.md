@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c145-f001
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Communication
-meta_description: HTTP Interfaces and External Systems for Communication Equipment Yield Reporting
+meta_title: FastGPT HTTP Integration Architecture for Telecom
+meta_description: Production-grade FastGPT workflow architecture for telecom equipment yield reporting: covers OCR field conflict resolution, HTTP node permission.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Telecom Equipment Yield Reporting Pipelines, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Communication Equipment Yield Reporting

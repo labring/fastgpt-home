@@ -3,10 +3,11 @@ title: 职业院校技能竞赛组织的进度记录与统计核对：HTTP 接�
 slug: /zh/industry/education-d006-c033-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校技能竞赛组织｜接口调用·进度核对
-meta_description: 围绕职业院校技能竞赛组织的进度记录与统计核对，说明HTTP 接口与外部系统的配置前提与核对动作，结合竞赛规程、报名表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校技能竞赛：HTTP接口集成实操
+meta_description: 聚焦竞赛规程与成绩确认单跨源核对，拆解FastGPTHTTP节点变量绑定、假成功识别与分页幂等，给出日志定位与回归验证路径，给出variables与responseData工程实操闭环。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校技能竞赛组织, 进度记录与统计核对, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 职业院校技能竞赛组织的进度记录与统计核对：HTTP 接口

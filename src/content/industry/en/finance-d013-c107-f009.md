@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c107-f009
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Citing Sources and Traceability for Power Financing Daily
-meta_description: Citing Sources and Traceability for Power Financing Daily Reports
+meta_title: FastGPT Citation Traceability for Power Finance Daily
+meta_description: Production engineering guide for FastGPT citation traceability across heterogeneous power grid, trading, and policy data sources, covering retrieval node.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Power Finance Daily Reports, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citing Sources and Traceability for Power Financing Daily Reports

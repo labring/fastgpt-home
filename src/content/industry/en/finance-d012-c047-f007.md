@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c047-f007
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Large State-owned Bank Marketing
-meta_description: Workflow Orchestration for Large State-owned Bank Marketing Content: covering configuration and validation guidance.
+meta_title: FastGPT Workflow Guide for Bank Marketing Content Compliance
+meta_description: Production-grade FastGPT workflow architecture for state-owned bank marketing content: resolve regulatory data conflicts, enforce DAG node contracts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, State-Owned Bank Marketing Content Production, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Large State-owned Bank Marketing Content

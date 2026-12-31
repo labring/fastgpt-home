@@ -3,10 +3,11 @@ title: Scheduled Tasks and Automation for Self-Study Exam Records and Graduation
 slug: /en/industry/education-d005-c054-f006
 page_type: 行业问题页
 application_area: education
-meta_title: Self-Study Exams | Automation | Versions
-meta_description: Self-Study Exams: review automation for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT: Scheduled Batch Workflows for Graduation Audits
+meta_description: FastGPT orchestrates scheduled batch workflows for self-taught exam records, addressing cross-database timing gaps, idempotent reruns, and versioned rule.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Self-Taught Examination Records, FastGPT Scheduled Workflows, variables, responseData, enterprise RAG
 ---
 
 # Scheduled Tasks and Automation for Self-Study Exam Records and Graduation Review: Maintain Document Versions and Changes

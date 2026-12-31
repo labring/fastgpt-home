@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Foreign Teacher Recruitment and
 slug: /en/industry/education-d005-c050-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Chat Records | Versions
-meta_description: Foreign Teachers: review chat records for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs: Contract & Course Scheduling Fidelity
+meta_description: Engineering guide for FastGPT audit logs in foreign teacher contracts: chatId pagination, detail snapshots, MONGODB_URI isolation, and runtime verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Teacher Contracts and Course Scheduling, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Foreign Teacher Recruitment and Course Scheduling: Maintain Document Versions and Changes

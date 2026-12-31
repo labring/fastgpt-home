@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的资料版本与变更维护：向量�
 slug: /zh/industry/education-d005-c068-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜向量索引·版本维护
-meta_description: 围绕期刊三审三校与编校质量的资料版本与变更维护，说明向量模型与索引的配置前提与核对动作，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT期刊三审三校与编校质量：资料版本变更向量索引
+meta_description: 针对三审单、校样与付印清样跨单据核对，剖析FastGPT分块粒度与多向量映射权衡，揭示重建索引窗口期盲区及语义坍缩排障路径，详解向量模型与索引参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 资料版本与变更维护, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 期刊三审三校与编校质量的资料版本与变更维护：向量模型与索引

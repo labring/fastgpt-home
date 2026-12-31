@@ -3,10 +3,11 @@ title: 职业培训补贴申领的授权访问与对外服务：分享与嵌入
 slug: /zh/industry/education-d008-c037-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 职业培训补贴申领｜分享嵌入·授权访问
-meta_description: 围绕职业培训补贴申领的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合培训开班备案、签到记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业培训补贴申领授权访问对外服务：FastGPT分享与嵌入
+meta_description: 聚焦开班备案、签到记录与补贴申请表的跨表核验，剖析FastGPT免登录分享中shareId与customUid的鉴权边界、QPM限流与原文暴露风险，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业培训补贴申领, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 职业培训补贴申领的授权访问与对外服务：分享与嵌入

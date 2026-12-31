@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c119-f002
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Context and Token for Integrated Services Investment
-meta_description: Context and Token for Integrated Services Investment Research Knowledge Base Construction
+meta_title: Context and Token Governance for FastGPT-Powered
+meta_description: Covers unstructured research document parsing, FastGPT token budget trade-offs, pre-deployment validation matrices, and runtime troubleshooting.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, FastGPT-Powered Integrated Research Investment Knowledge Bases, FastGPT Context & Token Budget, quoteMaxToken, messages, enterprise RAG
 ---
 
 # Context and Token for Integrated Services Investment Research Knowledge Base Construction

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c134-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Condiment Yield Rates
-meta_description: Workflow Orchestration for Condiment Yield Rates
+meta_title: FastGPT Workflow Guide for Condiment Yield Rate Reporting
+meta_description: Production-grade FastGPT architecture guide for multi-source condiment yield rate workflows, covering field conflict mitigation, DAG node contracts.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Condiment Sector Yield Rate Reporting, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Condiment Yield Rates

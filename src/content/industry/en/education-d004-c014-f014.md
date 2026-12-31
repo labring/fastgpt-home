@@ -3,10 +3,11 @@ title: Model Integration and Configuration for School Moral Education and Class 
 slug: /en/industry/education-d004-c014-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Model Setup | Handover
-meta_description: Pastoral Education: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Moral Education Documents
+meta_description: Engineering guide for FastGPT model binding in moral education: cross-table field conflicts, five model roles, parameter constraints, channel mapping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Moral Education and Class Advisor Handover, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for School Moral Education and Class Teacher Work: Draft Materials and Hand Over Responsibilities

@@ -3,10 +3,11 @@ title: Vector Models and Indexes for School Teacher Training Credits: Maintain D
 slug: /en/industry/education-d005-c013-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Vector Indexes | Versions
-meta_description: Teacher Credits: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Teacher Credit Documents
+meta_description: Field conflicts across credit documents, token granularity trade-offs, and runtime verification of FastGPT vector model switches, index rebuilds.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Credit Document Versioning and Index Maintenance in, FastGPT Vector Indexing, defaultToken, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexes for School Teacher Training Credits: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的授权访问与对外服务：工作�
 slug: /zh/industry/education-d008-c050-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜工作流·授权访问
-meta_description: 围绕外籍教师聘任与课程安排的授权访问与对外服务，说明工作流编排的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT外籍教师聘任与课程安排：授权访问对外工作流编排
+meta_description: 聚焦外籍教师聘任与课程安排中的多源单据核验与工作流编排，剖析FastGPT的DAG调度、交互节点状态持久化与variables类型契约，给出日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 授权访问与对外服务, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 外籍教师聘任与课程安排的授权访问与对外服务：工作流编排

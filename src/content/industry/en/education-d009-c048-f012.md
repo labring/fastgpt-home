@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Sino-Foreign Education Establishment an
 slug: /en/industry/education-d009-c048-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Joint Education | Parsing | Multilingual
-meta_description: Joint Education: review parsing for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Chunking for Cooperative Education Dossiers
+meta_description: Covers FastGPT document chunking in enterprise workloads, detailing indexing constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Sino-Foreign Cooperative Education Institution Establishment, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Sino-Foreign Education Establishment and Annual Reports: Handle Multilingual Materials and Terminology

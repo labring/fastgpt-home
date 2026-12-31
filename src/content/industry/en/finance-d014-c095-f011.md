@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c095-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Heating Industry
-meta_description: Document Parsing and Chunking for Heating Industry Financial Report Analysis
+meta_title: FastGPT Chunking for Heating Financial Report RAG Workflows
+meta_description: Production guide for FastGPT document parsing, chunking tradeoffs, index state semantics, and runtime verification for district heating financial report.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, District Heating Financial Report Analysis, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Heating Industry Financial Report Analysis

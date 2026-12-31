@@ -3,10 +3,11 @@ title: Context and Token Budgets for School Safety Inspections and Incident Repo
 slug: /en/industry/education-d002-c016-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Context & Tokens | Checks
-meta_description: Campus Safety: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Assembly for Safety Document Reconciliation
+meta_description: Field conflicts across heterogeneous safety documents, quote budget and generation limits in FastGPT context assembly, plus log-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Hazard Reconciliation and Campus Incident, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for School Safety Inspections and Incident Reporting: Compare Documents and Locate Differences

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c007-f006
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 乳制品投研知识库建设的对话日志与审计
-meta_description: 乳制品投研知识库建设的对话日志与审计：乳制品投研知识库建设的对话日志与审计，涵盖配置与验证建议
-keywords: 乳制品、投研知识库建设与治理、对话日志与审计
+meta_title: 乳制品投研知识库建设治理：FastGPT对话日志审计
+meta_description: 围绕产销月报、乳企财报、质检报告与零售监测的字段冲突，拆解FastGPT对话审计分页、引用溯源及独立日志库权衡，给出报文核验与回归方法。
+keywords: FastGPT, 乳制品, 投研知识库建设与治理, FastGPT对话日志审计, chatId, pageSize
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

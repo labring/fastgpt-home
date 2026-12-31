@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c050-3
 page_type: 行业作业环节页
 article_section: 保险
 is_part_of: FastGPT 技术中心
-meta_title: 责任保险承保与理赔的协调诉讼/和解并核算保险责任范围：哪一部分能交给系统
-meta_description: 责任保险承保与理赔的协调诉讼/和解并核算保险责任范围：哪一部分能交给系统：责任保险承保与理赔的协调诉讼/和解并核算保险责任范围：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 责任保险承保与理赔、保险、环节3
+meta_title: FastGPT责任保险承保与理赔：协调诉讼/和工作流编排
+meta_description: 针对责任险保单特别约定冲突、索赔函金额单位混用、和解协议大小写不一致等脏数据，拆解FastGPT工作流在交互挂起、变量契约与分支路由上的工程权衡，给出日志核验与回归验证路径。
+keywords: FastGPT, 责任保险承保与理赔, 协调诉讼/和解并核算保险责任范围, FastGPT工作流编排, formInputResult, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

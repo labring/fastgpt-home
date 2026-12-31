@@ -3,10 +3,11 @@ title: 幼儿园卫生保健与膳食管理的进度记录与统计核对：工�
 slug: /zh/industry/education-d006-c003-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园卫生保健与膳食管理｜工作流·进度核对
-meta_description: 围绕幼儿园卫生保健与膳食管理的进度记录与统计核对，说明工作流编排的配置前提与核对动作，结合膳食食谱、食品留样记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园卫生保健与：工作流编排实操
+meta_description: 针对幼儿园保健医与食堂管理员，拆解膳食留样、消毒台账、缺勤病因统计中的跨表冲突与脏数据，用FastGPT工作流编排实现确定性路由与人工复核，并给出日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园卫生保健与膳食管理, 进度记录与统计核对, FastGPT工作流编排, responseData, selectResult
 ---
 
 # 幼儿园卫生保健与膳食管理的进度记录与统计核对：工作流编排

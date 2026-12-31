@@ -4,11 +4,12 @@ slug: /en/industry/finance-d010-c116-f004
 page_type: Industry scenario page
 article_section: Bidding and Tender Reports
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Competitor Quote Bidding
-meta_description: Vector Models and Indexing for Competitor Quote Bidding Reports
+meta_title: FastGPT Vector Indexing for Competitive Bid Pricing
+meta_description: Production architecture guidance for FastGPT vector retrieval over competitive bid documents, covering semantic fragmentation risks, index consistency.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Competitive Bid Pricing Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Competitor Quote Bidding Reports

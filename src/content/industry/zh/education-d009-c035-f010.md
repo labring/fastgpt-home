@@ -3,10 +3,11 @@ title: 企业自主技能人才评价的多语资料与术语处理：引用来�
 slug: /zh/industry/education-d009-c035-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 企业自主技能人才评价｜引用溯源·多语术语
-meta_description: 围绕企业自主技能人才评价的多语资料与术语处理，说明引用来源与溯源的配置前提与核对动作，结合企业评价备案表、评价规范确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业自主技能评价多语溯源：FastGPT引用数组与参数权衡
+meta_description: 针对企业评价备案表与岗位能力指标转换中的跨表冲突，剖析FastGPT检索节点quoteList输出与quoteMaxToken裁剪的制约关系。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业自主技能人才评价, 多语资料与术语处理, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 企业自主技能人才评价的多语资料与术语处理：引用来源与溯源

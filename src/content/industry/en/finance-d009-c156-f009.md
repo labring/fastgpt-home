@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c156-f009
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Attribution for Black Goods Research
-meta_description: Citation Source and Attribution for Black Goods Research Report Retrieval
+meta_title: FastGPT Citation Traceability for Black Appliance Research
+meta_description: Production FastGPT architecture guide for black appliance research retrieval, covering heterogeneous document field conflicts, citation array output.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Black Appliance Equity Research Retrieval, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Attribution for Black Goods Research Report Retrieval

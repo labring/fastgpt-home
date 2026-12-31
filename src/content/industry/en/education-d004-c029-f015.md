@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational College Curriculum Planning: Draf
 slug: /en/industry/education-d004-c029-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Retrieval | Handover
-meta_description: Vocational Curricula: review retrieval for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for Talent-Plan Drafting
+meta_description: Field conflicts across heterogeneous talent-plan documents, FastGPT retrieval parameter trade-offs, and log-driven regression verification for recall.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Talent-Development Plan Drafting and Responsibility Han, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational College Curriculum Planning: Draft Materials and Hand Over Responsibilities

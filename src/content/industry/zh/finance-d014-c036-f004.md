@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c036-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 半导体财报分析的向量模型与索引
-meta_description: 半导体财报分析的向量模型与索引：半导体财报分析的向量模型与索引，涵盖配置与验证建议
-keywords: 半导体、财报分析与报告生成、向量模型与索引
+meta_title: 半导体财报分析报告生成：FastGPT向量索引
+meta_description: 聚焦工艺规范、EDA网表、供需报告与券商研报的非标冲突，拆解FastGPT分块参数、双库映射与模型切换盲区，给出日志核验与回归方法。
+keywords: FastGPT, 半导体, 财报分析与报告生成, FastGPT向量索引, MILVUS_ADDRESS, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

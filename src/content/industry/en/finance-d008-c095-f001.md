@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c095-f001
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Thermal
-meta_description: HTTP Interfaces and External Systems for Thermal Intelligent Due Diligence Reports
+meta_title: FastGPT HTTP API Integration for District Heating
+meta_description: Production-grade FastGPT HTTP node architecture for district heating due diligence, covering heterogeneous source data conflicts, private deployment.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, District Heating Due Diligence Report Integration, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Thermal Intelligent Due Diligence Reports

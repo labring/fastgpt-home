@@ -4,11 +4,12 @@ slug: /en/industry/finance-d010-c063-f008
 page_type: Industry scenario page
 article_section: Bidding and Tender Reports
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Failed Bid Tender and Bidding
-meta_description: Tool Calling and Plugins for Failed Bid Tender and Bidding Reports
+meta_title: FastGPT Tool Calling for Rejected Bid Tender Workflows
+meta_description: Production-grade FastGPT architecture guide for rejected bid tender workflows, covering heterogeneous input boundaries, functionCall trigger chains.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Rejected Bid Tender Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Failed Bid Tender and Bidding Reports

@@ -3,10 +3,11 @@ title: Workflow Orchestration for Research Project Annual Progress and Acceptanc
 slug: /en/industry/education-d009-c060-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Workflows | Multilingual
-meta_description: Research Progress: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Grant Acceptance Data
+meta_description: FastGPT field conflicts in heterogeneous acceptance documents, DAG suspension and variables type contracts, node-level verification matrices, and log-driven checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Grant Progress and Acceptance Materials, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Research Project Annual Progress and Acceptance: Handle Multilingual Materials and Terminology

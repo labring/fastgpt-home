@@ -3,10 +3,11 @@ title: 幼儿园游戏活动组织的材料起草与责任交接：模型接入�
 slug: /zh/industry/education-d004-c002-f014
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园游戏活动组织｜模型配置·起草交接
-meta_description: 围绕幼儿园游戏活动组织的材料起草与责任交接，说明模型接入与配置的配置前提与核对动作，结合游戏观察记录、区域活动计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园游戏活动组织：材料起草责任模型接入配置
+meta_description: 聚焦游戏观察记录与区域活动计划跨单据冲突，剖析FastGPT五类模型绑定、maxContext与toolChoice权衡，给出日志报文排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园游戏活动组织, 材料起草与责任交接, FastGPT模型接入配置, maxContext, quoteMaxToken
 ---
 
 # 幼儿园游戏活动组织的材料起草与责任交接：模型接入与配置

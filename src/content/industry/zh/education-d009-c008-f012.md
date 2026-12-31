@@ -3,10 +3,11 @@ title: 中小学招生入学组织的多语资料与术语处理：文档解析�
 slug: /zh/industry/education-d009-c008-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学招生入学组织｜文档解析·多语术语
-meta_description: 围绕中小学招生入学组织的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合招生方案、报名材料清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学招生多语资料解析与分块：FastGPT参数调优与排障
+meta_description: 聚焦招生方案与录取名单跨页表格、扫描印章PDF的解析分块难题，拆解FastGPTchunkSize与chunkSplitter在表头数值割裂与实体权重稀释间的博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学招生入学组织, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 中小学招生入学组织的多语资料与术语处理：文档解析与分块

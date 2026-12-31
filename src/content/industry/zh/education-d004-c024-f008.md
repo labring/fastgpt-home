@@ -3,10 +3,11 @@ title: 研究生招生复试录取的材料起草与责任交接：工作流编�
 slug: /zh/industry/education-d004-c024-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 研究生招生复试录取｜工作流·起草交接
-meta_description: 围绕研究生招生复试录取的材料起草与责任交接，说明工作流编排的配置前提与核对动作，结合复试方案、考生成绩表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 研究生招生复试录取材料起草责任交接：FastGPT工作流编排
+meta_description: 聚焦复试方案、成绩表、调剂名单与拟录取公示的跨表冲突，拆解FastGPT工作流编排中variables类型契约，详解工作流编排参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 研究生招生复试录取, 材料起草与责任交接, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 研究生招生复试录取的材料起草与责任交接：工作流编排

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c025-f011
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Rural Commercial Bank
-meta_description: Document Parsing and Chunking for Rural Commercial Bank Intelligent Due Diligence Reports
+meta_title: FastGPT Parsing and Chunking for Bank Due Diligence Reports
+meta_description: Heterogeneous bank documents demand strict chunking and state-machine control in FastGPT to prevent recall gaps, field conflicts, and stale policy retrieval.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Rural Commercial Bank Due Diligence Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Rural Commercial Bank Intelligent Due Diligence Reports

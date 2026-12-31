@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d002-c106-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 用量统计一体化 AI 平台的工具调用与插件
-meta_description: 用量统计一体化 AI 平台的工具调用与插件：用量统计一体化 AI 平台的工具调用与插件，涵盖配置与验证建议
-keywords: 用量统计、一体化 AI 平台与多应用编排、工具调用与插件
+meta_title: FastGPT用量统计：一体化 AI工具调用插件
+meta_description: 围绕API调用日志、资源日账单与对外对账单，解析字段异构、时间窗错位及重试差异，结合FastGPT工具必填约束、动态鉴权与沙盒边界给出排障核验路径。
+keywords: FastGPT, 用量统计, 一体化 AI 平台与多应用编排, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Training Provider Scheduling and Lesson
 slug: /en/industry/education-d009-c044-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Training Schedules | Parsing | Multilingual
-meta_description: Training Schedules: review parsing for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Parsing and Chunking for Academic Scheduling Records
+meta_description: Field conflicts across scheduling, attendance, and payroll documents, FastGPT parsing state transitions, chunk parameter bounds, and log-driven regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multi-Lingual Academic Scheduling Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Training Provider Scheduling and Lesson Records: Handle Multilingual Materials and Terminology

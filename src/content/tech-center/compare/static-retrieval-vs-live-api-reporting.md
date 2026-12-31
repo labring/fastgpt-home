@@ -4,11 +4,12 @@ slug: /zh/compare/static-retrieval-vs-live-api-reporting
 page_type: matrix
 source: https://doc.fastgpt.cn/guide/build/workflow/nodes/dataset_search
 source_type: 深度场景内容
-meta_title: 静态文档检索与实时接口查询分工对照
-meta_description: 报告生成工作流中，静态制度文档检索负责依据引用，实时业务接口查询提供事实数值，两者按资料来源分工，字段缺失、接口超时与检索为空分别走独立分支处理。
+meta_title: FastGPT静态制度检索与实时接口查询分工对照
+meta_description: 在FastGPT报告生成工作流中对照静态制度文档quoteList检索与实时业务HTTP接口responseData查询的职责分工，分别设置字段缺失、接口超时与空召回独立分支。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-matrix-05","article_id":"W22-matrix-05-zh","language":"zh","content_type":"matrix","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"static-retrieval-vs-live-api-reporting","source_file":"决策矩阵-W22/中文/W22-matrix-05-zh.md","sha256":"16202d99e777bca85c5eb2693ca7a1d43a8116f44e0f2151a486b7bda0543b88","meta_title":"静态文档检索与实时接口查询分工对照","meta_description":"报告生成工作流中，静态制度文档检索负责依据引用，实时业务接口查询提供事实数值，两者按资料来源分工，字段缺失、接口超时与检索为空分别走独立分支处理。"},"editorial_notes":["**来源说明**：本文《静态制度文档检索与实时业务接口查询在报告生成工作流中的分工对照》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 静态制度检索, 实时业务接口查询, 报告生成工作流, quoteList, HTTP请求节点
 ---
 
 # 静态制度文档检索与实时业务接口查询在报告生成工作流中的分工对照

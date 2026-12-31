@@ -3,10 +3,11 @@ title: Workflow Orchestration for Peer Review Organization: Trace Exceptions and
 slug: /en/industry/education-d007-c067-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Workflows | Review
-meta_description: Peer Review: review workflows for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Peer Review Anomaly Tracing Workflow Architecture
+meta_description: FastGPT field-level tracing across review invitations and expert opinions, DAG variables type contracts, interactive suspension constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Anomaly Tracing and Manual Adjudication, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Peer Review Organization: Trace Exceptions and Review Results

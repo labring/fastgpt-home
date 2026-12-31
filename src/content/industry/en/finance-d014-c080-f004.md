@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c080-f004
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Apparel and Home Textile
-meta_description: Vector Models and Indexing for Apparel and Home Textile Financial Report Analysis
+meta_title: FastGPT Vector Indexing for Apparel & Home Textiles
+meta_description: Production-grade FastGPT architecture guidance for apparel and home textiles financial RAG, covering dense vector semantic collapse, MongoDB and pgvector.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Apparel & Home Textiles Financial Report Analysis, FastGPT Vector Indexing, PG_URL, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Apparel and Home Textile Financial Report Analysis

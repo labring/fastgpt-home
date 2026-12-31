@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c028-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 动力煤财报分析的文档解析与分块
-meta_description: 动力煤财报分析的文档解析与分块：动力煤财报分析的文档解析与分块，涵盖配置与验证建议
-keywords: 动力煤、财报分析与报告生成、文档解析与分块
+meta_title: 动力煤财报分析报告生成：FastGPT文档解析分块
+meta_description: 聚焦秦皇岛现货报价、供需平衡表、港口库存与交割结算单，拆解跨页表头、口径冲突及印章遮挡，结合FastGPT分块参数与三态索引机制给出排障核验路径。
+keywords: FastGPT, 动力煤, 财报分析与报告生成, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

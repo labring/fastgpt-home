@@ -3,10 +3,11 @@ title: 中小学课程表与课后服务排课的异常追溯与人工复核：�
 slug: /zh/industry/education-d007-c010-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学课程表与课后服务排课｜引用溯源·异常追溯
-meta_description: 围绕中小学课程表与课后服务排课的异常追溯与人工复核，说明引用来源与溯源的配置前提与核对动作，结合总课表、教师任课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学排课异常追溯与人工复核：FastGPT引用溯源参数调优
+meta_description: 针对总课表、教师任课表与课后服务项目表的跨单据冲突，剖析FastGPT检索节点quoteList输出机制与quoteMaxToken、limit的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学课程表与课后服务排课, 异常追溯与人工复核, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 中小学课程表与课后服务排课的异常追溯与人工复核：引用溯源

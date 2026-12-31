@@ -3,10 +3,11 @@ title: 普通高考报名资格审核的部署运维与应用交接：对话日�
 slug: /zh/industry/education-d010-c051-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 普通高考报名资格审核｜会话记录·运维交接
-meta_description: 围绕普通高考报名资格审核的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合高考报名表、户籍学籍证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 高考报名资格审核对话日志审计：FastGPT部署运维交接要点
+meta_description: 聚焦高考报名资格审核中户籍学籍跨表冲突与随迁子女材料非标痛点，拆解FastGPT对话日志审计接口的chatId分页、total计量陷阱与MONGODB_URI共库I/O权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 普通高考报名资格审核, 部署运维与应用交接, FastGPT对话日志审计, chatId, responseChatItemId
 ---
 
 # 普通高考报名资格审核的部署运维与应用交接：对话日志与审计

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d003-c138-f011
 page_type: Industry scenario page
 article_section: Insurance Claim First-Level Review
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Insurance Claim Initial
-meta_description: Document Parsing and Chunking for Insurance Claim Initial Review of Expense Statements
+meta_title: FastGPT Document Chunking for Expense Claim Insurance
+meta_description: Production FastGPT architecture guide covering cross-page table alignment, seal occlusion, index state machine, chunk parameter trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Expense Claim Insurance First-Tier Review, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Insurance Claim Initial Review of Expense Statements

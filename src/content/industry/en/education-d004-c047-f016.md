@@ -3,10 +3,11 @@ title: Forms and User Interaction for Pre-Departure Training and Overseas Safety
 slug: /en/industry/education-d004-c047-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Forms | Handover
-meta_description: Study Abroad Safety: review forms for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms for Pre-Departure Training Handover
+meta_description: Field conflicts across consular notices, school guides, and contact forms; FastGPT formInput and userSelect trade-offs; state-machine recovery.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training and Overseas Safety Handover, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Pre-Departure Training and Overseas Safety: Draft Materials and Hand Over Responsibilities

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c028-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 动力煤财报分析的引用来源与溯源
-meta_description: 动力煤财报分析的引用来源与溯源：动力煤财报分析的引用来源与溯源，涵盖配置与验证建议
-keywords: 动力煤、财报分析与报告生成、引用来源与溯源
+meta_title: 动力煤财报分析报告生成：FastGPT引用溯源
+meta_description: 围绕秦皇岛现货报价、港口库存、供需平衡表与交割结算单，梳理跨页表头、口径错位及废止条款风险，结合FastGPT quoteList 与 quoteMaxToken 权衡建立可回实操闭环。
+keywords: FastGPT, 动力煤, 财报分析与报告生成, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

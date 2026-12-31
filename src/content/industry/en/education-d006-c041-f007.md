@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Corporate Compliance and Safety
 slug: /en/industry/education-d006-c041-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | Chat Records | Progress
-meta_description: Compliance Training: review chat records for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Conversation Logs for Compliance Training Audits
+meta_description: Cross-table conflicts in compliance training records, FastGPT chatId pagination limits, detail citation snapshots, shared MONGODB_URI I/O contention.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Training Progress Auditing with Conversation, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Corporate Compliance and Safety Training: Track Progress and Check Statistics

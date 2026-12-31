@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c074-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 教育服务投研知识库建设的向量模型与索引
-meta_description: 教育服务投研知识库建设的向量模型与索引：教育服务投研知识库建设的向量模型与索引，涵盖配置与验证建议
-keywords: 教育服务、投研知识库建设与治理、向量模型与索引
+meta_title: 教育服务投研知识库建设治理：FastGPT向量索引
+meta_description: 围绕政策多版本、研报跨页表格、课程师资异构编码等痛点，拆解FastGPT分块粒度、多向量映射与模型切换重建窗口，给出日志核验与回归路径。
+keywords: FastGPT, 教育服务, 投研知识库建设与治理, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

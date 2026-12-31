@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c056-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 家居用品智能尽调报告的引用来源与溯源
-meta_description: 家居用品智能尽调报告的引用来源与溯源：家居用品智能尽调报告的引用来源与溯源，涵盖配置与验证建议
-keywords: 家居用品、智能尽调报告、引用来源与溯源
+meta_title: 家居用品智能尽调报告：FastGPT引用溯源
+meta_description: 围绕协会报告、产品手册、电商台账与海关单据的字段冲突，拆解FastGPT引用数组、裁剪令牌与条数配比、空引用阻断及日志回归核验方法。
+keywords: FastGPT, 家居用品, 智能尽调报告, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

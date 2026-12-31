@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Peer Review Organization: Draft Mat
 slug: /en/industry/education-d004-c067-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Citations | Handover
-meta_description: Peer Review: review citations for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Peer Review Workflows
+meta_description: Covers FastGPT citation traceability for Peer Review Document Drafting, detailing quoteList constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Document Drafting, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Peer Review Organization: Draft Materials and Hand Over Responsibilities

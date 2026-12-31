@@ -3,10 +3,11 @@ title: 学位授予与证书信息报送的材料起草与责任交接：表单�
 slug: /zh/industry/education-d004-c026-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 学位授予与证书信息报送｜表单交互·起草交接
-meta_description: 围绕学位授予与证书信息报送的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合学位申请表、论文评阅书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学位授予材料表单交互设计：FastGPT工作流挂起与校验边界
+meta_description: 针对学位申请表与答辩决议跨表核对痛点，剖析FastGPT表单节点挂起恢复机制与formInputResult传递约束，给出代码沙盒正则校验与主数据查验的排障路径及回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学位授予与证书信息报送, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 学位授予与证书信息报送的材料起草与责任交接：表单与交互

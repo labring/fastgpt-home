@@ -3,10 +3,11 @@ title: Model Integration and Configuration for College Entrance Exam Application
 slug: /en/industry/education-d001-c051-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Model Setup | Evidence
-meta_description: Entrance Exam Eligibility: review model setup for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration and Configuration for Gaokao
+meta_description: Engineering guide for FastGPT model integration in Gaokao eligibility checks: heterogeneous document parsing, model role binding, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Gaokao Registration Eligibility Verification, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for College Entrance Exam Application Eligibility: Find Supporting Evidence

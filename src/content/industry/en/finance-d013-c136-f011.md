@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c136-f011
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Precious Metal Financing
-meta_description: Document Parsing and Chunking for Precious Metal Financing Daily Reports
+meta_title: FastGPT Document Chunking for Precious Metals Financing
+meta_description: Covers FastGPT document chunking in enterprise workloads, detailing indexing constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Precious Metals Financing Daily Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Precious Metal Financing Daily Reports

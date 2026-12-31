@@ -3,10 +3,11 @@ title: Workflow Orchestration for Enterprise Employee Skills Assessment: Maintai
 slug: /en/industry/education-d005-c035-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Workflows | Versions
-meta_description: Employee Skills: review workflows for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration: Enterprise Architecture Guid
+meta_description: Field conflicts and version skew across filing forms, evaluation specs, rosters, and result notices, with FastGPT DAG routing, node constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise skills-Evaluation Record Versioning, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Enterprise Employee Skills Assessment: Maintain Document Versions and Changes

@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Budget Adjustments and Reimbursemen
 slug: /en/industry/education-d010-c059-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Retrieval | Operations
-meta_description: Research Finance: review retrieval for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Grant Budget and Reimbursement Ops
+meta_description: Heterogeneous grant documents, retrieval parameter trade-offs, and runtime verification for FastGPT knowledge base recall in budget adjustment.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Grant Budget Adjustments and Reimbursement, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Budget Adjustments and Reimbursement: Coordinate Operations and Application Handover

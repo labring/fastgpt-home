@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的业务依据查询：知识库检索与召�
 slug: /zh/industry/education-d001-c011-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜知识检索·依据查询
-meta_description: 围绕中小学考试命题阅卷的业务依据查询，说明知识库检索与召回的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 中小学命题阅卷知识库检索召回：FastGPT参数调优与排障
+meta_description: 拆解双向细目表与评分细则检索中跨表字段冲突与扫描件脏数据，剖析FastGPTsearchMode、similarity与quoteMaxToken的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 业务依据查询, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 中小学考试命题阅卷的业务依据查询：知识库检索与召回

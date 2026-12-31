@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Vocational College Program Registration: Coor
 slug: /en/industry/education-d010-c028-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Upgrades | Operations
-meta_description: Vocational Programs: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Private Cluster Deployment and Upgrade: Baseline
+meta_description: Cross-table field conflicts, heterogeneous timing skew, and FastGPT private cluster upgrade mechanics: image alignment, migration trigger ordering.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Vocational College Program Registration: Coordinate Operations and Application Handover

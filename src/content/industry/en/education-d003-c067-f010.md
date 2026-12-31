@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Peer Review Organization: Handle Qu
 slug: /en/industry/education-d003-c067-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Citations | Intake
-meta_description: Peer Review: review citations for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Peer Review
+meta_description: Covers FastGPT citation traceability for Peer Review Q&A Intake, detailing quoteList constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Q&A Intake, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Peer Review Organization: Handle Questions and Collect Missing Information

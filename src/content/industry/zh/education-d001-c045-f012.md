@@ -3,10 +3,11 @@ title: 校外培训合规备案与处罚应对的业务依据查询：文档解�
 slug: /zh/industry/education-d001-c045-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 校外培训合规备案与处罚应对｜文档解析·依据查询
-meta_description: 围绕校外培训合规备案与处罚应对的业务依据查询，说明文档解析与分块的配置前提与核对动作，结合办学许可证、课程备案材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 校外培训合规备案文档解析与分块：FastGPT参数权衡与排障
+meta_description: 针对办学许可证、课程备案、收费公示等单据的跨页表头与扫描印章痛点，剖析FastGPT分块参数与三态索引机制，给出日志级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 校外培训合规备案与处罚应对, 业务依据查询, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 校外培训合规备案与处罚应对的业务依据查询：文档解析与分块

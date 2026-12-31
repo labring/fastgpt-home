@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c045-f011
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Commercial Vehicle
-meta_description: Document Parsing and Chunking for Commercial Vehicle Research Report Retrieval
+meta_title: FastGPT Parsing and Chunking for Commercial Vehicle Reports
+meta_description: Cross-page announcement tables, alias collisions, and mixed units impose rigid chunking constraints on FastGPT parsing, indexing state transitions.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Commercial Vehicle Research Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Commercial Vehicle Research Report Retrieval

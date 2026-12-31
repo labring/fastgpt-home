@@ -3,10 +3,11 @@ title: 现代学徒制与订单班管理的资料版本与变更维护：HTTP �
 slug: /zh/industry/education-d005-c031-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 现代学徒制与订单班管理｜接口调用·版本维护
-meta_description: 围绕现代学徒制与订单班管理的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合校企合作协议、订单班培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT现代学徒制与订单：HTTP接口集成实操
+meta_description: 聚焦校企合作协议与培养方案版本变更，剖析FastGPTHTTP节点绑定variables、responseData假成功识别、分页幂等与内网超时权衡，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 现代学徒制与订单班管理, 资料版本与变更维护, FastGPTHTTP接口集成, responseData, variables
 ---
 
 # 现代学徒制与订单班管理的资料版本与变更维护：HTTP 接口

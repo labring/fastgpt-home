@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c145-f009
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Smart Due Diligence
-meta_description: Citation Sources and Traceability for Smart Due Diligence Reports in Communications Equipment Industry
+meta_title: Citation Provenance and Traceability for FastGPT-Powered
+meta_description: Production engineering guidance for cross-source citation alignment, FastGPT retrieval node output mapping, parameter tuning, and runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, FastGPT-Powered Telecom Equipment Due Diligence Reports, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Smart Due Diligence Reports in Communications Equipment Industry

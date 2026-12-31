@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c080-f009
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Apparel and Home
-meta_description: Citation Source and Traceability for Apparel and Home Textile Financial Report Analysis
+meta_title: FastGPT Citation Traceability for Apparel Financial Reports
+meta_description: Production guide for FastGPT citation lineage in apparel and home textile financial analysis, covering multi-source evidence pollution, quoteList parameter.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Apparel and Home Textile Financial Report Analysis, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Apparel and Home Textile Financial Report Analysis

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c129-f014
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 融资租赁营销内容的表单与交互
-meta_description: 融资租赁营销内容的表单与交互：融资租赁营销内容的表单与交互，涵盖配置与验证建议。
-keywords: 融资租赁、营销内容与获客、表单与交互
+meta_title: 融资租赁营销内容获客：FastGPT表单交互编排
+meta_description: 围绕租金现金流表、估值报告、监管公示与协会报表的错列遮挡冲突，拆解 FastGPT 表单节点挂起恢复、结果对象传递、必填校验边界及日志回归方法。
+keywords: FastGPT, 融资租赁, 营销内容与获客, FastGPT表单交互编排, formInputResult, userSelect
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Research Project Annual Progress and Ac
 slug: /en/industry/education-d009-c060-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Research Progress | Parsing | Multilingual
-meta_description: Research Progress: review parsing for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Research Acceptance Reviews
+meta_description: FastGPT parsing and chunking for multilingual research acceptance materials: cross-page tables, scanned seals, index state transitions, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Annual Research Progress and Acceptance Reviews, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Research Project Annual Progress and Acceptance: Handle Multilingual Materials and Terminology

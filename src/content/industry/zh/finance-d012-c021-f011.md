@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c021-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 其他综合营销内容的文档解析与分块
-meta_description: 其他综合营销内容的文档解析与分块：其他综合营销内容的文档解析与分块，涵盖配置与验证建议
-keywords: 其他综合、营销内容与获客、文档解析与分块
+meta_title: 其他综合营销内容获客：FastGPT文档解析分块
+meta_description: 面向第三方指标库、地方监管政策、调研笔记与跨品类报告，梳理混合表格、版本条款、单位口径冲突下的FastGPT解析链路，拆解parsed与indexing参数权衡与运行日志排障闭环。
+keywords: FastGPT, 其他综合, 营销内容与获客, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

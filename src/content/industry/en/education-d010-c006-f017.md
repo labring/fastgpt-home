@@ -3,10 +3,11 @@ title: Deployment and Upgrades for Kindergarten Operations and Quality Self-Asse
 slug: /en/industry/education-d010-c006-f017
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Quality | Upgrades | Operations
-meta_description: Kindergarten Quality: review upgrades for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Upgrade Guide: Sandbox Alignment & Migration Checks
+meta_description: Production guide for FastGPT upgrades in kindergarten self-assessment: cross-table field conflicts, OpenSandbox alignment, snapshot constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Self-Assessment, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrades for Kindergarten Operations and Quality Self-Assessment: Coordinate Operations and Application Handover

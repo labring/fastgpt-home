@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c113-f015
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Baijiu Yield Rate
-meta_description: Deployment and Upgrade for Baijiu Yield Rate
+meta_title: FastGPT Deployment and Upgrade Guide for Liquor Yield
+meta_description: Production FastGPT architecture guidance for liquor yield reporting, covering multi-source document parsing conflicts, private deployment trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Liquor Yield Reporting Workflows, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Baijiu Yield Rate

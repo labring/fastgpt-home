@@ -3,10 +3,11 @@ title: 学生处分与申诉处理的业务依据查询：工作流编排
 slug: /zh/industry/education-d001-c023-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 学生处分与申诉处理｜工作流·依据查询
-meta_description: 围绕学生处分与申诉处理的业务依据查询，说明工作流编排的配置前提与核对动作，结合违纪事实材料、处分决定书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学生处分与申诉处理业务依据查询：FastGPT工作流编排
+meta_description: 聚焦违纪事实材料与处分决定书的跨表冲突，拆解FastGPT工作流编排中variables类型契约与交互节点状态持久化机制，给出日志报文定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生处分与申诉处理, 业务依据查询, FastGPT工作流编排, formInputResult, variables
 ---
 
 # 学生处分与申诉处理的业务依据查询：工作流编排

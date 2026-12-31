@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c123-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 能源金属财报分析的向量模型与索引
-meta_description: 能源金属财报分析的向量模型与索引：能源金属财报分析的向量模型与索引，涵盖配置与验证建议
-keywords: 能源金属、财报分析与报告生成、向量模型与索引
+meta_title: 能源金属财报分析报告生成：FastGPT向量索引
+meta_description: 聚焦碳酸锂等能源金属报价表、矿业财报与行业研报，拆解FastGPT跨页表头、印章遮挡、口径冲突下的分块参数权衡、索引重建盲区与日志排障验证，详解向量模型与索引参数约束与日志核验路径。
+keywords: FastGPT, 能源金属, 财报分析与报告生成, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

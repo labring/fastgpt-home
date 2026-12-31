@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Student Discipline and Appeals: D
 slug: /en/industry/education-d004-c023-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Conversation | Handover
-meta_description: Student Appeals: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Prompt Assembly for Disciplinary Appeals
+meta_description: FastGPT multi-turn dialogue for student disciplinary appeals: field conflict contamination, variables and maxContext trade-offs, verification matrix.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Document Drafting, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Student Discipline and Appeals: Draft Materials and Hand Over Responsibilities

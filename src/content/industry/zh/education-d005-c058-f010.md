@@ -3,10 +3,11 @@ title: 科研项目任务书签订的资料版本与变更维护：引用来源�
 slug: /zh/industry/education-d005-c058-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜引用溯源·版本维护
-meta_description: 围绕科研项目任务书签订的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研任务书签订溯源：FastGPT引用数组与参数裁剪工程
+meta_description: 任务书签订需固化获批内容为验收合同，跨表核对申报目标与考核指标。FastGPT检索节点输出quoteList引用数组，详解引用来源与溯源参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 资料版本与变更维护, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 科研项目任务书签订的资料版本与变更维护：引用来源与溯源

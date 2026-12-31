@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Research Budget Adjustments and Reimbursemen
 slug: /en/industry/education-d002-c059-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Research Finance | Retrieval | Checks
-meta_description: Research Finance: review retrieval for document checks. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Retrieval for Budget Reconciliation
+meta_description: Field-level reconciliation of budget adjustments and reimbursements in FastGPT: multi-route recall tuning, quoteMaxToken truncation, similarity filtering.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Budget Adjustment and Reimbursement Document Reconciliation, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Research Budget Adjustments and Reimbursement: Compare Documents and Locate Differences

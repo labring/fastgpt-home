@@ -3,10 +3,11 @@ title: 自学考试考籍与毕业审核的授权访问与对外服务：表单�
 slug: /zh/industry/education-d008-c054-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 自学考试考籍与毕业审核｜表单交互·授权访问
-meta_description: 围绕自学考试考籍与毕业审核的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合考籍档案、课程合格证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 自考考籍毕业审核表单交互与FastGPT授权访问工程实践
+meta_description: 聚焦自考毕业审核多源单据核对痛点，拆解FastGPT表单节点挂起恢复机制与参数约束，给出跨表冲突定位与回归验证的工程路径，详解表单与交互参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 自学考试考籍与毕业审核, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 自学考试考籍与毕业审核的授权访问与对外服务：表单与交互

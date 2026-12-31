@@ -3,10 +3,11 @@ title: Forms and User Interaction for School Moral Education and Class Teacher W
 slug: /en/industry/education-d008-c014-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Forms | Access
-meta_description: Pastoral Education: review forms for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms for Moral Education Workflows
+meta_description: FastGPT formInput and userSelect nodes for moral education records: cross-table field conflicts, suspended-session state isolation, downstream validation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Moral Education and Class Advisor Operations, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for School Moral Education and Class Teacher Work: Manage Authorized Access and External Services

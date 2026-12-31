@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d011-c071-f012
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 指标口径终端内自然语言检索的模型接入与配置
-meta_description: 指标口径终端内自然语言检索的模型接入与配置：指标口径终端内自然语言检索的模型接入与配置，涵盖配置与验证建议
-keywords: 指标口径、终端内自然语言检索、模型接入与配置
+meta_title: 指标口径终端内自然语言检索：FastGPT模型接入配置
+meta_description: 围绕监管统计口径、内部指标登记与交易日志字段说明的跨表冲突，拆解FastGPT五类模型绑定、向量重建、参数权衡及日志排障验证路径。
+keywords: FastGPT, 指标口径, 终端内自然语言检索, FastGPT模型接入配置, maxContext, quoteMaxToken
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

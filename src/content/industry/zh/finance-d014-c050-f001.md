@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c050-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 塑料橡胶财报分析的HTTP接口与外部系统
-meta_description: 塑料橡胶财报分析的HTTP接口与外部系统：塑料橡胶财报分析的HTTP接口与外部系统，涵盖配置与验证建议
-keywords: 塑料橡胶、财报分析与报告生成、HTTP 接口与外部系统
+meta_title: 塑料橡胶财报分析报告生成：FastGPTHTTP接口集成
+meta_description: 围绕交割表、现货报价、海关统计与企业财报，解析跨页表头、商品别名、时间戳错配及HTTP假成功，结合FastGPT请求节点鉴权、变量绑定与日志核验给出落地方案。
+keywords: FastGPT, 塑料橡胶, 财报分析与报告生成, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

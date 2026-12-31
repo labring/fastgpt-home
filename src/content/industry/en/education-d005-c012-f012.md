@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for District Teaching Research and Classroo
 slug: /en/industry/education-d005-c012-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Parsing | Versions
-meta_description: Teaching Reviews: review parsing for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Teaching Records
+meta_description: FastGPT heterogeneous teaching-research documents demand OCR-aware parsing, table-preserving chunking, and strict parsed/indexing/indexed state control to keep.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District-Level Teaching Research Records, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for District Teaching Research and Classroom Reviews: Maintain Document Versions and Changes

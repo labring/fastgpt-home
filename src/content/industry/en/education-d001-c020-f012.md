@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Grade Entry and Credit Recognition: Fin
 slug: /en/industry/education-d001-c020-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Parsing | Evidence
-meta_description: Grades and Credits: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Document Chunking: Enterprise Architecture Guide
+meta_description: Cross-page headers, seal overlays, and version drift break transcript evidence chains; FastGPT parsing states and chunk parameters restore recall integrity.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Transcript and Credit-Recognition Evidence Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Grade Entry and Credit Recognition: Find Supporting Evidence

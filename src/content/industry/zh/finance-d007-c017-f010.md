@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d007-c017-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光学光电子收益率的数据库与运维
-meta_description: 光学光电子收益率的数据库与运维：光学光电子收益率的数据库与运维，涵盖配置与验证建议
-keywords: 光学光电子、收益率与行情日报播报、数据库与运维
+meta_title: 光学光电子收益率行情日报播报：FastGPT数据库运维
+meta_description: 聚焦协会PDF、产能公示、专利公报与现货报价的跨页表头、单位口径冲突，拆解FastGPT私有化存储链路、连接池与向量召回权衡，给出日志核验及回归方法。
+keywords: FastGPT, 光学光电子, 收益率与行情日报播报, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

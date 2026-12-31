@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c034-f010
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Database and Operations for Medical Device Investment
-meta_description: Database and Operations for Medical Device Investment Research Knowledge Base Construction
+meta_title: FastGPT Database & Ops for Medical Device Investment
+meta_description: Production-grade FastGPT architecture for medical device research knowledge bases, covering cross-source field mismatch, storage connection pooling.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Medical Device Investment Research Knowledge Bases, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database and Operations for Medical Device Investment Research Knowledge Base Construction

@@ -3,10 +3,11 @@ title: Forms and User Interaction for Daily Kindergarten Care Management: Trace 
 slug: /en/industry/education-d007-c001-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Forms | Review
-meta_description: Kindergarten Care: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Forms for Care Record Exception Traceability
+meta_description: FastGPT form suspension, cross-table key alignment, and downstream validation for kindergarten care records, with sandbox checks, routing enums.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Daily Care Management, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Daily Kindergarten Care Management: Trace Exceptions and Review Results

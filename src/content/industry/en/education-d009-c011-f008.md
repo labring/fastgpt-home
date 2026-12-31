@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Exam Question Setting and Grading: Hand
 slug: /en/industry/education-d009-c011-f008
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Workflows | Multilingual
-meta_description: School Exams: review workflows for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Workflow Orchestration for Multilingual Exam Item
+meta_description: Field conflicts across item specification tables, scoring rubrics, and answer sheets, plus FastGPT DAG variables contracts, interaction state machines.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Exam Item Authoring and Scoring, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Exam Question Setting and Grading: Handle Multilingual Materials and Terminology

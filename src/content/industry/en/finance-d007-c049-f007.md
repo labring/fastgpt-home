@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c049-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Infrastructure Construction
-meta_description: Workflow Orchestration for Infrastructure Construction Project Yield Rates
+meta_title: FastGPT Architecture Guide: Construction Yield Workflows
+meta_description: Covers FastGPT workflow orchestration in enterprise workloads, detailing selectResult constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Capital Construction Yield Rate Reporting, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Infrastructure Construction Project Yield Rates

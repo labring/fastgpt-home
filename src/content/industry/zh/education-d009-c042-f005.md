@@ -3,10 +3,11 @@ title: 企业销售产品培训的多语资料与术语处理：多轮对话与�
 slug: /zh/industry/education-d009-c042-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 企业销售产品培训｜多轮对话·多语术语
-meta_description: 围绕企业销售产品培训的多语资料与术语处理，说明多轮对话与提示词的配置前提与核对动作，结合产品手册、销售话术确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业销售产品培训多语资料术语处理：FastGPT多轮对话编排
+meta_description: 针对产品手册与销售话术的多语术语冲突，剖析FastGPT记忆轮数截取与variables固化主键的权衡，给出渠道培训场景的日志排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业销售产品培训, 多语资料与术语处理, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 企业销售产品培训的多语资料与术语处理：多轮对话与提示词

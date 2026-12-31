@@ -3,10 +3,11 @@ title: 科研项目年度进展与验收的异常追溯与人工复核：工作�
 slug: /zh/industry/education-d007-c060-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目年度进展与验收｜工作流·异常追溯
-meta_description: 围绕科研项目年度进展与验收的异常追溯与人工复核，说明工作流编排的配置前提与核对动作，结合年度进展报告、中期检查材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目年度进展与验收：异常追溯人工工作流编排
+meta_description: 针对年度进展报告与验收材料中技术指标证据、成果标注编号、经费绩效的跨表冲突，剖析FastGPT工作流编排的确定性路由与交互挂起机制，给出节点变量契约与日志排障验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目年度进展与验收, 异常追溯与人工复核, FastGPT工作流编排, selectResult, formInputResult
 ---
 
 # 科研项目年度进展与验收的异常追溯与人工复核：工作流编排

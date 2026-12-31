@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c131-f012
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Decoration
-meta_description: Model Integration and Configuration for Decoration and Renovation Financing Daily Reports
+meta_title: FastGPT Model Integration and Configuration for Renovation
+meta_description: Production-grade FastGPT architecture guidance for renovation and decoration financing daily reports, covering heterogeneous field conflict resolution.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Renovation and Decoration Financing Daily Reports, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Decoration and Renovation Financing Daily Reports

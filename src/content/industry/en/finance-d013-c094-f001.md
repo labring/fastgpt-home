@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c094-f001
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Refining Financing
-meta_description: HTTP Interfaces and External Systems for Refining Financing Daily Reports
+meta_title: FastGPT HTTP Node Architecture for Refining Finance Daily
+meta_description: Production-grade FastGPT HTTP node architecture for refining finance daily reports: covers cross-source data conflict boundaries, private deployment egress.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Refining Finance Daily Report Data Ingestion, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Refining Financing Daily Reports

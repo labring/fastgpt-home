@@ -5,10 +5,11 @@ page_type: hub
 source: https://doc.fastgpt.io/guide/build/workflow/nodes/http
 source_type: 深度场景内容
 meta_title: FastGPT Workflow Hub for CRM, Forms, and Approvals
-meta_description: Learn how FastGPT workflows connect knowledge search, CRM lookup, form completion, approval APIs, analytics retrieval, and controlled writebacks.
+meta_description: Connect knowledge search, CRM lookups, formInputResult collection, approval APIs, and controlled write-backs in FastGPT business workflows.
 delivery_metadata: {"source_front_matter":{"task_id":"W22-hub-07","article_id":"W22-hub-07-en","language":"en","content_type":"hub","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"crm-form-and-approval-workflow-integration","source_file":"聚合导航-W22/英文/W22-hub-07-en.md","sha256":"ecc260fbcfe2e4de7d28afff29ef28d1bd78de9be162a67df377bb44bd8f74bf","meta_title":"FastGPT Workflow Hub for CRM, Forms, and Approvals","meta_description":"Learn how FastGPT workflows connect knowledge search, CRM lookup, form completion, approval APIs, analytics retrieval, and controlled writebacks.","paired_zh_sha256":"9385f438c177ff86f185c783de86d3d803edcdb9186fdd67d1a29e9a34676bf9"},"editorial_notes":["**Source**: \"Business Workflow Integration Hub for CRM Lookups, Form Completion, and Internal Approvals\" is compiled and verified against FastGPT v4.18.1 official documentation as of 2026-12-15; actual behavior depends on deployment version and configuration."]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, business workflow hub, CRM lookup workflow, formInputResult, approval API integration, controlled write-back
 ---
 
 # Business Workflow Integration Hub for CRM Lookups, Form Completion, and Internal Approvals

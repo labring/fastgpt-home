@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c020-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 兵器装备融资日报的工具调用与插件
-meta_description: 兵器装备融资日报的工具调用与插件：兵器装备融资日报的工具调用与插件，涵盖配置与验证建议
-keywords: 兵器装备、融资日报、工具调用与插件
+meta_title: 兵器装备融资日报：FastGPT工具调用插件
+meta_description: 围绕军工年报、定型公报、招标公告与行业动态，解析型号口径、数量时序冲突及扫描件脏数据，结合FastGPT工具调用、鉴权变量与沙盒边界给出排障验证路径。
+keywords: FastGPT, 兵器装备, 融资日报, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

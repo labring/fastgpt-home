@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c097-f001
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Coking Coal
-meta_description: HTTP Interfaces and External Systems for Coking Coal Marketing Content
+meta_title: FastGPT Coking Coal HTTP Integration Architecture Guide
+meta_description: Production-grade FastGPT architecture for coking coal marketing workflows, covering multi-source document parsing risks, HTTP node execution trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coking Coal Marketing Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Coking Coal Marketing Content

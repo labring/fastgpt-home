@@ -3,10 +3,11 @@ title: Workflow Orchestration for Technical College Program Management: Handle M
 slug: /en/industry/education-d009-c032-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Technical Colleges | Workflows | Multilingual
-meta_description: Technical Colleges: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration: Multilingual Records
+meta_description: FastGPT DAG orchestration for vocational education records: input contracts, variables typing, selectResult routing, responseData mapping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Terminology and Cross-System Records in Vocational, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Technical College Program Management: Handle Multilingual Materials and Terminology

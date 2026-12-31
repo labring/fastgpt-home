@@ -4,11 +4,12 @@ slug: /zh/compare/single-turn-document-qa-vs-workflow-agents
 page_type: matrix
 source: https://doc.fastgpt.cn/guide/build/workflow/nodes/dataset_search
 source_type: 深度场景内容
-meta_title: 单轮文档问答助手与多步骤业务工作流Agent选型对照
-meta_description: 从任务终点出发对比单轮文档问答助手与多步骤业务工作流Agent，在输入材料、字段约束、处理链路、输出结构与空结果处理上的差异，并给出开源AI知识库与RAG平台的验收边界。
+meta_title: FastGPT单轮文档问答与多步骤工作流Agent选型对照
+meta_description: 对比FastGPT单轮文档问答与多步骤业务工作流Agent在输入材料、variables约束、quoteList空结果处理及接口回写上的差异，明确企业RAG选型边界。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-matrix-01","article_id":"W22-matrix-01-zh","language":"zh","content_type":"matrix","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"single-turn-document-qa-vs-workflow-agents","source_file":"决策矩阵-W22/中文/W22-matrix-01-zh.md","sha256":"1ab6ba4dc595b54feccbcb6e727141bdfee07a5ff320e21036c58532b0789393","meta_title":"单轮文档问答助手与多步骤业务工作流Agent选型对照","meta_description":"从任务终点出发对比单轮文档问答助手与多步骤业务工作流Agent，在输入材料、字段约束、处理链路、输出结构与空结果处理上的差异，并给出开源AI知识库与RAG平台的验收边界。"},"editorial_notes":["**来源说明**：本文《单轮文档问答助手与多步骤业务工作流Agent的输入输出选型对照》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 单轮文档问答, 多步骤工作流Agent, AI智能体选型, quoteList, 企业RAG平台
 ---
 
 # 单轮文档问答助手与多步骤业务工作流Agent的输入输出选型对照

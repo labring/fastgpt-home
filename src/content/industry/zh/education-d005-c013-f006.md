@@ -3,10 +3,11 @@ title: 中小学教师培训学分管理的资料版本与变更维护：定时�
 slug: /zh/industry/education-d005-c013-f006
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学教师培训学分管理｜任务触发·版本维护
-meta_description: 围绕中小学教师培训学分管理的资料版本与变更维护，说明定时任务与自动化的配置前提与核对动作，结合培训通知、学分认定表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学教师培训学分管理：资料版本变更定时工作流
+meta_description: 聚焦培训通知、学分认定表与参训名单的跨表冲突，拆解FastGPT定时触发与工具终止链路中variables批次幂等、toolChoice直出取舍，并给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学教师培训学分管理, 资料版本与变更维护, FastGPT定时工作流, variables, toolChoice
 ---
 
 # 中小学教师培训学分管理的资料版本与变更维护：定时任务与自动化

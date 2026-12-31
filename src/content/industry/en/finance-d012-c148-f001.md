@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c148-f001
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Hotel and Catering
-meta_description: HTTP Interfaces and External Systems for Hotel and Catering Marketing Content
+meta_title: FastGPT Hospitality F&B Marketing HTTP Integration Guide
+meta_description: Production architecture guidance for FastGPT workflow HTTP integration with hospitality F&B marketing systems, covering multi-source data conflict.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Hospitality F&B Marketing Content, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Hotel and Catering Marketing Content

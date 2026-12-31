@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c151-f011
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Railway and Highway
-meta_description: Document Parsing and Chunking for Railway and Highway Intelligent Due Diligence Reports
+meta_title: FastGPT Document Chunking for Railway and Highway
+meta_description: Production guide for FastGPT document parsing, chunking, three-state indexing, and runtime verification for multi-source railway and highway due diligence.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Railway and Highway Due Diligence Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Railway and Highway Intelligent Due Diligence Reports

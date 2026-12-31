@@ -3,10 +3,11 @@ title: Context and Token Budgets for Academic Misconduct Reports and Investigati
 slug: /en/industry/education-d002-c063-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Research Misconduct | Context & Tokens | Checks
-meta_description: Research Misconduct: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Tokens for Misconduct Case Review
+meta_description: Field conflicts, version drift, and OCR noise in misconduct case files: how FastGPT maxContext, quoteMaxToken, and maxResponse govern citation truncation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Misconduct Investigation Workflows on FastGPT, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Academic Misconduct Reports and Investigations: Compare Documents and Locate Differences

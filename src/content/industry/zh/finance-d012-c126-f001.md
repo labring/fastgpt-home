@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c126-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航空机场营销内容的HTTP 接口与外部系统
-meta_description: 航空机场营销内容的HTTP 接口与外部系统：航空机场营销内容的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 航空机场、营销内容与获客、HTTP 接口与外部系统
+meta_title: 航空机场营销内容获客：FastGPTHTTP接口集成
+meta_description: 面向航空机场投研与运营场景，拆解跨页报表、印章遮挡、管制公告等非标单据接入难题，厘清FastGPT工作流HTTP节点鉴权、变量绑定与假成功识别的工程权衡。
+keywords: FastGPT, 航空机场, 营销内容与获客, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

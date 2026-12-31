@@ -3,10 +3,11 @@ title: HTTP Integrations for Student Awards, Financial Aid and Hardship Assessme
 slug: /en/industry/education-d007-c022-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | HTTP | Review
-meta_description: Student Financial Aid: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Aid Verification and Anomaly Tracing
+meta_description: Field-level reconciliation of hardship forms, loan receipts, and disbursement records through FastGPT HTTP nodes, covering parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Financial Aid Anomaly Tracing and Manual Review, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Student Awards, Financial Aid and Hardship Assessment: Trace Exceptions and Review Results

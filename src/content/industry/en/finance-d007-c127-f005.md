@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c127-f005
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Aviation
-meta_description: Multi-turn Dialogue and Prompt Engineering for Aviation Equipment Yield Rates
+meta_title: FastGPT Multi-Turn Prompts for Aviation Equipment Return
+meta_description: Production-grade FastGPT architecture for aviation equipment return calculations, covering cross-page table parsing, context injection, identity isolation.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Aviation Equipment Return Calculations, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Aviation Equipment Yield Rates

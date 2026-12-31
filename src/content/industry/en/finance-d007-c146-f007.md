@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c146-f007
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for General Equipment Yield Rates
-meta_description: Workflow Orchestration for General Equipment Yield Rates
+meta_title: FastGPT Workflow Orchestration for Generalized Equipment
+meta_description: Production FastGPT architecture guide for equipment yield workflows, covering cross-page document field mismatch, DAG node scheduling, node contract.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Generalized Equipment Yield Calculation, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for General Equipment Yield Rates

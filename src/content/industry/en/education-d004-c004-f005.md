@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Kindergarten and Family Communica
 slug: /en/industry/education-d004-c004-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Conversation | Handover
-meta_description: Family Communication: review conversation for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Dialogue and Prompt Engineering
+meta_description: FastGPT architecture guide for kindergarten home-school communication: cross-source field conflicts, memory turn truncation, variables key anchoring.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Kindergarten Home-School Communication, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Kindergarten and Family Communication: Draft Materials and Hand Over Responsibilities

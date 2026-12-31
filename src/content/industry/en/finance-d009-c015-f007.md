@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c015-f007
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Energy Storage Research Report
-meta_description: Workflow Orchestration for Energy Storage Research Report Retrieval
+meta_title: FastGPT Workflow Guide for Energy Storage Research Retrieval
+meta_description: Production FastGPT architecture for energy storage research retrieval: handles scanned reports, mixed units, policy conflicts, and time-series logs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Energy Storage Research Retrieval, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Energy Storage Research Report Retrieval

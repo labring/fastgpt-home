@@ -3,10 +3,11 @@ title: Sharing and Embedding for School Moral Education and Class Teacher Work: 
 slug: /en/industry/education-d008-c014-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Pastoral Education | Sharing & Embeds | Access
-meta_description: Pastoral Education: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Share & Web Embed for School Moral Education
+meta_description: Field conflicts and timing skew across moral education records, FastGPT shareId and customUid permission boundaries, detail and short-redirect constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Moral Education and Class Advisor Workflows, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for School Moral Education and Class Teacher Work: Manage Authorized Access and External Services

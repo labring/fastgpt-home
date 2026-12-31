@@ -3,10 +3,11 @@ title: Workflow Orchestration for Daily Kindergarten Care Management: Maintain D
 slug: /en/industry/education-d005-c001-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Workflows | Versions
-meta_description: Kindergarten Care: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Childcare Daily-Life
+meta_description: Field-level normalization, DAG variable contracts, and runtime log verification for childcare daily-life record versioning in FastGPT, covering silent.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Childcare Daily-Life Record Versioning and Change Maintenance, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Daily Kindergarten Care Management: Maintain Document Versions and Changes

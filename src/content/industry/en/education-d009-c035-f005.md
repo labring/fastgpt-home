@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Enterprise Employee Skills Assess
 slug: /en/industry/education-d009-c035-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Conversation | Multilingual
-meta_description: Employee Skills: review conversation for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Evaluation Record Architecture
+meta_description: Enterprise skills evaluation records demand strict FastGPT memory-window, variables, and customUid controls to prevent cross-table field conflicts.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Enterprise skills Evaluation Records, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Enterprise Employee Skills Assessment: Handle Multilingual Materials and Terminology

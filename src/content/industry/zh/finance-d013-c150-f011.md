@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c150-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 铁矿石融资日报的文档解析与分块
-meta_description: 铁矿石融资日报的文档解析与分块：铁矿石融资日报的文档解析与分块，涵盖配置与验证建议
-keywords: 铁矿石、融资日报、文档解析与分块
+meta_title: 铁矿石融资日报：FastGPT文档解析分块
+meta_description: 聚焦铁矿石现货日报、供需周报、航运日志与持仓报告，拆解跨页表格、口径冲突及时区错位下的 FastGPT 解析、分块参数权衡、索引状态核验与故障回归。
+keywords: FastGPT, 铁矿石, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

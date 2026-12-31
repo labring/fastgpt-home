@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的材料起草与责任交接：表单与交�
 slug: /zh/industry/education-d004-c004-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜表单交互·起草交接
-meta_description: 围绕幼儿园家园共育沟通的材料起草与责任交接，说明表单与交互的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园家园共育表单交互：FastGPT参数与排障
+meta_description: 聚焦家园联系册与家长反馈表跨表冲突，解析FastGPTformInput暂停恢复机制与formInputResult传递约束，给出代码沙盒校验与日志核验的工程排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 材料起草与责任交接, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 幼儿园家园共育沟通的材料起草与责任交接：表单与交互

@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Daily Kindergarten Care Management:
 slug: /en/industry/education-d004-c001-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Kindergarten Care | Citations | Handover
-meta_description: Kindergarten Care: review citations for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Childcare Handover Records
+meta_description: Covers FastGPT citation traceability for Childcare Daily Life Management, detailing quoteList constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Childcare Daily Life Management, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citations and Source Traceability for Daily Kindergarten Care Management: Draft Materials and Hand Over Responsibilities

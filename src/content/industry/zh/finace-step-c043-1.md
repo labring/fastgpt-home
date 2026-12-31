@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c043-1
 page_type: 行业作业环节页
 article_section: 私募基金
 is_part_of: FastGPT 技术中心
-meta_title: 私募股权与创业投资基金的穿透核查企业业务、财务、股权、债务：哪一部分能交给系统
-meta_description: 私募股权与创业投资基金的穿透核查企业业务、财务、股权、债务：哪一部分能交给系统：私募股权与创业投资基金的穿透核查企业业务、财务、股权、债务：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 私募股权与创业投资基金、私募基金、环节1
+meta_title: 私募基金穿透核查工作流编排：单据冲突与FastGPT参数防御
+meta_description: 聚焦私募基金尽调报告跨页表头、协议印章遮挡与估值条款冲突，拆解FastGPT工作流中variables类型契约，给出variables与selectResult工程约束与报文核验路径。
+keywords: FastGPT, 私募股权与创业投资基金, 穿透核查企业业务、财务、股权、债务, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

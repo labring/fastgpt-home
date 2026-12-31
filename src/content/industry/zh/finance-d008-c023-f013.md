@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c023-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 军工电子智能尽调报告的知识库检索与召回
-meta_description: 军工电子智能尽调报告的知识库检索与召回：军工电子智能尽调报告的知识库检索与召回，涵盖配置与验证建议
-keywords: 军工电子、智能尽调报告、知识库检索与召回
+meta_title: 军工电子智能尽调报告：FastGPT知识库召回
+meta_description: 围绕军工公告、财报、元器件参数与招投标文件，解析扫描遮挡、跨页表头、版本冲突下的 FastGPT 检索链路、参数权衡、日志定位与回归核验。
+keywords: FastGPT, 军工电子, 智能尽调报告, FastGPT知识库召回, usingReRank, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

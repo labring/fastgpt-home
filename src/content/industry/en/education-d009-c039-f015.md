@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Exam Organization and Misconduct Handling: H
 slug: /en/industry/education-d009-c039-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Retrieval | Multilingual
-meta_description: Exam Administration: review retrieval for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval for Exam Operations and Discipline Records
+meta_description: Field conflicts across exam manuals and disciplinary records erode recall granularity. FastGPT hybrid retrieval, rerank thresholds, quote budgets.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Exam Operations and Disciplinary Records, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Exam Organization and Misconduct Handling: Handle Multilingual Materials and Terminology

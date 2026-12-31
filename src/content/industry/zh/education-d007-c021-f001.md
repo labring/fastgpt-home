@@ -3,10 +3,11 @@ title: 学籍异动与毕业资格审核的异常追溯与人工复核：HTTP �
 slug: /zh/industry/education-d007-c021-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 学籍异动与毕业资格审核｜接口调用·异常追溯
-meta_description: 围绕学籍异动与毕业资格审核的异常追溯与人工复核，说明HTTP 接口与外部系统的配置前提与核对动作，结合休复学申请、转专业申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学籍异动与毕业资：HTTP接口集成实操
+meta_description: 聚焦休复学、转专业与毕业审核单据，剖析FastGPT工作流HTTP节点对接教务系统时的超时权衡、假成功识别与分页幂等，给出日志报文级排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学籍异动与毕业资格审核, 异常追溯与人工复核, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 学籍异动与毕业资格审核的异常追溯与人工复核：HTTP 接口

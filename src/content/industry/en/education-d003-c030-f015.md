@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Vocational School Student Internships: Handl
 slug: /en/industry/education-d003-c030-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Retrieval | Intake
-meta_description: Student Internships: review retrieval for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Architecture for Internship Q&A Intake
+meta_description: Cross-source field conflicts, multi-route recall merging, and quote budget trimming in FastGPT: parameter constraints, permission isolation, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational School Internship Q&A Intake and Missing-Field, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Vocational School Student Internships: Handle Questions and Collect Missing Information

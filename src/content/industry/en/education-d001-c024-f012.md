@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Graduate Admissions Interviews and Sele
 slug: /en/industry/education-d001-c024-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Parsing | Evidence
-meta_description: Graduate Admissions: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Admissions Evidence Queries
+meta_description: Covers FastGPT document chunking in enterprise workloads, detailing indexing constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Evidence Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Graduate Admissions Interviews and Selection: Find Supporting Evidence

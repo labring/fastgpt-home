@@ -3,10 +3,11 @@ title: Workflow Orchestration for Enterprise Employee Skills Assessment: Draft M
 slug: /en/industry/education-d004-c035-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Workflows | Handover
-meta_description: Employee Skills: review workflows for material handover. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT DAG Orchestration for skills Assessment Workflows
+meta_description: Cross-table field conflicts, interactive node state persistence, variable type contracts, and runtime verification for FastGPT-orchestrated enterprise.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise skills Assessment Drafting and Responsibility Handover, FastGPT Workflow Orchestration, selectResult, formInputResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Enterprise Employee Skills Assessment: Draft Materials and Hand Over Responsibilities

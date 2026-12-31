@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c006-f004
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Traditional Chinese Medicine
-meta_description: Vector Models and Indexing for Traditional Chinese Medicine Marketing Content
+meta_title: FastGPT Vector Indexing for TCM Marketing Compliance
+meta_description: Production-grade FastGPT architecture guide for TCM marketing content: raw corpus risk, index execution chain, field constraints, runtime verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Traditional Chinese Medicine Marketing Content, FastGPT Vector Indexing, PG_URL, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Traditional Chinese Medicine Marketing Content

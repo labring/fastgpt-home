@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Peer Review Organization: Find Support
 slug: /en/industry/education-d001-c067-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Reranking | Evidence
-meta_description: Peer Review: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hybrid Retrieval and Reranking for Peer Review
+meta_description: FastGPT heterogeneous peer review documents, cross-source timing skew, hybrid recall merging, Cross-Encoder reranking trade-offs, and log-driven regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Evidence Queries, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Peer Review Organization: Find Supporting Evidence

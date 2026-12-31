@@ -3,10 +3,11 @@ title: HTTP Integrations for Corporate Compliance and Safety Training: Handle Qu
 slug: /en/industry/education-d003-c041-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Compliance Training | HTTP | Intake
-meta_description: Compliance Training: review HTTP for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Intake for Compliance Training
+meta_description: FastGPT HTTP node design for compliance training Q&A intake: heterogeneous table conflicts, parameter trade-offs, object-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Training Q&A Intake and Missing-Item Follow-Up, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Corporate Compliance and Safety Training: Handle Questions and Collect Missing Information

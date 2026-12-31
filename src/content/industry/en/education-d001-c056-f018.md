@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Teacher Qualification Exams and Certif
 slug: /en/industry/education-d001-c056-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Qualifications | Reranking | Evidence
-meta_description: Teacher Qualifications: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Reranking for Teacher Certification Evidence
+meta_description: Field conflicts across heterogeneous certification documents, FastGPT hybrid recall with Cross-Encoder re-ranking trade-offs, parameter constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Certification Evidence Queries, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Teacher Qualification Exams and Certification: Find Supporting Evidence

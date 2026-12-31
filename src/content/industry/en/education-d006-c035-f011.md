@@ -3,10 +3,11 @@ title: Database Connections and Operations for Enterprise Employee Skills Assess
 slug: /en/industry/education-d006-c035-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Databases | Progress
-meta_description: Employee Skills: review databases for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Evaluation Reconciliation: Database and Operations
+meta_description: Cross-table field conflicts in enterprise skills evaluation records, FastGPT MongoDB and pgvector connection trade-offs, and log-level verification of empty.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Enterprise skills Evaluation Progress Records and Statistical, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Enterprise Employee Skills Assessment: Track Progress and Check Statistics

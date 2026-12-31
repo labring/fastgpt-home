@@ -3,10 +3,11 @@ title: Context and Token Budgets for College Admissions and Application Placemen
 slug: /en/industry/education-d002-c052-f002
 page_type: 行业问题页
 application_area: education
-meta_title: College Admissions | Context & Tokens | Checks
-meta_description: College Admissions: review context & tokens for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Tokens for Admissions Filing Reconciliation
+meta_description: Token budgeting for FastGPT admissions filing reconciliation: maxContext, quoteMaxToken, and maxResponse trade-offs, version anchors, and log-based drift.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Filing Reconciliation in FastGPT, FastGPT Context & Token Budget, messages, maxContext, enterprise RAG
 ---
 
 # Context and Token Budgets for College Admissions and Application Placement: Compare Documents and Locate Differences

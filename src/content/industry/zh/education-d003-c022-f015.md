@@ -3,10 +3,11 @@ title: 学生奖助贷与困难认定的问答受理与缺项补问：知识库�
 slug: /zh/industry/education-d003-c022-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 学生奖助贷与困难认定｜知识检索·缺项补问
-meta_description: 围绕学生奖助贷与困难认定的问答受理与缺项补问，说明知识库检索与召回的配置前提与核对动作，结合家庭经济困难认定表、奖助学金申请表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学生奖助贷与困难认定：问答受理缺项知识库召回
+meta_description: 聚焦家庭经济困难认定表、贷款回执与公示名单的跨表冲突，拆解FastGPT多路召回中searchMode、similarity，详解知识库检索与召回参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学生奖助贷与困难认定, 问答受理与缺项补问, FastGPT知识库召回, quoteList, searchMode
 ---
 
 # 学生奖助贷与困难认定的问答受理与缺项补问：知识库检索与召回

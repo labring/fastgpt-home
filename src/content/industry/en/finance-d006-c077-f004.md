@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c077-f004
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Investment Research
-meta_description: Vector Models and Indexing for Investment Research Knowledge Base Construction in Tourist Attractions
+meta_title: FastGPT Vector Indexing for Tourism Scenario Investment
+meta_description: Covers FastGPT vector indexing for Tourism Scenario Investment Research Kno, detailing PG_URL constraints, deployment boundaries, and runtime payload verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Tourism Scenario Investment Research Knowledge Bases, FastGPT Vector Indexing, PG_URL, MONGODB_URI, enterprise RAG
 ---
 
 # Vector Models and Indexing for Investment Research Knowledge Base Construction in Tourist Attractions

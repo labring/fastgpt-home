@@ -3,10 +3,11 @@ title: 幼儿园家园共育沟通的问答受理与缺项补问：HTTP 接口
 slug: /zh/industry/education-d003-c004-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园家园共育沟通｜接口调用·缺项补问
-meta_description: 围绕幼儿园家园共育沟通的问答受理与缺项补问，说明HTTP 接口与外部系统的配置前提与核对动作，结合家长会记录、家园联系册确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园家园共育沟：HTTP接口集成实操
+meta_description: 聚焦家长反馈表与班级观察记录跨表冲突，剖析FastGPT工作流HTTP节点在Bearer鉴权、variables绑定与responseData假成功识别中的权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园家园共育沟通, 问答受理与缺项补问, FastGPTHTTP接口集成, responseData, variables
 ---
 
 # 幼儿园家园共育沟通的问答受理与缺项补问：HTTP 接口

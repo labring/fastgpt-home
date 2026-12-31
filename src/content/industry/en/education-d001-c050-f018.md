@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for Foreign Teacher Recruitment and Course
 slug: /en/industry/education-d001-c050-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Foreign Teachers | Reranking | Evidence
-meta_description: Foreign Teachers: review reranking for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Hybrid Retrieval and Reranking for Faculty Evidence
+meta_description: Cross-table field conflicts in foreign faculty contracts erode recall precision. FastGPT hybrid retrieval, Cross-Encoder reranking, and truncation tuning.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Foreign Faculty Appointment Evidence Queries, FastGPT Hybrid Reranking, searchMode, similarity, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for Foreign Teacher Recruitment and Course Scheduling: Find Supporting Evidence

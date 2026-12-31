@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c124-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 自动化设备财报分析的向量模型与索引
-meta_description: 自动化设备财报分析的向量模型与索引：自动化设备财报分析的向量模型与索引，涵盖配置与验证建议
-keywords: 自动化设备、财报分析与报告生成、向量模型与索引
+meta_title: 自动化设备财报分析报告生成：FastGPT向量索引
+meta_description: 面向产品手册、专利文献、供应链报价与行业研报，解析FastGPT跨页表头、废止条款、型号版本冲突下的分块粒度、多向量映射与索引重建盲区，给出日志核验与回归路径。
+keywords: FastGPT, 自动化设备, 财报分析与报告生成, FastGPT向量索引, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

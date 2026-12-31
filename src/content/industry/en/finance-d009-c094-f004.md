@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c094-f004
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Vector Models and Indexing for Refining Industry Research
-meta_description: Vector Models and Indexing for Refining Industry Research Report Retrieval
+meta_title: FastGPT Vector Indexing for Refinery Research Retrieval
+meta_description: Production FastGPT architecture for refinery research retrieval, covering semantic breakage risks, source-vector mapping chains, chunking trade-offs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Refinery Research Report Retrieval, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexing for Refining Industry Research Report Retrieval

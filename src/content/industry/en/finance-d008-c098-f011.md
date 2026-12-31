@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c098-f011
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Coal Chemical Industry
-meta_description: Document Parsing and Chunking for Coal Chemical Industry Intelligent Due Diligence Reports
+meta_title: FastGPT Parsing & Chunking for Coal Chemical Due Diligence
+meta_description: Production architecture guide for FastGPT document parsing, chunking, and indexing for coal chemical due diligence, covering cross-page table handling.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coal Chemical Intelligent Due Diligence Reports, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Coal Chemical Industry Intelligent Due Diligence Reports

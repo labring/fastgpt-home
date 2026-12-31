@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for School Teacher Training Credits: Track Progres
 slug: /en/industry/education-d006-c013-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Teacher Credits | Tool Calls | Progress
-meta_description: Teacher Credits: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Training Credit Verification
+meta_description: Cross-source field conflicts, parameter locking, OpenSandbox limits, and regression checks for FastGPT tool calling in teacher training credit reconciliation.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Teacher Training Credit Verification, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for School Teacher Training Credits: Track Progress and Check Statistics

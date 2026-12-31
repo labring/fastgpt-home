@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c039-f009
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Citation Sources and Traceability for Kitchen and Bathroom
-meta_description: Citation Sources and Traceability for Kitchen and Bathroom Appliance Intelligent Due Diligence Reports
+meta_title: FastGPT Source Traceability Architecture for Kitchen
+meta_description: Production-grade FastGPT architecture guide for appliance due diligence: covers multi-source document drift, quote array output constraints, field-level checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Kitchen and Bathroom Appliance Due Diligence Evidence, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Sources and Traceability for Kitchen and Bathroom Appliance Intelligent Due Diligence Reports

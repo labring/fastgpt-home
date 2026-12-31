@@ -3,10 +3,11 @@ title: 中外合作办学机构设立与年报的问答受理与缺项补问：�
 slug: /zh/industry/education-d003-c048-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 中外合作办学机构设立与年报｜表单交互·缺项补问
-meta_description: 围绕中外合作办学机构设立与年报的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合设立申请书、合作协议确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中外合作办学机构：表单交互编排实操
+meta_description: 聚焦设立申请书与年报材料跨表冲突，剖析FastGPT表单节点挂起恢复与下游校验衔接，给出日志定位与回归验证路径，详解表单与交互参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中外合作办学机构设立与年报, 问答受理与缺项补问, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 中外合作办学机构设立与年报的问答受理与缺项补问：表单与交互

@@ -3,10 +3,11 @@ title: Sharing and Embedding for Pre-Departure Training and Overseas Safety: Man
 slug: /en/industry/education-d008-c047-f003
 page_type: 行业问题页
 application_area: education
-meta_title: Study Abroad Safety | Sharing & Embeds | Access
-meta_description: Study Abroad Safety: review sharing & embeds for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Sharing and Embedding Architecture Guide
+meta_description: FastGPT field conflicts in pre-departure documents, share-link exposure of sensitive ledgers, identity callback and QPM limits, plus packet-level verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Pre-Departure Training and Overseas Safety Advisories, FastGPT Share & Web Embed, shareId, customUid, enterprise RAG
 ---
 
 # Sharing and Embedding for Pre-Departure Training and Overseas Safety: Manage Authorized Access and External Services

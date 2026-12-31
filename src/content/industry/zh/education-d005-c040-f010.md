@@ -3,10 +3,11 @@ title: 企业新员工入职培训的资料版本与变更维护：引用来源�
 slug: /zh/industry/education-d005-c040-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 企业新员工入职培训｜引用溯源·版本维护
-meta_description: 围绕企业新员工入职培训的资料版本与变更维护，说明引用来源与溯源的配置前提与核对动作，结合入职培训计划、课程签到表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业入职培训资料溯源：FastGPT引用数组与参数权衡
+meta_description: 针对入职培训多源单据冲突与版本维护，剖析FastGPT检索节点quoteList输出机制、quoteMaxToken与limit配比，以及空引用阻断与日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业新员工入职培训, 资料版本与变更维护, FastGPT引用溯源, quoteList, detail
 ---
 
 # 企业新员工入职培训的资料版本与变更维护：引用来源与溯源

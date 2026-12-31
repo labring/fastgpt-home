@@ -3,10 +3,11 @@ title: 国际学生招生与学籍管理的问答受理与缺项补问：引用�
 slug: /zh/industry/education-d003-c049-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 国际学生招生与学籍管理｜引用溯源·缺项补问
-meta_description: 围绕国际学生招生与学籍管理的问答受理与缺项补问，说明引用来源与溯源的配置前提与核对动作，结合国际学生招生简章、录取通知书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国际学生招生与学籍管理：问答受理缺项引用溯源
+meta_description: 聚焦录取通知书与签证材料核验，拆解FastGPTquoteList空数组阻断、quoteMaxToken裁剪与limit配比，结合detail参数与日志报文定位引用缺失与越权补问故障。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国际学生招生与学籍管理, 问答受理与缺项补问, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 国际学生招生与学籍管理的问答受理与缺项补问：引用来源与溯源

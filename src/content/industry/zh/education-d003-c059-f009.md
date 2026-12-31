@@ -3,10 +3,11 @@ title: 科研经费预算调整与报销的问答受理与缺项补问：工具�
 slug: /zh/industry/education-d003-c059-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 科研经费预算调整与报销｜工具调用·缺项补问
-meta_description: 围绕科研经费预算调整与报销的问答受理与缺项补问，说明工具调用与插件的配置前提与核对动作，结合预算调整申请、报销单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研经费预算调整：工具调用插件实操
+meta_description: 针对科研经费预算调整与报销中跨单据核对、科目调剂判断与票据匹配痛点，剖析FastGPT工具调用节点必填参数锁死、toolChoice约束与OpenSandbox插件边界。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研经费预算调整与报销, 问答受理与缺项补问, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 科研经费预算调整与报销的问答受理与缺项补问：工具调用与插件

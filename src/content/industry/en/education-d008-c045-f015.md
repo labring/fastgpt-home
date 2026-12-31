@@ -3,10 +3,11 @@ title: Knowledge Base Retrieval for Off-Campus Training Registration and Complia
 slug: /en/industry/education-d008-c045-f015
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Retrieval | Access
-meta_description: Training Compliance: review retrieval for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Retrieval Recall for Compliance Filing
+meta_description: Engineering guide for FastGPT retrieval recall in compliance filing: multi-source document conflicts, parameter constraints, private deployment boundaries.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Authorized Access and External Services in Off-Campus, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval for Off-Campus Training Registration and Compliance: Manage Authorized Access and External Services

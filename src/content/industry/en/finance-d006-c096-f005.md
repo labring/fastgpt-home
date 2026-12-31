@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c096-f005
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Coke
-meta_description: Multi-turn Dialogue and Prompt Engineering for Coke Investment Research Knowledge Base Construction
+meta_title: FastGPT Coke Research Knowledge Base Architecture Guide
+meta_description: Production FastGPT architecture for coke investment research knowledge bases: resolve heterogeneous document field conflicts, govern multi-turn context.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coke Investment Research Knowledge Bases, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Coke Investment Research Knowledge Base Construction

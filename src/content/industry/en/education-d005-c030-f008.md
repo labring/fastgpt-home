@@ -3,10 +3,11 @@ title: Workflow Orchestration for Vocational School Student Internships: Maintai
 slug: /en/industry/education-d005-c030-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Student Internships | Workflows | Versions
-meta_description: Student Internships: review workflows for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Internship Document
+meta_description: FastGPT DAG orchestration for internship agreement, plan, log, and assessment version chains: variables type contracts, controlled reflow, silent no-op diagnosis.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Internship Document Versioning and Change Maintenance, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Vocational School Student Internships: Maintain Document Versions and Changes

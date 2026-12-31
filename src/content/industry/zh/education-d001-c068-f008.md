@@ -3,10 +3,11 @@ title: 期刊三审三校与编校质量的业务依据查询：工作流编排
 slug: /zh/industry/education-d001-c068-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 期刊三审三校与编校质量｜工作流·依据查询
-meta_description: 围绕期刊三审三校与编校质量的业务依据查询，讲清工作流编排的输入、输出与结果传递，结合三审单、校样确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 期刊三审三校与编校质量业务依据查询：FastGPT工作流编排
+meta_description: 围绕期刊三审三校与编校质量业务依据查询核心单据与跨表冲突，剖析FastGPT在responseData与selectResult上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 期刊三审三校与编校质量, 业务依据查询, FastGPT工作流编排, responseData, selectResult
 ---
 
 # 期刊三审三校与编校质量的业务依据查询：工作流编排

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c058-f001
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 小金属融资日报的HTTP 接口与外部系统
-meta_description: 小金属融资日报的HTTP 接口与外部系统：小金属融资日报的HTTP 接口与外部系统，涵盖配置与验证建议
-keywords: 小金属、融资日报、HTTP 接口与外部系统
+meta_title: 小金属融资日报：FastGPTHTTP接口集成
+meta_description: 聚焦现货价格、供需报告、政策文件与企业披露报告的跨源口径冲突，拆解FastGPT工作流HTTP节点鉴权、变量绑定、分页幂等及报文排障验证。
+keywords: FastGPT, 小金属, 融资日报, FastGPTHTTP接口集成, variables, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

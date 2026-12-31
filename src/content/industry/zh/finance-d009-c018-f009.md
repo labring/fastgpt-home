@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c018-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 光模块研报检索的引用来源与溯源
-meta_description: 光模块研报检索的引用来源与溯源：光模块研报检索的引用来源与溯源，涵盖配置与验证建议
-keywords: 光模块、研报检索与问答、引用来源与溯源
+meta_title: 光模块研报检索问答：FastGPT引用溯源
+meta_description: 聚焦规格书跨页表头、集采扫描印章、研报图表与出货时序错位，拆解FastGPT引用数组、裁剪令牌与条数配比，并给出空引用阻断、报文核验和回归方法。
+keywords: FastGPT, 光模块, 研报检索与问答, FastGPT引用溯源, detail, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

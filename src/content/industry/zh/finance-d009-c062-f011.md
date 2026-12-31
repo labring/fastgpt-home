@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c062-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 广告营销研报检索的文档解析与分块
-meta_description: 广告营销研报检索的文档解析与分块：广告营销研报检索的文档解析与分块，涵盖配置与验证建议
-keywords: 广告营销、研报检索与问答、文档解析与分块
+meta_title: 广告营销研报检索问答：FastGPT文档解析分块
+meta_description: 围绕投放报表、监测API、竞品素材、平台规则与趋势研报，拆解跨源口径冲突、时序错位及版本混杂下的FastGPT解析分块参数权衡、索引状态核验与线上排障回归方法。
+keywords: FastGPT, 广告营销, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

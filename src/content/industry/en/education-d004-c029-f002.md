@@ -3,10 +3,11 @@ title: Context and Token Budgets for Vocational College Curriculum Planning: Dra
 slug: /en/industry/education-d004-c029-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Curricula | Context & Tokens | Handover
-meta_description: Vocational Curricula: review context & tokens for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context Budgets for Talent Plan Drafting
+meta_description: FastGPT context budgeting for vocational talent plan drafting: quoteMaxToken, maxContext, and maxResponse trade-offs across heterogeneous documents.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Talent Development Plan Drafting in FastGPT, FastGPT Context & Token Budget, messages, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Vocational College Curriculum Planning: Draft Materials and Hand Over Responsibilities

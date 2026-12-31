@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Graduate Education Process Manage
 slug: /en/industry/education-d003-c025-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Education | Conversation | Intake
-meta_description: Graduate Education: review conversation for question intake. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Multi-Turn Q&A for Graduate Training Records
+meta_description: FastGPT field conflicts across training plans and proposal nodes, memory-window and variables key pinning, follow-up trigger matrix, and log-based regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Training Process Management, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Graduate Education Process Management: Handle Questions and Collect Missing Information

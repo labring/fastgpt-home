@@ -3,10 +3,11 @@ title: 企业销售产品培训的部署运维与应用交接：部署与升级
 slug: /zh/industry/education-d010-c042-f017
 page_type: 行业问题页
 application_area: education
-meta_title: 企业销售产品培训｜部署升级·运维交接
-meta_description: 围绕企业销售产品培训的部署运维与应用交接，说明部署与升级的配置前提与核对动作，结合产品手册、销售话术确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 企业销售培训部署升级：FastGPT私有化迁移与沙盒收敛
+meta_description: 基于FastGPT销售产品培训部署升级需对齐主服务、Pro、插件与OpenSandbox镜像，手动触发索引迁移，规避训练队列锁与离线仓库同步风险，核验日志与回滚预案。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 企业销售产品培训, 部署运维与应用交接, FastGPT私有部署升级, OpenSandbox, fastAgent
 ---
 
 # 企业销售产品培训的部署运维与应用交接：部署与升级

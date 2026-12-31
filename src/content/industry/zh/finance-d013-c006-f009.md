@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c006-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 中药融资日报的引用来源与溯源
-meta_description: 中药融资日报的引用来源与溯源：中药融资日报的引用来源与溯源，涵盖配置与验证建议。
-keywords: 中药、融资日报、引用来源与溯源
+meta_title: 中药融资日报引用来源与溯源的FastGPT落地方案
+meta_description: 围绕药典标准、炮制规范、临床指南、检测报告与溯源档案，解析跨源名称剂量冲突、废止版本及脏数据治理，结合FastGPTquoteList、quoteMaxToken等参数权衡与日实操闭环。
+keywords: FastGPT, 中药, 融资日报, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

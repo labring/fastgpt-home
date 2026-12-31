@@ -3,10 +3,11 @@ title: 科研项目任务书签订的资料版本与变更维护：HTTP 接口
 slug: /zh/industry/education-d005-c058-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目任务书签订｜接口调用·版本维护
-meta_description: 围绕科研项目任务书签订的资料版本与变更维护，说明HTTP 接口与外部系统的配置前提与核对动作，结合项目任务书、课题任务分解表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研项目任务书签：HTTP接口集成实操
+meta_description: 聚焦任务书签订中预算书与绩效指标表跨表冲突，剖析FastGPT工作流HTTP节点参数约束与假成功识别，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目任务书签订, 资料版本与变更维护, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 科研项目任务书签订的资料版本与变更维护：HTTP 接口

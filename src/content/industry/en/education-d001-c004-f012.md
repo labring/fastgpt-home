@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Kindergarten and Family Communication: 
 slug: /en/industry/education-d001-c004-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Family Communication | Parsing | Evidence
-meta_description: Family Communication: review parsing for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Document Parsing and Chunking
+meta_description: Engineering guide to FastGPT document parsing, chunk parameter tuning, index state machine behavior, and runtime verification for home-kindergarten.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Home-Kindergarten Communication Knowledge Bases, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Kindergarten and Family Communication: Find Supporting Evidence

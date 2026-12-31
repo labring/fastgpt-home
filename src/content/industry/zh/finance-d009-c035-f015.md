@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c035-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 医美研报检索的部署与升级
-meta_description: 医美研报检索的部署与升级：医美研报检索的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 医美、研报检索与问答、部署与升级
+meta_title: 医美研报检索问答：FastGPT私有部署升级
+meta_description: 围绕医美临床日志、备案文件、白皮书、舆情与产品参数的非标冲突，说明FastGPT私有化部署、版本对齐、迁移顺序、参数权衡及日志排障验证。
+keywords: FastGPT, 医美, 研报检索与问答, FastGPT私有部署升级, OpenSandbox, fastAgent
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

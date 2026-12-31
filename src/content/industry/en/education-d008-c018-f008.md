@@ -3,10 +3,11 @@ title: Workflow Orchestration for Undergraduate Curriculum Planning: Manage Auth
 slug: /en/industry/education-d008-c018-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Program Revision | Workflows | Access
-meta_description: Program Revision: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Curriculum Plan Revision
+meta_description: Covers FastGPT workflow orchestration for Curriculum Plan Revision, detailing variables constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Curriculum Plan Revision, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Undergraduate Curriculum Planning: Manage Authorized Access and External Services

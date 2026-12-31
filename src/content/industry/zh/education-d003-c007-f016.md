@@ -3,10 +3,11 @@ title: 中小学学籍建立与异动的问答受理与缺项补问：表单与�
 slug: /zh/industry/education-d003-c007-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学学籍建立与异动｜表单交互·缺项补问
-meta_description: 围绕中小学学籍建立与异动的问答受理与缺项补问，说明表单与交互的配置前提与核对动作，结合学籍档案、转学申请确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学学籍建立与异动：问答受理缺项表单交互编排
+meta_description: 聚焦学籍异动表单受理与缺项补问，剖析跨表字段冲突与脏数据，详解FastGPT表单节点挂起恢复机制、参数约束与日志排障验证路径，详解表单与交互参数约束与日志核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学学籍建立与异动, 问答受理与缺项补问, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 中小学学籍建立与异动的问答受理与缺项补问：表单与交互

@@ -3,10 +3,11 @@ title: 留学行前培训与境外安全提醒的部署运维与应用交接：�
 slug: /zh/industry/education-d010-c047-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 留学行前培训与境外安全提醒｜引用溯源·运维交接
-meta_description: 围绕留学行前培训与境外安全提醒的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合行前培训课件、安全提示清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 留学行前培训引用溯源部署运维：FastGPT参数权衡与排障
+meta_description: 针对行前培训多源单据冲突，剖析FastGPT引用数组输出机制中quoteMaxToken与limit的配比权衡，给出私有化部署下空引用阻断与日志核验的工程方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 留学行前培训与境外安全提醒, 部署运维与应用交接, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 留学行前培训与境外安全提醒的部署运维与应用交接：引用溯源

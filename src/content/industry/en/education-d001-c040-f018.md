@@ -3,10 +3,11 @@ title: Reranking and Hybrid Retrieval for New Employee Onboarding and Training: 
 slug: /en/industry/education-d001-c040-f018
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Onboarding | Reranking | Evidence
-meta_description: Employee Onboarding: review reranking for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Hybrid Retrieval and Reranking Architecture
+meta_description: Field conflicts across HRIS, course, and evaluation records break naive recall. Covers FastGPT hybrid merge, Cross-Encoder reranking trade-offs.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Onboarding Training Evidence Queries, FastGPT Hybrid Reranking, similarity, searchMode, enterprise RAG
 ---
 
 # Reranking and Hybrid Retrieval for New Employee Onboarding and Training: Find Supporting Evidence

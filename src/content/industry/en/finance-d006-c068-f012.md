@@ -4,11 +4,12 @@ slug: /en/industry/finance-d006-c068-f012
 page_type: Industry scenario page
 article_section: Research Knowledge Base Governance
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Investment Platform
-meta_description: Model Integration and Configuration for Investment Platform Research Knowledge Base Construction
+meta_title: FastGPT Model Access for Investment Research Knowledge Bases
+meta_description: FastGPT field-level conflict boundaries, server-side gateway responsibilities, launch verification matrix, and vector rebuild regression paths for production.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Investment Platform Research Knowledge Bases, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Investment Platform Research Knowledge Base Construction

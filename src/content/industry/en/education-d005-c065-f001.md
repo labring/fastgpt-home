@@ -3,10 +3,11 @@ title: HTTP Integrations for Laboratory Hazardous Chemical Purchasing and Record
 slug: /en/industry/education-d005-c065-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Lab Chemicals | HTTP | Versions
-meta_description: Lab Chemicals: review HTTP for version tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Chemical Procurement Ledger Versioning
+meta_description: Covers FastGPT http api integration in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Hazardous Chemical Procurement and Ledger Version Maintenance, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Integrations for Laboratory Hazardous Chemical Purchasing and Records: Maintain Document Versions and Changes

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c104-f015
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 玻璃财报分析的部署与升级
-meta_description: 玻璃财报分析的部署与升级：玻璃财报分析的部署与升级，涵盖配置与验证建议。。。。。
-keywords: 玻璃、财报分析与报告生成、部署与升级
+meta_title: 玻璃财报分析报告生成：FastGPT私有部署升级
+meta_description: 围绕浮法玻璃产能表、行情日报、光伏研报与订单统计的跨页表头、单位冲突及口径错位，结合MONGODB_URI与PG_URL配置约束，拆解FastGPT私有化边界、报文排障与上线回归核验路径。
+keywords: FastGPT, 玻璃, 财报分析与报告生成, FastGPT私有部署升级, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

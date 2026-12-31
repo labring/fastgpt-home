@@ -3,10 +3,11 @@ title: 留学行前培训与境外安全提醒的多语资料与术语处理：�
 slug: /zh/industry/education-d009-c047-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 留学行前培训与境外安全提醒｜向量索引·多语术语
-meta_description: 围绕留学行前培训与境外安全提醒的多语资料与术语处理，说明向量模型与索引的配置前提与核对动作，结合行前培训课件、安全提示清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT留学行前培训与境：向量索引实操
+meta_description: 针对行前培训课件、安全清单与紧急联系人表的跨表冲突，剖析FastGPT分块粒度与多向量映射权衡，给出索引重建窗口期盲区与语义坍缩的排障核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 留学行前培训与境外安全提醒, 多语资料与术语处理, FastGPT向量索引, MONGODB_URI, PG_URL
 ---
 
 # 留学行前培训与境外安全提醒的多语资料与术语处理：向量索引

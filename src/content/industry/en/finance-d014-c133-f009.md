@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c133-f009
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Citation Source and Traceability for Securities Financial
-meta_description: Citation Source and Traceability for Securities Financial Report Analysis
+meta_title: FastGPT Citation Traceability: Enterprise Architecture Guide
+meta_description: Production-grade FastGPT architecture guide for securities financial report analysis: covers cross-source field conflicts, quoteList citation chain.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Securities Financial Report Analysis with FastGPT, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citation Source and Traceability for Securities Financial Report Analysis

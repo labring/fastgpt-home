@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c039-f013
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Knowledge Base Retrieval and Recall for Kitchen and Bath
-meta_description: Knowledge Base Retrieval and Recall for Kitchen and Bath Appliance Marketing Content
+meta_title: FastGPT Knowledge Base Retrieval for Kitchen and Bathroom
+meta_description: Production FastGPT retrieval architecture for kitchen and bathroom appliance marketing content: multi-source document parsing risks, multi-path recall.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Kitchen and Bathroom Appliance Marketing Content, FastGPT RAG Retrieval, searchMode, usingReRank, enterprise RAG
 ---
 
 # Knowledge Base Retrieval and Recall for Kitchen and Bath Appliance Marketing Content

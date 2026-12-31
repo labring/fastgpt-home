@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c136-f005
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 贵金属融资日报的多轮对话与提示词
-meta_description: 贵金属融资日报的多轮对话与提示词：贵金属融资日报的多轮对话与提示词，涵盖配置与验证建议
-keywords: 贵金属、融资日报、多轮对话与提示词
+meta_title: 贵金属融资日报多轮对话与FastGPT提示词工程落地
+meta_description: 面向贵金属融资日报，拆解FastGPT行情快照、持仓明细、供需平衡表、交割结算单跨表冲突，结合chatId、messages、variables与maxContext权衡。
+keywords: FastGPT, 贵金属, 融资日报, FastGPT多轮对话编排, chatId, messages
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

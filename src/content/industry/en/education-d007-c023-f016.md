@@ -3,10 +3,11 @@ title: Forms and User Interaction for Student Discipline and Appeals: Trace Exce
 slug: /en/industry/education-d007-c023-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Student Appeals | Forms | Review
-meta_description: Student Appeals: review forms for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Form Input and Validation for Disciplinary Appeals
+meta_description: Architecture guide for FastGPT formInput state machine, cross-table document number conflicts, downstream validation nodes, and regression testing.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Disciplinary and Appeal Processing, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Student Discipline and Appeals: Trace Exceptions and Review Results

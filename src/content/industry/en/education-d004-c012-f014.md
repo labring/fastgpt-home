@@ -3,10 +3,11 @@ title: Model Integration and Configuration for District Teaching Research and Cl
 slug: /en/industry/education-d004-c012-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Teaching Reviews | Model Setup | Handover
-meta_description: Teaching Reviews: review model setup for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Teaching-Research Documents
+meta_description: Field conflicts across teaching-research records impose hard constraints on FastGPT model integration: per-document context boundaries, five model roles.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, District Teaching-Research Document Drafting and Responsibility Ha, FastGPT Model Configuration, quoteMaxToken, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for District Teaching Research and Classroom Reviews: Draft Materials and Hand Over Responsibilities

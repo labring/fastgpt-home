@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c043-f007
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 商业地产融资日报的工作流编排
-meta_description: 商业地产融资日报的工作流编排：商业地产融资日报的工作流编排，涵盖配置与验证建议。
-keywords: 商业地产、融资日报、工作流编排
+meta_title: 商业地产融资日报：FastGPT工作流编排
+meta_description: 围绕项目备案、商圈监测、物业台账、租约与运维档案，拆解FastGPT DAG编排、交互挂起、variables契约及日志排障验证路径。
+keywords: FastGPT, 商业地产, 融资日报, FastGPT工作流编排, variables, selectResult
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

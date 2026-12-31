@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d006-c099-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 燃气投研知识库建设的引用来源与溯源
-meta_description: 燃气投研知识库建设的引用来源与溯源：燃气投研知识库建设的引用来源与溯源，涵盖配置与验证建议
-keywords: 燃气、投研知识库建设与治理、引用来源与溯源
+meta_title: 燃气投研知识库建设治理：FastGPT引用溯源
+meta_description: 围绕燃气财报、管网台账、气源价格文件与政策库，解析跨页表格、口径冲突及废止条款治理，结合FastGPT引用参数权衡与日志核验方法。
+keywords: FastGPT, 燃气, 投研知识库建设与治理, FastGPT引用溯源, quoteList, responseData
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

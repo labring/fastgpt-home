@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for College Admissions Health Examination Organiza
 slug: /en/industry/education-d002-c053-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Tool Calls | Checks
-meta_description: Admissions Health Exams: review tool calls for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling and Plugins for Admissions Physical
+meta_description: Covers FastGPT tool calling & plugins in enterprise workloads, detailing functionCall constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Admissions Physical Examination Verification, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for College Admissions Health Examination Organization: Compare Documents and Locate Differences

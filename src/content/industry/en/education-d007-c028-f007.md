@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Vocational College Program Regi
 slug: /en/industry/education-d007-c028-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Vocational Programs | Chat Records | Review
-meta_description: Vocational Programs: review chat records for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Trails for Program Filing Review
+meta_description: Cross-table filing reconciliation with FastGPT conversation log pagination, chatId and responseChatItemId evidence snapshots, detail flags.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Vocational Program Filing, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Vocational College Program Registration: Trace Exceptions and Review Results

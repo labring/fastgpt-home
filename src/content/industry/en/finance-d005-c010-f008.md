@@ -4,11 +4,12 @@ slug: /en/industry/finance-d005-c010-f008
 page_type: Industry scenario page
 article_section: Customer Service and Account Enquiries
 is_part_of: FastGPT Tech Center
-meta_title: Tool Invocation and Plugins for Product Consultation
-meta_description: Tool Invocation and Plugins for Product Consultation Customer Service
+meta_title: FastGPT Tool Calling & Plugins for Product Advisory Customer
+meta_description: Production-grade FastGPT architecture guide for product advisory customer service, covering cross-source field conflicts, workflow tool execution.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Product Advisory Customer Service Workflows, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Invocation and Plugins for Product Consultation Customer Service

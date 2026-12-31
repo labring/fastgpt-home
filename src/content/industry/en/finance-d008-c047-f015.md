@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c047-f015
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Intelligent Due Diligence Reports
-meta_description: Deployment and Upgrade for Intelligent Due Diligence Reports: covering configuration and validation guidance.
+meta_title: FastGPT Deployment and Upgrade Guide for State-Owned Bank
+meta_description: Production-grade FastGPT architecture guidance for regulated due diligence workflows, covering heterogeneous document conflict resolution, private cluster.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, State-Owned Bank Intelligent Due Diligence Reporting, FastGPT Deployment & Upgrades, OpenSandbox, MONGODB_URI, enterprise RAG
 ---
 
 # Deployment and Upgrade for Intelligent Due Diligence Reports

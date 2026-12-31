@@ -3,10 +3,11 @@ title: Forms and User Interaction for Student Awards, Financial Aid and Hardship
 slug: /en/industry/education-d007-c022-f016
 page_type: 行业问题页
 application_area: education
-meta_title: Student Financial Aid | Forms | Review
-meta_description: Student Financial Aid: review forms for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Form Nodes: Aid Exception Tracing Architecture
+meta_description: FastGPT cross-source field conflicts, formInput suspension state machines, sandbox validation boundaries, and log-driven regression for student aid review.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Student Aid Exception Tracing and Manual Review, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Forms and User Interaction for Student Awards, Financial Aid and Hardship Assessment: Trace Exceptions and Review Results

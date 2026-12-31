@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c122-f001
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Financial Report
-meta_description: HTTP Interfaces and External Systems for Financial Report Analysis of Joint-Stock Banks
+meta_title: FastGPT HTTP API Integration for Joint-Stock Bank
+meta_description: Production-grade FastGPT HTTP node architecture for joint-stock bank financial report analysis, covering cross-page header conflicts, Bearer auth.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Joint-Stock Bank Financial Report Analysis Workflows, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Financial Report Analysis of Joint-Stock Banks

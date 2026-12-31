@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for Off-Campus Training Registratio
 slug: /en/industry/education-d010-c045-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Training Compliance | Chat Records | Operations
-meta_description: Training Compliance: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Log Auditing: chatId Pagination and Traceability
+meta_description: FastGPT conversation log auditing for compliance: chatId pagination limits, detail-based traceability, total semantics, shared MONGODB_URI I/O contention.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Compliance Evidence Chains, FastGPT Chat Log Auditing, chatId, pageSize, enterprise RAG
 ---
 
 # Conversation Records and Traceability for Off-Campus Training Registration and Compliance: Coordinate Operations and Application Handover

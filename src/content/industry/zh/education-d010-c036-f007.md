@@ -3,10 +3,11 @@ title: 专业技术人员职业资格考试报名审核的部署运维与应用�
 slug: /zh/industry/education-d010-c036-f007
 page_type: 行业问题页
 application_area: education
-meta_title: 专业技术人员职业资格考试报名审核｜会话记录·运维交接
-meta_description: 围绕专业技术人员职业资格考试报名审核的部署运维与应用交接，说明对话日志与审计的配置前提与核对动作，结合报名表、学历证明确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT专业技术人员职业：对话日志审计实操
+meta_description: 针对专业技术人员职业资格考试报名审核的部署运维与应用交接：日志审，剖析FastGPT在chatId与pageSize上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 专业技术人员职业资格考试报名审核, 部署运维与应用交接, FastGPT对话日志审计, chatId, pageSize
 ---
 
 # 专业技术人员职业资格考试报名审核的部署运维与应用交接：日志审

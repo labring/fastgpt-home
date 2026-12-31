@@ -3,10 +3,11 @@ title: 培训机构教务排课与消课的材料起草与责任交接：工作�
 slug: /zh/industry/education-d004-c044-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构教务排课与消课｜工作流·起草交接
-meta_description: 围绕培训机构教务排课与消课的材料起草与责任交接，说明工作流编排的配置前提与核对动作，结合课表、消课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 培训机构排课消课工作流编排：FastGPT参数契约与排障
+meta_description: 围绕培训机构教务排课与消课非标单据与跨表冲突，拆解FastGPT在工作流编排中的formInputResult与selectResult参数边界、内网权限控制及运行日志回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构教务排课与消课, 材料起草与责任交接, FastGPT工作流编排, formInputResult, selectResult
 ---
 
 # 培训机构教务排课与消课的材料起草与责任交接：工作流编排

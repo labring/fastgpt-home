@@ -3,10 +3,11 @@ title: Workflow Orchestration for School Admissions and Enrollment Organization:
 slug: /en/industry/education-d008-c008-f008
 page_type: 行业问题页
 application_area: education
-meta_title: School Admissions | Workflows | Access
-meta_description: School Admissions: review workflows for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for School Admission
+meta_description: Cross-source field conflicts, DAG suspension contracts, and silent empty-run failures in FastGPT admission workflows, with node-level constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Admission Authorization and External Services, FastGPT Workflow Orchestration, variables, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for School Admissions and Enrollment Organization: Manage Authorized Access and External Services

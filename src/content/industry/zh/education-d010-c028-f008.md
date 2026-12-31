@@ -3,10 +3,11 @@ title: 职业院校专业设置备案的部署运维与应用交接：工作流�
 slug: /zh/industry/education-d010-c028-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校专业设置备案｜工作流·运维交接
-meta_description: 围绕职业院校专业设置备案的部署运维与应用交接，说明工作流编排的配置前提与核对动作，结合专业设置备案表、人才需求论证确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT职业院校专业设置备案：部署运维应用工作流编排
+meta_description: 聚焦专业设置备案表与师资设备清单跨表冲突，拆解FastGPT工作流编排中variables契约、selectResult分支与responseData回写约束。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校专业设置备案, 部署运维与应用交接, FastGPT工作流编排, variables, responseData
 ---
 
 # 职业院校专业设置备案的部署运维与应用交接：工作流编排

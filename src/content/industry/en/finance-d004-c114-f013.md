@@ -4,11 +4,12 @@ slug: /en/industry/finance-d004-c114-f013
 page_type: Industry scenario page
 article_section: Compliance and Internal Policy Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Regulatory Compliance Knowledge Base Retrieval and Recall
-meta_description: Regulatory Compliance Knowledge Base Retrieval and Recall
+meta_title: FastGPT Retrieval Architecture for Regulated Compliance
+meta_description: Production-grade FastGPT retrieval design for heterogeneous regulatory documents, covering hybrid search parameters, private deployment boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Regulated Compliance Knowledge Bases, FastGPT RAG Retrieval, usingReRank, similarity, enterprise RAG
 ---
 
 # Regulatory Compliance Knowledge Base Retrieval and Recall

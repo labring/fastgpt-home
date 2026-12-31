@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for Research Project Task Agreement S
 slug: /en/industry/education-d008-c058-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Research Agreements | Conversation | Access
-meta_description: Research Agreements: review conversation for authorized access. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Task Agreement Dialogue: Context Anchoring
+meta_description: Field conflicts and dirty data in research task agreements, FastGPT memory-turn truncation, variables anchoring, customUid locking, and log-based checks.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Research Project Task Agreements, FastGPT Multi-Turn Prompts, variables, messages, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for Research Project Task Agreement Signing: Manage Authorized Access and External Services

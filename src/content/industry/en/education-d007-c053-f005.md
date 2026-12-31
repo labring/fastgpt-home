@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for College Admissions Health Examina
 slug: /en/industry/education-d007-c053-f005
 page_type: 行业问题页
 application_area: education
-meta_title: Admissions Health Exams | Conversation | Review
-meta_description: Admissions Health Exams: review conversation for exception review. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Admissions Physical Exam Anomaly Traceability
+meta_description: Field-level conflict resolution and variables key anchoring for admissions physical exam review in FastGPT: memory window trade-offs, customUid locking.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, University Admissions Physical Examinations, FastGPT Multi-Turn Prompts, messages, variables, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for College Admissions Health Examination Organization: Trace Exceptions and Review Results

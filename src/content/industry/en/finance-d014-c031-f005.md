@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c031-f005
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompting for Chemical
-meta_description: Multi-turn Dialogue and Prompting for Chemical Pharmaceutical Financial Report Analysis
+meta_title: FastGPT Multi-Turn Prompts for Chemical Pharmaceutical
+meta_description: Covers FastGPT multi-turn prompts in enterprise workloads, detailing variables constraints, isolation rules, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Chemical Pharmaceutical Financial Report Analysis, FastGPT Multi-Turn Prompts, variables, messages, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompting for Chemical Pharmaceutical Financial Report Analysis

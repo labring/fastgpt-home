@@ -4,11 +4,12 @@ slug: /en/industry/finance-d014-c062-f011
 page_type: Industry scenario page
 article_section: Financial Statement Analysis and Reporting
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Advertising and Marketing
-meta_description: Document Parsing and Chunking for Advertising and Marketing Financial Report Analysis
+meta_title: FastGPT Parsing & Chunking for Ad Financial Report Workflows
+meta_description: Production-grade FastGPT architecture guide covering heterogeneous ad data conflicts, server-side parsing pipeline boundaries, component-level checks.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Advertising Marketing Financial Report Analysis, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Advertising and Marketing Financial Report Analysis

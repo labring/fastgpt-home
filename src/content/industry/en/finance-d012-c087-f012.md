@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c087-f012
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Model Integration and Configuration for Auto Parts
-meta_description: Model Integration and Configuration for Auto Parts Marketing Content
+meta_title: FastGPT Model Configuration for Automotive Parts Marketing
+meta_description: Production FastGPT architecture guide for automotive parts marketing: multi-source document extraction risks, server-side model gateway role binding.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automotive Parts Marketing Content, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Auto Parts Marketing Content

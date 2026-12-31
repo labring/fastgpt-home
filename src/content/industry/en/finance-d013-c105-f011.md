@@ -4,11 +4,12 @@ slug: /en/industry/finance-d013-c105-f011
 page_type: Industry scenario page
 article_section: Financing Daily Report
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Biologics Financing Daily
-meta_description: Document Parsing and Chunking for Biologics Financing Daily Reports
+meta_title: FastGPT Parsing & Chunking for Biopharma Financing Reports
+meta_description: Production FastGPT architecture guide for biopharma financing daily reports: unstructured document edge cases, three-state index pipeline tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Biopharma Financing Daily Reports on FastGPT, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Biologics Financing Daily Reports

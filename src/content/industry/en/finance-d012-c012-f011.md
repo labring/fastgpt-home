@@ -4,11 +4,12 @@ slug: /en/industry/finance-d012-c012-f011
 page_type: Industry scenario page
 article_section: Marketing Content and Lead Generation
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Residential Development
-meta_description: Document Parsing and Chunking for Residential Development Marketing Content
+meta_title: FastGPT Parsing & Chunking for Real Estate Marketing Docs
+meta_description: Production guide to FastGPT document parsing, chunking, and three-state indexing for residential development marketing materials, covering cross-source.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Residential Development Marketing Content, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Residential Development Marketing Content

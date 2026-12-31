@@ -3,10 +3,11 @@ title: 科研项目年度进展与验收的多语资料与术语处理：文档�
 slug: /zh/industry/education-d009-c060-f012
 page_type: 行业问题页
 application_area: education
-meta_title: 科研项目年度进展与验收｜文档解析·多语术语
-meta_description: 围绕科研项目年度进展与验收的多语资料与术语处理，说明文档解析与分块的配置前提与核对动作，结合年度进展报告、中期检查材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研验收多语资料解析分块：FastGPT参数权衡与排障
+meta_description: 针对年度进展报告与验收材料中扫描印章、跨页表格与多语术语混杂，剖析FastGPT文档解析分块中chunkSize与chunkSplitter的切分博弈。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研项目年度进展与验收, 多语资料与术语处理, FastGPT文档解析分块, indexing, indexed
 ---
 
 # 科研项目年度进展与验收的多语资料与术语处理：文档解析与分块

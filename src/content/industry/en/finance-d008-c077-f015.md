@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c077-f015
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Tourism Attraction Intelligent
-meta_description: Deployment and Upgrade for Tourism Attraction Intelligent Due Diligence Reports
+meta_title: FastGPT Deployment and Upgrade Guide for Smart Scenic Area
+meta_description: Production FastGPT architecture for scenic area due diligence: multi-source data alignment, private cluster upgrades, release gates.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Smart Scenic Area Due Diligence Reporting, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Tourism Attraction Intelligent Due Diligence Reports

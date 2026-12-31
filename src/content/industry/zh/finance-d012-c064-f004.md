@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d012-c064-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 影视院线营销内容的向量模型与索引
-meta_description: 影视院线营销内容的向量模型与索引：影视院线营销内容的向量模型与索引，涵盖配置与验证建议
-keywords: 影视院线、营销内容与获客、向量模型与索引
+meta_title: 影视院线营销内容获客：FastGPT向量索引
+meta_description: 围绕院线日报、票房导出、排期日志与备案公示，拆解跨页表头、编码错列、档期偏移及废止条款污染，说明FastGPT分块参数、双库映射与模型切换盲区的核验方法。
+keywords: FastGPT, 影视院线, 营销内容与获客, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

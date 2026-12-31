@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c127-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 航空装备智能尽调报告的引用来源与溯源
-meta_description: 航空装备智能尽调报告的引用来源与溯源：航空装备智能尽调报告的引用来源与溯源，涵盖配置与验证建议
-keywords: 航空装备、智能尽调报告、引用来源与溯源
+meta_title: 航空装备智能尽调报告：FastGPT引用溯源
+meta_description: 围绕主机厂年报、型号节点公告、军工研报与航材报价单，解析跨页表头、单位混用、印章遮挡和时序错位下的 FastGPT 引用参数权衡、空引用阻断及日志核验方法。
+keywords: FastGPT, 航空装备, 智能尽调报告, FastGPT引用溯源, quoteList, detail
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

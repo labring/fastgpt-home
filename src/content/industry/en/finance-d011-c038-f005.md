@@ -4,11 +4,12 @@ slug: /en/industry/finance-d011-c038-f005
 page_type: Industry scenario page
 article_section: In-App Natural Language Search
 is_part_of: FastGPT Tech Center
-meta_title: In-App Natural Language Search for Historical Query
-meta_description: In-App Natural Language Search for Historical Query Records: Multi-Turn Dialogues and Prompt Configuration
+meta_title: FastGPT Multi-Turn Prompts for FastGPT Historical Query Logs
+meta_description: Production engineering guide for FastGPT historical query log retrieval, covering cross-table key conflicts, time-series pollution, context assembly.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, FastGPT Historical Query Logs, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # In-App Natural Language Search for Historical Query Records: Multi-Turn Dialogues and Prompt Configuration

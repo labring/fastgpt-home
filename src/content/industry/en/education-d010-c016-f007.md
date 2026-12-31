@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for School Safety Inspections and I
 slug: /en/industry/education-d010-c016-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Campus Safety | Chat Records | Operations
-meta_description: Campus Safety: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Log Auditing for School Safety Incident Reporting
+meta_description: FastGPT field conflicts across safety documents, paginated conversation audit constraints, log store co-tenancy versus split deployment, and pre-release regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, School Safety Incident Reporting, FastGPT Chat Log Auditing, chatId, total, enterprise RAG
 ---
 
 # Conversation Records and Traceability for School Safety Inspections and Incident Reporting: Coordinate Operations and Application Handover

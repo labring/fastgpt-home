@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Degree Awards and Certificate Information R
 slug: /en/industry/education-d005-c026-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Degree Certificates | Vector Indexes | Versions
-meta_description: Degree Certificates: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Degree Conferral Records
+meta_description: Field conflicts and vector distortion in degree conferral documents, FastGPT chunking limits via defaultToken and maxToken, index queue state mapping.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Degree Conferral and Certificate Reporting Records, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Degree Awards and Certificate Information Reporting: Maintain Document Versions and Changes

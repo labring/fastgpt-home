@@ -3,10 +3,11 @@ title: Conversation Records and Traceability for College Entrance Exam Applicati
 slug: /en/industry/education-d010-c051-f007
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Chat Records | Operations
-meta_description: Entrance Exam Eligibility: review chat records for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Audit Logs for Gaokao Eligibility Review
+meta_description: Covers FastGPT chat log auditing for Gaokao Registration Eligibility Review, detailing chatId constraints, deployment boundaries, and runtime payload verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Gaokao Registration Eligibility Review, FastGPT Chat Log Auditing, chatId, responseChatItemId, enterprise RAG
 ---
 
 # Conversation Records and Traceability for College Entrance Exam Application Eligibility: Coordinate Operations and Application Handover

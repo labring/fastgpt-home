@@ -3,10 +3,11 @@ title: 职业院校人才培养方案制定的授权访问与对外服务：表�
 slug: /zh/industry/education-d008-c029-f016
 page_type: 行业问题页
 application_area: education
-meta_title: 职业院校人才培养方案制定｜表单交互·授权访问
-meta_description: 围绕职业院校人才培养方案制定的授权访问与对外服务，说明表单与交互的配置前提与核对动作，结合人才培养方案、课程标准确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 职业院校人才培养方案表单交互：FastGPT授权服务与核验
+meta_description: 聚焦人才培养方案制定中的表单交互与授权服务，剖析FastGPT岗位能力分析表与课程标准跨表冲突，详解formInput挂起恢复机制及下游校验边界，提供日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 职业院校人才培养方案制定, 授权访问与对外服务, FastGPT表单交互编排, formInput, formInputResult
 ---
 
 # 职业院校人才培养方案制定的授权访问与对外服务：表单与交互

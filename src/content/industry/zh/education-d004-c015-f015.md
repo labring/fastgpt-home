@@ -3,10 +3,11 @@ title: 中小学心理健康筛查与转介的材料起草与责任交接：检�
 slug: /zh/industry/education-d004-c015-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学心理健康筛查与转介｜知识检索·起草交接
-meta_description: 围绕中小学心理健康筛查与转介的材料起草与责任交接，说明知识库检索与召回的配置前提与核对动作，结合心理筛查方案、访谈记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学心理健康筛：知识库召回实操
+meta_description: 聚焦心理筛查方案、访谈记录与转介单跨表冲突，剖析FastGPTsearchMode、similarity、limit与quoteMaxToken在混合检索中的制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学心理健康筛查与转介, 材料起草与责任交接, FastGPT知识库召回, searchMode, usingReRank
 ---
 
 # 中小学心理健康筛查与转介的材料起草与责任交接：检索召回

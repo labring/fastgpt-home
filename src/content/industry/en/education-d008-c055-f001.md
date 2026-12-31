@@ -3,10 +3,11 @@ title: HTTP Integrations for Adult College Entrance Applications and Admissions:
 slug: /en/industry/education-d008-c055-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Adult Admissions | HTTP | Access
-meta_description: Adult Admissions: review HTTP for authorized access. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Exam Registration Admission Interfaces
+meta_description: Field conflicts, authorization constraints, pagination limits, and runtime verification for FastGPT HTTP request nodes serving adult education exam.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Adult Education Exam Registration and Admission Management, FastGPT HTTP API Integration, responseData, variables, enterprise RAG
 ---
 
 # HTTP Integrations for Adult College Entrance Applications and Admissions: Manage Authorized Access and External Services

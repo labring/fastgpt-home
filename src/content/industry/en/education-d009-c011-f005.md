@@ -3,10 +3,11 @@ title: Multi-Turn Conversation and Prompts for School Exam Question Setting and 
 slug: /en/industry/education-d009-c011-f005
 page_type: 行业问题页
 application_area: education
-meta_title: School Exams | Conversation | Multilingual
-meta_description: School Exams: review conversation for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Multi-Turn Prompts for Multilingual Exam Item
+meta_description: Engineering guide for FastGPT multi-turn dialogue in exam scoring: table field conflicts, memory truncation, variable pinning, and log-based verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Exam Item Development and Scoring, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-Turn Conversation and Prompts for School Exam Question Setting and Grading: Handle Multilingual Materials and Terminology

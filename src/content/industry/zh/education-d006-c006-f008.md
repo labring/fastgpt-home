@@ -3,10 +3,11 @@ title: 幼儿园办园行为与质量自评的进度记录与统计核对：工�
 slug: /zh/industry/education-d006-c006-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园办园行为与质量自评｜工作流·进度核对
-meta_description: 围绕幼儿园办园行为与质量自评的进度记录与统计核对，说明工作流编排的配置前提与核对动作，结合自评报告、问题清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 幼儿园办园质量自评工作流编排：FastGPT参数契约与排障
+meta_description: 聚焦48考查要点取证与整改项拆分，剖析FastGPT工作流编排中variables类型契约、selectResult分支路由与responseData回传的工程权衡。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园办园行为与质量自评, 进度记录与统计核对, FastGPT工作流编排, selectResult, variables
 ---
 
 # 幼儿园办园行为与质量自评的进度记录与统计核对：工作流编排

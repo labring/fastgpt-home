@@ -4,11 +4,12 @@ slug: /en/industry/finance-d005-c135-f011
 page_type: Industry scenario page
 article_section: Customer Service and Account Enquiries
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Account Issue Customer
-meta_description: Document Parsing and Chunking for Account Issue Customer Service
+meta_title: FastGPT Chunking Guide for Account Support Documents
+meta_description: Production FastGPT architecture guide for account service ticket parsing, chunk sizing, three-state indexing, and runtime verification for on-prem customer.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Account Issue Customer Service, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Account Issue Customer Service

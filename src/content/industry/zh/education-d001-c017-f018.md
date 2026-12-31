@@ -3,10 +3,11 @@ title: 本科专业设置与动态调整的业务依据查询：重排与混合�
 slug: /zh/industry/education-d001-c017-f018
 page_type: 行业问题页
 application_area: education
-meta_title: 本科专业设置与动态调整｜重排检索·依据查询
-meta_description: 围绕本科专业设置与动态调整的业务依据查询，说明重排与混合检索的配置前提与核对动作，结合专业设置申请表、人才培养方案确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT本科专业设置与动：混合检索重排实操
+meta_description: 围绕本科专业设置与动态调整业务依据查询核心单据与跨表冲突，剖析FastGPT在searchMode与similarity上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 本科专业设置与动态调整, 业务依据查询, FastGPT混合检索重排, searchMode, similarity
 ---
 
 # 本科专业设置与动态调整的业务依据查询：重排与混合检索

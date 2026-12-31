@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c129-f011
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for Financial Leasing
-meta_description: Document Parsing and Chunking for Financial Leasing Research Report Retrieval
+meta_title: FastGPT Document Chunking for Financial Leasing Research
+meta_description: Covers non-standard multi-source leasing document structures, FastGPT server-side parsing pipelines, three-state indexing, chunk parameter tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Financial Leasing Research Report Retrieval, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Financial Leasing Research Report Retrieval

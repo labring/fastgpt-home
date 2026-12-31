@@ -4,11 +4,12 @@ slug: /en/industry/finance-d015-c137-f007
 page_type: Industry scenario page
 article_section: Risk Control and Credit Document Review
 is_part_of: FastGPT Tech Center
-meta_title: Workflow Orchestration for Loan Backlog Risk Control
-meta_description: Workflow Orchestration for Loan Backlog Risk Control
+meta_title: FastGPT Workflow Orchestration for Post-Loan Ledger Risk
+meta_description: Production-grade FastGPT architecture guide for post-loan ledger risk control, covering primary key mismatch resolution, DAG orchestration boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Post-Loan Ledger Risk Control Workflow Orchestration, FastGPT Workflow Orchestration, variables, nodeId, enterprise RAG
 ---
 
 # Workflow Orchestration for Loan Backlog Risk Control

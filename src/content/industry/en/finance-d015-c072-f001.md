@@ -4,11 +4,12 @@ slug: /en/industry/finance-d015-c072-f001
 page_type: Industry scenario page
 article_section: Risk Control and Credit Document Review
 is_part_of: FastGPT Tech Center
-meta_title: HTTP Interfaces and External Systems for Credit Application
-meta_description: HTTP Interfaces and External Systems for Credit Application Risk Control
+meta_title: FastGPT HTTP Node Guide for Credit Risk Control Integration
+meta_description: Production architecture guide for FastGPT HTTP request nodes in credit risk workflows, covering cross-system data conflicts, integration boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Credit Application Risk Control, FastGPT HTTP API Integration, variables, responseData, enterprise RAG
 ---
 
 # HTTP Interfaces and External Systems for Credit Application Risk Control

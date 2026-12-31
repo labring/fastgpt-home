@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Enterprise Employee Skills Assessme
 slug: /en/industry/education-d009-c035-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Employee Skills | Citations | Multilingual
-meta_description: Employee Skills: review citations for multilingual work. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Citation Provenance for Competency Evaluation
+meta_description: FastGPT cross-source field conflicts, quoteList null blocking, quoteMaxToken truncation, similarity filtering, and log-level regression verification for auditable.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Competency Evaluation Corpora in FastGPT, FastGPT Citation Traceability, quoteList, similarity, enterprise RAG
 ---
 
 # Citations and Source Traceability for Enterprise Employee Skills Assessment: Handle Multilingual Materials and Terminology

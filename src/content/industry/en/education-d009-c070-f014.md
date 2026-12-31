@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Academic Journal Business Partner
 slug: /en/industry/education-d009-c070-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Partnerships | Model Setup | Multilingual
-meta_description: Journal Partnerships: review model setup for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Model Integration for Journal Cooperation Management
+meta_description: Engineering guide for FastGPT model integration in academic journal cooperation management: cross-table field conflicts, heterogeneous message constraints.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Terminology Processing in Academic Journal Business, FastGPT Model Configuration, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Model Integration and Configuration for Academic Journal Business Partnerships: Handle Multilingual Materials and Terminology

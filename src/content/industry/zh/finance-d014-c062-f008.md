@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d014-c062-f008
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 广告营销财报分析的工具调用与插件
-meta_description: 广告营销财报分析的工具调用与插件：广告营销财报分析的工具调用与插件，涵盖配置与验证建议
-keywords: 广告营销、财报分析与报告生成、工具调用与插件
+meta_title: 广告营销财报分析报告生成：FastGPT工具调用插件
+meta_description: 围绕投放后台报表、监测API、竞品素材库与平台规则文档，拆解FastGPT工作流工具节点的functionCall触发、必填主键约束、动态鉴权与沙盒边界。
+keywords: FastGPT, 广告营销, 财报分析与报告生成, FastGPT工具调用插件, functionCall, toolChoice
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

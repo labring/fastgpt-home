@@ -3,10 +3,11 @@ title: 选课排课与教室资源调度的异常追溯与人工复核：HTTP �
 slug: /zh/industry/education-d007-c019-f001
 page_type: 行业问题页
 application_area: education
-meta_title: 选课排课与教室资源调度｜接口调用·异常追溯
-meta_description: 围绕选课排课与教室资源调度的异常追溯与人工复核，说明HTTP 接口与外部系统的配置前提与核对动作，结合开课计划、排课表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT选课排课与教室资：HTTP接口集成实操
+meta_description: 聚焦选课排课异常追溯中跨学院冲突与教室匹配痛点，拆解FastGPT工作流HTTP节点鉴权、分页与假成功识别，结合日志报文定位与回归验证。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 选课排课与教室资源调度, 异常追溯与人工复核, FastGPTHTTP接口集成, variables, responseData
 ---
 
 # 选课排课与教室资源调度的异常追溯与人工复核：HTTP 接口

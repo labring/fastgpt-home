@@ -3,10 +3,11 @@ title: Database Connections and Operations for Graduate Admissions Interviews an
 slug: /en/industry/education-d010-c024-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Databases | Operations
-meta_description: Graduate Admissions: review databases for operational handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Admissions Deployment: Database and Runtime Handover
+meta_description: Cross-store field conflicts, connection pool exhaustion, backup consistency, and sandbox quotas across MongoDB, pgvector, and Redis in FastGPT admissions.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Review, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Graduate Admissions Interviews and Selection: Coordinate Operations and Application Handover

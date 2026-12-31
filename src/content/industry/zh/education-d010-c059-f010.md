@@ -3,10 +3,11 @@ title: 科研经费预算调整与报销的部署运维与应用交接：引用�
 slug: /zh/industry/education-d010-c059-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 科研经费预算调整与报销｜引用溯源·运维交接
-meta_description: 围绕科研经费预算调整与报销的部署运维与应用交接，说明引用来源与溯源的配置前提与核对动作，结合预算调整申请、报销单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT科研经费预算调整与报销：部署运维应用引用溯源
+meta_description: 针对预算调整申请与报销单跨表核对，剖析FastGPT检索节点quoteList空数组与quoteMaxToken裁剪的权衡，给出内网部署下引用溯源排障与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研经费预算调整与报销, 部署运维与应用交接, FastGPT引用溯源, quoteList, quoteMaxToken
 ---
 
 # 科研经费预算调整与报销的部署运维与应用交接：引用来源与溯源

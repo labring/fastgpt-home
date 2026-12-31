@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c060-1
 page_type: 行业作业环节页
 article_section: 信托
 is_part_of: FastGPT 技术中心
-meta_title: 风险处置服务信托的核对大量债权主体、金额、顺位与受益权映射：哪一部分能交给系统
-meta_description: 风险处置服务信托的核对大量债权主体、金额、顺位与受益权映射：哪一部分能交给系统：风险处置服务信托的核对大量债权主体、金额、顺位与受益权映射：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 风险处置服务信托、信托、环节1
+meta_title: 风险处置服务信托债权核对工作流编排与FastGPT参数边界
+meta_description: 拆解受益权清单跨页表头错位与债权确认书印章遮挡的核对难点，剖析FastGPT工作流中variables类型契约与selectResult分支路由的工程权衡。
+keywords: FastGPT, 风险处置服务信托, 核对大量债权主体、金额、顺位与受益权映射, FastGPT工作流编排, variables, selectResult
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c124-f008
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Tool Calling and Plugins for Automated Equipment Yield Rates
-meta_description: Tool Calling and Plugins for Automated Equipment Yield Rates
+meta_title: FastGPT Tool Calling Guide for Equipment Yield Workflows
+meta_description: Production FastGPT architecture guide for automated equipment yield workflows, covering cross-source data conflicts, tool call parameter tradeoffs.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Automated Equipment Yield Calculations, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calling and Plugins for Automated Equipment Yield Rates

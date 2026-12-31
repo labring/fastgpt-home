@@ -3,10 +3,11 @@ title: Document Parsing and Chunking for Initial Review of Academic Journal Subm
 slug: /en/industry/education-d001-c066-f012
 page_type: 行业问题页
 application_area: education
-meta_title: Journal Submissions | Parsing | Evidence
-meta_description: Journal Submissions: review parsing for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Parsing and Chunking for Journal Review
+meta_description: Engineering guide to FastGPT document parsing and chunking for journal initial review: heterogeneous submission records, chunkSize and chunkSplitter.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Journal Initial Review, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for Initial Review of Academic Journal Submissions: Find Supporting Evidence

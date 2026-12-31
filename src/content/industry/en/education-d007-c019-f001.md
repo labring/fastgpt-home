@@ -3,10 +3,11 @@ title: HTTP Integrations for Course Selection, Timetables and Classroom Allocati
 slug: /en/industry/education-d007-c019-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | HTTP | Review
-meta_description: Course Scheduling: review HTTP for exception review. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Nodes for Registrar Conflict Tracing
+meta_description: Architecture guide for tracing course-scheduling conflicts through FastGPT workflow HTTP nodes: auth headers, offset pagination, false-success detection.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Cross-Registrar Conflict Tracing with Workflow HTTP, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Course Selection, Timetables and Classroom Allocation: Trace Exceptions and Review Results

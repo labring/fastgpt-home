@@ -3,10 +3,11 @@ title: 科研伦理审查的业务依据查询：向量模型与索引
 slug: /zh/industry/education-d001-c062-f004
 page_type: 行业问题页
 application_area: education
-meta_title: 科研伦理审查｜向量索引·依据查询
-meta_description: 围绕科研伦理审查的业务依据查询，说明向量模型与索引的配置前提与核对动作，结合伦理审查申请、知情同意书模板确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 科研伦理审查业务依据查询：FastGPT向量索引
+meta_description: 针对伦理审查申请、知情同意书与风险评估表的多源异构核对，剖析FastGPT分块粒度与多向量映射的召回精度权衡，揭示重建索引窗口期盲区与专业缩写语义坍缩的排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 科研伦理审查, 业务依据查询, FastGPT向量索引, defaultToken, maxToken
 ---
 
 # 科研伦理审查的业务依据查询：向量模型与索引

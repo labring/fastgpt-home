@@ -3,10 +3,11 @@ title: 中小学考试命题阅卷的授权访问与对外服务：多轮对话�
 slug: /zh/industry/education-d008-c011-f005
 page_type: 行业问题页
 application_area: education
-meta_title: 中小学考试命题阅卷｜多轮对话·授权访问
-meta_description: 围绕中小学考试命题阅卷的授权访问与对外服务，说明多轮对话与提示词的配置前提与核对动作，结合命题双向细目表、试卷确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT中小学考试命题阅卷：授权访问对外多轮对话编排
+meta_description: 基于FastGPT拆解双向细目表与评分细则在多轮对话中的指代消解与上下文污染权衡，给出chatId记忆截取、variables主键固化与maxContext约束的排障核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 中小学考试命题阅卷, 授权访问与对外服务, FastGPT多轮对话编排, chatId, messages
 ---
 
 # 中小学考试命题阅卷的授权访问与对外服务：多轮对话与提示词

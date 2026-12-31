@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c156-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 黑色家电智能尽调报告的文档解析与分块
-meta_description: 黑色家电智能尽调报告的文档解析与分块：黑色家电智能尽调报告的文档解析与分块，涵盖配置与验证建议
-keywords: 黑色家电、智能尽调报告、文档解析与分块
+meta_title: 黑色家电智能尽调报告：FastGPT文档解析分块
+meta_description: 聚焦黑色家电行业周报、技术白皮书、原材料行情、专利与电商榜单，解析跨页表头、印章遮挡、型号别名及时间戳错位，结合FastGPT三态索引与分块参数权衡，给出日志核验路径。
+keywords: FastGPT, 黑色家电, 智能尽调报告, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

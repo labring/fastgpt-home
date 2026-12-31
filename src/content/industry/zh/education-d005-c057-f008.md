@@ -3,10 +3,11 @@ title: 国家重点研发计划项目申报的资料版本与变更维护：工�
 slug: /zh/industry/education-d005-c057-f008
 page_type: 行业问题页
 application_area: education
-meta_title: 国家重点研发计划项目申报｜工作流·版本维护
-meta_description: 围绕国家重点研发计划项目申报的资料版本与变更维护，说明工作流编排的配置前提与核对动作，结合项目申报书、预算申报书确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT国家重点研发计划：工作流编排实操
+meta_description: 面向项目申报书与预算申报书的版本变更维护，拆解FastGPT工作流在跨单位附件汇总、指南条件判定与交互挂起恢复中的参数契约，给出日志定位与回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 国家重点研发计划项目申报, 资料版本与变更维护, FastGPT工作流编排, variables, selectResult
 ---
 
 # 国家重点研发计划项目申报的资料版本与变更维护：工作流编排

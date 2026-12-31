@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c096-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 焦炭融资日报的知识库检索与召回
-meta_description: 焦炭融资日报的知识库检索与召回：焦炭融资日报的知识库检索与召回，涵盖配置与验证建议
-keywords: 焦炭、融资日报、知识库检索与召回
+meta_title: 焦炭融资日报：FastGPT知识库召回
+meta_description: 围绕焦炭交割结算单、港口报价、钢厂台账与协会调研，解析跨页表头、印章遮挡、品级别名及时序错位下的FastGPT检索参数权衡、私有化边界与日志回归核验。
+keywords: FastGPT, 焦炭, 融资日报, FastGPT知识库召回, searchMode, usingReRank
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

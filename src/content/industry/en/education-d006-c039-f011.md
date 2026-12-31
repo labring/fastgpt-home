@@ -3,10 +3,11 @@ title: Database Connections and Operations for Exam Organization and Misconduct 
 slug: /en/industry/education-d006-c039-f011
 page_type: 行业问题页
 application_area: education
-meta_title: Exam Administration | Databases | Progress
-meta_description: Exam Administration: review databases for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Exam Ops: Cross-Table Conflicts & DB Trade-offs
+meta_description: Covers FastGPT database & ops in enterprise workloads, detailing MONGODB_URI constraints, isolation rules, and runtime log verification.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Progress Tracking and Statistical Reconciliation, FastGPT Database & Ops, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Database Connections and Operations for Exam Organization and Misconduct Handling: Track Progress and Check Statistics

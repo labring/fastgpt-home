@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d005-c067-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 投诉工单客户服务的知识库检索与召回
-meta_description: 投诉工单客户服务的知识库检索与召回：投诉工单客户服务的知识库检索与召回，涵盖配置与验证建议
-keywords: 投诉工单、客户服务与账户咨询、知识库检索与召回
+meta_title: 投诉工单客户服务账户咨询：FastGPT知识库召回
+meta_description: 围绕客服工单、监管转办单、网点登记与理赔记录，解析扫描件错位、编号冲突和时序偏差下的 FastGPT 检索链路、参数裁剪及日志回归方法。
+keywords: FastGPT, 投诉工单, 客户服务与账户咨询, FastGPT知识库召回, searchMode, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

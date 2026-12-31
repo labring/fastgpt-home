@@ -3,10 +3,11 @@ title: Workflow Orchestration for Peer Review Organization: Handle Questions and
 slug: /en/industry/education-d003-c067-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Workflows | Intake
-meta_description: Peer Review: review workflows for question intake. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Peer Review Workflow: Intake and Follow-Up
+meta_description: FastGPT workflow orchestration for peer review Q&A intake: cross-document field conflicts, variables type contracts, missing-item follow-up branches.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Q&A Intake and Missing-Item Follow-Up, FastGPT Workflow Orchestration, responseData, selectResult, enterprise RAG
 ---
 
 # Workflow Orchestration for Peer Review Organization: Handle Questions and Collect Missing Information

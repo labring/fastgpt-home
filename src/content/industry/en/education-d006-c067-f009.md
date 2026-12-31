@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Peer Review Organization: Track Progress and C
 slug: /en/industry/education-d006-c067-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Tool Calls | Progress
-meta_description: Peer Review: review tool calls for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Tool Calling for Peer Review Reconciliation
+meta_description: Engineering guide for FastGPT tool calling in peer review: functionCall constraints, toolChoice enforcement, OpenSandbox limits, and log-based regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Progress Reconciliation, FastGPT Tool Calling & Plugins, functionCall, toolChoice, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Peer Review Organization: Track Progress and Check Statistics

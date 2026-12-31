@@ -4,11 +4,12 @@ slug: /en/industry/finance-d009-c113-f005
 page_type: Industry scenario page
 article_section: Research Report Search and Q&A
 is_part_of: FastGPT Tech Center
-meta_title: Multi-turn Dialogue and Prompt Engineering for Baijiu
-meta_description: Multi-turn Dialogue and Prompt Engineering for Baijiu Research Report Retrieval
+meta_title: FastGPT Multi-Turn Baijiu Retrieval Architecture Guide
+meta_description: Production-grade FastGPT architecture guide for multi-turn baijiu research retrieval, covering heterogeneous document field conflicts, context window.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Multi-Turn Baijiu Research Report Retrieval and Prompt, FastGPT Multi-Turn Prompts, messages, chatId, enterprise RAG
 ---
 
 # Multi-turn Dialogue and Prompt Engineering for Baijiu Research Report Retrieval

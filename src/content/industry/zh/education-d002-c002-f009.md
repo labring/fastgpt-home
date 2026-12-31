@@ -3,10 +3,11 @@ title: 幼儿园游戏活动组织的材料核对与差异定位：工具调用�
 slug: /zh/industry/education-d002-c002-f009
 page_type: 行业问题页
 application_area: education
-meta_title: 幼儿园游戏活动组织｜工具调用·材料核对
-meta_description: 围绕幼儿园游戏活动组织的材料核对与差异定位，说明工具调用与插件的配置前提与核对动作，结合游戏观察记录、区域活动计划确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT幼儿园游戏活动组织：材料核对差异工具调用插件
+meta_description: 围绕幼儿园游戏活动组织材料核对与差异定位核心单据与跨表冲突，剖析FastGPT在functionCall与toolChoice上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 幼儿园游戏活动组织, 材料核对与差异定位, FastGPT工具调用插件, functionCall, toolChoice
 ---
 
 # 幼儿园游戏活动组织的材料核对与差异定位：工具调用与插件

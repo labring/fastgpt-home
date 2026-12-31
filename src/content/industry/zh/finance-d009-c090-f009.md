@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c090-f009
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 涂料油墨研报检索的引用来源与溯源
-meta_description: 涂料油墨研报检索的引用来源与溯源：涂料油墨研报检索的引用来源与溯源，涵盖配置与验证建议
-keywords: 涂料油墨、研报检索与问答、引用来源与溯源
+meta_title: 涂料油墨研报检索问答：FastGPT引用溯源
+meta_description: 围绕报价单、检测报告、财报与合规标准的跨页断裂、印章遮挡、废止条款和时序错位，拆解FastGPT引用数组、裁剪额度与条数配比，并给出空引用阻断及日志核验方法。
+keywords: FastGPT, 涂料油墨, 研报检索与问答, FastGPT引用溯源, quoteList, similarity
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

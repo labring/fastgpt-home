@@ -4,11 +4,12 @@ slug: /en/industry/finance-d008-c098-f015
 page_type: Industry scenario page
 article_section: Automated Due Diligence Reports
 is_part_of: FastGPT Tech Center
-meta_title: Deployment and Upgrade for Coal Chemical Industry
-meta_description: Deployment and Upgrade for Coal Chemical Industry Intelligent Due Diligence Reports
+meta_title: FastGPT Deployment & Upgrade for Coal Chemical Due Diligence
+meta_description: Production-grade FastGPT architecture guide for coal chemical due diligence: covers multi-source document field conflict governance, private cluster image.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Coal Chemical Intelligent Due Diligence Reporting, FastGPT Deployment & Upgrades, OpenSandbox, fastAgent, enterprise RAG
 ---
 
 # Deployment and Upgrade for Coal Chemical Industry Intelligent Due Diligence Reports

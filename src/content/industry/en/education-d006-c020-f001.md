@@ -3,10 +3,11 @@ title: HTTP Integrations for Grade Entry and Credit Recognition: Track Progress 
 slug: /en/industry/education-d006-c020-f001
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | HTTP | Progress
-meta_description: Grades and Credits: review HTTP for progress tracking. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT HTTP Node: Grade and Credit Record Architecture
+meta_description: Field conflicts, non-standard payload parsing, and HTTP node constraints for grade entry and credit recognition workflows in FastGPT, with pagination.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition Workflows, FastGPT HTTP API Integration, variables, Content-Type, enterprise RAG
 ---
 
 # HTTP Integrations for Grade Entry and Credit Recognition: Track Progress and Check Statistics

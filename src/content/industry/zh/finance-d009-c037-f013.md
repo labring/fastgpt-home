@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c037-f013
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 卫星通信研报检索的知识库检索与召回
-meta_description: 卫星通信研报检索的知识库检索与召回：卫星通信研报检索的知识库检索与召回，涵盖配置与验证建议
-keywords: 卫星通信、研报检索与问答、知识库检索与召回
+meta_title: 卫星通信研报检索问答：FastGPT知识库召回
+meta_description: 围绕星历、运营商报告、频段文件与链路测试文档的跨源冲突，拆解 FastGPT 检索链路、混合召回、重排阈值与引用预算权衡，并给出日志核验方法。
+keywords: FastGPT, 卫星通信, 研报检索与问答, FastGPT知识库召回, usingReRank, searchMode
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

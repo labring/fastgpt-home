@@ -3,10 +3,11 @@ title: 外籍教师聘任与课程安排的业务依据查询：引用来源与�
 slug: /zh/industry/education-d001-c050-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 外籍教师聘任与课程安排｜引用溯源·依据查询
-meta_description: 围绕外籍教师聘任与课程安排的业务依据查询，说明引用来源与溯源的配置前提与核对动作，结合聘任合同、工作许可材料确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 外籍教师聘任与课程安排业务依据查询：FastGPT引用溯源
+meta_description: 聚焦外籍教师聘任合同、工作许可与课程表跨源核对，剖析FastGPT检索节点quoteList输出、quoteMaxToken裁剪与limit配比，给出日志定位与回归验证路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 外籍教师聘任与课程安排, 业务依据查询, FastGPT引用溯源, quoteList, similarity
 ---
 
 # 外籍教师聘任与课程安排的业务依据查询：引用来源与溯源

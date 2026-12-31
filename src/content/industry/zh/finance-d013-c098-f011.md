@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d013-c098-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 煤化工融资日报的文档解析与分块
-meta_description: 煤化工融资日报的文档解析与分块：煤化工融资日报的文档解析与分块，涵盖配置与验证建议
-keywords: 煤化工、融资日报、文档解析与分块
+meta_title: 煤化工融资日报：FastGPT文档解析分块
+meta_description: 围绕可研报告、环评公示、期货报表与行业简报的跨页表格、印章遮挡、口径冲突，拆解FastGPT三态索引、chunkSize与chunkSplitter权衡及日志排障验证。
+keywords: FastGPT, 煤化工, 融资日报, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

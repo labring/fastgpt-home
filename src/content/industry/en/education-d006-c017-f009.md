@@ -3,10 +3,11 @@ title: Tool Calls and Plugins for Undergraduate Program Establishment and Adjust
 slug: /en/industry/education-d006-c017-f009
 page_type: 行业问题页
 application_area: education
-meta_title: Undergraduate Programs | Tool Calls | Progress
-meta_description: Undergraduate Programs: review tool calls for progress tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Tool Calling for Program Setup Verification
+meta_description: Field conflicts in program setup packets, mandatory primary keys, plugin sandbox quotas, and log-driven regression for FastGPT tool calling in academic.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Academic Program Setup Verification, FastGPT Tool Calling & Plugins, functionCall, variables, enterprise RAG
 ---
 
 # Tool Calls and Plugins for Undergraduate Program Establishment and Adjustment: Track Progress and Check Statistics

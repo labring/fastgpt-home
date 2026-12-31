@@ -4,11 +4,12 @@ slug: /en/industry/finance-d007-c068-f014
 page_type: Industry scenario page
 article_section: Yield and Market Daily Briefing
 is_part_of: FastGPT Tech Center
-meta_title: Form and Interaction for Investment Platform Yields
-meta_description: Form and Interaction for Investment Platform Yields
+meta_title: FastGPT Architecture Guide: Form-Driven Yield Reporting
+meta_description: Covers FastGPT interactive form nodes for Capital Markets, detailing formInput and formInputResult trade-offs, deployment boundaries, and runtime log verification.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, Capital Markets, FastGPT Interactive Form Nodes, formInput, formInputResult, enterprise RAG
 ---
 
 # Form and Interaction for Investment Platform Yields

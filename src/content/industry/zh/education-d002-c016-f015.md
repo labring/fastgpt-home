@@ -3,10 +3,11 @@ title: 学校安全隐患排查与校园事件上报的材料核对与差异定�
 slug: /zh/industry/education-d002-c016-f015
 page_type: 行业问题页
 application_area: education
-meta_title: 学校安全隐患排查与校园事件上报｜知识检索·材料核对
-meta_description: 围绕学校安全隐患排查与校园事件上报的材料核对与差异定位，说明知识库检索与召回的配置前提与核对动作，结合安全检查表、隐患整改台账确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT学校安全隐患排查：知识库召回实操
+meta_description: 围绕学校安全隐患排查与校园事件上报材料核对与差异定位核心单据与跨表冲突，剖析FastGPT在similarity与searchMode上的约束权衡，给出运行日志定位与上线回归核验路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学校安全隐患排查与校园事件上报, 材料核对与差异定位, FastGPT知识库召回, similarity, searchMode
 ---
 
 # 学校安全隐患排查与校园事件上报的材料核对与差异定位：检索召回

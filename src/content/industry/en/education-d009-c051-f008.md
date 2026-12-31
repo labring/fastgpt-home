@@ -3,10 +3,11 @@ title: Workflow Orchestration for College Entrance Exam Application Eligibility:
 slug: /en/industry/education-d009-c051-f008
 page_type: 行业问题页
 application_area: education
-meta_title: Entrance Exam Eligibility | Workflows | Multilingual
-meta_description: Entrance Exam Eligibility: review workflows for multilingual work. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Workflow Orchestration for Credential Review
+meta_description: Field-level conflict and timing skew in multilingual exam registration data, FastGPT DAG state contracts, node constraints, and silent-failure regression.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Multilingual Credential Review in National College Entrance, FastGPT Workflow Orchestration, selectResult, variables, enterprise RAG
 ---
 
 # Workflow Orchestration for College Entrance Exam Application Eligibility: Handle Multilingual Materials and Terminology

@@ -3,10 +3,11 @@ title: 学术期刊经营合作管理的业务依据查询：重排与混合检�
 slug: /zh/industry/education-d001-c070-f018
 page_type: 行业问题页
 application_area: education
-meta_title: 学术期刊经营合作管理｜重排检索·依据查询
-meta_description: 围绕学术期刊经营合作管理的业务依据查询，说明重排与混合检索的配置前提与核对动作，结合经营合作协议、广告审查表确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 学术期刊经营合作管理业务依据查询：FastGPT混合检索重排
+meta_description: 学术期刊经营合作管理涉及经营合作协议、广告审查表等异构单据，混合检索与重排需权衡精确率与延迟。本文剖析FastGPT参数约束、私有化部署边界及日志排障路径。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 学术期刊经营合作管理, 业务依据查询, FastGPT混合检索重排, similarity, searchMode
 ---
 
 # 学术期刊经营合作管理的业务依据查询：重排与混合检索

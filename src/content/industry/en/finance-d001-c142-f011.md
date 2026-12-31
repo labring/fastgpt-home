@@ -4,11 +4,12 @@ slug: /en/industry/finance-d001-c142-f011
 page_type: Industry scenario page
 article_section: KYC and AML Document Verification
 is_part_of: FastGPT Tech Center
-meta_title: Document Parsing and Chunking for ID Card KYC
-meta_description: Document Parsing and Chunking for ID Card KYC
+meta_title: FastGPT Document Chunking for ID Card KYC Workflows
+meta_description: Production-grade FastGPT architecture for ID card KYC document processing: multi-source field conflict resolution, server-side parsing pipeline boundaries.
 source_type: Industry topic matrix (industry x direction x capability x real community questions)
 date_published: 2026-09-15
 date_modified: 2026-09-15
+keywords: FastGPT, ID Card KYC Workflows on FastGPT, FastGPT Document Chunking, indexing, indexed, enterprise RAG
 ---
 
 # Document Parsing and Chunking for ID Card KYC

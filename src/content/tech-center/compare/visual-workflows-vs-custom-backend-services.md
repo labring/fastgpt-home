@@ -4,11 +4,12 @@ slug: /zh/compare/visual-workflows-vs-custom-backend-services
 page_type: matrix
 source: https://doc.fastgpt.cn/guide/build/workflow/intro
 source_type: 深度场景内容
-meta_title: FastGPT工作流编排与定制服务边界对照
-meta_description: 对照FastGPT可视化工作流编排与外部定制服务在输入材料、字段约定、处理路径、输出结构和维护责任上的边界，辅助技术团队判定私有化知识库与审批对接方案。
+meta_title: FastGPT可视化工作流编排与定制后端服务边界对照
+meta_description: 对照FastGPT可视化工作流编排与外部定制后端服务在输入材料、variables字段约定、HTTP节点调用、事务一致性与维护责任上的边界，辅助技术团队划分审批集成架构。
 delivery_metadata: {"source_front_matter":{"task_id":"W22-matrix-02","article_id":"W22-matrix-02-zh","language":"zh","content_type":"matrix","product_version":"v4.18.1","review_date":"2026-12-15","translation_group":"visual-workflows-vs-custom-backend-services","source_file":"决策矩阵-W22/中文/W22-matrix-02-zh.md","sha256":"59ed8572a3e271a25d0ce882c4926985f5df8d6eeb9d7e2a30d77bf7002883da","meta_title":"FastGPT工作流编排与定制服务边界对照","meta_description":"对照FastGPT可视化工作流编排与外部定制服务在输入材料、字段约定、处理路径、输出结构和维护责任上的边界，辅助技术团队判定私有化知识库与审批对接方案。"},"editorial_notes":["**来源说明**：本文《FastGPT可视化工作流编排与外部定制服务开发的职责边界对照》依据 FastGPT v4.18.1 对应官方文档及官方发布资料于 2026-12-15 核验整理，具体部署与权限边界以实际版本环境为准。"]}
 schema_type: Article
 date_modified: 2026-12-15
+keywords: FastGPT, 可视化工作流编排, 定制后端服务, HTTP节点集成, 系统职责边界, 智能体架构设计
 ---
 
 # FastGPT可视化工作流编排与外部定制服务开发的职责边界对照

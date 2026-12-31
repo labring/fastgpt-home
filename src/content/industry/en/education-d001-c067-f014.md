@@ -3,10 +3,11 @@ title: Model Integration and Configuration for Peer Review Organization: Find Su
 slug: /en/industry/education-d001-c067-f014
 page_type: 行业问题页
 application_area: education
-meta_title: Peer Review | Model Setup | Evidence
-meta_description: Peer Review: review model setup for evidence lookup. Compare the source records, required inputs and downstream results before handing the task over.
+meta_title: FastGPT Model Access for Peer Review Evidence Queries
+meta_description: Model gateway binding, context and billing constraints, field-level verification, and gateway-log troubleshooting for peer review evidence queries on FastGPT.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Peer Review Evidence Queries, FastGPT Model Configuration, maxContext, maxTokens, enterprise RAG
 ---
 
 # Model Integration and Configuration for Peer Review Organization: Find Supporting Evidence

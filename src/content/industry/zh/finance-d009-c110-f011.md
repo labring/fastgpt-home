@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d009-c110-f011
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 电网设备研报检索的文档解析与分块
-meta_description: 电网设备研报检索的文档解析与分块：电网设备研报检索的文档解析与分块，涵盖配置与验证建议
-keywords: 电网设备、研报检索与问答、文档解析与分块
+meta_title: 电网设备研报检索问答：FastGPT文档解析分块
+meta_description: 聚焦产品手册跨页表、运维日志别名、标准条款版本与招投标扫描件，拆解FastGPT解析链路、chunkSize与chunkSplitter权衡、三态索引核验及多源冲突排障。
+keywords: FastGPT, 电网设备, 研报检索与问答, FastGPT文档解析分块, indexing, indexed
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

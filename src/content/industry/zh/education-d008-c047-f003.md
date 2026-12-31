@@ -3,10 +3,11 @@ title: 留学行前培训与境外安全提醒的授权访问与对外服务：�
 slug: /zh/industry/education-d008-c047-f003
 page_type: 行业问题页
 application_area: education
-meta_title: 留学行前培训与境外安全提醒｜分享嵌入·授权访问
-meta_description: 围绕留学行前培训与境外安全提醒的授权访问与对外服务，说明分享与嵌入的配置前提与核对动作，结合行前培训课件、安全提示清单确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: FastGPT留学行前培训与境：分享与嵌入实操
+meta_description: 聚焦行前培训课件与安全清单在免登录分享、iframe嵌入下的敏感底稿暴露风险，拆解FastGPTshareId过期、customUid身份回调与QPM限流制约。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 留学行前培训与境外安全提醒, 授权访问与对外服务, FastGPT分享与嵌入, shareId, customUid
 ---
 
 # 留学行前培训与境外安全提醒的授权访问与对外服务：分享与嵌入

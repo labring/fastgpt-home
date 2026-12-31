@@ -3,10 +3,11 @@ title: Permissions and Data Isolation for Graduate Admissions Interviews and Sel
 slug: /en/industry/education-d002-c024-f013
 page_type: 行业问题页
 application_area: education
-meta_title: Graduate Admissions | Permissions | Checks
-meta_description: Graduate Admissions: review permissions for document checks. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT RBAC Data Isolation for Graduate Admissions
+meta_description: Field conflicts and dirty-data propagation across re-examination plans, score tables, and transfer lists, with FastGPT team and file-level authorization.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Graduate Admissions Re-Examination Material Verification, FastGPT RBAC Data Isolation, teamId, tmbId, enterprise RAG
 ---
 
 # Permissions and Data Isolation for Graduate Admissions Interviews and Selection: Compare Documents and Locate Differences

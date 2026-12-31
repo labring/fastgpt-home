@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d002-c118-f010
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 统一入口一体化 AI 平台的数据库与运维
-meta_description: 统一入口一体化 AI 平台的数据库与运维：统一入口一体化 AI 平台的数据库与运维，涵盖配置与验证建议
-keywords: 统一入口、一体化 AI 平台与多应用编排、数据库与运维
+meta_title: FastGPT统一入口：一体化 AI数据库运维
+meta_description: 围绕AI应用注册单、请求报文、鉴权日志与权限变更记录的字段错位难题，拆解FastGPTMongoDB、pg向量库、Redis连接池配额权衡及跨库备份一致性核验路径。
+keywords: FastGPT, 统一入口, 一体化 AI 平台与多应用编排, FastGPT数据库运维, MONGODB_URI, PG_URL
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

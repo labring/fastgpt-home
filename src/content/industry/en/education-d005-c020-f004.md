@@ -3,10 +3,11 @@ title: Vector Models and Indexes for Grade Entry and Credit Recognition: Maintai
 slug: /en/industry/education-d005-c020-f004
 page_type: 行业问题页
 application_area: education
-meta_title: Grades and Credits | Vector Indexes | Versions
-meta_description: Grades and Credits: review vector indexes for version tracking. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Vector Indexing for Grade Entry and Credit
+meta_description: FastGPT vector indexing for grade entry and credit recognition: chunking constraints, vector model boundaries, index rebuild windows, and runtime log.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Grade Entry and Credit Recognition, FastGPT Vector Indexing, MONGODB_URI, PG_URL, enterprise RAG
 ---
 
 # Vector Models and Indexes for Grade Entry and Credit Recognition: Maintain Document Versions and Changes

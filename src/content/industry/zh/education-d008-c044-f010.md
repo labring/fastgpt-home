@@ -3,10 +3,11 @@ title: 培训机构教务排课与消课的授权访问与对外服务：引用�
 slug: /zh/industry/education-d008-c044-f010
 page_type: 行业问题页
 application_area: education
-meta_title: 培训机构教务排课与消课｜引用溯源·授权访问
-meta_description: 围绕培训机构教务排课与消课的授权访问与对外服务，说明引用来源与溯源的配置前提与核对动作，结合课表、消课记录确认结果传递与生效状态，附上线前的验证步骤。
+meta_title: 培训机构排课消课溯源：FastGPT引用数组与参数裁剪工程
+meta_description: 聚焦课表、消课记录与调课申请的跨表核对，剖析FastGPT检索节点quoteList输出、quoteMaxToken裁剪与limit配比，给出日志定位与回归验证方法。
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, 培训机构教务排课与消课, 授权访问与对外服务, FastGPT引用溯源, quoteList, quoteMaxToken
 ---
 
 # 培训机构教务排课与消课的授权访问与对外服务：引用来源与溯源

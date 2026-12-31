@@ -4,9 +4,9 @@ slug: /zh/industry/finace-step-c055-2
 page_type: 行业作业环节页
 article_section: 银行信贷
 is_part_of: FastGPT 技术中心
-meta_title: 银团贷款的协调各行先决条件、合同条款及担保结构：哪一部分能交给系统
-meta_description: 银团贷款的协调各行先决条件、合同条款及担保结构：哪一部分能交给系统：银团贷款的协调各行先决条件、合同条款及担保结构：哪一部分能交给系统，涵盖配置与验证建议
-keywords: 银团贷款、银行信贷、环节2
+meta_title: 银团贷款跨单据核对与工作流编排：FastGPT落地边界
+meta_description: 银团贷款先决条件与担保结构核对中，合同印章遮挡、授信金额单位混用、提款时间戳错位等脏数据如何通过FastGPT工作流节点状态机与变量契约防御，附日志排障路径。
+keywords: FastGPT, 银团贷款, 协调各行先决条件、合同条款及担保结构, FastGPT工作流编排, variables, nodeId
 source_type: 金融业务分类与作业事实取自行业研究报告（含监管文件来源编号）
 date_published: 2026-09-15
 date_modified: 2026-09-15

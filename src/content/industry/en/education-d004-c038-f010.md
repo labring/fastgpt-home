@@ -3,10 +3,11 @@ title: Citations and Source Traceability for Continuing Education Training Hour 
 slug: /en/industry/education-d004-c038-f010
 page_type: 行业问题页
 application_area: education
-meta_title: Continuing Education | Citations | Handover
-meta_description: Continuing Education: review citations for material handover. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Citation Provenance for Credit Determination
+meta_description: Field conflicts across heterogeneous credit documents, FastGPT retrieval-node quoteList and quoteMaxToken boundaries, provenance verification matrix.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Continuing-Education Credit Determination, FastGPT Citation Traceability, quoteList, detail, enterprise RAG
 ---
 
 # Citations and Source Traceability for Continuing Education Training Hour Recognition: Draft Materials and Hand Over Responsibilities

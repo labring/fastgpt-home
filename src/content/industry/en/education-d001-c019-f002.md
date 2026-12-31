@@ -3,10 +3,11 @@ title: Context and Token Budgets for Course Selection, Timetables and Classroom 
 slug: /en/industry/education-d001-c019-f002
 page_type: 行业问题页
 application_area: education
-meta_title: Course Scheduling | Context & Tokens | Evidence
-meta_description: Course Scheduling: review context & tokens for evidence lookup. Check source versions, input mappings and the values received by downstream nodes.
+meta_title: FastGPT Context and Token Budgets for Scheduling Queries
+meta_description: FastGPT token budget allocation across maxContext, quoteMaxToken, and maxResponse for course scheduling queries, with a field-level verification matrix.
 date_published: 2026-11-03
 date_modified: 2026-11-03
+keywords: FastGPT, Course Scheduling and Classroom Resource Queries in, FastGPT Context & Token Budget, maxContext, quoteMaxToken, enterprise RAG
 ---
 
 # Context and Token Budgets for Course Selection, Timetables and Classroom Allocation: Find Supporting Evidence

@@ -4,9 +4,9 @@ slug: /zh/industry/finance-d008-c093-f004
 page_type: 行业问题页
 article_section: 金融 / 保险 / 理财
 is_part_of: FastGPT 技术中心
-meta_title: 游戏智能尽调报告的向量模型与索引
-meta_description: 游戏智能尽调报告的向量模型与索引：游戏智能尽调报告的向量模型与索引，涵盖配置与验证建议
-keywords: 游戏、智能尽调报告、向量模型与索引
+meta_title: 游戏智能尽调报告：FastGPT向量索引
+meta_description: 围绕版号扫描件、财报口径、渠道流水与社区舆情，拆解FastGPT分块粒度、多向量映射及模型切换窗口期的索引盲区，给出日志核验与回归路径。
+keywords: FastGPT, 游戏, 智能尽调报告, FastGPT向量索引, PG_URL, MILVUS_ADDRESS
 source_type: 行业选题矩阵（细分方向 × 细分品类 × 功能 × 社区真实问题）
 date_published: 2026-09-15
 date_modified: 2026-09-15

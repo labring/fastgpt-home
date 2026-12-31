@@ -34,6 +34,11 @@
   ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable
 
+# Apple touch icon — 1 day cache (detach catch-all HTML Cache-Control).
+/apple-touch-icon.png
+  ! Cache-Control
+  Cache-Control: public, max-age=86400
+
 # The contact page is intentionally embeddable by external pages. The ! lines
 # detach the restrictive headers inherited from the catch-all rule.
 /contact

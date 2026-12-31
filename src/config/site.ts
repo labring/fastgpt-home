@@ -54,7 +54,7 @@ const baseSiteConfig = {
   icons: {
     icon: '/favicon.ico',
     shortcut: '/favicon-16x16.png',
-    apple: '/logo.svg'
+    apple: '/apple-touch-icon.png'
   },
   footerLinks: [
     { name: 'email', href: 'mailto:yujinlong@sealos.io', icon: MdEmail },
